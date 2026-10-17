@@ -1,51 +1,42 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprrqo;
-import com.spire.presentation.packages.sprtea;
-import com.spire.presentation.packages.sprvrx;
 import java.util.Iterator;
 
 @sprtea
 public class spreap {
-    private sprvrx cfr_renamed_4;
+   private sprvrx spr_u2031_;
 
-    @sprtea
-    public void cfr_renamed_17319(sprvrx arg0) {
-        this.cfr_renamed_4 = arg0;
-    }
+   @sprtea
+   public void spr_u2591__u2516_/* $VF was: spr░┖ */(sprvrx sprvrx) {
+      this.spr_u2031_ = sprvrx;
+   }
 
-    @sprtea
-    public sprrqo cfr_renamed_17320() {
-        sprrqo sprrqo2;
-        sprrqo sprrqo3 = sprrqo2 = new sprrqo();
-        this.cfr_renamed_17321().add(sprrqo3);
-        return sprrqo3;
-    }
+   @sprtea
+   public sprrqo spr_u2521__u2516_/* $VF was: spr┡┖ */() {
+      sprrqo sprrqo = new sprrqo();
+      this.spr_u257E__u2516_/* $VF was: spr╾┖ */().add(sprrqo);
+      return sprrqo;
+   }
 
-    @sprtea
-    public void cfr_renamed_2637() {
-        Iterator iterator;
-        Iterator iterator2 = iterator = this.cfr_renamed_4.iterator();
-        while (iterator2.hasNext()) {
-            ((sprrqo)iterator.next()).cfr_renamed_2637();
-            iterator2 = iterator;
-        }
-        if (this.cfr_renamed_4 != null) {
-            this.cfr_renamed_4.clear();
-            this.cfr_renamed_4 = null;
-        }
-    }
+   @sprtea
+   public void spr_u222C__uFEFF__u2014_/* $VF was: spr∬﻿— */() {
+      Iterator iterator;
+      for (Iterator iterator1 = iterator = this.spr_u2031_.iterator(); iterator1.hasNext(); iterator1 = iterator) {
+         ((sprrqo)iterator.next()).spr_u222C__uFEFF__u2014_/* $VF was: spr∬﻿— */();
+      }
 
-    @sprtea
-    public sprvrx cfr_renamed_17321() {
-        if (this.cfr_renamed_4 == null) {
-            spreap spreap2 = this;
-            spreap2.cfr_renamed_4 = new sprvrx();
-        }
-        return this.cfr_renamed_4;
-    }
+      if (this.spr_u2031_ != null) {
+         this.spr_u2031_.clear();
+         this.spr_u2031_ = null;
+      }
+   }
+
+   @sprtea
+   public sprvrx spr_u257E__u2516_/* $VF was: spr╾┖ */() {
+      if (this.spr_u2031_ == null) {
+         this.spr_u2031_ = new sprvrx();
+      }
+
+      return this.spr_u2031_;
+   }
 }
-

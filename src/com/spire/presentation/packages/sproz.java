@@ -1,13 +1,9 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
 public interface sproz {
-    public byte[] cfr_renamed_1512(byte[] var1);
+   byte[] spr_u2520_/* $VF was: spr┠ */(byte[] abyte);
 
-    public byte[] cfr_renamed_1521();
+   byte[] spr_u2447_/* $VF was: spr⑇ */();
 
-    public byte[] cfr_renamed_596();
+   byte[] spr_u2587__u2013_/* $VF was: spr▇– */();
 }
-

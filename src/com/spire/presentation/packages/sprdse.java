@@ -1,41 +1,27 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.spra;
-import com.spire.presentation.packages.sprao;
-import com.spire.presentation.packages.sprhg;
-import com.spire.presentation.packages.sprije;
-import com.spire.presentation.packages.sprtzd;
 import java.io.IOException;
 
 public class sprdse {
-    private sprije cfr_renamed_2;
-    private sprtzd cfr_renamed_3;
-    private sprhg cfr_renamed_4;
+   private sprije spr_u203C_;
+   private sprtzd spr_u201D_;
+   private sprhg spr_u2031_;
 
-    public sprtzd cfr_renamed_696() {
-        return this.cfr_renamed_3;
-    }
+   public sprtzd spr_u322C__u20DD__uFEFF__u2014_/* $VF was: spr㈬⃝﻿— */() {
+      return this.spr_u201D_;
+   }
 
-    public sprije cfr_renamed_4173() {
-        return this.cfr_renamed_2;
-    }
+   public sprije spr_u252A__u21A1_/* $VF was: spr┪↡ */() {
+      return this.spr_u203C_;
+   }
 
-    public spra cfr_renamed_4174(int arg0) throws IOException {
-        return this.cfr_renamed_4.cfr_renamed_4829(arg0, false);
-    }
+   public spra spr_u258C__u222B_/* $VF was: spr▌∫ */(int i) throws IOException {
+      return this.spr_u2031_.spr_u224C__uFEFF__u2014_/* $VF was: spr≌﻿— */(i, false);
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprdse(sprao sprao2) throws IOException {
-        void arg0;
-        this.cfr_renamed_3 = (sprtzd)sprao2.cfr_renamed_24();
-        sprdse sprdse2 = this;
-        sprdse2.cfr_renamed_2 = sprije.cfr_renamed_23(arg0.cfr_renamed_24().cfr_renamed_119());
-        sprdse2.cfr_renamed_4 = (sprhg)arg0.cfr_renamed_24();
-    }
+   public sprdse(sprao sprao) throws IOException {
+      this.spr_u201D_ = (sprtzd)sprao.spr_u2500__uFEFF__u2014_/* $VF was: spr─﻿— */();
+      this.spr_u203C_ = sprije.spr_u2531__u201C_/* $VF was: spr┱“ */(sprao.spr_u2500__uFEFF__u2014_/* $VF was: spr─﻿— */().spr_u201C_/* $VF was: spr“ */());
+      this.spr_u2031_ = (sprhg)sprao.spr_u2500__uFEFF__u2014_/* $VF was: spr─﻿— */();
+   }
 }
-

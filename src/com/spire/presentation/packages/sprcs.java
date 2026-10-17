@@ -1,18 +1,13 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprull;
 import java.security.SecureRandom;
 
 public interface sprcs {
-    public int cfr_renamed_3210(byte[] var1, int var2);
+   int spr_u253B__uFEFF__u2014_/* $VF was: spr┻﻿— */(byte[] abyte, int i);
 
-    public void cfr_renamed_3251(SecureRandom var1) throws IllegalArgumentException;
+   void spr_u2578_/* $VF was: spr╸ */(SecureRandom securerandom) throws IllegalArgumentException;
 
-    public String cfr_renamed_3389();
+   String spr_u2544_/* $VF was: spr╄ */();
 
-    public int cfr_renamed_3236(byte[] var1) throws sprull;
+   int spr_u2581_/* $VF was: spr▁ */(byte[] abyte) throws sprull;
 }
-

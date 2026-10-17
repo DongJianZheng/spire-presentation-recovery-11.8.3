@@ -1,60 +1,43 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprhvf;
-import com.spire.presentation.packages.sprizf;
-import com.spire.presentation.packages.sproze;
+public class sprxxf extends sprizf {
+   private final byte[] spr_u2026_;
+   private final byte[] spr_u203C_;
+   private final byte[] spr_u201D_;
+   private final byte[] spr_u2031_;
 
-public class sprxxf
-extends sprizf {
-    private final byte[] cfr_renamed_1;
-    private final byte[] cfr_renamed_2;
-    private final byte[] cfr_renamed_3;
-    private final byte[] cfr_renamed_4;
+   public byte[] spr_u258C__u224B_/* $VF was: spr▌≋ */() {
+      return sproze.spr_u2592__u201D_/* $VF was: spr▒” */(this.spr_u2026_);
+   }
 
-    public byte[] cfr_renamed_5957() {
-        return sproze.cfr_renamed_158(this.cfr_renamed_1);
-    }
+   public byte[] spr_u215F__u224B_/* $VF was: spr⅟≋ */() {
+      return sproze.spr_u2592__u201D_/* $VF was: spr▒” */(this.spr_u2031_);
+   }
 
-    public byte[] cfr_renamed_5955() {
-        return sproze.cfr_renamed_158(this.cfr_renamed_4);
-    }
+   public byte[] spr_u322B__u20E1__uFE34_/* $VF was: spr㈫⃡︴ */() {
+      return sproze.spr_u2592__u201D_/* $VF was: spr▒” */(this.spr_u203C_);
+   }
 
-    public byte[] cfr_renamed_2690() {
-        return sproze.cfr_renamed_158(this.cfr_renamed_2);
-    }
+   public byte[] spr_u2018_/* $VF was: spr‘ */() {
+      byte[] abyte1 = new byte[this.spr_u25D1_/* $VF was: spr◑ */().spr_u246B__u224B_/* $VF was: spr⑫≋ */()];
+      boolean flag = true;
+      byte[] abyte = abyte1;
+      System.arraycopy(this.spr_u2026_, 0, abyte, 0, this.spr_u2026_.length);
+      System.arraycopy(this.spr_u201D_, 0, abyte, this.spr_u2026_.length, this.spr_u201D_.length);
+      System.arraycopy(this.spr_u2031_, 0, abyte, this.spr_u2026_.length + this.spr_u201D_.length, this.spr_u2031_.length);
+      System.arraycopy(this.spr_u203C_, 0, abyte, this.spr_u2026_.length + this.spr_u201D_.length + this.spr_u2031_.length, this.spr_u203C_.length);
+      return abyte;
+   }
 
-    public byte[] cfr_renamed_91() {
-        sprxxf sprxxf2 = this;
-        byte[] byArray = new byte[sprxxf2.cfr_renamed_284().cfr_renamed_6375()];
-        System.arraycopy(sprxxf2.cfr_renamed_1, 0, byArray, 0, this.cfr_renamed_1.length);
-        System.arraycopy(this.cfr_renamed_3, 0, byArray, this.cfr_renamed_1.length, this.cfr_renamed_3.length);
-        System.arraycopy(this.cfr_renamed_4, 0, byArray, this.cfr_renamed_1.length + this.cfr_renamed_3.length, this.cfr_renamed_4.length);
-        System.arraycopy(this.cfr_renamed_2, 0, byArray, this.cfr_renamed_1.length + this.cfr_renamed_3.length + this.cfr_renamed_4.length, this.cfr_renamed_2.length);
-        return byArray;
-    }
+   public byte[] spr_u257B__uFE3C_/* $VF was: spr╻︼ */() {
+      return sproze.spr_u2592__u201D_/* $VF was: spr▒” */(this.spr_u201D_);
+   }
 
-    public byte[] cfr_renamed_3382() {
-        return sproze.cfr_renamed_158(this.cfr_renamed_3);
-    }
-
-    /*
-     * WARNING - void declaration
-     */
-    public sprxxf(sprhvf sprhvf2, byte[] byArray, byte[] byArray2, byte[] byArray3, byte[] byArray4) {
-        void arg3;
-        void arg2;
-        void arg1;
-        void arg0;
-        sprxxf sprxxf2 = this;
-        sprxxf sprxxf3 = this;
-        super(true, (sprhvf)arg0);
-        sprxxf3.cfr_renamed_1 = sproze.cfr_renamed_158((byte[])arg1);
-        sprxxf3.cfr_renamed_3 = sproze.cfr_renamed_158((byte[])arg2);
-        sprxxf2.cfr_renamed_4 = sproze.cfr_renamed_158((byte[])arg3);
-        sprxxf2.cfr_renamed_2 = sproze.cfr_renamed_158(byArray4);
-    }
+   public sprxxf(sprhvf sprhvf, byte[] abyte, byte[] abyte1, byte[] abyte2, byte[] abyte3) {
+      super(true, sprhvf);
+      this.spr_u2026_ = sproze.spr_u2592__u201D_/* $VF was: spr▒” */(abyte);
+      this.spr_u201D_ = sproze.spr_u2592__u201D_/* $VF was: spr▒” */(abyte1);
+      this.spr_u2031_ = sproze.spr_u2592__u201D_/* $VF was: spr▒” */(abyte2);
+      this.spr_u203C_ = sproze.spr_u2592__u201D_/* $VF was: spr▒” */(abyte3);
+   }
 }
-

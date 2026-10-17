@@ -1,30 +1,21 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprccb;
 import java.security.SecureRandom;
 
 public class sprwed {
-    public int cfr_renamed_3;
-    public SecureRandom cfr_renamed_4;
+   public int spr_u201D_;
+   public SecureRandom spr_u2031_;
 
-    public byte[] cfr_renamed_2405() {
-        sprwed sprwed2 = this;
-        byte[] byArray = new byte[sprwed2.cfr_renamed_3];
-        sprwed2.cfr_renamed_4.nextBytes(byArray);
-        return byArray;
-    }
+   public byte[] spr_u258B__uFE3C_/* $VF was: spr▋︼ */() {
+      byte[] abyte1 = new byte[this.spr_u201D_];
+      boolean flag = true;
+      byte[] abyte = abyte1;
+      this.spr_u2031_.nextBytes(abyte);
+      return abyte;
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public void cfr_renamed_1222(sprccb sprccb2) {
-        void arg0;
-        sprwed sprwed2 = this;
-        sprwed2.cfr_renamed_4 = arg0.cfr_renamed_1295();
-        sprwed2.cfr_renamed_3 = (sprccb2.cfr_renamed_3483() + 7) / 8;
-    }
+   public void spr_u250D_/* $VF was: spr┍ */(sprccb sprccb) {
+      this.spr_u2031_ = sprccb.spr_u257D__u2046_/* $VF was: spr╽⁆ */();
+      this.spr_u201D_ = (sprccb.spr_u251B__u2046_/* $VF was: spr┛⁆ */() + 7) / 8;
+   }
 }
-

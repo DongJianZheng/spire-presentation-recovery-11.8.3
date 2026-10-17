@@ -1,53 +1,32 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprmeh;
-import com.spire.presentation.packages.sprvih;
-
 public abstract class sprjlh {
-    /*
-     * WARNING - void declaration
-     */
-    public static void cfr_renamed_1627(int[] nArray, int[] nArray2) {
-        void arg1;
-        int[] arg0;
-        sprmeh.cfr_renamed_1627(arg0, (int[])arg1);
-        sprmeh.cfr_renamed_1628(arg0, 8, (int[])arg1, 16);
-        int n = sprmeh.cfr_renamed_1629(nArray2, 8, (int[])arg1, 16);
-        void v0 = arg1;
-        int n2 = n + sprmeh.cfr_renamed_1630((int[])v0, 0, (int[])v0, 8, 0);
-        void v1 = arg1;
-        n += sprmeh.cfr_renamed_1630((int[])v1, 24, (int[])v1, 16, n2);
-        int[] nArray3 = sprmeh.cfr_renamed_1631();
-        sprmeh.cfr_renamed_1632(arg0, 8, arg0, 0, nArray3, 0);
-        int[] nArray4 = sprmeh.cfr_renamed_1633();
-        sprmeh.cfr_renamed_1627(nArray3, nArray4);
-        sprvih.cfr_renamed_1634(32, n += sprvih.cfr_renamed_1635(16, nArray4, 0, (int[])arg1, 8), (int[])arg1, 24);
-    }
+   public static void spr_u2327__u203B_/* $VF was: spr⌧※ */(int[] aint, int[] aint1) {
+      sprmeh.spr_u2327__u203B_/* $VF was: spr⌧※ */(aint, aint1);
+      sprmeh.spr_u2521__u2042_/* $VF was: spr┡⁂ */(aint, 8, aint1, 16);
+      int i;
+      int j = (i = sprmeh.spr_u2510__u2042_/* $VF was: spr┐⁂ */(aint1, 8, aint1, 16)) + sprmeh.spr_u2102__u2042_/* $VF was: sprℂ⁂ */(aint1, 0, aint1, 8, 0);
+      i += sprmeh.spr_u2102__u2042_/* $VF was: sprℂ⁂ */(aint1, 24, aint1, 16, j);
+      int[] aint2 = sprmeh.spr_u2447__u203B_/* $VF was: spr⑇※ */();
+      sprmeh.spr_u2546__u2042_/* $VF was: spr╆⁂ */(aint, 8, aint, 0, aint2, 0);
+      int[] aint3 = sprmeh.spr_u00B6__u203B_/* $VF was: spr¶※ */();
+      sprmeh.spr_u2327__u203B_/* $VF was: spr⌧※ */(aint2, aint3);
+      i += sprvih.spr_u2543__u203C_/* $VF was: spr╃‼ */(16, aint3, 0, aint1, 8);
+      sprvih.spr_u2587__u203C_/* $VF was: spr▇‼ */(32, i, aint1, 24);
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public static void cfr_renamed_1636(int[] nArray, int[] nArray2, int[] nArray3) {
-        void arg2;
-        void arg1;
-        int[] arg0;
-        sprmeh.cfr_renamed_1636(arg0, (int[])arg1, (int[])arg2);
-        sprmeh.cfr_renamed_1637(arg0, 8, (int[])arg1, 8, (int[])arg2, 16);
-        int n = sprmeh.cfr_renamed_1629(nArray3, 8, (int[])arg2, 16);
-        void v0 = arg2;
-        int n2 = n + sprmeh.cfr_renamed_1630((int[])v0, 0, (int[])v0, 8, 0);
-        void v1 = arg2;
-        n += sprmeh.cfr_renamed_1630((int[])v1, 24, (int[])v1, 16, n2);
-        int[] nArray4 = sprmeh.cfr_renamed_1631();
-        int[] nArray5 = sprmeh.cfr_renamed_1631();
-        void v2 = arg1;
-        boolean bl = sprmeh.cfr_renamed_1632(arg0, 8, arg0, 0, nArray4, 0) != sprmeh.cfr_renamed_1632((int[])v2, 8, (int[])v2, 0, nArray5, 0);
-        int[] nArray6 = sprmeh.cfr_renamed_1633();
-        sprmeh.cfr_renamed_1636(nArray4, nArray5, nArray6);
-        sprvih.cfr_renamed_1634(32, n += bl ? sprvih.cfr_renamed_1638(16, nArray6, 0, (int[])arg2, 8) : sprvih.cfr_renamed_1635(16, nArray6, 0, (int[])arg2, 8), (int[])arg2, 24);
-    }
+   public static void spr_u215E__u2042_/* $VF was: spr⅞⁂ */(int[] aint, int[] aint1, int[] aint2) {
+      sprmeh.spr_u215E__u2042_/* $VF was: spr⅞⁂ */(aint, aint1, aint2);
+      sprmeh.spr_u25A6__u2042_/* $VF was: spr▦⁂ */(aint, 8, aint1, 8, aint2, 16);
+      int i;
+      int j = (i = sprmeh.spr_u2510__u2042_/* $VF was: spr┐⁂ */(aint2, 8, aint2, 16)) + sprmeh.spr_u2102__u2042_/* $VF was: sprℂ⁂ */(aint2, 0, aint2, 8, 0);
+      i += sprmeh.spr_u2102__u2042_/* $VF was: sprℂ⁂ */(aint2, 24, aint2, 16, j);
+      int[] aint3 = sprmeh.spr_u2447__u203B_/* $VF was: spr⑇※ */();
+      int[] aint4 = sprmeh.spr_u2447__u203B_/* $VF was: spr⑇※ */();
+      boolean flag = sprmeh.spr_u2546__u2042_/* $VF was: spr╆⁂ */(aint, 8, aint, 0, aint3, 0) != sprmeh.spr_u2546__u2042_/* $VF was: spr╆⁂ */(aint1, 8, aint1, 0, aint4, 0);
+      int[] aint5 = sprmeh.spr_u00B6__u203B_/* $VF was: spr¶※ */();
+      sprmeh.spr_u215E__u2042_/* $VF was: spr⅞⁂ */(aint3, aint4, aint5);
+      i += flag ? sprvih.spr_u2529__u203B_/* $VF was: spr┩※ */(16, aint5, 0, aint2, 8) : sprvih.spr_u2543__u203C_/* $VF was: spr╃‼ */(16, aint5, 0, aint2, 8);
+      sprvih.spr_u2587__u203C_/* $VF was: spr▇‼ */(32, i, aint2, 24);
+   }
 }
-

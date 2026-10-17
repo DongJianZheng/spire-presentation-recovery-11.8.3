@@ -1,31 +1,23 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprmqb;
-import com.spire.presentation.packages.sprotb;
-import com.spire.presentation.packages.sprrlb;
 import java.math.BigInteger;
 
-public class sprcmb
-extends sprmqb {
-    @Override
-    public sprrlb cfr_renamed_1768(sprrlb arg0, BigInteger arg1) {
-        int[] nArray = sprotb.cfr_renamed_1812(arg1);
-        sprrlb sprrlb2 = arg0;
-        sprrlb sprrlb3 = sprrlb2.cfr_renamed_1775();
-        sprrlb sprrlb4 = sprrlb3.cfr_renamed_1773();
-        sprrlb sprrlb5 = sprrlb2.cfr_renamed_1769().cfr_renamed_1770();
-        int n = nArray.length;
-        while (--n >= 0) {
-            int n2 = nArray[n];
-            int n3 = n2 >> 16;
-            int n4 = n2 & 0xFFFF;
-            sprrlb5 = sprrlb5.cfr_renamed_1697(n3 < 0 ? sprrlb4 : sprrlb3);
-            sprrlb5 = sprrlb5.cfr_renamed_1771(n4);
-        }
-        return sprrlb5;
-    }
-}
+public class sprcmb extends sprmqb {
+   @Override
+   public sprrlb spr_u2538__u203C_/* $VF was: spr┸‼ */(sprrlb sprrlb, BigInteger biginteger) {
+      int[] aint = sprotb.spr_u2581__u203C_/* $VF was: spr▁‼ */(biginteger);
+      sprrlb sprrlbx;
+      sprrlb sprrlbxx = (sprrlbx = sprrlb.spr_u253D__u203C_/* $VF was: spr┽‼ */()).spr_u00AE__u2030_/* $VF was: spr®‰ */();
+      sprrlb sprrlbxxx = sprrlb.spr_u00AC__u203C_/* $VF was: spr¬‼ */().spr_u252D__u203C_/* $VF was: spr┭‼ */();
+      int i = aint.length;
 
+      while (--i >= 0) {
+         int j;
+         int k = (j = aint[i]) >> 16;
+         int l = j & 65535;
+         sprrlbxxx = sprrlbxxx.spr_u2122__u203C_/* $VF was: spr™‼ */(k < 0 ? sprrlbxx : sprrlbx).spr_u25D1__u203B_/* $VF was: spr◑※ */(l);
+      }
+
+      return sprrlbxxx;
+   }
+}

@@ -1,36 +1,21 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprmah;
-import com.spire.presentation.packages.sprvbh;
 import java.security.PrivateKey;
 
-public class sprprg
-extends sprmah {
-    private final PrivateKey cfr_renamed_4;
+public class sprprg extends sprmah {
+   private final PrivateKey spr_u2031_;
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprprg(long l, PrivateKey privateKey) {
-        super((long)arg0, null, null);
-        void arg0;
-        this.cfr_renamed_4 = privateKey;
-    }
+   public sprprg(long i, PrivateKey privatekey) {
+      super(i, null, null);
+      this.spr_u2031_ = privatekey;
+   }
 
-    public PrivateKey cfr_renamed_1369() {
-        return this.cfr_renamed_4;
-    }
+   public PrivateKey spr_u25D1__u2042_/* $VF was: spr◑⁂ */() {
+      return this.spr_u2031_;
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprprg(sprvbh sprvbh2, PrivateKey privateKey) {
-        super(arg0.cfr_renamed_7541(), arg0.cfr_renamed_7735(), null);
-        void arg0;
-        this.cfr_renamed_4 = privateKey;
-    }
+   public sprprg(sprvbh sprvbh, PrivateKey privatekey) {
+      super(sprvbh.spr_u2595__u2013_/* $VF was: spr▕– */(), sprvbh.spr_u2504__u2326_/* $VF was: spr┄⌦ */(), null);
+      this.spr_u2031_ = privatekey;
+   }
 }
-

@@ -1,20 +1,13 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprmm;
+public class sprcne extends RuntimeException {
+   private sprmm spr_u2031_;
 
-public class sprcne
-extends RuntimeException {
-    private sprmm cfr_renamed_4;
+   public sprcne(sprmm sprmm) {
+      this.spr_u2031_ = sprmm;
+   }
 
-    public sprcne(sprmm sprmm2) {
-        this.cfr_renamed_4 = sprmm2;
-    }
-
-    public sprmm cfr_renamed_5112() {
-        return this.cfr_renamed_4;
-    }
+   public sprmm spr_u251A__u222D_/* $VF was: spr┚∭ */() {
+      return this.spr_u2031_;
+   }
 }
-

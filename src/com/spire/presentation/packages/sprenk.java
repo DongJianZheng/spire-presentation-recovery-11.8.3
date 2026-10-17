@@ -1,82 +1,56 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprbhk;
-import com.spire.presentation.packages.sprbok;
-import com.spire.presentation.packages.sprelk;
-import com.spire.presentation.packages.sprexl;
-import com.spire.presentation.packages.spriik;
-import com.spire.presentation.packages.sprkoe;
-import com.spire.presentation.packages.sprqik;
-import com.spire.presentation.packages.sprrk;
-import com.spire.presentation.packages.sprux;
-import com.spire.presentation.packages.sprvdaa;
-import com.spire.presentation.packages.sprvok;
 import java.io.IOException;
 
 public class sprenk {
-    public static final byte[] cfr_renamed_0 = sprkoe.cfr_renamed_433(sprexl.cfr_renamed_9("YlJH"));
-    public final int cfr_renamed_1;
-    public final int cfr_renamed_2;
-    public final long cfr_renamed_3;
-    public final sprvok cfr_renamed_4;
+   public static final byte[] spr_u2020_ = sprkoe.spr_u215D__u201D_/* $VF was: spr⅝” */(sprexl.spr_u2156__u201C_/* $VF was: spr⅖“ */("YlJH"));
+   public final int spr_u2026_;
+   public final int spr_u203C_;
+   public final long spr_u201D_;
+   public final sprvok spr_u2031_;
 
-    public int cfr_renamed_3() {
-        return this.cfr_renamed_2;
-    }
+   public int spr_u201D_/* $VF was: spr” */() {
+      return this.spr_u203C_;
+   }
 
-    /*
-     * Enabled aggressive block sorting
-     */
-    public static sprenk cfr_renamed_9673(Object arg0, sprrk arg1, sprux arg2) throws IOException {
-        if (arg0 == null) {
-            throw new IllegalArgumentException(sprvdaa.cfr_renamed_9("\u001aV7Y6CyC8\\<\u0017>R-\u00170Y*C8Y:RyX?\u00177B5["));
-        }
-        sprqik sprqik2 = sprqik.cfr_renamed_9654(arg0);
-        if (!sprqik2.cfr_renamed_9671()) {
+   // $VF: Unable to simplify switch on enum
+   // Please report this to the Vineflower issue tracker, at https://github.com/Vineflower/vineflower/issues with a copy of the class file (if you have the rights to distribute it!)
+   public static sprenk spr_u2109__u2440_/* $VF was: spr℉⑀ */(Object object, sprrk sprrk, sprux sprux) throws IOException {
+      if (object == null) {
+         throw new IllegalArgumentException(sprvdaa.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u001aV7Y6CyC8\\<\u0017>R-\u00170Y*C8Y:RyX?\u00177B5["));
+      }
+
+      sprqik sprqik;
+      if (!(sprqik = com.spire.presentation.packages.sprqik.spr_u2339__u2444_/* $VF was: spr⌹⑄ */(object)).spr_u215E__u2440_/* $VF was: spr⅞⑀ */()) {
+         return null;
+      }
+
+      int i = sprqik.spr_u2021__u2440_/* $VF was: spr‡⑀ */();
+      long j = sprqik.spr_u2339__u2440_/* $VF was: spr⌹⑀ */();
+      sprvok sprvok = com.spire.presentation.packages.sprvok.spr_u2328__u2444_/* $VF was: spr⌨⑄ */(sprqik.spr_u2103__u2440_/* $VF was: spr℃⑀ */());
+      int k = sprqik.spr_u2103__u2440_/* $VF was: spr℃⑀ */();
+      switch (spriik.spr_u2031_[sprvok.ordinal()]) {
+         case 1:
+         default:
             return null;
-        }
-        sprqik sprqik3 = sprqik2;
-        int n = sprqik3.cfr_renamed_9666();
-        long l = sprqik3.cfr_renamed_9655();
-        sprvok sprvok2 = sprvok.cfr_renamed_9698(sprqik3.cfr_renamed_9657());
-        int n2 = sprqik3.cfr_renamed_9657();
-        switch (spriik.cfr_renamed_4[sprvok2.ordinal()]) {
-            case 1: {
-                return null;
-            }
-            case 2: {
-                return sprbhk.cfr_renamed_9691(n, l, sprvok2, n2, sprqik2);
-            }
-            case 3: {
-                return sprbok.cfr_renamed_9695(n, l, sprvok2, n2, sprqik2, arg2);
-            }
-            case 4: {
-                return sprelk.cfr_renamed_9661(n, l, sprvok2, n2, sprqik2, arg1, arg2);
-            }
-        }
-        return null;
-    }
+         case 2:
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprenk(int n, long l, sprvok sprvok2, int n2) {
-        void arg2;
-        void arg1;
-        void arg0;
-        sprenk sprenk2 = this;
-        sprenk sprenk3 = this;
-        sprenk3.cfr_renamed_1 = arg0;
-        sprenk3.cfr_renamed_3 = arg1;
-        sprenk2.cfr_renamed_4 = arg2;
-        sprenk2.cfr_renamed_2 = n2;
-    }
+            return sprbhk.spr_u2020__u2440_/* $VF was: spr†⑀ */(i, j, sprvok, k, sprqik);
+         case 3:
+            return sprbok.spr_u2543__u2440_/* $VF was: spr╃⑀ */(i, j, sprvok, k, sprqik, sprux);
+         case 4:
+            return sprelk.spr_u232C__u2440_/* $VF was: spr⌬⑀ */(i, j, sprvok, k, sprqik, sprrk, sprux);
+      }
+   }
 
-    public sprvok cfr_renamed_324() {
-        return this.cfr_renamed_4;
-    }
+   public sprenk(int i, long j, sprvok sprvok, int k) {
+      this.spr_u2026_ = i;
+      this.spr_u201D_ = j;
+      this.spr_u2031_ = sprvok;
+      this.spr_u203C_ = k;
+   }
+
+   public sprvok spr_u2583_/* $VF was: spr▃ */() {
+      return this.spr_u2031_;
+   }
 }
-

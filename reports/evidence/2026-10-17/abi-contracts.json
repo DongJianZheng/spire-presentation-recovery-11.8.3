@@ -1,0 +1,15 @@
+{
+  "status": "INCOMPLETE",
+  "classes": 25604,
+  "missingMembers": 812,
+  "extraMembers": 941,
+  "changedContracts": 1,
+  "missingKinds": {
+    "method": 753,
+    "field": 59
+  },
+  "changedKinds": {
+    "hierarchy": 1
+  },
+  "scope": "Actual post-restoration ABI;names,descriptors,flags,hierarchy,member generic signatures,Exceptions. Class-level enclosing/nest/annotation contracts remain separate."
+}

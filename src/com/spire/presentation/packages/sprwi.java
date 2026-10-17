@@ -1,20 +1,13 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprse;
+public interface sprwi extends sprse<String> {
+   String[] spr_u257A__uFEFF__u2014_/* $VF was: spr╺﻿— */();
 
-public interface sprwi
-extends sprse<String> {
-    public String[] cfr_renamed_5150();
+   int size();
 
-    public int size();
+   String[] spr_u251E__uFEFF__u2014_/* $VF was: spr┞﻿— */(int i, int j);
 
-    public String[] cfr_renamed_5151(int var1, int var2);
+   String spr_u2534_/* $VF was: spr┴ */(int i);
 
-    public String cfr_renamed_576(int var1);
-
-    public boolean cfr_renamed_4693(String var1);
+   boolean spr_u2518__uFEFF__u2014_/* $VF was: spr┘﻿— */(String s);
 }
-

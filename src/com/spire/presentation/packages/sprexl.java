@@ -1,99 +1,82 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.spreql;
-import com.spire.presentation.packages.sprevl;
-import com.spire.presentation.packages.sprhjg;
-import com.spire.presentation.packages.sprhmg;
-import com.spire.presentation.packages.sprlj;
-import com.spire.presentation.packages.sprrrl;
-import com.spire.presentation.packages.sprsi;
-import com.spire.presentation.packages.sprsvl;
-import com.spire.presentation.packages.sprtpl;
-import com.spire.presentation.packages.sprwnl;
-import com.spire.presentation.packages.sprwv;
 import java.security.Provider;
 import java.security.PublicKey;
 import java.security.cert.CertificateException;
 import java.security.cert.X509Certificate;
 
 public class sprexl {
-    private sprwv cfr_renamed_1;
-    private sprsi cfr_renamed_2;
-    private sprlj cfr_renamed_3;
-    private sprwnl cfr_renamed_4;
+   private sprwv spr_u2026_;
+   private sprsi spr_u203C_;
+   private sprlj spr_u201D_;
+   private sprwnl spr_u2031_ = new sprwnl(null);
 
-    public static String cfr_renamed_9(String s) {
-        int n = s.length();
-        int n2 = n - 1;
-        char[] cArray = new char[n];
-        int n3 = 2 << 3 ^ 2;
-        int cfr_ignored_0 = 4 << 4 ^ (3 << 2 ^ 3);
-        int n4 = n2;
-        int n5 = 5 << 3 ^ (3 ^ 5);
-        while (n4 >= 0) {
-            int n6 = n2--;
-            cArray[n6] = (char)(s.charAt(n6) ^ n5);
-            if (n2 < 0) break;
-            int n7 = n2--;
-            cArray[n7] = (char)(s.charAt(n7) ^ n3);
-            n4 = n2;
-        }
-        return new String(cArray);
-    }
+   public static String spr_u2156__u201C_/* $VF was: spr⅖“ */(String s) {
+      int j1 = 4 << 4 ^ 3 << 2 ^ 3;
+      int k1 = 5 << 3 ^ 3 ^ 5;
+      int l1 = 2 << 3 ^ 2;
+      int i2 = s.length();
+      char[] achar1 = new char[i2];
+      boolean flag = true;
+      int j;
+      int l = j = i2 - 1;
+      char[] achar = achar1;
+      int k = l1;
+      j1 = l;
+      int i = k1;
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprexl cfr_renamed_1498(Provider provider) {
-        void arg0;
-        this.cfr_renamed_4 = new sprrrl((Provider)arg0);
-        return this;
-    }
+      while (j1 >= 0) {
+         k1 = j;
+         int i1 = s.charAt(j);
+         j--;
+         achar[k1] = (char)(i1 ^ i);
+         if (j < 0) {
+            break;
+         }
 
-    public sprexl cfr_renamed_10740(sprwv arg0) {
-        this.cfr_renamed_1 = arg0;
-        return this;
-    }
+         i1 = j--;
+         achar[i1] = (char)(s.charAt(i1) ^ k);
+         j1 = j;
+      }
 
-    public sprsvl cfr_renamed_1561(X509Certificate arg0) throws sprhjg {
-        sprexl sprexl2 = this;
-        return new sprsvl(sprexl2.cfr_renamed_1, sprexl2.cfr_renamed_2, this.cfr_renamed_4.cfr_renamed_4074(arg0), this.cfr_renamed_3);
-    }
+      return new String(achar);
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprexl cfr_renamed_1499(String string) {
-        void arg0;
-        this.cfr_renamed_4 = new spreql((String)arg0);
-        return this;
-    }
+   public sprexl spr_u3180__u2042_/* $VF was: sprㆀ⁂ */(Provider provider) {
+      this.spr_u2031_ = new sprrrl(provider);
+      return this;
+   }
 
-    public sprexl(sprlj sprlj2) {
-        sprexl sprexl2 = this;
-        sprexl sprexl3 = this;
-        sprexl3.cfr_renamed_4 = new sprwnl(null);
-        sprexl2.cfr_renamed_1 = new sprevl();
-        sprexl2.cfr_renamed_2 = new sprhmg();
-        sprexl2.cfr_renamed_3 = sprlj2;
-    }
+   public sprexl spr_u2531__u246B_/* $VF was: spr┱⑫ */(sprwv sprwv) {
+      this.spr_u2026_ = sprwv;
+      return this;
+   }
 
-    public sprsvl cfr_renamed_7464(sprtpl arg0) throws sprhjg, CertificateException {
-        sprexl sprexl2 = this;
-        return new sprsvl(sprexl2.cfr_renamed_1, sprexl2.cfr_renamed_2, this.cfr_renamed_4.cfr_renamed_10737(arg0), this.cfr_renamed_3);
-    }
+   public sprsvl spr_u322B__u20E1__u2042_/* $VF was: spr㈫⃡⁂ */(X509Certificate x509certificate) throws sprhjg {
+      return new sprsvl(this.spr_u2026_, this.spr_u203C_, this.spr_u2031_.spr_u2585__u21A0_/* $VF was: spr▅↠ */(x509certificate), this.spr_u201D_);
+   }
 
-    public sprexl cfr_renamed_10741(sprsi arg0) {
-        this.cfr_renamed_2 = arg0;
-        return this;
-    }
+   public sprexl spr_u253B__u2042_/* $VF was: spr┻⁂ */(String s) {
+      this.spr_u2031_ = new spreql(s);
+      return this;
+   }
 
-    public sprsvl cfr_renamed_1559(PublicKey arg0) throws sprhjg {
-        sprexl sprexl2 = this;
-        return new sprsvl(sprexl2.cfr_renamed_1, sprexl2.cfr_renamed_2, this.cfr_renamed_4.cfr_renamed_4075(arg0), this.cfr_renamed_3);
-    }
+   public sprexl(sprlj sprlj) {
+      this.spr_u2026_ = new sprevl();
+      this.spr_u203C_ = new sprhmg();
+      this.spr_u201D_ = sprlj;
+   }
+
+   public sprsvl spr_u322B__u20E1__uFEFF__u2014_/* $VF was: spr㈫⃡﻿— */(sprtpl sprtpl) throws sprhjg, CertificateException {
+      return new sprsvl(this.spr_u2026_, this.spr_u203C_, this.spr_u2031_.spr_u254B__u246B_/* $VF was: spr╋⑫ */(sprtpl), this.spr_u201D_);
+   }
+
+   public sprexl spr_u258E__u246B_/* $VF was: spr▎⑫ */(sprsi sprsi) {
+      this.spr_u203C_ = sprsi;
+      return this;
+   }
+
+   public sprsvl spr_u2525__u203B_/* $VF was: spr┥※ */(PublicKey publickey) throws sprhjg {
+      return new sprsvl(this.spr_u2026_, this.spr_u203C_, this.spr_u2031_.spr_u2247__u21A0_/* $VF was: spr≇↠ */(publickey), this.spr_u201D_);
+   }
 }
-

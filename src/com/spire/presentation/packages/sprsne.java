@@ -1,46 +1,39 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprbne;
-import com.spire.presentation.packages.sprfse;
-import com.spire.presentation.packages.sprkra;
-import com.spire.presentation.packages.sprvva;
+public class sprsne extends sprkra {
+   private sprbne spr_u2031_;
 
-public class sprsne
-extends sprkra {
-    private sprbne cfr_renamed_4;
+   public static sprsne spr_u2531__u201C_/* $VF was: spr┱“ */(Object object) {
+      if (object instanceof sprsne) {
+         return (sprsne)object;
+      } else {
+         return object != null ? new sprsne(sprbne.spr_u2531__u201C_/* $VF was: spr┱“ */(object)) : null;
+      }
+   }
 
-    public static sprsne cfr_renamed_23(Object arg0) {
-        if (arg0 instanceof sprsne) {
-            return (sprsne)arg0;
-        }
-        if (arg0 != null) {
-            return new sprsne(sprbne.cfr_renamed_23(arg0));
-        }
-        return null;
-    }
+   @Override
+   public sprvva spr_u201C_/* $VF was: spr“ */() {
+      return this.spr_u2031_;
+   }
 
-    @Override
-    public sprvva cfr_renamed_119() {
-        return this.cfr_renamed_4;
-    }
+   public sprfse[] spr_u250A__u222B_/* $VF was: spr┊∫ */() {
+      sprfse[] asprfse1 = new sprfse[this.spr_u2031_.spr_u2339_/* $VF was: spr⌹ */()];
+      boolean flag = true;
+      sprfse[] asprfse = asprfse1;
 
-    public sprfse[] cfr_renamed_4426() {
-        int n;
-        sprfse[] sprfseArray = new sprfse[this.cfr_renamed_4.cfr_renamed_84()];
-        int n2 = n = 0;
-        while (n2 != sprfseArray.length) {
-            int n3 = n++;
-            sprfseArray[n3] = sprfse.cfr_renamed_23(this.cfr_renamed_4.cfr_renamed_85(n3));
-            n2 = n;
-        }
-        return sprfseArray;
-    }
+      int i;
+      for (int j = i = 0; j != asprfse.length; j = i) {
+         int k = i;
+         sprfse sprfse = com.spire.presentation.packages.sprfse.spr_u2531__u201C_/* $VF was: spr┱“ */(this.spr_u2031_.spr_u2026__u222B_/* $VF was: spr…∫ */(i));
+         i++;
+         asprfse[k] = sprfse;
+      }
 
-    private /* synthetic */ sprsne(sprbne sprbne2) {
-        this.cfr_renamed_4 = sprbne2;
-    }
+      return asprfse;
+   }
+
+   private sprsne(com.spire.presentation.packages.sprbne arg0) {
+      super();
+      this.spr_u2031_ = arg0;
+   }
 }
-

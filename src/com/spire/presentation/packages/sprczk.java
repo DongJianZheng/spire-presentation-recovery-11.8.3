@@ -1,20 +1,13 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprut;
+public class sprczk implements sprut {
+   public byte[] spr_u2031_;
 
-public class sprczk
-implements sprut {
-    public byte[] cfr_renamed_4;
+   public byte[] spr_u222E__u2031_/* $VF was: spr∮‱ */() {
+      return this.spr_u2031_;
+   }
 
-    public byte[] cfr_renamed_2113() {
-        return this.cfr_renamed_4;
-    }
-
-    public sprczk(byte[] byArray) {
-        this.cfr_renamed_4 = byArray;
-    }
+   public sprczk(byte[] abyte) {
+      this.spr_u2031_ = abyte;
+   }
 }
-

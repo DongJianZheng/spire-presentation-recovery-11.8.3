@@ -1,34 +1,23 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
-
-import com.spire.presentation.packages.sprtea;
 
 @sprtea
 public class sprezn {
-    private int cfr_renamed_3;
-    private boolean cfr_renamed_4;
+   private int spr_u201D_;
+   private boolean spr_u2031_;
 
-    @sprtea
-    public boolean cfr_renamed_14578() {
-        return this.cfr_renamed_4;
-    }
+   @sprtea
+   public boolean spr_u2156__u250C_/* $VF was: spr⅖┌ */() {
+      return this.spr_u2031_;
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    @sprtea
-    public sprezn(int n, boolean bl) {
-        void arg1;
-        sprezn sprezn2 = this;
-        sprezn2.cfr_renamed_4 = arg1;
-        sprezn2.cfr_renamed_3 = n;
-    }
+   @sprtea
+   public sprezn(int i, boolean j) {
+      this.spr_u2031_ = (boolean)j;
+      this.spr_u201D_ = i;
+   }
 
-    @sprtea
-    public int cfr_renamed_14580() {
-        return this.cfr_renamed_3;
-    }
+   @sprtea
+   public int spr_u203C__u00AE_/* $VF was: spr‼® */() {
+      return this.spr_u201D_;
+   }
 }
-

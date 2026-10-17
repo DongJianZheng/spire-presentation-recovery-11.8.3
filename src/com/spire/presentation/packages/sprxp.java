@@ -1,11 +1,5 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprjeh;
-
 public interface sprxp {
-    public sprjeh cfr_renamed_9524(byte[] var1);
+   sprjeh spr_u2589__u2013_/* $VF was: spr▉– */(byte[] abyte);
 }
-

@@ -1,78 +1,57 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.spres;
-import com.spire.presentation.packages.sprgx;
-import com.spire.presentation.packages.sprhp;
-import com.spire.presentation.packages.sprhym;
-import com.spire.presentation.packages.sprls;
-import com.spire.presentation.packages.sprppc;
 import java.io.IOException;
 import java.io.InputStream;
 import java.io.OutputStream;
 import javax.net.ssl.SSLSession;
 import javax.net.ssl.SSLSocket;
 
-public class spryok
-implements sprhp<SSLSession>,
-sprls,
-sprgx {
-    private final spres cfr_renamed_2;
-    public final SSLSocket cfr_renamed_3;
-    private final Long cfr_renamed_4;
+public class spryok implements sprhp<SSLSession>, sprls, sprgx {
+   private final spres spr_u203C_;
+   public final SSLSocket spr_u201D_;
+   private final Long spr_u2031_;
 
-    @Override
-    public void cfr_renamed_2637() throws IOException {
-        this.cfr_renamed_3.close();
-    }
+   @Override
+   public void spr_u222C__uFEFF__u2014_/* $VF was: spr∬﻿— */() throws IOException {
+      this.spr_u201D_.close();
+   }
 
-    @Override
-    public InputStream cfr_renamed_2920() throws IOException {
-        return this.cfr_renamed_3.getInputStream();
-    }
+   @Override
+   public InputStream spr_u2530__uFEFF__u2014_/* $VF was: spr┰﻿— */() throws IOException {
+      return this.spr_u201D_.getInputStream();
+   }
 
-    @Override
-    public boolean cfr_renamed_9700() {
-        spryok spryok2 = this;
-        return spryok2.cfr_renamed_2.cfr_renamed_9711(spryok2.cfr_renamed_3);
-    }
+   @Override
+   public boolean spr_u2529__u2013_/* $VF was: spr┩– */() {
+      return this.spr_u203C_.spr_u2526__u2013_/* $VF was: spr┦– */(this.spr_u201D_);
+   }
 
-    @Override
-    public SSLSession cfr_renamed_9701() {
-        return this.cfr_renamed_3.getSession();
-    }
+   public SSLSession spr_u3020__uFEFF__u2014_/* $VF was: spr〠﻿— */() {
+      return this.spr_u201D_.getSession();
+   }
 
-    @Override
-    public Long cfr_renamed_9702() {
-        return this.cfr_renamed_4;
-    }
+   @Override
+   public Long spr_u2102__uFEFF__u2014_/* $VF was: sprℂ﻿— */() {
+      return this.spr_u2031_;
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public spryok(SSLSocket sSLSocket, spres spres2, Long l) {
-        void arg1;
-        void arg0;
-        spryok spryok2 = this;
-        this.cfr_renamed_3 = arg0;
-        spryok2.cfr_renamed_2 = arg1;
-        spryok2.cfr_renamed_4 = l;
-    }
+   public spryok(SSLSocket sslsocket, spres spres, Long olong) {
+      this.spr_u201D_ = sslsocket;
+      this.spr_u203C_ = spres;
+      this.spr_u2031_ = olong;
+   }
 
-    @Override
-    public byte[] cfr_renamed_9699() {
-        if (this.cfr_renamed_9700()) {
-            spryok spryok2 = this;
-            return spryok2.cfr_renamed_2.cfr_renamed_9712(spryok2.cfr_renamed_3, sprhym.cfr_renamed_9("\u001c5\u001bt\u001d7\u0001(\u001d<"));
-        }
-        throw new IllegalStateException(sprppc.cfr_renamed_9("t+\u001a&S*^-T#\u001a4H+L-^!Hj"));
-    }
+   @Override
+   public byte[] spr_u2550__u2013_/* $VF was: spr═– */() {
+      if (this.spr_u2529__u2013_/* $VF was: spr┩– */()) {
+         return this.spr_u203C_.spr_uFE3B__u00AC_/* $VF was: spr︻¬ */(this.spr_u201D_, sprhym.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u001c5\u001bt\u001d7\u0001(\u001d<"));
+      } else {
+         throw new IllegalStateException(sprppc.spr_u2156__u201C_/* $VF was: spr⅖“ */("t+\u001a&S*^-T#\u001a4H+L-^!Hj"));
+      }
+   }
 
-    @Override
-    public OutputStream cfr_renamed_470() throws IOException {
-        return this.cfr_renamed_3.getOutputStream();
-    }
+   @Override
+   public OutputStream spr_u233C_/* $VF was: spr⌼ */() throws IOException {
+      return this.spr_u201D_.getOutputStream();
+   }
 }
-

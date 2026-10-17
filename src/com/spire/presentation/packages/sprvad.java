@@ -1,18 +1,5 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprdce;
-import com.spire.presentation.packages.sprknc;
-import com.spire.presentation.packages.sprksc;
-import com.spire.presentation.packages.sprlyc;
-import com.spire.presentation.packages.sprm;
-import com.spire.presentation.packages.sprmke;
-import com.spire.presentation.packages.sprtk;
-import com.spire.presentation.packages.sprtzd;
-import com.spire.presentation.packages.sprvhb;
-import com.spire.presentation.packages.sprwcq;
 import java.io.IOException;
 import java.security.InvalidKeyException;
 import java.security.Key;
@@ -25,70 +12,74 @@ import javax.crypto.interfaces.DHPublicKey;
 import javax.crypto.spec.DHPrivateKeySpec;
 import javax.crypto.spec.DHPublicKeySpec;
 
-public class sprvad
-extends sprknc {
-    @Override
-    public PublicKey engineGeneratePublic(KeySpec arg0) throws InvalidKeySpecException {
-        if (arg0 instanceof DHPublicKeySpec) {
-            return new sprksc((DHPublicKeySpec)arg0);
-        }
-        return super.engineGeneratePublic(arg0);
-    }
+public class sprvad extends sprknc {
+   @Override
+   public PublicKey engineGeneratePublic(KeySpec keyspec) throws InvalidKeySpecException {
+      return keyspec instanceof DHPublicKeySpec ? new sprksc((DHPublicKeySpec)keyspec) : super.engineGeneratePublic(keyspec);
+   }
 
-    @Override
-    public PublicKey cfr_renamed_1226(sprdce arg0) throws IOException {
-        sprtzd sprtzd2 = arg0.cfr_renamed_593().cfr_renamed_593();
-        if (sprtzd2.equals(sprm.cfr_renamed_41)) {
-            return new sprksc(arg0);
-        }
-        if (sprtzd2.equals(sprtk.cfr_renamed_88)) {
-            return new sprksc(arg0);
-        }
-        throw new IOException(new StringBuilder().insert(0, sprvhb.cfr_renamed_9("\u0003I\u0005J\u0010L\u0016M\u000f\u0005\u000bA\u0007K\u0016L\u0004L\u0007WB")).append(sprtzd2).append(sprwcq.cfr_renamed_9("76y\u007f|:n\u007fy0c\u007fe:t0p1~,r;")).toString());
-    }
+   @Override
+   public PublicKey spr_u233B_/* $VF was: spr⌻ */(sprdce sprdce) throws IOException {
+      sprtzd sprtzd;
+      if ((sprtzd = sprdce.spr_u250F_/* $VF was: spr┏ */().spr_u250F_/* $VF was: spr┏ */()).equals(sprm.spr_u2504_)) {
+         return new sprksc(sprdce);
+      } else if (sprtzd.equals(sprtk.spr_uFE3C_)) {
+         return new sprksc(sprdce);
+      } else {
+         throw new IOException(
+            new StringBuilder()
+               .insert(0, sprvhb.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u0003I\u0005J\u0010L\u0016M\u000f\u0005\u000bA\u0007K\u0016L\u0004L\u0007WB"))
+               .append(sprtzd)
+               .append(sprwcq.spr_u2156__u201C_/* $VF was: spr⅖“ */("76y\u007f|:n\u007fy0c\u007fe:t0p1~,r;"))
+               .toString()
+         );
+      }
+   }
 
-    @Override
-    public PrivateKey cfr_renamed_1228(sprmke arg0) throws IOException {
-        sprtzd sprtzd2 = arg0.cfr_renamed_1254().cfr_renamed_593();
-        if (sprtzd2.equals(sprm.cfr_renamed_41)) {
-            return new sprlyc(arg0);
-        }
-        if (sprtzd2.equals(sprtk.cfr_renamed_88)) {
-            return new sprlyc(arg0);
-        }
-        throw new IOException(new StringBuilder().insert(0, sprvhb.cfr_renamed_9("\u0003I\u0005J\u0010L\u0016M\u000f\u0005\u000bA\u0007K\u0016L\u0004L\u0007WB")).append(sprtzd2).append(sprwcq.cfr_renamed_9("76y\u007f|:n\u007fy0c\u007fe:t0p1~,r;")).toString());
-    }
+   @Override
+   public PrivateKey spr_u2328_/* $VF was: spr⌨ */(sprmke sprmke) throws IOException {
+      sprtzd sprtzd;
+      if ((sprtzd = sprmke.spr_u25D1__u21C7_/* $VF was: spr◑⇇ */().spr_u250F_/* $VF was: spr┏ */()).equals(sprm.spr_u2504_)) {
+         return new sprlyc(sprmke);
+      } else if (sprtzd.equals(sprtk.spr_uFE3C_)) {
+         return new sprlyc(sprmke);
+      } else {
+         throw new IOException(
+            new StringBuilder()
+               .insert(0, sprvhb.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u0003I\u0005J\u0010L\u0016M\u000f\u0005\u000bA\u0007K\u0016L\u0004L\u0007WB"))
+               .append(sprtzd)
+               .append(sprwcq.spr_u2156__u201C_/* $VF was: spr⅖“ */("76y\u007f|:n\u007fy0c\u007fe:t0p1~,r;"))
+               .toString()
+         );
+      }
+   }
 
-    @Override
-    public KeySpec engineGetKeySpec(Key arg0, Class arg1) throws InvalidKeySpecException {
-        if (arg1.isAssignableFrom(DHPrivateKeySpec.class) && arg0 instanceof DHPrivateKey) {
-            DHPrivateKey dHPrivateKey = (DHPrivateKey)arg0;
-            return new DHPrivateKeySpec(dHPrivateKey.getX(), dHPrivateKey.getParams().getP(), dHPrivateKey.getParams().getG());
-        }
-        if (arg1.isAssignableFrom(DHPublicKeySpec.class) && arg0 instanceof DHPublicKey) {
-            DHPublicKey dHPublicKey = (DHPublicKey)arg0;
-            return new DHPublicKeySpec(dHPublicKey.getY(), dHPublicKey.getParams().getP(), dHPublicKey.getParams().getG());
-        }
-        return super.engineGetKeySpec(arg0, arg1);
-    }
+   @Override
+   public KeySpec engineGetKeySpec(Key key, Class oclass) throws InvalidKeySpecException {
+      if (oclass.isAssignableFrom(DHPrivateKeySpec.class) && key instanceof DHPrivateKey) {
+         DHPrivateKey dhprivatekey = (DHPrivateKey)key;
+         return new DHPrivateKeySpec(dhprivatekey.getX(), dhprivatekey.getParams().getP(), dhprivatekey.getParams().getG());
+      } else if (oclass.isAssignableFrom(DHPublicKeySpec.class) && key instanceof DHPublicKey) {
+         DHPublicKey dhpublickey = (DHPublicKey)key;
+         return new DHPublicKeySpec(dhpublickey.getY(), dhpublickey.getParams().getP(), dhpublickey.getParams().getG());
+      } else {
+         return super.engineGetKeySpec(key, oclass);
+      }
+   }
 
-    @Override
-    public Key engineTranslateKey(Key arg0) throws InvalidKeyException {
-        if (arg0 instanceof DHPublicKey) {
-            return new sprksc((DHPublicKey)arg0);
-        }
-        if (arg0 instanceof DHPrivateKey) {
-            return new sprlyc((DHPrivateKey)arg0);
-        }
-        throw new InvalidKeyException(sprvhb.cfr_renamed_9("N\u0007\\BQ\u001bU\u0007\u0005\u0017K\tK\rR\f"));
-    }
+   @Override
+   public Key engineTranslateKey(Key key) throws InvalidKeyException {
+      if (key instanceof DHPublicKey) {
+         return new sprksc((DHPublicKey)key);
+      } else if (key instanceof DHPrivateKey) {
+         return new sprlyc((DHPrivateKey)key);
+      } else {
+         throw new InvalidKeyException(sprvhb.spr_u2156__u201C_/* $VF was: spr⅖“ */("N\u0007\\BQ\u001bU\u0007\u0005\u0017K\tK\rR\f"));
+      }
+   }
 
-    @Override
-    public PrivateKey engineGeneratePrivate(KeySpec arg0) throws InvalidKeySpecException {
-        if (arg0 instanceof DHPrivateKeySpec) {
-            return new sprlyc((DHPrivateKeySpec)arg0);
-        }
-        return super.engineGeneratePrivate(arg0);
-    }
+   @Override
+   public PrivateKey engineGeneratePrivate(KeySpec keyspec) throws InvalidKeySpecException {
+      return keyspec instanceof DHPrivateKeySpec ? new sprlyc((DHPrivateKeySpec)keyspec) : super.engineGeneratePrivate(keyspec);
+   }
 }
-

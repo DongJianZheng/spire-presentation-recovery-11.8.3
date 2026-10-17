@@ -1,24 +1,17 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprbj;
-import com.spire.presentation.packages.sprddl;
-
 public interface spraq {
-    public void cfr_renamed_1221(byte var1) throws IllegalStateException;
+   void spr_u244A_/* $VF was: spr⑊ */(byte b0) throws IllegalStateException;
 
-    public int cfr_renamed_2404();
+   int spr_u2542__uFEFF__u2014_/* $VF was: spr╂﻿— */();
 
-    public void cfr_renamed_41();
+   void spr_u2504_/* $VF was: spr┄ */();
 
-    public void cfr_renamed_5692(sprbj var1) throws IllegalArgumentException;
+   void spr_u2547__u2013_/* $VF was: spr╇– */(sprbj sprbj) throws IllegalArgumentException;
 
-    public int cfr_renamed_1219(byte[] var1, int var2) throws sprddl, IllegalStateException;
+   int spr_u257E_/* $VF was: spr╾ */(byte[] abyte, int i) throws sprddl, IllegalStateException;
 
-    public String cfr_renamed_1315();
+   String spr_u2589_/* $VF was: spr▉ */();
 
-    public void cfr_renamed_1197(byte[] var1, int var2, int var3) throws sprddl, IllegalStateException;
+   void spr_u2449_/* $VF was: spr⑉ */(byte[] abyte, int i, int j) throws sprddl, IllegalStateException;
 }
-

@@ -1,41 +1,34 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprjah;
-import com.spire.presentation.packages.sprmam;
-import com.spire.presentation.packages.sprzcm;
 import java.io.IOException;
 
-public class sprnem
-extends sprzcm {
-    private byte[] cfr_renamed_4;
+public class sprnem extends sprzcm {
+   private byte[] spr_u2031_;
 
-    @Override
-    public void cfr_renamed_11038(sprjah arg0) throws IOException {
-        arg0.cfr_renamed_11082(19, this.cfr_renamed_4, false);
-    }
+   @Override
+   public void spr_u2504__u2013_/* $VF was: spr┄– */(sprjah sprjah) throws IOException {
+      sprjah.spr_u253B__u232C_/* $VF was: spr┻⌬ */(19, this.spr_u2031_, false);
+   }
 
-    public sprnem(sprmam sprmam2) throws IOException {
-        sprnem sprnem2 = this;
-        sprnem2.cfr_renamed_4 = new byte[20];
-        sprmam2.cfr_renamed_4932(sprnem2.cfr_renamed_4);
-    }
+   public sprnem(sprmam sprmam) throws IOException {
+      byte[] abyte = new byte[20];
+      boolean flag = true;
+      this.spr_u2031_ = abyte;
+      sprmam.spr_u21A0__u00A9_/* $VF was: spr↠© */(this.spr_u2031_);
+   }
 
-    public byte[] cfr_renamed_580() {
-        byte[] byArray = new byte[this.cfr_renamed_4.length];
-        System.arraycopy(this.cfr_renamed_4, 0, byArray, 0, byArray.length);
-        return byArray;
-    }
+   public byte[] spr_u2525_/* $VF was: spr┥ */() {
+      byte[] abyte1 = new byte[this.spr_u2031_.length];
+      boolean flag = true;
+      byte[] abyte = abyte1;
+      System.arraycopy(this.spr_u2031_, 0, abyte, 0, abyte.length);
+      return abyte;
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprnem(byte[] byArray) throws IOException {
-        void arg0;
-        this.cfr_renamed_4 = new byte[byArray.length];
-        System.arraycopy(arg0, 0, this.cfr_renamed_4, 0, this.cfr_renamed_4.length);
-    }
+   public sprnem(byte[] abyte) throws IOException {
+      byte[] abyte1 = new byte[abyte.length];
+      boolean flag = true;
+      this.spr_u2031_ = abyte1;
+      System.arraycopy(abyte, 0, this.spr_u2031_, 0, this.spr_u2031_.length);
+   }
 }
-

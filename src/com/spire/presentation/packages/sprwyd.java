@@ -1,51 +1,34 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.spra;
-import com.spire.presentation.packages.sprbva;
-import com.spire.presentation.packages.sprfvd;
-import com.spire.presentation.packages.sprjrf;
-import com.spire.presentation.packages.sprpve;
-import com.spire.presentation.packages.sprqwd;
-import com.spire.presentation.packages.sprtzd;
-import com.spire.presentation.packages.spryae;
 import java.io.IOException;
 import java.io.OutputStream;
 
 public class sprwyd {
-    /*
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    public static void cfr_renamed_571(spryae arg0, sprtzd arg1, boolean arg2, spra arg3) throws sprqwd {
-        try {
-            arg0.cfr_renamed_6(arg1, arg2, arg3);
-            return;
-        }
-        catch (IOException iOException) {
-            throw new sprqwd(new StringBuilder().insert(0, sprbva.cfr_renamed_9("pC}L|V3G}A|Fv\u0002vZgG}QzM}\u00183")).append(iOException.getMessage()).toString(), iOException);
-        }
-    }
+   public static void spr_u252E__u201D_/* $VF was: spr┮” */(spryae spryae, sprtzd sprtzd, boolean i, spra spra) throws sprqwd {
+      try {
+         spryae.spr_u258B__u201C_/* $VF was: spr▋“ */(sprtzd, (boolean)i, spra);
+      } catch (IOException ioexception) {
+         throw new sprqwd(
+            new StringBuilder().insert(0, sprbva.spr_u2156__u201C_/* $VF was: spr⅖“ */("pC}L|V3G}A|Fv\u0002vZgG}QzM}\u00183")).append(ioexception.getMessage()).toString(),
+            ioexception
+         );
+      }
+   }
 
-    /*
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    public static void cfr_renamed_4329(spra arg0, OutputStream arg1) {
-        sprpve sprpve2 = new sprpve(arg1);
-        try {
-            sprpve sprpve3 = sprpve2;
-            sprpve3.cfr_renamed_2149(arg0);
-            sprpve3.cfr_renamed_2637();
-            return;
-        }
-        catch (IOException iOException) {
-            throw new sprfvd(new StringBuilder().insert(0, sprjrf.cfr_renamed_9("\u0003{\u0017w\u001apVa\u001952P$5\u0013{\u0015z\u0012pVz\u0014\u007f\u0013v\u0002/V")).append(iOException.getMessage()).toString(), iOException);
-        }
-    }
+   public static void spr_u322C__u20DD__u21AE_/* $VF was: spr㈬⃝↮ */(spra spra, OutputStream outputstream) {
+      sprpve sprpve = new sprpve(outputstream);
+
+      try {
+         sprpve.spr_u2158__u21C6_/* $VF was: spr⅘⇆ */(spra);
+         sprpve.spr_u222C__uFEFF__u2014_/* $VF was: spr∬﻿— */();
+      } catch (IOException ioexception) {
+         throw new sprfvd(
+            new StringBuilder()
+               .insert(0, sprjrf.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u0003{\u0017w\u001apVa\u001952P$5\u0013{\u0015z\u0012pVz\u0014\u007f\u0013v\u0002/V"))
+               .append(ioexception.getMessage())
+               .toString(),
+            ioexception
+         );
+      }
+   }
 }
-

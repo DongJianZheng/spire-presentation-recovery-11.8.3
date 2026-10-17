@@ -1,44 +1,55 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprccb;
-import com.spire.presentation.packages.sprcld;
-import com.spire.presentation.packages.sprfhd;
-import com.spire.presentation.packages.sprlnd;
-import com.spire.presentation.packages.sprotb;
-import com.spire.presentation.packages.spruld;
-import com.spire.presentation.packages.sprvpa;
-import com.spire.presentation.packages.sprwnd;
-import com.spire.presentation.packages.spry;
 import java.math.BigInteger;
-import java.security.SecureRandom;
 
-public class sprred
-implements spry {
-    private static final BigInteger cfr_renamed_3 = BigInteger.valueOf(1L);
-    private sprfhd cfr_renamed_4;
+public class sprred implements spry {
+   private static final BigInteger spr_u201D_ = BigInteger.valueOf(1L);
+   private sprfhd spr_u2031_;
 
-    @Override
-    public void cfr_renamed_1222(sprccb arg0) {
-        this.cfr_renamed_4 = (sprfhd)arg0;
-    }
+   @Override
+   public void spr_u250D_/* $VF was: spr┍ */(sprccb sprccb) {
+      this.spr_u2031_ = (sprfhd)sprccb;
+   }
 
-    @Override
-    public sprwnd cfr_renamed_1223() {
-        sprcld sprcld2 = this.cfr_renamed_4.cfr_renamed_284();
-        BigInteger bigInteger = sprred.cfr_renamed_3530(sprcld2.cfr_renamed_1604(), this.cfr_renamed_4.cfr_renamed_1295());
-        BigInteger bigInteger2 = sprcld2.cfr_renamed_1145().modPow(bigInteger, sprcld2.cfr_renamed_1155());
-        return new sprwnd(new spruld(bigInteger2, sprcld2), new sprlnd(bigInteger, sprcld2));
-    }
+   @Override
+   public com.spire.presentation.packages.sprwnd spr_u2503_() {
+      com.spire.presentation.packages.sprfhd recoveredValue0 = this.spr_u2031_;
+      com.spire.presentation.packages.sprcld recoveredValue1 = ((com.spire.presentation.packages.sprfhd)(recoveredValue0)).spr_u25D1_();
+      com.spire.presentation.packages.sprcld recoveredValue2 = recoveredValue1;
+      java.math.BigInteger recoveredValue3 = ((com.spire.presentation.packages.sprcld)(recoveredValue1)).spr_u322C__u20DD_();
+      com.spire.presentation.packages.sprfhd recoveredValue4 = this.spr_u2031_;
+      java.security.SecureRandom recoveredValue5 = ((com.spire.presentation.packages.sprfhd)(recoveredValue4)).spr_u257D__u2046_();
+      java.math.BigInteger recoveredValue6 = com.spire.presentation.packages.sprred.spr_u2326__uFE3C_((java.math.BigInteger)(recoveredValue3), (java.security.SecureRandom)(recoveredValue5));
+      java.math.BigInteger recoveredValue7 = recoveredValue6;
+      java.math.BigInteger recoveredValue8 = ((com.spire.presentation.packages.sprcld)(recoveredValue1)).spr_u2523__u2046_();
+      java.math.BigInteger recoveredValue9 = ((com.spire.presentation.packages.sprcld)(recoveredValue2)).spr_u2584__u2020_();
+      java.math.BigInteger recoveredValue10 = com.spire.presentation.packages.sprred.spr_u21C7__uFE3C_((java.math.BigInteger)(recoveredValue8), (java.math.BigInteger)(recoveredValue9), (java.math.BigInteger)(recoveredValue7));
+      java.math.BigInteger recoveredValue11 = recoveredValue10;
+      com.spire.presentation.packages.sprwnd recoveredValue17 = new com.spire.presentation.packages.sprwnd((com.spire.presentation.packages.sprhgb)((new com.spire.presentation.packages.spruld((java.math.BigInteger)(recoveredValue11), (com.spire.presentation.packages.sprcld)(recoveredValue2)))), (com.spire.presentation.packages.sprhgb)((new com.spire.presentation.packages.sprlnd((java.math.BigInteger)(recoveredValue7), (com.spire.presentation.packages.sprcld)(recoveredValue2)))));
+      return (com.spire.presentation.packages.sprwnd)(recoveredValue17);
+   }
 
-    private static /* synthetic */ BigInteger cfr_renamed_3530(BigInteger arg0, SecureRandom arg1) {
-        BigInteger bigInteger;
-        int n = arg0.bitLength() >>> 2;
-        while (sprotb.cfr_renamed_1794(bigInteger = sprvpa.cfr_renamed_513(cfr_renamed_3, arg0.subtract(cfr_renamed_3), arg1)) < n) {
-        }
-        return bigInteger;
-    }
+   private static java.math.BigInteger spr_u21C7__uFE3C_(java.math.BigInteger arg0, java.math.BigInteger arg1, java.math.BigInteger arg2) {
+      java.math.BigInteger recoveredValue0 = ((java.math.BigInteger)(arg1)).modPow((java.math.BigInteger)(arg2), (java.math.BigInteger)(arg0));
+      return recoveredValue0;
+   }
+
+   private static java.math.BigInteger spr_u2326__uFE3C_(java.math.BigInteger arg0, java.security.SecureRandom arg1) {
+      int recoveredValue0 = ((java.math.BigInteger)(arg0)).bitLength();
+      int recoveredValue1 = (recoveredValue0 >>> 2);
+      int recoveredValue2 = recoveredValue1;
+      looprecoveredValue3: while (true) {
+         java.math.BigInteger recoveredValue4 = com.spire.presentation.packages.sprred.spr_u201D_;
+         java.math.BigInteger recoveredValue5 = com.spire.presentation.packages.sprred.spr_u201D_;
+         java.math.BigInteger recoveredValue6 = ((java.math.BigInteger)(arg0)).subtract((java.math.BigInteger)(recoveredValue5));
+         java.math.BigInteger recoveredValue7 = com.spire.presentation.packages.sprvpa.spr_u2109__u201D_((java.math.BigInteger)(recoveredValue4), (java.math.BigInteger)(recoveredValue6), (java.security.SecureRandom)(arg1));
+         java.math.BigInteger recoveredValue8 = recoveredValue7;
+         int recoveredValue9 = com.spire.presentation.packages.sprotb.spr_u2592__u203B_((java.math.BigInteger)(recoveredValue7));
+         if (recoveredValue9 < recoveredValue2) {
+            continue looprecoveredValue3;
+         } else {
+            return (java.math.BigInteger)(recoveredValue8);
+         }
+      }
+   }
 }
-

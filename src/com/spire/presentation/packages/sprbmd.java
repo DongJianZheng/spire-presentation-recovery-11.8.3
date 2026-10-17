@@ -1,38 +1,25 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprt;
+public class sprbmd implements sprt {
+   private int spr_u203C_;
+   private byte[] spr_u201D_;
+   private byte[] spr_u2031_;
 
-public class sprbmd
-implements sprt {
-    private int cfr_renamed_2;
-    private byte[] cfr_renamed_3;
-    private byte[] cfr_renamed_4;
+   public byte[] spr_u2527__u2030_/* $VF was: spr┧‰ */() {
+      return this.spr_u2031_;
+   }
 
-    public byte[] cfr_renamed_2097() {
-        return this.cfr_renamed_4;
-    }
+   public byte[] spr_u2529__u2030_/* $VF was: spr┩‰ */() {
+      return this.spr_u201D_;
+   }
 
-    public byte[] cfr_renamed_2099() {
-        return this.cfr_renamed_3;
-    }
+   public int spr_u2506__u2031_/* $VF was: spr┆‱ */() {
+      return this.spr_u203C_;
+   }
 
-    public int cfr_renamed_2100() {
-        return this.cfr_renamed_2;
-    }
-
-    /*
-     * WARNING - void declaration
-     */
-    public sprbmd(byte[] byArray, byte[] byArray2, int n) {
-        void arg1;
-        void arg0;
-        sprbmd sprbmd2 = this;
-        this.cfr_renamed_4 = arg0;
-        sprbmd2.cfr_renamed_3 = arg1;
-        sprbmd2.cfr_renamed_2 = n;
-    }
+   public sprbmd(byte[] abyte, byte[] abyte1, int i) {
+      this.spr_u2031_ = abyte;
+      this.spr_u201D_ = abyte1;
+      this.spr_u203C_ = i;
+   }
 }
-

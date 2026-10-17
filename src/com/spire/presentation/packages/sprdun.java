@@ -1,50 +1,36 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprbw;
-import com.spire.presentation.packages.sprnco;
-import com.spire.presentation.packages.sprrzn;
-import com.spire.presentation.packages.sprtea;
-import com.spire.presentation.packages.sprysn;
-import com.spire.presentation.packages.sprywc;
-import com.spire.presentation.packages.sprzjo;
-
 @sprtea
-public class sprdun
-extends sprysn {
-    @sprtea
-    public sprdun() {
-        super(sprywc.cfr_renamed_9("5q\u001ax5{\u0018`\u0013z\u0002"));
-    }
+public class sprdun extends sprysn {
+   @sprtea
+   public sprdun() {
+      super(sprywc.spr_u2156__u201C_/* $VF was: spr⅖“ */("5q\u001ax5{\u0018`\u0013z\u0002"));
+   }
 
-    @Override
-    public sprysn cfr_renamed_15197(sprbw arg0) {
-        this.cfr_renamed_15271((sprrzn)((Object)arg0));
-        return this;
-    }
+   @Override
+   public sprysn spr_u250F__u250D_/* $VF was: spr┏┍ */(sprbw sprbw) {
+      this.spr_u224B__u250E_/* $VF was: spr≋┎ */((sprrzn)sprbw);
+      return this;
+   }
 
-    @sprtea
-    public sprdun(sprnco arg0) {
-        super(arg0);
-    }
+   @sprtea
+   public sprdun(sprnco sprnco) {
+      super(sprnco);
+   }
 
-    @sprtea
-    public sprzjo cfr_renamed_15607() {
-        return sprzjo.cfr_renamed_141(this.cfr_renamed_15482("Thumbnail"));
-    }
+   @sprtea
+   public sprzjo spr_u232C__u250F_/* $VF was: spr⌬┏ */() {
+      return sprzjo.spr_u2544__u201C_/* $VF was: spr╄“ */(this.spr_u215F__u2511_/* $VF was: spr⅟┑ */("Thumbnail"));
+   }
 
-    @sprtea
-    public sprdun cfr_renamed_15608(sprzjo arg0) {
-        if (arg0 == null) {
-            sprdun sprdun2 = this;
-            sprdun2.cfr_renamed_15492("Thumbnail");
-            return sprdun2;
-        }
-        sprdun sprdun3 = this;
-        sprdun3.cfr_renamed_15480("Thumbnail", arg0.toString());
-        return sprdun3;
-    }
+   @sprtea
+   public sprdun spr_u2584__u2512_/* $VF was: spr▄┒ */(sprzjo sprzjo) {
+      if (sprzjo == null) {
+         this.spr_u2544__u250E_/* $VF was: spr╄┎ */("Thumbnail");
+         return this;
+      } else {
+         this.spr_u258E__u2511_/* $VF was: spr▎┑ */("Thumbnail", sprzjo.toString());
+         return this;
+      }
+   }
 }
-

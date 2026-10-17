@@ -1,22 +1,14 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprama;
-import com.spire.presentation.packages.sprk;
+public interface sprd extends sprk {
+   int spr_u2339_/* $VF was: spr⌹ */();
 
-public interface sprd
-extends sprk {
-    public int cfr_renamed_84();
+   void spr_u222D_/* $VF was: spr∭ */();
 
-    public void cfr_renamed_722();
+   @Override
+   sprama spr_u21A0_/* $VF was: spr↠ */(sprama sprama);
 
-    @Override
-    public sprama cfr_renamed_723(sprama var1);
+   int[] spr_u232D_/* $VF was: spr⌭ */();
 
-    public int[] cfr_renamed_724();
-
-    public int[] cfr_renamed_185();
+   int[] spr_u224B_/* $VF was: spr≋ */();
 }
-

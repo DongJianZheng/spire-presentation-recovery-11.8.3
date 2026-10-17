@@ -1,39 +1,28 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprbcq;
-import com.spire.presentation.packages.sprtea;
-import com.spire.presentation.packages.sprwbo;
-import com.spire.presentation.packages.sprxkr;
-import com.spire.presentation.packages.spryjn;
-
 @sprtea
-public class sprtzn
-extends sprwbo {
-    private String cfr_renamed_4;
+public class sprtzn extends sprwbo {
+   private String spr_u2031_;
 
-    @Override
-    @sprtea
-    public void cfr_renamed_14944(spryjn arg0) {
-        arg0.cfr_renamed_14310(sprxkr.cfr_renamed_9("eF\u0019"), this.cfr_renamed_14953(), true);
-    }
+   @sprtea
+   @Override
+   public void spr_u257C__u2510_/* $VF was: spr╼┐ */(spryjn spryjn) {
+      spryjn.spr_u2327__u250A_/* $VF was: spr⌧┊ */(sprxkr.spr_u2156__u201C_/* $VF was: spr⅖“ */("eF\u0019"), this.spr_u3028__u2510_/* $VF was: spr〨┐ */(), true);
+   }
 
-    @Override
-    @sprtea
-    public String cfr_renamed_14946() {
-        return sprbcq.cfr_renamed_9("\u001a\u0016&\u0016\u0003\u0014\"\u001e \u0003");
-    }
+   @sprtea
+   @Override
+   public String spr_u00B6__u2510_/* $VF was: spr¶┐ */() {
+      return sprbcq.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u001a\u0016&\u0016\u0003\u0014\"\u001e \u0003");
+   }
 
-    @sprtea
-    public String cfr_renamed_14953() {
-        return this.cfr_renamed_4;
-    }
+   @sprtea
+   public String spr_u3028__u2510_/* $VF was: spr〨┐ */() {
+      return this.spr_u2031_;
+   }
 
-    @sprtea
-    public void cfr_renamed_14952(String arg0) {
-        this.cfr_renamed_4 = arg0;
-    }
+   @sprtea
+   public void spr_u2440__u250D_/* $VF was: spr⑀┍ */(String s) {
+      this.spr_u2031_ = s;
+   }
 }
-

@@ -1,86 +1,80 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprbg;
-import com.spire.presentation.packages.sprchl;
-import com.spire.presentation.packages.spretk;
-import com.spire.presentation.packages.spreuh;
-import com.spire.presentation.packages.sprgxh;
-import com.spire.presentation.packages.sprhdf;
-import com.spire.presentation.packages.sprhfm;
-import com.spire.presentation.packages.sprirk;
-import com.spire.presentation.packages.spritg;
-import com.spire.presentation.packages.sprkpk;
-import com.spire.presentation.packages.sprlem;
-import com.spire.presentation.packages.sprmr;
-import com.spire.presentation.packages.sprnhm;
-import com.spire.presentation.packages.sprtpk;
-import com.spire.presentation.packages.sprxal;
 import java.math.BigInteger;
 
 public class sprrxg {
-    public static sprirk cfr_renamed_7999(boolean arg0, sprmr arg1, byte[] arg2, byte[] arg3) {
-        sprmr sprmr2 = arg1;
-        sprirk sprirk2 = new sprirk(new spretk(sprmr2, sprmr2.cfr_renamed_1195() * 8));
-        sprirk2.cfr_renamed_5535(arg0, new sprkpk(new sprtpk(arg2), arg3));
-        return sprirk2;
-    }
+   public static sprirk spr_u222F__u232B_/* $VF was: spr∯⌫ */(boolean i, sprmr sprmr, byte[] abyte, byte[] abyte1) {
+      sprirk sprirk = new sprirk(new spretk(sprmr, sprmr.spr_u257C_/* $VF was: spr╼ */() * 8));
+      sprirk.spr_u25A8__uFEFF__u2014_/* $VF was: spr▨﻿— */((boolean)i, new sprkpk(new sprtpk(abyte), abyte1));
+      return sprirk;
+   }
 
-    public static sprhfm cfr_renamed_7928(sprlem arg0) {
-        sprhfm sprhfm2 = sprchl.cfr_renamed_7994(arg0);
-        if (sprhfm2 == null) {
-            sprhfm2 = sprnhm.cfr_renamed_7994(arg0);
-        }
-        return sprhfm2;
-    }
+   public static sprhfm spr_u2328__u2326_/* $VF was: spr⌨⌦ */(sprlem sprlem) {
+      sprhfm sprhfm;
+      if ((sprhfm = sprchl.spr_u2510__u2449_/* $VF was: spr┐⑉ */(sprlem)) == null) {
+         sprhfm = sprnhm.spr_u2510__u2449_/* $VF was: spr┐⑉ */(sprlem);
+      }
 
-    public static sprirk cfr_renamed_8000(boolean arg0, sprmr arg1, boolean arg2, byte[] arg3) {
-        sprirk sprirk2;
-        if (arg2) {
-            sprmr sprmr2 = arg1;
-            sprirk2 = new sprirk(new spretk(sprmr2, sprmr2.cfr_renamed_1195() * 8));
-        } else {
-            sprirk2 = new sprirk(new sprxal(arg1));
-        }
-        sprtpk sprtpk2 = new sprtpk(arg3);
-        if (arg2) {
-            sprirk sprirk3 = sprirk2;
-            sprirk3.cfr_renamed_5535(arg0, new sprkpk(sprtpk2, new byte[arg1.cfr_renamed_1195()]));
-            return sprirk3;
-        }
-        sprirk sprirk4 = sprirk2;
-        sprirk4.cfr_renamed_5535(arg0, sprtpk2);
-        return sprirk4;
-    }
+      return sprhfm;
+   }
 
-    public static spreuh cfr_renamed_7977(BigInteger arg0, sprgxh arg1) {
-        return arg1.cfr_renamed_2002(sprhdf.cfr_renamed_514(arg0));
-    }
+   public static sprirk spr_u2026__u232B_/* $VF was: spr…⌫ */(boolean i, sprmr sprmr, boolean j, byte[] abyte) {
+      sprirk sprirk;
+      if (j) {
+         sprirk = new sprirk(new spretk(sprmr, sprmr.spr_u257C_/* $VF was: spr╼ */() * 8));
+      } else {
+         sprirk = new sprirk(new sprxal(sprmr));
+      }
 
-    public static String cfr_renamed_9(String s) {
-        int n = s.length();
-        int n2 = n - 1;
-        char[] cArray = new char[n];
-        int n3 = 5 << 4 ^ (2 << 2 ^ 3);
-        int cfr_ignored_0 = 4 << 4 ^ 3;
-        int n4 = n2;
-        int n5 = (2 ^ 5) << 3 ^ 5;
-        while (n4 >= 0) {
-            int n6 = n2--;
-            cArray[n6] = (char)(s.charAt(n6) ^ n5);
-            if (n2 < 0) break;
-            int n7 = n2--;
-            cArray[n7] = (char)(s.charAt(n7) ^ n3);
-            n4 = n2;
-        }
-        return new String(cArray);
-    }
+      sprtpk sprtpk = new sprtpk(abyte);
+      if (j) {
+         byte[] abyte1 = new byte[sprmr.spr_u257C_/* $VF was: spr╼ */()];
+         boolean flag = true;
+         sprirk.spr_u25A8__uFEFF__u2014_/* $VF was: spr▨﻿— */((boolean)i, new sprkpk(sprtpk, abyte1));
+         return sprirk;
+      } else {
+         sprirk.spr_u25A8__uFEFF__u2014_/* $VF was: spr▨﻿— */((boolean)i, sprtpk);
+         return sprirk;
+      }
+   }
 
-    public static sprbg cfr_renamed_8001(boolean arg0, sprmr arg1, byte[] arg2) {
-        sprirk sprirk2 = sprrxg.cfr_renamed_8000(false, arg1, arg0, arg2);
-        return new spritg(sprirk2);
-    }
+   public static spreuh spr_u2557__u2326_/* $VF was: spr╗⌦ */(BigInteger biginteger, sprgxh sprgxh) {
+      return sprgxh.spr_u322B__u20E1__u203C_/* $VF was: spr㈫⃡‼ */(sprhdf.spr_u2508__u201D_/* $VF was: spr┈” */(biginteger));
+   }
+
+   public static String spr_u2156__u201C_/* $VF was: spr⅖“ */(String s) {
+      int j1 = 4 << 4 ^ 3;
+      int k1 = (2 ^ 5) << 3 ^ 5;
+      int l1 = 5 << 4 ^ 2 << 2 ^ 3;
+      int i2 = s.length();
+      char[] achar1 = new char[i2];
+      boolean flag = true;
+      int j;
+      int l = j = i2 - 1;
+      char[] achar = achar1;
+      int k = l1;
+      j1 = l;
+      int i = k1;
+
+      while (j1 >= 0) {
+         k1 = j;
+         int i1 = s.charAt(j);
+         j--;
+         achar[k1] = (char)(i1 ^ i);
+         if (j < 0) {
+            break;
+         }
+
+         i1 = j--;
+         achar[i1] = (char)(s.charAt(i1) ^ k);
+         j1 = j;
+      }
+
+      return new String(achar);
+   }
+
+   public static sprbg spr_u253A__u232B_/* $VF was: spr┺⌫ */(boolean i, sprmr sprmr, byte[] abyte) {
+      sprirk sprirk = spr_u2026__u232B_/* $VF was: spr…⌫ */(false, sprmr, (boolean)i, abyte);
+      return new spritg(sprirk);
+   }
 }
-

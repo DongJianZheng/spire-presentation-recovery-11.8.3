@@ -1,16 +1,11 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprt;
 import java.math.BigInteger;
 
 public interface spruj {
-    public BigInteger[] cfr_renamed_125(byte[] var1);
+   BigInteger[] spr_u2476_/* $VF was: spr⑶ */(byte[] abyte);
 
-    public boolean cfr_renamed_2474(byte[] var1, BigInteger var2, BigInteger var3);
+   boolean spr_u252E_/* $VF was: spr┮ */(byte[] abyte, BigInteger biginteger, BigInteger biginteger1);
 
-    public void cfr_renamed_1217(boolean var1, sprt var2);
+   void spr_u2510_/* $VF was: spr┐ */(boolean flag, sprt sprt);
 }
-

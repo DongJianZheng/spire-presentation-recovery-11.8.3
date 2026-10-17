@@ -1,22 +1,14 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprdce;
-import com.spire.presentation.packages.sprgfb;
-import com.spire.presentation.packages.spruhe;
 import java.security.PublicKey;
 import javax.security.auth.x500.X500Principal;
 
-public class spriab
-extends sprgfb {
-    public spriab(X500Principal arg0, PublicKey arg1) {
-        super(spruhe.cfr_renamed_23(arg0.getEncoded()), sprdce.cfr_renamed_23(arg1.getEncoded()));
-    }
+public class spriab extends sprgfb {
+   public spriab(X500Principal x500principal, PublicKey publickey) {
+      super(spruhe.spr_u2531__u201C_/* $VF was: spr┱“ */(x500principal.getEncoded()), sprdce.spr_u2531__u201C_/* $VF was: spr┱“ */(publickey.getEncoded()));
+   }
 
-    public spriab(spruhe arg0, PublicKey arg1) {
-        super(arg0, sprdce.cfr_renamed_23(arg1.getEncoded()));
-    }
+   public spriab(spruhe spruhe, PublicKey publickey) {
+      super(spruhe, sprdce.spr_u2531__u201C_/* $VF was: spr┱“ */(publickey.getEncoded()));
+   }
 }
-

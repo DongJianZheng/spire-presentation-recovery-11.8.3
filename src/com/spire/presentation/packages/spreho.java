@@ -1,32 +1,21 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
-
-import com.spire.presentation.packages.sprjeka;
-import com.spire.presentation.packages.sprlho;
-import com.spire.presentation.packages.sprtea;
 
 @sprtea
 public class spreho {
-    private sprjeka cfr_renamed_4;
+   private sprjeka spr_u2031_ = new sprjeka();
 
-    public void cfr_renamed_16718(sprlho arg0) {
-        this.cfr_renamed_4.cfr_renamed_12516(arg0);
-    }
+   public void spr_u222D__u2514_/* $VF was: spr∭└ */(sprlho sprlho) {
+      this.spr_u2031_.spr_u252A__u2522_/* $VF was: spr┪┢ */(sprlho);
+   }
 
-    public sprlho cfr_renamed_16275(int arg0) {
-        while (this.cfr_renamed_4.size() > 0) {
-            sprlho sprlho2 = (sprlho)this.cfr_renamed_4.cfr_renamed_12514();
-            if (sprlho2.cfr_renamed_16719() != arg0) continue;
-            return sprlho2;
-        }
-        return null;
-    }
+   public sprlho spr_u258B__u2514_/* $VF was: spr▋└ */(int i) {
+      while (this.spr_u2031_.size() > 0) {
+         sprlho sprlho;
+         if ((sprlho = (sprlho)this.spr_u2031_.spr_u2153__u2506_/* $VF was: spr⅓┆ */()).spr_u2157__u2514_/* $VF was: spr⅗└ */() == i) {
+            return sprlho;
+         }
+      }
 
-    public spreho() {
-        spreho spreho2 = this;
-        spreho2.cfr_renamed_4 = new sprjeka();
-    }
+      return null;
+   }
 }
-

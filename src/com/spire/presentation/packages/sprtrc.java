@@ -1,261 +1,237 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprbbd;
-import com.spire.presentation.packages.sprbc;
-import com.spire.presentation.packages.sprbcd;
-import com.spire.presentation.packages.sprbuc;
-import com.spire.presentation.packages.sprfrc;
-import com.spire.presentation.packages.sprnbd;
-import com.spire.presentation.packages.sprnvc;
-import com.spire.presentation.packages.sprpxc;
-import com.spire.presentation.packages.sprqi;
-import com.spire.presentation.packages.sprrbd;
-import com.spire.presentation.packages.sprtc;
-import com.spire.presentation.packages.sprtwc;
-import com.spire.presentation.packages.sprvvc;
-import com.spire.presentation.packages.sprvyc;
-import com.spire.presentation.packages.spryad;
-import com.spire.presentation.packages.sprye;
-import com.spire.presentation.packages.sprzra;
-import com.spire.presentation.packages.sprzsc;
 import java.io.IOException;
 import java.util.Hashtable;
 import java.util.Vector;
 
-public abstract class sprtrc
-extends sprvvc
-implements sprqi {
-    public short cfr_renamed_96;
-    public int cfr_renamed_105;
-    public boolean cfr_renamed_137;
-    public boolean cfr_renamed_79;
-    public sprpxc cfr_renamed_107;
-    public short[] cfr_renamed_132;
-    public int[] cfr_renamed_102;
-    public boolean cfr_renamed_93;
-    public int[] cfr_renamed_86;
-    public short[] cfr_renamed_152;
-    public sprtc cfr_renamed_112;
-    public short cfr_renamed_119;
-    public sprpxc cfr_renamed_91;
-    public short[] cfr_renamed_0;
-    public Vector cfr_renamed_1;
-    public Hashtable cfr_renamed_2;
-    public sprye cfr_renamed_3;
-    public Hashtable cfr_renamed_4;
+public abstract class sprtrc extends sprvvc implements sprqi {
+   public short spr_uFE3B_;
+   public int spr_u203B_;
+   public boolean spr_u00A7_;
+   public boolean spr_u2046_;
+   public sprpxc spr_u2122_;
+   public short[] spr_u2021_;
+   public int[] spr_u2022_;
+   public boolean spr_u00AE_;
+   public int[] spr_u00A9_;
+   public short[] spr_u2019_;
+   public sprtc spr_u00B6_;
+   public short spr_u201C_;
+   public sprpxc spr_u2018_;
+   public short[] spr_u2020_;
+   public Vector spr_u2026_;
+   public Hashtable spr_u203C_;
+   public sprye spr_u201D_;
+   public Hashtable spr_u2031_;
 
-    @Override
-    public void spr\u2102(sprtc arg0) {
-        this.cfr_renamed_112 = arg0;
-    }
+   @Override
+   public void spr_u2102_(sprtc sprtc) {
+      this.spr_u00B6_ = sprtc;
+   }
 
-    public boolean cfr_renamed_3266() {
-        return true;
-    }
+   public boolean spr_u2586__uFE34_/* $VF was: spr▆︴ */() {
+      return true;
+   }
 
-    public short[] cfr_renamed_3049() {
-        short[] sArray = new short[1];
-        sArray[0] = 0;
-        return sArray;
-    }
+   public short[] spr_u2513__uFEFF__u2014_/* $VF was: spr┓﻿— */() {
+      short[] ashort = new short[1];
+      boolean flag = true;
+      ashort[0] = 0;
+      return ashort;
+   }
 
-    @Override
-    public int cfr_renamed_2829() throws IOException {
-        int n;
-        sprtrc sprtrc2 = this;
-        sprtrc sprtrc3 = this;
-        boolean bl = sprtrc2.cfr_renamed_3267(sprtrc2.cfr_renamed_102, sprtrc3.cfr_renamed_152);
-        int[] nArray = sprtrc3.cfr_renamed_3048();
-        int n2 = n = 0;
-        while (n2 < nArray.length) {
-            int n3 = nArray[n];
-            if (sprzra.cfr_renamed_539(this.cfr_renamed_86, n3) && (bl || !sprrbd.cfr_renamed_3010(n3)) && sprzsc.cfr_renamed_2750(n3, this.cfr_renamed_91)) {
-                this.cfr_renamed_105 = n3;
-                return this.cfr_renamed_105;
-            }
-            n2 = ++n;
-        }
-        throw new spryad(40);
-    }
+   @Override
+   public int spr_u2595_/* $VF was: spr▕ */() throws IOException {
+      boolean flag = this.spr_u203C__uFE3B_/* $VF was: spr‼︻ */(this.spr_u2022_, this.spr_u2019_);
+      int[] aint = this.spr_u257F_/* $VF was: spr╿ */();
 
-    @Override
-    public sprvyc cfr_renamed_2878() throws IOException {
-        return null;
-    }
+      int i;
+      for (int k = i = 0; k < aint.length; k = ++i) {
+         int j = aint[i];
+         if (sprzra.spr_u2514__u2021_/* $VF was: spr└‡ */(this.spr_u00A9_, j) && (flag || !sprrbd.spr_u25CF__u2023_/* $VF was: spr●‣ */(j)) && sprzsc.spr_u25A2__u2023_/* $VF was: spr▢‣ */(j, this.spr_u2018_)
+            )
+          {
+            return this.spr_u203B_ = j;
+         }
+      }
 
-    public sprpxc cfr_renamed_3268() {
-        return sprpxc.cfr_renamed_91;
-    }
+      throw new spryad((short)40);
+   }
 
-    @Override
-    public void cfr_renamed_2843(sprbbd arg0) throws IOException {
-        throw new spryad(80);
-    }
+   @Override
+   public sprvyc spr_u2042__uFEFF__u2014_/* $VF was: spr⁂﻿— */() throws IOException {
+      return null;
+   }
 
-    public boolean cfr_renamed_3269() {
-        return false;
-    }
+   public sprpxc spr_u2120__uFE34_/* $VF was: spr℠︴ */() {
+      return sprpxc.spr_u2018_;
+   }
 
-    @Override
-    public sprbuc cfr_renamed_2888() throws IOException {
-        return new sprbuc(0L, sprzsc.cfr_renamed_1);
-    }
+   @Override
+   public void spr_u215B_/* $VF was: spr⅛ */(sprbbd sprbbd) throws IOException {
+      throw new spryad((short)80);
+   }
 
-    @Override
-    public void cfr_renamed_2851(sprpxc arg0) throws IOException {
-        this.cfr_renamed_107 = arg0;
-    }
+   public boolean spr_u2530__uFE3B_/* $VF was: spr┰︻ */() {
+      return false;
+   }
 
-    @Override
-    public void cfr_renamed_2852(int[] arg0) throws IOException {
-        this.cfr_renamed_86 = arg0;
-        this.cfr_renamed_79 = sprrbd.cfr_renamed_3009(this.cfr_renamed_86);
-    }
+   @Override
+   public sprbuc spr_u2527__uFEFF__u2014_/* $VF was: spr┧﻿— */() throws IOException {
+      return new sprbuc(0L, sprzsc.spr_u2026_);
+   }
 
-    public abstract int[] cfr_renamed_3048();
+   @Override
+   public void spr_u2553__uFEFF__u2014_/* $VF was: spr╓﻿— */(sprpxc sprpxc) throws IOException {
+      this.spr_u2122_ = sprpxc;
+   }
 
-    public boolean cfr_renamed_3267(int[] arg0, short[] arg1) {
-        int n;
-        if (arg0 == null) {
-            return sprrbd.cfr_renamed_3025();
-        }
-        int n2 = n = 0;
-        while (n2 < arg0.length) {
-            int n3 = arg0[n];
-            if (sprnvc.cfr_renamed_2990(n3) && (!sprnvc.cfr_renamed_3006(n3) || sprrbd.cfr_renamed_2991(n3))) {
-                return true;
-            }
-            n2 = ++n;
-        }
-        return false;
-    }
+   @Override
+   public void spr_u2540__uFEFF__u2014_/* $VF was: spr╀﻿— */(int[] aint) throws IOException {
+      this.spr_u00A9_ = aint;
+      this.spr_u2046_ = sprrbd.spr_u201D__uFE34_/* $VF was: spr”︴ */(this.spr_u00A9_);
+   }
 
-    @Override
-    public void cfr_renamed_2853(short[] arg0) throws IOException {
-        this.cfr_renamed_132 = arg0;
-    }
+   public abstract int[] spr_u257F_/* $VF was: spr╿ */();
 
-    @Override
-    public sprbc cfr_renamed_2860() throws IOException {
-        switch (this.cfr_renamed_96) {
-            case 0: {
-                return new sprtwc();
-            }
-        }
-        throw new spryad(80);
-    }
+   public boolean spr_u203C__uFE3B_/* $VF was: spr‼︻ */(int[] aint, short[] ashort) {
+      if (aint == null) {
+         return sprrbd.spr_u215A__u2023_/* $VF was: spr⅚‣ */();
+      }
 
-    @Override
-    public Hashtable cfr_renamed_2831() throws IOException {
-        if (this.cfr_renamed_93 && this.cfr_renamed_3266() && sprzsc.cfr_renamed_2732(this.cfr_renamed_105)) {
-            sprbcd.cfr_renamed_2978(this.cfr_renamed_3270());
-        }
-        if (this.cfr_renamed_119 >= 0) {
-            sprbcd.cfr_renamed_2971(this.cfr_renamed_3270(), this.cfr_renamed_119);
-        }
-        if (this.cfr_renamed_137 && this.cfr_renamed_3269()) {
-            sprbcd.cfr_renamed_2972(this.cfr_renamed_3270());
-        }
-        if (this.cfr_renamed_152 != null && sprrbd.cfr_renamed_3010(this.cfr_renamed_105)) {
-            short[] sArray = new short[3];
-            sArray[0] = 0;
-            sArray[1] = 1;
-            sArray[2] = 2;
-            this.cfr_renamed_0 = sArray;
-            sprrbd.cfr_renamed_3011(this.cfr_renamed_3270(), this.cfr_renamed_0);
-        }
-        return this.cfr_renamed_2;
-    }
+      int i;
+      for (int k = i = 0; k < aint.length; k = ++i) {
+         int j;
+         if (sprnvc.spr_u244A__uFE3B_/* $VF was: spr⑊︻ */(j = aint[i]) && (!sprnvc.spr_u2589__uFE34_/* $VF was: spr▉︴ */(j) || sprrbd.spr_u3004__u2022_/* $VF was: spr〄• */(j))) {
+            return true;
+         }
+      }
 
-    public sprpxc cfr_renamed_3271() {
-        return sprpxc.cfr_renamed_1;
-    }
+      return false;
+   }
 
-    public sprtrc(sprye sprye2) {
-        this.cfr_renamed_3 = sprye2;
-    }
+   @Override
+   public void spr_u2517__uFEFF__u2014_/* $VF was: spr┗﻿— */(short[] ashort) throws IOException {
+      this.spr_u2021_ = ashort;
+   }
 
-    @Override
-    public void cfr_renamed_2884(Vector arg0) throws IOException {
-        if (arg0 != null) {
-            throw new spryad(10);
-        }
-    }
+   @Override
+   public sprbc spr_u2503__uFEFF__u2014_/* $VF was: spr┃﻿— */() throws IOException {
+      switch (this.spr_uFE3B_) {
+         case 0:
+            return new sprtwc();
+         default:
+            throw new spryad((short)80);
+      }
+   }
 
-    public Hashtable cfr_renamed_3270() {
-        this.cfr_renamed_2 = sprbcd.cfr_renamed_2832(this.cfr_renamed_2);
-        return this.cfr_renamed_2;
-    }
+   @Override
+   public Hashtable spr_u258C_/* $VF was: spr▌ */() throws IOException {
+      if (this.spr_u00AE_ && this.spr_u2586__uFE34_/* $VF was: spr▆︴ */() && sprzsc.spr_u2540__u2023_/* $VF was: spr╀‣ */(this.spr_u203B_)) {
+         sprbcd.spr_u25A1__u2023_/* $VF was: spr□‣ */(this.spr_u2539__uFE3B_/* $VF was: spr┹︻ */());
+      }
 
-    @Override
-    public sprfrc cfr_renamed_2880() throws IOException {
-        return null;
-    }
+      if (this.spr_u201C_ >= 0) {
+         sprbcd.spr_u21A1__uFE34_/* $VF was: spr↡︴ */(this.spr_u2539__uFE3B_/* $VF was: spr┹︻ */(), this.spr_u201C_);
+      }
 
-    @Override
-    public Vector cfr_renamed_2418() throws IOException {
-        return null;
-    }
+      if (this.spr_u00A7_ && this.spr_u2530__uFE3B_/* $VF was: spr┰︻ */()) {
+         sprbcd.spr_u2529__u2023_/* $VF was: spr┩‣ */(this.spr_u2539__uFE3B_/* $VF was: spr┹︻ */());
+      }
 
-    @Override
-    public short cfr_renamed_2830() throws IOException {
-        int n;
-        short[] sArray = this.cfr_renamed_3049();
-        int n2 = n = 0;
-        while (n2 < sArray.length) {
-            if (sprzra.cfr_renamed_557(this.cfr_renamed_132, sArray[n])) {
-                this.cfr_renamed_96 = sArray[n];
-                return this.cfr_renamed_96;
-            }
-            n2 = ++n;
-        }
-        throw new spryad(40);
-    }
+      if (this.spr_u2019_ != null && sprrbd.spr_u25CF__u2023_/* $VF was: spr●‣ */(this.spr_u203B_)) {
+         short[] ashort = new short[3];
+         boolean flag = true;
+         ashort[0] = 0;
+         ashort[1] = 1;
+         ashort[2] = 2;
+         this.spr_u2020_ = ashort;
+         sprrbd.spr_u2515__u2023_/* $VF was: spr┕‣ */(this.spr_u2539__uFE3B_/* $VF was: spr┹︻ */(), this.spr_u2020_);
+      }
 
-    @Override
-    public sprpxc cfr_renamed_2683() throws IOException {
-        if (this.cfr_renamed_3268().cfr_renamed_2742(this.cfr_renamed_107)) {
-            sprtrc sprtrc2 = this;
-            sprpxc sprpxc2 = sprtrc2.cfr_renamed_3271();
-            if (sprtrc2.cfr_renamed_107.cfr_renamed_2742(sprpxc2)) {
-                this.cfr_renamed_91 = this.cfr_renamed_107;
-                return this.cfr_renamed_91;
-            }
-            if (this.cfr_renamed_107.cfr_renamed_3089(sprpxc2)) {
-                this.cfr_renamed_91 = sprpxc2;
-                return this.cfr_renamed_91;
-            }
-        }
-        throw new spryad(70);
-    }
+      return this.spr_u203C_;
+   }
 
-    public sprtrc() {
-        this(new sprnbd());
-    }
+   public sprpxc spr_u250D__uFE34_/* $VF was: spr┍︴ */() {
+      return sprpxc.spr_u2026_;
+   }
 
-    @Override
-    public void cfr_renamed_2855(Hashtable arg0) throws IOException {
-        this.cfr_renamed_4 = arg0;
-        if (this.cfr_renamed_4 != null) {
-            Hashtable hashtable = arg0;
-            this.cfr_renamed_93 = sprbcd.cfr_renamed_2834(arg0);
-            this.cfr_renamed_119 = sprbcd.cfr_renamed_2930(hashtable);
-            this.cfr_renamed_137 = sprbcd.cfr_renamed_2836(hashtable);
-            this.cfr_renamed_1 = sprzsc.cfr_renamed_2641(arg0);
-            if (this.cfr_renamed_1 != null && !sprzsc.cfr_renamed_2756(this.cfr_renamed_107)) {
-                throw new spryad(47);
-            }
-            sprtrc sprtrc2 = this;
-            Hashtable hashtable2 = arg0;
-            sprtrc2.cfr_renamed_102 = sprrbd.cfr_renamed_3023(hashtable2);
-            sprtrc2.cfr_renamed_152 = sprrbd.cfr_renamed_3016(hashtable2);
-        }
-        if (!(this.cfr_renamed_79 || this.cfr_renamed_102 == null && this.cfr_renamed_152 == null)) {
-            throw new spryad(47);
-        }
-    }
+   public sprtrc(sprye sprye) {
+      this.spr_u201D_ = sprye;
+   }
+
+   @Override
+   public void spr_u258B_/* $VF was: spr▋ */(Vector vector) throws IOException {
+      if (vector != null) {
+         throw new spryad((short)10);
+      }
+   }
+
+   public Hashtable spr_u2539__uFE3B_/* $VF was: spr┹︻ */() {
+      return this.spr_u203C_ = sprbcd.spr_u25A4__u2023_/* $VF was: spr▤‣ */(this.spr_u203C_);
+   }
+
+   @Override
+   public sprfrc spr_u2546_/* $VF was: spr╆ */() throws IOException {
+      return null;
+   }
+
+   @Override
+   public Vector spr_u257C__uFEFF__u2014_/* $VF was: spr╼﻿— */() throws IOException {
+      return null;
+   }
+
+   @Override
+   public short spr_u25D0_/* $VF was: spr◐ */() throws IOException {
+      short[] ashort = this.spr_u2513__uFEFF__u2014_/* $VF was: spr┓﻿— */();
+
+      int i;
+      for (int j = i = 0; j < ashort.length; j = ++i) {
+         if (sprzra.spr_u251D__u201D_/* $VF was: spr┝” */(this.spr_u2021_, ashort[i])) {
+            return this.spr_uFE3B_ = ashort[i];
+         }
+      }
+
+      throw new spryad((short)40);
+   }
+
+   @Override
+   public sprpxc spr_u252D_/* $VF was: spr┭ */() throws IOException {
+      if (this.spr_u2120__uFE34_/* $VF was: spr℠︴ */().spr_u2514__uFE3B_/* $VF was: spr└︻ */(this.spr_u2122_)) {
+         sprpxc sprpxc = this.spr_u250D__uFE34_/* $VF was: spr┍︴ */();
+         if (this.spr_u2122_.spr_u2514__uFE3B_/* $VF was: spr└︻ */(sprpxc)) {
+            return this.spr_u2018_ = this.spr_u2122_;
+         }
+
+         if (this.spr_u2122_.spr_u2521__uFE3B_/* $VF was: spr┡︻ */(sprpxc)) {
+            return this.spr_u2018_ = sprpxc;
+         }
+      }
+
+      throw new spryad((short)70);
+   }
+
+   public sprtrc() {
+      this(new sprnbd());
+   }
+
+   @Override
+   public void spr_u3020_/* $VF was: spr〠 */(Hashtable hashtable) throws IOException {
+      if ((this.spr_u2031_ = hashtable) != null) {
+         this.spr_u00AE_ = sprbcd.spr_u3181__u2023_/* $VF was: sprㆁ‣ */(hashtable);
+         this.spr_u201C_ = sprbcd.spr_u2538__u2023_/* $VF was: spr┸‣ */(hashtable);
+         this.spr_u00A7_ = sprbcd.spr_u2021__uFE34_/* $VF was: spr‡︴ */(hashtable);
+         this.spr_u2026_ = sprzsc.spr_u2121__u2022_/* $VF was: spr℡• */(hashtable);
+         if (this.spr_u2026_ != null && !sprzsc.spr_u2444__u2023_/* $VF was: spr⑄‣ */(this.spr_u2122_)) {
+            throw new spryad((short)47);
+         }
+
+         this.spr_u2022_ = sprrbd.spr_u00B6__u2023_/* $VF was: spr¶‣ */(hashtable);
+         this.spr_u2019_ = sprrbd.spr_u215E__u2023_/* $VF was: spr⅞‣ */(hashtable);
+      }
+
+      if (!this.spr_u2046_ && (this.spr_u2022_ != null || this.spr_u2019_ != null)) {
+         throw new spryad((short)47);
+      }
+   }
 }
-

@@ -1,59 +1,49 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
 import java.io.IOException;
 import java.io.OutputStream;
 
-public class spruva
-extends OutputStream {
-    private OutputStream cfr_renamed_3;
-    private OutputStream cfr_renamed_4;
+public class spruva extends OutputStream {
+   private OutputStream spr_u201D_;
+   private OutputStream spr_u2031_;
 
-    @Override
-    public void close() throws IOException {
-        spruva spruva2 = this;
-        spruva2.cfr_renamed_3.close();
-        spruva2.cfr_renamed_4.close();
-    }
+   @Override
+   public void close() throws IOException {
+      this.spr_u201D_.close();
+      this.spr_u2031_.close();
+   }
 
-    @Override
-    public void flush() throws IOException {
-        spruva spruva2 = this;
-        spruva2.cfr_renamed_3.flush();
-        spruva2.cfr_renamed_4.flush();
-    }
+   @Override
+   public void flush() throws IOException {
+      this.spr_u201D_.flush();
+      this.spr_u2031_.flush();
+   }
 
-    @Override
-    public void write(int arg0) throws IOException {
-        spruva spruva2 = this;
-        spruva2.cfr_renamed_3.write(arg0);
-        spruva2.cfr_renamed_4.write(arg0);
-    }
+   @Override
+   public void write(int i) throws IOException {
+      this.spr_u201D_.write(i);
+      this.spr_u2031_.write(i);
+   }
 
-    @Override
-    public void write(byte[] arg0, int arg1, int arg2) throws IOException {
-        spruva spruva2 = this;
-        spruva2.cfr_renamed_3.write(arg0, arg1, arg2);
-        spruva2.cfr_renamed_4.write(arg0, arg1, arg2);
-    }
+   @Override
+   public void write(byte[] abyte, int i, int j) throws IOException {
+      this.spr_u201D_.write(abyte, i, j);
+      this.spr_u2031_.write(abyte, i, j);
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public spruva(OutputStream outputStream, OutputStream outputStream2) {
-        void arg0;
-        spruva spruva2 = this;
-        spruva2.cfr_renamed_3 = arg0;
-        spruva2.cfr_renamed_4 = outputStream2;
-    }
+   
 
-    @Override
-    public void write(byte[] arg0) throws IOException {
-        spruva spruva2 = this;
-        spruva2.cfr_renamed_3.write(arg0);
-        spruva2.cfr_renamed_4.write(arg0);
-    }
+   @Override
+   public void write(byte[] abyte) throws IOException {
+      this.spr_u201D_.write(abyte);
+      this.spr_u2031_.write(abyte);
+   }
+
+
+   public spruva(java.io.OutputStream arg0, java.io.OutputStream arg1) {
+      super();
+      this.spr_u201D_ = arg0;
+      this.spr_u2031_ = arg1;
+      return;
+   }
 }
-

@@ -1,22 +1,14 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprmdg;
-
 public class sprswf {
-    public sprmdg cfr_renamed_3;
-    public sprmdg cfr_renamed_4;
+   public sprmdg spr_u201D_;
+   public sprmdg spr_u2031_;
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprswf(sprmdg sprmdg2, sprmdg sprmdg3) {
-        void arg0;
-        sprswf sprswf2 = this;
-        sprswf2.cfr_renamed_4 = arg0;
-        sprswf2.cfr_renamed_3 = sprmdg3;
-    }
+      public sprswf(com.spire.presentation.packages.sprmdg arg0, com.spire.presentation.packages.sprmdg arg1) {
+      super();
+      this.spr_u2031_ = arg0;
+      this.spr_u201D_ = arg1;
+      return;
+   }
+
 }
-

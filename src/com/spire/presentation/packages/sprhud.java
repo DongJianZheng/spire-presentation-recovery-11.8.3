@@ -1,38 +1,34 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprkra;
-import com.spire.presentation.packages.sprlqe;
-import com.spire.presentation.packages.sprpib;
-import com.spire.presentation.packages.sprrlb;
-import com.spire.presentation.packages.sprvva;
-import com.spire.presentation.packages.sprxue;
+public class sprhud extends sprkra {
+   public sprrlb spr_u2031_;
 
-public class sprhud
-extends sprkra {
-    public sprrlb cfr_renamed_4;
+   @Override
+   public sprvva spr_u201C_/* $VF was: spr“ */() {
+      return new sprlqe(this.spr_u2031_.spr_u2018_/* $VF was: spr‘ */());
+   }
 
-    @Override
-    public sprvva cfr_renamed_119() {
-        return new sprlqe(this.cfr_renamed_4.cfr_renamed_91());
-    }
+   
 
-    public sprhud(sprrlb sprrlb2) {
-        this.cfr_renamed_4 = sprrlb2.cfr_renamed_1775();
-    }
+   
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprhud(sprpib sprpib2, sprxue sprxue2) {
-        void arg1;
-        this.cfr_renamed_4 = sprpib2.cfr_renamed_2002(arg1.cfr_renamed_186());
-    }
+   public sprrlb spr_u25A8__u21A0_/* $VF was: spr▨↠ */() {
+      return this.spr_u2031_;
+   }
 
-    public sprrlb cfr_renamed_2322() {
-        return this.cfr_renamed_4;
-    }
+
+   public sprhud(com.spire.presentation.packages.sprrlb arg0) {
+      super();
+      com.spire.presentation.packages.sprrlb recoveredValue0 = ((com.spire.presentation.packages.sprrlb)(arg0)).spr_u253D__u203C_();
+      this.spr_u2031_ = recoveredValue0;
+      return;
+   }
+
+   public sprhud(com.spire.presentation.packages.sprpib arg0, com.spire.presentation.packages.sprxue arg1) {
+      super();
+      byte[] recoveredValue0 = ((com.spire.presentation.packages.sprxue)(arg1)).spr_u222D__u21C6_();
+      com.spire.presentation.packages.sprrlb recoveredValue1 = ((com.spire.presentation.packages.sprpib)(arg0)).spr_u322B__u20E1__u203C_((byte[])(recoveredValue0));
+      this.spr_u2031_ = recoveredValue1;
+      return;
+   }
 }
-

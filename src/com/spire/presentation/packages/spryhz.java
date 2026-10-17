@@ -1,0 +1,51 @@
+package com.spire.presentation.packages;
+
+public class spryhz extends sprzmz {
+   public static String spr_u203C_ = "image";
+   public static String spr_u201D_ = "xml";
+   public static String spr_u2031_ = "http://www.w3.org/1999/xlink";
+
+   public spryhz(String s, String s1, String s2, sprywq sprywq) {
+      super(s, s1, s2, sprywq);
+   }
+
+   public void spr_u2587__u21AE_/* $VF was: spr▇↮ */(String s) {
+      this.spr_u252E__u253B_/* $VF was: spr┮┻ */("type", spr_u2031_, "simple");
+   }
+
+   public String spr_u00AE__u2583_/* $VF was: spr®▃ */() {
+      return this.spr_u258B__u253B_/* $VF was: spr▋┻ */("show", spr_u2031_);
+   }
+
+   public void spr_u258C__u2595_/* $VF was: spr▌▕ */(String s) {
+      this.spr_u252E__u253B_/* $VF was: spr┮┻ */("filter-name", this.spr_u25A0__u250E_/* $VF was: spr■┎ */(), s);
+   }
+
+   public String spr_u2583_/* $VF was: spr▃ */() {
+      return this.spr_u258B__u253B_/* $VF was: spr▋┻ */("type", spr_u2031_);
+   }
+
+   public String spr_u253D__u2595_/* $VF was: spr┽▕ */() {
+      return this.spr_u258A__u253B_/* $VF was: spr▊┻ */("filter-name", this.spr_u25A0__u250E_/* $VF was: spr■┎ */(), "");
+   }
+
+   public String spr_u21AE__u2594_/* $VF was: spr↮▔ */() {
+      return this.spr_u258B__u253B_/* $VF was: spr▋┻ */("actuate", spr_u2031_);
+   }
+
+   public void spr_u2517__u2594_/* $VF was: spr┗▔ */(String s) {
+      this.spr_u252E__u253B_/* $VF was: spr┮┻ */("show", spr_u2031_, "embed");
+   }
+
+   public String spr_u3028__u2594_/* $VF was: spr〨▔ */() {
+      return this.spr_u258B__u253B_/* $VF was: spr▋┻ */("href", spr_u2031_);
+   }
+
+   public void spr_u21A1__u2594_/* $VF was: spr↡▔ */(String s) {
+      this.spr_u252E__u253B_/* $VF was: spr┮┻ */("href", spr_u2031_, s);
+   }
+
+   public void spr_u251D__u2594_/* $VF was: spr┝▔ */(String s) {
+      this.spr_u252E__u253B_/* $VF was: spr┮┻ */("actuate", spr_u2031_, "onLoad");
+   }
+}

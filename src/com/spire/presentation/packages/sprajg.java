@@ -1,21 +1,5 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprddm;
-import com.spire.presentation.packages.spreqg;
-import com.spire.presentation.packages.sprffb;
-import com.spire.presentation.packages.sprgt;
-import com.spire.presentation.packages.sprkhi;
-import com.spire.presentation.packages.sprlem;
-import com.spire.presentation.packages.sprnfg;
-import com.spire.presentation.packages.sprnng;
-import com.spire.presentation.packages.sprrul;
-import com.spire.presentation.packages.sprvng;
-import com.spire.presentation.packages.sprweaa;
-import com.spire.presentation.packages.sprxil;
-import com.spire.presentation.packages.spryhg;
 import java.security.AlgorithmParameters;
 import java.security.GeneralSecurityException;
 import java.security.InvalidAlgorithmParameterException;
@@ -31,137 +15,120 @@ import javax.crypto.Cipher;
 import javax.crypto.IllegalBlockSizeException;
 import javax.crypto.spec.SecretKeySpec;
 
-public class sprajg
-extends sprnng {
-    private Map cfr_renamed_1;
-    private PrivateKey cfr_renamed_2;
-    private sprvng cfr_renamed_3;
-    private boolean cfr_renamed_4;
+public class sprajg extends sprnng {
+   private Map spr_u2026_;
+   private PrivateKey spr_u203C_;
+   private sprvng spr_u201D_ = new sprvng(new sprrul());
+   private boolean spr_u2031_;
 
-    /*
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    @Override
-    public sprnfg cfr_renamed_7425(sprddm arg0, byte[] arg1) throws spryhg {
-        try {
-            Key key;
-            AlgorithmParameters algorithmParameters;
-            Cipher cipher;
-            Key key2;
-            block19: {
-                block18: {
-                    key2 = null;
-                    sprajg sprajg2 = this;
-                    cipher = this.cfr_renamed_3.cfr_renamed_7427(this.cfr_renamed_615().cfr_renamed_593(), sprajg2.cfr_renamed_1);
-                    algorithmParameters = sprajg2.cfr_renamed_3.cfr_renamed_7443(this.cfr_renamed_615());
-                    try {
-                        Cipher cipher2;
-                        if (algorithmParameters != null && !this.cfr_renamed_615().cfr_renamed_593().cfr_renamed_5078(sprgt.cfr_renamed_152)) {
-                            Cipher cipher3 = cipher;
-                            cipher2 = cipher3;
-                            cipher3.init(4, (Key)this.cfr_renamed_2, algorithmParameters);
-                        } else {
-                            Cipher cipher4 = cipher;
-                            cipher2 = cipher4;
-                            cipher4.init(4, this.cfr_renamed_2);
-                        }
-                        key2 = cipher2.unwrap(arg1, this.cfr_renamed_3.cfr_renamed_7431(arg0.cfr_renamed_593()), 3);
-                        if (!this.cfr_renamed_4) break block18;
-                        try {
-                            byte[] byArray = key2.getEncoded();
-                            if (byArray == null || byArray.length == 0) {
-                                key2 = null;
-                            }
-                        }
-                        catch (Exception exception) {
-                            key2 = null;
-                        }
-                    }
-                    catch (GeneralSecurityException generalSecurityException) {
-                        key = key2;
-                        break block19;
-                    }
-                    catch (IllegalStateException illegalStateException) {
-                        key = key2;
-                        break block19;
-                    }
-                    catch (UnsupportedOperationException unsupportedOperationException) {
-                        key = key2;
-                        break block19;
-                    }
-                    catch (ProviderException providerException) {
-                        // empty catch block
-                    }
-                }
-                key = key2;
+   @Override
+   public sprnfg spr_u2326__u2013_/* $VF was: spr⌦– */(sprddm sprddm, byte[] abyte) throws spryhg {
+      try {
+         Key key = null;
+         Cipher cipher = this.spr_u201D_.spr_u2122__u2327_/* $VF was: spr™⌧ */(this.spr_u250C_/* $VF was: spr┌ */().spr_u250F_/* $VF was: spr┏ */(), this.spr_u2026_);
+         AlgorithmParameters algorithmparameters = this.spr_u201D_.spr_u322E__u20DE__u2328_/* $VF was: spr㈮⃞⌨ */(this.spr_u250C_/* $VF was: spr┌ */());
+
+         Key key1;
+         label62: {
+            try {
+               Cipher cipher1;
+               if (algorithmparameters != null && !this.spr_u250C_/* $VF was: spr┌ */().spr_u250F_/* $VF was: spr┏ */().spr_u2327__u222E_/* $VF was: spr⌧∮ */(sprgt.spr_u2019_)) {
+                  cipher1 = cipher;
+                  cipher.init(4, this.spr_u203C_, algorithmparameters);
+               } else {
+                  cipher1 = cipher;
+                  cipher.init(4, this.spr_u203C_);
+               }
+
+               key = cipher1.unwrap(abyte, this.spr_u201D_.spr_u2581__u2327_/* $VF was: spr▁⌧ */(sprddm.spr_u250F_/* $VF was: spr┏ */()), 3);
+               if (this.spr_u2031_) {
+                  try {
+                     byte[] abyte1;
+                     if ((abyte1 = key.getEncoded()) == null || abyte1.length == 0) {
+                        key = null;
+                     }
+                  } catch (Exception exception) {
+                     key = null;
+                  }
+               }
+            } catch (GeneralSecurityException generalsecurityexception) {
+               key1 = key;
+               break label62;
+            } catch (IllegalStateException illegalstateexception) {
+               key1 = key;
+               break label62;
+            } catch (UnsupportedOperationException unsupportedoperationexception) {
+               key1 = key;
+               break label62;
+            } catch (ProviderException providerexception) {
             }
-            if (key == null) {
-                Cipher cipher5 = cipher;
-                if (algorithmParameters != null) {
-                    cipher5.init(2, (Key)this.cfr_renamed_2, algorithmParameters);
-                } else {
-                    cipher5.init(2, this.cfr_renamed_2);
-                }
-                key2 = new SecretKeySpec(cipher.doFinal(arg1), arg0.cfr_renamed_593().cfr_renamed_19());
+
+            key1 = key;
+         }
+
+         if (key1 == null) {
+            if (algorithmparameters != null) {
+               cipher.init(2, this.spr_u203C_, algorithmparameters);
+            } else {
+               cipher.init(2, this.spr_u203C_);
             }
-            return new spreqg(arg0, key2);
-        }
-        catch (InvalidKeyException invalidKeyException) {
-            throw new spryhg(new StringBuilder().insert(0, sprffb.cfr_renamed_9("5U'\u00107^(Q2Y:\n~")).append(invalidKeyException.getMessage()).toString(), invalidKeyException);
-        }
-        catch (IllegalBlockSizeException illegalBlockSizeException) {
-            throw new spryhg(new StringBuilder().insert(0, sprweaa.cfr_renamed_9("_iZ`QdZ%TiYf]v_\u007fS?\u0016")).append(illegalBlockSizeException.getMessage()).toString(), illegalBlockSizeException);
-        }
-        catch (BadPaddingException badPaddingException) {
-            throw new spryhg(new StringBuilder().insert(0, sprffb.cfr_renamed_9("<Q:\u0010.Q:T7^9\n~")).append(badPaddingException.getMessage()).toString(), badPaddingException);
-        }
-        catch (InvalidAlgorithmParameterException invalidAlgorithmParameterException) {
-            throw new spryhg(new StringBuilder().insert(0, sprweaa.cfr_renamed_9("lXsWi_a\u0016dZbYw_q^h\u0016uWwWhSqSwE?\u0016")).append(invalidAlgorithmParameterException.getMessage()).toString(), invalidAlgorithmParameterException);
-        }
-    }
 
-    public sprajg cfr_renamed_7451(sprlem arg0, String arg1) {
-        sprajg sprajg2 = this;
-        sprajg2.cfr_renamed_1.put(arg0, arg1);
-        return sprajg2;
-    }
+            key = new SecretKeySpec(cipher.doFinal(abyte), sprddm.spr_u250F_/* $VF was: spr┏ */().spr_u2539__u2018_/* $VF was: spr┹‘ */());
+         }
 
-    public sprajg cfr_renamed_7454(boolean arg0) {
-        this.cfr_renamed_4 = arg0;
-        return this;
-    }
+         return new spreqg(sprddm, key);
+      } catch (InvalidKeyException invalidkeyexception) {
+         throw new spryhg(
+            new StringBuilder().insert(0, sprffb.spr_u2156__u201C_/* $VF was: spr⅖“ */("5U'\u00107^(Q2Y:\n~")).append(invalidkeyexception.getMessage()).toString(),
+            invalidkeyexception
+         );
+      } catch (IllegalBlockSizeException illegalblocksizeexception) {
+         throw new spryhg(
+            new StringBuilder()
+               .insert(0, sprweaa.spr_u2156__u201C_/* $VF was: spr⅖“ */("_iZ`QdZ%TiYf]v_\u007fS?\u0016"))
+               .append(illegalblocksizeexception.getMessage())
+               .toString(),
+            illegalblocksizeexception
+         );
+      } catch (BadPaddingException badpaddingexception) {
+         throw new spryhg(
+            new StringBuilder().insert(0, sprffb.spr_u2156__u201C_/* $VF was: spr⅖“ */("<Q:\u0010.Q:T7^9\n~")).append(badpaddingexception.getMessage()).toString(),
+            badpaddingexception
+         );
+      } catch (InvalidAlgorithmParameterException invalidalgorithmparameterexception) {
+         throw new spryhg(
+            new StringBuilder()
+               .insert(0, sprweaa.spr_u2156__u201C_/* $VF was: spr⅖“ */("lXsWi_a\u0016dZbYw_q^h\u0016uWwWhSqSwE?\u0016"))
+               .append(invalidalgorithmparameterexception.getMessage())
+               .toString(),
+            invalidalgorithmparameterexception
+         );
+      }
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprajg cfr_renamed_1499(String string) {
-        void arg0;
-        this.cfr_renamed_3 = new sprvng(new sprxil((String)arg0));
-        return this;
-    }
+   public sprajg spr_u06E9__u2326_/* $VF was: spr۩⌦ */(sprlem sprlem, String s) {
+      this.spr_u2026_.put(sprlem, s);
+      return this;
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprajg cfr_renamed_1498(Provider provider) {
-        void arg0;
-        this.cfr_renamed_3 = new sprvng(new sprkhi((Provider)arg0));
-        return this;
-    }
+   public sprajg spr_u25D1__u2327_/* $VF was: spr◑⌧ */(boolean i) {
+      this.spr_u2031_ = (boolean)i;
+      return this;
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprajg(sprddm sprddm2, PrivateKey privateKey) {
-        void arg0;
-        sprajg sprajg2 = this;
-        super((sprddm)arg0);
-        sprajg sprajg3 = this;
-        sprajg2.cfr_renamed_3 = new sprvng(new sprrul());
-        sprajg2.cfr_renamed_1 = new HashMap();
-        sprajg2.cfr_renamed_2 = privateKey;
-    }
+   public sprajg spr_u253B__u2042_/* $VF was: spr┻⁂ */(String s) {
+      this.spr_u201D_ = new sprvng(new sprxil(s));
+      return this;
+   }
+
+   public sprajg spr_u3180__u2042_/* $VF was: sprㆀ⁂ */(Provider provider) {
+      this.spr_u201D_ = new sprvng(new sprkhi(provider));
+      return this;
+   }
+
+   public sprajg(sprddm sprddm, PrivateKey privatekey) {
+      super(sprddm);
+      this.spr_u2026_ = new HashMap();
+      this.spr_u203C_ = privatekey;
+   }
 }
-

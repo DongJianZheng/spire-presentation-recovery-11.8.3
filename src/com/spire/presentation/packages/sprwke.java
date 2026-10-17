@@ -1,100 +1,116 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.spriwa;
-import com.spire.presentation.packages.sprkra;
-import com.spire.presentation.packages.sprune;
-import com.spire.presentation.packages.sprvva;
-import com.spire.presentation.packages.sprxpe;
-import com.spire.presentation.packages.spryhs;
 import java.math.BigInteger;
 import java.util.Hashtable;
 
-public class sprwke
-extends sprkra {
-    public static final int cfr_renamed_88 = 9;
-    public static final int cfr_renamed_31 = 1;
-    public static final int cfr_renamed_272 = 0;
-    public static final int cfr_renamed_145 = 4;
-    public static final int cfr_renamed_114 = 9;
-    public static final int cfr_renamed_96 = 2;
-    public static final int cfr_renamed_105 = 5;
-    public static final int cfr_renamed_137 = 8;
-    public static final int cfr_renamed_79 = 5;
-    private static final String[] cfr_renamed_107;
-    private static final Hashtable cfr_renamed_132;
-    public static final int cfr_renamed_102 = 0;
-    public static final int cfr_renamed_93 = 10;
-    public static final int cfr_renamed_86 = 3;
-    public static final int cfr_renamed_152 = 6;
-    public static final int cfr_renamed_112 = 1;
-    public static final int cfr_renamed_119 = 3;
-    public static final int cfr_renamed_91 = 4;
-    public static final int cfr_renamed_0 = 8;
-    public static final int cfr_renamed_1 = 6;
-    public static final int cfr_renamed_2 = 10;
-    public static final int cfr_renamed_3 = 2;
-    private sprune cfr_renamed_4;
+public class sprwke extends sprkra {
+   public static final int spr_uFE3C_ = 9;
+   public static final int spr_u2023_ = 1;
+   /** @deprecated */
+   public static final int spr_u2013_ = 0;
+   /** @deprecated */
+   public static final int spr_uFEFF__u2014_ = 4;
+   /** @deprecated */
+   public static final int spr_u00AC_ = 9;
+   /** @deprecated */
+   public static final int spr_uFE3B_ = 2;
+   /** @deprecated */
+   public static final int spr_u203B_ = 5;
+   /** @deprecated */
+   public static final int spr_u00A7_ = 8;
+   public static final int spr_u2046_ = 5;
+   private static final String[] spr_u2122_;
+   private static final Hashtable spr_u2021_ = new Hashtable();
+   public static final int spr_u2022_ = 0;
+   /** @deprecated */
+   public static final int spr_u00AE_ = 10;
+   /** @deprecated */
+   public static final int spr_u00A9_ = 3;
+   /** @deprecated */
+   public static final int spr_u2019_ = 6;
+   /** @deprecated */
+   public static final int spr_u00B6_ = 1;
+   public static final int spr_u201C_ = 3;
+   public static final int spr_u2018_ = 4;
+   public static final int spr_u2020_ = 8;
+   public static final int spr_u2026_ = 6;
+   public static final int spr_u203C_ = 10;
+   public static final int spr_u201D_ = 2;
+   private sprune spr_u2031_;
 
-    /*
-     * WARNING - void declaration
-     */
-    private /* synthetic */ sprwke(int n) {
-        void arg0;
-        sprwke sprwke2 = this;
-        sprwke2.cfr_renamed_4 = new sprune((int)arg0);
-    }
+   public BigInteger spr_u2540_/* $VF was: spr╀ */() {
+      return this.spr_u2031_.spr_u2540_/* $VF was: spr╀ */();
+   }
 
-    public BigInteger cfr_renamed_97() {
-        return this.cfr_renamed_4.cfr_renamed_97();
-    }
+   public static com.spire.presentation.packages.sprwke spr_u2501__u2013_(int arg0) {
+      java.lang.Integer recoveredValue0 = com.spire.presentation.packages.spriwa.spr_u2449__u201D_((int)(arg0));
+      java.lang.Integer recoveredValue1 = recoveredValue0;
+      java.util.Hashtable recoveredValue2 = com.spire.presentation.packages.sprwke.spr_u2021_;
+      boolean recoveredValue3 = ((java.util.Hashtable)(recoveredValue2)).containsKey((java.lang.Object)(recoveredValue1));
+      if ((recoveredValue3 ? 1 : 0) != 0) {
+         java.util.Hashtable recoveredValue4 = com.spire.presentation.packages.sprwke.spr_u2021_;
+         java.lang.Object recoveredValue5 = ((java.util.Hashtable)(recoveredValue4)).get((java.lang.Object)(recoveredValue1));
+         com.spire.presentation.packages.sprwke recoveredValue6 = (com.spire.presentation.packages.sprwke)(recoveredValue5);
+         return (com.spire.presentation.packages.sprwke)(recoveredValue6);
+      } else {
+         java.util.Hashtable recoveredValue7 = com.spire.presentation.packages.sprwke.spr_u2021_;
+         com.spire.presentation.packages.sprwke recoveredValue9 = new com.spire.presentation.packages.sprwke((int)(arg0));
+         java.lang.Object recoveredValue10 = ((java.util.Hashtable)(recoveredValue7)).put((java.lang.Object)(recoveredValue1), (java.lang.Object)(recoveredValue9));
+         java.util.Hashtable recoveredValue11 = com.spire.presentation.packages.sprwke.spr_u2021_;
+         java.lang.Object recoveredValue12 = ((java.util.Hashtable)(recoveredValue11)).get((java.lang.Object)(recoveredValue1));
+         com.spire.presentation.packages.sprwke recoveredValue13 = (com.spire.presentation.packages.sprwke)(recoveredValue12);
+         return (com.spire.presentation.packages.sprwke)(recoveredValue13);
+      }
+   }
 
-    public static sprwke cfr_renamed_4272(int arg0) {
-        Integer n = spriwa.cfr_renamed_279(arg0);
-        if (!cfr_renamed_132.containsKey(n)) {
-            cfr_renamed_132.put(n, new sprwke(arg0));
-        }
-        return (sprwke)cfr_renamed_132.get(n);
-    }
+   @Override
+   public String toString() {
+      String s;
+      int i;
+      if ((i = this.spr_u2540_/* $VF was: spr╀ */().intValue()) >= 0 && i <= 10) {
+         s = spr_u2122_[i];
+      } else {
+         s = "invalid";
+      }
 
-    public String toString() {
-        int n = this.cfr_renamed_97().intValue();
-        String string = n < 0 || n > 10 ? "invalid" : cfr_renamed_107[n];
-        return new StringBuilder().insert(0, spryhs.cfr_renamed_9("l]c]Jn\\`A5\u000f")).append(string).toString();
-    }
+      return new StringBuilder().insert(0, spryhs.spr_u2156__u201C_/* $VF was: spr⅖“ */("l]c]Jn\\`A5\u000f")).append(s).toString();
+   }
 
-    static {
-        String[] stringArray = new String[11];
-        stringArray[0] = sprxpe.cfr_renamed_9("~pxnn}bxb{o");
-        stringArray[1] = spryhs.cfr_renamed_9("DjVL@b_}@bF|J");
-        stringArray[2] = sprxpe.cfr_renamed_9("}J]ds{ldsbmn");
-        stringArray[3] = spryhs.cfr_renamed_9("nIiFcFn[f@algNaHjK");
-        stringArray[4] = sprxpe.cfr_renamed_9("m~nnlx{o{o");
-        stringArray[5] = spryhs.cfr_renamed_9("lJ|\\n[f@a`i`\u007fJ}N{F`A");
-        stringArray[6] = sprxpe.cfr_renamed_9("h{yjbxb}jjnVdro");
-        stringArray[7] = "unknown";
-        stringArray[8] = spryhs.cfr_renamed_9("]jB`Yji}@bl]c");
-        stringArray[9] = sprxpe.cfr_renamed_9("nyw}wg{l{\\w\u007fvoljie");
-        stringArray[10] = spryhs.cfr_renamed_9("nnL@b_}@bF|J");
-        cfr_renamed_107 = stringArray;
-        cfr_renamed_132 = new Hashtable();
-    }
+   static {
+      String[] astring = new String[11];
+      boolean flag = true;
+      astring[0] = sprxpe.spr_u2156__u201C_/* $VF was: spr⅖“ */("~pxnn}bxb{o");
+      astring[1] = spryhs.spr_u2156__u201C_/* $VF was: spr⅖“ */("DjVL@b_}@bF|J");
+      astring[2] = sprxpe.spr_u2156__u201C_/* $VF was: spr⅖“ */("}J]ds{ldsbmn");
+      astring[3] = spryhs.spr_u2156__u201C_/* $VF was: spr⅖“ */("nIiFcFn[f@algNaHjK");
+      astring[4] = sprxpe.spr_u2156__u201C_/* $VF was: spr⅖“ */("m~nnlx{o{o");
+      astring[5] = spryhs.spr_u2156__u201C_/* $VF was: spr⅖“ */("lJ|\\n[f@a`i`\u007fJ}N{F`A");
+      astring[6] = sprxpe.spr_u2156__u201C_/* $VF was: spr⅖“ */("h{yjbxb}jjnVdro");
+      astring[7] = "unknown";
+      astring[8] = spryhs.spr_u2156__u201C_/* $VF was: spr⅖“ */("]jB`Yji}@bl]c");
+      astring[9] = sprxpe.spr_u2156__u201C_/* $VF was: spr⅖“ */("nyw}wg{l{\\w\u007fvoljie");
+      astring[10] = spryhs.spr_u2156__u201C_/* $VF was: spr⅖“ */("nnL@b_}@bF|J");
+      spr_u2122_ = astring;
+   }
 
-    @Override
-    public sprvva cfr_renamed_119() {
-        return this.cfr_renamed_4;
-    }
+   @Override
+   public sprvva spr_u201C_/* $VF was: spr“ */() {
+      return this.spr_u2031_;
+   }
 
-    public static sprwke cfr_renamed_23(Object arg0) {
-        if (arg0 instanceof sprwke) {
-            return (sprwke)arg0;
-        }
-        if (arg0 != null) {
-            return sprwke.cfr_renamed_4272(sprune.cfr_renamed_23(arg0).cfr_renamed_97().intValue());
-        }
-        return null;
-    }
+   public static sprwke spr_u2531__u201C_/* $VF was: spr┱“ */(Object object) {
+      if (object instanceof sprwke) {
+         return (sprwke)object;
+      } else {
+         return object != null ? spr_u2501__u2013_/* $VF was: spr━– */(sprune.spr_u2531__u201C_/* $VF was: spr┱“ */(object).spr_u2540_/* $VF was: spr╀ */().intValue()) : null;
+      }
+   }
+
+
+   private sprwke(int arg0) {
+      super();
+      com.spire.presentation.packages.sprune recoveredValue1 = new com.spire.presentation.packages.sprune((int)(arg0));
+      this.spr_u2031_ = recoveredValue1;
+      return;
+   }
 }
-

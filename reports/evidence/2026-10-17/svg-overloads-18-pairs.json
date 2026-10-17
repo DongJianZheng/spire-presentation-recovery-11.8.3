@@ -1,0 +1,191 @@
+{
+  "status": "PASS_BOUNDED_SVG_OVERLOADS",
+  "sourceRuns": [
+    "full-flow-r3549+runtime-r3551"
+  ],
+  "renderer": "MuPDF1.26.4 RGBA SVG nativecoordinates,XMLSHA rendercache",
+  "rows": [
+    {
+      "batch": "rich-svg-overloads-r3570",
+      "route": "saveToOneSVG-320",
+      "index": 0,
+      "width": 960,
+      "height": 2186,
+      "changedPixels": 0,
+      "originalRgbaSha256": "62d4fea74b854acac2d629988485b6dc4de518ef957ce38461d8d204475f5582",
+      "sourceRgbaSha256": "62d4fea74b854acac2d629988485b6dc4de518ef957ce38461d8d204475f5582"
+    },
+    {
+      "batch": "rich-svg-overloads-r3570",
+      "route": "saveToOneSVGZ-320",
+      "index": 0,
+      "width": 960,
+      "height": 2186,
+      "changedPixels": 0,
+      "originalRgbaSha256": "62d4fea74b854acac2d629988485b6dc4de518ef957ce38461d8d204475f5582",
+      "sourceRgbaSha256": "62d4fea74b854acac2d629988485b6dc4de518ef957ce38461d8d204475f5582"
+    },
+    {
+      "batch": "rich-svg-overloads-r3570",
+      "route": "saveToSVG-320",
+      "index": 0,
+      "width": 960,
+      "height": 720,
+      "changedPixels": 0,
+      "originalRgbaSha256": "121d1bb7d8d540731a69ca632940e82ca5df80bb1e94fb18b92b8002fa6d14ed",
+      "sourceRgbaSha256": "121d1bb7d8d540731a69ca632940e82ca5df80bb1e94fb18b92b8002fa6d14ed"
+    },
+    {
+      "batch": "rich-svg-overloads-r3570",
+      "route": "saveToSVG-default",
+      "index": 0,
+      "width": 960,
+      "height": 720,
+      "changedPixels": 0,
+      "originalRgbaSha256": "0ae3ab69745233e037b9cbca39f20dd6834673f0832c926e815f340bc385ece0",
+      "sourceRgbaSha256": "0ae3ab69745233e037b9cbca39f20dd6834673f0832c926e815f340bc385ece0"
+    },
+    {
+      "batch": "rich-svg-overloads-r3570",
+      "route": "saveToSVG-default",
+      "index": 1,
+      "width": 960,
+      "height": 720,
+      "changedPixels": 0,
+      "originalRgbaSha256": "e1746f59c31ada0fb45e3831791f204860aea3aca14d8851385a8ea87c7773aa",
+      "sourceRgbaSha256": "e1746f59c31ada0fb45e3831791f204860aea3aca14d8851385a8ea87c7773aa"
+    },
+    {
+      "batch": "rich-svg-overloads-r3570",
+      "route": "saveToSVG-default",
+      "index": 2,
+      "width": 960,
+      "height": 720,
+      "changedPixels": 0,
+      "originalRgbaSha256": "121d1bb7d8d540731a69ca632940e82ca5df80bb1e94fb18b92b8002fa6d14ed",
+      "sourceRgbaSha256": "121d1bb7d8d540731a69ca632940e82ca5df80bb1e94fb18b92b8002fa6d14ed"
+    },
+    {
+      "batch": "rich-svg-overloads-r3570",
+      "route": "saveToSVGZ-320",
+      "index": 0,
+      "width": 960,
+      "height": 720,
+      "changedPixels": 0,
+      "originalRgbaSha256": "121d1bb7d8d540731a69ca632940e82ca5df80bb1e94fb18b92b8002fa6d14ed",
+      "sourceRgbaSha256": "121d1bb7d8d540731a69ca632940e82ca5df80bb1e94fb18b92b8002fa6d14ed"
+    },
+    {
+      "batch": "rich-svg-overloads-r3570",
+      "route": "saveToSVGZ-default",
+      "index": 0,
+      "width": 960,
+      "height": 720,
+      "changedPixels": 0,
+      "originalRgbaSha256": "0ae3ab69745233e037b9cbca39f20dd6834673f0832c926e815f340bc385ece0",
+      "sourceRgbaSha256": "0ae3ab69745233e037b9cbca39f20dd6834673f0832c926e815f340bc385ece0"
+    },
+    {
+      "batch": "rich-svg-overloads-r3570",
+      "route": "saveToSVGZ-default",
+      "index": 1,
+      "width": 960,
+      "height": 720,
+      "changedPixels": 0,
+      "originalRgbaSha256": "e1746f59c31ada0fb45e3831791f204860aea3aca14d8851385a8ea87c7773aa",
+      "sourceRgbaSha256": "e1746f59c31ada0fb45e3831791f204860aea3aca14d8851385a8ea87c7773aa"
+    },
+    {
+      "batch": "rich-svg-overloads-r3570",
+      "route": "saveToSVGZ-default",
+      "index": 2,
+      "width": 960,
+      "height": 720,
+      "changedPixels": 0,
+      "originalRgbaSha256": "121d1bb7d8d540731a69ca632940e82ca5df80bb1e94fb18b92b8002fa6d14ed",
+      "sourceRgbaSha256": "121d1bb7d8d540731a69ca632940e82ca5df80bb1e94fb18b92b8002fa6d14ed"
+    },
+    {
+      "batch": "rich-svg-overloads-r3571",
+      "route": "saveToOneSVG-range-0-2",
+      "index": 0,
+      "width": 960,
+      "height": 2186,
+      "changedPixels": 0,
+      "originalRgbaSha256": "62d4fea74b854acac2d629988485b6dc4de518ef957ce38461d8d204475f5582",
+      "sourceRgbaSha256": "62d4fea74b854acac2d629988485b6dc4de518ef957ce38461d8d204475f5582"
+    },
+    {
+      "batch": "rich-svg-overloads-r3571",
+      "route": "saveToOneSVGZ-range-0-2",
+      "index": 0,
+      "width": 960,
+      "height": 2186,
+      "changedPixels": 0,
+      "originalRgbaSha256": "62d4fea74b854acac2d629988485b6dc4de518ef957ce38461d8d204475f5582",
+      "sourceRgbaSha256": "62d4fea74b854acac2d629988485b6dc4de518ef957ce38461d8d204475f5582"
+    },
+    {
+      "batch": "rich-svg-overloads-r3571",
+      "route": "saveToSVG-range-0-2",
+      "index": 0,
+      "width": 960,
+      "height": 720,
+      "changedPixels": 0,
+      "originalRgbaSha256": "0ae3ab69745233e037b9cbca39f20dd6834673f0832c926e815f340bc385ece0",
+      "sourceRgbaSha256": "0ae3ab69745233e037b9cbca39f20dd6834673f0832c926e815f340bc385ece0"
+    },
+    {
+      "batch": "rich-svg-overloads-r3571",
+      "route": "saveToSVG-range-0-2",
+      "index": 1,
+      "width": 960,
+      "height": 720,
+      "changedPixels": 0,
+      "originalRgbaSha256": "e1746f59c31ada0fb45e3831791f204860aea3aca14d8851385a8ea87c7773aa",
+      "sourceRgbaSha256": "e1746f59c31ada0fb45e3831791f204860aea3aca14d8851385a8ea87c7773aa"
+    },
+    {
+      "batch": "rich-svg-overloads-r3571",
+      "route": "saveToSVG-range-0-2",
+      "index": 2,
+      "width": 960,
+      "height": 720,
+      "changedPixels": 0,
+      "originalRgbaSha256": "121d1bb7d8d540731a69ca632940e82ca5df80bb1e94fb18b92b8002fa6d14ed",
+      "sourceRgbaSha256": "121d1bb7d8d540731a69ca632940e82ca5df80bb1e94fb18b92b8002fa6d14ed"
+    },
+    {
+      "batch": "rich-svg-overloads-r3571",
+      "route": "saveToSVGZ-range-0-2",
+      "index": 0,
+      "width": 960,
+      "height": 720,
+      "changedPixels": 0,
+      "originalRgbaSha256": "0ae3ab69745233e037b9cbca39f20dd6834673f0832c926e815f340bc385ece0",
+      "sourceRgbaSha256": "0ae3ab69745233e037b9cbca39f20dd6834673f0832c926e815f340bc385ece0"
+    },
+    {
+      "batch": "rich-svg-overloads-r3571",
+      "route": "saveToSVGZ-range-0-2",
+      "index": 1,
+      "width": 960,
+      "height": 720,
+      "changedPixels": 0,
+      "originalRgbaSha256": "e1746f59c31ada0fb45e3831791f204860aea3aca14d8851385a8ea87c7773aa",
+      "sourceRgbaSha256": "e1746f59c31ada0fb45e3831791f204860aea3aca14d8851385a8ea87c7773aa"
+    },
+    {
+      "batch": "rich-svg-overloads-r3571",
+      "route": "saveToSVGZ-range-0-2",
+      "index": 2,
+      "width": 960,
+      "height": 720,
+      "changedPixels": 0,
+      "originalRgbaSha256": "121d1bb7d8d540731a69ca632940e82ca5df80bb1e94fb18b92b8002fa6d14ed",
+      "sourceRgbaSha256": "121d1bb7d8d540731a69ca632940e82ca5df80bb1e94fb18b92b8002fa6d14ed"
+    }
+  ],
+  "renderedUniqueXml": 4,
+  "scope": "Default separate pages;valid inclusive range0..2;out-of-range320,240 clamping for List/One SVG/SVGZ. int,int are slide indices,not dimensions. Every returned SVG independently decoded and RGBA compared;broader feature/source gates pending"
+}

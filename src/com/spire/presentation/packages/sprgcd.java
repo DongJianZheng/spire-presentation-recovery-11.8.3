@@ -1,7 +1,5 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
+
 
 import com.spire.presentation.packages.sprbc;
 import com.spire.presentation.packages.sprexc;
@@ -20,270 +18,301 @@ import java.io.InputStream;
 import java.io.OutputStream;
 
 public class sprgcd {
-    private long cfr_renamed_272;
-    private sprsc cfr_renamed_145;
-    private int cfr_renamed_114;
-    private sprpxc cfr_renamed_96;
-    private sprkxc cfr_renamed_105;
-    private int cfr_renamed_137;
-    private boolean cfr_renamed_79;
-    private sprgg cfr_renamed_107;
-    private sprpxc cfr_renamed_132;
-    private ByteArrayOutputStream cfr_renamed_102;
-    private sprbc cfr_renamed_93;
-    private sprmc cfr_renamed_86;
-    private static int cfr_renamed_152 = 16384;
-    private InputStream cfr_renamed_112;
-    private sprmc cfr_renamed_119;
-    private OutputStream cfr_renamed_91;
-    private long cfr_renamed_0;
-    private sprbc cfr_renamed_1;
-    private int cfr_renamed_2;
-    private sprmc cfr_renamed_3;
-    private sprbc cfr_renamed_4;
+   private long spr_u2013_;
+   private sprsc spr_uFEFF__u2014_;
+   private int spr_u00AC_;
+   private sprpxc spr_uFE3B_;
+   private sprkxc spr_u203B_;
+   private int spr_u00A7_;
+   private boolean spr_u2046_;
+   private sprgg spr_u2122_;
+   private sprpxc spr_u2021_;
+   private ByteArrayOutputStream spr_u2022_;
+   private sprbc spr_u00AE_;
+   private sprmc spr_u00A9_;
+   private static int spr_u2019_ = 16384;
+   private InputStream spr_u00B6_;
+   private sprmc spr_u201C_;
+   private OutputStream spr_u2018_;
+   private long spr_u2020_;
+   private sprbc spr_u2026_;
+   private int spr_u203C_;
+   private sprmc spr_u201D_;
+   private sprbc spr_u2031_ = null;
 
-    public sprpxc cfr_renamed_3079() {
-        return this.cfr_renamed_96;
-    }
+   public sprpxc spr_u232E__uFE3B_/* $VF was: spr⌮︻ */() {
+      return this.spr_uFE3B_;
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public void cfr_renamed_2797(sprsc sprsc2) {
-        void arg0;
+   public void spr_u252F_/* $VF was: spr┯ */(sprsc sprsc) {
+      this.spr_uFEFF__u2014_ = sprsc;
+      this.spr_u2122_ = new sprkvc();
+      this.spr_u2122_.spr_u252F_/* $VF was: spr┯ */(sprsc);
+   }
+
+   public void spr_u2018__uFE3B_/* $VF was: spr‘︻ */(int i) {
+      this.spr_u00A7_ = i;
+      this.spr_u00AC_ = this.spr_u00A7_ + 1024;
+      this.spr_u203C_ = this.spr_u00AC_ + 1024;
+   }
+
+   public void spr_u2538__uFE3B_/* $VF was: spr┸︻ */(sprpxc sprpxc) {
+      this.spr_uFE3B_ = sprpxc;
+   }
+
+   public void spr_u257B__uFE34_/* $VF was: spr╻︴ */(byte[] abyte, int i, int j) {
+      this.spr_u2122_.spr_u2449_/* $VF was: spr⑉ */(abyte, i, j);
+   }
+
+   public void spr_u258B__uFE34_/* $VF was: spr▋︴ */() throws IOException {
+      if (this.spr_u2031_ != null && this.spr_u201D_ != null) {
+         this.spr_u00AE_ = this.spr_u2031_;
+         this.spr_u00A9_ = this.spr_u201D_;
+         this.spr_u2020_ = 0L;
+      } else {
+         throw new spryad((short)40);
+      }
+   }
+
+   public void spr_u233C__uFE3B_/* $VF was: spr⌼︻ */(boolean i) {
+      this.spr_u2046_ = (boolean)i;
+   }
+
+   public void spr_u250D__uFE3B_/* $VF was: spr┍︻ */() throws IOException {
+      if (this.spr_u2031_ != null && this.spr_u201D_ != null) {
+         this.spr_u2026_ = this.spr_u2031_;
+         this.spr_u201C_ = this.spr_u201D_;
+         this.spr_u2013_ = 0L;
+      } else {
+         throw new spryad((short)40);
+      }
+   }
+
+   public void spr_u2514__uFE34_/* $VF was: spr└︴ */(short i, byte[] abyte, int j, int k) throws IOException {
+      if (this.spr_u2021_ != null) {
+         spr_u2031__uFE3B_/* $VF was: spr‱︻ */((short)i, (short)80);
+         spr_u2583__uFE34_/* $VF was: spr▃︴ */(k, this.spr_u00A7_, (short)80);
+         if (k < 1 && i != 23) {
+            throw new spryad((short)80);
+         }
+
+         if (i == 22) {
+            this.spr_u257B__uFE34_/* $VF was: spr╻︴ */(abyte, j, k);
+         }
+
+         OutputStream outputstream;
+         byte[] abyte1;
+         byte[] abyte4;
+         if ((outputstream = this.spr_u2026_.spr_u2512__uFEFF__u2014_/* $VF was: spr┒﻿— */(this.spr_u2022_)) == this.spr_u2022_) {
+            abyte4 = abyte1 = this.spr_u201C_.spr_u215F_/* $VF was: spr⅟ */(this.spr_u2013_++, (short)i, abyte, j, k);
+         } else {
+            outputstream.write(abyte, j, k);
+            outputstream.flush();
+            byte[] abyte2;
+            spr_u2583__uFE34_/* $VF was: spr▃︴ */((abyte2 = this.spr_u2540__uFE34_/* $VF was: spr╀︴ */()).length, k + 1024, (short)80);
+            abyte4 = abyte1 = this.spr_u201C_.spr_u215F_/* $VF was: spr⅟ */(this.spr_u2013_++, (short)i, abyte2, 0, abyte2.length);
+         }
+
+         spr_u2583__uFE34_/* $VF was: spr▃︴ */(abyte4.length, this.spr_u203C_, (short)80);
+         abyte4 = new byte[abyte1.length + 5];
+         boolean flag = true;
+         byte[] abyte3 = abyte4;
+         sprzsc.spr_u2102__u2023_/* $VF was: sprℂ‣ */((short)i, abyte3, 0);
+         sprzsc.spr_uFEFF__u2014__u2023_/* $VF was: spr﻿—‣ */(this.spr_u2021_, abyte3, 1);
+         sprzsc.spr_u2545__u2023_/* $VF was: spr╅‣ */(abyte1.length, abyte3, 3);
+         System.arraycopy(abyte1, 0, abyte3, 5, abyte1.length);
+         this.spr_u2018_.write(abyte3);
+         this.spr_u2018_.flush();
+      }
+   }
+
+   // $VF: Handled exception range with multiple entry points by splitting it
+   // $VF: Duplicated exception handlers to handle obfuscated exceptions
+   public void spr_u250C__uFE3B_() {
+      tryExitrecoveredValue0: {
+try {
+         java.io.InputStream recoveredValue1 = ((com.spire.presentation.packages.sprgcd)(this)).spr_u00B6_;
+         ((java.io.InputStream)(recoveredValue1)).close();
+         
+         break tryExitrecoveredValue0;
+      } catch (java.io.IOException recoveredValue3) {
+         try {
+            java.io.OutputStream recoveredValue4 = ((com.spire.presentation.packages.sprgcd)(this)).spr_u2018_;
+            ((java.io.OutputStream)(recoveredValue4)).close();
+            return;
+         } catch (java.io.IOException recoveredValue5) {
+            return;
+         }
+      }
+      }
+      try {
+         java.io.OutputStream recoveredValue6 = ((com.spire.presentation.packages.sprgcd)(this)).spr_u2018_;
+         ((java.io.OutputStream)(recoveredValue6)).close();
+         return;
+      } catch (java.io.IOException recoveredValue7) {
+         return;
+      }
+   }
+
+   public void spr_u25A0__uFE34_/* $VF was: spr■︴ */() {
+      this.spr_u2122_ = this.spr_u2122_.spr_u2535_/* $VF was: spr┵ */();
+   }
+
+   public sprgcd(sprkxc sprkxc, InputStream inputstream, OutputStream outputstream) {
+      this.spr_u00AE_ = null;
+      this.spr_u2026_ = null;
+      this.spr_u201D_ = null;
+      this.spr_u00A9_ = null;
+      this.spr_u201C_ = null;
+      this.spr_u2020_ = 0L;
+      this.spr_u2013_ = 0L;
+      this.spr_u2022_ = new ByteArrayOutputStream();
+      this.spr_uFEFF__u2014_ = null;
+      this.spr_u2122_ = null;
+      this.spr_uFE3B_ = null;
+      this.spr_u2021_ = null;
+      this.spr_u2046_ = true;
+      this.spr_u203B_ = sprkxc;
+      this.spr_u00B6_ = inputstream;
+      this.spr_u2018_ = outputstream;
+      this.spr_u00AE_ = new sprtwc();
+      this.spr_u2026_ = this.spr_u00AE_;
+      this.spr_u00A9_ = new sprexc(this.spr_uFEFF__u2014_);
+      this.spr_u201C_ = this.spr_u00A9_;
+      this.spr_u2018__uFE3B_/* $VF was: spr‘︻ */(spr_u2019_);
+   }
+
+   public sprgg spr_u2542__uFE34_/* $VF was: spr╂︴ */() {
+      sprgg sprgg = this.spr_u2122_;
+      this.spr_u2122_ = this.spr_u2122_.spr_u201C__uFEFF__u2014_/* $VF was: spr“﻿— */();
+      return sprgg;
+   }
+
+   public void spr_u254B__uFE34_/* $VF was: spr╋︴ */(sprbc sprbc, sprmc sprmc) {
+      this.spr_u2031_ = sprbc;
+      this.spr_u201D_ = sprmc;
+   }
+
+   public sprgg spr_u252F__uFE3B_/* $VF was: spr┯︻ */() {
+      return this.spr_u2122_;
+   }
+
+   public byte[] spr_u21AE__uFE3B_/* $VF was: spr↮︻ */(short i, InputStream inputstream, int j) throws IOException {
+      spr_u2583__uFE34_/* $VF was: spr▃︴ */(j, this.spr_u203C_, (short)22);
+      byte[] abyte = sprzsc.spr_u2511__u2023_/* $VF was: spr┑‣ */(j, inputstream);
+      byte[] abyte1;
+      spr_u2583__uFE34_/* $VF was: spr▃︴ */((abyte1 = this.spr_u00A9_.spr_u2122__uFEFF__u2014_/* $VF was: spr™﻿— */(this.spr_u2020_++, (short)i, abyte, 0, abyte.length)).length, this.spr_u00AC_, (short)22);
+      OutputStream outputstream;
+      if ((outputstream = this.spr_u00AE_.spr_u252C__uFEFF__u2014_/* $VF was: spr┬﻿— */(this.spr_u2022_)) != this.spr_u2022_) {
+         outputstream.write(abyte1, 0, abyte1.length);
+         outputstream.flush();
+         abyte1 = this.spr_u2540__uFE34_/* $VF was: spr╀︴ */();
+      }
+
+      spr_u2583__uFE34_/* $VF was: spr▃︴ */(abyte1.length, this.spr_u00A7_, (short)30);
+      if (abyte1.length < 1 && i != 23) {
+         throw new spryad((short)47);
+      } else {
+         return abyte1;
+      }
+   }
+
+   public boolean spr_u222E__uFE3B_/* $VF was: spr∮︻ */() throws IOException {
+      byte[] abyte;
+      if ((abyte = sprzsc.spr_u233B__u2023_/* $VF was: spr⌻‣ */(5, this.spr_u00B6_)) == null) {
+         return false;
+      }
+
+      short short1;
+      byte[] abyte2;
+      label25: {
+         spr_u2031__uFE3B_/* $VF was: spr‱︻ */(short1 = sprzsc.spr_u224C__u2023_/* $VF was: spr≌‣ */(abyte, 0), (short)10);
+         if (!this.spr_u2046_) {
+            if ((sprzsc.spr_u2535__u2023_/* $VF was: spr┵‣ */(abyte, 1) & -256) != 768) {
+               throw new spryad((short)47);
+            }
+         } else {
+            sprpxc sprpxc = sprzsc.spr_u2120__u2023_/* $VF was: spr℠‣ */(abyte, 1);
+            if (this.spr_uFE3B_ == null) {
+               abyte2 = abyte;
+               this.spr_uFE3B_ = sprpxc;
+               break label25;
+            }
+
+            if (!sprpxc.spr_u2595__uFE34_/* $VF was: spr▕︴ */(this.spr_uFE3B_)) {
+               throw new spryad((short)47);
+            }
+         }
+
+         abyte2 = abyte;
+      }
+
+      int i = sprzsc.spr_u2154__u2022_/* $VF was: spr⅔• */(abyte2, 3);
+      byte[] abyte1 = this.spr_u21AE__uFE3B_/* $VF was: spr↮︻ */(short1, this.spr_u00B6_, i);
+      this.spr_u203B_.spr_u250D__u2023_/* $VF was: spr┍‣ */(short1, abyte1, 0, abyte1.length);
+      return true;
+   }
+
+   public int spr_u2525__uFE3B_/* $VF was: spr┥︻ */() {
+      return this.spr_u00A7_;
+   }
+
+   public void spr_u222D__u00AE_/* $VF was: spr∭® */() throws IOException {
+      this.spr_u2018_.flush();
+   }
+
+   public void spr_u233B__uFE34_/* $VF was: spr⌻︴ */(sprpxc sprpxc) {
+      this.spr_u2021_ = sprpxc;
+   }
+
+   public void spr_u2543__uFE34_() throws java.io.IOException {
+      com.spire.presentation.packages.sprbc recoveredValue0 = this.spr_u00AE_;
+      com.spire.presentation.packages.sprbc recoveredValue1 = this.spr_u2031_;
+      if (((java.lang.Object)(recoveredValue0)) != ((java.lang.Object)(recoveredValue1))) {
+         com.spire.presentation.packages.spryad recoveredValue3 = new com.spire.presentation.packages.spryad((short)((short)(40)));
+         throw recoveredValue3;
+      } else {
+         com.spire.presentation.packages.sprbc recoveredValue4 = this.spr_u2026_;
+         com.spire.presentation.packages.sprbc recoveredValue5 = this.spr_u2031_;
+         if (((java.lang.Object)(recoveredValue4)) != ((java.lang.Object)(recoveredValue5))) {
+            com.spire.presentation.packages.spryad recoveredValue7 = new com.spire.presentation.packages.spryad((short)((short)(40)));
+            throw recoveredValue7;
+         } else {
+            com.spire.presentation.packages.sprmc recoveredValue8 = this.spr_u00A9_;
+            com.spire.presentation.packages.sprmc recoveredValue9 = this.spr_u201D_;
+            if (((java.lang.Object)(recoveredValue8)) != ((java.lang.Object)(recoveredValue9))) {
+               com.spire.presentation.packages.spryad recoveredValue11 = new com.spire.presentation.packages.spryad((short)((short)(40)));
+               throw recoveredValue11;
+            } else {
+               com.spire.presentation.packages.sprmc recoveredValue12 = this.spr_u201C_;
+               com.spire.presentation.packages.sprmc recoveredValue13 = this.spr_u201D_;
+               if (((java.lang.Object)(recoveredValue12)) == ((java.lang.Object)(recoveredValue13))) {
+                  this.spr_u2031_ = null;
+                  this.spr_u201D_ = null;
+                  return;
+               } else {
+                  com.spire.presentation.packages.spryad recoveredValue15 = new com.spire.presentation.packages.spryad((short)((short)(40)));
+                  throw recoveredValue15;
+               }
+            }
+         }
+      }
+   }
+
+   private static void spr_u2583__uFE34_(int arg0, int arg1, short arg2) throws IOException {
+      if (arg0 > arg1) {
+         throw new spryad((short)arg2);
+      }
+   }
+
+   private /* synthetic */ byte[] spr_u2540__uFE34_() {
         sprgcd sprgcd2 = this;
-        sprgcd2.cfr_renamed_145 = sprsc2;
-        sprgcd2.cfr_renamed_107 = new sprkvc();
-        this.cfr_renamed_107.cfr_renamed_2797((sprsc)arg0);
-    }
-
-    public void cfr_renamed_2838(int arg0) {
-        sprgcd sprgcd2 = this;
-        sprgcd2.cfr_renamed_137 = arg0;
-        sprgcd2.cfr_renamed_114 = sprgcd2.cfr_renamed_137 + 1024;
-        sprgcd2.cfr_renamed_2 = sprgcd2.cfr_renamed_114 + 1024;
-    }
-
-    public void cfr_renamed_2825(sprpxc arg0) {
-        this.cfr_renamed_96 = arg0;
-    }
-
-    public void cfr_renamed_2946(byte[] arg0, int arg1, int arg2) {
-        this.cfr_renamed_107.cfr_renamed_1197(arg0, arg1, arg2);
-    }
-
-    public void cfr_renamed_2914() throws IOException {
-        if (this.cfr_renamed_4 == null || this.cfr_renamed_3 == null) {
-            throw new spryad(40);
-        }
-        sprgcd sprgcd2 = this;
-        sprgcd2.cfr_renamed_93 = sprgcd2.cfr_renamed_4;
-        sprgcd2.cfr_renamed_86 = sprgcd2.cfr_renamed_3;
-        this.cfr_renamed_0 = 0L;
-    }
-
-    private /* synthetic */ byte[] cfr_renamed_3080() {
-        sprgcd sprgcd2 = this;
-        byte[] byArray = sprgcd2.cfr_renamed_102.toByteArray();
-        sprgcd2.cfr_renamed_102.reset();
+        byte[] byArray = sprgcd2.spr_u2022_.toByteArray();
+        sprgcd2.spr_u2022_.reset();
         return byArray;
     }
 
-    public void cfr_renamed_2827(boolean arg0) {
-        this.cfr_renamed_79 = arg0;
-    }
-
-    public void cfr_renamed_2921() throws IOException {
-        if (this.cfr_renamed_4 == null || this.cfr_renamed_3 == null) {
-            throw new spryad(40);
-        }
-        sprgcd sprgcd2 = this;
-        sprgcd2.cfr_renamed_1 = sprgcd2.cfr_renamed_4;
-        sprgcd2.cfr_renamed_119 = sprgcd2.cfr_renamed_3;
-        this.cfr_renamed_272 = 0L;
-    }
-
-    public void cfr_renamed_2907(short arg0, byte[] arg1, int arg2, int arg3) throws IOException {
-        byte[] byArray;
-        byte[] byArray2;
-        byte[] byArray3;
-        if (this.cfr_renamed_132 == null) {
-            return;
-        }
-        sprgcd.cfr_renamed_3081(arg0, (short)80);
-        sprgcd.cfr_renamed_3082(arg3, this.cfr_renamed_137, (short)80);
-        if (arg3 < 1 && arg0 != 23) {
-            throw new spryad(80);
-        }
-        if (arg0 == 22) {
-            this.cfr_renamed_2946(arg1, arg2, arg3);
-        }
-        sprgcd sprgcd2 = this;
-        OutputStream outputStream = sprgcd2.cfr_renamed_1.cfr_renamed_2950(sprgcd2.cfr_renamed_102);
-        if (outputStream == this.cfr_renamed_102) {
-            byArray2 = byArray3 = this.cfr_renamed_119.cfr_renamed_2771(this.cfr_renamed_272++, arg0, arg1, arg2, arg3);
-        } else {
-            OutputStream outputStream2 = outputStream;
-            outputStream2.write(arg1, arg2, arg3);
-            outputStream2.flush();
-            byArray = this.cfr_renamed_3080();
-            sprgcd.cfr_renamed_3082(byArray.length, arg3 + 1024, (short)80);
-            byArray2 = byArray3 = this.cfr_renamed_119.cfr_renamed_2771(this.cfr_renamed_272++, arg0, byArray, 0, byArray.length);
-        }
-        sprgcd.cfr_renamed_3082(byArray2.length, this.cfr_renamed_2, (short)80);
-        byArray = new byte[byArray3.length + 5];
-        sprzsc.cfr_renamed_2693(arg0, byArray, 0);
-        sprzsc.cfr_renamed_2702(this.cfr_renamed_132, byArray, 1);
-        sprzsc.cfr_renamed_2679(byArray3.length, byArray, 3);
-        System.arraycopy(byArray3, 0, byArray, 5, byArray3.length);
-        sprgcd sprgcd3 = this;
-        sprgcd3.cfr_renamed_91.write(byArray);
-        sprgcd3.cfr_renamed_91.flush();
-    }
-
-    /*
-     * Unable to fully structure code
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    public void cfr_renamed_2949() {
-        try {
-            this.cfr_renamed_112.close();
-            v0 = this;
-            ** GOTO lbl8
-        }
-        catch (IOException var1_1) {
-            try {
-                v0 = this;
-lbl8:
-                // 2 sources
-
-                v0.cfr_renamed_91.close();
-                return;
-            }
-            catch (IOException var1_2) {
-                return;
-            }
-        }
-    }
-
-    public void cfr_renamed_2841() {
-        this.cfr_renamed_107 = this.cfr_renamed_107.cfr_renamed_2957();
-    }
-
-    public sprgcd(sprkxc arg0, InputStream arg1, OutputStream arg2) {
-        sprgcd sprgcd2 = this;
-        sprgcd sprgcd3 = this;
-        sprgcd sprgcd4 = this;
-        sprgcd sprgcd5 = this;
-        sprgcd sprgcd6 = this;
-        sprgcd sprgcd7 = this;
-        sprgcd sprgcd8 = this;
-        sprgcd sprgcd9 = this;
-        this.cfr_renamed_4 = null;
-        sprgcd9.cfr_renamed_93 = null;
-        sprgcd9.cfr_renamed_1 = null;
-        sprgcd8.cfr_renamed_3 = null;
-        sprgcd8.cfr_renamed_86 = null;
-        sprgcd7.cfr_renamed_119 = null;
-        sprgcd7.cfr_renamed_0 = 0L;
-        this.cfr_renamed_272 = 0L;
-        sprgcd sprgcd10 = this;
-        sprgcd10.cfr_renamed_102 = new ByteArrayOutputStream();
-        sprgcd6.cfr_renamed_145 = null;
-        sprgcd6.cfr_renamed_107 = null;
-        sprgcd5.cfr_renamed_96 = null;
-        sprgcd5.cfr_renamed_132 = null;
-        sprgcd4.cfr_renamed_79 = true;
-        sprgcd4.cfr_renamed_105 = arg0;
-        sprgcd3.cfr_renamed_112 = arg1;
-        sprgcd2.cfr_renamed_91 = arg2;
-        sprgcd3.cfr_renamed_93 = new sprtwc();
-        sprgcd2.cfr_renamed_1 = sprgcd2.cfr_renamed_93;
-        sprgcd2.cfr_renamed_119 = sprgcd2.cfr_renamed_86 = new sprexc(this.cfr_renamed_145);
-        sprgcd2.cfr_renamed_2838(cfr_renamed_152);
-    }
-
-    public sprgg cfr_renamed_2861() {
-        sprgcd sprgcd2 = this;
-        sprgg sprgg2 = sprgcd2.cfr_renamed_107;
-        sprgcd2.cfr_renamed_107 = sprgcd2.cfr_renamed_107.cfr_renamed_2958();
-        return sprgg2;
-    }
-
-    /*
-     * WARNING - void declaration
-     */
-    public void cfr_renamed_2859(sprbc sprbc2, sprmc sprmc2) {
-        void arg0;
-        sprgcd sprgcd2 = this;
-        sprgcd2.cfr_renamed_4 = arg0;
-        sprgcd2.cfr_renamed_3 = sprmc2;
-    }
-
-    public sprgg cfr_renamed_2881() {
-        return this.cfr_renamed_107;
-    }
-
-    public byte[] cfr_renamed_3083(short arg0, InputStream arg1, int arg2) throws IOException {
-        sprgcd.cfr_renamed_3082(arg2, this.cfr_renamed_2, (short)22);
-        byte[] byArray = sprzsc.cfr_renamed_2632(arg2, arg1);
-        byte[] byArray2 = this.cfr_renamed_86.cfr_renamed_2776(this.cfr_renamed_0++, arg0, byArray, 0, byArray.length);
-        sprgcd.cfr_renamed_3082(byArray2.length, this.cfr_renamed_114, (short)22);
-        sprgcd sprgcd2 = this;
-        OutputStream outputStream = sprgcd2.cfr_renamed_93.cfr_renamed_2951(sprgcd2.cfr_renamed_102);
-        if (outputStream != this.cfr_renamed_102) {
-            outputStream.write(byArray2, 0, byArray2.length);
-            outputStream.flush();
-            byArray2 = this.cfr_renamed_3080();
-        }
-        sprgcd.cfr_renamed_3082(byArray2.length, this.cfr_renamed_137, (short)30);
-        if (byArray2.length < 1 && arg0 != 23) {
-            throw new spryad(47);
-        }
-        return byArray2;
-    }
-
-    /*
-     * Unable to fully structure code
-     */
-    public boolean cfr_renamed_2933() throws IOException {
-        block5: {
-            var1_1 = sprzsc.cfr_renamed_2670(5, this.cfr_renamed_112);
-            if (var1_1 == null) {
-                return false;
-            }
-            var2_2 = sprzsc.cfr_renamed_2762(var1_1, 0);
-            sprgcd.cfr_renamed_3081(var2_2, (short)10);
-            if (this.cfr_renamed_79) break block5;
-            var3_3 = sprzsc.cfr_renamed_2734(var1_1, 1);
-            if ((var3_3 & -256) != 768) {
-                throw new spryad(47);
-            }
-            ** GOTO lbl19
-        }
-        var3_4 = sprzsc.cfr_renamed_2767(var1_1, 1);
-        if (this.cfr_renamed_96 == null) {
-            v0 = var1_1;
-            this.cfr_renamed_96 = var3_4;
-        } else {
-            if (!var3_4.cfr_renamed_3084(this.cfr_renamed_96)) {
-                throw new spryad(47);
-            }
-lbl19:
-            // 3 sources
-
-            v0 = var1_1;
-        }
-        var3_5 = sprzsc.cfr_renamed_2705(v0, 3);
-        v1 = this;
-        var4_6 = v1.cfr_renamed_3083(var2_2, v1.cfr_renamed_112, var3_5);
-        v1.cfr_renamed_105.cfr_renamed_2922(var2_2, var4_6, 0, var4_6.length);
-        return true;
-    }
-
-    private static /* synthetic */ void cfr_renamed_3081(short arg0, short arg1) throws IOException {
+   private static /* synthetic */ void spr_u2031__uFE3B_(short arg0, short arg1) throws IOException {
         switch (arg0) {
             case 20: 
             case 21: 
@@ -295,41 +324,4 @@ lbl19:
         }
         throw new spryad(arg1);
     }
-
-    private static /* synthetic */ void cfr_renamed_3082(int arg0, int arg1, short arg2) throws IOException {
-        if (arg0 > arg1) {
-            throw new spryad(arg2);
-        }
-    }
-
-    public int cfr_renamed_2917() {
-        return this.cfr_renamed_137;
-    }
-
-    public void cfr_renamed_2947() throws IOException {
-        this.cfr_renamed_91.flush();
-    }
-
-    public void cfr_renamed_2826(sprpxc arg0) {
-        this.cfr_renamed_132 = arg0;
-    }
-
-    public void cfr_renamed_2934() throws IOException {
-        block3: {
-            block2: {
-                sprgcd sprgcd2 = this;
-                if (sprgcd2.cfr_renamed_93 != sprgcd2.cfr_renamed_4) break block2;
-                sprgcd sprgcd3 = this;
-                if (sprgcd3.cfr_renamed_1 != sprgcd3.cfr_renamed_4) break block2;
-                sprgcd sprgcd4 = this;
-                if (sprgcd4.cfr_renamed_86 != sprgcd4.cfr_renamed_3) break block2;
-                sprgcd sprgcd5 = this;
-                if (sprgcd5.cfr_renamed_119 == sprgcd5.cfr_renamed_3) break block3;
-            }
-            throw new spryad(40);
-        }
-        this.cfr_renamed_4 = null;
-        this.cfr_renamed_3 = null;
-    }
 }
-

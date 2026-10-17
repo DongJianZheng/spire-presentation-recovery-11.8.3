@@ -1,88 +1,95 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprarg;
-import com.spire.presentation.packages.sprcbh;
-import com.spire.presentation.packages.sprdlca;
-import com.spire.presentation.packages.sprkoe;
-import com.spire.presentation.packages.spronk;
-import com.spire.presentation.packages.spruvg;
 import java.io.ByteArrayOutputStream;
 import java.io.IOException;
 import java.io.InputStream;
 
 public class sprogk {
-    public static sprarg cfr_renamed_9633(InputStream arg0, int arg1) throws IOException {
-        sprcbh sprcbh2;
-        sprcbh sprcbh3 = sprarg.cfr_renamed_7843();
-        if (sprogk.cfr_renamed_9645(arg0)) {
-            String string;
-            ByteArrayOutputStream byteArrayOutputStream = new ByteArrayOutputStream();
-            String string2 = null;
-            do {
-                sprogk.cfr_renamed_9646(arg0, ':', byteArrayOutputStream);
-                String string3 = sprkoe.cfr_renamed_184(byteArrayOutputStream.toByteArray()).trim();
-                int n = sprogk.cfr_renamed_9647(string3);
-                if (n == -1) {
-                    string = string3;
-                    continue;
-                }
-                sprcbh3.cfr_renamed_9648(new spruvg(string2, string3.substring(0, n)));
-                string = string3.substring(n).trim();
-            } while (!string.equalsIgnoreCase("Key"));
-            sprcbh2 = sprcbh3;
-        } else {
-            sprcbh2 = sprcbh3;
-        }
-        sprcbh2.cfr_renamed_9649(spronk.cfr_renamed_9633(arg0, arg1));
-        return sprcbh3.cfr_renamed_1451();
-    }
+   public static sprarg spr_u257A__u2440_/* $VF was: spr╺⑀ */(InputStream inputstream, int i) throws IOException {
+      sprcbh sprcbhx = sprarg.spr_u244A__u232C_/* $VF was: spr⑊⌬ */();
+      sprcbh sprcbhx__local10_14 = sprcbhx;
+      if (spr_u2243__u2440_/* $VF was: spr≃⑀ */(inputstream)) {
+         ByteArrayOutputStream bytearrayoutputstream = new ByteArrayOutputStream();
+         String s = null;
 
-    private static /* synthetic */ int cfr_renamed_9647(String arg0) {
-        int n;
-        if (arg0.length() == 0) {
-            return -1;
-        }
-        int n2 = n = arg0.length() - 1;
-        while (n2 >= 0) {
-            if (arg0.charAt(n) <= ' ') {
-                return n;
+         do {
+            spr_u2153__u2440_/* $VF was: spr⅓⑀ */(inputstream, ':', bytearrayoutputstream);
+            String s1;
+            int j;
+            if ((j = spr_u2511__u2444_/* $VF was: spr┑⑄ */(s1 = sprkoe.spr_u25D1__u2019_/* $VF was: spr◑’ */(bytearrayoutputstream.toByteArray()).trim())) == -1) {
+               s = s1;
+            } else {
+               sprcbhx__local10_14.spr_u2593__u232C_/* $VF was: spr▓⌬ */(new spruvg(s, s1.substring(0, j)));
+               s = s1.substring(j).trim();
             }
-            n2 = --n;
-        }
-        return -1;
-    }
+         } while (!s.equalsIgnoreCase("Key"));
 
-    /*
-     * WARNING - void declaration
-     */
-    private static /* synthetic */ void cfr_renamed_9646(InputStream inputStream, char c, ByteArrayOutputStream byteArrayOutputStream) throws IOException {
-        int n;
-        void arg2;
-        InputStream inputStream2 = inputStream;
-        arg2.reset();
-        while ((n = inputStream2.read()) > -1) {
-            InputStream arg0;
-            void arg1;
-            if (n == arg1) {
-                return;
+      } else {
+      }
+
+      sprcbhx__local10_14.spr_u2109__u232B_/* $VF was: spr℉⌫ */(spronk.spr_u257A__u2440_/* $VF was: spr╺⑀ */(inputstream, i));
+      return sprcbhx__local10_14.spr_u2535__u2013_/* $VF was: spr┵– */();
+   }
+
+   public static boolean spr_u2243__u2440_/* $VF was: spr≃⑀ */(InputStream inputstream) throws IOException {
+      if (!inputstream.markSupported()) {
+         throw new IOException(sprdlca.spr_u2156__u201C_/* $VF was: spr⅖“ */("TpMkI>NjO{\\s\u001dsHmI>NkMnRlI>P\u007fOu"));
+      }
+
+      inputstream.mark(1);
+      int i = inputstream.read();
+      inputstream.reset();
+      return i != 40;
+   }
+
+   private static int spr_u2511__u2444_(java.lang.String arg0) {
+      int recoveredValue0 = ((java.lang.String)(arg0)).length();
+      if (recoveredValue0 != 0) {
+         int recoveredValue1 = ((java.lang.String)(arg0)).length();
+         int recoveredValue2 = (recoveredValue1 - 1);
+         int recoveredValue3 = recoveredValue2;
+         int recoveredValue4 = (int)(recoveredValue3);
+         int recoveredValue5 = (int)(recoveredValue2);
+         looprecoveredValue6: while (true) {
+            if (recoveredValue5 < 0) {
+               return (int)(-1);
+            } else {
+               char recoveredValue7 = ((java.lang.String)(arg0)).charAt((int)(recoveredValue4));
+               if (recoveredValue7 > 32) {
+                  int recoveredValue8 = recoveredValue4 + (-1);
+                  int recoveredValue9 = (int)(recoveredValue8);
+                  int recoveredValue10 = (int)(recoveredValue8);
+                  recoveredValue4 = recoveredValue9;
+                  recoveredValue5 = recoveredValue10;
+                  continue looprecoveredValue6;
+               } else {
+                  return (int)(recoveredValue4);
+               }
             }
-            arg2.write(n);
-            inputStream2 = arg0;
-        }
-    }
+         }
+      } else {
+         return (int)(-1);
+      }
+   }
 
-    public static boolean cfr_renamed_9645(InputStream arg0) throws IOException {
-        if (!arg0.markSupported()) {
-            throw new IOException(sprdlca.cfr_renamed_9("TpMkI>NjO{\\s\u001dsHmI>NkMnRlI>P\u007fOu"));
-        }
-        InputStream inputStream = arg0;
-        inputStream.mark(1);
-        int n = inputStream.read();
-        inputStream.reset();
-        return n != 40;
-    }
+   private static void spr_u2153__u2440_(java.io.InputStream arg0, char arg1, java.io.ByteArrayOutputStream arg2) throws java.io.IOException {
+      ((java.io.ByteArrayOutputStream)(arg2)).reset();
+      java.io.InputStream recoveredValue0 = (java.io.InputStream)(arg0);
+      looprecoveredValue1: while (true) {
+         int recoveredValue2 = ((java.io.InputStream)(recoveredValue0)).read();
+         int recoveredValue3 = recoveredValue2;
+         if (recoveredValue2 <= -1) {
+            return;
+         } else {
+            if (recoveredValue3 != arg1) {
+               ((java.io.ByteArrayOutputStream)(arg2)).write((int)(recoveredValue3));
+               java.io.InputStream recoveredValue4 = (java.io.InputStream)(arg0);
+               recoveredValue0 = recoveredValue4;
+               continue looprecoveredValue1;
+            } else {
+               return;
+            }
+         }
+      }
+   }
 }
-

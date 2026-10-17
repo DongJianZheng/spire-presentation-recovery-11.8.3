@@ -1,16 +1,8 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.spreuh;
-import com.spire.presentation.packages.sprfk;
-
-public abstract class sprqqh
-implements sprfk {
-    @Override
-    public spreuh cfr_renamed_8701(int arg0) {
-        return this.cfr_renamed_4272(arg0);
-    }
+public abstract class sprqqh implements sprfk {
+   @Override
+   public spreuh spr_u00B6__u2013_/* $VF was: spr¶– */(int i) {
+      return this.spr_u2501__u2013_/* $VF was: spr━– */(i);
+   }
 }
-

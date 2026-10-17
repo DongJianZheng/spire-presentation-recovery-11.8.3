@@ -1,13 +1,10 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
 public interface sprmm {
-    public boolean cfr_renamed_3228();
+   boolean spr_u2545__uFEFF__u2014_/* $VF was: spr╅﻿— */();
 
-    public String toString();
+   @Override
+   String toString();
 
-    public Throwable cfr_renamed_3223();
+   Throwable spr_u2533__uFEFF__u2014_/* $VF was: spr┳﻿— */();
 }
-

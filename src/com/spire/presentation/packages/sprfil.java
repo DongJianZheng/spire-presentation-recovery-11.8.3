@@ -1,63 +1,57 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprbj;
-import com.spire.presentation.packages.sprcv;
-import com.spire.presentation.packages.spreuh;
-import com.spire.presentation.packages.sprfe;
-import com.spire.presentation.packages.sprfma;
-import com.spire.presentation.packages.sprmvh;
-import com.spire.presentation.packages.sprnzk;
-import com.spire.presentation.packages.sprqxk;
-import com.spire.presentation.packages.sprscl;
-import com.spire.presentation.packages.sprzbr;
-import com.spire.presentation.packages.sprzph;
 import java.math.BigInteger;
 
-public class sprfil
-implements sprcv {
-    private BigInteger cfr_renamed_3;
-    private sprnzk cfr_renamed_4;
+public class sprfil implements sprcv {
+   private BigInteger spr_u201D_;
+   private sprnzk spr_u2031_;
 
-    public sprfe cfr_renamed_3284() {
-        return new sprzph();
-    }
+   public sprfe spr_u257D__uFE34_/* $VF was: spr╽︴ */() {
+      return new sprzph();
+   }
 
-    @Override
-    public void cfr_renamed_5692(sprbj arg0) {
-        if (!(arg0 instanceof sprnzk)) {
-            throw new IllegalArgumentException(sprfma.cfr_renamed_9("x\fm:_#T,v*D\u001f\\=\\\"X;X=No\\=XoO*L:T=X+\u001d)R=\u001d)T7X+\u001d;O.S<[ O\"\u0013"));
-        }
-        this.cfr_renamed_4 = (sprnzk)arg0;
-    }
+   @Override
+   public void spr_u2547__u2013_/* $VF was: spr╇– */(sprbj sprbj) {
+      if (!(sprbj instanceof sprnzk)) {
+         throw new IllegalArgumentException(
+            sprfma.spr_u2156__u201C_/* $VF was: spr⅖“ */("x\fm:_#T,v*D\u001f\\=\\\"X;X=No\\=XoO*L:T=X+\u001d)R=\u001d)T7X+\u001d;O.S<[ O\"\u0013")
+         );
+      }
 
-    @Override
-    public sprscl cfr_renamed_10458(sprscl arg0) {
-        if (this.cfr_renamed_4 == null) {
-            throw new IllegalStateException(sprzbr.cfr_renamed_9("8c;I\u0005E\u0019t\u000fA\u0013S\u001bO\u000fM]N\u0012T]I\u0013I\tI\u001cL\u0014S\u0018D"));
-        }
-        sprfil sprfil2 = this;
-        sprqxk sprqxk2 = sprfil2.cfr_renamed_4.cfr_renamed_284();
-        BigInteger bigInteger = sprqxk2.cfr_renamed_1146();
-        sprfe sprfe2 = sprfil2.cfr_renamed_3284();
-        BigInteger bigInteger2 = sprfil2.cfr_renamed_3.mod(bigInteger);
-        spreuh[] spreuhArray = new spreuh[2];
-        spreuhArray[0] = sprfe2.cfr_renamed_8926(sprqxk2.cfr_renamed_1145(), bigInteger2).cfr_renamed_8630(sprmvh.cfr_renamed_8962(sprqxk2.cfr_renamed_1769(), arg0.cfr_renamed_1980()));
-        spreuhArray[1] = this.cfr_renamed_4.cfr_renamed_1604().cfr_renamed_1830(bigInteger2).cfr_renamed_8630(sprmvh.cfr_renamed_8962(sprqxk2.cfr_renamed_1769(), arg0.spr\u3181()));
-        spreuh[] spreuhArray2 = spreuhArray;
-        sprqxk2.cfr_renamed_1769().cfr_renamed_8691(spreuhArray2);
-        return new sprscl(spreuhArray2[0], spreuhArray2[1]);
-    }
+      this.spr_u2031_ = (sprnzk)sprbj;
+   }
 
-    @Override
-    public BigInteger cfr_renamed_3227() {
-        return this.cfr_renamed_3;
-    }
+   @Override
+   public sprscl spr_u25CF__u2013_/* $VF was: spr●– */(sprscl sprscl) {
+      if (this.spr_u2031_ == null) {
+         throw new IllegalStateException(
+            sprzbr.spr_u2156__u201C_/* $VF was: spr⅖“ */("8c;I\u0005E\u0019t\u000fA\u0013S\u001bO\u000fM]N\u0012T]I\u0013I\tI\u001cL\u0014S\u0018D")
+         );
+      }
 
-    public sprfil(BigInteger bigInteger) {
-        this.cfr_renamed_3 = bigInteger;
-    }
+      sprqxk sprqxk;
+      BigInteger biginteger = (sprqxk = this.spr_u2031_.spr_u25D1_/* $VF was: spr◑ */()).spr_u2444__u00AC_/* $VF was: spr⑄¬ */();
+      sprfe sprfe = this.spr_u257D__uFE34_/* $VF was: spr╽︴ */();
+      BigInteger biginteger1 = this.spr_u201D_.mod(biginteger);
+      spreuh[] aspreuh1 = new spreuh[2];
+      boolean flag = true;
+      aspreuh1[0] = sprfe.spr_u2545__u2013_/* $VF was: spr╅– */(sprqxk.spr_u2584__u2020_/* $VF was: spr▄† */(), biginteger1)
+         .spr_u201C__u233C_/* $VF was: spr“⌼ */(sprmvh.spr_u252A__u233B_/* $VF was: spr┪⌻ */(sprqxk.spr_u00AC__u203C_/* $VF was: spr¬‼ */(), sprscl.spr_u2546__uFEFF__u2014_/* $VF was: spr╆﻿— */()));
+      aspreuh1[1] = this.spr_u2031_
+         .spr_u322C__u20DD_/* $VF was: spr㈬⃝ */()
+         .spr_u3180__u203C_/* $VF was: sprㆀ‼ */(biginteger1)
+         .spr_u201C__u233C_/* $VF was: spr“⌼ */(sprmvh.spr_u252A__u233B_/* $VF was: spr┪⌻ */(sprqxk.spr_u00AC__u203C_/* $VF was: spr¬‼ */(), sprscl.spr_u3181_()));
+      spreuh[] aspreuh = aspreuh1;
+      sprqxk.spr_u00AC__u203C_/* $VF was: spr¬‼ */().spr_u2120__u233B_/* $VF was: spr℠⌻ */(aspreuh);
+      return new sprscl(aspreuh[0], aspreuh[1]);
+   }
+
+   @Override
+   public BigInteger spr_u2508__uFEFF__u2014_/* $VF was: spr┈﻿— */() {
+      return this.spr_u201D_;
+   }
+
+   public sprfil(BigInteger biginteger) {
+      this.spr_u201D_ = biginteger;
+   }
 }
-

@@ -1,85 +1,90 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.spraem;
-import com.spire.presentation.packages.sprape;
-import com.spire.presentation.packages.sprigm;
-import com.spire.presentation.packages.sprosq;
-import com.spire.presentation.packages.sproug;
-import com.spire.presentation.packages.sprqvk;
-import com.spire.presentation.packages.sprrdm;
-import com.spire.presentation.packages.sprszm;
-import com.spire.presentation.packages.sprvhm;
-import com.spire.presentation.packages.sprwdi;
-import com.spire.presentation.packages.spryim;
-import com.spire.presentation.packages.sprzne;
 import java.io.IOException;
 import java.security.InvalidKeyException;
 import java.security.PublicKey;
 import java.security.cert.CertificateParsingException;
 import java.security.cert.X509Certificate;
 
-public class sprjte
-extends sprzne {
-    public sprjte(X509Certificate arg0) throws CertificateParsingException {
-        super(sprjte.cfr_renamed_370(arg0));
-    }
+/** @deprecated */
+public class sprjte extends sprzne {
+   public sprjte(X509Certificate x509certificate) throws CertificateParsingException {
+      super(spr_u322B__u20E1__u2019_/* $VF was: spr㈫⃡’ */(x509certificate));
+   }
 
-    private static /* synthetic */ sprszm cfr_renamed_370(X509Certificate arg0) throws CertificateParsingException {
-        sprigm sprigm2;
-        block5: {
-            block4: {
-                try {
-                    if (arg0.getVersion() == 3) break block4;
-                    sprigm sprigm3 = new sprigm(sprwdi.cfr_renamed_373(arg0));
-                    sprvhm sprvhm2 = sprvhm.cfr_renamed_23(arg0.getPublicKey().getEncoded());
-                    return (sprszm)new sprzne(sprvhm2, new spraem(sprigm3), arg0.getSerialNumber()).cfr_renamed_119();
-                }
-                catch (Exception exception) {
-                    throw new CertificateParsingException(new StringBuilder().insert(0, sprqvk.cfr_renamed_9("\u0004V\"K1Z(A/\u000e$V5\\ M5G/IaM$\\5G'G\"O5KaJ$Z G-]{\u000e")).append(exception.toString()).toString());
-                }
-            }
-            sprigm2 = new sprigm(sprwdi.cfr_renamed_373(arg0));
-            byte[] byArray = arg0.getExtensionValue(sprrdm.cfr_renamed_126.cfr_renamed_19());
-            if (byArray == null) break block5;
-            sproug sproug2 = (sproug)sprape.cfr_renamed_36(byArray);
-            return (sprszm)new sprzne(sproug2.cfr_renamed_186(), new spraem(sprigm2), arg0.getSerialNumber()).cfr_renamed_119();
-        }
-        sprvhm sprvhm3 = sprvhm.cfr_renamed_23(arg0.getPublicKey().getEncoded());
-        return (sprszm)new sprzne(sprvhm3, new spraem(sprigm2), arg0.getSerialNumber()).cfr_renamed_119();
-    }
+   public sprjte(PublicKey publickey) throws InvalidKeyException {
+      super(spr_u2592__u2019_/* $VF was: spr▒’ */(publickey));
+   }
 
-    public sprjte(PublicKey arg0) throws InvalidKeyException {
-        super(sprjte.cfr_renamed_371(arg0));
-    }
+   public sprjte(sprrdm sprrdm) {
+      super((sprszm)sprrdm.spr_u251E__u21AE_/* $VF was: spr┞↮ */());
+   }
 
-    public sprjte(sprrdm arg0) {
-        super((sprszm)arg0.cfr_renamed_372());
-    }
+   public sprjte(byte[] abyte) throws IOException {
+      super((sprszm)sprape.spr_u2243__u201C_/* $VF was: spr≃“ */(abyte));
+   }
 
-    public sprjte(byte[] arg0) throws IOException {
-        super((sprszm)sprape.cfr_renamed_36(arg0));
-    }
+   /** @deprecated */
+   public sprjte(spryim spryim) {
+      super((sprszm)spryim.spr_u251E__u21AE_/* $VF was: spr┞↮ */());
+   }
 
-    public sprjte(spryim arg0) {
-        super((sprszm)arg0.cfr_renamed_372());
-    }
+   private static com.spire.presentation.packages.sprszm spr_u2592__u2019_(java.security.PublicKey arg0) throws java.security.InvalidKeyException {
+      try {
+         byte[] recoveredValue0 = ((java.security.PublicKey)(arg0)).getEncoded();
+         com.spire.presentation.packages.sprvhm recoveredValue1 = com.spire.presentation.packages.sprvhm.spr_u2531__u201C_((java.lang.Object)(recoveredValue0));
+         com.spire.presentation.packages.sprvhm recoveredValue2 = recoveredValue1;
+         com.spire.presentation.packages.sprzne recoveredValue4 = new com.spire.presentation.packages.sprzne((com.spire.presentation.packages.sprvhm)(recoveredValue2));
+         com.spire.presentation.packages.sprxgf recoveredValue5 = ((com.spire.presentation.packages.sprzne)(recoveredValue4)).spr_u201C_();
+         com.spire.presentation.packages.sprszm recoveredValue6 = (com.spire.presentation.packages.sprszm)((java.lang.Object)(recoveredValue5));
+         return (com.spire.presentation.packages.sprszm)(recoveredValue6);
+      } catch (java.lang.Exception recoveredValue7) {
+         java.security.InvalidKeyException recoveredValue16 = new java.security.InvalidKeyException((java.lang.String)((((java.lang.StringBuilder)((((java.lang.StringBuilder)((((java.lang.StringBuilder)((new java.lang.StringBuilder()))).insert((int)(0), (java.lang.String)((com.spire.presentation.packages.sprosq.spr_u2156__u201C_((java.lang.String)(("a\u001clZv]r\u000fm\u001eg\u000eq]i\u0018{G\""))))))))).append((java.lang.Object)(recoveredValue7))))).toString())));
+         throw recoveredValue16;
+      }
+   }
 
-    /*
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    private static /* synthetic */ sprszm cfr_renamed_371(PublicKey arg0) throws InvalidKeyException {
-        try {
-            sprvhm sprvhm2 = sprvhm.cfr_renamed_23(arg0.getEncoded());
-            return (sprszm)new sprzne(sprvhm2).cfr_renamed_119();
-        }
-        catch (Exception exception) {
-            throw new InvalidKeyException(new StringBuilder().insert(0, sprosq.cfr_renamed_9("a\u001clZv]r\u000fm\u001eg\u000eq]i\u0018{G\"")).append(exception).toString());
-        }
-    }
+   private static com.spire.presentation.packages.sprszm spr_u322B__u20E1__u2019_(java.security.cert.X509Certificate arg0) throws java.security.cert.CertificateParsingException {
+      try {
+         int recoveredValue0 = ((java.security.cert.X509Certificate)(arg0)).getVersion();
+         if (!(recoveredValue0 == 3)) {
+            com.spire.presentation.packages.sprigm recoveredValue3 = new com.spire.presentation.packages.sprigm((com.spire.presentation.packages.sprjii)((com.spire.presentation.packages.sprwdi.spr_u2580__u2031_((java.security.cert.X509Certificate)(arg0)))));
+            com.spire.presentation.packages.sprigm recoveredValue4 = recoveredValue3;
+            java.security.PublicKey recoveredValue5 = ((java.security.cert.X509Certificate)(arg0)).getPublicKey();
+            byte[] recoveredValue6 = ((java.security.PublicKey)(recoveredValue5)).getEncoded();
+            com.spire.presentation.packages.sprvhm recoveredValue7 = com.spire.presentation.packages.sprvhm.spr_u2531__u201C_((java.lang.Object)(recoveredValue6));
+            com.spire.presentation.packages.sprvhm recoveredValue8 = recoveredValue7;
+            com.spire.presentation.packages.sprzne recoveredValue13 = new com.spire.presentation.packages.sprzne((com.spire.presentation.packages.sprvhm)(recoveredValue8), (com.spire.presentation.packages.spraem)((new com.spire.presentation.packages.spraem((com.spire.presentation.packages.sprigm)(recoveredValue4)))), (java.math.BigInteger)((((java.security.cert.X509Certificate)(arg0)).getSerialNumber())));
+            com.spire.presentation.packages.sprxgf recoveredValue14 = ((com.spire.presentation.packages.sprzne)(recoveredValue13)).spr_u201C_();
+            com.spire.presentation.packages.sprszm recoveredValue15 = (com.spire.presentation.packages.sprszm)((java.lang.Object)(recoveredValue14));
+            return (com.spire.presentation.packages.sprszm)(recoveredValue15);
+         }
+         com.spire.presentation.packages.sprigm recoveredValue18 = new com.spire.presentation.packages.sprigm((com.spire.presentation.packages.sprjii)((com.spire.presentation.packages.sprwdi.spr_u2580__u2031_((java.security.cert.X509Certificate)(arg0)))));
+         com.spire.presentation.packages.sprigm recoveredValue19 = recoveredValue18;
+         com.spire.presentation.packages.sprlem recoveredValue20 = com.spire.presentation.packages.sprrdm.spr_u2030_;
+         java.lang.String recoveredValue21 = ((com.spire.presentation.packages.sprlem)(recoveredValue20)).spr_u2539__u2018_();
+         byte[] recoveredValue22 = ((java.security.cert.X509Certificate)(arg0)).getExtensionValue((java.lang.String)(recoveredValue21));
+         byte[] recoveredValue23 = recoveredValue22;
+         if (!(recoveredValue22 == null)) {
+            com.spire.presentation.packages.sprxgf recoveredValue24 = com.spire.presentation.packages.sprape.spr_u2243__u201C_((byte[])(recoveredValue23));
+            com.spire.presentation.packages.sproug recoveredValue25 = (com.spire.presentation.packages.sproug)((java.lang.Object)(recoveredValue24));
+            com.spire.presentation.packages.sproug recoveredValue26 = recoveredValue25;
+            com.spire.presentation.packages.sprzne recoveredValue32 = new com.spire.presentation.packages.sprzne((byte[])((((com.spire.presentation.packages.sproug)(recoveredValue26)).spr_u222D__u21C6_())), (com.spire.presentation.packages.spraem)((new com.spire.presentation.packages.spraem((com.spire.presentation.packages.sprigm)(recoveredValue19)))), (java.math.BigInteger)((((java.security.cert.X509Certificate)(arg0)).getSerialNumber())));
+            com.spire.presentation.packages.sprxgf recoveredValue33 = ((com.spire.presentation.packages.sprzne)(recoveredValue32)).spr_u201C_();
+            com.spire.presentation.packages.sprszm recoveredValue34 = (com.spire.presentation.packages.sprszm)((java.lang.Object)(recoveredValue33));
+            return (com.spire.presentation.packages.sprszm)(recoveredValue34);
+         }
+         java.security.PublicKey recoveredValue35 = ((java.security.cert.X509Certificate)(arg0)).getPublicKey();
+         byte[] recoveredValue36 = ((java.security.PublicKey)(recoveredValue35)).getEncoded();
+         com.spire.presentation.packages.sprvhm recoveredValue37 = com.spire.presentation.packages.sprvhm.spr_u2531__u201C_((java.lang.Object)(recoveredValue36));
+         com.spire.presentation.packages.sprvhm recoveredValue38 = recoveredValue37;
+         com.spire.presentation.packages.sprzne recoveredValue43 = new com.spire.presentation.packages.sprzne((com.spire.presentation.packages.sprvhm)(recoveredValue38), (com.spire.presentation.packages.spraem)((new com.spire.presentation.packages.spraem((com.spire.presentation.packages.sprigm)(recoveredValue19)))), (java.math.BigInteger)((((java.security.cert.X509Certificate)(arg0)).getSerialNumber())));
+         com.spire.presentation.packages.sprxgf recoveredValue44 = ((com.spire.presentation.packages.sprzne)(recoveredValue43)).spr_u201C_();
+         com.spire.presentation.packages.sprszm recoveredValue45 = (com.spire.presentation.packages.sprszm)((java.lang.Object)(recoveredValue44));
+         return (com.spire.presentation.packages.sprszm)(recoveredValue45);
+      } catch (java.lang.Exception recoveredValue46) {
+         java.security.cert.CertificateParsingException recoveredValue56 = new java.security.cert.CertificateParsingException((java.lang.String)((((java.lang.StringBuilder)((((java.lang.StringBuilder)((((java.lang.StringBuilder)((new java.lang.StringBuilder()))).insert((int)(0), (java.lang.String)((com.spire.presentation.packages.sprqvk.spr_u2156__u201C_((java.lang.String)(("\u0004V\"K1Z(A/\u000e$V5\\ M5G/IaM$\\5G'G\"O5KaJ$Z G-]{\u000e"))))))))).append((java.lang.String)((((java.lang.Exception)(recoveredValue46)).toString())))))).toString())));
+         throw recoveredValue56;
+      }
+   }
 }
-

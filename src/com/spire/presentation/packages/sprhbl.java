@@ -1,54 +1,49 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprcs;
-import com.spire.presentation.packages.sprjre;
-import com.spire.presentation.packages.sprull;
 import java.security.SecureRandom;
 
-public class sprhbl
-implements sprcs {
-    @Override
-    public String cfr_renamed_3389() {
-        return sprjre.cfr_renamed_9("K\t\\");
-    }
+public class sprhbl implements sprcs {
+   @Override
+   public String spr_u2544_/* $VF was: spr╄ */() {
+      return sprjre.spr_u2156__u201C_/* $VF was: spr⅖“ */("K\t\\");
+   }
 
-    @Override
-    public void cfr_renamed_3251(SecureRandom arg0) throws IllegalArgumentException {
-    }
+   @Override
+   public void spr_u2578_/* $VF was: spr╸ */(SecureRandom securerandom) throws IllegalArgumentException {
+   }
 
-    @Override
-    public int cfr_renamed_3210(byte[] arg0, int arg1) {
-        int n;
-        byte by;
-        int n2 = arg0.length - arg1;
-        if (arg1 > 0) {
-            by = (byte)((arg0[arg1 - 1] & 1) == 0 ? 255 : 0);
-            n = arg1;
-        } else {
-            by = (byte)((arg0[arg0.length - 1] & 1) == 0 ? 255 : 0);
-            n = arg1;
-        }
-        while (n < arg0.length) {
-            arg0[arg1++] = by;
-            n = arg1;
-        }
-        return n2;
-    }
+   @Override
+   public int spr_u253B__uFEFF__u2014_/* $VF was: spr┻﻿— */(byte[] abyte, int i) {
+      int j = abyte.length - i;
+      byte b0;
+      int k;
+      if (i > 0) {
+         b0 = (byte)((abyte[i - 1] & 1) == 0 ? 255 : 0);
+         k = i;
+      } else {
+         b0 = (byte)((abyte[abyte.length - 1] & 1) == 0 ? 255 : 0);
+         k = i;
+      }
 
-    @Override
-    public int cfr_renamed_3236(byte[] arg0) throws sprull {
-        int n = arg0.length;
-        int n2 = arg0[--n] & 0xFF;
-        int n3 = 1;
-        int n4 = -1;
-        while (--n >= 0) {
-            int n5 = (arg0[n] & 0xFF ^ n2) - 1 >> 31;
-            n3 -= (n4 &= n5);
-        }
-        return n3;
-    }
+      while (k < abyte.length) {
+         abyte[i++] = b0;
+         k = i;
+      }
+
+      return j;
+   }
+
+   @Override
+   public int spr_u2581_/* $VF was: spr▁ */(byte[] abyte) throws sprull {
+      int i = abyte.length;
+      int j = abyte[--i] & 255;
+      int k = 1;
+
+      for (int l = -1; --i >= 0; k -= l) {
+         int i1 = (abyte[i] & 255 ^ j) - 1 >> 31;
+         l &= i1;
+      }
+
+      return k;
+   }
 }
-

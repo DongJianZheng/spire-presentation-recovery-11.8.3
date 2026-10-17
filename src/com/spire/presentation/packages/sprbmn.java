@@ -1,94 +1,88 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprbsn;
-import com.spire.presentation.packages.sprgln;
-import com.spire.presentation.packages.sprraia;
-import com.spire.presentation.packages.sprtea;
-import com.spire.presentation.packages.spryln;
-
 @sprtea
-public class sprbmn
-extends sprbsn {
-    private spryln cfr_renamed_4;
+public class sprbmn extends sprbsn {
+   private spryln spr_u2031_;
 
-    @Override
-    public void cfr_renamed_12808(Object arg0) {
-    }
+   @Override
+   public void spr_u3028__u00AC_/* $VF was: spr〨¬ */(Object object) {
+   }
 
-    public void cfr_renamed_12929(int arg0, Object arg1) {
-    }
+   @Override
+   public void spr_u2328__u00A9_/* $VF was: spr⌨© */(int i, Object object) {
+   }
 
-    public int cfr_renamed_12930(Object arg0) {
-        return 0;
-    }
+   @Override
+   public int spr_u2557__u00A9_/* $VF was: spr╗© */(Object object) {
+      return 0;
+   }
 
-    @Override
-    public boolean cfr_renamed_12927(Object arg0) {
-        return false;
-    }
+   @Override
+   public boolean spr_u2527__u00AC_/* $VF was: spr┧¬ */(Object object) {
+      return false;
+   }
 
-    public Object cfr_renamed_12151(int arg0) {
-        return null;
-    }
+   @Override
+   public Object spr_u232C__u00A9_/* $VF was: spr⌬© */(int i) {
+      return null;
+   }
 
-    @Override
-    public boolean cfr_renamed_12926(Object arg0) {
-        return false;
-    }
+   @Override
+   public boolean spr_u251A__u00AC_/* $VF was: spr┚¬ */(Object object) {
+      return false;
+   }
 
-    @Override
-    public void cfr_renamed_12928(Object[] arg0, int arg1) {
-    }
+   @Override
+   public void spr_u2521__u00AC_/* $VF was: spr┡¬ */(Object[] aobject, int i) {
+   }
 
-    @sprtea
-    public sprbmn cfr_renamed_12878(spryln arg0) {
-        int n;
-        sprbmn sprbmn2 = (sprbmn)super.cfr_renamed_12099();
-        sprbmn2.cfr_renamed_4 = arg0;
-        int n2 = n = 0;
-        while (n2 < this.cfr_renamed_12925().size()) {
-            sprgln sprgln2 = (sprgln)this.cfr_renamed_12925().cfr_renamed_12151(n);
-            sprbmn2.cfr_renamed_12808(sprgln2.cfr_renamed_12099());
-            n2 = ++n;
-        }
-        return sprbmn2;
-    }
+   @sprtea
+   public sprbmn spr_u2328__u2507_/* $VF was: spr⌨┇ */(spryln spryln) {
+      sprbmn sprbmn = (sprbmn)super.spr_u322E__u20DE__u2013_/* $VF was: spr㈮⃞– */();
+      int j = 0;
+      sprbmn.spr_u2031_ = spryln;
 
-    @sprtea
-    public sprgln cfr_renamed_12881(String arg0, String arg1, boolean arg2) {
-        sprgln sprgln2;
-        sprgln sprgln3 = sprgln2 = new sprgln();
-        sprgln sprgln4 = sprgln2;
-        sprgln4.cfr_renamed_11640(arg0);
-        sprgln4.cfr_renamed_12807(arg1);
-        sprgln3.cfr_renamed_11893(arg2);
-        this.cfr_renamed_12808(sprgln3);
-        return sprgln3;
-    }
+      for (int i = 0; j < this.spr_u2546__u2506_/* $VF was: spr╆┆ */().size(); j = i) {
+         sprgln sprgln = (sprgln)this.spr_u2546__u2506_/* $VF was: spr╆┆ */().spr_u232C__u00A9_/* $VF was: spr⌬© */(i);
+         i++;
+         sprbmn.spr_u3028__u00AC_/* $VF was: spr〨¬ */(sprgln.spr_u322E__u20DE__u2013_/* $VF was: spr㈮⃞– */());
+      }
 
-    public void cfr_renamed_12924(int arg0, Object arg1) {
-    }
+      return sprbmn;
+   }
 
-    @sprtea
-    public sprbmn(spryln spryln2) {
-        this.cfr_renamed_4 = spryln2;
-    }
+   @sprtea
+   public sprgln spr_u00AC__u2507_/* $VF was: spr¬┇ */(String s, String s1, boolean i) {
+      sprgln sprgln = new sprgln();
+      sprgln.spr_u2503__u00AC_/* $VF was: spr┃¬ */(s);
+      sprgln.spr_u25CD__u2506_/* $VF was: spr◍┆ */(s1);
+      sprgln.spr_u2155__u2504_/* $VF was: spr⅕┄ */((boolean)i);
+      this.spr_u3028__u00AC_/* $VF was: spr〨¬ */(sprgln);
+      return sprgln;
+   }
 
-    @sprtea
-    public sprgln cfr_renamed_1600(String arg0) {
-        for (sprgln sprgln2 : this) {
-            if (!sprraia.cfr_renamed_12945(arg0, sprgln2.cfr_renamed_313(), (short)5)) continue;
-            return sprgln2;
-        }
-        return null;
-    }
+   @Override
+   public void spr_u2500__u00AC_/* $VF was: spr─¬ */(int i, Object object) {
+   }
 
-    @Override
-    public int size() {
-        return 0;
-    }
+   @sprtea
+   public sprbmn(spryln spryln) {
+      this.spr_u2031_ = spryln;
+   }
+
+   @sprtea
+   public sprgln spr_u251A_/* $VF was: spr┚ */(String s) {
+      for (Object __recoveredObject75 : this) { sprgln sprgln = (sprgln)__recoveredObject75;
+         if (sprraia.spr_uFE34__u222B__uFEFF__u2014_/* $VF was: spr︴∫﻿— */(s, sprgln.spr_u232D__uFEFF__u2014_/* $VF was: spr⌭﻿— */(), (short)5)) {
+            return sprgln;
+         }
+      }
+
+      return null;
+   }
+
+   @Override
+   public int size() {
+      return 0;
+   }
 }
-

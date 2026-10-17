@@ -1,46 +1,33 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprcpm;
-import com.spire.presentation.packages.sprddm;
-import com.spire.presentation.packages.sprdim;
-import com.spire.presentation.packages.sprhng;
-import com.spire.presentation.packages.sprpd;
-import com.spire.presentation.packages.sprqgo;
-import com.spire.presentation.packages.sprqrm;
-import com.spire.presentation.packages.sprsf;
 import java.io.OutputStream;
 
 public class sprfqg {
-    private sprpd cfr_renamed_4;
+   private sprpd spr_u2031_;
 
-    /*
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    public sprcpm cfr_renamed_1464(char[] arg0, byte[] arg1) throws sprhng {
-        Object object;
-        sprsf sprsf2;
-        try {
-            sprsf2 = this.cfr_renamed_4.cfr_renamed_1480(arg0);
-            object = sprsf2.cfr_renamed_470();
-            ((OutputStream)object).write(arg1);
-            ((OutputStream)object).close();
-        }
-        catch (Exception exception) {
-            throw new sprhng(new StringBuilder().insert(0, sprqgo.cfr_renamed_9("m\fy\u0000t\u00078\u0016wBh\u0010w\u0001}\u0011kB|\u0003l\u0003\"B")).append(exception.getMessage()).toString(), exception);
-        }
-        object = sprsf2.cfr_renamed_615();
-        sprdim sprdim2 = new sprdim(this.cfr_renamed_4.cfr_renamed_1479(), sprsf2.cfr_renamed_1472());
-        sprqrm sprqrm2 = sprqrm.cfr_renamed_23(((sprddm)object).cfr_renamed_284());
-        return new sprcpm(sprdim2, sprqrm2.cfr_renamed_1205(), sprqrm2.cfr_renamed_1490().intValue());
-    }
+   public sprcpm spr_u2516__u2042_/* $VF was: spr┖⁂ */(char[] achar, byte[] abyte) throws sprhng {
+      sprsf sprsf;
+      try {
+         OutputStream outputstream = (sprsf = this.spr_u2031_.spr_u2513_/* $VF was: spr┓ */(achar)).spr_u233C_/* $VF was: spr⌼ */();
+         outputstream.write(abyte);
+         outputstream.close();
+      } catch (Exception exception) {
+         throw new sprhng(
+            new StringBuilder()
+               .insert(0, sprqgo.spr_u2156__u201C_/* $VF was: spr⅖“ */("m\fy\u0000t\u00078\u0016wBh\u0010w\u0001}\u0011kB|\u0003l\u0003\"B"))
+               .append(exception.getMessage())
+               .toString(),
+            exception
+         );
+      }
 
-    public sprfqg(sprpd sprpd2) {
-        this.cfr_renamed_4 = sprpd2;
-    }
+      sprddm sprddm = sprsf.spr_u250C_/* $VF was: spr┌ */();
+      sprdim sprdim = new sprdim(this.spr_u2031_.spr_u251F_/* $VF was: spr┟ */(), sprsf.spr_u2444_/* $VF was: spr⑄ */());
+      sprqrm sprqrm = com.spire.presentation.packages.sprqrm.spr_u2531__u201C_/* $VF was: spr┱“ */(sprddm.spr_u25D1_/* $VF was: spr◑ */());
+      return new sprcpm(sprdim, sprqrm.spr_u252A_/* $VF was: spr┪ */(), sprqrm.spr_u2243__u21C6_/* $VF was: spr≃⇆ */().intValue());
+   }
+
+   public sprfqg(sprpd sprpd) {
+      this.spr_u2031_ = sprpd;
+   }
 }
-

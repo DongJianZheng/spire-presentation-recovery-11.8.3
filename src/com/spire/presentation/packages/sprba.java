@@ -1,14 +1,7 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprije;
-import com.spire.presentation.packages.sprtzd;
-
 public interface sprba {
-    public int cfr_renamed_1513(sprtzd var1);
+   int spr_u251D_/* $VF was: spr┝ */(sprtzd sprtzd);
 
-    public int cfr_renamed_1497(sprije var1);
+   int spr_u250E_/* $VF was: spr┎ */(sprije sprije);
 }
-

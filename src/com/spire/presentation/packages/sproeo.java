@@ -1,44 +1,31 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprhz;
-import com.spire.presentation.packages.sprnco;
-import com.spire.presentation.packages.sprrzn;
-import com.spire.presentation.packages.sprtea;
-
 @sprtea
-public class sproeo
-extends sprrzn
-implements sprhz {
-    @sprtea
-    public sproeo() {
-        super("Bookmark");
-    }
+public class sproeo extends sprrzn implements sprhz {
+   @sprtea
+   public sproeo() {
+      super("Bookmark");
+   }
 
-    @sprtea
-    public String cfr_renamed_13190() {
-        return this.cfr_renamed_15482("Name");
-    }
+   @sprtea
+   public String spr_u2520__u2508_/* $VF was: spr┠┈ */() {
+      return this.spr_u215F__u2511_/* $VF was: spr⅟┑ */("Name");
+   }
 
-    @sprtea
-    public sproeo cfr_renamed_15914(String arg0) {
-        sproeo sproeo2 = this;
-        sproeo2.cfr_renamed_15480("Name", arg0);
-        return sproeo2;
-    }
+   @sprtea
+   public sproeo spr_u2556__u2513_/* $VF was: spr╖┓ */(String s) {
+      this.spr_u258E__u2511_/* $VF was: spr▎┑ */("Name", s);
+      return this;
+   }
 
-    @sprtea
-    public sproeo(String string) {
-        sproeo sproeo2 = this;
-        sproeo2();
-        sproeo2.cfr_renamed_15914(string);
-    }
+   @sprtea
+   public sproeo(String s) {
+      this();
+      this.spr_u2556__u2513_/* $VF was: spr╖┓ */(s);
+   }
 
-    @sprtea
-    public sproeo(sprnco arg0) {
-        super(arg0);
-    }
+   @sprtea
+   public sproeo(sprnco sprnco) {
+      super(sprnco);
+   }
 }
-

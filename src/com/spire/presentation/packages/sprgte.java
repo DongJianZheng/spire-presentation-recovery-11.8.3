@@ -1,18 +1,13 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprnpe;
+/** @deprecated */
+public class sprgte extends sprnpe {
+   /** @deprecated */
+   public sprgte(boolean i) {
+      super((boolean)i);
+   }
 
-public class sprgte
-extends sprnpe {
-    public sprgte(boolean arg0) {
-        super(arg0);
-    }
-
-    public sprgte(byte[] arg0) {
-        super(arg0);
-    }
+   public sprgte(byte[] abyte) {
+      super(abyte);
+   }
 }
-

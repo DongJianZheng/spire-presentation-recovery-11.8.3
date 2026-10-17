@@ -1,91 +1,74 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprcen;
-import com.spire.presentation.packages.sprddm;
-import com.spire.presentation.packages.sprjjaa;
-import com.spire.presentation.packages.sprow;
-import com.spire.presentation.packages.sprrvm;
-import com.spire.presentation.packages.sprtbq;
-import com.spire.presentation.packages.sprvhm;
 import java.io.IOException;
 import java.security.PublicKey;
 import java.util.ArrayList;
 import java.util.Collections;
 import java.util.List;
 
-public class sprwbk
-implements PublicKey {
-    private final List<PublicKey> cfr_renamed_4;
+public class sprwbk implements PublicKey {
+   private final List<PublicKey> spr_u2031_;
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprwbk(PublicKey ... publicKeyArray) {
-        int n;
-        void arg0;
-        if (publicKeyArray == null || ((void)arg0).length == 0) {
-            throw new IllegalArgumentException(sprtbq.cfr_renamed_9("&kgs\"~4kgp)zgo2}+v$?,z>?*j4kg}\"?7m(i.{\"{"));
-        }
-        ArrayList<void> arrayList = new ArrayList<void>(((void)arg0).length);
-        int n2 = n = 0;
-        while (n2 != ((void)arg0).length) {
-            arrayList.add(arg0[n++]);
-            n2 = n;
-        }
-        this.cfr_renamed_4 = Collections.unmodifiableList(arrayList);
-    }
+   public sprwbk(PublicKey... apublickey) {
+      if (apublickey != null && apublickey.length != 0) {
+         ArrayList arraylist = new ArrayList(apublickey.length);
 
-    public boolean equals(Object arg0) {
-        if (arg0 == this) {
-            return true;
-        }
-        if (arg0 instanceof sprwbk) {
-            return ((Object)this.cfr_renamed_4).equals(((sprwbk)arg0).cfr_renamed_4);
-        }
-        return false;
-    }
+         int i;
+         for (int j = i = 0; j != apublickey.length; j = i) {
+            arraylist.add(apublickey[i++]);
+         }
 
-    public List<PublicKey> cfr_renamed_7458() {
-        return this.cfr_renamed_4;
-    }
+         this.spr_u2031_ = Collections.unmodifiableList(arraylist);
+      } else {
+         throw new IllegalArgumentException(sprtbq.spr_u2156__u201C_/* $VF was: spr⅖“ */("&kgs\"~4kgp)zgo2}+v$?,z>?*j4kg}\"?7m(i.{\"{"));
+      }
+   }
 
-    @Override
-    public String getFormat() {
-        return sprjjaa.cfr_renamed_9("2S_MS");
-    }
+   @Override
+   public boolean equals(Object object) {
+      if (object == this) {
+         return true;
+      } else {
+         return object instanceof sprwbk ? this.spr_u2031_.equals(((sprwbk)object).spr_u2031_) : false;
+      }
+   }
 
-    /*
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    @Override
-    public byte[] getEncoded() {
-        int n;
-        sprrvm sprrvm2 = new sprrvm();
-        int n2 = n = 0;
-        while (n2 != this.cfr_renamed_4.size()) {
-            sprrvm2.cfr_renamed_5004(sprvhm.cfr_renamed_23(this.cfr_renamed_4.get(++n).getEncoded()));
-            n2 = n;
-        }
-        try {
-            return new sprvhm(new sprddm(sprow.cfr_renamed_152), new sprcen(sprrvm2)).cfr_renamed_104("DER");
-        }
-        catch (IOException iOException) {
-            throw new IllegalStateException(new StringBuilder().insert(0, sprtbq.cfr_renamed_9("2q&}+zgk(?\"q$p#zg|(r7p4v3zgt\"f}?")).append(iOException.getMessage()).toString());
-        }
-    }
+   public List<PublicKey> spr_u2339__u232B_/* $VF was: spr⌹⌫ */() {
+      return this.spr_u2031_;
+   }
 
-    @Override
-    public String getAlgorithm() {
-        return sprjjaa.cfr_renamed_9(")\u0012\u0007\r\u0005\u000e\u0003\t\u000f");
-    }
+   @Override
+   public String getFormat() {
+      return sprjjaa.spr_u2156__u201C_/* $VF was: spr⅖“ */("2S_MS");
+   }
 
-    public int hashCode() {
-        return ((Object)this.cfr_renamed_4).hashCode();
-    }
+   @Override
+   public byte[] getEncoded() {
+      sprrvm sprrvm = new sprrvm();
+
+      int i;
+      for (int j = i = 0; j != this.spr_u2031_.size(); j = i) {
+         PublicKey publickey = this.spr_u2031_.get(i);
+         i++;
+         sprrvm.spr_u2153__u2502_/* $VF was: spr⅓│ */(sprvhm.spr_u2531__u201C_/* $VF was: spr┱“ */(publickey.getEncoded()));
+      }
+
+      try {
+         return new sprvhm(new sprddm(sprow.spr_u2019_), new sprcen(sprrvm)).spr_u2339__u201C_/* $VF was: spr⌹“ */("DER");
+      } catch (IOException ioexception) {
+         throw new IllegalStateException(
+            new StringBuilder().insert(0, sprtbq.spr_u2156__u201C_/* $VF was: spr⅖“ */("2q&}+zgk(?\"q$p#zg|(r7p4v3zgt\"f}?")).append(ioexception.getMessage()).toString()
+         );
+      }
+   }
+
+   @Override
+   public String getAlgorithm() {
+      return sprjjaa.spr_u2156__u201C_/* $VF was: spr⅖“ */(")\u0012\u0007\r\u0005\u000e\u0003\t\u000f");
+   }
+
+   @Override
+   public int hashCode() {
+      return this.spr_u2031_.hashCode();
+   }
 }
-

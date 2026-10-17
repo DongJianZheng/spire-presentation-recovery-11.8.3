@@ -1,55 +1,44 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprdz;
-import com.spire.presentation.packages.sprheb;
-import com.spire.presentation.packages.sprnco;
-import com.spire.presentation.packages.sprrzn;
-import com.spire.presentation.packages.sprtea;
-import com.spire.presentation.packages.sprvdaa;
-import com.spire.presentation.packages.sprvrx;
-import com.spire.presentation.packages.sprvzn;
 import java.util.Iterator;
 
 @sprtea
-public class sprmyn
-extends sprrzn {
-    @sprtea
-    public sprmyn(sprnco arg0) {
-        super(arg0);
-    }
+public class sprmyn extends sprrzn {
+   @sprtea
+   public sprmyn(sprnco sprnco) {
+      super(sprnco);
+   }
 
-    @sprtea
-    public sprmyn() {
-        super(sprvdaa.cfr_renamed_9("\u001a[0G"));
-    }
+   @sprtea
+   public sprmyn() {
+      super(sprvdaa.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u001a[0G"));
+   }
 
-    @sprtea
-    public sprdz cfr_renamed_15653() {
-        Iterator iterator;
-        sprdz sprdz2 = this.cfr_renamed_15477(sprheb.cfr_renamed_9("=8\u0019+"));
-        sprvrx<sprvzn> sprvrx2 = new sprvrx<sprvzn>(sprdz2.size());
-        sprvzn sprvzn2 = null;
-        Iterator iterator2 = iterator = sprdz2.iterator();
-        while (iterator2.hasNext()) {
-            sprnco sprnco2 = (sprnco)iterator.next();
-            sprvzn2 = new sprvzn(sprnco2);
-            iterator2 = iterator;
-            sprvrx2.cfr_renamed_12808(sprvzn2);
-        }
-        return sprvrx2;
-    }
+   @sprtea
+   public sprdz spr_u2328__u2512_/* $VF was: spr⌨┒ */() {
+      sprdz sprdz = this.spr_u21A1__u250E_/* $VF was: spr↡┎ */(sprheb.spr_u2156__u201C_/* $VF was: spr⅖“ */("=8\u0019+"));
+      sprvrx sprvrx = new sprvrx(sprdz.size());
+      Object object = null;
+      Iterator iterator;
+      Iterator iterator1 = iterator = sprdz.iterator();
 
-    @sprtea
-    public sprmyn cfr_renamed_15217(sprvzn arg0) {
-        if (arg0 == null) {
-            return this;
-        }
-        sprmyn sprmyn2 = this;
-        sprmyn2.cfr_renamed_15271(arg0);
-        return sprmyn2;
-    }
+      while (iterator1.hasNext()) {
+         sprnco sprnco = (sprnco)iterator.next();
+         object = new sprvzn(sprnco);
+         iterator1 = iterator;
+         sprvrx.spr_u3028__u00AC_/* $VF was: spr〨¬ */(object);
+      }
+
+      return sprvrx;
+   }
+
+   @sprtea
+   public sprmyn spr_u233C__u2512_/* $VF was: spr⌼┒ */(sprvzn sprvzn) {
+      if (sprvzn == null) {
+         return this;
+      }
+
+      this.spr_u224B__u250E_/* $VF was: spr≋┎ */(sprvzn);
+      return this;
+   }
 }
-

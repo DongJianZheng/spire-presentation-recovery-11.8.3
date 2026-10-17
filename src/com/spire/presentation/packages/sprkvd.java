@@ -1,9 +1,5 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprhn;
 import java.security.AlgorithmParameterGenerator;
 import java.security.AlgorithmParameters;
 import java.security.KeyFactory;
@@ -20,66 +16,64 @@ import javax.crypto.Mac;
 import javax.crypto.NoSuchPaddingException;
 import javax.crypto.SecretKeyFactory;
 
-public class sprkvd
-implements sprhn {
-    @Override
-    public KeyFactory cfr_renamed_1511(String arg0) throws NoSuchAlgorithmException {
-        return KeyFactory.getInstance(arg0);
-    }
+public class sprkvd implements sprhn {
+   @Override
+   public KeyFactory spr_u2158_/* $VF was: spr⅘ */(String s) throws NoSuchAlgorithmException {
+      return KeyFactory.getInstance(s);
+   }
 
-    @Override
-    public Mac cfr_renamed_1508(String arg0) throws NoSuchAlgorithmException {
-        return Mac.getInstance(arg0);
-    }
+   @Override
+   public Mac spr_u2516__uFEFF__u2014_/* $VF was: spr┖﻿— */(String s) throws NoSuchAlgorithmException {
+      return Mac.getInstance(s);
+   }
 
-    @Override
-    public AlgorithmParameters cfr_renamed_1540(String arg0) throws NoSuchAlgorithmException {
-        return AlgorithmParameters.getInstance(arg0);
-    }
+   @Override
+   public AlgorithmParameters spr_u258F__uFEFF__u2014_/* $VF was: spr▏﻿— */(String s) throws NoSuchAlgorithmException {
+      return AlgorithmParameters.getInstance(s);
+   }
 
-    @Override
-    public MessageDigest cfr_renamed_1553(String arg0) throws NoSuchAlgorithmException {
-        return MessageDigest.getInstance(arg0);
-    }
+   @Override
+   public MessageDigest spr_u250B__uFEFF__u2014_/* $VF was: spr┋﻿— */(String s) throws NoSuchAlgorithmException {
+      return MessageDigest.getInstance(s);
+   }
 
-    @Override
-    public Signature cfr_renamed_1539(String arg0) throws NoSuchAlgorithmException {
-        return Signature.getInstance(arg0);
-    }
+   @Override
+   public Signature spr_u2588__uFEFF__u2014_/* $VF was: spr█﻿— */(String s) throws NoSuchAlgorithmException {
+      return Signature.getInstance(s);
+   }
 
-    @Override
-    public SecretKeyFactory cfr_renamed_1495(String arg0) throws NoSuchAlgorithmException {
-        return SecretKeyFactory.getInstance(arg0);
-    }
+   @Override
+   public SecretKeyFactory spr_u25CD__uFEFF__u2014_/* $VF was: spr◍﻿— */(String s) throws NoSuchAlgorithmException {
+      return SecretKeyFactory.getInstance(s);
+   }
 
-    @Override
-    public AlgorithmParameterGenerator cfr_renamed_107(String arg0) throws NoSuchAlgorithmException {
-        return AlgorithmParameterGenerator.getInstance(arg0);
-    }
+   @Override
+   public AlgorithmParameterGenerator spr_u2122_/* $VF was: spr™ */(String s) throws NoSuchAlgorithmException {
+      return AlgorithmParameterGenerator.getInstance(s);
+   }
 
-    @Override
-    public KeyGenerator cfr_renamed_2380(String arg0) throws NoSuchAlgorithmException {
-        return KeyGenerator.getInstance(arg0);
-    }
+   @Override
+   public KeyGenerator spr_u3181__uFEFF__u2014_/* $VF was: sprㆁ﻿— */(String s) throws NoSuchAlgorithmException {
+      return KeyGenerator.getInstance(s);
+   }
 
-    @Override
-    public CertificateFactory cfr_renamed_1550(String arg0) throws NoSuchAlgorithmException, CertificateException {
-        return CertificateFactory.getInstance(arg0);
-    }
+   @Override
+   public CertificateFactory spr_u2587_/* $VF was: spr▇ */(String s) throws NoSuchAlgorithmException, CertificateException {
+      return CertificateFactory.getInstance(s);
+   }
 
-    @Override
-    public KeyPairGenerator cfr_renamed_2381(String arg0) throws NoSuchAlgorithmException {
-        return KeyPairGenerator.getInstance(arg0);
-    }
+   @Override
+   public KeyPairGenerator spr_u2501__uFEFF__u2014_/* $VF was: spr━﻿— */(String s) throws NoSuchAlgorithmException {
+      return KeyPairGenerator.getInstance(s);
+   }
 
-    @Override
-    public Cipher cfr_renamed_1496(String arg0) throws NoSuchAlgorithmException, NoSuchPaddingException {
-        return Cipher.getInstance(arg0);
-    }
+   @Override
+   public Cipher spr_u2121_/* $VF was: spr℡ */(String s) throws NoSuchAlgorithmException, NoSuchPaddingException {
+      return Cipher.getInstance(s);
+   }
 
-    @Override
-    public KeyAgreement cfr_renamed_2382(String arg0) throws NoSuchAlgorithmException {
-        return KeyAgreement.getInstance(arg0);
-    }
+   @Override
+   public KeyAgreement spr_uFEFF__u2014__uFEFF__u2014_/* $VF was: spr﻿—﻿— */(String s) throws NoSuchAlgorithmException {
+      return KeyAgreement.getInstance(s);
+   }
 }
-

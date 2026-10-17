@@ -1,43 +1,18 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprauq;
-import com.spire.presentation.packages.sprm;
-import com.spire.presentation.packages.sprtzd;
-
 public interface sprzn {
-    public static final sprtzd cfr_renamed_107;
-    public static final sprtzd cfr_renamed_132;
-    public static final sprtzd cfr_renamed_102;
-    public static final sprtzd cfr_renamed_93;
-    public static final sprtzd cfr_renamed_86;
-    public static final sprtzd cfr_renamed_152;
-    public static final sprtzd cfr_renamed_112;
-    public static final sprtzd cfr_renamed_119;
-    public static final sprtzd cfr_renamed_91;
-    public static final sprtzd cfr_renamed_0;
-    public static final sprtzd cfr_renamed_1;
-    public static final sprtzd cfr_renamed_2;
-    public static final sprtzd cfr_renamed_3;
-    public static final sprtzd cfr_renamed_4;
-
-    static {
-        cfr_renamed_119 = sprm.cfr_renamed_1497;
-        cfr_renamed_2 = sprm.cfr_renamed_79;
-        cfr_renamed_93 = sprm.cfr_renamed_1214;
-        cfr_renamed_112 = sprm.cfr_renamed_3245;
-        cfr_renamed_152 = sprm.cfr_renamed_2855;
-        cfr_renamed_91 = sprm.cfr_renamed_1221;
-        cfr_renamed_3 = sprm.cfr_renamed_2771;
-        cfr_renamed_132 = sprm.cfr_renamed_1762;
-        cfr_renamed_0 = sprm.cfr_renamed_1337;
-        cfr_renamed_4 = sprm.cfr_renamed_0;
-        cfr_renamed_107 = sprm.cfr_renamed_3032;
-        cfr_renamed_1 = sprm.spr\ufe34;
-        cfr_renamed_102 = sprm.cfr_renamed_615;
-        cfr_renamed_86 = sprm.cfr_renamed_1553.cfr_renamed_1436(sprauq.cfr_renamed_9("/u"));
-    }
+   sprtzd spr_u2122_ = sprm.spr_u2544__uFEFF__u2014_;
+   sprtzd spr_u2021_ = sprm.spr_u2518_;
+   sprtzd spr_u2022_ = sprm.spr_u250C_;
+   sprtzd spr_u00AE_ = sprm.spr_u2509_;
+   sprtzd spr_u00A9_ = sprm.spr_u250B__uFEFF__u2014_.spr_uFE34__u21AE_/* $VF was: spr︴↮ */(sprauq.spr_u2156__u201C_/* $VF was: spr⅖“ */("/u"));
+   sprtzd spr_u2019_ = sprm.spr_u3020_;
+   sprtzd spr_u00B6_ = sprm.spr_u222B__uFEFF__u2014_;
+   sprtzd spr_u201C_ = sprm.spr_u250E_;
+   sprtzd spr_u2018_ = sprm.spr_u244A_;
+   sprtzd spr_u2020_ = sprm.spr_u250A_;
+   sprtzd spr_u2026_ = sprm.spr_uFE34_;
+   sprtzd spr_u203C_ = sprm.spr_u2046_;
+   sprtzd spr_u201D_ = sprm.spr_u215F_;
+   sprtzd spr_u2031_ = sprm.spr_u2020_;
 }
-

@@ -1,0 +1,32 @@
+package com.spire.presentation.packages;
+
+public class sprbey extends sprgyx {
+   private static int[] spr_u2031_;
+
+   static {
+      int[] aint = new int[2];
+      boolean flag = true;
+      aint[0] = 4013;
+      aint[1] = Integer.MAX_VALUE;
+      spr_u2031_ = aint;
+   }
+
+   @Override
+   public int[] spr_u233E__u2556_/* $VF was: spr⌾╖ */() {
+      return spr_u2031_;
+   }
+
+   public sprtby[] spr_u2517__u2587_/* $VF was: spr┗▇ */() {
+      sprvrx sprvrx = new sprvrx();
+
+      int a;
+      for (int j = a = 0; j < this.spr_u251F__u2556_/* $VF was: spr┟╖ */().size(); j = ++a) {
+         sprtby ax;
+         if ((ax = spresca.spr_u2527__u2158_/* $VF was: spr┧⅘ */(this.spr_u251F__u2556_/* $VF was: spr┟╖ */().spr_u232C__u00A9_/* $VF was: spr⌬© */(a), sprtby.class)) != null) {
+            sprvrx.add(ax);
+         }
+      }
+
+      return (sprtby[])sprvrx.toArray();
+   }
+}

@@ -1,103 +1,82 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprcud;
-import com.spire.presentation.packages.sprcyd;
-import com.spire.presentation.packages.sprmn;
-import com.spire.presentation.packages.sprooe;
-import com.spire.presentation.packages.sprrj;
-import com.spire.presentation.packages.sprrrd;
-import com.spire.presentation.packages.sprtie;
-import com.spire.presentation.packages.sprtje;
-import com.spire.presentation.packages.sprvsd;
 import java.math.BigInteger;
 
-public class sprdsd
-implements sprmn {
-    private int cfr_renamed_2;
-    private int cfr_renamed_3;
-    private int cfr_renamed_4;
+public class sprdsd implements sprmn {
+   private int spr_u203C_;
+   private int spr_u201D_;
+   private int spr_u2031_;
 
-    private /* synthetic */ int cfr_renamed_4257(int arg0) {
-        if (arg0 != 0) {
-            return arg0 - 1;
-        }
-        return 0;
-    }
-
-    @Override
-    public void cfr_renamed_3232(sprcud arg0, sprcyd arg1) throws sprrrd {
-        sprcud sprcud2 = arg0;
-        sprcud2.cfr_renamed_4247(sprtie.cfr_renamed_102);
-        sprcud2.cfr_renamed_4247(sprtie.cfr_renamed_133);
-        if (!sprcud2.cfr_renamed_4248() && !sprvsd.cfr_renamed_4245(arg1)) {
-            int n;
-            Object object;
-            sprdsd sprdsd2 = this;
-            sprdsd2.cfr_renamed_2 = sprdsd2.cfr_renamed_4257(sprdsd2.cfr_renamed_2);
-            sprdsd2.cfr_renamed_3 = sprdsd2.cfr_renamed_4257(sprdsd2.cfr_renamed_3);
-            sprdsd2.cfr_renamed_4 = sprdsd2.cfr_renamed_4257(sprdsd2.cfr_renamed_4);
-            sprtje sprtje2 = sprtje.cfr_renamed_2757(arg1.cfr_renamed_98());
-            if (sprtje2 != null) {
-                BigInteger bigInteger;
-                object = sprtje2.cfr_renamed_4258();
-                if (object != null && ((BigInteger)object).intValue() < this.cfr_renamed_2) {
-                    this.cfr_renamed_2 = ((BigInteger)object).intValue();
-                }
-                if ((bigInteger = sprtje2.cfr_renamed_4259()) != null && bigInteger.intValue() < this.cfr_renamed_3) {
-                    this.cfr_renamed_3 = bigInteger.intValue();
-                }
+   @Override
+   public void spr_u322F__u20E0_/* $VF was: spr㈯⃠ */(sprcud sprcud, sprcyd sprcyd) throws sprrrd {
+      sprcud.spr_u246B__u21A0_/* $VF was: spr⑫↠ */(sprtie.spr_u2022_);
+      sprcud.spr_u246B__u21A0_/* $VF was: spr⑫↠ */(sprtie.spr_u232C_);
+      if (!sprcud.spr_u2102__u21A1_/* $VF was: sprℂ↡ */() && !sprvsd.spr_u2555__u21A0_/* $VF was: spr╕↠ */(sprcyd)) {
+         this.spr_u203C_ = this.spr_u2545__u21A1_/* $VF was: spr╅↡ */(this.spr_u203C_);
+         this.spr_u201D_ = this.spr_u2545__u21A1_/* $VF was: spr╅↡ */(this.spr_u201D_);
+         this.spr_u2031_ = this.spr_u2545__u21A1_/* $VF was: spr╅↡ */(this.spr_u2031_);
+         sprtje sprtje;
+         if ((sprtje = com.spire.presentation.packages.sprtje.spr_u2521__u201C_/* $VF was: spr┡“ */(sprcyd.spr_u25A1__u201D_/* $VF was: spr□” */())) != null) {
+            BigInteger biginteger;
+            if ((biginteger = sprtje.spr_u2592__u21AE_/* $VF was: spr▒↮ */()) != null && biginteger.intValue() < this.spr_u203C_) {
+               this.spr_u203C_ = biginteger.intValue();
             }
-            if ((object = arg1.cfr_renamed_100(sprtie.cfr_renamed_133)) != null && (n = sprooe.cfr_renamed_23(((sprtie)object).cfr_renamed_372()).cfr_renamed_97().intValue()) < this.cfr_renamed_4) {
-                this.cfr_renamed_4 = n;
+
+            BigInteger biginteger1;
+            if ((biginteger1 = sprtje.spr_u2590__u21AE_/* $VF was: spr▐↮ */()) != null && biginteger1.intValue() < this.spr_u201D_) {
+               this.spr_u201D_ = biginteger1.intValue();
             }
-        }
-    }
+         }
 
-    @Override
-    public void cfr_renamed_462(sprrj arg0) {
-        sprdsd sprdsd2 = (sprdsd)arg0;
-    }
+         sprtie sprtie;
+         int i;
+         if ((sprtie = sprcyd.spr_u2530__u201D_/* $VF was: spr┰” */(com.spire.presentation.packages.sprtie.spr_u232C_)) != null
+            && (i = sprooe.spr_u2531__u201C_/* $VF was: spr┱“ */(sprtie.spr_u251E__u21AE_/* $VF was: spr┞↮ */()).spr_u2540_/* $VF was: spr╀ */().intValue()) < this.spr_u2031_) {
+            this.spr_u2031_ = i;
+         }
+      }
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprdsd(int n, boolean bl, boolean bl2, boolean bl3) {
-        void v1;
-        void arg3;
-        void arg0;
-        void v0;
-        void arg2;
-        if (bl) {
-            v0 = arg2;
-            this.cfr_renamed_2 = 0;
-        } else {
-            this.cfr_renamed_2 = arg0 + true;
-            v0 = arg2;
-        }
-        if (v0 != false) {
-            v1 = arg3;
-            this.cfr_renamed_4 = 0;
-        } else {
-            this.cfr_renamed_4 = arg0 + true;
-            v1 = arg3;
-        }
-        if (v1 != false) {
-            this.cfr_renamed_3 = 0;
-            return;
-        }
-        this.cfr_renamed_3 = arg0 + true;
-    }
+   @Override
+   public void spr_u2579_/* $VF was: spr╹ */(sprrj sprrj) {
+      sprdsd sprdsd = (sprdsd)sprrj;
+   }
 
-    @Override
-    public sprrj cfr_renamed_461() {
-        return new sprdsd(0);
-    }
+   public sprdsd(int i, boolean j, boolean k, boolean l) {
+      boolean flag;
+      if (j) {
+         flag = (boolean)k;
+         this.spr_u203C_ = 0;
+      } else {
+         this.spr_u203C_ = i + 1;
+         flag = (boolean)k;
+      }
 
-    public sprdsd(int arg0) {
-        this(arg0, false, false, false);
-    }
+      if (flag) {
+         flag = (boolean)l;
+         this.spr_u2031_ = 0;
+      } else {
+         this.spr_u2031_ = i + 1;
+         flag = (boolean)l;
+      }
+
+      if (flag) {
+         this.spr_u201D_ = 0;
+      } else {
+         this.spr_u201D_ = i + 1;
+      }
+   }
+
+   @Override
+   public sprrj spr_u2030__uFEFF__u2014_/* $VF was: spr‰﻿— */() {
+      return new sprdsd(0);
+   }
+
+   public sprdsd(int i) {
+      this(i, false, false, false);
+   }
+
+   private int spr_u2545__u21A1_(int arg0) {
+      return arg0 != 0 ? arg0 - 1 : 0;
+   }
 }
-

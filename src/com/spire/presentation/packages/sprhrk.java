@@ -1,62 +1,59 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprau;
-import com.spire.presentation.packages.sprpxe;
-import com.spire.presentation.packages.sprrzk;
+public class sprhrk implements sprau {
+   private byte[] spr_u201D_;
+   private long[][] spr_u2031_;
 
-public class sprhrk
-implements sprau {
-    private byte[] cfr_renamed_3;
-    private long[][] cfr_renamed_4;
+   @Override
+   public void spr_u2020__uFEFF__u2014_/* $VF was: spr†﻿— */(byte[] abyte) {
+      long[] along;
+      long[] along1 = along = this.spr_u2031_[abyte[15] & 0xFF];
+      long i = along1[0];
+      long j = along1[1];
 
-    @Override
-    public void cfr_renamed_3237(byte[] arg0) {
-        int n;
-        long[] lArray = this.cfr_renamed_4[arg0[15] & 0xFF];
-        long l = lArray[0];
-        long l2 = lArray[1];
-        int n2 = n = 14;
-        while (n2 >= 0) {
-            lArray = this.cfr_renamed_4[arg0[n] & 0xFF];
-            long l3 = l2 << 56;
-            l2 = lArray[1] ^ (l2 >>> 8 | l << 56);
-            l = lArray[0] ^ l >>> 8 ^ l3 ^ l3 >>> 1 ^ l3 >>> 2 ^ l3 >>> 7;
-            n2 = --n;
-        }
-        sprpxe.cfr_renamed_450(l, arg0, 0);
-        sprpxe.cfr_renamed_450(l2, arg0, 8);
-    }
+      int k;
+      for (int i1 = k = 14; i1 >= 0; i1 = k) {
+         along = this.spr_u2031_[abyte[k] & 0xFF];
+         long l = j << 56;
+         j = along[1] ^ (j >>> 8 | i << 56);
+         long j1 = along[0] ^ i >>> 8 ^ l ^ l >>> 1 ^ l >>> 2;
+         k--;
+         i = j1 ^ l >>> 7;
+      }
 
-    @Override
-    public void cfr_renamed_148(byte[] arg0) {
-        int n;
-        sprhrk sprhrk2;
-        if (this.cfr_renamed_4 == null) {
-            this.cfr_renamed_4 = new long[256][2];
-            sprhrk2 = this;
-        } else {
-            if (0 != sprrzk.cfr_renamed_92(this.cfr_renamed_3, arg0)) {
-                return;
-            }
-            sprhrk2 = this;
-        }
-        sprhrk2.cfr_renamed_3 = new byte[16];
-        sprhrk sprhrk3 = this;
-        sprrzk.cfr_renamed_10068(arg0, sprhrk3.cfr_renamed_3);
-        sprrzk.cfr_renamed_3450(sprhrk3.cfr_renamed_3, this.cfr_renamed_4[1]);
-        sprrzk.cfr_renamed_10069(sprhrk3.cfr_renamed_4[1], this.cfr_renamed_4[1]);
-        int n2 = n = 2;
-        while (n2 < 256) {
-            sprhrk sprhrk4 = this;
-            sprrzk.cfr_renamed_10071(this.cfr_renamed_4[n >> 1], sprhrk4.cfr_renamed_4[n]);
-            long[] lArray = sprhrk4.cfr_renamed_4[n];
-            int n3 = n + 1;
-            sprrzk.cfr_renamed_3446(lArray, this.cfr_renamed_4[1], this.cfr_renamed_4[n3]);
-            n2 = n += 2;
-        }
-    }
+      sprpxe.spr_u232B__u201D_/* $VF was: spr⌫” */(i, abyte, 0);
+      sprpxe.spr_u232B__u201D_/* $VF was: spr⌫” */(j, abyte, 8);
+   }
+
+   @Override
+   public void spr_u252F__uFEFF__u2014_/* $VF was: spr┯﻿— */(byte[] abyte) {
+      sprhrk sprhrk;
+      if (this.spr_u2031_ == null) {
+         this.spr_u2031_ = new long[256][2];
+         sprhrk = this;
+      } else {
+         if (0 != sprrzk.spr_u2520__u201D_/* $VF was: spr┠” */(this.spr_u201D_, abyte)) {
+            return;
+         }
+
+         sprhrk = this;
+      }
+
+      byte[] abyte1 = new byte[16];
+      int i = 1;
+      sprhrk.spr_u201D_ = abyte1;
+      byte b1 = 2;
+      sprrzk.spr_u215D__u2447_/* $VF was: spr⅝⑇ */(abyte, this.spr_u201D_);
+      sprrzk.spr_u2440__uFE3C_/* $VF was: spr⑀︼ */(this.spr_u201D_, this.spr_u2031_[1]);
+      sprrzk.spr_u2531__u2447_/* $VF was: spr┱⑇ */(this.spr_u2031_[1], this.spr_u2031_[1]);
+
+      for (byte b0 = 2; b1 < 256; b1 = b0) {
+         sprrzk.spr_u2525__u2447_/* $VF was: spr┥⑇ */(this.spr_u2031_[b0 >> 1], this.spr_u2031_[b0]);
+         long[] along = this.spr_u2031_[b0];
+         long[] along1 = this.spr_u2031_[1];
+         i = b0 + 1;
+         b0 += 2;
+         sprrzk.spr_u2122__u06E9_/* $VF was: spr™۩ */(along, along1, this.spr_u2031_[i]);
+      }
+   }
 }
-

@@ -1,51 +1,46 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
 import com.spire.presentation.TextHighLightingOptions;
-import com.spire.presentation.packages.sprmf;
-import com.spire.presentation.packages.sprpjd;
 import java.security.SecureRandom;
 
-public class sprzcd
-implements sprmf {
-    @Override
-    public int cfr_renamed_3210(byte[] arg0, int arg1) {
-        int n = arg0.length - arg1;
-        int n2 = arg1;
-        while (n2 < arg0.length) {
-            arg0[arg1++] = 0;
-            n2 = arg1;
-        }
-        return n;
-    }
+public class sprzcd implements sprmf {
+   @Override
+   public int spr_u253B__uFEFF__u2014_/* $VF was: spr┻﻿— */(byte[] abyte, int i) {
+      int j = abyte.length - i;
 
-    @Override
-    public String cfr_renamed_3389() {
-        return TextHighLightingOptions.cfr_renamed_9("=\u0002\u0015\b%\u001e\u0013\u0002");
-    }
+      for (int k = i; k < abyte.length; k = i) {
+         abyte[i++] = 0;
+      }
 
-    @Override
-    public int cfr_renamed_3236(byte[] arg0) throws sprpjd {
-        byte[] byArray;
-        int n;
-        block2: {
-            int n2 = n = arg0.length;
-            while (n2 > 0) {
-                if (arg0[n - 1] != 0) {
-                    byArray = arg0;
-                    break block2;
-                }
-                n2 = --n;
-            }
-            byArray = arg0;
-        }
-        return byArray.length - n;
-    }
+      return j;
+   }
 
-    @Override
-    public void cfr_renamed_3251(SecureRandom arg0) throws IllegalArgumentException {
-    }
+   @Override
+   public String spr_u2544_/* $VF was: spr╄ */() {
+      return TextHighLightingOptions.spr_u2156__u201C_/* $VF was: spr⅖“ */("=\u0002\u0015\b%\u001e\u0013\u0002");
+   }
+
+   @Override
+   public int spr_u2581_/* $VF was: spr▁ */(byte[] abyte) throws sprpjd {
+      int i;
+      int j = i = abyte.length;
+
+      while (true) {
+         if (j <= 0) {
+            break;
+         }
+
+         if (abyte[i - 1] != 0) {
+            break;
+         }
+
+         j = --i;
+      }
+
+      return abyte.length - i;
+   }
+
+   @Override
+   public void spr_u2578_/* $VF was: spr╸ */(SecureRandom securerandom) throws IllegalArgumentException {
+   }
 }
-

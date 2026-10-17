@@ -1,65 +1,69 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.spregm;
-import com.spire.presentation.packages.sprjpm;
-import com.spire.presentation.packages.sprlps;
-import com.spire.presentation.packages.sprrzm;
-import com.spire.presentation.packages.sprxgf;
 import java.io.FileInputStream;
 
 public class sprbim {
-    public static String cfr_renamed_9(String s) {
-        int n = s.length();
-        int n2 = n - 1;
-        char[] cArray = new char[n];
-        int n3 = (2 ^ 5) << 4 ^ 1;
-        int cfr_ignored_0 = 4 << 4 ^ (2 << 2 ^ 3);
-        int n4 = n2;
-        int n5 = (3 ^ 5) << 4 ^ 2 << 1;
-        while (n4 >= 0) {
-            int n6 = n2--;
-            cArray[n6] = (char)(s.charAt(n6) ^ n5);
-            if (n2 < 0) break;
-            int n7 = n2--;
-            cArray[n7] = (char)(s.charAt(n7) ^ n3);
-            n4 = n2;
-        }
-        return new String(cArray);
-    }
+   public static String spr_u2156__u201C_/* $VF was: spr⅖“ */(String s) {
+      int j1 = 4 << 4 ^ 2 << 2 ^ 3;
+      int k1 = (3 ^ 5) << 4 ^ 2 << 1;
+      int l1 = (2 ^ 5) << 4 ^ 1;
+      int i2 = s.length();
+      char[] achar1 = new char[i2];
+      boolean flag = true;
+      int j;
+      int l = j = i2 - 1;
+      char[] achar = achar1;
+      int k = l1;
+      j1 = l;
+      int i = k1;
 
-    /*
-     * WARNING - Removed try catching itself - possible behaviour change.
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    public static void main(String[] arg0) throws Exception {
-        if (arg0.length < 1) {
-            System.out.println(sprjpm.cfr_renamed_9("l(x<|a9\u001fl6i{Bvo\u00069=p7|5x6|"));
-            System.exit(1);
-        }
-        boolean bl = false;
-        int n = 0;
-        if (arg0.length > 1) {
-            bl = sprlps.cfr_renamed_9("\u001fF").equals(arg0[n]);
-            ++n;
-        }
-        FileInputStream fileInputStream = new FileInputStream(arg0[n]);
-        ++n;
-        try {
-            sprxgf sprxgf2;
-            sprrzm sprrzm2 = new sprrzm(fileInputStream);
-            while ((sprxgf2 = sprrzm2.cfr_renamed_24()) != null) {
-                System.out.println(spregm.cfr_renamed_4574(sprxgf2, bl));
-            }
-            return;
-        }
-        finally {
-            fileInputStream.close();
-        }
-    }
+      while (j1 >= 0) {
+         k1 = j;
+         int i1 = s.charAt(j);
+         j--;
+         achar[k1] = (char)(i1 ^ i);
+         if (j < 0) {
+            break;
+         }
+
+         i1 = j--;
+         achar[i1] = (char)(s.charAt(i1) ^ k);
+         j1 = j;
+      }
+
+      return new String(achar);
+   }
+
+   // $VF: Could not inline inconsistent finally blocks
+   // Please report this to the Vineflower issue tracker, at https://github.com/Vineflower/vineflower/issues with a copy of the class file (if you have the rights to distribute it!)
+   public static void main(String[] astring) throws Exception {
+      if (astring.length < 1) {
+         System.out.println(sprjpm.spr_u2156__u201C_/* $VF was: spr⅖“ */("l(x<|a9\u001fl6i{Bvo\u00069=p7|5x6|"));
+         System.exit(1);
+      }
+
+      boolean flag = false;
+      int i = 0;
+      if (astring.length > 1) {
+         flag = sprlps.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u001fF").equals(astring[i]);
+         i++;
+      }
+
+      FileInputStream fileinputstream = new FileInputStream(astring[i]);
+      i++;
+
+      try {
+         sprrzm sprrzm = new sprrzm(fileinputstream);
+
+         sprxgf sprxgf;
+         while ((sprxgf = sprrzm.spr_u2500__uFEFF__u2014_/* $VF was: spr─﻿— */()) != null) {
+            System.out.println(spregm.spr_u258A__u21C7_/* $VF was: spr▊⇇ */(sprxgf, flag));
+         }
+      } catch (Throwable throwable) {
+         fileinputstream.close();
+         throw throwable;
+      }
+
+      fileinputstream.close();
+   }
 }
-

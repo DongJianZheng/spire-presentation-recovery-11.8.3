@@ -1,357 +1,361 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprjuf;
-import com.spire.presentation.packages.sprrdg;
-
 public class sprtag {
-    public static final short[] cfr_renamed_3;
-    public static final short[] cfr_renamed_4;
+   public static final short[] spr_u201D_;
+   public static final short[] spr_u2031_;
 
-    public static short[] cfr_renamed_6997(short[] arg0) {
-        int n;
-        short[] sArray = new short[256];
-        System.arraycopy(arg0, 0, sArray, 0, sArray.length);
-        int n2 = 1;
-        int n3 = n = 128;
-        while (n3 >= 2) {
-            int n4;
-            int n5 = n4 = 0;
-            while (n5 < 256) {
-                int n6;
-                short s = cfr_renamed_3[n2];
-                ++n2;
-                int n7 = n4;
-                while (n7 < n4 + n) {
-                    short s2 = sprtag.cfr_renamed_7014(s, sArray[n6 + n]);
-                    int n8 = n6;
-                    sArray[n8 + n] = (short)(sArray[n6] - s2);
-                    short s3 = (short)(sArray[n6] + s2);
-                    sArray[n8] = s3;
-                    n7 = ++n6;
-                }
-                n5 = n6 + n;
+   public static short[] spr_u322D__u20DF__u2247_/* $VF was: spr㈭⃟≇ */(short[] ashort) {
+      short[] ashort2 = new short[256];
+      short short5 = 1;
+      short[] ashort1 = ashort2;
+      System.arraycopy(ashort, 0, ashort1, 0, ashort1.length);
+      int k = 1;
+
+      short short1;
+      for (short short4 = short1 = 128; short4 >= 2; short4 = short1 >>= 1) {
+         int i;
+         int l = i = 0;
+
+         while (l < 256) {
+            short short3 = spr_u201D_[k];
+            int i1 = i;
+            k++;
+
+            int j;
+            for (j = i; i1 < i + short1; i1 = j) {
+               short short2 = spr_u2591__u2328_/* $VF was: spr░⌨ */(short3, ashort1[j + short1]);
+               ashort1[j + short1] = (short)(ashort1[j] - short2);
+               int j1 = j;
+               short5 = (short)(ashort1[j] + short2);
+               j++;
+               ashort1[j1] = short5;
             }
-            n3 = n >> 1;
-        }
-        return sArray;
-    }
 
-    static {
-        short[] sArray = new short[128];
-        sArray[0] = 2285;
-        sArray[1] = 2571;
-        sArray[2] = 2970;
-        sArray[3] = 1812;
-        sArray[4] = 1493;
-        sArray[5] = 1422;
-        sArray[6] = 287;
-        sArray[7] = 202;
-        sArray[8] = 3158;
-        sArray[9] = 622;
-        sArray[10] = 1577;
-        sArray[11] = 182;
-        sArray[12] = 962;
-        sArray[13] = 2127;
-        sArray[14] = 1855;
-        sArray[15] = 1468;
-        sArray[16] = 573;
-        sArray[17] = 2004;
-        sArray[18] = 264;
-        sArray[19] = 383;
-        sArray[20] = 2500;
-        sArray[21] = 1458;
-        sArray[22] = 1727;
-        sArray[23] = 3199;
-        sArray[24] = 2648;
-        sArray[25] = 1017;
-        sArray[26] = 732;
-        sArray[27] = 608;
-        sArray[28] = 1787;
-        sArray[29] = 411;
-        sArray[30] = 3124;
-        sArray[31] = 1758;
-        sArray[32] = 1223;
-        sArray[33] = 652;
-        sArray[34] = 2777;
-        sArray[35] = 1015;
-        sArray[36] = 2036;
-        sArray[37] = 1491;
-        sArray[38] = 3047;
-        sArray[39] = 1785;
-        sArray[40] = 516;
-        sArray[41] = 3321;
-        sArray[42] = 3009;
-        sArray[43] = 2663;
-        sArray[44] = 1711;
-        sArray[45] = 2167;
-        sArray[46] = 126;
-        sArray[47] = 1469;
-        sArray[48] = 2476;
-        sArray[49] = 3239;
-        sArray[50] = 3058;
-        sArray[51] = 830;
-        sArray[52] = 107;
-        sArray[53] = 1908;
-        sArray[54] = 3082;
-        sArray[55] = 2378;
-        sArray[56] = 2931;
-        sArray[57] = 961;
-        sArray[58] = 1821;
-        sArray[59] = 2604;
-        sArray[60] = 448;
-        sArray[61] = 2264;
-        sArray[62] = 677;
-        sArray[63] = 2054;
-        sArray[64] = 2226;
-        sArray[65] = 430;
-        sArray[66] = 555;
-        sArray[67] = 843;
-        sArray[68] = 2078;
-        sArray[69] = 871;
-        sArray[70] = 1550;
-        sArray[71] = 105;
-        sArray[72] = 422;
-        sArray[73] = 587;
-        sArray[74] = 177;
-        sArray[75] = 3094;
-        sArray[76] = 3038;
-        sArray[77] = 2869;
-        sArray[78] = 1574;
-        sArray[79] = 1653;
-        sArray[80] = 3083;
-        sArray[81] = 778;
-        sArray[82] = 1159;
-        sArray[83] = 3182;
-        sArray[84] = 2552;
-        sArray[85] = 1483;
-        sArray[86] = 2727;
-        sArray[87] = 1119;
-        sArray[88] = 1739;
-        sArray[89] = 644;
-        sArray[90] = 2457;
-        sArray[91] = 349;
-        sArray[92] = 418;
-        sArray[93] = 329;
-        sArray[94] = 3173;
-        sArray[95] = 3254;
-        sArray[96] = 817;
-        sArray[97] = 1097;
-        sArray[98] = 603;
-        sArray[99] = 610;
-        sArray[100] = 1322;
-        sArray[101] = 2044;
-        sArray[102] = 1864;
-        sArray[103] = 384;
-        sArray[104] = 2114;
-        sArray[105] = 3193;
-        sArray[106] = 1218;
-        sArray[107] = 1994;
-        sArray[108] = 2455;
-        sArray[109] = 220;
-        sArray[110] = 2142;
-        sArray[111] = 1670;
-        sArray[112] = 2144;
-        sArray[113] = 1799;
-        sArray[114] = 2051;
-        sArray[115] = 794;
-        sArray[116] = 1819;
-        sArray[117] = 2475;
-        sArray[118] = 2459;
-        sArray[119] = 478;
-        sArray[120] = 3221;
-        sArray[121] = 3021;
-        sArray[122] = 996;
-        sArray[123] = 991;
-        sArray[124] = 958;
-        sArray[125] = 1869;
-        sArray[126] = 1522;
-        sArray[127] = 1628;
-        cfr_renamed_3 = sArray;
-        short[] sArray2 = new short[128];
-        sArray2[0] = 1701;
-        sArray2[1] = 1807;
-        sArray2[2] = 1460;
-        sArray2[3] = 2371;
-        sArray2[4] = 2338;
-        sArray2[5] = 2333;
-        sArray2[6] = 308;
-        sArray2[7] = 108;
-        sArray2[8] = 2851;
-        sArray2[9] = 870;
-        sArray2[10] = 854;
-        sArray2[11] = 1510;
-        sArray2[12] = 2535;
-        sArray2[13] = 1278;
-        sArray2[14] = 1530;
-        sArray2[15] = 1185;
-        sArray2[16] = 1659;
-        sArray2[17] = 1187;
-        sArray2[18] = 3109;
-        sArray2[19] = 874;
-        sArray2[20] = 1335;
-        sArray2[21] = 2111;
-        sArray2[22] = 136;
-        sArray2[23] = 1215;
-        sArray2[24] = 2945;
-        sArray2[25] = 1465;
-        sArray2[26] = 1285;
-        sArray2[27] = 2007;
-        sArray2[28] = 2719;
-        sArray2[29] = 2726;
-        sArray2[30] = 2232;
-        sArray2[31] = 2512;
-        sArray2[32] = 75;
-        sArray2[33] = 156;
-        sArray2[34] = 3000;
-        sArray2[35] = 2911;
-        sArray2[36] = 2980;
-        sArray2[37] = 872;
-        sArray2[38] = 2685;
-        sArray2[39] = 1590;
-        sArray2[40] = 2210;
-        sArray2[41] = 602;
-        sArray2[42] = 1846;
-        sArray2[43] = 777;
-        sArray2[44] = 147;
-        sArray2[45] = 2170;
-        sArray2[46] = 2551;
-        sArray2[47] = 246;
-        sArray2[48] = 1676;
-        sArray2[49] = 1755;
-        sArray2[50] = 460;
-        sArray2[51] = 291;
-        sArray2[52] = 235;
-        sArray2[53] = 3152;
-        sArray2[54] = 2742;
-        sArray2[55] = 2907;
-        sArray2[56] = 3224;
-        sArray2[57] = 1779;
-        sArray2[58] = 2458;
-        sArray2[59] = 1251;
-        sArray2[60] = 2486;
-        sArray2[61] = 2774;
-        sArray2[62] = 2899;
-        sArray2[63] = 1103;
-        sArray2[64] = 1275;
-        sArray2[65] = 2652;
-        sArray2[66] = 1065;
-        sArray2[67] = 2881;
-        sArray2[68] = 725;
-        sArray2[69] = 1508;
-        sArray2[70] = 2368;
-        sArray2[71] = 398;
-        sArray2[72] = 951;
-        sArray2[73] = 247;
-        sArray2[74] = 1421;
-        sArray2[75] = 3222;
-        sArray2[76] = 2499;
-        sArray2[77] = 271;
-        sArray2[78] = 90;
-        sArray2[79] = 853;
-        sArray2[80] = 1860;
-        sArray2[81] = 3203;
-        sArray2[82] = 1162;
-        sArray2[83] = 1618;
-        sArray2[84] = 666;
-        sArray2[85] = 320;
-        sArray2[86] = 8;
-        sArray2[87] = 2813;
-        sArray2[88] = 1544;
-        sArray2[89] = 282;
-        sArray2[90] = 1838;
-        sArray2[91] = 1293;
-        sArray2[92] = 2314;
-        sArray2[93] = 552;
-        sArray2[94] = 2677;
-        sArray2[95] = 2106;
-        sArray2[96] = 1571;
-        sArray2[97] = 205;
-        sArray2[98] = 2918;
-        sArray2[99] = 1542;
-        sArray2[100] = 2721;
-        sArray2[101] = 2597;
-        sArray2[102] = 2312;
-        sArray2[103] = 681;
-        sArray2[104] = 130;
-        sArray2[105] = 1602;
-        sArray2[106] = 1871;
-        sArray2[107] = 829;
-        sArray2[108] = 2946;
-        sArray2[109] = 3065;
-        sArray2[110] = 1325;
-        sArray2[111] = 2756;
-        sArray2[112] = 1861;
-        sArray2[113] = 1474;
-        sArray2[114] = 1202;
-        sArray2[115] = 2367;
-        sArray2[116] = 3147;
-        sArray2[117] = 1752;
-        sArray2[118] = 2707;
-        sArray2[119] = 171;
-        sArray2[120] = 3127;
-        sArray2[121] = 3042;
-        sArray2[122] = 1907;
-        sArray2[123] = 1836;
-        sArray2[124] = 1517;
-        sArray2[125] = 359;
-        sArray2[126] = 758;
-        sArray2[127] = 1441;
-        cfr_renamed_4 = sArray2;
-    }
+            l = i = j + short1;
+         }
+      }
 
-    public static short cfr_renamed_7014(short arg0, short arg1) {
-        return sprrdg.cfr_renamed_6972(arg0 * arg1);
-    }
+      return ashort1;
+   }
 
-    public static short[] cfr_renamed_6998(short[] arg0) {
-        int n;
-        int n2;
-        short[] sArray = new short[256];
-        System.arraycopy(arg0, 0, sArray, 0, 256);
-        int n3 = 0;
-        int n4 = n2 = 2;
-        while (n4 <= 128) {
-            int n5;
-            int n6 = n5 = 0;
-            while (n6 < 256) {
-                short s = cfr_renamed_4[n3];
-                ++n3;
-                int n7 = n5;
-                while (n7 < n5 + n2) {
-                    short[] sArray2 = sArray;
-                    short s2 = sArray2[n];
-                    int n8 = n;
-                    sArray[n8] = sprrdg.cfr_renamed_6974((short)(s2 + sArray[n8 + n2]));
-                    sArray[n + n2] = (short)(s2 - sArray[n + n2]);
-                    int n9 = n + n2;
-                    short s3 = sprtag.cfr_renamed_7014(s, sArray[n + n2]);
-                    sArray2[n9] = s3;
-                    n7 = ++n;
-                }
-                n6 = n + n2;
+   static {
+      short[] ashort = new short[128];
+      boolean flag = true;
+      ashort[0] = 2285;
+      ashort[1] = 2571;
+      ashort[2] = 2970;
+      ashort[3] = 1812;
+      ashort[4] = 1493;
+      ashort[5] = 1422;
+      ashort[6] = 287;
+      ashort[7] = 202;
+      ashort[8] = 3158;
+      ashort[9] = 622;
+      ashort[10] = 1577;
+      ashort[11] = 182;
+      ashort[12] = 962;
+      ashort[13] = 2127;
+      ashort[14] = 1855;
+      ashort[15] = 1468;
+      ashort[16] = 573;
+      ashort[17] = 2004;
+      ashort[18] = 264;
+      ashort[19] = 383;
+      ashort[20] = 2500;
+      ashort[21] = 1458;
+      ashort[22] = 1727;
+      ashort[23] = 3199;
+      ashort[24] = 2648;
+      ashort[25] = 1017;
+      ashort[26] = 732;
+      ashort[27] = 608;
+      ashort[28] = 1787;
+      ashort[29] = 411;
+      ashort[30] = 3124;
+      ashort[31] = 1758;
+      ashort[32] = 1223;
+      ashort[33] = 652;
+      ashort[34] = 2777;
+      ashort[35] = 1015;
+      ashort[36] = 2036;
+      ashort[37] = 1491;
+      ashort[38] = 3047;
+      ashort[39] = 1785;
+      ashort[40] = 516;
+      ashort[41] = 3321;
+      ashort[42] = 3009;
+      ashort[43] = 2663;
+      ashort[44] = 1711;
+      ashort[45] = 2167;
+      ashort[46] = 126;
+      ashort[47] = 1469;
+      ashort[48] = 2476;
+      ashort[49] = 3239;
+      ashort[50] = 3058;
+      ashort[51] = 830;
+      ashort[52] = 107;
+      ashort[53] = 1908;
+      ashort[54] = 3082;
+      ashort[55] = 2378;
+      ashort[56] = 2931;
+      ashort[57] = 961;
+      ashort[58] = 1821;
+      ashort[59] = 2604;
+      ashort[60] = 448;
+      ashort[61] = 2264;
+      ashort[62] = 677;
+      ashort[63] = 2054;
+      ashort[64] = 2226;
+      ashort[65] = 430;
+      ashort[66] = 555;
+      ashort[67] = 843;
+      ashort[68] = 2078;
+      ashort[69] = 871;
+      ashort[70] = 1550;
+      ashort[71] = 105;
+      ashort[72] = 422;
+      ashort[73] = 587;
+      ashort[74] = 177;
+      ashort[75] = 3094;
+      ashort[76] = 3038;
+      ashort[77] = 2869;
+      ashort[78] = 1574;
+      ashort[79] = 1653;
+      ashort[80] = 3083;
+      ashort[81] = 778;
+      ashort[82] = 1159;
+      ashort[83] = 3182;
+      ashort[84] = 2552;
+      ashort[85] = 1483;
+      ashort[86] = 2727;
+      ashort[87] = 1119;
+      ashort[88] = 1739;
+      ashort[89] = 644;
+      ashort[90] = 2457;
+      ashort[91] = 349;
+      ashort[92] = 418;
+      ashort[93] = 329;
+      ashort[94] = 3173;
+      ashort[95] = 3254;
+      ashort[96] = 817;
+      ashort[97] = 1097;
+      ashort[98] = 603;
+      ashort[99] = 610;
+      ashort[100] = 1322;
+      ashort[101] = 2044;
+      ashort[102] = 1864;
+      ashort[103] = 384;
+      ashort[104] = 2114;
+      ashort[105] = 3193;
+      ashort[106] = 1218;
+      ashort[107] = 1994;
+      ashort[108] = 2455;
+      ashort[109] = 220;
+      ashort[110] = 2142;
+      ashort[111] = 1670;
+      ashort[112] = 2144;
+      ashort[113] = 1799;
+      ashort[114] = 2051;
+      ashort[115] = 794;
+      ashort[116] = 1819;
+      ashort[117] = 2475;
+      ashort[118] = 2459;
+      ashort[119] = 478;
+      ashort[120] = 3221;
+      ashort[121] = 3021;
+      ashort[122] = 996;
+      ashort[123] = 991;
+      ashort[124] = 958;
+      ashort[125] = 1869;
+      ashort[126] = 1522;
+      ashort[127] = 1628;
+      spr_u201D_ = ashort;
+      ashort = new short[128];
+      flag = true;
+      ashort[0] = 1701;
+      ashort[1] = 1807;
+      ashort[2] = 1460;
+      ashort[3] = 2371;
+      ashort[4] = 2338;
+      ashort[5] = 2333;
+      ashort[6] = 308;
+      ashort[7] = 108;
+      ashort[8] = 2851;
+      ashort[9] = 870;
+      ashort[10] = 854;
+      ashort[11] = 1510;
+      ashort[12] = 2535;
+      ashort[13] = 1278;
+      ashort[14] = 1530;
+      ashort[15] = 1185;
+      ashort[16] = 1659;
+      ashort[17] = 1187;
+      ashort[18] = 3109;
+      ashort[19] = 874;
+      ashort[20] = 1335;
+      ashort[21] = 2111;
+      ashort[22] = 136;
+      ashort[23] = 1215;
+      ashort[24] = 2945;
+      ashort[25] = 1465;
+      ashort[26] = 1285;
+      ashort[27] = 2007;
+      ashort[28] = 2719;
+      ashort[29] = 2726;
+      ashort[30] = 2232;
+      ashort[31] = 2512;
+      ashort[32] = 75;
+      ashort[33] = 156;
+      ashort[34] = 3000;
+      ashort[35] = 2911;
+      ashort[36] = 2980;
+      ashort[37] = 872;
+      ashort[38] = 2685;
+      ashort[39] = 1590;
+      ashort[40] = 2210;
+      ashort[41] = 602;
+      ashort[42] = 1846;
+      ashort[43] = 777;
+      ashort[44] = 147;
+      ashort[45] = 2170;
+      ashort[46] = 2551;
+      ashort[47] = 246;
+      ashort[48] = 1676;
+      ashort[49] = 1755;
+      ashort[50] = 460;
+      ashort[51] = 291;
+      ashort[52] = 235;
+      ashort[53] = 3152;
+      ashort[54] = 2742;
+      ashort[55] = 2907;
+      ashort[56] = 3224;
+      ashort[57] = 1779;
+      ashort[58] = 2458;
+      ashort[59] = 1251;
+      ashort[60] = 2486;
+      ashort[61] = 2774;
+      ashort[62] = 2899;
+      ashort[63] = 1103;
+      ashort[64] = 1275;
+      ashort[65] = 2652;
+      ashort[66] = 1065;
+      ashort[67] = 2881;
+      ashort[68] = 725;
+      ashort[69] = 1508;
+      ashort[70] = 2368;
+      ashort[71] = 398;
+      ashort[72] = 951;
+      ashort[73] = 247;
+      ashort[74] = 1421;
+      ashort[75] = 3222;
+      ashort[76] = 2499;
+      ashort[77] = 271;
+      ashort[78] = 90;
+      ashort[79] = 853;
+      ashort[80] = 1860;
+      ashort[81] = 3203;
+      ashort[82] = 1162;
+      ashort[83] = 1618;
+      ashort[84] = 666;
+      ashort[85] = 320;
+      ashort[86] = 8;
+      ashort[87] = 2813;
+      ashort[88] = 1544;
+      ashort[89] = 282;
+      ashort[90] = 1838;
+      ashort[91] = 1293;
+      ashort[92] = 2314;
+      ashort[93] = 552;
+      ashort[94] = 2677;
+      ashort[95] = 2106;
+      ashort[96] = 1571;
+      ashort[97] = 205;
+      ashort[98] = 2918;
+      ashort[99] = 1542;
+      ashort[100] = 2721;
+      ashort[101] = 2597;
+      ashort[102] = 2312;
+      ashort[103] = 681;
+      ashort[104] = 130;
+      ashort[105] = 1602;
+      ashort[106] = 1871;
+      ashort[107] = 829;
+      ashort[108] = 2946;
+      ashort[109] = 3065;
+      ashort[110] = 1325;
+      ashort[111] = 2756;
+      ashort[112] = 1861;
+      ashort[113] = 1474;
+      ashort[114] = 1202;
+      ashort[115] = 2367;
+      ashort[116] = 3147;
+      ashort[117] = 1752;
+      ashort[118] = 2707;
+      ashort[119] = 171;
+      ashort[120] = 3127;
+      ashort[121] = 3042;
+      ashort[122] = 1907;
+      ashort[123] = 1836;
+      ashort[124] = 1517;
+      ashort[125] = 359;
+      ashort[126] = 758;
+      ashort[127] = 1441;
+      spr_u2031_ = ashort;
+   }
+
+   public static short spr_u2591__u2328_/* $VF was: spr░⌨ */(short i, short j) {
+      return sprrdg.spr_u3181__u2247_/* $VF was: sprㆁ≇ */(i * j);
+   }
+
+   public static short[] spr_u2449__u2328_/* $VF was: spr⑉⌨ */(short[] ashort) {
+      short[] ashort2 = new short[256];
+      short short3 = 1;
+      short[] ashort1 = ashort2;
+      System.arraycopy(ashort, 0, ashort1, 0, 256);
+      int k = 0;
+
+      byte b0;
+      for (byte b1 = b0 = 2; b1 <= 128; b1 = b0 <<= 1) {
+         int i;
+         int i1 = i = 0;
+
+         while (i1 < 256) {
+            short short2 = spr_u2031_[k];
+            int j1 = i;
+            k++;
+
+            int j;
+            for (j = i; j1 < i + b0; j1 = j) {
+               short short1;
+               ashort1[j] = sprrdg.spr_u2522__u2247_/* $VF was: spr┢≇ */((short)((short1 = ashort1[j]) + ashort1[j + b0]));
+               ashort1[j + b0] = (short)(short1 - ashort1[j + b0]);
+               int i2 = j + b0;
+               short3 = spr_u2591__u2328_/* $VF was: spr░⌨ */(short2, ashort1[j + b0]);
+               j++;
+               ashort1[i2] = short3;
             }
-            n4 = n2 << 1;
-        }
-        int n10 = n = 0;
-        while (n10 < 256) {
-            sArray[++n] = sprtag.cfr_renamed_7014(sArray[n], cfr_renamed_4[127]);
-            n10 = n;
-        }
-        return sArray;
-    }
 
-    public static void cfr_renamed_7008(sprjuf arg0, int arg1, short arg2, short arg3, short arg4, short arg5, short arg6) {
-        short s = sprtag.cfr_renamed_7014(arg3, arg5);
-        s = sprtag.cfr_renamed_7014(s, arg6);
-        s = (short)(s + sprtag.cfr_renamed_7014(arg2, arg4));
-        sprjuf sprjuf2 = arg0;
-        sprjuf2.cfr_renamed_6987(arg1, s);
-        short s2 = sprtag.cfr_renamed_7014(arg2, arg5);
-        s2 = (short)(s2 + sprtag.cfr_renamed_7014(arg3, arg4));
-        sprjuf2.cfr_renamed_6987(arg1 + 1, s2);
-    }
+            i1 = i = j + b0;
+         }
+      }
+
+      int l;
+      for (int k1 = l = 0; k1 < 256; k1 = l) {
+         int l1 = l;
+         short3 = spr_u2591__u2328_/* $VF was: spr░⌨ */(ashort1[l], spr_u2031_[127]);
+         l++;
+         ashort1[l1] = short3;
+      }
+
+      return ashort1;
+   }
+
+   public static void spr_u2523__u2247_/* $VF was: spr┣≇ */(sprjuf sprjuf, int i, short j, short k, short l, short i1, short j1) {
+      short short1 = (short)(
+         spr_u2591__u2328_/* $VF was: spr░⌨ */(spr_u2591__u2328_/* $VF was: spr░⌨ */((short)k, (short)i1), (short)j1) + spr_u2591__u2328_/* $VF was: spr░⌨ */((short)j, (short)l)
+      );
+      sprjuf.spr_u2584__u2328_/* $VF was: spr▄⌨ */(i, short1);
+      short short2 = (short)(spr_u2591__u2328_/* $VF was: spr░⌨ */((short)j, (short)i1) + spr_u2591__u2328_/* $VF was: spr░⌨ */((short)k, (short)l));
+      sprjuf.spr_u2584__u2328_/* $VF was: spr▄⌨ */(i + 1, short2);
+   }
 }
-

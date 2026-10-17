@@ -1,78 +1,74 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprccb;
-import com.spire.presentation.packages.sprisc;
-import com.spire.presentation.packages.sprmtc;
-import com.spire.presentation.packages.sprold;
-import com.spire.presentation.packages.sprotb;
-import com.spire.presentation.packages.sprwnd;
-import com.spire.presentation.packages.spry;
 import java.math.BigInteger;
 
-public class sprdgd
-implements spry {
-    private sprold cfr_renamed_3;
-    private static final BigInteger cfr_renamed_4 = BigInteger.valueOf(1L);
+public class sprdgd implements spry {
+   private sprold spr_u201D_;
+   private static final BigInteger spr_u2031_ = BigInteger.valueOf(1L);
 
-    @Override
-    public void cfr_renamed_1222(sprccb arg0) {
-        this.cfr_renamed_3 = (sprold)arg0;
-    }
+   @Override
+   public void spr_u250D_/* $VF was: spr┍ */(sprccb sprccb) {
+      this.spr_u201D_ = (sprold)sprccb;
+   }
 
-    @Override
-    public sprwnd cfr_renamed_1223() {
-        BigInteger bigInteger;
-        BigInteger bigInteger2;
-        BigInteger bigInteger3;
-        sprdgd sprdgd2 = this;
-        sprdgd sprdgd3 = sprdgd2;
-        int n = sprdgd2.cfr_renamed_3.cfr_renamed_3483();
-        int n2 = n >>> 1;
-        int n3 = n - n2;
-        int n4 = n / 3;
-        int n5 = n >>> 2;
-        BigInteger bigInteger4 = sprdgd2.cfr_renamed_3.cfr_renamed_2296();
-        BigInteger bigInteger5 = sprdgd2.cfr_renamed_3501(n3, bigInteger4);
-        while (true) {
-            if ((bigInteger3 = (bigInteger2 = sprdgd3.cfr_renamed_3501(n2, bigInteger4)).subtract(bigInteger5).abs()).bitLength() < n4) {
-                sprdgd3 = this;
-                continue;
+   @Override
+   public sprwnd spr_u2503_/* $VF was: spr┃ */() {
+      sprdgd sprdgd = this;
+      int i;
+      int j = (i = this.spr_u201D_.spr_u251B__u2046_/* $VF was: spr┛⁆ */()) >>> 1;
+      int k = i - j;
+      int l = i / 3;
+      int i1 = i >>> 2;
+      BigInteger biginteger4 = this.spr_u201D_.spr_u2157__uFE34_/* $VF was: spr⅗︴ */();
+      BigInteger biginteger = this.spr_u253C__uFE3C_/* $VF was: spr┼︼ */(k, biginteger4);
+
+      while (true) {
+         BigInteger biginteger1;
+         while ((biginteger1 = sprdgd.spr_u253C__uFE3C_/* $VF was: spr┼︼ */(j, biginteger4)).subtract(biginteger).abs().bitLength() >= l) {
+            BigInteger biginteger2;
+            if ((biginteger2 = biginteger.multiply(biginteger1)).bitLength() != i) {
+               biginteger = biginteger.max(biginteger1);
+               sprdgd = this;
+            } else {
+               if (sprotb.spr_u2592__u203B_/* $VF was: spr▒※ */(biginteger2) >= i1) {
+                  if (biginteger.compareTo(biginteger1) < 0) {
+                     BigInteger biginteger11 = biginteger;
+                     biginteger = biginteger1;
+                     biginteger1 = biginteger11;
+                  }
+
+                  BigInteger biginteger5 = biginteger.subtract(spr_u2031_);
+                  BigInteger biginteger6 = biginteger1.subtract(spr_u2031_);
+                  BigInteger biginteger7 = biginteger5.multiply(biginteger6);
+                  BigInteger biginteger3;
+                  BigInteger biginteger12 = biginteger3 = biginteger4.modInverse(biginteger7);
+                  BigInteger biginteger8 = biginteger12.remainder(biginteger5);
+                  BigInteger biginteger9 = biginteger12.remainder(biginteger6);
+                  BigInteger biginteger10 = biginteger1.modInverse(biginteger);
+                  return new sprwnd(
+                     new sprmtc(false, biginteger2, biginteger4),
+                     new sprisc(biginteger2, biginteger4, biginteger3, biginteger, biginteger1, biginteger8, biginteger9, biginteger10)
+                  );
+               }
+
+               sprdgd = this;
+               biginteger = this.spr_u253C__uFE3C_/* $VF was: spr┼︼ */(k, biginteger4);
             }
-            bigInteger = bigInteger5.multiply(bigInteger2);
-            if (bigInteger.bitLength() != n) {
-                bigInteger5 = bigInteger5.max(bigInteger2);
-                sprdgd3 = this;
-                continue;
-            }
-            if (sprotb.cfr_renamed_1794(bigInteger) >= n5) break;
-            sprdgd sprdgd4 = this;
-            sprdgd3 = sprdgd4;
-            bigInteger5 = sprdgd4.cfr_renamed_3501(n3, bigInteger4);
-        }
-        if (bigInteger5.compareTo(bigInteger2) < 0) {
-            BigInteger bigInteger6 = bigInteger5;
-            bigInteger5 = bigInteger2;
-            bigInteger2 = bigInteger6;
-        }
-        BigInteger bigInteger7 = bigInteger5.subtract(cfr_renamed_4);
-        BigInteger bigInteger8 = bigInteger2;
-        BigInteger bigInteger9 = bigInteger8.subtract(cfr_renamed_4);
-        BigInteger bigInteger10 = bigInteger7.multiply(bigInteger9);
-        BigInteger bigInteger11 = bigInteger4.modInverse(bigInteger10);
-        bigInteger3 = bigInteger11.remainder(bigInteger7);
-        BigInteger bigInteger12 = bigInteger11.remainder(bigInteger9);
-        BigInteger bigInteger13 = bigInteger8.modInverse(bigInteger5);
-        return new sprwnd(new sprmtc(false, bigInteger, bigInteger4), new sprisc(bigInteger, bigInteger4, bigInteger11, bigInteger5, bigInteger2, bigInteger3, bigInteger12, bigInteger13));
-    }
+         }
 
-    public BigInteger cfr_renamed_3501(int arg0, BigInteger arg1) {
-        BigInteger bigInteger;
-        while ((bigInteger = new BigInteger(arg0, 1, this.cfr_renamed_3.cfr_renamed_1295())).mod(arg1).equals(cfr_renamed_4) || !bigInteger.isProbablePrime(this.cfr_renamed_3.cfr_renamed_3341()) || !arg1.gcd(bigInteger.subtract(cfr_renamed_4)).equals(cfr_renamed_4)) {
-        }
-        return bigInteger;
-    }
+         sprdgd = this;
+      }
+   }
+
+   public BigInteger spr_u253C__uFE3C_/* $VF was: spr┼︼ */(int i, BigInteger biginteger) {
+      BigInteger biginteger1;
+      while (
+         (biginteger1 = new BigInteger(i, 1, this.spr_u201D_.spr_u257D__u2046_/* $VF was: spr╽⁆ */())).mod(biginteger).equals(spr_u2031_)
+            || !biginteger1.isProbablePrime(this.spr_u201D_.spr_u2328__uFE3B_/* $VF was: spr⌨︻ */())
+            || !biginteger.gcd(biginteger1.subtract(spr_u2031_)).equals(spr_u2031_)
+      ) {
+      }
+
+      return biginteger1;
+   }
 }
-

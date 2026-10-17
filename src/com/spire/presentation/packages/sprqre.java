@@ -1,55 +1,55 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.spreqe;
-import com.spire.presentation.packages.sprhse;
-import com.spire.presentation.packages.sprkj;
-import com.spire.presentation.packages.sprkra;
-import com.spire.presentation.packages.sprpnn;
-import com.spire.presentation.packages.sprvva;
-import com.spire.presentation.packages.spryte;
+public class sprqre extends sprkra implements sprkj {
+   private spreqe spr_u2031_;
 
-public class sprqre
-extends sprkra
-implements sprkj {
-    private spreqe cfr_renamed_4;
+   public static com.spire.presentation.packages.sprqre spr_u2531__u201C_(java.lang.Object arg0) {
+      if (arg0 == null) {
+         com.spire.presentation.packages.sprqre recoveredValue0 = (com.spire.presentation.packages.sprqre)((java.lang.Object)(arg0));
+         return (com.spire.presentation.packages.sprqre)(recoveredValue0);
+      } else {
+         boolean recoveredValue1 = ((java.lang.Object)(arg0) instanceof com.spire.presentation.packages.sprqre);
+         if (!((recoveredValue1 ? 1 : 0) == 0)) {
+            com.spire.presentation.packages.sprqre recoveredValue2 = (com.spire.presentation.packages.sprqre)((java.lang.Object)(arg0));
+            return (com.spire.presentation.packages.sprqre)(recoveredValue2);
+         }
+         boolean recoveredValue3 = ((java.lang.Object)(arg0) instanceof com.spire.presentation.packages.spryte);
+         if (!((recoveredValue3 ? 1 : 0) == 0)) {
+            com.spire.presentation.packages.sprqre recoveredValue6 = new com.spire.presentation.packages.sprqre((com.spire.presentation.packages.spryte)((com.spire.presentation.packages.spryte.spr_u2531__u201C_((java.lang.Object)(arg0)))));
+            return (com.spire.presentation.packages.sprqre)(recoveredValue6);
+         }
+         java.lang.IllegalArgumentException recoveredValue10 = new java.lang.IllegalArgumentException((java.lang.String)((com.spire.presentation.packages.sprpnn.spr_u2156__u201C_((java.lang.String)(("`k~kzr{%zg\u007f`vq5l{%r`aL{vad{fp"))))));
+         throw recoveredValue10;
+      }
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    private /* synthetic */ sprqre(spryte spryte2) {
-        if (spryte2.cfr_renamed_312() == 0) {
-            void arg0;
-            this.cfr_renamed_4 = spreqe.cfr_renamed_341((spryte)arg0, false);
-        }
-    }
+   @Override
+   public sprvva spr_u201C_/* $VF was: spr“ */() {
+      return this.spr_u2031_ != null ? new sprhse(false, 0, this.spr_u2031_) : null;
+   }
 
-    public static sprqre cfr_renamed_23(Object arg0) {
-        if (arg0 == null || arg0 instanceof sprqre) {
-            return (sprqre)arg0;
-        }
-        if (arg0 instanceof spryte) {
-            return new sprqre(spryte.cfr_renamed_23(arg0));
-        }
-        throw new IllegalArgumentException(sprpnn.cfr_renamed_9("`k~kzr{%zg\u007f`vq5l{%r`aL{vad{fp"));
-    }
+   public spreqe spr_u215D__u21C6_/* $VF was: spr⅝⇆ */() {
+      return this.spr_u2031_;
+   }
 
-    @Override
-    public sprvva cfr_renamed_119() {
-        if (this.cfr_renamed_4 != null) {
-            return new sprhse(0 != 0, 0, this.cfr_renamed_4);
-        }
-        return null;
-    }
+   
 
-    public spreqe cfr_renamed_685() {
-        return this.cfr_renamed_4;
-    }
 
-    public sprqre(spreqe spreqe2) {
-        this.cfr_renamed_4 = spreqe2;
-    }
+   private sprqre(com.spire.presentation.packages.spryte arg0) {
+      super();
+      int recoveredValue0 = ((com.spire.presentation.packages.spryte)(arg0)).spr_u2502__uFEFF__u2014_();
+      if (recoveredValue0 != 0) {
+         return;
+      } else {
+         com.spire.presentation.packages.spreqe recoveredValue1 = com.spire.presentation.packages.spreqe.spr_u2516__u201C_((com.spire.presentation.packages.spryte)(arg0), (boolean)(((0 & 1) != 0)));
+         this.spr_u2031_ = recoveredValue1;
+         return;
+      }
+   }
+
+   public sprqre(com.spire.presentation.packages.spreqe arg0) {
+      super();
+      this.spr_u2031_ = arg0;
+      return;
+   }
 }
-

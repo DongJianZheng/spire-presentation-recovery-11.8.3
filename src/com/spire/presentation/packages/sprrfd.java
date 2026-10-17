@@ -1,31 +1,19 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprt;
+public class sprrfd implements sprt {
+   private sprt spr_u201D_;
+   private byte[] spr_u2031_;
 
-public class sprrfd
-implements sprt {
-    private sprt cfr_renamed_3;
-    private byte[] cfr_renamed_4;
+   public sprrfd(sprt sprt, byte[] abyte) {
+      this.spr_u201D_ = sprt;
+      this.spr_u2031_ = abyte;
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprrfd(sprt sprt2, byte[] byArray) {
-        void arg0;
-        sprrfd sprrfd2 = this;
-        sprrfd2.cfr_renamed_3 = arg0;
-        sprrfd2.cfr_renamed_4 = byArray;
-    }
+   public sprt spr_u25D1_/* $VF was: spr◑ */() {
+      return this.spr_u201D_;
+   }
 
-    public sprt cfr_renamed_284() {
-        return this.cfr_renamed_3;
-    }
-
-    public byte[] cfr_renamed_3345() {
-        return this.cfr_renamed_4;
-    }
+   public byte[] spr_u251D__uFE34_/* $VF was: spr┝︴ */() {
+      return this.spr_u2031_;
+   }
 }
-

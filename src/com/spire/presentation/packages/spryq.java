@@ -1,14 +1,7 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprco;
-import com.spire.presentation.packages.sprlem;
-
 public interface spryq {
-    public sprco cfr_renamed_97();
+   sprco spr_u2540_/* $VF was: spr╀ */();
 
-    public sprlem cfr_renamed_324();
+   sprlem spr_u2583_/* $VF was: spr▃ */();
 }
-

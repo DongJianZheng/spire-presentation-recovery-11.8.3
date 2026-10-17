@@ -1,21 +1,5 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprcgm;
-import com.spire.presentation.packages.sprfim;
-import com.spire.presentation.packages.sprgxh;
-import com.spire.presentation.packages.sprhfm;
-import com.spire.presentation.packages.sprlem;
-import com.spire.presentation.packages.sprnlj;
-import com.spire.presentation.packages.sproyj;
-import com.spire.presentation.packages.sprpen;
-import com.spire.presentation.packages.sprqpj;
-import com.spire.presentation.packages.sprqw;
-import com.spire.presentation.packages.sprtuj;
-import com.spire.presentation.packages.sprxvh;
-import com.spire.presentation.packages.spryye;
 import java.math.BigInteger;
 import java.security.InvalidKeyException;
 import java.security.PrivateKey;
@@ -24,80 +8,76 @@ import java.security.spec.ECGenParameterSpec;
 import java.security.spec.ECParameterSpec;
 
 public class sprdbk {
-    public static sprhfm cfr_renamed_9440(ECGenParameterSpec arg0, sprqw arg1) {
-        return sprdbk.cfr_renamed_9441(arg0.getName(), arg1);
-    }
+   public static sprhfm spr_u215D__u2440_/* $VF was: spr⅝⑀ */(ECGenParameterSpec ecgenparameterspec, sprqw sprqw) {
+      return spr_u3004__u2440_/* $VF was: spr〄⑀ */(ecgenparameterspec.getName(), sprqw);
+   }
 
-    public static spryye cfr_renamed_1216(PublicKey arg0) throws InvalidKeyException {
-        if (arg0 instanceof sproyj) {
-            return ((sproyj)arg0).cfr_renamed_9389();
-        }
-        return sprqpj.cfr_renamed_1216(arg0);
-    }
+   public static spryye spr_u215A__u2046_/* $VF was: spr⅚⁆ */(PublicKey publickey) throws InvalidKeyException {
+      return publickey instanceof sproyj ? ((sproyj)publickey).spr_u2158__u233C_/* $VF was: spr⅘⌼ */() : sprqpj.spr_u215A__u2046_/* $VF was: spr⅚⁆ */(publickey);
+   }
 
-    /*
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    private static /* synthetic */ sprlem cfr_renamed_2103(String arg0) {
+   public static sprhfm spr_u3004__u2440_/* $VF was: spr〄⑀ */(String s, sprqw sprqw) {
+      if (null != s && s.length() >= 1) {
+         int i;
+         if ((i = s.indexOf(32)) > 0) {
+            s = s.substring(i + 1);
+         }
+
+         sprlem sprlem = spr_u215B__u2031_/* $VF was: spr⅛‱ */(s);
+         if (null == sprlem) {
+            return sprqpj.spr_u25A1__u233E_/* $VF was: spr□⌾ */(s);
+         }
+
+         sprhfm sprhfm = sprqpj.spr_u2542__u233E_/* $VF was: spr╂⌾ */(sprlem);
+         if (null == sprhfm && null != sprqw) {
+            sprhfm = (sprhfm)sprqw.spr_u257C__u2013_/* $VF was: spr╼– */().get(sprlem);
+         }
+
+         return sprhfm;
+      } else {
+         return null;
+      }
+   }
+
+   public static sprcgm spr_u2157__u2440_/* $VF was: spr⅗⑀ */(ECParameterSpec ecparameterspec, boolean i) {
+      if (ecparameterspec instanceof sprxvh) {
+         sprlem sprlem;
+         if ((sprlem = sprqpj.spr_u2522__u2022_/* $VF was: spr┢• */(((sprxvh)ecparameterspec).spr_u232D__uFEFF__u2014_/* $VF was: spr⌭﻿— */())) == null) {
+            sprlem = new sprlem(((sprxvh)ecparameterspec).spr_u232D__uFEFF__u2014_/* $VF was: spr⌭﻿— */());
+         }
+
+         return new sprcgm(sprlem);
+      } else {
+         if (ecparameterspec == null) {
+            return new sprcgm(sprpen.spr_u2031_);
+         }
+
+         sprgxh sprgxh = sprnlj.spr_u25A1__u2031_/* $VF was: spr□‱ */(ecparameterspec.getCurve());
+         sprhfm sprhfm = new sprhfm(
+            sprgxh,
+            new sprfim(sprnlj.spr_u06E9__u233E_/* $VF was: spr۩⌾ */(sprgxh, ecparameterspec.getGenerator()), (boolean)i),
+            ecparameterspec.getOrder(),
+            BigInteger.valueOf(ecparameterspec.getCofactor()),
+            ecparameterspec.getCurve().getSeed()
+         );
+         return new sprcgm(sprhfm);
+      }
+   }
+
+   public static spryye spr_u222B__u2046_/* $VF was: spr∫⁆ */(PrivateKey privatekey) throws InvalidKeyException {
+      return privatekey instanceof sprtuj ? ((sprtuj)privatekey).spr_u2158__u233C_/* $VF was: spr⅘⌼ */() : sprqpj.spr_u222B__u2046_/* $VF was: spr∫⁆ */(privatekey);
+   }
+
+
+    private static  sprlem spr_u215B__u2031_(String arg0) {
         char c = arg0.charAt(0);
         if (c >= '0' && c <= '2') {
             try {
                 return new sprlem(arg0);
             }
             catch (Exception exception) {
-                // empty catch block
             }
         }
         return null;
     }
-
-    public static sprhfm cfr_renamed_9441(String arg0, sprqw arg1) {
-        sprlem sprlem2;
-        if (null == arg0 || arg0.length() < 1) {
-            return null;
-        }
-        int n = arg0.indexOf(32);
-        if (n > 0) {
-            arg0 = arg0.substring(n + 1);
-        }
-        if (null == (sprlem2 = sprdbk.cfr_renamed_2103(arg0))) {
-            return sprqpj.cfr_renamed_9379(arg0);
-        }
-        sprhfm sprhfm2 = sprqpj.cfr_renamed_9156(sprlem2);
-        if (null == sprhfm2 && null != arg1) {
-            sprhfm2 = (sprhfm)arg1.cfr_renamed_9167().get(sprlem2);
-        }
-        return sprhfm2;
-    }
-
-    public static sprcgm cfr_renamed_9442(ECParameterSpec arg0, boolean arg1) {
-        sprgxh sprgxh2;
-        if (arg0 instanceof sprxvh) {
-            sprlem sprlem2 = sprqpj.cfr_renamed_2326(((sprxvh)arg0).cfr_renamed_313());
-            if (sprlem2 == null) {
-                sprlem2 = new sprlem(((sprxvh)arg0).cfr_renamed_313());
-            }
-            sprcgm sprcgm2 = new sprcgm(sprlem2);
-            return sprcgm2;
-        }
-        if (arg0 == null) {
-            sprcgm sprcgm3 = new sprcgm(sprpen.cfr_renamed_4);
-            return sprcgm3;
-        }
-        sprgxh sprgxh3 = sprgxh2 = sprnlj.cfr_renamed_2323(arg0.getCurve());
-        sprgxh sprgxh4 = sprgxh2;
-        sprhfm sprhfm2 = new sprhfm(sprgxh4, new sprfim(sprnlj.cfr_renamed_9154(sprgxh4, arg0.getGenerator()), arg1), arg0.getOrder(), BigInteger.valueOf(arg0.getCofactor()), arg0.getCurve().getSeed());
-        sprcgm sprcgm4 = new sprcgm(sprhfm2);
-        return sprcgm4;
-    }
-
-    public static spryye cfr_renamed_1220(PrivateKey arg0) throws InvalidKeyException {
-        if (arg0 instanceof sprtuj) {
-            return ((sprtuj)arg0).cfr_renamed_9389();
-        }
-        return sprqpj.cfr_renamed_1220(arg0);
-    }
 }
-

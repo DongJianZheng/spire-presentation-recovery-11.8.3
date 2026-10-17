@@ -1,30 +1,22 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprazc;
-import com.spire.presentation.packages.sprcbd;
-import com.spire.presentation.packages.spreue;
-import com.spire.presentation.packages.sprgad;
-import com.spire.presentation.packages.sprzme;
+public class sprcyc extends sprazc {
+   public sprcyc(spreue spreue) throws sprcbd {
+      super(spreue);
+      this.spr_u250C__u2022_/* $VF was: spr┌• */();
+   }
 
-public class sprcyc
-extends sprazc {
-    public sprcyc(spreue arg0) throws sprcbd {
-        sprcyc sprcyc2 = this;
-        super(arg0);
-        sprcyc2.cfr_renamed_2612();
-    }
+   public sprgad spr_u2513__u2022_/* $VF was: spr┓• */() {
+      return new sprgad(this.spr_u2031_.spr_u2513__u2022_/* $VF was: spr┓• */());
+   }
 
-    private /* synthetic */ void cfr_renamed_2612() throws sprcbd {
-        if (this.cfr_renamed_4.cfr_renamed_592() == null) {
-            throw new sprcbd(sprzme.cfr_renamed_9("Z\\]YLoo\u007f{yj$zkjk0g{ymkyoWgnxwdj*mbq\u007frn>h{*mz{iwlwoz*xel*]INN>y{xhc}o"));
-        }
-    }
-
-    public sprgad cfr_renamed_592() {
-        return new sprgad(this.cfr_renamed_4.cfr_renamed_592());
-    }
+   private void spr_u250C__u2022_() throws com.spire.presentation.packages.sprcbd {
+      com.spire.presentation.packages.spreue recoveredValue0 = ((com.spire.presentation.packages.sprazc)(this)).spr_u2031_;
+      com.spire.presentation.packages.sprnje recoveredValue1 = ((com.spire.presentation.packages.spreue)(recoveredValue0)).spr_u2513__u2022_();
+      if (!(recoveredValue1 != null)) {
+         com.spire.presentation.packages.sprcbd recoveredValue5 = new com.spire.presentation.packages.sprcbd((java.lang.String)((com.spire.presentation.packages.sprzme.spr_u2156__u201C_((java.lang.String)(("Z\\]YLoo\u007f{yj$zkjk0g{ymkyoWgnxwdj*mbq\u007frn>h{*mz{iwlwoz*xel*]INN>y{xhc}o"))))));
+         throw recoveredValue5;
+      }
+      return;
+   }
 }
-

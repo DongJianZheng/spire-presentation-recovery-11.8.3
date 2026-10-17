@@ -1,11 +1,7 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
 public interface sprot {
-    public void cfr_renamed_10014(long[] var1);
+   void spr_u2157__u2013_/* $VF was: spr⅗– */(long[] along);
 
-    public void cfr_renamed_10019(long[] var1);
+   void spr_u00B6__u00AC_/* $VF was: spr¶¬ */(long[] along);
 }
-

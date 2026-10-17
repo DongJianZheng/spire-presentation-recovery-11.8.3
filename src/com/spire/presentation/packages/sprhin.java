@@ -1,26 +1,11 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprgrn;
-import com.spire.presentation.packages.sprkon;
-import com.spire.presentation.packages.sprtea;
-
 @sprtea
-public class sprhin
-extends sprkon {
-    /*
-     * WARNING - void declaration
-     */
-    @Override
-    public void cfr_renamed_13928(sprgrn sprgrn2) {
-        void arg0;
-        sprhin sprhin2 = this;
-        void v1 = arg0;
-        v1.cfr_renamed_13917(this);
-        super.cfr_renamed_13928((sprgrn)arg0);
-        v1.cfr_renamed_13900(sprhin2);
-    }
+public class sprhin extends sprkon {
+   @Override
+   public void spr_u2547__u00AC_/* $VF was: spr╇¬ */(sprgrn sprgrn) {
+      sprgrn.spr_u253A__u250C_/* $VF was: spr┺┌ */(this);
+      super.spr_u2547__u00AC_/* $VF was: spr╇¬ */(sprgrn);
+      sprgrn.spr_u2527__u250C_/* $VF was: spr┧┌ */(this);
+   }
 }
-

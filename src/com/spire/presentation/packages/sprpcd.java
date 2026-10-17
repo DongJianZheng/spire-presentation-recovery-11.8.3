@@ -1,27 +1,16 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprcfd;
-import com.spire.presentation.packages.sprsgd;
 import java.math.BigInteger;
 
-public class sprpcd
-extends sprsgd {
-    private BigInteger cfr_renamed_4;
+public class sprpcd extends sprsgd {
+   private BigInteger spr_u2031_;
 
-    public BigInteger spr\u3181() {
-        return this.cfr_renamed_4;
-    }
+   public BigInteger spr_u3181_() {
+      return this.spr_u2031_;
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprpcd(BigInteger bigInteger, sprcfd sprcfd2) {
-        super(false, (sprcfd)arg1);
-        void arg1;
-        this.cfr_renamed_4 = bigInteger;
-    }
+   public sprpcd(BigInteger biginteger, sprcfd sprcfd) {
+      super(false, sprcfd);
+      this.spr_u2031_ = biginteger;
+   }
 }
-

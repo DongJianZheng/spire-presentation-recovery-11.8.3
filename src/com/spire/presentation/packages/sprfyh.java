@@ -1,34 +1,27 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprke;
-import com.spire.presentation.packages.sprwzj;
 import java.security.cert.CertPathValidatorException;
 import java.security.cert.Certificate;
 import java.security.cert.PKIXCertPathChecker;
 
-public class sprfyh
-implements sprke {
-    private final PKIXCertPathChecker cfr_renamed_4;
+public class sprfyh implements sprke {
+   private final PKIXCertPathChecker spr_u2031_;
 
-    public sprfyh(PKIXCertPathChecker pKIXCertPathChecker) {
-        this.cfr_renamed_4 = pKIXCertPathChecker;
-    }
+   public sprfyh(PKIXCertPathChecker pkixcertpathchecker) {
+      this.spr_u2031_ = pkixcertpathchecker;
+   }
 
-    @Override
-    public void cfr_renamed_9066(sprwzj arg0) throws CertPathValidatorException {
-        this.cfr_renamed_4.init(false);
-    }
+   @Override
+   public void spr_u2522__u2013_/* $VF was: spr┢– */(sprwzj sprwzj) throws CertPathValidatorException {
+      this.spr_u2031_.init(false);
+   }
 
-    @Override
-    public void cfr_renamed_1262(String arg0, Object arg1) {
-    }
+   @Override
+   public void spr_u246B_/* $VF was: spr⑫ */(String s, Object object) {
+   }
 
-    @Override
-    public void check(Certificate arg0) throws CertPathValidatorException {
-        this.cfr_renamed_4.check(arg0, null);
-    }
+   @Override
+   public void check(Certificate certificate) throws CertPathValidatorException {
+      this.spr_u2031_.check(certificate, null);
+   }
 }
-

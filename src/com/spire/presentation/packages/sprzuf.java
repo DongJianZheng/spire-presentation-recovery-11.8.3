@@ -1,7 +1,5 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
+
 
 import com.spire.presentation.packages.sprahe;
 import com.spire.presentation.packages.sprbgk;
@@ -18,13 +16,382 @@ import com.spire.presentation.packages.sprrtea;
 import com.spire.presentation.packages.sprryf;
 import com.spire.presentation.packages.sprvtf;
 import com.spire.presentation.packages.sprwag;
+public class sprzuf implements sprgm {
+   private byte[] spr_u201D_;
+   private final sprptf spr_u2031_;
 
-public class sprzuf
-implements sprgm {
-    private byte[] cfr_renamed_3;
-    private final sprptf cfr_renamed_4;
+   @Override
+   public boolean spr_u2506_/* $VF was: spr┆ */(byte[] abyte, byte[] abyte1) {
+      return this.spr_u21A1__u2243_/* $VF was: spr↡≃ */(this.spr_u2031_, abyte, abyte1, this.spr_u201D_);
+   }
 
-    private /* synthetic */ void cfr_renamed_6057(byte[] arg0, int arg1, int arg2) {
+   public byte[] spr_u25CF__u2242_/* $VF was: spr●≂ */(sprptf sprptf, byte[] abyte, byte[] abyte1) {
+      byte[] abyte11 = new byte[41000];
+      byte b1 = 1;
+      byte[] abyte2 = abyte11;
+      abyte11 = new byte[32];
+      byte[] abyte3 = abyte11;
+      abyte11 = new byte[64];
+      byte[] abyte4 = abyte11;
+      long[] along1 = new long[8];
+      long[] along = along1;
+      abyte11 = new byte[32];
+      byte[] abyte5 = abyte11;
+      abyte11 = new byte[32];
+      byte[] abyte6 = abyte11;
+      abyte11 = new byte[1024];
+      byte[] abyte7 = abyte11;
+      abyte11 = new byte[1088];
+      byte[] abyte8 = abyte11;
+
+      int i;
+      for (int i2 = i = 0; i2 < 1088; i2 = i) {
+         int j4 = i;
+         b1 = abyte1[i];
+         i++;
+         abyte8[j4] = b1;
+      }
+
+      char c0 = 'ꀈ';
+      System.arraycopy(abyte8, 1056, abyte2, c0, 32);
+      sprgf sprgf;
+      sprgf sprgfx = sprgf = sprptf.spr_u2544__u2242_/* $VF was: spr╄≂ */();
+      byte[] abyte10 = new byte[sprgfx.spr_u2522__uFEFF__u2014_/* $VF was: spr┢﻿— */()];
+      boolean flag = true;
+      byte[] abyte9 = abyte10;
+      sprgfx.spr_u2449_/* $VF was: spr⑉ */(abyte2, c0, 32);
+      sprgfx.spr_u2449_/* $VF was: spr⑉ */(abyte, 0, abyte.length);
+      sprgf.spr_u257E_/* $VF was: spr╾ */(abyte9, 0);
+      this.spr_u2543__u2242_/* $VF was: spr╃≂ */(abyte2, c0, 32);
+      int l = 0;
+
+      for (int j2 = l; j2 != along.length; j2 = l) {
+         int j3 = l;
+         long i4 = sprpxe.spr_u253E__u201D_/* $VF was: spr┾” */(abyte9, l * 8);
+         l++;
+         along[j3] = i4;
+      }
+
+      long j = along[0] & 1152921504606846975L;
+      System.arraycopy(abyte9, 16, abyte3, 0, 32);
+      c0 = '鯨';
+      System.arraycopy(abyte3, 0, abyte2, c0, 32);
+      sprkyf sprkyfx = new sprkyf();
+      sprkyfx.spr_u203C_ = 11;
+      sprkyfx.spr_u201D_ = 0L;
+      sprkyfx.spr_u2031_ = 0L;
+      int k = c0 + ' ';
+      System.arraycopy(abyte8, 32, abyte2, k, 1024);
+      sprfeg.spr_u2540__u2243_/* $VF was: spr╀≃ */(sprptf, abyte2, k + 1024, 5, abyte8, sprkyfx, abyte2, k);
+      sprgf = sprptf.spr_u2544__u2242_/* $VF was: spr╄≂ */();
+      sprgf.spr_u2449_/* $VF was: spr⑉ */(abyte2, c0, 1088);
+      sprgf.spr_u2449_/* $VF was: spr⑉ */(abyte, 0, abyte.length);
+      sprgf.spr_u257E_/* $VF was: spr╾ */(abyte4, 0);
+      sprkyf sprkyfx__local81_14 = new sprkyf();
+      sprkyfx__local81_14.spr_u203C_ = 12;
+      sprkyfx__local81_14.spr_u2031_ = (int)(j & 31L);
+      sprkyfx__local81_14.spr_u201D_ = j >>> 5;
+      i = 0;
+
+      for (int k2 = i; k2 < 32; k2 = i) {
+         int k3 = i;
+         b1 = abyte3[i];
+         i++;
+         abyte2[k3] = b1;
+      }
+
+      byte b0 = 32;
+      int l2 = 0;
+      System.arraycopy(abyte8, 32, abyte7, 0, 1024);
+
+      for (int i1 = 0; l2 < 8; l2 = i1) {
+         int l3 = b0 + i1;
+         b1 = (byte)(j >>> 8 * i1 & 255L);
+         i1++;
+         abyte2[l3] = b1;
+      }
+
+      int j1 = b0 + 8;
+      sprvtf.spr_uFE3C__u2243_/* $VF was: spr︼≃ */(sprptf, abyte6, 0, abyte8, sprkyfx__local81_14);
+      new sprleg();
+      l = sprleg.spr_u2523__u2243_/* $VF was: spr┣≃ */(sprptf, abyte2, j1, abyte5, abyte6, abyte7, abyte4);
+      int k1 = j1 + l;
+      sprfdg sprfdg = new sprfdg();
+      i = 0;
+
+      for (int i3 = i; i3 < 12; i3 = i) {
+         sprkyfx__local81_14.spr_u203C_ = i;
+         sprvtf.spr_uFE3C__u2243_/* $VF was: spr︼≃ */(sprptf, abyte6, 0, abyte8, sprkyfx__local81_14);
+         int l1 = k1 + 2144;
+         sprfdg.spr_u253D__u2242_/* $VF was: spr┽≂ */(sprptf, abyte2, k1, abyte5, abyte6, abyte7);
+         k1 = l1 + 160;
+         spr_u2501__u2242_/* $VF was: spr━≂ */(sprptf, abyte5, abyte2, l1, sprkyfx__local81_14, abyte8, abyte7, 5);
+         sprkyfx__local81_14.spr_u2031_ = (int)(sprkyfx__local81_14.spr_u201D_ & 31L);
+         i++;
+         sprkyfx__local81_14.spr_u201D_ >>>= 5;
+      }
+
+      this.spr_u2543__u2242_/* $VF was: spr╃≂ */(abyte8, 0, 1088);
+      return abyte2;
+   }
+
+   public static void spr_u2501__u2242_/* $VF was: spr━≂ */(sprptf sprptf, byte[] abyte, byte[] abyte1, int i, sprkyf sprkyf, byte[] abyte2, byte[] abyte3, int j) {
+      sprkyf sprkyfx = new sprkyf(sprkyf);
+      byte[] abyte7 = new byte[2048];
+      int l1 = 1;
+      byte[] abyte4 = abyte7;
+      abyte7 = new byte[1024];
+      l1 = 1;
+      byte[] abyte5 = abyte7;
+      abyte7 = new byte[68608];
+      l1 = 1;
+      byte[] abyte6 = abyte7;
+      sprkyf sprkyfxx = sprkyfx;
+
+      for (sprkyfx.spr_u2031_ = 0L; sprkyfxx.spr_u2031_ < 32L; sprkyfx.spr_u2031_++) {
+         sprkyfxx = sprkyfx;
+         sprvtf.spr_uFE3C__u2243_/* $VF was: spr︼≃ */(sprptf, abyte5, (int)(sprkyfx.spr_u2031_ * 32L), abyte2, sprkyfx);
+      }
+
+      sprfdg sprfdg = new sprfdg();
+      sprkyf sprkyfxxx = sprkyfx;
+
+      for (sprkyfx.spr_u2031_ = 0L; sprkyfxxx.spr_u2031_ < 32L; sprkyfx.spr_u2031_++) {
+         sprkyfxxx = sprkyfx;
+         sprfdg.spr_u2580__u2242_/* $VF was: spr▀≂ */(sprptf, abyte6, (int)(sprkyfx.spr_u2031_ * 67L * 32L), abyte5, (int)(sprkyfx.spr_u2031_ * 32L), abyte3, 0);
+      }
+
+      sprkyf sprkyfxxxx = sprkyfx;
+
+      for (sprkyfx.spr_u2031_ = 0L; sprkyfxxxx.spr_u2031_ < 32L; sprkyfx.spr_u2031_++) {
+         sprkyfxxxx = sprkyfx;
+         sprfeg.spr_u232C__u2243_/* $VF was: spr⌬≃ */(sprptf, abyte4, (int)(1024L + sprkyfx.spr_u2031_ * 32L), abyte6, (int)(sprkyfx.spr_u2031_ * 67L * 32L), abyte3, 0);
+      }
+
+      int l = 0;
+
+      byte b0;
+      for (byte b2 = (byte)(b0 = 32); b2 > 0; b2 = (byte)(b0 >>>= 1)) {
+         byte b1;
+         for (byte b3 = b1 = 0; b3 < b0; b3 = b1) {
+            l1 = (b0 >>> 1) * 32 + (b1 >>> 1) * 32;
+            int i2 = b0 * 32 + b1 * 32;
+            int j2 = 2 * (7 + l);
+            b1 += 2;
+            sprptf.spr_u2503__u2242_/* $VF was: spr┃≂ */(abyte4, l1, abyte4, i2, abyte3, j2 * 32);
+         }
+
+         l++;
+      }
+
+      int k = (int)sprkyf.spr_u2031_;
+
+      for (int i1 = b0 = 0; i1 < j; i1 = b0) {
+         int k1 = (32 >>> b0) * 32 + (k >>> b0 ^ 1) * 32;
+         int j1 = b0 * 32;
+         b0++;
+         System.arraycopy(abyte4, k1, abyte1, i + j1, 32);
+      }
+
+      System.arraycopy(abyte4, 32, abyte, 0, 32);
+   }
+
+      public sprzuf(com.spire.presentation.packages.sprgf arg0, com.spire.presentation.packages.sprgf arg1) {
+      super();
+      int recoveredValue0 = ((com.spire.presentation.packages.sprgf)(arg0)).spr_u2522__uFEFF__u2014_();
+      if (!(recoveredValue0 == 32)) {
+         java.lang.IllegalArgumentException recoveredValue4 = new java.lang.IllegalArgumentException((java.lang.String)((com.spire.presentation.packages.sprrtea.spr_u2156__u201C_((java.lang.String)(("'\u0000-D.H:YiC,H-^iY&\r9_&I<N,\rz\u001fiO0Y,^iB/\r&X=]<Y"))))));
+         throw recoveredValue4;
+      }
+      int recoveredValue5 = ((com.spire.presentation.packages.sprgf)(arg1)).spr_u2522__uFEFF__u2014_();
+      if (!(recoveredValue5 == 64)) {
+         java.lang.IllegalArgumentException recoveredValue9 = new java.lang.IllegalArgumentException((java.lang.String)((com.spire.presentation.packages.sprahe.spr_u2156__u201C_((java.lang.String)(("h1w;38?,.\u007f4:?;)\u007f.0z/(0>*9:zin\u007f8&.:)\u007f59z0/+**."))))));
+         throw recoveredValue9;
+      }
+      com.spire.presentation.packages.sprptf recoveredValue11 = new com.spire.presentation.packages.sprptf((com.spire.presentation.packages.sprgf)(arg0), (com.spire.presentation.packages.sprgf)(arg1));
+      this.spr_u2031_ = recoveredValue11;
+      return;
+   }
+
+
+   public boolean spr_u21A1__u2243_/* $VF was: spr↡≃ */(sprptf sprptf, byte[] abyte, byte[] abyte1, byte[] abyte2) {
+      int j = abyte1.length;
+      long k = 0L;
+      byte[] abyte10 = new byte[2144];
+      byte b0 = 1;
+      byte[] abyte3 = abyte10;
+      abyte10 = new byte[32];
+      byte[] abyte4 = abyte10;
+      abyte10 = new byte[32];
+      byte[] abyte5 = abyte10;
+      abyte10 = new byte[41000];
+      byte[] abyte6 = abyte10;
+      abyte10 = new byte[1056];
+      byte[] abyte7 = abyte10;
+      if (j != 41000) {
+         throw new IllegalArgumentException(sprrtea.spr_u2156__u201C_/* $VF was: spr⅖“ */(":D.C(Y<_,\r>_&C.\r:D3H"));
+      }
+
+      abyte10 = new byte[64];
+      byte[] abyte8 = abyte10;
+
+      int i;
+      for (int k1 = i = 0; k1 < 1056; k1 = i) {
+         int k3 = i;
+         b0 = abyte2[i];
+         i++;
+         abyte7[k3] = b0;
+      }
+
+      abyte10 = new byte[32];
+      int j3 = 1;
+      byte[] abyte9 = abyte10;
+
+      for (int l1 = i = 0; l1 < 32; l1 = i) {
+         int l2 = i;
+         j3 = abyte1[i];
+         i++;
+         abyte9[l2] = (byte)j3;
+      }
+
+      System.arraycopy(abyte1, 0, abyte6, 0, 41000);
+      sprgf sprgf = sprptf.spr_u2544__u2242_/* $VF was: spr╄≂ */();
+      sprgf.spr_u2449_/* $VF was: spr⑉ */(abyte9, 0, 32);
+      sprgf.spr_u2449_/* $VF was: spr⑉ */(abyte7, 0, 1056);
+      sprgf.spr_u2449_/* $VF was: spr⑉ */(abyte, 0, abyte.length);
+      sprgf.spr_u257E_/* $VF was: spr╾ */(abyte8, 0);
+      int l = 0;
+      j -= 32;
+      i = 0;
+      l += 32;
+
+      for (int i2 = i; i2 < 8; i2 = i) {
+         long i3 = abyte6[l + i] & 0xFF;
+         j3 = 8 * i;
+         i++;
+         k ^= i3 << j3;
+      }
+
+      new sprleg();
+      int i1;
+      int l3 = i1 = l + 8;
+      l = i1 + 13312;
+      sprleg.spr_u2579__u2242_/* $VF was: spr╹≂ */(sprptf, abyte5, abyte6, l3, abyte7, abyte8);
+      j -= 8;
+      j -= 13312;
+      sprfdg sprfdg = new sprfdg();
+      i = 0;
+
+      for (int j2 = i; j2 < 12; j2 = i) {
+         int j1 = l + 2144;
+         sprfdg.spr_u251A__u2242_/* $VF was: spr┚≂ */(sprptf, abyte3, abyte6, l, abyte5, abyte7);
+         j -= 2144;
+         sprfeg.spr_u232C__u2243_/* $VF was: spr⌬≃ */(sprptf, abyte4, 0, abyte3, 0, abyte7, 0);
+         spr_u250B__u2242_/* $VF was: spr┋≂ */(sprptf, abyte5, abyte4, (int)(k & 31L), abyte6, j1, abyte7, 5);
+         l = j1 + 160;
+         i++;
+         k >>= 5;
+         j -= 160;
+      }
+
+      boolean flag = true;
+
+      for (int k2 = i = 0; k2 < 32; k2 = ++i) {
+         if (abyte5[i] != abyte7[i + 1024]) {
+            flag = false;
+         }
+      }
+
+      return flag;
+   }
+
+   @Override
+   public void spr_u25A8__uFEFF__u2014_/* $VF was: spr▨﻿— */(boolean i, sprbj sprbj) {
+      if (i) {
+         if (sprbj instanceof sprbgk) {
+            this.spr_u201D_ = ((sprwag)((sprbgk)sprbj).spr_u25D1_/* $VF was: spr◑ */()).spr_u2513__u2013_/* $VF was: spr┓– */();
+         } else {
+            this.spr_u201D_ = ((sprwag)sprbj).spr_u2513__u2013_/* $VF was: spr┓– */();
+         }
+      } else {
+         this.spr_u201D_ = ((sprryf)sprbj).spr_u2513__u2013_/* $VF was: spr┓– */();
+      }
+   }
+
+   @Override
+   public byte[] spr_u2476_/* $VF was: spr⑶ */(byte[] abyte) {
+      return this.spr_u25CF__u2242_/* $VF was: spr●≂ */(this.spr_u2031_, abyte, this.spr_u201D_);
+   }
+
+   public static void spr_u250B__u2242_/* $VF was: spr┋≂ */(sprptf sprptf, byte[] abyte, byte[] abyte1, int i, byte[] abyte2, int j, byte[] abyte3, int k) {
+      byte[] abyte5 = new byte[64];
+      byte b0 = 1;
+      byte[] abyte4 = abyte5;
+      if ((i & 1) != 0) {
+         int i1;
+         for (int j2 = i1 = 0; j2 < 32; j2 = i1) {
+            int j5 = 32 + i1;
+            b0 = abyte1[i1];
+            i1++;
+            abyte4[j5] = b0;
+         }
+
+         for (int k2 = i1 = 0; k2 < 32; k2 = i1) {
+            int i4 = i1;
+            b0 = abyte2[j + i1];
+            i1++;
+            abyte4[i4] = b0;
+         }
+      } else {
+         int k1;
+         for (int l2 = k1 = 0; l2 < 32; l2 = k1) {
+            int j4 = k1;
+            b0 = abyte1[k1];
+            k1++;
+            abyte4[j4] = b0;
+         }
+
+         for (int i3 = k1 = 0; i3 < 32; i3 = k1) {
+            int k4 = 32 + k1;
+            b0 = abyte2[j + k1];
+            k1++;
+            abyte4[k4] = b0;
+         }
+      }
+
+      int j1 = j + 32;
+
+      int l;
+      for (int j3 = l = 0; j3 < k - 1; j3 = ++l) {
+         if (((i >>>= 1) & 1) != 0) {
+            sprptf.spr_u2503__u2242_/* $VF was: spr┃≂ */(abyte4, 32, abyte4, 0, abyte3, 2 * (7 + l) * 32);
+            int i2 = 0;
+
+            for (int l3 = i2; l3 < 32; l3 = i2) {
+               int i5 = i2;
+               b0 = abyte2[j1 + i2];
+               i2++;
+               abyte4[i5] = b0;
+            }
+         } else {
+            sprptf.spr_u2503__u2242_/* $VF was: spr┃≂ */(abyte4, 0, abyte4, 0, abyte3, 2 * (7 + l) * 32);
+            int l1 = 0;
+
+            for (int k3 = l1; k3 < 32; k3 = l1) {
+               int l4 = l1 + 32;
+               b0 = abyte2[j1 + l1];
+               l1++;
+               abyte4[l4] = b0;
+            }
+         }
+
+         j1 += 32;
+      }
+
+      sprptf.spr_u2503__u2242_/* $VF was: spr┃≂ */(abyte, 0, abyte4, 0, abyte3, 2 * (7 + k - 1) * 32);
+   }
+
+   private /* synthetic */ void spr_u2543__u2242_(byte[] arg0, int arg1, int arg2) {
         int n;
         int n2 = n = 0;
         while (n2 != arg2) {
@@ -33,284 +400,4 @@ implements sprgm {
             n2 = ++n;
         }
     }
-
-    @Override
-    public boolean cfr_renamed_129(byte[] arg0, byte[] arg1) {
-        sprzuf sprzuf2 = this;
-        return sprzuf2.cfr_renamed_6058(sprzuf2.cfr_renamed_4, arg0, arg1, this.cfr_renamed_3);
-    }
-
-    public byte[] cfr_renamed_6059(sprptf arg0, byte[] arg1, byte[] arg2) {
-        sprkyf sprkyf2;
-        sprkyf sprkyf3;
-        int n;
-        byte[] byArray = new byte[41000];
-        byte[] byArray2 = new byte[32];
-        byte[] byArray3 = new byte[64];
-        long[] lArray = new long[8];
-        byte[] byArray4 = new byte[32];
-        byte[] byArray5 = new byte[32];
-        byte[] byArray6 = new byte[1024];
-        byte[] byArray7 = new byte[1088];
-        int n2 = n = 0;
-        while (n2 < 1088) {
-            int n3 = n++;
-            byArray7[n3] = arg2[n3];
-            n2 = n;
-        }
-        int n4 = 40968;
-        System.arraycopy(byArray7, 1056, byArray, n4, 32);
-        sprgf sprgf2 = arg0.cfr_renamed_6060();
-        Object object = new byte[sprgf2.cfr_renamed_1218()];
-        sprgf2.cfr_renamed_1197(byArray, n4, 32);
-        sprgf2.cfr_renamed_1197(arg1, 0, arg1.length);
-        sprgf2.cfr_renamed_1219((byte[])object, 0);
-        this.cfr_renamed_6057(byArray, n4, 32);
-        int n5 = 0;
-        int n6 = n5;
-        while (n6 != lArray.length) {
-            int n7 = n5++;
-            lArray[n7] = sprpxe.cfr_renamed_443(object, n7 * 8);
-            n6 = n5;
-        }
-        long l = lArray[0] & 0xFFFFFFFFFFFFFFFL;
-        System.arraycopy(object, 16, byArray2, 0, 32);
-        n4 = 39912;
-        System.arraycopy(byArray2, 0, byArray, n4, 32);
-        sprkyf sprkyf4 = sprkyf3 = new sprkyf();
-        sprkyf3.cfr_renamed_2 = 11;
-        sprkyf4.cfr_renamed_3 = 0L;
-        sprkyf4.cfr_renamed_4 = 0L;
-        int n8 = n4 + 32;
-        System.arraycopy(byArray7, 32, byArray, n8, 1024);
-        sprfeg.cfr_renamed_6052(arg0, byArray, n8 + 1024, 5, byArray7, sprkyf3, byArray, n8);
-        sprgf sprgf3 = sprgf2 = arg0.cfr_renamed_6060();
-        sprgf3.cfr_renamed_1197(byArray, n4, 1088);
-        sprgf3.cfr_renamed_1197(arg1, 0, arg1.length);
-        sprgf2.cfr_renamed_1219(byArray3, 0);
-        sprkyf sprkyf5 = sprkyf2 = new sprkyf();
-        sprkyf2.cfr_renamed_2 = 12;
-        sprkyf5.cfr_renamed_4 = (int)(l & 0x1FL);
-        sprkyf5.cfr_renamed_3 = l >>> 5;
-        n = 0;
-        int n9 = n;
-        while (n9 < 32) {
-            int n10 = n++;
-            byArray[n10] = byArray2[n10];
-            n9 = n;
-        }
-        int n11 = 32;
-        System.arraycopy(byArray7, 32, byArray6, 0, 1024);
-        int n12 = n = 0;
-        while (n12 < 8) {
-            int n13 = n11 + n;
-            byte by = (byte)(l >>> 8 * n & 0xFFL);
-            byArray[n13] = by;
-            n12 = ++n;
-        }
-        sprvtf.cfr_renamed_6056(arg0, byArray5, 0, byArray7, sprkyf2);
-        object = new sprleg();
-        int n14 = sprleg.cfr_renamed_6061(arg0, byArray, n11 += 8, byArray4, byArray5, byArray6, byArray3);
-        n11 += n14;
-        sprfdg sprfdg2 = new sprfdg();
-        n = 0;
-        int n15 = n;
-        while (n15 < 12) {
-            sprkyf2.cfr_renamed_2 = n++;
-            sprptf sprptf2 = arg0;
-            sprvtf.cfr_renamed_6056(sprptf2, byArray5, 0, byArray7, sprkyf2);
-            int n16 = n11;
-            sprfdg2.cfr_renamed_6051(sprptf2, byArray, n16, byArray4, byArray5, byArray6);
-            int n17 = n11 += 2144;
-            n11 += 160;
-            sprzuf.cfr_renamed_6062(arg0, byArray4, byArray, n17, sprkyf2, byArray7, byArray6, 5);
-            sprkyf2.cfr_renamed_4 = (int)(sprkyf2.cfr_renamed_3 & 0x1FL);
-            sprkyf2.cfr_renamed_3 >>>= 5;
-            n15 = n;
-        }
-        this.cfr_renamed_6057(byArray7, 0, 1088);
-        return byArray;
-    }
-
-    public static void cfr_renamed_6062(sprptf arg0, byte[] arg1, byte[] arg2, int arg3, sprkyf arg4, byte[] arg5, byte[] arg6, int arg7) {
-        int n;
-        sprkyf sprkyf2 = new sprkyf(arg4);
-        byte[] byArray = new byte[2048];
-        byte[] byArray2 = new byte[1024];
-        byte[] byArray3 = new byte[68608];
-        sprkyf sprkyf3 = sprkyf2;
-        sprkyf2.cfr_renamed_4 = 0L;
-        while (sprkyf3.cfr_renamed_4 < 32L) {
-            sprkyf sprkyf4 = sprkyf2;
-            sprkyf3 = sprkyf4;
-            sprvtf.cfr_renamed_6056(arg0, byArray2, (int)(sprkyf4.cfr_renamed_4 * 32L), arg5, sprkyf2);
-            ++sprkyf4.cfr_renamed_4;
-        }
-        sprfdg sprfdg2 = new sprfdg();
-        sprkyf sprkyf5 = sprkyf2;
-        sprkyf2.cfr_renamed_4 = 0L;
-        while (sprkyf5.cfr_renamed_4 < 32L) {
-            sprkyf sprkyf6 = sprkyf2;
-            sprkyf5 = sprkyf6;
-            sprfdg2.cfr_renamed_6049(arg0, byArray3, (int)(sprkyf2.cfr_renamed_4 * 67L * 32L), byArray2, (int)(sprkyf2.cfr_renamed_4 * 32L), arg6, 0);
-            ++sprkyf6.cfr_renamed_4;
-        }
-        sprkyf sprkyf7 = sprkyf2;
-        sprkyf2.cfr_renamed_4 = 0L;
-        while (sprkyf7.cfr_renamed_4 < 32L) {
-            sprkyf sprkyf8 = sprkyf2;
-            sprkyf7 = sprkyf8;
-            sprfeg.cfr_renamed_6055(arg0, byArray, (int)(1024L + sprkyf2.cfr_renamed_4 * 32L), byArray3, (int)(sprkyf2.cfr_renamed_4 * 67L * 32L), arg6, 0);
-            ++sprkyf8.cfr_renamed_4;
-        }
-        int n2 = 0;
-        int n3 = n = 32;
-        while (n3 > 0) {
-            int n4;
-            int n5 = n4 = 0;
-            while (n5 < n) {
-                arg0.cfr_renamed_6054(byArray, (n >>> 1) * 32 + ((n4 += 2) >>> 1) * 32, byArray, n * 32 + n4 * 32, arg6, 2 * (7 + n2) * 32);
-                n5 = n4;
-            }
-            ++n2;
-            n3 = n >>> 1;
-        }
-        int n6 = (int)arg4.cfr_renamed_4;
-        int n7 = n = 0;
-        while (n7 < arg7) {
-            int n8 = (32 >>> n) * 32 + (n6 >>> n ^ 1) * 32;
-            int n9 = n * 32;
-            System.arraycopy(byArray, n8, arg2, arg3 + n9, 32);
-            n7 = ++n;
-        }
-        System.arraycopy(byArray, 32, arg1, 0, 32);
-    }
-
-    /*
-     * WARNING - void declaration
-     */
-    public sprzuf(sprgf sprgf2, sprgf sprgf3) {
-        void arg0;
-        void arg1;
-        if (sprgf2.cfr_renamed_1218() != 32) {
-            throw new IllegalArgumentException(sprrtea.cfr_renamed_9("'\u0000-D.H:YiC,H-^iY&\r9_&I<N,\rz\u001fiO0Y,^iB/\r&X=]<Y"));
-        }
-        if (arg1.cfr_renamed_1218() != 64) {
-            throw new IllegalArgumentException(sprahe.cfr_renamed_9("h1w;38?,.\u007f4:?;)\u007f.0z/(0>*9:zin\u007f8&.:)\u007f59z0/+**."));
-        }
-        this.cfr_renamed_4 = new sprptf((sprgf)arg0, (sprgf)arg1);
-    }
-
-    /*
-     * Exception decompiling
-     */
-    public boolean cfr_renamed_6058(sprptf arg0, byte[] arg1, byte[] arg2, byte[] arg3) {
-        /*
-         * This method has failed to decompile.  When submitting a bug report, please provide this stack trace, and (if you hold appropriate legal rights) the relevant class file.
-         * 
-         * org.benf.cfr.reader.util.ConfusedCFRException: Duplicate versioned SSA Ident.
-         *     at org.benf.cfr.reader.bytecode.analysis.parse.utils.LValueAssignmentAndAliasCondenser.collectMutatedLValue(LValueAssignmentAndAliasCondenser.java:94)
-         *     at org.benf.cfr.reader.bytecode.analysis.parse.statement.AssignmentPreMutation.collectLValueAssignments(AssignmentPreMutation.java:80)
-         *     at org.benf.cfr.reader.bytecode.analysis.opgraph.Op03SimpleStatement.collect(Op03SimpleStatement.java:471)
-         *     at org.benf.cfr.reader.bytecode.analysis.opgraph.op3rewriters.LValueProp.condenseLValues(LValueProp.java:29)
-         *     at org.benf.cfr.reader.bytecode.CodeAnalyser.getAnalysisInner(CodeAnalyser.java:577)
-         *     at org.benf.cfr.reader.bytecode.CodeAnalyser.getAnalysisOrWrapFail(CodeAnalyser.java:278)
-         *     at org.benf.cfr.reader.bytecode.CodeAnalyser.getAnalysis(CodeAnalyser.java:201)
-         *     at org.benf.cfr.reader.entities.attributes.AttributeCode.analyse(AttributeCode.java:94)
-         *     at org.benf.cfr.reader.entities.Method.analyse(Method.java:531)
-         *     at org.benf.cfr.reader.entities.ClassFile.analyseMid(ClassFile.java:1055)
-         *     at org.benf.cfr.reader.entities.ClassFile.analyseTop(ClassFile.java:942)
-         *     at org.benf.cfr.reader.Driver.doJarVersionTypes(Driver.java:257)
-         *     at org.benf.cfr.reader.Driver.doJar(Driver.java:139)
-         *     at org.benf.cfr.reader.CfrDriverImpl.analyse(CfrDriverImpl.java:76)
-         *     at org.benf.cfr.reader.Main.main(Main.java:54)
-         */
-        throw new IllegalStateException("Decompilation failed");
-    }
-
-    @Override
-    public void cfr_renamed_5535(boolean arg0, sprbj arg1) {
-        if (arg0) {
-            if (arg1 instanceof sprbgk) {
-                this.cfr_renamed_3 = ((sprwag)((sprbgk)arg1).cfr_renamed_284()).cfr_renamed_5683();
-                return;
-            }
-            this.cfr_renamed_3 = ((sprwag)arg1).cfr_renamed_5683();
-            return;
-        }
-        this.cfr_renamed_3 = ((sprryf)arg1).cfr_renamed_5683();
-    }
-
-    /*
-     * WARNING - void declaration
-     */
-    @Override
-    public byte[] cfr_renamed_125(byte[] byArray) {
-        void arg0;
-        sprzuf sprzuf2 = this;
-        return sprzuf2.cfr_renamed_6059(this.cfr_renamed_4, (byte[])arg0, sprzuf2.cfr_renamed_3);
-    }
-
-    public static void cfr_renamed_6063(sprptf arg0, byte[] arg1, byte[] arg2, int arg3, byte[] arg4, int arg5, byte[] arg6, int arg7) {
-        int n;
-        int n2;
-        byte[] byArray = new byte[64];
-        if ((arg3 & 1) != 0) {
-            int n3 = n2 = 0;
-            while (n3 < 32) {
-                int n4 = 32 + n2;
-                byte by = arg2[n2];
-                byArray[n4] = by;
-                n3 = ++n2;
-            }
-            int n5 = n2 = 0;
-            while (n5 < 32) {
-                int n6 = n2++;
-                byArray[n6] = arg4[arg5 + n6];
-                n5 = n2;
-            }
-        } else {
-            int n7 = n2 = 0;
-            while (n7 < 32) {
-                int n8 = n2++;
-                byArray[n8] = arg2[n8];
-                n7 = n2;
-            }
-            int n9 = n2 = 0;
-            while (n9 < 32) {
-                int n10 = 32 + n2;
-                byte by = arg4[arg5 + n2];
-                byArray[n10] = by;
-                n9 = ++n2;
-            }
-        }
-        int n11 = arg5 + 32;
-        int n12 = n = 0;
-        while (n12 < arg7 - 1) {
-            if (((arg3 >>>= 1) & 1) != 0) {
-                arg0.cfr_renamed_6054(byArray, 32, byArray, 0, arg6, 2 * (7 + n) * 32);
-                n2 = 0;
-                int n13 = n2;
-                while (n13 < 32) {
-                    int n14 = n2++;
-                    byArray[n14] = arg4[n11 + n14];
-                    n13 = n2;
-                }
-            } else {
-                arg0.cfr_renamed_6054(byArray, 0, byArray, 0, arg6, 2 * (7 + n) * 32);
-                n2 = 0;
-                int n15 = n2;
-                while (n15 < 32) {
-                    int n16 = n2 + 32;
-                    byte by = arg4[n11 + n2];
-                    byArray[n16] = by;
-                    n15 = ++n2;
-                }
-            }
-            n11 += 32;
-            n12 = ++n;
-        }
-        arg0.cfr_renamed_6054(arg1, 0, byArray, 0, arg6, 2 * (7 + arg7 - 1) * 32);
-    }
 }
-

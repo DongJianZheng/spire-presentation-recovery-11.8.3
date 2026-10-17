@@ -1,13 +1,5 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprhky;
-import com.spire.presentation.packages.sprjjo;
-import com.spire.presentation.packages.sprlc;
-import com.spire.presentation.packages.sprtfd;
-import com.spire.presentation.packages.sprvhd;
 import java.io.DataInputStream;
 import java.io.DataOutputStream;
 import java.io.IOException;
@@ -15,230 +7,224 @@ import java.io.InputStream;
 import java.io.OutputStream;
 import java.text.DecimalFormat;
 
-public class sprnbb
-implements Cloneable {
-    public int cfr_renamed_107;
-    public int cfr_renamed_132;
-    public int cfr_renamed_102;
-    public int cfr_renamed_93;
-    public int cfr_renamed_86;
-    public int cfr_renamed_152;
-    public int cfr_renamed_112;
-    public double cfr_renamed_119;
-    public double cfr_renamed_91;
-    public int cfr_renamed_0;
-    public sprlc cfr_renamed_1;
-    public int cfr_renamed_2;
-    public double cfr_renamed_3;
-    public double cfr_renamed_4;
+public class sprnbb implements Cloneable {
+   public int spr_u2122_;
+   public int spr_u2021_;
+   public int spr_u2022_ = 100;
+   public int spr_u00AE_;
+   public int spr_u00A9_;
+   public int spr_u2019_;
+   public int spr_u00B6_;
+   public double spr_u201C_;
+   public double spr_u2018_;
+   public int spr_u2020_;
+   public sprlc spr_u2026_;
+   public int spr_u203C_;
+   public double spr_u201D_;
+   public double spr_u2031_;
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprnbb(int n, int n2, int n3, int n4, int n5, int n6, double d, double d2, double d3, sprlc sprlc2) {
-        void arg7;
-        void arg6;
-        void arg5;
-        void arg4;
-        void arg3;
-        void arg2;
-        void arg1;
-        void arg0;
-        sprnbb sprnbb2 = this;
-        sprnbb sprnbb3 = this;
-        sprnbb sprnbb4 = this;
-        sprnbb sprnbb5 = this;
-        this.cfr_renamed_102 = 100;
-        sprnbb5.cfr_renamed_132 = 6;
-        sprnbb5.cfr_renamed_112 = arg0;
-        sprnbb4.cfr_renamed_107 = arg1;
-        sprnbb4.cfr_renamed_93 = arg2;
-        sprnbb3.cfr_renamed_86 = arg3;
-        sprnbb3.cfr_renamed_2 = arg4;
-        sprnbb2.cfr_renamed_152 = arg5;
-        sprnbb2.cfr_renamed_91 = arg6;
-        this.cfr_renamed_4 = arg7;
-        this.cfr_renamed_1 = sprlc2;
-        this.cfr_renamed_1314();
-    }
+   public sprnbb(int i, int j, int k, int l, int i1, int j1, double d0, double d1, double d2, sprlc sprlc) {
+      this.spr_u2021_ = 6;
+      this.spr_u00B6_ = i;
+      this.spr_u2122_ = j;
+      this.spr_u00AE_ = k;
+      this.spr_u00A9_ = l;
+      this.spr_u203C_ = i1;
+      this.spr_u2019_ = j1;
+      this.spr_u2018_ = d0;
+      this.spr_u2031_ = d1;
+      this.spr_u2026_ = sprlc;
+      this.spr_u2523__u2013_/* $VF was: spr┣– */();
+   }
 
-    public boolean equals(Object arg0) {
-        if (this == arg0) {
-            return true;
-        }
-        if (arg0 == null) {
-            return false;
-        }
-        if (!(arg0 instanceof sprnbb)) {
-            return false;
-        }
-        sprnbb sprnbb2 = (sprnbb)arg0;
-        if (this.cfr_renamed_152 != sprnbb2.cfr_renamed_152) {
-            return false;
-        }
-        if (this.cfr_renamed_112 != sprnbb2.cfr_renamed_112) {
-            return false;
-        }
-        if (Double.doubleToLongBits(this.cfr_renamed_91) != Double.doubleToLongBits(sprnbb2.cfr_renamed_91)) {
-            return false;
-        }
-        if (Double.doubleToLongBits(this.cfr_renamed_119) != Double.doubleToLongBits(sprnbb2.cfr_renamed_119)) {
-            return false;
-        }
-        if (this.cfr_renamed_132 != sprnbb2.cfr_renamed_132) {
-            return false;
-        }
-        if (this.cfr_renamed_0 != sprnbb2.cfr_renamed_0) {
-            return false;
-        }
-        if (this.cfr_renamed_93 != sprnbb2.cfr_renamed_93) {
-            return false;
-        }
-        if (this.cfr_renamed_86 != sprnbb2.cfr_renamed_86) {
-            return false;
-        }
-        if (this.cfr_renamed_2 != sprnbb2.cfr_renamed_2) {
-            return false;
-        }
-        if (this.cfr_renamed_1 == null ? sprnbb2.cfr_renamed_1 != null : !this.cfr_renamed_1.cfr_renamed_1315().equals(sprnbb2.cfr_renamed_1.cfr_renamed_1315())) {
-            return false;
-        }
-        if (Double.doubleToLongBits(this.cfr_renamed_4) != Double.doubleToLongBits(sprnbb2.cfr_renamed_4)) {
-            return false;
-        }
-        if (Double.doubleToLongBits(this.cfr_renamed_3) != Double.doubleToLongBits(sprnbb2.cfr_renamed_3)) {
-            return false;
-        }
-        if (this.cfr_renamed_107 != sprnbb2.cfr_renamed_107) {
-            return false;
-        }
-        return this.cfr_renamed_102 == sprnbb2.cfr_renamed_102;
-    }
+   @Override
+   public boolean equals(Object object) {
+      if (this == object) {
+         return true;
+      }
 
-    public String toString() {
-        StringBuilder stringBuilder;
-        DecimalFormat decimalFormat = new DecimalFormat(sprjjo.cfr_renamed_9("\u0016O\u0016Q"));
-        StringBuilder stringBuilder2 = stringBuilder = new StringBuilder(new StringBuilder().insert(0, sprhky.cfr_renamed_9("\u000f\u0014;\u0013=\t)\u000f9-=\u000f=\u00109\t9\u000f/U\u0012@")).append(this.cfr_renamed_112).append(sprjjo.cfr_renamed_9("AW\\")).append(this.cfr_renamed_107).toString());
-        stringBuilder2.append(sprhky.cfr_renamed_9("]\u001e@") + this.cfr_renamed_152 + sprjjo.cfr_renamed_9("\u0006\u0003C\u0015G\\") + decimalFormat.format(this.cfr_renamed_91) + sprhky.cfr_renamed_9("]2\u0012.\u0010\u001e\u0012)\u00138@") + decimalFormat.format(this.cfr_renamed_4) + sprjjo.cfr_renamed_9("AN\u0000U\tg\rA\\") + this.cfr_renamed_1 + ")");
-        return stringBuilder2.toString();
-    }
+      if (object == null) {
+         return false;
+      }
 
-    public void cfr_renamed_1309(OutputStream arg0) throws IOException {
-        DataOutputStream dataOutputStream;
-        DataOutputStream dataOutputStream2 = dataOutputStream = new DataOutputStream(arg0);
-        sprnbb sprnbb2 = this;
-        DataOutputStream dataOutputStream3 = dataOutputStream;
-        sprnbb sprnbb3 = this;
-        DataOutputStream dataOutputStream4 = dataOutputStream;
-        sprnbb sprnbb4 = this;
-        DataOutputStream dataOutputStream5 = dataOutputStream;
-        sprnbb sprnbb5 = this;
-        dataOutputStream.writeInt(sprnbb5.cfr_renamed_112);
-        dataOutputStream5.writeInt(sprnbb5.cfr_renamed_107);
-        dataOutputStream5.writeInt(this.cfr_renamed_0);
-        dataOutputStream.writeInt(sprnbb4.cfr_renamed_93);
-        dataOutputStream4.writeInt(sprnbb4.cfr_renamed_86);
-        dataOutputStream4.writeInt(this.cfr_renamed_2);
-        dataOutputStream.writeInt(sprnbb3.cfr_renamed_152);
-        dataOutputStream3.writeDouble(sprnbb3.cfr_renamed_91);
-        dataOutputStream3.writeDouble(this.cfr_renamed_4);
-        dataOutputStream.writeInt(sprnbb2.cfr_renamed_102);
-        dataOutputStream2.writeInt(sprnbb2.cfr_renamed_132);
-        dataOutputStream2.writeUTF(this.cfr_renamed_1.cfr_renamed_1315());
-    }
+      if (!(object instanceof sprnbb)) {
+         return false;
+      }
 
-    public sprnbb(InputStream arg0) throws IOException {
-        sprnbb sprnbb2;
-        sprnbb sprnbb3 = this;
-        sprnbb sprnbb4 = this;
-        sprnbb4.cfr_renamed_102 = 100;
-        sprnbb3.cfr_renamed_132 = 6;
-        DataInputStream dataInputStream = new DataInputStream(arg0);
-        sprnbb4.cfr_renamed_112 = dataInputStream.readInt();
-        sprnbb3.cfr_renamed_107 = dataInputStream.readInt();
-        sprnbb3.cfr_renamed_0 = dataInputStream.readInt();
-        sprnbb3.cfr_renamed_93 = dataInputStream.readInt();
-        sprnbb3.cfr_renamed_86 = dataInputStream.readInt();
-        sprnbb3.cfr_renamed_2 = dataInputStream.readInt();
-        sprnbb3.cfr_renamed_152 = dataInputStream.readInt();
-        sprnbb3.cfr_renamed_91 = dataInputStream.readDouble();
-        sprnbb3.cfr_renamed_4 = dataInputStream.readDouble();
-        sprnbb3.cfr_renamed_102 = dataInputStream.readInt();
-        sprnbb3.cfr_renamed_132 = dataInputStream.readInt();
-        String string = dataInputStream.readUTF();
-        if ("SHA-512".equals(string)) {
-            sprnbb2 = this;
-            this.cfr_renamed_1 = new sprvhd();
-        } else {
-            if ("SHA-256".equals(string)) {
-                this.cfr_renamed_1 = new sprtfd();
-            }
-            sprnbb2 = this;
-        }
-        sprnbb2.cfr_renamed_1314();
-    }
+      sprnbb sprnbb = (sprnbb)object;
+      if (this.spr_u2019_ != sprnbb.spr_u2019_) {
+         return false;
+      }
 
-    public sprnbb cfr_renamed_1316() {
-        sprnbb sprnbb2 = this;
-        sprnbb sprnbb3 = this;
-        return new sprnbb(sprnbb2.cfr_renamed_112, sprnbb2.cfr_renamed_107, sprnbb3.cfr_renamed_0, sprnbb3.cfr_renamed_152, this.cfr_renamed_91, this.cfr_renamed_4, this.cfr_renamed_1);
-    }
+      if (this.spr_u00B6_ != sprnbb.spr_u00B6_) {
+         return false;
+      }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprnbb(int n, int n2, int n3, int n4, double d, double d2, sprlc sprlc2) {
-        void arg5;
-        void arg4;
-        void arg3;
-        void arg2;
-        void arg1;
-        void arg0;
-        sprnbb sprnbb2 = this;
-        sprnbb sprnbb3 = this;
-        sprnbb sprnbb4 = this;
-        this.cfr_renamed_102 = 100;
-        sprnbb4.cfr_renamed_132 = 6;
-        sprnbb4.cfr_renamed_112 = arg0;
-        sprnbb3.cfr_renamed_107 = arg1;
-        sprnbb3.cfr_renamed_0 = arg2;
-        sprnbb2.cfr_renamed_152 = arg3;
-        sprnbb2.cfr_renamed_91 = arg4;
-        this.cfr_renamed_4 = arg5;
-        this.cfr_renamed_1 = sprlc2;
-        this.cfr_renamed_1314();
-    }
+      if (Double.doubleToLongBits(this.spr_u2018_) != Double.doubleToLongBits(sprnbb.spr_u2018_)) {
+         return false;
+      }
 
-    public int hashCode() {
-        long l;
-        int n = 1;
-        n = 31 * n + this.cfr_renamed_152;
-        n = 31 * n + this.cfr_renamed_112;
-        sprnbb sprnbb2 = this;
-        long l2 = l = Double.doubleToLongBits(sprnbb2.cfr_renamed_91);
-        n = 31 * n + (int)(l2 ^ l2 >>> 32);
-        long l3 = l = Double.doubleToLongBits(sprnbb2.cfr_renamed_119);
-        n = 31 * n + (int)(l3 ^ l3 >>> 32);
-        n = 31 * n + this.cfr_renamed_132;
-        n = 31 * n + this.cfr_renamed_0;
-        n = 31 * n + this.cfr_renamed_93;
-        n = 31 * n + this.cfr_renamed_86;
-        n = 31 * n + this.cfr_renamed_2;
-        n = 31 * n + (this.cfr_renamed_1 == null ? 0 : this.cfr_renamed_1.cfr_renamed_1315().hashCode());
-        sprnbb sprnbb3 = this;
-        long l4 = l = Double.doubleToLongBits(sprnbb3.cfr_renamed_4);
-        n = 31 * n + (int)(l4 ^ l4 >>> 32);
-        long l5 = l = Double.doubleToLongBits(sprnbb3.cfr_renamed_3);
-        n = 31 * n + (int)(l5 ^ l5 >>> 32);
-        n = 31 * n + this.cfr_renamed_107;
-        n = 31 * n + this.cfr_renamed_102;
-        return n;
-    }
+      if (Double.doubleToLongBits(this.spr_u201C_) != Double.doubleToLongBits(sprnbb.spr_u201C_)) {
+         return false;
+      }
 
-    private /* synthetic */ void cfr_renamed_1314() {
-        sprnbb sprnbb2 = this;
-        this.cfr_renamed_119 = sprnbb2.cfr_renamed_91 * this.cfr_renamed_91;
-        sprnbb2.cfr_renamed_3 = sprnbb2.cfr_renamed_4 * this.cfr_renamed_4;
-    }
+      if (this.spr_u2021_ != sprnbb.spr_u2021_) {
+         return false;
+      }
+
+      if (this.spr_u2020_ != sprnbb.spr_u2020_) {
+         return false;
+      }
+
+      if (this.spr_u00AE_ != sprnbb.spr_u00AE_) {
+         return false;
+      }
+
+      if (this.spr_u00A9_ != sprnbb.spr_u00A9_) {
+         return false;
+      }
+
+      if (this.spr_u203C_ != sprnbb.spr_u203C_) {
+         return false;
+      }
+
+      if (this.spr_u2026_ == null) {
+         if (sprnbb.spr_u2026_ != null) {
+            return false;
+         }
+      } else if (!this.spr_u2026_.spr_u2589_/* $VF was: spr▉ */().equals(sprnbb.spr_u2026_.spr_u2589_/* $VF was: spr▉ */())) {
+         return false;
+      }
+
+      if (Double.doubleToLongBits(this.spr_u2031_) != Double.doubleToLongBits(sprnbb.spr_u2031_)) {
+         return false;
+      } else if (Double.doubleToLongBits(this.spr_u201D_) != Double.doubleToLongBits(sprnbb.spr_u201D_)) {
+         return false;
+      } else {
+         return this.spr_u2122_ != sprnbb.spr_u2122_ ? false : this.spr_u2022_ == sprnbb.spr_u2022_;
+      }
+   }
+
+   @Override
+   public String toString() {
+      DecimalFormat decimalformat = new DecimalFormat(sprjjo.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u0016O\u0016Q"));
+      StringBuilder stringbuilder = new StringBuilder(
+         new StringBuilder()
+            .insert(0, sprhky.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u000f\u0014;\u0013=\t)\u000f9-=\u000f=\u00109\t9\u000f/U\u0012@"))
+            .append(this.spr_u00B6_)
+            .append(sprjjo.spr_u2156__u201C_/* $VF was: spr⅖“ */("AW\\"))
+            .append(this.spr_u2122_)
+            .toString()
+      );
+      stringbuilder.append(
+         sprhky.spr_u2156__u201C_/* $VF was: spr⅖“ */("]\u001e@")
+            + this.spr_u2019_
+            + sprjjo.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u0006\u0003C\u0015G\\")
+            + decimalformat.format(this.spr_u2018_)
+            + sprhky.spr_u2156__u201C_/* $VF was: spr⅖“ */("]2\u0012.\u0010\u001e\u0012)\u00138@")
+            + decimalformat.format(this.spr_u2031_)
+            + sprjjo.spr_u2156__u201C_/* $VF was: spr⅖“ */("AN\u0000U\tg\rA\\")
+            + this.spr_u2026_
+            + ")"
+      );
+      return stringbuilder.toString();
+   }
+
+   public void spr_u215C__u2020_/* $VF was: spr⅜† */(OutputStream outputstream) throws IOException {
+      DataOutputStream dataoutputstream = new DataOutputStream(outputstream);
+      dataoutputstream.writeInt(this.spr_u00B6_);
+      dataoutputstream.writeInt(this.spr_u2122_);
+      dataoutputstream.writeInt(this.spr_u2020_);
+      dataoutputstream.writeInt(this.spr_u00AE_);
+      dataoutputstream.writeInt(this.spr_u00A9_);
+      dataoutputstream.writeInt(this.spr_u203C_);
+      dataoutputstream.writeInt(this.spr_u2019_);
+      dataoutputstream.writeDouble(this.spr_u2018_);
+      dataoutputstream.writeDouble(this.spr_u2031_);
+      dataoutputstream.writeInt(this.spr_u2022_);
+      dataoutputstream.writeInt(this.spr_u2021_);
+      dataoutputstream.writeUTF(this.spr_u2026_.spr_u2589_/* $VF was: spr▉ */());
+   }
+
+   public sprnbb(InputStream inputstream) throws IOException {
+      this.spr_u2021_ = 6;
+      DataInputStream datainputstream;
+      this.spr_u00B6_ = (datainputstream = new DataInputStream(inputstream)).readInt();
+      this.spr_u2122_ = datainputstream.readInt();
+      this.spr_u2020_ = datainputstream.readInt();
+      this.spr_u00AE_ = datainputstream.readInt();
+      this.spr_u00A9_ = datainputstream.readInt();
+      this.spr_u203C_ = datainputstream.readInt();
+      this.spr_u2019_ = datainputstream.readInt();
+      this.spr_u2018_ = datainputstream.readDouble();
+      this.spr_u2031_ = datainputstream.readDouble();
+      this.spr_u2022_ = datainputstream.readInt();
+      this.spr_u2021_ = datainputstream.readInt();
+      String s = datainputstream.readUTF();
+      sprnbb sprnbb;
+      if ("SHA-512".equals(s)) {
+         sprnbb = this;
+         this.spr_u2026_ = new sprvhd();
+      } else {
+         if ("SHA-256".equals(s)) {
+            this.spr_u2026_ = new sprtfd();
+         }
+
+         sprnbb = this;
+      }
+
+      sprnbb.spr_u2523__u2013_/* $VF was: spr┣– */();
+   }
+
+   public sprnbb spr_u2122__u2042_/* $VF was: spr™⁂ */() {
+      return new sprnbb(this.spr_u00B6_, this.spr_u2122_, this.spr_u2020_, this.spr_u2019_, this.spr_u2018_, this.spr_u2031_, this.spr_u2026_);
+   }
+
+   public sprnbb(int i, int j, int k, int l, double d0, double d1, sprlc sprlc) {
+      this.spr_u2021_ = 6;
+      this.spr_u00B6_ = i;
+      this.spr_u2122_ = j;
+      this.spr_u2020_ = k;
+      this.spr_u2019_ = l;
+      this.spr_u2018_ = d0;
+      this.spr_u2031_ = d1;
+      this.spr_u2026_ = sprlc;
+      this.spr_u2523__u2013_/* $VF was: spr┣– */();
+   }
+
+   @Override
+   public int hashCode() {
+      int i = 1;
+      i = 31 * i + this.spr_u2019_;
+      i = 31 * i + this.spr_u00B6_;
+      long j = Double.doubleToLongBits(this.spr_u2018_);
+      i = 31 * i + (int)(j ^ j >>> 32);
+      j = Double.doubleToLongBits(this.spr_u201C_);
+      i = 31 * i + (int)(j ^ j >>> 32);
+      i = 31 * i + this.spr_u2021_;
+      i = 31 * i + this.spr_u2020_;
+      i = 31 * i + this.spr_u00AE_;
+      i = 31 * i + this.spr_u00A9_;
+      i = 31 * i + this.spr_u203C_;
+      i = 31 * i + (this.spr_u2026_ == null ? 0 : this.spr_u2026_.spr_u2589_/* $VF was: spr▉ */().hashCode());
+      j = Double.doubleToLongBits(this.spr_u2031_);
+      i = 31 * i + (int)(j ^ j >>> 32);
+      j = Double.doubleToLongBits(this.spr_u201D_);
+      i = 31 * i + (int)(j ^ j >>> 32);
+      i = 31 * i + this.spr_u2122_;
+      return 31 * i + this.spr_u2022_;
+   }
+
+   
+       private /* synthetic */ void spr_u2523__u2013_() {
+           sprnbb sprnbb2 = this;
+           this.spr_u201C_ = sprnbb2.spr_u2018_ * this.spr_u2018_;
+           sprnbb2.spr_u201D_ = sprnbb2.spr_u2031_ * this.spr_u2031_;
+       }
+
+   public java.lang.Object clone() throws java.lang.CloneNotSupportedException {
+      com.spire.presentation.packages.sprnbb recoveredValue0 = ((com.spire.presentation.packages.sprnbb)(this)).spr_u2122__u2042_();
+      return (java.lang.Object)(recoveredValue0);
+   }
+
 }
-

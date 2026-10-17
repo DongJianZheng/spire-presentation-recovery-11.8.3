@@ -1,0 +1,7 @@
+Manifest-Version: 1.0
+Extension-Name: spire.presentation
+Implementation-Title: spire.presentation for java
+Implementation-Version: 11.8.3
+Implementation-Vendor: E-iceblue Co., Ltd
+Implementation-Vendor-Id: com.spire
+Implementation-URL: https://www.e-iceblue.com

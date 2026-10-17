@@ -1,25 +1,22 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprcok;
-import com.spire.presentation.packages.sprnbm;
-import com.spire.presentation.packages.sprstl;
-import com.spire.presentation.packages.sprtpl;
-import com.spire.presentation.packages.spryye;
 import java.io.IOException;
 import java.math.BigInteger;
 import java.util.Date;
 
-public class sprhnl
-extends sprstl {
-    public sprhnl(sprnbm arg0, BigInteger arg1, Date arg2, Date arg3, sprnbm arg4, spryye arg5) throws IOException {
-        super(arg0, arg1, arg2, arg3, arg4, sprcok.cfr_renamed_5658(arg5));
-    }
+public class sprhnl extends sprstl {
+      public sprhnl(com.spire.presentation.packages.sprnbm arg0, java.math.BigInteger arg1, java.util.Date arg2, java.util.Date arg3, com.spire.presentation.packages.sprnbm arg4, com.spire.presentation.packages.spryye arg5) throws java.io.IOException {
+      com.spire.presentation.packages.sprvhm recoveredValue0 = com.spire.presentation.packages.sprcok.spr_u2535__u222F_((com.spire.presentation.packages.spryye)(arg5));
+      super((com.spire.presentation.packages.sprnbm)(arg0), (java.math.BigInteger)(arg1), (java.util.Date)(arg2), (java.util.Date)(arg3), (com.spire.presentation.packages.sprnbm)(arg4), (com.spire.presentation.packages.sprvhm)(recoveredValue0));
+      return;
+   }
 
-    public sprhnl(sprtpl arg0, BigInteger arg1, Date arg2, Date arg3, sprnbm arg4, spryye arg5) throws IOException {
-        super(arg0.cfr_renamed_1485(), arg1, arg2, arg3, arg4, sprcok.cfr_renamed_5658(arg5));
-    }
+
+      public sprhnl(com.spire.presentation.packages.sprtpl arg0, java.math.BigInteger arg1, java.util.Date arg2, java.util.Date arg3, com.spire.presentation.packages.sprnbm arg4, com.spire.presentation.packages.spryye arg5) throws java.io.IOException {
+      com.spire.presentation.packages.sprnbm recoveredValue0 = ((com.spire.presentation.packages.sprtpl)(arg0)).spr_u2019__u203B_();
+      com.spire.presentation.packages.sprvhm recoveredValue1 = com.spire.presentation.packages.sprcok.spr_u2535__u222F_((com.spire.presentation.packages.spryye)(arg5));
+      super((com.spire.presentation.packages.sprnbm)(recoveredValue0), (java.math.BigInteger)(arg1), (java.util.Date)(arg2), (java.util.Date)(arg3), (com.spire.presentation.packages.sprnbm)(arg4), (com.spire.presentation.packages.sprvhm)(recoveredValue1));
+      return;
+   }
+
 }
-

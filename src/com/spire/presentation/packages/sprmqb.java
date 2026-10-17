@@ -1,26 +1,19 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.spreb;
-import com.spire.presentation.packages.sprrlb;
-import com.spire.presentation.packages.sprunb;
 import java.math.BigInteger;
 
-public abstract class sprmqb
-implements spreb {
-    public abstract sprrlb cfr_renamed_1768(sprrlb var1, BigInteger var2);
+public abstract class sprmqb implements spreb {
+   public abstract sprrlb spr_u2538__u203C_/* $VF was: spr┸‼ */(sprrlb sprrlb, BigInteger biginteger);
 
-    @Override
-    public sprrlb cfr_renamed_1968(sprrlb arg0, BigInteger arg1) {
-        int n = arg1.signum();
-        if (n == 0 || arg0.cfr_renamed_1952()) {
-            return arg0.cfr_renamed_1769().cfr_renamed_1770();
-        }
-        sprrlb sprrlb2 = this.cfr_renamed_1768(arg0, arg1.abs());
-        sprrlb sprrlb3 = n > 0 ? sprrlb2 : sprrlb2.cfr_renamed_1773();
-        return sprunb.cfr_renamed_2005(sprrlb3);
-    }
+   @Override
+   public sprrlb spr_u253C_/* $VF was: spr┼ */(sprrlb sprrlb, BigInteger biginteger) {
+      int i;
+      if ((i = biginteger.signum()) != 0 && !sprrlb.spr_uFE3C__u203C_/* $VF was: spr︼‼ */()) {
+         sprrlb sprrlbx = this.spr_u2538__u203C_/* $VF was: spr┸‼ */(sprrlb, biginteger.abs());
+         sprrlb sprrlbxx = i > 0 ? sprrlbx : sprrlbx.spr_u00AE__u2030_/* $VF was: spr®‰ */();
+         return sprunb.spr_u250D__u2030_/* $VF was: spr┍‰ */(sprrlbxx);
+      } else {
+         return sprrlb.spr_u00AC__u203C_/* $VF was: spr¬‼ */().spr_u252D__u203C_/* $VF was: spr┭‼ */();
+      }
+   }
 }
-

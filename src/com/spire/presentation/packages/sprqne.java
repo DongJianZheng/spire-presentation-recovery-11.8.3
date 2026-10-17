@@ -1,162 +1,176 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
 public class sprqne {
-    private static final byte cfr_renamed_31 = 2;
-    private static final byte cfr_renamed_272 = 1;
-    private static final byte cfr_renamed_145 = 48;
-    private static final byte cfr_renamed_114 = 9;
-    private static final byte[] cfr_renamed_96;
-    private static final byte cfr_renamed_105 = 64;
-    private static final byte cfr_renamed_137 = 4;
-    private static final byte cfr_renamed_79 = 3;
-    private static final byte cfr_renamed_107 = 8;
-    private static final byte cfr_renamed_132 = -2;
-    private static final byte cfr_renamed_102 = 32;
-    private static final byte cfr_renamed_93 = 16;
-    private static final byte cfr_renamed_86 = 0;
-    private static final byte cfr_renamed_152 = 10;
-    private static final short[] cfr_renamed_112;
-    private static final byte cfr_renamed_119 = 7;
-    private static final byte cfr_renamed_91 = 6;
-    private static final byte cfr_renamed_0 = 80;
-    private static final byte cfr_renamed_1 = -1;
-    private static final byte cfr_renamed_2 = 0;
-    private static final byte cfr_renamed_3 = 96;
-    private static final byte cfr_renamed_4 = 5;
+   private static final byte spr_u2023_ = 2;
+   private static final byte spr_u2013_ = 1;
+   private static final byte spr_uFEFF__u2014_ = 48;
+   private static final byte spr_u00AC_ = 9;
+   private static final byte[] spr_uFE3B_;
+   private static final byte spr_u203B_ = 64;
+   private static final byte spr_u00A7_ = 4;
+   private static final byte spr_u2046_ = 3;
+   private static final byte spr_u2122_ = 8;
+   private static final byte spr_u2021_ = -2;
+   private static final byte spr_u2022_ = 32;
+   private static final byte spr_u00AE_ = 16;
+   private static final byte spr_u00A9_ = 0;
+   private static final byte spr_u2019_ = 10;
+   private static final short[] spr_u00B6_;
+   private static final byte spr_u201C_ = 7;
+   private static final byte spr_u2018_ = 6;
+   private static final byte spr_u2020_ = 80;
+   private static final byte spr_u2026_ = -1;
+   private static final byte spr_u203C_ = 0;
+   private static final byte spr_u201D_ = 96;
+   private static final byte spr_u2031_ = 5;
 
-    static {
-        int n;
-        cfr_renamed_112 = new short[128];
-        cfr_renamed_96 = new byte[112];
-        byte[] byArray = new byte[128];
-        sprqne.cfr_renamed_5214(byArray, 0, 15, (byte)1);
-        sprqne.cfr_renamed_5214(byArray, 16, 31, (byte)2);
-        sprqne.cfr_renamed_5214(byArray, 32, 63, (byte)3);
-        sprqne.cfr_renamed_5214(byArray, 64, 65, (byte)0);
-        sprqne.cfr_renamed_5214(byArray, 66, 95, (byte)4);
-        sprqne.cfr_renamed_5214(byArray, 96, 96, (byte)5);
-        sprqne.cfr_renamed_5214(byArray, 97, 108, (byte)6);
-        sprqne.cfr_renamed_5214(byArray, 109, 109, (byte)7);
-        sprqne.cfr_renamed_5214(byArray, 110, 111, (byte)6);
-        sprqne.cfr_renamed_5214(byArray, 112, 112, (byte)8);
-        sprqne.cfr_renamed_5214(byArray, 113, 115, (byte)9);
-        sprqne.cfr_renamed_5214(byArray, 116, 116, (byte)10);
-        sprqne.cfr_renamed_5214(byArray, 117, 127, (byte)0);
-        sprqne.cfr_renamed_5214(cfr_renamed_96, 0, cfr_renamed_96.length - 1, (byte)-2);
-        sprqne.cfr_renamed_5214(cfr_renamed_96, 8, 11, (byte)-1);
-        sprqne.cfr_renamed_5214(cfr_renamed_96, 24, 27, (byte)0);
-        sprqne.cfr_renamed_5214(cfr_renamed_96, 40, 43, (byte)16);
-        sprqne.cfr_renamed_5214(cfr_renamed_96, 58, 59, (byte)0);
-        sprqne.cfr_renamed_5214(cfr_renamed_96, 72, 73, (byte)0);
-        sprqne.cfr_renamed_5214(cfr_renamed_96, 89, 91, (byte)16);
-        sprqne.cfr_renamed_5214(cfr_renamed_96, 104, 104, (byte)16);
-        byte[] byArray2 = new byte[11];
-        byArray2[0] = 0;
-        byArray2[1] = 0;
-        byArray2[2] = 0;
-        byArray2[3] = 0;
-        byArray2[4] = 31;
-        byArray2[5] = 15;
-        byArray2[6] = 15;
-        byArray2[7] = 15;
-        byArray2[8] = 7;
-        byArray2[9] = 7;
-        byArray2[10] = 7;
-        byte[] byArray3 = byArray2;
-        byte[] byArray4 = new byte[11];
-        byArray4[0] = -2;
-        byArray4[1] = -2;
-        byArray4[2] = -2;
-        byArray4[3] = -2;
-        byArray4[4] = 0;
-        byArray4[5] = 48;
-        byArray4[6] = 16;
-        byArray4[7] = 64;
-        byArray4[8] = 80;
-        byArray4[9] = 32;
-        byArray4[10] = 96;
-        byte[] byArray5 = byArray4;
-        int n2 = n = 0;
-        while (n2 < 128) {
-            byte by = byArray[n];
-            int n3 = n & byArray3[by];
-            byte by2 = byArray5[by];
-            sprqne.cfr_renamed_112[n++] = (short)(n3 << 8 | by2);
-            n2 = n;
-        }
-    }
+   static {
+      short[] ashort = new short[128];
+      short short1 = 1;
+      spr_u00B6_ = ashort;
+      byte[] abyte3 = new byte[112];
+      short1 = 1;
+      spr_uFE3B_ = abyte3;
+      abyte3 = new byte[128];
+      short1 = 1;
+      byte[] abyte = abyte3;
+      spr_u2557__u222C_/* $VF was: spr╗∬ */(abyte, 0, 15, (byte)1);
+      spr_u2557__u222C_/* $VF was: spr╗∬ */(abyte, 16, 31, (byte)2);
+      spr_u2557__u222C_/* $VF was: spr╗∬ */(abyte, 32, 63, (byte)3);
+      spr_u2557__u222C_/* $VF was: spr╗∬ */(abyte, 64, 65, (byte)0);
+      spr_u2557__u222C_/* $VF was: spr╗∬ */(abyte, 66, 95, (byte)4);
+      spr_u2557__u222C_/* $VF was: spr╗∬ */(abyte, 96, 96, (byte)5);
+      spr_u2557__u222C_/* $VF was: spr╗∬ */(abyte, 97, 108, (byte)6);
+      spr_u2557__u222C_/* $VF was: spr╗∬ */(abyte, 109, 109, (byte)7);
+      spr_u2557__u222C_/* $VF was: spr╗∬ */(abyte, 110, 111, (byte)6);
+      spr_u2557__u222C_/* $VF was: spr╗∬ */(abyte, 112, 112, (byte)8);
+      spr_u2557__u222C_/* $VF was: spr╗∬ */(abyte, 113, 115, (byte)9);
+      spr_u2557__u222C_/* $VF was: spr╗∬ */(abyte, 116, 116, (byte)10);
+      spr_u2557__u222C_/* $VF was: spr╗∬ */(abyte, 117, 127, (byte)0);
+      spr_u2557__u222C_/* $VF was: spr╗∬ */(spr_uFE3B_, 0, spr_uFE3B_.length - 1, (byte)-2);
+      spr_u2557__u222C_/* $VF was: spr╗∬ */(spr_uFE3B_, 8, 11, (byte)-1);
+      spr_u2557__u222C_/* $VF was: spr╗∬ */(spr_uFE3B_, 24, 27, (byte)0);
+      spr_u2557__u222C_/* $VF was: spr╗∬ */(spr_uFE3B_, 40, 43, (byte)16);
+      spr_u2557__u222C_/* $VF was: spr╗∬ */(spr_uFE3B_, 58, 59, (byte)0);
+      spr_u2557__u222C_/* $VF was: spr╗∬ */(spr_uFE3B_, 72, 73, (byte)0);
+      spr_u2557__u222C_/* $VF was: spr╗∬ */(spr_uFE3B_, 89, 91, (byte)16);
+      spr_u2557__u222C_/* $VF was: spr╗∬ */(spr_uFE3B_, 104, 104, (byte)16);
+      abyte3 = new byte[11];
+      short1 = 1;
+      abyte3[0] = 0;
+      abyte3[1] = 0;
+      abyte3[2] = 0;
+      abyte3[3] = 0;
+      abyte3[4] = 31;
+      abyte3[5] = 15;
+      abyte3[6] = 15;
+      abyte3[7] = 15;
+      abyte3[8] = 7;
+      abyte3[9] = 7;
+      abyte3[10] = 7;
+      byte[] abyte1 = abyte3;
+      abyte3 = new byte[11];
+      short1 = 1;
+      abyte3[0] = -2;
+      abyte3[1] = -2;
+      abyte3[2] = -2;
+      abyte3[3] = -2;
+      abyte3[4] = 0;
+      abyte3[5] = 48;
+      abyte3[6] = 16;
+      abyte3[7] = 64;
+      abyte3[8] = 80;
+      abyte3[9] = 32;
+      abyte3[10] = 96;
+      byte[] abyte2 = abyte3;
 
-    /*
-     * WARNING - void declaration
-     */
-    public static int cfr_renamed_5147(byte[] byArray, char[] cArray) {
-        void arg1;
-        byte[] arg0;
-        return sprqne.cfr_renamed_5149(arg0, 0, arg0.length, (char[])arg1);
-    }
+      int i;
+      for (int k = i = 0; k < 128; k = i) {
+         byte b0 = abyte[i];
+         int j = i & abyte1[b0];
+         byte b1 = abyte2[b0];
+         int l = i;
+         short1 = (short)(j << 8 | b1);
+         i++;
+         spr_u00B6_[l] = short1;
+      }
+   }
 
-    public static int cfr_renamed_5149(byte[] arg0, int arg1, int arg2, char[] arg3) {
-        int n = arg1;
-        int n2 = 0;
-        int n3 = arg1 + arg2;
-        block0: while (true) {
-            int n4 = n;
-            while (n4 < n3) {
-                byte by;
-                byte by2 = arg0[n];
-                ++n;
-                if (by2 >= 0) {
-                    if (n2 >= arg3.length) {
-                        return -1;
-                    }
-                    arg3[n2++] = (char)by2;
-                    n4 = n;
-                    continue;
-                }
-                short s = cfr_renamed_112[by2 & 0x7F];
-                int n5 = s >>> 8;
-                byte by3 = (byte)s;
-                while (by3 >= 0) {
-                    if (n >= n3) {
-                        return -1;
-                    }
-                    by2 = arg0[n];
-                    ++n;
-                    n5 = n5 << 6 | by2 & 0x3F;
-                    by3 = cfr_renamed_96[by + ((by2 & 0xFF) >>> 4)];
-                }
-                if (by == -2) {
-                    return -1;
-                }
-                if (n5 <= 65535) {
-                    if (n2 >= arg3.length) {
-                        return -1;
-                    }
-                    arg3[n2++] = (char)n5;
-                    continue block0;
-                }
-                if (n2 >= arg3.length - 1) {
-                    return -1;
-                }
-                arg3[n2++] = (char)(55232 + (n5 >>> 10));
-                arg3[n2++] = (char)(0xDC00 | n5 & 0x3FF);
-                continue block0;
+   public static int spr_u2510__u222D_/* $VF was: spr┐∭ */(byte[] abyte, char[] achar) {
+      return spr_u2583__u222C_/* $VF was: spr▃∬ */(abyte, 0, abyte.length, achar);
+   }
+
+   public static int spr_u2583__u222C_/* $VF was: spr▃∬ */(byte[] abyte, int i, int j, char[] achar) {
+      int k = i;
+      int l = 0;
+      int i1 = i + j;
+
+      label53:
+      while (true) {
+         for (int l1 = k; l1 < i1; l1 = k) {
+            byte b0;
+            byte b2 = b0 = abyte[k];
+            k++;
+            if (b2 < 0) {
+               short short1;
+               int j1 = (short1 = spr_u00B6_[b0 & 127]) >>> 8;
+               byte b1;
+               b2 = b1 = (byte)short1;
+
+               while (b2 >= 0) {
+                  if (k >= i1) {
+                     return -1;
+                  }
+
+                  b0 = abyte[k];
+                  k++;
+                  j1 = j1 << 6 | b0 & 63;
+                  b2 = b1 = spr_uFE3B_[b1 + ((b0 & 255) >>> 4)];
+               }
+
+               if (b1 == -2) {
+                  return -1;
+               }
+
+               if (j1 <= 65535) {
+                  if (l >= achar.length) {
+                     return -1;
+                  }
+
+                  int k1 = l;
+                  char c0 = (char)j1;
+                  l++;
+                  achar[k1] = c0;
+               } else {
+                  if (l >= achar.length - 1) {
+                     return -1;
+                  }
+
+                  achar[l++] = (char)(55232 + (j1 >>> 10));
+                  achar[l++] = (char)(56320 | j1 & 1023);
+               }
+               continue label53;
             }
-            break;
-        }
-        return n2;
-    }
 
-    private static /* synthetic */ void cfr_renamed_5214(byte[] arg0, int arg1, int arg2, byte arg3) {
-        int n;
-        int n2 = n = arg1;
-        while (n2 <= arg2) {
-            arg0[n++] = arg3;
-            n2 = n;
-        }
-    }
+            if (l >= achar.length) {
+               return -1;
+            }
+
+            int i2 = l;
+            char c1 = (char)b0;
+            l++;
+            achar[i2] = c1;
+         }
+
+         return l;
+      }
+   }
+
+   private static void spr_u2557__u222C_(byte[] arg0, int arg1, int arg2, byte arg3) {
+      int var4;
+      for(int var10000 = var4 = arg1; var10000 <= arg2; var10000 = var4) {
+         arg0[var4++] = (byte)arg3;
+      }
+
+   }
 }
-

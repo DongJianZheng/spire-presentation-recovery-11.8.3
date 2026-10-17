@@ -1,13 +1,5 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.spra;
-import com.spire.presentation.packages.sprgle;
-import com.spire.presentation.packages.sprope;
-import com.spire.presentation.packages.sprtzd;
-import com.spire.presentation.packages.sprwb;
 import java.io.ByteArrayOutputStream;
 import java.io.IOException;
 import java.io.ObjectInputStream;
@@ -16,93 +8,84 @@ import java.util.Enumeration;
 import java.util.Hashtable;
 import java.util.Vector;
 
-public class sprooc
-implements sprwb {
-    private Hashtable cfr_renamed_3;
-    private Vector cfr_renamed_4;
+public class sprooc implements sprwb {
+   private Hashtable spr_u201D_;
+   private Vector spr_u2031_;
 
-    public Vector cfr_renamed_586() {
-        return this.cfr_renamed_4;
-    }
+   public Vector spr_u21C6__u2022_/* $VF was: spr⇆• */() {
+      return this.spr_u2031_;
+   }
 
-    public void cfr_renamed_2291(ObjectOutputStream arg0) throws IOException {
-        Enumeration enumeration;
-        if (this.cfr_renamed_4.size() == 0) {
-            ObjectOutputStream objectOutputStream = arg0;
-            objectOutputStream.writeObject(new Hashtable());
-            objectOutputStream.writeObject(new Vector());
-            return;
-        }
-        ByteArrayOutputStream byteArrayOutputStream = new ByteArrayOutputStream();
-        sprope sprope2 = new sprope(byteArrayOutputStream);
-        Enumeration enumeration2 = enumeration = this.cfr_renamed_2158();
-        while (enumeration2.hasMoreElements()) {
-            sprtzd sprtzd2 = (sprtzd)enumeration.nextElement();
-            sprope sprope3 = sprope2;
-            sprope3.cfr_renamed_2149(sprtzd2);
-            sprope3.cfr_renamed_2149((spra)this.cfr_renamed_3.get(sprtzd2));
-            enumeration2 = enumeration;
-        }
-        arg0.writeObject(byteArrayOutputStream.toByteArray());
-    }
+   public void spr_u2579__u2030_/* $VF was: spr╹‰ */(ObjectOutputStream objectoutputstream) throws IOException {
+      if (this.spr_u2031_.size() == 0) {
+         objectoutputstream.writeObject(new Hashtable());
+         objectoutputstream.writeObject(new Vector());
+      } else {
+         ByteArrayOutputStream bytearrayoutputstream = new ByteArrayOutputStream();
+         sprope sprope = new sprope(bytearrayoutputstream);
 
-    public void cfr_renamed_2290(ObjectInputStream arg0) throws IOException, ClassNotFoundException {
-        sprtzd sprtzd2;
-        sprgle sprgle2;
-        Object object = arg0.readObject();
-        if (object instanceof Hashtable) {
-            this.cfr_renamed_3 = (Hashtable)object;
-            this.cfr_renamed_4 = (Vector)arg0.readObject();
-            return;
-        }
-        sprgle sprgle3 = sprgle2 = new sprgle((byte[])object);
-        while ((sprtzd2 = (sprtzd)sprgle3.cfr_renamed_24()) != null) {
-            sprgle sprgle4 = sprgle2;
-            sprgle3 = sprgle4;
-            this.cfr_renamed_2152(sprtzd2, sprgle4.cfr_renamed_24());
-        }
-    }
+         Enumeration enumeration;
+         for (Enumeration enumeration1 = enumeration = this.spr_u2109_/* $VF was: spr℉ */(); enumeration1.hasMoreElements(); enumeration1 = enumeration) {
+            sprtzd sprtzd = (sprtzd)enumeration.nextElement();
+            sprope.spr_u2158__u21C6_/* $VF was: spr⅘⇆ */(sprtzd);
+            sprope.spr_u2158__u21C6_/* $VF was: spr⅘⇆ */((spra)this.spr_u201D_.get(sprtzd));
+         }
 
-    @Override
-    public Enumeration cfr_renamed_2158() {
-        return this.cfr_renamed_4.elements();
-    }
+         objectoutputstream.writeObject(bytearrayoutputstream.toByteArray());
+      }
+   }
 
-    @Override
-    public void cfr_renamed_2152(sprtzd arg0, spra arg1) {
-        if (this.cfr_renamed_3.containsKey(arg0)) {
-            this.cfr_renamed_3.put(arg0, arg1);
-            return;
-        }
-        this.cfr_renamed_3.put(arg0, arg1);
-        this.cfr_renamed_4.addElement(arg0);
-    }
+   public void spr_u2031__u2030_/* $VF was: spr‱‰ */(ObjectInputStream objectinputstream) throws IOException, ClassNotFoundException {
+      Object object;
+      if ((object = objectinputstream.readObject()) instanceof Hashtable) {
+         this.spr_u201D_ = (Hashtable)object;
+         this.spr_u2031_ = (Vector)objectinputstream.readObject();
+      } else {
+         sprgle sprglex;
+         sprgle sprglex__local45_17 = sprglex = new sprgle((byte[])object);
 
-    public int cfr_renamed_84() {
-        return this.cfr_renamed_4.size();
-    }
+         sprtzd sprtzd;
+         while ((sprtzd = (sprtzd)sprglex__local45_17.spr_u2500__uFEFF__u2014_/* $VF was: spr─﻿— */()) != null) {
+            sprglex__local45_17 = sprglex__local45_17;
+            this.spr_u2582__uFEFF__u2014_/* $VF was: spr▂﻿— */(sprtzd, sprglex__local45_17.spr_u2500__uFEFF__u2014_/* $VF was: spr─﻿— */());
+         }
+      }
+   }
 
-    public sprooc() {
-        this(new Hashtable(), new Vector());
-    }
+   @Override
+   public Enumeration spr_u2109_/* $VF was: spr℉ */() {
+      return this.spr_u2031_.elements();
+   }
 
-    @Override
-    public spra cfr_renamed_1510(sprtzd arg0) {
-        return (spra)this.cfr_renamed_3.get(arg0);
-    }
+   @Override
+   public void spr_u2582__uFEFF__u2014_/* $VF was: spr▂﻿— */(sprtzd sprtzd, spra spra) {
+      if (this.spr_u201D_.containsKey(sprtzd)) {
+         this.spr_u201D_.put(sprtzd, spra);
+      } else {
+         this.spr_u201D_.put(sprtzd, spra);
+         this.spr_u2031_.addElement(sprtzd);
+      }
+   }
 
-    public Hashtable cfr_renamed_82() {
-        return this.cfr_renamed_3;
-    }
+   public int spr_u2339_/* $VF was: spr⌹ */() {
+      return this.spr_u2031_.size();
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprooc(Hashtable hashtable, Vector vector) {
-        void arg0;
-        sprooc sprooc2 = this;
-        sprooc2.cfr_renamed_3 = arg0;
-        sprooc2.cfr_renamed_4 = vector;
-    }
+   public sprooc() {
+      this(new Hashtable(), new Vector());
+   }
+
+   @Override
+   public spra spr_u2523_/* $VF was: spr┣ */(sprtzd sprtzd) {
+      return (spra)this.spr_u201D_.get(sprtzd);
+   }
+
+   public Hashtable spr_u2042_/* $VF was: spr⁂ */() {
+      return this.spr_u201D_;
+   }
+
+   public sprooc(Hashtable hashtable, Vector vector) {
+      this.spr_u201D_ = hashtable;
+      this.spr_u2031_ = vector;
+   }
 }
-

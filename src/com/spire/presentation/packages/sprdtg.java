@@ -1,28 +1,7 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprczl;
-import com.spire.presentation.packages.sprfqe;
-import com.spire.presentation.packages.sprftg;
-import com.spire.presentation.packages.sprgvg;
-import com.spire.presentation.packages.sprhah;
-import com.spire.presentation.packages.sprkbh;
-import com.spire.presentation.packages.sprkqe;
-import com.spire.presentation.packages.sprlbh;
-import com.spire.presentation.packages.sprmrg;
-import com.spire.presentation.packages.sprmvo;
-import com.spire.presentation.packages.sprmxg;
-import com.spire.presentation.packages.sprnwg;
-import com.spire.presentation.packages.sprpzg;
-import com.spire.presentation.packages.sprrbh;
-import com.spire.presentation.packages.sprsci;
-import com.spire.presentation.packages.sprtqg;
-import com.spire.presentation.packages.spruqb;
-import com.spire.presentation.packages.sprutg;
-import com.spire.presentation.packages.sprwvg;
-import com.spire.presentation.packages.sprzzg;
+import java.util.Date;
+
 import java.io.ByteArrayInputStream;
 import java.io.ByteArrayOutputStream;
 import java.io.IOException;
@@ -31,74 +10,104 @@ import java.io.OutputStream;
 import java.security.NoSuchProviderException;
 import java.security.SecureRandom;
 import java.security.Security;
-import java.util.Date;
 
 public class sprdtg {
-    private static /* synthetic */ byte[] cfr_renamed_8100(byte[] arg0, String arg1, int arg2) throws IOException {
+   public static byte[] spr_u2021__u232B_/* $VF was: spr‡⌫ */(byte[] abyte, char[] achar, String s, int i, boolean j) throws IOException, sprtqg, NoSuchProviderException {
+      if (s == null) {
+         s = "_CONSOLE";
+      }
+
+      byte[] abyte1 = spr_u25A0__u2326_/* $VF was: spr■⌦ */(abyte, s, 1);
+      ByteArrayOutputStream bytearrayoutputstream;
+      OutputStream outputstream = bytearrayoutputstream = new ByteArrayOutputStream();
+      if (j) {
+         outputstream = new sprczl(outputstream);
+      }
+
+      sprlbh sprlbh = new sprlbh(i).spr_u2159__u2042_/* $VF was: spr⅙⁂ */(new SecureRandom()).spr_u253B__u2042_/* $VF was: spr┻⁂ */("BC");
+      sprgvg sprgvg = new sprgvg(sprlbh);
+      sprgvg.spr_u251B__u232C_/* $VF was: spr┛⌬ */(new sprzzg(achar).spr_u253B__u2042_/* $VF was: spr┻⁂ */("BC"));
+      OutputStream outputstream1 = sprgvg.spr_u2554__u232B_/* $VF was: spr╔⌫ */(outputstream, abyte1.length);
+      outputstream1.write(abyte1);
+      outputstream1.close();
+      if (j) {
+         outputstream.close();
+      }
+
+      return bytearrayoutputstream.toByteArray();
+   }
+
+   public static void main(String[] astring) throws Exception {
+      Security.addProvider(new sprsci());
+      char[] achar = spruqb.spr_u2156__u201C_/* $VF was: spr⅖“ */("\rg*eiL,m\"").toCharArray();
+      byte[] abyte = sprmvo.spr_u2156__u201C_/* $VF was: spr⅖“ */("IJmCn\u000fv@sCe").getBytes();
+      System.out.println(spruqb.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u001az(|=g'ii^\u000e^iz,}="));
+      byte[] abyte1 = spr_u2021__u232B_/* $VF was: spr‡⌫ */(abyte, achar, sprmvo.spr_u2156__u201C_/* $VF was: spr⅖“ */("FvNx"), 3, true);
+      System.out
+         .println(
+            new StringBuilder()
+               .insert(0, spruqb.spr_u2156__u201C_/* $VF was: spr⅖“ */("Ck'm;w9z,jij(z(.t.n"))
+               .append(new String(abyte1))
+               .append(sprmvo.spr_u2156__u201C_/* $VF was: spr⅖“ */("&"))
+               .toString()
+         );
+      byte[] abyte2 = spr_u2103__u2326_/* $VF was: spr℃⌦ */(abyte1, achar);
+      System.out
+         .println(
+            new StringBuilder()
+               .insert(0, spruqb.spr_u2156__u201C_/* $VF was: spr⅖“ */("Cj,m;w9z,jij(z(.t.n"))
+               .append(new String(abyte2))
+               .append(sprmvo.spr_u2156__u201C_/* $VF was: spr⅖“ */("&"))
+               .toString()
+         );
+      abyte1 = spr_u2021__u232B_/* $VF was: spr‡⌫ */(abyte, achar, spruqb.spr_u2156__u201C_/* $VF was: spr⅖“ */("g>o0"), 9, false);
+      System.out
+         .println(
+            new StringBuilder()
+               .insert(0, sprmvo.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u000bJoLsVq[dK!K`[`\u000f<\u000f&"))
+               .append(new String(sprfqe.spr_u251C__u201D_/* $VF was: spr├” */(abyte1)))
+               .append(spruqb.spr_u2156__u201C_/* $VF was: spr⅖“ */("n"))
+               .toString()
+         );
+      abyte2 = spr_u2103__u2326_/* $VF was: spr℃⌦ */(abyte1, achar);
+      System.out
+         .println(
+            new StringBuilder()
+               .insert(0, sprmvo.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u000bKdLsVq[dK!K`[`\u000f<\u000f&"))
+               .append(new String(abyte2))
+               .append(spruqb.spr_u2156__u201C_/* $VF was: spr⅖“ */("n"))
+               .toString()
+         );
+   }
+
+   public static byte[] spr_u2103__u2326_/* $VF was: spr℃⌦ */(byte[] abyte, char[] achar) throws IOException, sprtqg, NoSuchProviderException {
+      InputStream inputstream = sprmxg.spr_u250D__u232B_/* $VF was: spr┍⌫ */(new ByteArrayInputStream(abyte));
+      sprwvg sprwvg;
+      sprkbh sprkbh;
+      Object object;
+      sprutg sprutg = (sprutg)((object = (sprwvg = new sprwvg(inputstream)).spr_u203C__u232B_/* $VF was: spr‼⌫ */()) instanceof sprkbh
+            ? (sprkbh = (sprkbh)object)
+            : (sprkbh)sprwvg.spr_u203C__u232B_/* $VF was: spr‼⌫ */())
+         .spr_u2534_/* $VF was: spr┴ */(0);
+      InputStream inputstream1 = sprutg.spr_u2519__u232C_/* $VF was: spr┙⌬ */(
+         new sprhah(new sprmrg().spr_u253B__u2042_/* $VF was: spr┻⁂ */("BC").spr_u2535__u2013_/* $VF was: spr┵– */()).spr_u253B__u2042_/* $VF was: spr┻⁂ */("BC").spr_u2513_/* $VF was: spr┓ */(achar)
+      );
+      sprftg sprftg = (sprftg)new sprwvg(inputstream1).spr_u203C__u232B_/* $VF was: spr‼⌫ */();
+      return sprkqe.spr_u203C__u201D_/* $VF was: spr‼” */(
+         ((sprpzg)new sprwvg(sprftg.spr_u2514__u232C_/* $VF was: spr└⌬ */()).spr_u203C__u232B_/* $VF was: spr‼⌫ */()).spr_u2530__uFEFF__u2014_/* $VF was: spr┰﻿— */()
+      );
+   }
+
+
+    private static  byte[] spr_u25A0__u2326_(byte[] arg0, String arg1, int arg2) throws IOException {
         OutputStream outputStream;
         ByteArrayOutputStream byteArrayOutputStream = new ByteArrayOutputStream();
         sprnwg sprnwg2 = new sprnwg(arg2);
-        OutputStream outputStream2 = sprnwg2.cfr_renamed_4137(byteArrayOutputStream);
-        OutputStream outputStream3 = outputStream = new sprrbh().cfr_renamed_7828(outputStream2, 'b', arg1, arg0.length, new Date());
+        OutputStream outputStream2 = sprnwg2.spr_u252D__u21A0_(byteArrayOutputStream);
+        OutputStream outputStream3 = outputStream = new sprrbh().spr_u215F__u232C_(outputStream2, 'b', arg1, arg0.length, new Date());
         outputStream3.write(arg0);
         outputStream3.close();
-        sprnwg2.cfr_renamed_2637();
+        sprnwg2.spr_u222C__uFEFF__u2014_();
         return byteArrayOutputStream.toByteArray();
-    }
-
-    public static byte[] cfr_renamed_8101(byte[] arg0, char[] arg1, String arg2, int arg3, boolean arg4) throws IOException, sprtqg, NoSuchProviderException {
-        OutputStream outputStream;
-        sprgvg sprgvg2;
-        if (arg2 == null) {
-            arg2 = "_CONSOLE";
-        }
-        byte[] byArray = sprdtg.cfr_renamed_8100(arg0, arg2, 1);
-        ByteArrayOutputStream byteArrayOutputStream = new ByteArrayOutputStream();
-        OutputStream outputStream2 = byteArrayOutputStream;
-        if (arg4) {
-            outputStream2 = new sprczl(outputStream2);
-        }
-        sprlbh sprlbh2 = new sprlbh(arg3).cfr_renamed_1555(new SecureRandom()).cfr_renamed_1499("BC");
-        sprgvg sprgvg3 = sprgvg2 = new sprgvg(sprlbh2);
-        sprgvg sprgvg4 = sprgvg2;
-        sprgvg3.cfr_renamed_7868(new sprzzg(arg1).cfr_renamed_1499("BC"));
-        OutputStream outputStream3 = outputStream = sprgvg3.cfr_renamed_7859(outputStream2, byArray.length);
-        outputStream3.write(byArray);
-        outputStream3.close();
-        if (arg4) {
-            outputStream2.close();
-        }
-        return byteArrayOutputStream.toByteArray();
-    }
-
-    public static void main(String[] arg0) throws Exception {
-        Security.addProvider(new sprsci());
-        char[] cArray = spruqb.cfr_renamed_9("\rg*eiL,m\"").toCharArray();
-        byte[] byArray = sprmvo.cfr_renamed_9("IJmCn\u000fv@sCe").getBytes();
-        System.out.println(spruqb.cfr_renamed_9("\u001az(|=g'ii^\u000e^iz,}="));
-        byte[] byArray2 = sprdtg.cfr_renamed_8101(byArray, cArray, sprmvo.cfr_renamed_9("FvNx"), 3, true);
-        System.out.println(new StringBuilder().insert(0, spruqb.cfr_renamed_9("Ck'm;w9z,jij(z(.t.n")).append(new String(byArray2)).append(sprmvo.cfr_renamed_9("&")).toString());
-        byte[] byArray3 = sprdtg.cfr_renamed_8102(byArray2, cArray);
-        System.out.println(new StringBuilder().insert(0, spruqb.cfr_renamed_9("Cj,m;w9z,jij(z(.t.n")).append(new String(byArray3)).append(sprmvo.cfr_renamed_9("&")).toString());
-        byArray2 = sprdtg.cfr_renamed_8101(byArray, cArray, spruqb.cfr_renamed_9("g>o0"), 9, false);
-        System.out.println(new StringBuilder().insert(0, sprmvo.cfr_renamed_9("\u000bJoLsVq[dK!K`[`\u000f<\u000f&")).append(new String(sprfqe.cfr_renamed_485(byArray2))).append(spruqb.cfr_renamed_9("n")).toString());
-        byArray3 = sprdtg.cfr_renamed_8102(byArray2, cArray);
-        System.out.println(new StringBuilder().insert(0, sprmvo.cfr_renamed_9("\u000bKdLsVq[dK!K`[`\u000f<\u000f&")).append(new String(byArray3)).append(spruqb.cfr_renamed_9("n")).toString());
-    }
-
-    public static byte[] cfr_renamed_8102(byte[] arg0, char[] arg1) throws IOException, sprtqg, NoSuchProviderException {
-        sprkbh sprkbh2;
-        sprkbh sprkbh3;
-        InputStream inputStream = new ByteArrayInputStream(arg0);
-        sprwvg sprwvg2 = new sprwvg(inputStream = sprmxg.cfr_renamed_7556(inputStream));
-        Object object = sprwvg2.cfr_renamed_7703();
-        sprkbh sprkbh4 = object instanceof sprkbh ? (sprkbh3 = (sprkbh)object) : (sprkbh2 = (sprkbh)sprwvg2.cfr_renamed_7703());
-        sprutg sprutg2 = (sprutg)sprkbh4.cfr_renamed_576(0);
-        InputStream inputStream2 = sprutg2.cfr_renamed_7825(new sprhah(new sprmrg().cfr_renamed_1499("BC").cfr_renamed_1451()).cfr_renamed_1499("BC").cfr_renamed_1480(arg1));
-        sprwvg sprwvg3 = new sprwvg(inputStream2);
-        sprftg sprftg2 = (sprftg)sprwvg3.cfr_renamed_7703();
-        sprwvg3 = new sprwvg(sprftg2.cfr_renamed_7830());
-        return sprkqe.cfr_renamed_471(((sprpzg)sprwvg3.cfr_renamed_7703()).cfr_renamed_2920());
     }
 }
-

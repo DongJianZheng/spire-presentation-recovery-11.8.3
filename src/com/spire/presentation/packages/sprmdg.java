@@ -1,13 +1,9 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
 public class sprmdg {
-    public double cfr_renamed_4;
+   public double spr_u2031_;
 
-    public sprmdg(double d) {
-        this.cfr_renamed_4 = d;
-    }
+   public sprmdg(double d0) {
+      this.spr_u2031_ = d0;
+   }
 }
-

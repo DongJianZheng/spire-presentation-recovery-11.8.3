@@ -1,6 +1,3 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
 import java.security.NoSuchProviderException;
@@ -8,10 +5,9 @@ import java.security.cert.CertificateException;
 import java.security.cert.CertificateFactory;
 
 public abstract class sprmtd {
-    public abstract CertificateFactory cfr_renamed_1550(String var1) throws CertificateException, NoSuchProviderException;
+   public abstract CertificateFactory spr_u2587_/* $VF was: spr▇ */(String s) throws CertificateException, NoSuchProviderException;
 
-    public CertificateFactory cfr_renamed_4317(String arg0) throws NoSuchProviderException, CertificateException {
-        return this.cfr_renamed_1550(arg0);
-    }
+   public CertificateFactory spr_u257C__u21AE_/* $VF was: spr╼↮ */(String s) throws NoSuchProviderException, CertificateException {
+      return this.spr_u2587_/* $VF was: spr▇ */(s);
+   }
 }
-

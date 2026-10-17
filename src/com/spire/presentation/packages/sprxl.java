@@ -1,11 +1,8 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
 public interface sprxl {
-    public int cfr_renamed_4721();
+   int spr_u232B__u2013_/* $VF was: spr⌫– */();
 
-    public String toString();
+   @Override
+   String toString();
 }
-

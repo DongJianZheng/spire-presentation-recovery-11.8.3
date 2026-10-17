@@ -1,16 +1,5 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.spreuh;
-import com.spire.presentation.packages.sprgxh;
-import com.spire.presentation.packages.sprhfm;
-import com.spire.presentation.packages.sprik;
-import com.spire.presentation.packages.sprjd;
-import com.spire.presentation.packages.sprmvh;
-import com.spire.presentation.packages.sproze;
-import com.spire.presentation.packages.sprsk;
 import java.math.BigInteger;
 import java.security.spec.ECField;
 import java.security.spec.ECFieldF2m;
@@ -20,31 +9,35 @@ import java.security.spec.ECPoint;
 import java.security.spec.EllipticCurve;
 
 public class sprtwj {
-    public static ECPoint cfr_renamed_9053(spreuh arg0) {
-        arg0 = arg0.cfr_renamed_1775();
-        return new ECPoint(arg0.cfr_renamed_1969().cfr_renamed_1779(), arg0.cfr_renamed_1973().cfr_renamed_1779());
-    }
+   public static ECPoint spr_u252E__u233E_/* $VF was: spr┮⌾ */(spreuh spreuh) {
+      spreuh = spreuh.spr_u253D__u203C_/* $VF was: spr┽‼ */();
+      return new ECPoint(spreuh.spr_u25A8__u203B_/* $VF was: spr▨※ */().spr_u2158__u203C_/* $VF was: spr⅘‼ */(), spreuh.spr_u2578__u203C_/* $VF was: spr╸‼ */().spr_u2158__u203C_/* $VF was: spr⅘‼ */());
+   }
 
-    public static ECField cfr_renamed_9054(sprjd arg0) {
-        if (sprmvh.cfr_renamed_8949(arg0)) {
-            return new ECFieldFp(arg0.cfr_renamed_1762());
-        }
-        sprsk sprsk2 = ((sprik)arg0).cfr_renamed_1764();
-        int[] nArray = sprsk2.cfr_renamed_1765();
-        int[] nArray2 = sproze.cfr_renamed_5240(sproze.cfr_renamed_531(nArray, 1, nArray.length - 1));
-        return new ECFieldF2m(sprsk2.cfr_renamed_813(), nArray2);
-    }
+   public static ECField spr_u2578__u233B_/* $VF was: spr╸⌻ */(sprjd sprjd) {
+      if (sprmvh.spr_u2501__u233B_/* $VF was: spr━⌻ */(sprjd)) {
+         return new ECFieldFp(sprjd.spr_u2518_/* $VF was: spr┘ */());
+      }
 
-    public static ECParameterSpec cfr_renamed_9386(sprhfm arg0) {
-        return new ECParameterSpec(sprtwj.cfr_renamed_9052(arg0.cfr_renamed_1769(), null), sprtwj.cfr_renamed_9053(arg0.cfr_renamed_1145()), arg0.cfr_renamed_1146(), arg0.cfr_renamed_1153().intValue());
-    }
+      sprsk sprsk;
+      int[] aint = (sprsk = ((sprik)sprjd).spr_u2512_/* $VF was: spr┒ */()).spr_u2590_/* $VF was: spr▐ */();
+      int[] aint1 = sproze.spr_u21A0__u222C_/* $VF was: spr↠∬ */(sproze.spr_u3004__u201D_/* $VF was: spr〄” */(aint, 1, aint.length - 1));
+      return new ECFieldF2m(sprsk.spr_u2528_/* $VF was: spr┨ */(), aint1);
+   }
 
-    public static EllipticCurve cfr_renamed_9052(sprgxh arg0, byte[] arg1) {
-        sprgxh sprgxh2 = arg0;
-        ECField eCField = sprtwj.cfr_renamed_9054(sprgxh2.cfr_renamed_845());
-        BigInteger bigInteger = sprgxh2.cfr_renamed_1778().cfr_renamed_1779();
-        BigInteger bigInteger2 = sprgxh2.cfr_renamed_1997().cfr_renamed_1779();
-        return new EllipticCurve(eCField, bigInteger, bigInteger2, null);
-    }
+   public static ECParameterSpec spr_u257D__u233E_/* $VF was: spr╽⌾ */(sprhfm sprhfm) {
+      return new ECParameterSpec(
+         spr_u2588__u233B_/* $VF was: spr█⌻ */(sprhfm.spr_u00AC__u203C_/* $VF was: spr¬‼ */(), null),
+         spr_u252E__u233E_/* $VF was: spr┮⌾ */(sprhfm.spr_u2584__u2020_/* $VF was: spr▄† */()),
+         sprhfm.spr_u2444__u00AC_/* $VF was: spr⑄¬ */(),
+         sprhfm.spr_u2507__u2046_/* $VF was: spr┇⁆ */().intValue()
+      );
+   }
+
+   public static EllipticCurve spr_u2588__u233B_/* $VF was: spr█⌻ */(sprgxh sprgxh, byte[] abyte) {
+      ECField ecfield = spr_u2578__u233B_/* $VF was: spr╸⌻ */(sprgxh.spr_u2580__u2020_/* $VF was: spr▀† */());
+      BigInteger biginteger = sprgxh.spr_u2026__u00A9_/* $VF was: spr…© */().spr_u2158__u203C_/* $VF was: spr⅘‼ */();
+      BigInteger biginteger1 = sprgxh.spr_u2512__u00AC_/* $VF was: spr┒¬ */().spr_u2158__u203C_/* $VF was: spr⅘‼ */();
+      return new EllipticCurve(ecfield, biginteger, biginteger1, null);
+   }
 }
-

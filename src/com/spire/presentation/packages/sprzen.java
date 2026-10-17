@@ -1,22 +1,15 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprfcn;
+public class sprzen extends sprfcn {
+   public sprzen(char[] achar) {
+      super(achar);
+   }
 
-public class sprzen
-extends sprfcn {
-    public sprzen(char[] arg0) {
-        super(arg0);
-    }
+   public sprzen(byte[] abyte) {
+      super(abyte);
+   }
 
-    public sprzen(byte[] arg0) {
-        super(arg0);
-    }
-
-    public sprzen(String arg0) {
-        super(arg0);
-    }
+   public sprzen(String s) {
+      super(s);
+   }
 }
-

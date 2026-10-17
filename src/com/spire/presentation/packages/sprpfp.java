@@ -1,92 +1,72 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
-
-import com.spire.presentation.packages.sprecp;
-import com.spire.presentation.packages.sprrzo;
-import com.spire.presentation.packages.sprtea;
-import com.spire.presentation.packages.sprujo;
 
 @sprtea
 public class sprpfp {
-    private int cfr_renamed_1;
-    public sprecp[] cfr_renamed_2;
-    public int[] cfr_renamed_3;
-    public int cfr_renamed_4;
+   private int spr_u2026_;
+   public sprecp[] spr_u203C_;
+   public int[] spr_u201D_;
+   public int spr_u2031_;
 
-    /*
-     * Enabled aggressive block sorting
-     */
-    public int cfr_renamed_18930(int arg0) {
-        int n;
-        switch (this.cfr_renamed_7832()) {
-            default: {
-                throw new UnsupportedOperationException();
-            }
-            case 1: {
-                if ((arg0 & 0xFFFF) >= (this.cfr_renamed_4 & 0xFFFF) && (arg0 & 0xFFFF) < this.cfr_renamed_3.length) {
-                    return this.cfr_renamed_3[(arg0 & 0xFFFF) - (this.cfr_renamed_4 & 0xFFFF)];
-                }
-                return -1;
-            }
-            case 2: 
-        }
-        int n2 = n = 0;
-        while (n2 < this.cfr_renamed_2.length) {
-            sprecp sprecp2 = this.cfr_renamed_2[n];
-            if ((sprecp2.cfr_renamed_3 & 0xFFFF) > (arg0 & 0xFFFF)) {
-                return -1;
-            }
-            if ((arg0 & 0xFFFF) <= (sprecp2.cfr_renamed_2 & 0xFFFF)) {
-                return sprecp2.cfr_renamed_4;
-            }
-            n2 = ++n;
-        }
-        return -1;
-    }
+   public int spr_u2447__u2525_/* $VF was: spr⑇┥ */(int i) {
+      switch (this.spr_u2440__u00AC_/* $VF was: spr⑀¬ */()) {
+         case 1:
 
-    /*
-     * Unable to fully structure code
-     */
-    public static sprpfp cfr_renamed_18689(sprujo arg0, long arg1) {
-        arg0.cfr_renamed_14060().cfr_renamed_11547(arg1, 0);
-        var3_2 = new sprpfp();
-        var3_2.cfr_renamed_18931(arg0.cfr_renamed_13218());
-        switch (var3_2.cfr_renamed_7832()) lbl-1000:
-        // 2 sources
+            return (i & 65535) >= (this.spr_u2031_ & 65535) && (i & 65535) < this.spr_u201D_.length ? this.spr_u201D_[(i & 65535) - (this.spr_u2031_ & 65535)] : -1;
+         case 2:
+            int j;
+            for (int k = j = 0; k < this.spr_u203C_.length; k = ++j) {
+               sprecp sprecp;
+               if (((sprecp = this.spr_u203C_[j]).spr_u201D_ & 65535) > (i & 65535)) {
+                  return -1;
+               }
 
-        {
-            case 1: {
-                if (false) ** GOTO lbl-1000
-                v0 = arg0;
-                v1 = var3_2;
-                v1.cfr_renamed_4 = arg0.cfr_renamed_13218();
-                var4_3 = v0.cfr_renamed_13218();
-                v1.cfr_renamed_3 = sprrzo.cfr_renamed_18661(v0, var4_3 & 65535);
-                return var3_2;
+               if ((i & 65535) <= (sprecp.spr_u203C_ & 65535)) {
+                  return sprecp.spr_u2031_;
+               }
             }
-            case 2: {
-                var4_4 = arg0.cfr_renamed_13218();
-                var5_5 = new sprecp[var4_4];
-                v2 = var6_6 = 0;
-                while (v2 < (var4_4 & 65535)) {
-                    var5_5[var6_6++] = new sprecp(arg0.cfr_renamed_13218(), arg0.cfr_renamed_13218(), arg0.cfr_renamed_13218());
-                    v2 = var6_6;
-                }
-                var3_2.cfr_renamed_2 = var5_5;
-                return var3_2;
+
+            return -1;
+         default:
+            throw new UnsupportedOperationException();
+      }
+   }
+
+   public static sprpfp spr_u2554__u2525_/* $VF was: spr╔┥ */(sprujo sprujo, long i) {
+      sprujo.spr_u251A__u250B_/* $VF was: spr┚┋ */().spr_u2509__u2502_/* $VF was: spr┉│ */(i, 0);
+      sprpfp sprpfp;
+      (sprpfp = new sprpfp()).spr_u2328__u251E_/* $VF was: spr⌨┞ */(sprujo.spr_u201C__u2514_/* $VF was: spr“└ */());
+      switch (sprpfp.spr_u2440__u00AC_/* $VF was: spr⑀¬ */()) {
+         case 1:
+
+            sprpfp.spr_u2031_ = sprujo.spr_u201C__u2514_/* $VF was: spr“└ */();
+            sprpfp.spr_u201D_ = sprrzo.spr_u00AC__u251D_/* $VF was: spr¬┝ */(sprujo, sprujo.spr_u201C__u2514_/* $VF was: spr“└ */() & 65535);
+            return sprpfp;
+         case 2:
+            int j;
+            sprecp[] asprecp1 = new sprecp[j = sprujo.spr_u201C__u2514_/* $VF was: spr“└ */()];
+            boolean flag = true;
+            sprecp[] asprecp = asprecp1;
+
+            int k;
+            for (int l = k = 0; l < (j & 65535); l = k) {
+               int i1 = k;
+               sprecp sprecp = new sprecp(sprujo.spr_u201C__u2514_/* $VF was: spr“└ */(), sprujo.spr_u201C__u2514_/* $VF was: spr“└ */(), sprujo.spr_u201C__u2514_/* $VF was: spr“└ */());
+               k++;
+               asprecp[i1] = sprecp;
             }
-        }
-        throw new UnsupportedOperationException();
-    }
 
-    public void cfr_renamed_18931(int arg0) {
-        this.cfr_renamed_1 = arg0;
-    }
+            sprpfp.spr_u203C_ = asprecp;
+            return sprpfp;
+         default:
+            throw new UnsupportedOperationException();
+      }
+   }
 
-    public int cfr_renamed_7832() {
-        return this.cfr_renamed_1;
-    }
+   public void spr_u2328__u251E_/* $VF was: spr⌨┞ */(int i) {
+      this.spr_u2026_ = i;
+   }
+
+   public int spr_u2440__u00AC_/* $VF was: spr⑀¬ */() {
+      return this.spr_u2026_;
+   }
 }
-

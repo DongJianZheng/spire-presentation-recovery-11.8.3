@@ -1,17 +1,9 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprnfe;
-import com.spire.presentation.packages.sproqd;
-import com.spire.presentation.packages.sprz;
 import java.io.IOException;
 
-public class sprftd
-extends sproqd {
-    public sprftd(sprz arg0) throws IOException {
-        super(sprnfe.cfr_renamed_23(arg0.cfr_renamed_91()));
-    }
+public class sprftd extends sproqd {
+   public sprftd(sprz sprz) throws IOException {
+      super(sprnfe.spr_u2531__u201C_/* $VF was: spr┱“ */(sprz.spr_u2018_/* $VF was: spr‘ */()));
+   }
 }
-

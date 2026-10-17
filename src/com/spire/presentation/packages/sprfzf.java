@@ -1,371 +1,418 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
 public class sprfzf {
-    public final byte[] cfr_renamed_2;
-    public final byte[] cfr_renamed_3;
-    public final byte[] cfr_renamed_4;
+   public final byte[] spr_u203C_;
+   public final byte[] spr_u201D_;
+   public final byte[] spr_u2031_;
 
-    public int cfr_renamed_6901(byte[] arg0, int arg1, int arg2, short[] arg3, int arg4, int arg5) {
-        int n;
-        int n2 = 1 << arg5;
-        int n3 = n = 0;
-        while (n3 < n2) {
-            if ((arg3[arg4 + n] & 0xFFFF) >= 12289) {
-                return 0;
-            }
-            n3 = ++n;
-        }
-        int n4 = n2 * 14 + 7 >> 3;
-        if (arg0 == null) {
-            return n4;
-        }
-        if (n4 > arg2) {
-            return 0;
-        }
-        int n5 = arg1;
-        int n6 = 0;
-        int n7 = 0;
-        int n8 = n = 0;
-        while (n8 < n2) {
-            n6 = n6 << 14 | arg3[arg4 + n] & 0xFFFF;
-            int n9 = n7 += 14;
-            while (n9 >= 8) {
-                arg0[n5++] = (byte)(n6 >> (n7 -= 8));
-                n9 = n7;
-            }
-            n8 = ++n;
-        }
-        if (n7 > 0) {
-            arg0[n5] = (byte)(n6 << 8 - n7);
-        }
-        return n4;
-    }
+   public int spr_u2555__u2247_/* $VF was: spr╕≇ */(byte[] abyte, int i, int j, short[] ashort, int k, int l) {
+      int i1 = 1 << l;
 
-    public int cfr_renamed_6902(short[] arg0, int arg1, int arg2, byte[] arg3, int arg4, int arg5) {
-        int n = 1 << arg2;
-        int n2 = n * 14 + 7 >> 3;
-        if (n2 > arg5) {
+      int k1;
+      for (int k2 = k1 = 0; k2 < i1; k2 = ++k1) {
+         if ((ashort[k + k1] & '\uffff') >= 12289) {
             return 0;
-        }
-        int n3 = arg4;
-        int n4 = 0;
-        int n5 = 0;
-        int n6 = 0;
-        block0: while (true) {
-            int n7 = n6;
-            while (n7 < n) {
-                int n8 = arg3[n3] & 0xFF;
-                ++n3;
-                n4 = n4 << 8 | n8;
-                if ((n5 += 8) < 14) continue block0;
-                int n9 = n4 >>> (n5 -= 14) & 0x3FFF;
-                if (n9 >= 12289) {
-                    return 0;
-                }
-                int n10 = arg1 + n6;
-                arg0[n10] = (short)n9;
-                n7 = ++n6;
-            }
-            break;
-        }
-        if ((n4 & (1 << n5) - 1) != 0) {
-            return 0;
-        }
-        return n2;
-    }
+         }
+      }
 
-    public int cfr_renamed_6900(byte[] arg0, int arg1, int arg2, byte[] arg3, int arg4, int arg5, int arg6) {
-        int n;
-        int n2 = 1 << arg5;
-        int n3 = (1 << arg6 - 1) - 1;
-        int n4 = -n3;
-        int n5 = n = 0;
-        while (n5 < n2) {
-            if (arg3[arg4 + n] < n4 || arg3[arg4 + n] > n3) {
-                return 0;
-            }
-            n5 = ++n;
-        }
-        int n6 = n2 * arg6 + 7 >> 3;
-        if (arg0 == null) {
-            return n6;
-        }
-        if (n6 > arg2) {
-            return 0;
-        }
-        int n7 = arg1;
-        int n8 = 0;
-        int n9 = 0;
-        int n10 = (1 << arg6) - 1;
-        int n11 = n = 0;
-        while (n11 < n2) {
-            n8 = n8 << arg6 | arg3[arg4 + n] & 0xFFFF & n10;
-            int n12 = n9 + arg6;
-            while (n12 >= 8) {
-                arg0[n7++] = (byte)(n8 >>> (n9 -= 8));
-                n12 = n9;
-            }
-            n11 = ++n;
-        }
-        if (n9 > 0) {
-            arg0[n7++] = (byte)(n8 << 8 - n9);
-        }
-        return n6;
-    }
+      int j1 = i1 * 14 + 7 >> 3;
+      if (abyte == null) {
+         return j1;
+      }
 
-    public sprfzf() {
-        sprfzf sprfzf2 = this;
-        byte[] byArray = new byte[11];
-        byArray[0] = 0;
-        byArray[1] = 8;
-        byArray[2] = 8;
-        byArray[3] = 8;
-        byArray[4] = 8;
-        byArray[5] = 8;
-        byArray[6] = 7;
-        byArray[7] = 7;
-        byArray[8] = 6;
-        byArray[9] = 6;
-        byArray[10] = 5;
-        this.cfr_renamed_2 = byArray;
-        byte[] byArray2 = new byte[11];
-        byArray2[0] = 0;
-        byArray2[1] = 8;
-        byArray2[2] = 8;
-        byArray2[3] = 8;
-        byArray2[4] = 8;
-        byArray2[5] = 8;
-        byArray2[6] = 8;
-        byArray2[7] = 8;
-        byArray2[8] = 8;
-        byArray2[9] = 8;
-        byArray2[10] = 8;
-        sprfzf2.cfr_renamed_4 = byArray2;
-        byte[] byArray3 = new byte[11];
-        byArray3[0] = 0;
-        byArray3[1] = 10;
-        byArray3[2] = 11;
-        byArray3[3] = 11;
-        byArray3[4] = 12;
-        byArray3[5] = 12;
-        byArray3[6] = 12;
-        byArray3[7] = 12;
-        byArray3[8] = 12;
-        byArray3[9] = 12;
-        byArray3[10] = 12;
-        sprfzf2.cfr_renamed_3 = byArray3;
-    }
+      if (j1 > j) {
+         return 0;
+      }
 
-    public int cfr_renamed_6895(byte[] arg0, int arg1, int arg2, int arg3, byte[] arg4, int arg5, int arg6) {
-        int n = 1 << arg2;
-        int n2 = n * arg3 + 7 >> 3;
-        if (n2 > arg6) {
-            return 0;
-        }
-        int n3 = arg5;
-        int n4 = 0;
-        int n5 = 0;
-        int n6 = 0;
-        int n7 = (1 << arg3) - 1;
-        int n8 = 1 << arg3 - 1;
-        while (n4 < n) {
-            int n9 = arg4[n3] & 0xFF;
-            ++n3;
-            n5 = n5 << 8 | n9;
-            int n10 = n6 += 8;
-            while (n10 >= arg3 && n4 < n) {
-                int n11 = n5 >>> (n6 -= arg3) & n7;
-                if ((n11 |= -(n11 & n8)) == -n8) {
-                    return 0;
-                }
-                int n12 = arg1 + n4;
-                ++n4;
-                arg0[n12] = (byte)n11;
-                n10 = n6;
-            }
-        }
-        if ((n5 & (1 << n6) - 1) != 0) {
-            return 0;
-        }
-        return n2;
-    }
+      int l1 = i;
+      int i2 = 0;
+      byte b0 = 0;
 
-    public int cfr_renamed_6967(short[] arg0, int arg1, int arg2, int arg3, byte[] arg4, int arg5, int arg6) {
-        int n = 1 << arg2;
-        int n2 = n * arg3 + 7 >> 3;
-        if (n2 > arg6) {
-            return 0;
-        }
-        int n3 = arg5;
-        int n4 = 0;
-        int n5 = 0;
-        int n6 = 0;
-        int n7 = (1 << arg3) - 1;
-        int n8 = 1 << arg3 - 1;
-        while (n4 < n) {
-            int n9 = arg4[n3] & 0xFF;
-            ++n3;
-            n5 = n5 << 8 | n9;
-            int n10 = n6 += 8;
-            while (n10 >= arg3 && n4 < n) {
-                int n11 = n5 >>> (n6 -= arg3) & n7;
-                if ((n11 |= -(n11 & n8)) == -n8) {
-                    return 0;
-                }
-                int n12 = n11;
-                n11 = n12 | -(n12 & n8);
-                int n13 = arg1 + n4;
-                ++n4;
-                arg0[n13] = (short)n11;
-                n10 = n6;
-            }
-        }
-        if ((n5 & (1 << n6) - 1) != 0) {
-            return 0;
-        }
-        return n2;
-    }
+      for (int j2 = k1 = 0; j2 < i1; j2 = ++k1) {
+         j2 = i2 << 14;
+         int l2 = ashort[k + k1];
+         b0 += 14;
+         i2 = j2 | l2 & 65535;
 
-    public int cfr_renamed_6903(short[] arg0, int arg1, int arg2, byte[] arg3, int arg4, int arg5) {
-        int n;
-        int n2 = 1 << arg2;
-        int n3 = arg4;
-        int n4 = 0;
-        int n5 = 0;
-        int n6 = 0;
-        int n7 = n = 0;
-        while (n7 < n2) {
-            int n8;
-            int n9;
-            block7: {
-                if (n6 >= arg5) {
-                    return 0;
-                }
-                byte by = arg3[n3 + n6];
-                ++n6;
-                n4 = n4 << 8 | by & 0xFF;
-                int n10 = n4 >>> n5;
-                n9 = n10 & 0x80;
-                n8 = n10 & 0x7F;
-                do {
-                    if (n5 == 0) {
-                        if (n6 >= arg5) {
-                            return 0;
-                        }
-                        byte by2 = arg3[n3 + n6];
-                        ++n6;
-                        n4 = n4 << 8 | by2 & 0xFF;
-                        n5 = 8;
-                    }
-                    if ((n4 >>> --n5 & 1) != 0) break block7;
-                } while ((n8 += 128) <= 2047);
-                return 0;
-            }
-            if (n9 != 0 && n8 == 0) {
-                return 0;
-            }
-            arg0[arg1 + n] = (short)(n9 != 0 ? -n8 : n8);
-            n7 = ++n;
-        }
-        if ((n4 & (1 << n5) - 1) != 0) {
-            return 0;
-        }
-        return n6;
-    }
+         for (byte b1 = b0; b1 >= 8; b1 = b0) {
+            l2 = l1++;
+            b0 -= 8;
+            abyte[l2] = (byte)(i2 >> b0);
+         }
+      }
 
-    public int cfr_renamed_6897(byte[] arg0, int arg1, int arg2, short[] arg3, int arg4, int arg5) {
-        int n;
-        int n2 = 1 << arg5;
-        int n3 = arg1;
-        int n4 = n = 0;
-        while (n4 < n2) {
-            if (arg3[arg4 + n] < -2047 || arg3[arg4 + n] > 2047) {
-                return 0;
-            }
-            n4 = ++n;
-        }
-        int n5 = 0;
-        int n6 = 0;
-        int n7 = 0;
-        int n8 = n = 0;
-        while (n8 < n2) {
-            n5 <<= 1;
-            int n9 = arg3[arg4 + n];
-            if (n9 < 0) {
-                n9 = -n9;
-                n5 |= 1;
-            }
-            int n10 = n9;
-            n5 <<= 7;
-            n5 |= n10 & 0x7F;
-            n5 <<= (n10 >>>= 7) + 1;
-            n5 |= 1;
-            int n11 = n6 = (n6 += 8) + (n10 + 1);
-            while (n11 >= 8) {
-                n6 -= 8;
-                if (arg0 != null) {
-                    if (n7 >= arg2) {
-                        return 0;
-                    }
-                    arg0[n3 + n7] = (byte)(n5 >>> n6);
-                }
-                ++n7;
-                n11 = n6;
-            }
-            n8 = ++n;
-        }
-        if (n6 > 0) {
-            if (arg0 != null) {
-                if (n7 >= arg2) {
-                    return 0;
-                }
-                arg0[n3 + n7] = (byte)(n5 << 8 - n6);
-            }
-            ++n7;
-        }
-        return n7;
-    }
+      if (b0 > 0) {
+         abyte[l1] = (byte)(i2 << 8 - b0);
+      }
 
-    public int cfr_renamed_6968(byte[] arg0, int arg1, int arg2, short[] arg3, int arg4, int arg5, int arg6) {
-        int n;
-        int n2 = 1 << arg5;
-        int n3 = (1 << arg6 - 1) - 1;
-        int n4 = -n3;
-        int n5 = n = 0;
-        while (n5 < n2) {
-            if (arg3[arg4 + n] < n4 || arg3[arg4 + n] > n3) {
-                return 0;
+      return j1;
+   }
+
+   public int spr_u2553__u2247_/* $VF was: spr╓≇ */(short[] ashort, int i, int j, byte[] abyte, int k, int l) {
+      int i1;
+      int j1;
+      if ((j1 = (i1 = 1 << j) * 14 + 7 >> 3) > l) {
+         return 0;
+      }
+
+      int l1 = k;
+      int i2 = 0;
+      byte b0 = 0;
+      int k1 = 0;
+
+      label31:
+      while (true) {
+         for (int k2 = k1; k2 < i1; k2 = k1) {
+            k2 = i2 << 8;
+            int l2 = abyte[l1] & 255;
+            b0 += 8;
+            l1++;
+            i2 = k2 | l2;
+            if (b0 < 14) {
+               continue label31;
             }
-            n5 = ++n;
-        }
-        int n6 = n2 * arg6 + 7 >> 3;
-        if (arg0 == null) {
-            return n6;
-        }
-        if (n6 > arg2) {
+
+            b0 -= 14;
+            int j2;
+            if ((j2 = i2 >>> b0 & 16383) >= 12289) {
+               return 0;
+            }
+
+            l2 = i + k1;
+            short short1 = (short)j2;
+            k1++;
+            ashort[l2] = short1;
+         }
+
+         if ((i2 & (1 << b0) - 1) != 0) {
             return 0;
-        }
-        int n7 = arg1;
-        int n8 = 0;
-        int n9 = 0;
-        int n10 = (1 << arg6) - 1;
-        int n11 = n = 0;
-        while (n11 < n2) {
-            n8 = n8 << arg6 | arg3[arg4 + n] & 0xFFF & n10;
-            int n12 = n9 + arg6;
-            while (n12 >= 8) {
-                arg0[n7++] = (byte)(n8 >> (n9 -= 8));
-                n12 = n9;
+         }
+
+         return j1;
+      }
+   }
+
+   public int spr_u3027__u2247_/* $VF was: spr〧≇ */(byte[] abyte, int i, int j, byte[] abyte1, int k, int l, int i1) {
+      int j1 = 1 << l;
+      int j2;
+      int i2 = -(j2 = (1 << i1 - 1) - 1);
+
+      int k1;
+      for (int i4 = k1 = 0; i4 < j1; i4 = ++k1) {
+         if (abyte1[k + k1] < i2 || abyte1[k + k1] > j2) {
+            return 0;
+         }
+      }
+
+      int l1 = j1 * i1 + 7 >> 3;
+      if (abyte == null) {
+         return l1;
+      }
+
+      if (l1 > j) {
+         return 0;
+      }
+
+      int k2 = i;
+      int l2 = 0;
+      int j3 = 0;
+      int i3 = (1 << i1) - 1;
+
+      for (int k3 = k1 = 0; k3 < j1; k3 = ++k1) {
+         l2 = l2 << i1 | abyte1[k + k1] & '\uffff' & i3;
+
+         for (int l3 = j3 += i1; l3 >= 8; l3 = j3) {
+            int j4 = k2++;
+            j3 -= 8;
+            abyte[j4] = (byte)(l2 >>> j3);
+         }
+      }
+
+      if (j3 > 0) {
+         abyte[k2++] = (byte)(l2 << 8 - j3);
+      }
+
+      return l1;
+   }
+
+   public sprfzf() {
+      byte[] abyte2 = new byte[11];
+      boolean flag2 = true;
+      abyte2[0] = 0;
+      abyte2[1] = 8;
+      abyte2[2] = 8;
+      abyte2[3] = 8;
+      abyte2[4] = 8;
+      abyte2[5] = 8;
+      abyte2[6] = 7;
+      abyte2[7] = 7;
+      abyte2[8] = 6;
+      abyte2[9] = 6;
+      abyte2[10] = 5;
+      this.spr_u203C_ = abyte2;
+      byte[] abyte1 = new byte[11];
+      boolean flag1 = true;
+      abyte1[0] = 0;
+      abyte1[1] = 8;
+      abyte1[2] = 8;
+      abyte1[3] = 8;
+      abyte1[4] = 8;
+      abyte1[5] = 8;
+      abyte1[6] = 8;
+      abyte1[7] = 8;
+      abyte1[8] = 8;
+      abyte1[9] = 8;
+      abyte1[10] = 8;
+      this.spr_u2031_ = abyte1;
+      byte[] abyte = new byte[11];
+      boolean flag = true;
+      abyte[0] = 0;
+      abyte[1] = 10;
+      abyte[2] = 11;
+      abyte[3] = 11;
+      abyte[4] = 12;
+      abyte[5] = 12;
+      abyte[6] = 12;
+      abyte[7] = 12;
+      abyte[8] = 12;
+      abyte[9] = 12;
+      abyte[10] = 12;
+      this.spr_u201D_ = abyte;
+   }
+
+   public int spr_u252B__u2328_/* $VF was: spr┫⌨ */(byte[] abyte, int i, int j, int k, byte[] abyte1, int l, int i1) {
+      int j1;
+      int k1;
+      if ((k1 = (j1 = 1 << j) * k + 7 >> 3) > i1) {
+         return 0;
+      }
+
+      int l1 = l;
+      int i2 = 0;
+      int j2 = 0;
+      int i3 = 0;
+      int k2 = (1 << k) - 1;
+      int l2 = 1 << k - 1;
+
+      while (i2 < j1) {
+         int l3 = j2 << 8;
+         int i4 = abyte1[l1] & 255;
+         i3 += 8;
+         l1++;
+         j2 = l3 | i4;
+
+         for (int k3 = i3; k3 >= k && i2 < j1; k3 = i3) {
+            i3 -= k;
+            int j3;
+            if ((j3 = j2 >>> i3 & k2 | -(j2 >>> i3 & k2 & l2)) == -l2) {
+               return 0;
             }
-            n11 = ++n;
-        }
-        if (n9 > 0) {
-            arg0[n7++] = (byte)(n8 << 8 - n9);
-        }
-        return n6;
-    }
+
+            i4 = i + i2;
+            byte b0 = (byte)j3;
+            i2++;
+            abyte[i4] = b0;
+         }
+      }
+
+      return (j2 & (1 << i3) - 1) != 0 ? 0 : k1;
+   }
+
+   public int spr_u2583__u2328_/* $VF was: spr▃⌨ */(short[] ashort, int i, int j, int k, byte[] abyte, int l, int i1) {
+      int j1;
+      int k1;
+      if ((k1 = (j1 = 1 << j) * k + 7 >> 3) > i1) {
+         return 0;
+      }
+
+      int l1 = l;
+      int i2 = 0;
+      int j2 = 0;
+      int i3 = 0;
+      int k2 = (1 << k) - 1;
+      int l2 = 1 << k - 1;
+
+      while (i2 < j1) {
+         int l3 = j2 << 8;
+         int i4 = abyte[l1] & 255;
+         i3 += 8;
+         l1++;
+         j2 = l3 | i4;
+
+         for (int k3 = i3; k3 >= k && i2 < j1; k3 = i3) {
+            i3 -= k;
+            int j3;
+            if ((j3 = j2 >>> i3 & k2 | -(j2 >>> i3 & k2 & l2)) == -l2) {
+               return 0;
+            }
+
+            j3 |= -(j3 & l2);
+            i4 = i + i2;
+            short short1 = (short)j3;
+            i2++;
+            ashort[i4] = short1;
+         }
+      }
+
+      return (j2 & (1 << i3) - 1) != 0 ? 0 : k1;
+   }
+
+   public int spr_u2158__u2247_/* $VF was: spr⅘≇ */(short[] ashort, int i, int j, byte[] abyte, int k, int l) {
+      int j1 = 1 << j;
+      int i1 = k;
+      int i2 = 0;
+      int j2 = 0;
+      int l1 = 0;
+
+      int k1;
+      label52:
+      for (int j3 = k1 = 0; j3 < j1; j3 = k1) {
+         if (l1 >= l) {
+            return 0;
+         }
+
+         j3 = i2 << 8;
+         int k3 = abyte[i1 + l1];
+         l1++;
+         i2 = j3 | k3 & 0xFF;
+         int k2;
+         int l2 = (k2 = i2 >>> j2) & 128;
+         int i3 = k2 & 127;
+
+         do {
+            if (j2 == 0) {
+               if (l1 >= l) {
+                  return 0;
+               }
+
+               j3 = i2 << 8;
+               k3 = abyte[i1 + l1];
+               l1++;
+               i2 = j3 | k3 & 255;
+               j2 = 8;
+            }
+
+            if ((i2 >>> --j2 & 1) != 0) {
+               if (l2 != 0 && i3 == 0) {
+                  return 0;
+               }
+
+               k3 = i + k1;
+               short short1 = (short)(l2 != 0 ? -i3 : i3);
+               k1++;
+               ashort[k3] = short1;
+               continue label52;
+            }
+
+            i3 += 128;
+         } while (i3 <= 2047);
+
+         return 0;
+      }
+
+      return (i2 & (1 << j2) - 1) != 0 ? 0 : l1;
+   }
+
+   public int spr_u253E__u2328_/* $VF was: spr┾⌨ */(byte[] abyte, int i, int j, short[] ashort, int k, int l) {
+      int j1 = 1 << l;
+      int i1 = i;
+
+      int k1;
+      for (int i4 = k1 = 0; i4 < j1; i4 = ++k1) {
+         if (ashort[k + k1] < -2047 || ashort[k + k1] > 2047) {
+            return 0;
+         }
+      }
+
+      int i2 = 0;
+      int j2 = 0;
+      int l1 = 0;
+
+      for (int k3 = k1 = 0; k3 < j1; k3 = ++k1) {
+         i2 <<= 1;
+         int k2;
+         if ((k2 = ashort[k + k1]) < 0) {
+            k2 = -k2;
+            i2 |= 1;
+         }
+
+         int l2 = k2;
+         int i3;
+         i2 = (i3 = i2 << 7) | l2 & 127;
+         j2 += 8;
+         l2 >>>= 7;
+         int j3;
+         i2 = (j3 = i2 << l2 + 1) | 1;
+
+         for (int l3 = j2 = j2 + l2 + 1; l3 >= 8; l3 = j2) {
+            j2 -= 8;
+            if (abyte != null) {
+               if (l1 >= j) {
+                  return 0;
+               }
+
+               abyte[i1 + l1] = (byte)(i2 >>> j2);
+            }
+
+            l1++;
+         }
+      }
+
+      if (j2 > 0) {
+         if (abyte != null) {
+            if (l1 >= j) {
+               return 0;
+            }
+
+            abyte[i1 + l1] = (byte)(i2 << 8 - j2);
+         }
+
+         l1++;
+      }
+
+      return l1;
+   }
+
+   public int spr_u251A__u2247_/* $VF was: spr┚≇ */(byte[] abyte, int i, int j, short[] ashort, int k, int l, int i1) {
+      int j1 = 1 << l;
+      int j2;
+      int i2 = -(j2 = (1 << i1 - 1) - 1);
+
+      int k1;
+      for (int i4 = k1 = 0; i4 < j1; i4 = ++k1) {
+         if (ashort[k + k1] < i2 || ashort[k + k1] > j2) {
+            return 0;
+         }
+      }
+
+      int l1 = j1 * i1 + 7 >> 3;
+      if (abyte == null) {
+         return l1;
+      }
+
+      if (l1 > j) {
+         return 0;
+      }
+
+      int k2 = i;
+      int l2 = 0;
+      int j3 = 0;
+      int i3 = (1 << i1) - 1;
+
+      for (int k3 = k1 = 0; k3 < j1; k3 = ++k1) {
+         l2 = l2 << i1 | ashort[k + k1] & 4095 & i3;
+
+         for (int l3 = j3 += i1; l3 >= 8; l3 = j3) {
+            int j4 = k2++;
+            j3 -= 8;
+            abyte[j4] = (byte)(l2 >> j3);
+         }
+      }
+
+      if (j3 > 0) {
+         abyte[k2++] = (byte)(l2 << 8 - j3);
+      }
+
+      return l1;
+   }
 }
-

@@ -1,153 +1,149 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
-
-import com.spire.presentation.packages.sprebp;
-import com.spire.presentation.packages.sprgeja;
-import com.spire.presentation.packages.sprghha;
-import com.spire.presentation.packages.sprjuy;
-import com.spire.presentation.packages.sprqgp;
-import com.spire.presentation.packages.sprraia;
-import com.spire.presentation.packages.sprsfy;
-import com.spire.presentation.packages.sprtea;
-import com.spire.presentation.packages.sprwbp;
 
 @sprtea
 public class sprwjn {
-    @sprtea
-    public static String cfr_renamed_13418(float[] arg0, float arg1) {
-        int n;
-        StringBuilder stringBuilder = new StringBuilder();
-        int n2 = n = 0;
-        while (n2 < arg0.length) {
-            int n3 = n;
-            sprghha.cfr_renamed_12279(stringBuilder, sprebp.cfr_renamed_13083(arg0[n3] * arg1));
-            if (n3 < arg0.length - 1) {
-                sprghha.cfr_renamed_12279(stringBuilder, " ");
-            }
-            n2 = ++n;
-        }
-        return stringBuilder.toString();
-    }
+   @sprtea
+   public static String spr_u254B__u2507_/* $VF was: spr╋┇ */(float[] afloat, float f) {
+      StringBuilder stringbuilder = new StringBuilder();
 
-    private static /* synthetic */ boolean cfr_renamed_13419(int arg0) {
-        return arg0 == 2 || arg0 == 3;
-    }
+      int i;
+      for (int j = i = 0; j < afloat.length; j = ++i) {
+         sprghha.spr_u2018__u21C6__uFEFF__u2014_/* $VF was: spr‘⇆﻿— */(stringbuilder, sprebp.spr_u2501__u2529_/* $VF was: spr━┩ */(afloat[i] * f));
+         if (i < afloat.length - 1) {
+            sprghha.spr_u2018__u21C6__uFEFF__u2014_/* $VF was: spr‘⇆﻿— */(stringbuilder, " ");
+         }
+      }
 
-    private /* synthetic */ sprwjn() {
-    }
+      return stringbuilder.toString();
+   }
 
-    @sprtea
-    public static String cfr_renamed_13420(sprqgp arg0) {
-        return sprwjn.cfr_renamed_13421(arg0, 9);
-    }
+   @sprtea
+   public static String spr_u250C__u2507_/* $VF was: spr┌┇ */(sprqgp sprqgp) {
+      return spr_u2555__u2508_/* $VF was: spr╕┈ */(sprqgp, 9);
+   }
 
-    /*
-     * Enabled aggressive block sorting
-     */
-    @sprtea
-    public static String cfr_renamed_13422(int arg0) {
-        switch (arg0) {
-            case 1: {
-                return "bevel";
-            }
-            case 2: {
-                return "round";
-            }
-        }
-        return "miter";
-    }
+   @sprtea
+   public static String spr_u2589__u2507_/* $VF was: spr▉┇ */(int i) {
+      switch (i) {
+         case 0:
+         case 3:
+         default:
+            return "miter";
+         case 1:
 
-    private static /* synthetic */ boolean cfr_renamed_13423(int arg0) {
-        return arg0 == 1 || arg0 == 3;
-    }
+            return "bevel";
+         case 2:
+            return "round";
+      }
+   }
 
-    @sprtea
-    public static String cfr_renamed_13421(sprqgp arg0, int arg1) {
-        Object[] objectArray = new Object[6];
-        objectArray[0] = sprebp.cfr_renamed_13424(arg0.cfr_renamed_12595(), arg1);
-        objectArray[1] = sprebp.cfr_renamed_13424(arg0.cfr_renamed_12596(), arg1);
-        objectArray[2] = sprebp.cfr_renamed_13424(arg0.cfr_renamed_12597(), arg1);
-        objectArray[3] = sprebp.cfr_renamed_13424(arg0.cfr_renamed_12598(), arg1);
-        objectArray[4] = sprebp.cfr_renamed_13424(arg0.cfr_renamed_12599(), arg1);
-        objectArray[5] = sprebp.cfr_renamed_13424(arg0.cfr_renamed_12600(), arg1);
-        return sprraia.cfr_renamed_11562(sprsfy.cfr_renamed_9("\u0018&\u00015\u001c?]<E:Y<D:Y<G:Y<F:Y<A:Y<@:\\"), objectArray);
-    }
+   @sprtea
+   public static String spr_u2555__u2508_/* $VF was: spr╕┈ */(sprqgp sprqgp, int i) {
+      String s = sprsfy.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u0018&\u00015\u001c?]<E:Y<D:Y<G:Y<F:Y<A:Y<@:\\");
+      Object[] aobject = new Object[6];
+      boolean flag = true;
+      aobject[0] = sprebp.spr_u257E__u2528_/* $VF was: spr╾┨ */(sprqgp.spr_u254B__u2527_/* $VF was: spr╋┧ */(), i);
+      aobject[1] = sprebp.spr_u257E__u2528_/* $VF was: spr╾┨ */(sprqgp.spr_u2534__u2520_/* $VF was: spr┴┠ */(), i);
+      aobject[2] = sprebp.spr_u257E__u2528_/* $VF was: spr╾┨ */(sprqgp.spr_u2578__u2520_/* $VF was: spr╸┠ */(), i);
+      aobject[3] = sprebp.spr_u257E__u2528_/* $VF was: spr╾┨ */(sprqgp.spr_u2539__u2527_/* $VF was: spr┹┧ */(), i);
+      aobject[4] = sprebp.spr_u257E__u2528_/* $VF was: spr╾┨ */(sprqgp.spr_u251F__u2520_/* $VF was: spr┟┠ */(), i);
+      aobject[5] = sprebp.spr_u257E__u2528_/* $VF was: spr╾┨ */(sprqgp.spr_u2505__u2527_/* $VF was: spr┅┧ */(), i);
+      return sprraia.spr_u215C__u2031__uFEFF__u2014_/* $VF was: spr⅜‱﻿— */(s, aobject);
+   }
 
-    /*
-     * Enabled aggressive block sorting
-     */
-    @sprtea
-    public static String cfr_renamed_13425(int arg0) {
-        switch (arg0) {
-            case 0: 
-            case 3: 
-            case 16: 
-            case 19: 
-            case 20: 
-            case 240: 
-            case 255: {
-                return sprjuy.cfr_renamed_9("g*q+");
-            }
-            case 2: 
-            case 18: {
-                return "round";
-            }
-            case 1: 
-            case 17: {
-                return "square";
-            }
-        }
-        return sprsfy.cfr_renamed_9("%\u00003\u0001");
-    }
+   @sprtea
+   public static String spr_u233B__u2508_/* $VF was: spr⌻┈ */(int i) {
+      switch (i) {
+         case 0:
+         case 3:
+         case 16:
+         case 19:
+         case 20:
+         case 240:
+         case 255:
 
-    @sprtea
-    public static String cfr_renamed_13163(sprwbp arg0) {
-        Object[] objectArray = new Object[3];
-        objectArray[0] = arg0.cfr_renamed_3353();
-        objectArray[1] = arg0.cfr_renamed_1145();
-        objectArray[2] = arg0.cfr_renamed_1997();
-        return sprraia.cfr_renamed_11562(sprjuy.cfr_renamed_9("|~o?'7\"~n?'7\"~m?'7\""), objectArray);
-    }
+            return sprjuy.spr_u2156__u201C_/* $VF was: spr⅖“ */("g*q+");
+         case 1:
+         case 17:
+            return "square";
+         case 2:
+         case 18:
+            return "round";
+         default:
+            return sprsfy.spr_u2156__u201C_/* $VF was: spr⅖“ */("%\u00003\u0001");
+      }
+   }
 
-    @sprtea
-    public static String cfr_renamed_13426(sprwbp arg0) {
-        if (arg0.cfr_renamed_1778() != 255) {
-            Object[] objectArray = new Object[4];
-            objectArray[0] = arg0.cfr_renamed_3353();
-            objectArray[1] = arg0.cfr_renamed_1145();
-            objectArray[2] = arg0.cfr_renamed_1997();
-            objectArray[3] = sprebp.cfr_renamed_13427((float)arg0.cfr_renamed_1778() / 255.0f);
-            return sprraia.cfr_renamed_11562(sprsfy.cfr_renamed_9("\u0007 \u0017&]<E:Y<D:Y<G:Y<F:\\"), objectArray);
-        }
-        return sprwjn.cfr_renamed_13163(arg0);
-    }
+   @sprtea
+   public static String spr_u2588__u2508_/* $VF was: spr█┈ */(sprwbp sprwbp) {
+      String s = sprjuy.spr_u2156__u201C_/* $VF was: spr⅖“ */("|~o?'7\"~n?'7\"~m?'7\"");
+      Object[] aobject = new Object[3];
+      boolean flag = true;
+      aobject[0] = sprwbp.spr_u2557__uFE3C_/* $VF was: spr╗︼ */();
+      aobject[1] = sprwbp.spr_u2584__u2020_/* $VF was: spr▄† */();
+      aobject[2] = sprwbp.spr_u2512__u00AC_/* $VF was: spr┒¬ */();
+      return sprraia.spr_u215C__u2031__uFEFF__u2014_/* $VF was: spr⅜‱﻿— */(s, aobject);
+   }
 
-    @sprtea
-    public static String cfr_renamed_13428(sprgeja arg0, int arg1) {
-        Object[] objectArray = new Object[4];
-        objectArray[0] = sprebp.cfr_renamed_13424(arg0.cfr_renamed_13342(), arg1);
-        objectArray[1] = sprebp.cfr_renamed_13424(arg0.cfr_renamed_13341(), arg1);
-        objectArray[2] = sprebp.cfr_renamed_13424(arg0.cfr_renamed_13429(), arg1);
-        objectArray[3] = sprebp.cfr_renamed_13424(arg0.cfr_renamed_13430(), arg1);
-        return sprraia.cfr_renamed_11562(sprjuy.cfr_renamed_9("-`<qw~ox/qs~nx/qs~mx/qs~lx/qv"), objectArray);
-    }
+   @sprtea
+   public static String spr_u251D__u2507_/* $VF was: spr┝┇ */(sprwbp sprwbp) {
+      if (sprwbp.spr_u2026__u00A9_/* $VF was: spr…© */() != 255) {
+         String s = sprsfy.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u0007 \u0017&]<E:Y<D:Y<G:Y<F:\\");
+         Object[] aobject = new Object[4];
+         boolean flag = true;
+         aobject[0] = sprwbp.spr_u2557__uFE3C_/* $VF was: spr╗︼ */();
+         aobject[1] = sprwbp.spr_u2584__u2020_/* $VF was: spr▄† */();
+         aobject[2] = sprwbp.spr_u2512__u00AC_/* $VF was: spr┒¬ */();
+         aobject[3] = sprebp.spr_u232E__u2528_/* $VF was: spr⌮┨ */(sprwbp.spr_u2026__u00A9_/* $VF was: spr…© */() / 255.0F);
+         return sprraia.spr_u215C__u2031__uFEFF__u2014_/* $VF was: spr⅜‱﻿— */(s, aobject);
+      } else {
+         return spr_u2588__u2508_/* $VF was: spr█┈ */(sprwbp);
+      }
+   }
 
-    @sprtea
-    public static String cfr_renamed_13431(int arg0) {
-        if (sprwjn.cfr_renamed_13423(arg0)) {
-            return "bold";
-        }
-        return "normal";
-    }
+   @sprtea
+   public static String spr_u322B__u20E1__u2507_/* $VF was: spr㈫⃡┇ */(sprgeja sprgeja, int i) {
+      String s = sprjuy.spr_u2156__u201C_/* $VF was: spr⅖“ */("-`<qw~ox/qs~nx/qs~mx/qs~lx/qv");
+      Object[] aobject = new Object[4];
+      boolean flag = true;
+      aobject[0] = sprebp.spr_u257E__u2528_/* $VF was: spr╾┨ */(sprgeja.spr_u250E__u250A_/* $VF was: spr┎┊ */(), i);
+      aobject[1] = sprebp.spr_u257E__u2528_/* $VF was: spr╾┨ */(sprgeja.spr_u2109__u2513_/* $VF was: spr℉┓ */(), i);
+      aobject[2] = sprebp.spr_u257E__u2528_/* $VF was: spr╾┨ */(sprgeja.spr_u2518__u250A_/* $VF was: spr┘┊ */(), i);
+      aobject[3] = sprebp.spr_u257E__u2528_/* $VF was: spr╾┨ */(sprgeja.spr_u2580__u2509_/* $VF was: spr▀┉ */(), i);
+      return sprraia.spr_u215C__u2031__uFEFF__u2014_/* $VF was: spr⅜‱﻿— */(s, aobject);
+   }
 
-    @sprtea
-    public static String cfr_renamed_13432(int arg0) {
-        if (sprwjn.cfr_renamed_13419(arg0)) {
-            return "italic";
-        }
-        return "normal";
-    }
+   @sprtea
+   public static String spr_u2582__u2507_/* $VF was: spr▂┇ */(int i) {
+      return spr_u2544__u2507_/* $VF was: spr╄┇ */(i) ? "bold" : "normal";
+   }
+
+   @sprtea
+   public static String spr_u2153__u2507_/* $VF was: spr⅓┇ */(int i) {
+      return spr_u252F__u2507_/* $VF was: spr┯┇ */(i) ? "italic" : "normal";
+   }
+
+   private static boolean spr_u252F__u2507_(int arg0) {
+      if (arg0 == 2) {
+         return ((1 & 1) != 0);
+      } else {
+         if (arg0 != 3) {
+            return ((0 & 1) != 0);
+         } else {
+            return ((1 & 1) != 0);
+         }
+      }
+   }
+
+   private static boolean spr_u2544__u2507_(int arg0) {
+      if (arg0 == 1) {
+         return ((1 & 1) != 0);
+      } else {
+         if (arg0 != 3) {
+            return ((0 & 1) != 0);
+         } else {
+            return ((1 & 1) != 0);
+         }
+      }
+   }
 }
-

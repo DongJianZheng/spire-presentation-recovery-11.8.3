@@ -1,25 +1,18 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprfya;
-import com.spire.presentation.packages.sprije;
-import com.spire.presentation.packages.sprko;
-import com.spire.presentation.packages.sprlya;
-import com.spire.presentation.packages.sprta;
-import com.spire.presentation.packages.sprzvc;
+public class spryza extends sprlya {
+      public spryza(com.spire.presentation.packages.sprije arg0, com.spire.presentation.packages.sprije arg1) {
+      super((com.spire.presentation.packages.sprije)(arg0), (com.spire.presentation.packages.sprije)(arg1));
+      return;
+   }
 
-public class spryza
-extends sprlya {
-    public spryza(sprije arg0, sprije arg1) {
-        super(arg0, arg1);
-    }
 
-    @Override
-    public sprta cfr_renamed_1582(sprije arg0, sprije arg1) throws sprfya {
-        sprko sprko2 = this.cfr_renamed_3.cfr_renamed_578(arg1);
-        return new sprzvc(sprko2);
-    }
+      public com.spire.presentation.packages.sprta spr_u2511__u2042_(com.spire.presentation.packages.sprije arg0, com.spire.presentation.packages.sprije arg1) throws com.spire.presentation.packages.sprfya {
+      com.spire.presentation.packages.sprva recoveredValue0 = ((com.spire.presentation.packages.sprlya)(this)).spr_u201D_;
+      com.spire.presentation.packages.sprko recoveredValue1 = ((com.spire.presentation.packages.sprva)(recoveredValue0)).spr_u2446_((com.spire.presentation.packages.sprije)(arg1));
+      com.spire.presentation.packages.sprko recoveredValue2 = recoveredValue1;
+      com.spire.presentation.packages.sprzvc recoveredValue4 = new com.spire.presentation.packages.sprzvc((com.spire.presentation.packages.sprlc)(recoveredValue2));
+      return (com.spire.presentation.packages.sprta)(recoveredValue4);
+   }
+
 }
-

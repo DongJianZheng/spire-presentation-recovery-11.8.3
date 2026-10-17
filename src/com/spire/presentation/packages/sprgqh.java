@@ -1,31 +1,26 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
 import javax.crypto.SecretKey;
 
-public class sprgqh
-implements SecretKey {
-    private String cfr_renamed_4;
+public class sprgqh implements SecretKey {
+   private String spr_u2031_;
 
-    @Override
-    public String getAlgorithm() {
-        return this.cfr_renamed_4;
-    }
+   @Override
+   public String getAlgorithm() {
+      return this.spr_u2031_;
+   }
 
-    @Override
-    public byte[] getEncoded() {
-        return null;
-    }
+   @Override
+   public byte[] getEncoded() {
+      return null;
+   }
 
-    @Override
-    public String getFormat() {
-        return null;
-    }
+   @Override
+   public String getFormat() {
+      return null;
+   }
 
-    public sprgqh(String string) {
-        this.cfr_renamed_4 = string;
-    }
+   public sprgqh(String s) {
+      this.spr_u2031_ = s;
+   }
 }
-

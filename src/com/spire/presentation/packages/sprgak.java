@@ -1,195 +1,199 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprexj;
-import com.spire.presentation.packages.sprgv;
-import com.spire.presentation.packages.sprigm;
-import com.spire.presentation.packages.sprkl;
-import com.spire.presentation.packages.sprmdk;
-import com.spire.presentation.packages.sprqck;
 import java.security.cert.CertPathParameters;
 import java.security.cert.CertStore;
 import java.security.cert.PKIXParameters;
 import java.security.cert.TrustAnchor;
-import java.util.Collections;
 import java.util.Date;
-import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
 import java.util.Set;
 
-public class sprgak
-implements CertPathParameters {
-    private final int cfr_renamed_107;
-    private final List<sprgv> cfr_renamed_132;
-    private final boolean cfr_renamed_102;
-    private final Date cfr_renamed_93;
-    private final Set<TrustAnchor> cfr_renamed_86;
-    public static final int cfr_renamed_152 = 1;
-    private final boolean cfr_renamed_112;
-    private final List<sprkl> cfr_renamed_119;
-    public static final int cfr_renamed_91 = 0;
-    private final Map<sprigm, sprkl> cfr_renamed_0;
-    private final PKIXParameters cfr_renamed_1;
-    private final Date cfr_renamed_2;
-    private final sprexj cfr_renamed_3;
-    private final Map<sprigm, sprgv> cfr_renamed_4;
+public class sprgak implements CertPathParameters {
+   private final int spr_u2122_;
+   private final List<sprgv> spr_u2021_;
+   private final boolean spr_u2022_;
+   private final Date spr_u00AE_;
+   private final Set<TrustAnchor> spr_u00A9_;
+   public static final int spr_u2019_ = 1;
+   private final boolean spr_u00B6_;
+   private final List<sprkl> spr_u201C_;
+   public static final int spr_u2018_ = 0;
+   private final Map<sprigm, sprkl> spr_u2020_;
+   private final PKIXParameters spr_u2026_;
+   private final Date spr_u203C_;
+   private final sprexj spr_u201D_;
+   private final Map<sprigm, sprgv> spr_u2031_;
 
-    public int cfr_renamed_376() {
-        return this.cfr_renamed_107;
-    }
+   public int spr_u2516__u201D_/* $VF was: spr┖” */() {
+      return this.spr_u2122_;
+   }
 
-    public static /* synthetic */ List cfr_renamed_9457(sprgak arg0) {
-        return arg0.cfr_renamed_132;
-    }
+   /** @deprecated */
+   public Date spr_u2557__u2031_/* $VF was: spr╗‱ */() {
+      return new Date(this.spr_u00AE_.getTime());
+   }
 
-    public static /* synthetic */ Map cfr_renamed_9458(sprgak arg0) {
-        return arg0.cfr_renamed_4;
-    }
+   @Override
+   public Object clone() {
+      return this;
+   }
 
-    public Date cfr_renamed_110() {
-        return new Date(this.cfr_renamed_93.getTime());
-    }
+   public Set spr_u252B__u2440_/* $VF was: spr┫⑀ */() {
+      return this.spr_u00A9_;
+   }
 
-    @Override
-    public Object clone() {
-        return this;
-    }
+   public Map<sprigm, sprkl> spr_u215E__u233E_/* $VF was: spr⅞⌾ */() {
+      return this.spr_u2020_;
+   }
 
-    public static /* synthetic */ sprexj cfr_renamed_9459(sprgak arg0) {
-        return arg0.cfr_renamed_3;
-    }
+   public boolean spr_u233B__u2440_/* $VF was: spr⌻⑀ */() {
+      return this.spr_u2022_;
+   }
 
-    public Set cfr_renamed_9129() {
-        return this.cfr_renamed_86;
-    }
+   public List<sprkl> spr_u2501__u2444_/* $VF was: spr━⑄ */() {
+      return this.spr_u201C_;
+   }
 
-    public Map<sprigm, sprkl> cfr_renamed_7289() {
-        return this.cfr_renamed_0;
-    }
+   public boolean spr_u2588__u2440_/* $VF was: spr█⑀ */() {
+      return this.spr_u2026_.isAnyPolicyInhibited();
+   }
 
-    public boolean cfr_renamed_9073() {
-        return this.cfr_renamed_102;
-    }
+   public String spr_u2031__u2440_/* $VF was: spr‱⑀ */() {
+      return this.spr_u2026_.getSigProvider();
+   }
 
-    public List<sprkl> cfr_renamed_7293() {
-        return this.cfr_renamed_119;
-    }
+   public List<sprgv> spr_u2022__u2444_/* $VF was: spr•⑄ */() {
+      return this.spr_u2021_;
+   }
 
-    public boolean cfr_renamed_9134() {
-        return this.cfr_renamed_1.isAnyPolicyInhibited();
-    }
+   public sprexj spr_u2515__u201D_/* $VF was: spr┕” */() {
+      return this.spr_u201D_;
+   }
 
-    public String cfr_renamed_9097() {
-        return this.cfr_renamed_1.getSigProvider();
-    }
+   public boolean spr_u2530__u2440_/* $VF was: spr┰⑀ */() {
+      return this.spr_u2026_.isExplicitPolicyRequired();
+   }
 
-    public /* synthetic */ sprgak(sprmdk arg0, sprqck arg1) {
-        this(arg0);
-    }
+   public Set spr_u00AE__u2440_/* $VF was: spr®⑀ */() {
+      return this.spr_u2026_.getInitialPolicies();
+   }
 
-    public static /* synthetic */ PKIXParameters cfr_renamed_9460(sprgak arg0) {
-        return arg0.cfr_renamed_1;
-    }
+   public List<CertStore> spr_u2592__u2022_/* $VF was: spr▒• */() {
+      return this.spr_u2026_.getCertStores();
+   }
 
-    public static /* synthetic */ Date cfr_renamed_9461(sprgak arg0) {
-        return arg0.cfr_renamed_2;
-    }
+   public boolean spr_u25A6__u201D_/* $VF was: spr▦” */() {
+      return this.spr_u00B6_;
+   }
 
-    public List<sprgv> cfr_renamed_7309() {
-        return this.cfr_renamed_132;
-    }
+   public Map<sprigm, sprgv> spr_u2534__u2440_/* $VF was: spr┴⑀ */() {
+      return this.spr_u2031_;
+   }
 
-    public sprexj cfr_renamed_397() {
-        return this.cfr_renamed_3;
-    }
+   public List spr_u2042__u2444_/* $VF was: spr⁂⑄ */() {
+      return this.spr_u2026_.getCertPathCheckers();
+   }
 
-    public boolean cfr_renamed_9095() {
-        return this.cfr_renamed_1.isExplicitPolicyRequired();
-    }
+   public boolean spr_u2582__u2440_/* $VF was: spr▂⑀ */() {
+      return this.spr_u2026_.getPolicyQualifiersRejected();
+   }
 
-    public static /* synthetic */ int cfr_renamed_9462(sprgak arg0) {
-        return arg0.cfr_renamed_107;
-    }
+   public boolean spr_u232B__u2444_/* $VF was: spr⌫⑄ */() {
+      return this.spr_u2026_.isPolicyMappingInhibited();
+   }
 
-    public Set cfr_renamed_9130() {
-        return this.cfr_renamed_1.getInitialPolicies();
-    }
+   public Date spr_u201D__u2440_/* $VF was: spr”⑀ */() {
+      return null == this.spr_u203C_ ? null : new Date(this.spr_u203C_.getTime());
+   }
 
-    public static /* synthetic */ List cfr_renamed_9463(sprgak arg0) {
-        return arg0.cfr_renamed_119;
-    }
+   public static java.util.List spr_u2159__u2440_(com.spire.presentation.packages.sprgak arg0) {
+      java.util.List recoveredValue0 = arg0.spr_u2021_;
+      return recoveredValue0;
+   }
 
-    public static /* synthetic */ Map cfr_renamed_9464(sprgak arg0) {
-        return arg0.cfr_renamed_0;
-    }
+   public static java.util.Map spr_u25CD__u2440_(com.spire.presentation.packages.sprgak arg0) {
+      java.util.Map recoveredValue0 = arg0.spr_u2031_;
+      return recoveredValue0;
+   }
 
-    public static /* synthetic */ boolean cfr_renamed_9465(sprgak arg0) {
-        return arg0.cfr_renamed_112;
-    }
+   public static com.spire.presentation.packages.sprexj spr_u2592__u2440_(com.spire.presentation.packages.sprgak arg0) {
+      com.spire.presentation.packages.sprexj recoveredValue0 = arg0.spr_u201D_;
+      return recoveredValue0;
+   }
 
-    public List<CertStore> cfr_renamed_2283() {
-        return this.cfr_renamed_1.getCertStores();
-    }
+   public static java.security.cert.PKIXParameters spr_u2326__u2440_(com.spire.presentation.packages.sprgak arg0) {
+      java.security.cert.PKIXParameters recoveredValue0 = arg0.spr_u2026_;
+      return recoveredValue0;
+   }
 
-    public boolean cfr_renamed_391() {
-        return this.cfr_renamed_112;
-    }
+   public static java.util.Date spr_uFE34__u2444_(com.spire.presentation.packages.sprgak arg0) {
+      java.util.Date recoveredValue0 = arg0.spr_u203C_;
+      return recoveredValue0;
+   }
 
-    public Map<sprigm, sprgv> cfr_renamed_9141() {
-        return this.cfr_renamed_4;
-    }
+   public static int spr_u2594__u2440_(com.spire.presentation.packages.sprgak arg0) {
+      int recoveredValue0 = arg0.spr_u2122_;
+      return recoveredValue0;
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    private /* synthetic */ sprgak(sprmdk sprmdk2) {
-        void arg0;
-        sprgak sprgak2 = this;
-        void v1 = arg0;
-        sprgak sprgak3 = this;
-        sprgak sprgak4 = this;
-        void v4 = arg0;
-        sprgak sprgak5 = this;
-        void v6 = arg0;
-        this.cfr_renamed_1 = sprmdk.cfr_renamed_9466((sprmdk)arg0);
-        this.cfr_renamed_2 = sprmdk.cfr_renamed_9467((sprmdk)v6);
-        sprgak5.cfr_renamed_93 = sprmdk.cfr_renamed_9468((sprmdk)v6);
-        sprgak5.cfr_renamed_132 = Collections.unmodifiableList(sprmdk.cfr_renamed_9469((sprmdk)arg0));
-        sprgak sprgak6 = this;
-        sprgak5.cfr_renamed_4 = Collections.unmodifiableMap(new HashMap(sprmdk.cfr_renamed_9470((sprmdk)arg0)));
-        sprgak4.cfr_renamed_119 = Collections.unmodifiableList(sprmdk.cfr_renamed_9471((sprmdk)v4));
-        sprgak4.cfr_renamed_0 = Collections.unmodifiableMap(new HashMap(sprmdk.cfr_renamed_9472((sprmdk)arg0)));
-        sprgak3.cfr_renamed_3 = sprmdk.cfr_renamed_9473((sprmdk)v4);
-        sprgak3.cfr_renamed_102 = sprmdk.cfr_renamed_9474((sprmdk)arg0);
-        this.cfr_renamed_112 = sprmdk.cfr_renamed_9475((sprmdk)v1);
-        sprgak2.cfr_renamed_107 = sprmdk.cfr_renamed_9476((sprmdk)v1);
-        sprgak2.cfr_renamed_86 = Collections.unmodifiableSet(sprmdk.cfr_renamed_9477(sprmdk2));
-    }
+   public static java.util.List spr_u2158__u2440_(com.spire.presentation.packages.sprgak arg0) {
+      java.util.List recoveredValue0 = arg0.spr_u201C_;
+      return recoveredValue0;
+   }
 
-    public List cfr_renamed_9133() {
-        return this.cfr_renamed_1.getCertPathCheckers();
-    }
+   public static java.util.Map spr_u2242__u2440_(com.spire.presentation.packages.sprgak arg0) {
+      java.util.Map recoveredValue0 = arg0.spr_u2020_;
+      return recoveredValue0;
+   }
 
-    public boolean cfr_renamed_9478() {
-        return this.cfr_renamed_1.getPolicyQualifiersRejected();
-    }
+   public static boolean spr_u2585__u2440_(com.spire.presentation.packages.sprgak arg0) {
+      boolean recoveredValue0 = arg0.spr_u00B6_;
+      return recoveredValue0;
+   }
 
-    public static /* synthetic */ Date cfr_renamed_9479(sprgak arg0) {
-        return arg0.cfr_renamed_93;
-    }
+   public static java.util.Date spr_u2505__u2444_(com.spire.presentation.packages.sprgak arg0) {
+      java.util.Date recoveredValue0 = arg0.spr_u00AE_;
+      return recoveredValue0;
+   }
 
-    public boolean cfr_renamed_9135() {
-        return this.cfr_renamed_1.isPolicyMappingInhibited();
-    }
 
-    public Date cfr_renamed_7315() {
-        if (null == this.cfr_renamed_2) {
-            return null;
-        }
-        return new Date(this.cfr_renamed_2.getTime());
-    }
+   public sprgak(com.spire.presentation.packages.sprmdk arg0, com.spire.presentation.packages.sprqck arg1) {
+      this((com.spire.presentation.packages.sprmdk)(arg0));
+      return;
+   }
+
+   private sprgak(com.spire.presentation.packages.sprmdk arg0) {
+      super();
+      java.security.cert.PKIXParameters recoveredValue0 = com.spire.presentation.packages.sprmdk.spr_u215A__u2440_((com.spire.presentation.packages.sprmdk)(arg0));
+      this.spr_u2026_ = recoveredValue0;
+      java.util.Date recoveredValue1 = com.spire.presentation.packages.sprmdk.spr_u21C6__u2444_((com.spire.presentation.packages.sprmdk)(arg0));
+      this.spr_u203C_ = recoveredValue1;
+      java.util.Date recoveredValue2 = com.spire.presentation.packages.sprmdk.spr_u00AC__u2444_((com.spire.presentation.packages.sprmdk)(arg0));
+      this.spr_u00AE_ = recoveredValue2;
+      java.util.List recoveredValue3 = com.spire.presentation.packages.sprmdk.spr_u258C__u2440_((com.spire.presentation.packages.sprmdk)(arg0));
+      java.util.List recoveredValue4 = java.util.Collections.unmodifiableList((java.util.List)(recoveredValue3));
+      this.spr_u2021_ = (java.util.List<com.spire.presentation.packages.sprgv>)(recoveredValue4);
+      java.util.HashMap recoveredValue7 = new java.util.HashMap((java.util.Map)((com.spire.presentation.packages.sprmdk.spr_u2013__u2440_((com.spire.presentation.packages.sprmdk)(arg0)))));
+      java.util.Map recoveredValue8 = java.util.Collections.unmodifiableMap((java.util.Map)(recoveredValue7));
+      this.spr_u2031_ = (java.util.Map<com.spire.presentation.packages.sprigm, com.spire.presentation.packages.sprgv>)(recoveredValue8);
+      java.util.List recoveredValue9 = com.spire.presentation.packages.sprmdk.spr_u224C__u2444_((com.spire.presentation.packages.sprmdk)(arg0));
+      java.util.List recoveredValue10 = java.util.Collections.unmodifiableList((java.util.List)(recoveredValue9));
+      this.spr_u201C_ = (java.util.List<com.spire.presentation.packages.sprkl>)(recoveredValue10);
+      java.util.HashMap recoveredValue13 = new java.util.HashMap((java.util.Map)((com.spire.presentation.packages.sprmdk.spr_u201C__u2440_((com.spire.presentation.packages.sprmdk)(arg0)))));
+      java.util.Map recoveredValue14 = java.util.Collections.unmodifiableMap((java.util.Map)(recoveredValue13));
+      this.spr_u2020_ = (java.util.Map<com.spire.presentation.packages.sprigm, com.spire.presentation.packages.sprkl>)(recoveredValue14);
+      com.spire.presentation.packages.sprexj recoveredValue15 = com.spire.presentation.packages.sprmdk.spr_u25D1__u2440_((com.spire.presentation.packages.sprmdk)(arg0));
+      this.spr_u201D_ = recoveredValue15;
+      boolean recoveredValue16 = com.spire.presentation.packages.sprmdk.spr_u2581__u2440_((com.spire.presentation.packages.sprmdk)(arg0));
+      this.spr_u2022_ = recoveredValue16;
+      boolean recoveredValue17 = com.spire.presentation.packages.sprmdk.spr_u253C__u2440_((com.spire.presentation.packages.sprmdk)(arg0));
+      this.spr_u00B6_ = recoveredValue17;
+      int recoveredValue18 = com.spire.presentation.packages.sprmdk.spr_u250B__u2440_((com.spire.presentation.packages.sprmdk)(arg0));
+      this.spr_u2122_ = recoveredValue18;
+      java.util.Set recoveredValue19 = com.spire.presentation.packages.sprmdk.spr_u233A__u2440_((com.spire.presentation.packages.sprmdk)(arg0));
+      java.util.Set recoveredValue20 = java.util.Collections.unmodifiableSet((java.util.Set)(recoveredValue19));
+      this.spr_u00A9_ = (java.util.Set<java.security.cert.TrustAnchor>)(recoveredValue20);
+      return;
+   }
 }
-

@@ -1,26 +1,20 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sproze;
-import com.spire.presentation.packages.sprqxk;
+public class sprzsk extends sprqxk {
+   private final byte[] spr_u2031_;
 
-public class sprzsk
-extends sprqxk {
-    private final byte[] cfr_renamed_4;
+   public byte[] spr_u250D__u21C6_/* $VF was: spr┍⇆ */() {
+      return sproze.spr_u2592__u201D_/* $VF was: spr▒” */(this.spr_u2031_);
+   }
 
-    public byte[] cfr_renamed_2510() {
-        return sproze.cfr_renamed_158(this.cfr_renamed_4);
-    }
-
-    /*
-     * WARNING - void declaration
-     */
-    public sprzsk(sprqxk sprqxk2, byte[] byArray) {
-        super(arg0.cfr_renamed_1769(), arg0.cfr_renamed_1145(), arg0.cfr_renamed_1146(), arg0.cfr_renamed_1153(), arg0.cfr_renamed_2113());
-        void arg0;
-        this.cfr_renamed_4 = sproze.cfr_renamed_158(byArray);
-    }
+   public sprzsk(sprqxk sprqxk, byte[] abyte) {
+      super(
+         sprqxk.spr_u00AC__u203C_/* $VF was: spr¬‼ */(),
+         sprqxk.spr_u2584__u2020_/* $VF was: spr▄† */(),
+         sprqxk.spr_u2444__u00AC_/* $VF was: spr⑄¬ */(),
+         sprqxk.spr_u2507__u2046_/* $VF was: spr┇⁆ */(),
+         sprqxk.spr_u222E__u2031_/* $VF was: spr∮‱ */()
+      );
+      this.spr_u2031_ = sproze.spr_u2592__u201D_/* $VF was: spr▒” */(abyte);
+   }
 }
-

@@ -1,34 +1,21 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
-
-import com.spire.presentation.packages.sprefd;
-import com.spire.presentation.packages.sprrze;
-import com.spire.presentation.packages.sprtea;
-import com.spire.presentation.packages.spryjn;
 
 @sprtea
 public abstract class sprwbo {
-    @sprtea
-    public abstract void cfr_renamed_14944(spryjn var1);
+   @sprtea
+   public abstract void spr_u257C__u2510_/* $VF was: spr╼┐ */(spryjn spryjn);
 
-    @sprtea
-    public abstract String cfr_renamed_14946();
+   @sprtea
+   public abstract String spr_u00B6__u2510_/* $VF was: spr¶┐ */();
 
-    /*
-     * WARNING - void declaration
-     */
-    @sprtea
-    public void cfr_renamed_14441(spryjn spryjn2) {
-        void arg0;
-        void v0 = arg0;
-        void v1 = arg0;
-        v1.cfr_renamed_14086();
-        v1.cfr_renamed_14057(sprrze.cfr_renamed_9("\u0000bVFJ"), sprefd.cfr_renamed_9("%giRcId"));
-        v0.cfr_renamed_14057(sprrze.cfr_renamed_9("\u0019|"), new StringBuilder().insert(0, "/").append(this.cfr_renamed_14946()).toString());
-        this.cfr_renamed_14944((spryjn)v0);
-        v0.cfr_renamed_14061();
-    }
+   @sprtea
+   public void spr_u2518__u2510_/* $VF was: spr┘┐ */(spryjn spryjn) {
+      spryjn.spr_u251B__u250A_/* $VF was: spr┛┊ */();
+      spryjn.spr_u2544__u250A_/* $VF was: spr╄┊ */(sprrze.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u0000bVFJ"), sprefd.spr_u2156__u201C_/* $VF was: spr⅖“ */("%giRcId"));
+      spryjn.spr_u2544__u250A_/* $VF was: spr╄┊ */(
+         sprrze.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u0019|"), new StringBuilder().insert(0, "/").append(this.spr_u00B6__u2510_/* $VF was: spr¶┐ */()).toString()
+      );
+      this.spr_u257C__u2510_/* $VF was: spr╼┐ */(spryjn);
+      spryjn.spr_u2502__u250B_/* $VF was: spr│┋ */();
+   }
 }
-

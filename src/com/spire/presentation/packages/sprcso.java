@@ -1,29 +1,21 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
-
-import com.spire.presentation.packages.spreen;
-import com.spire.presentation.packages.sprtea;
-import com.spire.presentation.packages.sprtto;
-import com.spire.presentation.packages.spryto;
 
 @sprtea
 public class sprcso {
-    public spryto cfr_renamed_4;
+   public spryto spr_u2031_;
 
-    @sprtea
-    public boolean cfr_renamed_17292() {
-        return this.cfr_renamed_4 != null;
-    }
+   @sprtea
+   public boolean spr_u233E__u2516_/* $VF was: spr⌾┖ */() {
+      return this.spr_u2031_ != null;
+   }
 
-    @sprtea
-    public sprtto cfr_renamed_17293(spreen arg0, String arg1) {
-        sprtto sprtto2 = new sprtto(arg0, arg1);
-        if (this.cfr_renamed_4 != null) {
-            this.cfr_renamed_4.cfr_renamed_17294(this, sprtto2);
-        }
-        return sprtto2;
-    }
+   @sprtea
+   public sprtto spr_u233A__u251A_/* $VF was: spr⌺┚ */(spreen spreen, String s) {
+      sprtto sprtto = new sprtto(spreen, s);
+      if (this.spr_u2031_ != null) {
+         this.spr_u2031_.spr_u222D__u251A_/* $VF was: spr∭┚ */(this, sprtto);
+      }
+
+      return sprtto;
+   }
 }
-

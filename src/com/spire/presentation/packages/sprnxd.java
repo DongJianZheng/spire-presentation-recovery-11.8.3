@@ -1,28 +1,21 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprije;
-import com.spire.presentation.packages.sprixd;
-import com.spire.presentation.packages.sprlqd;
-import com.spire.presentation.packages.sprnwd;
-import com.spire.presentation.packages.sprxud;
 import java.security.Key;
 import javax.crypto.Cipher;
 
-public class sprnxd
-extends sprnwd {
-    public sprnxd(char[] arg0) {
-        super(arg0);
-    }
+public class sprnxd extends sprnwd {
+   public sprnxd(char[] achar) {
+      super(achar);
+   }
 
-    @Override
-    public sprixd cfr_renamed_3224(sprije arg0, sprije arg1, byte[] arg2, byte[] arg3) throws sprlqd {
-        sprnxd sprnxd2 = this;
-        Key key = sprnxd2.cfr_renamed_4041(arg0, arg1, arg2, arg3);
-        Cipher cipher = sprnxd2.cfr_renamed_1.cfr_renamed_4042(key, arg1);
-        return new sprixd(new sprxud(this, arg1, cipher));
-    }
+      public com.spire.presentation.packages.sprixd spr_u257F__uFEFF__u2014_(com.spire.presentation.packages.sprije arg0, com.spire.presentation.packages.sprije arg1, byte[] arg2, byte[] arg3) throws com.spire.presentation.packages.sprlqd {
+      java.security.Key recoveredValue0 = ((com.spire.presentation.packages.sprnxd)(this)).spr_u2541__u21A1_((com.spire.presentation.packages.sprije)(arg0), (com.spire.presentation.packages.sprije)(arg1), (byte[])(arg2), (byte[])(arg3));
+      java.security.Key recoveredValue1 = recoveredValue0;
+      com.spire.presentation.packages.sprzxd recoveredValue2 = ((com.spire.presentation.packages.sprnwd)(this)).spr_u2026_;
+      javax.crypto.Cipher recoveredValue3 = ((com.spire.presentation.packages.sprzxd)(recoveredValue2)).spr_u222E__u21A0_((java.security.Key)(recoveredValue1), (com.spire.presentation.packages.sprije)(arg1));
+      javax.crypto.Cipher recoveredValue4 = recoveredValue3;
+      com.spire.presentation.packages.sprixd recoveredValue8 = new com.spire.presentation.packages.sprixd((com.spire.presentation.packages.sprfa)((new com.spire.presentation.packages.sprxud((com.spire.presentation.packages.sprnxd)(this), (com.spire.presentation.packages.sprije)(arg1), (javax.crypto.Cipher)(recoveredValue4)))));
+      return (com.spire.presentation.packages.sprixd)(recoveredValue8);
+   }
+
 }
-

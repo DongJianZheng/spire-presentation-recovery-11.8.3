@@ -1,53 +1,42 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprcph;
-import com.spire.presentation.packages.spreuh;
-import com.spire.presentation.packages.sprfk;
-import com.spire.presentation.packages.sprgxh;
-import com.spire.presentation.packages.sproyh;
-import com.spire.presentation.packages.sprqega;
-import com.spire.presentation.packages.sprvih;
-import com.spire.presentation.packages.sprxnh;
 import java.math.BigInteger;
 
-public class sprzph
-extends sprcph {
-    @Override
-    public spreuh cfr_renamed_8631(spreuh arg0, BigInteger arg1) {
-        int n;
-        sprgxh sprgxh2 = arg0.cfr_renamed_1769();
-        int n2 = sproyh.cfr_renamed_8900(sprgxh2);
-        if (arg1.bitLength() > n2) {
-            throw new IllegalStateException(sprqega.cfr_renamed_9("r`llp$df}g`)wfyk4m{lgg3}4zaydff}4zwhxhfz4eu{slf)`aug4}|l4ja{bl4ffmq{"));
-        }
-        sprxnh sprxnh2 = sproyh.cfr_renamed_8902(arg0);
-        sprfk sprfk2 = sprxnh2.cfr_renamed_8905();
-        int n3 = sprxnh2.cfr_renamed_1942();
-        int n4 = (n2 + n3 - 1) / n3;
-        spreuh spreuh2 = sprgxh2.cfr_renamed_1770();
-        int n5 = n4 * n3;
-        int[] nArray = sprvih.cfr_renamed_1720(n5, arg1);
-        int n6 = n5 - 1;
-        int n7 = n = 0;
-        while (n7 < n4) {
-            int n8 = 0;
-            int n9 = n6 - n;
-            while (n9 >= 0) {
-                int n10;
-                int n11 = nArray[n10 >>> 5] >>> (n10 & 0x1F);
-                n8 ^= n11 >>> 1;
-                n8 <<= 1;
-                n8 ^= n11;
-                n9 = n10 - n4;
-            }
-            spreuh spreuh3 = sprfk2.cfr_renamed_4272(n8);
-            spreuh2 = spreuh2.cfr_renamed_8652(spreuh3);
-            n7 = ++n;
-        }
-        return spreuh2.cfr_renamed_8630(sprxnh2.cfr_renamed_8906());
-    }
-}
+public class sprzph extends sprcph {
+   @Override
+   public spreuh spr_u2535__u233B_/* $VF was: spr┵⌻ */(spreuh spreuh, BigInteger biginteger) {
+      sprgxh sprgxh = spreuh.spr_u00AC__u203C_/* $VF was: spr¬‼ */();
+      int i = sproyh.spr_u250D__u233C_/* $VF was: spr┍⌼ */(sprgxh);
+      if (biginteger.bitLength() > i) {
+         throw new IllegalStateException(sprqega.spr_u2156__u201C_/* $VF was: spr⅖“ */("r`llp$df}g`)wfyk4m{lgg3}4zaydff}4zwhxhfz4eu{slf)`aug4}|l4ja{bl4ffmq{"));
+      }
 
+      sprxnh sprxnhx;
+      sprxnh sprxnhx__local15_14 = sprxnhx = sproyh.spr_u250A__u233C_/* $VF was: spr┊⌼ */(spreuh);
+      sprfk sprfk = sprxnhx__local15_14.spr_u2557__u233B_/* $VF was: spr╗⌻ */();
+      int j = sprxnhx__local15_14.spr_u222B__u00AC_/* $VF was: spr∫¬ */();
+      int k = (i + j - 1) / j;
+      spreuh spreuhx = sprgxh.spr_u252D__u203C_/* $VF was: spr┭‼ */();
+      int l;
+      int[] aint = sprvih.spr_u2554__u2042_/* $VF was: spr╔⁂ */(l = k * j, biginteger);
+      int i1 = l - 1;
+
+      int j1;
+      for (int k2 = j1 = 0; k2 < k; k2 = j1) {
+         int k1 = 0;
+
+         int l1;
+         for (int l2 = l1 = i1 - j1; l2 >= 0; l2 = l1 -= k) {
+            int i2 = aint[l1 >>> 5] >>> (l1 & 31);
+            int j2;
+            k1 = (j2 = k1 ^ i2 >>> 1) << 1 ^ i2;
+         }
+
+         spreuh spreuhxx = sprfk.spr_u2501__u2013_/* $VF was: spr━– */(k1);
+         j1++;
+         spreuhx = spreuhx.spr_u2514__u233C_/* $VF was: spr└⌼ */(spreuhxx);
+      }
+
+      return spreuhx.spr_u201C__u233C_/* $VF was: spr“⌼ */(sprxnhx__local15_14.spr_u257B__u00A7_/* $VF was: spr╻§ */());
+   }
+}

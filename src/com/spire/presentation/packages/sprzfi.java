@@ -1,41 +1,36 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.spralm;
-import com.spire.presentation.packages.spreph;
-import com.spire.presentation.packages.sprhfm;
-import com.spire.presentation.packages.sprlem;
 import java.util.Enumeration;
 
 public class sprzfi {
-    /*
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    public static spreph cfr_renamed_2315(String arg0) {
-        sprhfm sprhfm2;
-        sprhfm sprhfm3 = spralm.cfr_renamed_9183(arg0);
-        if (sprhfm3 == null) {
-            try {
-                sprhfm2 = sprhfm3 = spralm.cfr_renamed_9184(new sprlem(arg0));
-            }
-            catch (IllegalArgumentException illegalArgumentException) {
-                return null;
-            }
-        } else {
-            sprhfm2 = sprhfm3;
-        }
-        if (sprhfm2 == null) {
+   public static spreph spr_u2550__u2031_/* $VF was: spr═‱ */(String s) {
+      sprhfm sprhfmx;
+      sprhfm sprhfm;
+      if ((sprhfmx = spralm.spr_u2122__u2501_/* $VF was: spr™━ */(s)) == null) {
+         try {
+            sprhfmx = spralm.spr_u21A0__u2501_/* $VF was: spr↠━ */(new sprlem(s));
+         } catch (IllegalArgumentException illegalargumentexception) {
             return null;
-        }
-        return new spreph(arg0, sprhfm3.cfr_renamed_1769(), sprhfm3.cfr_renamed_1145(), sprhfm3.cfr_renamed_1146(), sprhfm3.cfr_renamed_1153(), sprhfm3.cfr_renamed_2113());
-    }
+         }
 
-    public static Enumeration cfr_renamed_289() {
-        return spralm.cfr_renamed_289();
-    }
+         sprhfm = sprhfmx;
+      } else {
+         sprhfm = sprhfmx;
+      }
+
+      return sprhfm == null
+         ? null
+         : new spreph(
+            s,
+            sprhfmx.spr_u00AC__u203C_/* $VF was: spr¬‼ */(),
+            sprhfmx.spr_u2584__u2020_/* $VF was: spr▄† */(),
+            sprhfmx.spr_u2444__u00AC_/* $VF was: spr⑄¬ */(),
+            sprhfmx.spr_u2507__u2046_/* $VF was: spr┇⁆ */(),
+            sprhfmx.spr_u222E__u2031_/* $VF was: spr∮‱ */()
+         );
+   }
+
+   public static Enumeration spr_u2542__u2019_/* $VF was: spr╂’ */() {
+      return spralm.spr_u2542__u2019_/* $VF was: spr╂’ */();
+   }
 }
-

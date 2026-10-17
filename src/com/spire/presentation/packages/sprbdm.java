@@ -1,70 +1,89 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprcen;
-import com.spire.presentation.packages.sprqqe;
-import com.spire.presentation.packages.sprrvm;
-import com.spire.presentation.packages.sprszm;
-import com.spire.presentation.packages.sprujm;
-import com.spire.presentation.packages.sprxgf;
 import java.util.Enumeration;
 import java.util.Vector;
 
-public class sprbdm
-extends sprqqe {
-    private Vector cfr_renamed_4;
+public class sprbdm extends sprqqe {
+   private Vector spr_u2031_ ;
 
-    private /* synthetic */ sprbdm(sprszm sprszm2) {
-        Enumeration enumeration;
-        sprbdm sprbdm2 = this;
-        sprbdm2.cfr_renamed_4 = new Vector();
-        Enumeration enumeration2 = enumeration = sprszm2.cfr_renamed_329();
-        while (enumeration2.hasMoreElements()) {
-            Enumeration enumeration3 = enumeration;
-            enumeration2 = enumeration3;
-            sprszm sprszm3 = sprszm.cfr_renamed_23(enumeration3.nextElement());
-            this.cfr_renamed_4.addElement(sprujm.cfr_renamed_23(sprszm3));
-        }
-    }
+   public static com.spire.presentation.packages.sprbdm spr_u2531__u201C_(java.lang.Object arg0) {
+      boolean recoveredValue0 = (arg0 instanceof com.spire.presentation.packages.sprbdm);
+      if ((recoveredValue0 ? 1 : 0) == 0) {
+         if (arg0 == null) {
+            return (com.spire.presentation.packages.sprbdm)(null);
+         } else {
+            com.spire.presentation.packages.sprbdm recoveredValue3 = new com.spire.presentation.packages.sprbdm((com.spire.presentation.packages.sprszm)((com.spire.presentation.packages.sprszm.spr_u2531__u201C_((java.lang.Object)(arg0)))));
+            return (com.spire.presentation.packages.sprbdm)(recoveredValue3);
+         }
+      } else {
+         com.spire.presentation.packages.sprbdm recoveredValue4 = (com.spire.presentation.packages.sprbdm)(arg0);
+         return (com.spire.presentation.packages.sprbdm)(recoveredValue4);
+      }
+   }
 
-    public static sprbdm cfr_renamed_23(Object arg0) {
-        if (arg0 instanceof sprbdm) {
-            return (sprbdm)arg0;
-        }
-        if (arg0 != null) {
-            return new sprbdm(sprszm.cfr_renamed_23(arg0));
-        }
-        return null;
-    }
+   @Override
+   public sprxgf spr_u201C_/* $VF was: spr“ */() {
+      sprrvm sprrvm = new sprrvm(this.spr_u2031_.size());
 
-    @Override
-    public sprxgf cfr_renamed_119() {
-        Enumeration enumeration;
-        sprrvm sprrvm2 = new sprrvm(this.cfr_renamed_4.size());
-        Enumeration enumeration2 = enumeration = this.cfr_renamed_4.elements();
-        while (enumeration2.hasMoreElements()) {
-            sprrvm2.cfr_renamed_5004((sprujm)enumeration.nextElement());
-            enumeration2 = enumeration;
-        }
-        return new sprcen(sprrvm2);
-    }
+      Enumeration enumeration;
+      for (Enumeration enumeration1 = enumeration = this.spr_u2031_.elements(); enumeration1.hasMoreElements(); enumeration1 = enumeration) {
+         sprrvm.spr_u2153__u2502_/* $VF was: spr⅓│ */((sprujm)enumeration.nextElement());
+      }
 
-    public sprbdm(Vector vector) {
-        Enumeration enumeration;
-        sprbdm sprbdm2 = this;
-        sprbdm2.cfr_renamed_4 = new Vector();
-        Enumeration enumeration2 = enumeration = vector.elements();
-        while (enumeration2.hasMoreElements()) {
-            Enumeration enumeration3 = enumeration;
-            enumeration2 = enumeration3;
-            this.cfr_renamed_4.addElement(enumeration3.nextElement());
-        }
-    }
+      return new sprcen(sprrvm);
+   }
 
-    public Vector cfr_renamed_82() {
-        return this.cfr_renamed_4;
-    }
+   
+
+   public Vector spr_u2042_/* $VF was: spr⁂ */() {
+      return this.spr_u2031_;
+   }
+
+
+   private sprbdm(com.spire.presentation.packages.sprszm arg0) {
+      super();
+      java.util.Vector recoveredValue1 = new java.util.Vector();
+      this.spr_u2031_ = recoveredValue1;
+      java.util.Enumeration recoveredValue2 = ((com.spire.presentation.packages.sprszm)(arg0)).spr_u2532__u222B_();
+      java.util.Enumeration recoveredValue3 = recoveredValue2;
+      java.util.Enumeration recoveredValue4 = (java.util.Enumeration)(recoveredValue2);
+      looprecoveredValue5: while (true) {
+         boolean recoveredValue6 = ((java.util.Enumeration)(recoveredValue4)).hasMoreElements();
+         if ((recoveredValue6 ? 1 : 0) == 0) {
+            return;
+         } else {
+            java.lang.Object recoveredValue7 = ((java.util.Enumeration)(recoveredValue3)).nextElement();
+            com.spire.presentation.packages.sprszm recoveredValue8 = com.spire.presentation.packages.sprszm.spr_u2531__u201C_((java.lang.Object)(recoveredValue7));
+            com.spire.presentation.packages.sprszm recoveredValue9 = recoveredValue8;
+            java.util.Vector recoveredValue10 = ((com.spire.presentation.packages.sprbdm)(this)).spr_u2031_;
+            com.spire.presentation.packages.sprujm recoveredValue11 = com.spire.presentation.packages.sprujm.spr_u2531__u201C_((java.lang.Object)(recoveredValue9));
+            ((java.util.Vector)(recoveredValue10)).addElement((java.lang.Object)(recoveredValue11));
+            java.util.Enumeration recoveredValue12 = (java.util.Enumeration)(recoveredValue3);
+            recoveredValue4 = recoveredValue12;
+            continue looprecoveredValue5;
+         }
+      }
+   }
+
+   public sprbdm(java.util.Vector arg0) {
+      super();
+      java.util.Vector recoveredValue1 = new java.util.Vector();
+      this.spr_u2031_ = recoveredValue1;
+      java.util.Enumeration recoveredValue2 = ((java.util.Vector)(arg0)).elements();
+      java.util.Enumeration recoveredValue3 = recoveredValue2;
+      java.util.Enumeration recoveredValue4 = (java.util.Enumeration)(recoveredValue2);
+      looprecoveredValue5: while (true) {
+         boolean recoveredValue6 = ((java.util.Enumeration)(recoveredValue4)).hasMoreElements();
+         if ((recoveredValue6 ? 1 : 0) == 0) {
+            return;
+         } else {
+            java.util.Vector recoveredValue7 = ((com.spire.presentation.packages.sprbdm)(this)).spr_u2031_;
+            java.lang.Object recoveredValue8 = ((java.util.Enumeration)(recoveredValue3)).nextElement();
+            ((java.util.Vector)(recoveredValue7)).addElement((java.lang.Object)(recoveredValue8));
+            java.util.Enumeration recoveredValue9 = (java.util.Enumeration)(recoveredValue3);
+            recoveredValue4 = recoveredValue9;
+            continue looprecoveredValue5;
+         }
+      }
+   }
 }
-

@@ -1,70 +1,67 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sproze;
-import com.spire.presentation.packages.sprrzm;
-import com.spire.presentation.packages.sprtpl;
-import com.spire.presentation.packages.sprtwg;
-import com.spire.presentation.packages.sprxgf;
 import java.io.IOException;
 
 public class sprzmg {
-    private final sprtpl cfr_renamed_3;
-    private final sprtwg cfr_renamed_4;
+   private final sprtpl spr_u201D_;
+   private final sprtwg spr_u2031_;
 
-    public sprtwg cfr_renamed_7493() {
-        return this.cfr_renamed_4;
-    }
+   public sprtwg spr_u233C__u2326_/* $VF was: spr⌼⌦ */() {
+      return this.spr_u2031_;
+   }
 
-    public sprzmg(byte[] byArray) throws IOException {
-        sprrzm sprrzm2 = new sprrzm(byArray);
-        sprzmg sprzmg2 = this;
-        sprzmg2.cfr_renamed_3 = new sprtpl(sprrzm2.cfr_renamed_24().cfr_renamed_91());
-        sprxgf sprxgf2 = sprrzm2.cfr_renamed_24();
-        if (sprxgf2 != null) {
-            this.cfr_renamed_4 = new sprtwg(sprxgf2.cfr_renamed_91());
-            return;
-        }
-        this.cfr_renamed_4 = null;
-    }
+   public sprzmg(byte[] abyte) throws IOException {
+      sprrzm sprrzm = new sprrzm(abyte);
+      this.spr_u201D_ = new sprtpl(sprrzm.spr_u2500__uFEFF__u2014_/* $VF was: spr─﻿— */().spr_u2018_/* $VF was: spr‘ */());
+      sprxgf sprxgf;
+      if ((sprxgf = sprrzm.spr_u2500__uFEFF__u2014_/* $VF was: spr─﻿— */()) != null) {
+         this.spr_u2031_ = new sprtwg(sprxgf.spr_u2018_/* $VF was: spr‘ */());
+      } else {
+         this.spr_u2031_ = null;
+      }
+   }
 
-    public byte[] cfr_renamed_91() throws IOException {
-        return sproze.cfr_renamed_543(this.cfr_renamed_3.cfr_renamed_91(), this.cfr_renamed_4.cfr_renamed_7494().cfr_renamed_91());
-    }
+   public byte[] spr_u2018_/* $VF was: spr‘ */() throws IOException {
+      return sproze.spr_u2339__u2021_/* $VF was: spr⌹‡ */(this.spr_u201D_.spr_u2018_/* $VF was: spr‘ */(), this.spr_u2031_.spr_u2502__u232B_/* $VF was: spr│⌫ */().spr_u2018_/* $VF was: spr‘ */());
+   }
 
-    public sprtpl cfr_renamed_7495() {
-        return this.cfr_renamed_3;
-    }
+   public sprtpl spr_u2551__u2326_/* $VF was: spr║⌦ */() {
+      return this.spr_u201D_;
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprzmg(sprtpl sprtpl2, sprtwg sprtwg2) {
-        void arg0;
-        sprzmg sprzmg2 = this;
-        sprzmg2.cfr_renamed_3 = arg0;
-        sprzmg2.cfr_renamed_4 = sprtwg2;
-    }
+   public sprzmg(sprtpl sprtpl, sprtwg sprtwg) {
+      this.spr_u201D_ = sprtpl;
+      this.spr_u2031_ = sprtwg;
+   }
 
-    public static String cfr_renamed_9(String s) {
-        int n = s.length();
-        int n2 = n - 1;
-        char[] cArray = new char[n];
-        int n3 = 5 << 4 ^ 1 << 1;
-        int cfr_ignored_0 = 1 << 3 ^ 5;
-        int n4 = n2;
-        int n5 = 5 << 4 ^ (3 ^ 5) << 1;
-        while (n4 >= 0) {
-            int n6 = n2--;
-            cArray[n6] = (char)(s.charAt(n6) ^ n5);
-            if (n2 < 0) break;
-            int n7 = n2--;
-            cArray[n7] = (char)(s.charAt(n7) ^ n3);
-            n4 = n2;
-        }
-        return new String(cArray);
-    }
+   public static String spr_u2156__u201C_/* $VF was: spr⅖“ */(String s) {
+      int k1 = 5 << 4 ^ (3 ^ 5) << 1;
+      int l1 = 1 << 3 ^ 5;
+      int i2 = 5 << 4 ^ 1 << 1;
+      int j2 = s.length();
+      char[] achar1 = new char[j2];
+      boolean flag = true;
+      int j;
+      int i1 = j = j2 - 1;
+      char[] achar = achar1;
+      int k = i2;
+      int l = i1;
+      int i = k1;
+
+      while (l >= 0) {
+         l1 = j;
+         int j1 = s.charAt(j);
+         j--;
+         achar[l1] = (char)(j1 ^ i);
+         if (j < 0) {
+            break;
+         }
+
+         j1 = j--;
+         achar[j1] = (char)(s.charAt(j1) ^ k);
+         l = j;
+      }
+
+      return new String(achar);
+   }
 }
-

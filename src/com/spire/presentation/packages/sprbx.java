@@ -1,12 +1,7 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprhp;
 import java.io.IOException;
 
 public interface sprbx {
-    public sprhp cfr_renamed_9730(String var1, int var2) throws IOException;
+   sprhp spr_u21C6__u2013_/* $VF was: spr⇆– */(String s, int i) throws IOException;
 }
-

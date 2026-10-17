@@ -1,29 +1,20 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-public class sprvgk
-extends Exception {
-    private static final long cfr_renamed_3 = 389345256020131488L;
-    private Throwable cfr_renamed_4;
+public class sprvgk extends Exception {
+   private static final long spr_u201D_ = 389345256020131488L;
+   private Throwable spr_u2031_;
 
-    public sprvgk(String arg0) {
-        super(arg0);
-    }
+   public sprvgk(String s) {
+      super(s);
+   }
 
-    @Override
-    public Throwable getCause() {
-        return this.cfr_renamed_4;
-    }
+   @Override
+   public Throwable getCause() {
+      return this.spr_u2031_;
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprvgk(String string, Throwable throwable) {
-        super((String)arg0);
-        void arg0;
-        this.cfr_renamed_4 = throwable;
-    }
+   public sprvgk(String s, Throwable throwable) {
+      super(s);
+      this.spr_u2031_ = throwable;
+   }
 }
-

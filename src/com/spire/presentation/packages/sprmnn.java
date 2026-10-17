@@ -1,141 +1,126 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprjin;
-import com.spire.presentation.packages.sprmzo;
-import com.spire.presentation.packages.sprpdja;
-import com.spire.presentation.packages.sprqt;
-import com.spire.presentation.packages.sprsto;
-import com.spire.presentation.packages.sprtea;
-import com.spire.presentation.packages.spryvo;
-
 @sprtea
-public class sprmnn
-extends sprjin {
-    /*
-     * Enabled aggressive block sorting
-     */
-    @Override
-    @sprtea
-    public boolean cfr_renamed_13216(int arg0) {
-        switch (arg0) {
-            case 5: 
-            case 6: 
-            case 8: {
-                return true;
-            }
-        }
-        return false;
-    }
+public class sprmnn extends sprjin {
+   @sprtea
+   @Override
+   public boolean spr_u246B__u2508_/* $VF was: spr⑫┈ */(int i) {
+      switch (i) {
+         case 5:
+         case 6:
+         case 8:
 
-    /*
-     * WARNING - Removed try catching itself - possible behaviour change.
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    @sprtea
-    public static boolean cfr_renamed_13217(byte[] arg0) {
-        sprpdja sprpdja2 = new sprpdja(arg0);
-        try {
-            sprmzo sprmzo2 = new sprmzo(sprpdja2);
-            sprmzo2.cfr_renamed_13218();
-            int n = sprmzo2.cfr_renamed_13218();
-            while (true) {
-                int n2;
-                if ((n & 0xFFFF & 0xFFF0) == 65472 && (n & 0xFFFF) != 65476) {
-                    if ((n & 0xFFFF) != 65484) return false;
-                }
-                switch (n) {
-                    case 65504: 
-                    case 65505: 
-                    case 65506: 
-                    case 65517: 
-                    case 65518: {
-                        n2 = 1;
-                        return n2 != 0;
-                    }
-                }
-                n2 = sprmzo2.cfr_renamed_13218();
-                sprpdja2.cfr_renamed_11547((n2 & 0xFFFF) - 2, 1);
-                n = sprmzo2.cfr_renamed_13218();
-            }
-        }
-        finally {
-            if (sprpdja2 != null) {
-                sprpdja2.cfr_renamed_2637();
-            }
-        }
-    }
+            return true;
+         case 7:
+         default:
+            return false;
+      }
+   }
 
-    /*
-     * WARNING - Removed try catching itself - possible behaviour change.
-     */
-    @sprtea
-    public static boolean cfr_renamed_13219(byte[] arg0) {
-        sprpdja sprpdja2 = new sprpdja(arg0);
-        try {
-            sprmzo sprmzo2 = new sprmzo(sprpdja2);
-            int n = 8;
-            sprpdja sprpdja3 = sprpdja2;
-            sprpdja sprpdja4 = sprpdja3;
-            sprpdja3.cfr_renamed_11548(n);
-            String string = "";
-            String string2 = "";
-            boolean bl = true;
-            while (sprpdja4.cfr_renamed_3274() <= sprpdja2.cfr_renamed_806() - 8L) {
-                long l = sprmzo2.cfr_renamed_13220();
-                String string3 = new String(sprmzo2.cfr_renamed_13221(4));
-                if (bl) {
-                    string = string3;
-                    bl = false;
-                }
-                string2 = string3;
-                if (sprpdja2.cfr_renamed_3274() + (l & 0xFFFFFFFFL) + 4L > sprpdja2.cfr_renamed_806()) break;
-                sprpdja sprpdja5 = sprpdja2;
-                sprpdja4 = sprpdja5;
-                sprpdja5.cfr_renamed_11547((l & 0xFFFFFFFFL) + 4L, 1);
-            }
-            boolean bl2 = "IHDR".equals(string) && "IEND".equals(string2);
-            return bl2;
-        }
-        finally {
-            if (sprpdja2 != null) {
-                sprpdja2.cfr_renamed_2637();
-            }
-        }
-    }
+   @sprtea
+   public static boolean spr_u2547__u2507_/* $VF was: spr╇┇ */(byte[] abyte) {
+      sprpdja sprpdja = new sprpdja(abyte);
 
-    @sprtea
-    public static boolean cfr_renamed_13222(byte[] arg0) {
-        return new spryvo(arg0).cfr_renamed_13223();
-    }
+      try {
+         sprmzo sprmzo;
+         (sprmzo = new sprmzo(sprpdja)).spr_u201C__u2514_/* $VF was: spr“└ */();
+         int i = sprmzo.spr_u201C__u2514_/* $VF was: spr“└ */();
 
-    public sprmnn(int arg0, sprqt arg1, int arg2) {
-        super(arg0, arg1, arg2);
-    }
+         while ((i & 65535 & 65520) != 65472 || (i & 65535) == 65476 || (i & 65535) == 65484) {
+            switch (i) {
+               case 65504:
+               case 65505:
+               case 65506:
+               case 65517:
+               case 65518:
 
-    @Override
-    @sprtea
-    public boolean cfr_renamed_13224(byte[] arg0) {
-        switch (sprsto.cfr_renamed_13225(arg0)) {
-            case 5: {
-                while (false) {
-                }
-                return sprmnn.cfr_renamed_13217(arg0);
+                  return true;
+               case 65507:
+               case 65508:
+               case 65509:
+               case 65510:
+               case 65511:
+               case 65512:
+               case 65513:
+               case 65514:
+               case 65515:
+               case 65516:
+               default:
+                  int j = sprmzo.spr_u201C__u2514_/* $VF was: spr“└ */();
+                  sprpdja.spr_u2509__u2502_/* $VF was: spr┉│ */((j & 65535) - 2, 1);
+                  i = sprmzo.spr_u201C__u2514_/* $VF was: spr“└ */();
             }
-            case 6: {
-                return sprmnn.cfr_renamed_13219(arg0);
+         }
+      } finally {
+         if (sprpdja != null) {
+            sprpdja.spr_u222C__uFEFF__u2014_/* $VF was: spr∬﻿— */();
+         }
+      }
+
+      return false;
+   }
+
+   @sprtea
+   public static boolean spr_u250E__u2507_/* $VF was: spr┎┇ */(byte[] abyte) {
+      sprpdja sprpdjax = new sprpdja(abyte);
+
+      try {
+         sprmzo sprmzo = new sprmzo(sprpdjax);
+         byte b0 = 8;
+         sprpdja sprpdjax__local70_18 = sprpdjax;
+         sprpdjax__local70_18.spr_u25CF__u2501_/* $VF was: spr●━ */(b0);
+         String s = "";
+         String s1 = "";
+         boolean flag = true;
+
+         while (sprpdjax__local70_18.spr_u25A6_/* $VF was: spr▦ */() <= sprpdjax__local70_18.spr_u2031__u2013_/* $VF was: spr‱– */() - 8L) {
+            long i = sprmzo.spr_u00AC__u2518_/* $VF was: spr¬┘ */();
+            String s2 = new String(sprmzo.spr_u2522__u2517_/* $VF was: spr┢┗ */(4));
+            if (flag) {
+               s = s2;
+               flag = false;
             }
-            case 8: {
-                return sprmnn.cfr_renamed_13222(arg0);
+
+            s1 = s2;
+            if (sprpdjax__local70_18.spr_u25A6_/* $VF was: spr▦ */() + (i & 4294967295L) + 4L > sprpdjax__local70_18.spr_u2031__u2013_/* $VF was: spr‱– */()) {
+               break;
             }
-            default: {
-                return false;
-            }
-        }
-    }
+
+            sprpdjax__local70_18 = sprpdjax__local70_18;
+            sprpdjax__local70_18.spr_u2509__u2502_/* $VF was: spr┉│ */((i & 4294967295L) + 4L, 1);
+         }
+
+         return "IHDR".equals(s) && "IEND".equals(s1);
+      } finally {
+         if (sprpdjax != null) {
+            sprpdjax.spr_u222C__uFEFF__u2014_/* $VF was: spr∬﻿— */();
+         }
+      }
+   }
+
+   @sprtea
+   public static boolean spr_u2446__u2508_/* $VF was: spr⑆┈ */(byte[] abyte) {
+      return new spryvo(abyte).spr_u2121__u251B_/* $VF was: spr℡┛ */();
+   }
+
+   public sprmnn(int i, sprqt sprqt, int j) {
+      super(i, sprqt, j);
+   }
+
+   @sprtea
+   @Override
+   public boolean spr_u3181__u2507_/* $VF was: sprㆁ┇ */(byte[] abyte) {
+      switch (sprsto.spr_u253A__u251B_/* $VF was: spr┺┛ */(abyte)) {
+         case 5:
+
+            return spr_u2547__u2507_/* $VF was: spr╇┇ */(abyte);
+         case 6:
+            return spr_u250E__u2507_/* $VF was: spr┎┇ */(abyte);
+         case 7:
+         default:
+            return false;
+         case 8:
+            return spr_u2446__u2508_/* $VF was: spr⑆┈ */(abyte);
+      }
+   }
 }
-

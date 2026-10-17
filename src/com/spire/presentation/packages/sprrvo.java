@@ -1,49 +1,37 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
-
-import com.spire.presentation.packages.sprlwo;
-import com.spire.presentation.packages.sprqvo;
-import com.spire.presentation.packages.sprtea;
 
 @sprtea
 public class sprrvo {
-    private long cfr_renamed_2;
-    private long cfr_renamed_3;
-    private long cfr_renamed_4;
+   private long spr_u203C_;
+   private long spr_u201D_;
+   private long spr_u2031_;
 
-    @sprtea
-    public void cfr_renamed_17484(sprlwo arg0) {
-        arg0.cfr_renamed_16065(6);
-        sprqvo sprqvo2 = new sprqvo();
-        sprlwo sprlwo2 = arg0;
-        sprqvo2.cfr_renamed_17484(sprlwo2);
-        int n = (int)sprlwo2.cfr_renamed_14060().cfr_renamed_3274();
-        sprlwo2.cfr_renamed_13220();
-        sprlwo sprlwo3 = arg0;
-        sprlwo sprlwo4 = arg0;
-        sprlwo4.cfr_renamed_17518(sprlwo4);
-        sprrvo sprrvo2 = this;
-        sprrvo2.cfr_renamed_3 = arg0.cfr_renamed_13220();
-        sprrvo2.cfr_renamed_4 = arg0.cfr_renamed_13220();
-        this.cfr_renamed_2 = sprlwo3.cfr_renamed_13220();
-        sprlwo3.cfr_renamed_17487((int)(sprqvo2.cfr_renamed_806() & 0xFFFFFFFFL), n);
-    }
+   @sprtea
+   public void spr_uFEFF__u2014__u2517_/* $VF was: spr﻿—┗ */(sprlwo sprlwo) {
+      sprlwo.spr_u2046__u2514_/* $VF was: spr⁆└ */(6);
+      sprqvo sprqvo;
+      (sprqvo = new sprqvo()).spr_uFEFF__u2014__u2517_/* $VF was: spr﻿—┗ */(sprlwo);
+      int i = (int)sprlwo.spr_u251A__u250B_/* $VF was: spr┚┋ */().spr_u25A6_/* $VF was: spr▦ */();
+      sprlwo.spr_u00AC__u2518_/* $VF was: spr¬┘ */();
+      sprlwo.spr_u2553__u251A_/* $VF was: spr╓┚ */(sprlwo);
+      this.spr_u201D_ = sprlwo.spr_u00AC__u2518_/* $VF was: spr¬┘ */();
+      this.spr_u2031_ = sprlwo.spr_u00AC__u2518_/* $VF was: spr¬┘ */();
+      this.spr_u203C_ = sprlwo.spr_u00AC__u2518_/* $VF was: spr¬┘ */();
+      sprlwo.spr_u257A__u2517_/* $VF was: spr╺┗ */((int)(sprqvo.spr_u2031__u2013_/* $VF was: spr‱– */() & 4294967295L), i);
+   }
 
-    @sprtea
-    public long cfr_renamed_1942() {
-        return this.cfr_renamed_3;
-    }
+   @sprtea
+   public long spr_u222B__u00AC_/* $VF was: spr∫¬ */() {
+      return this.spr_u201D_;
+   }
 
-    @sprtea
-    public long cfr_renamed_17520() {
-        return this.cfr_renamed_2;
-    }
+   @sprtea
+   public long spr_u2155__u251A_/* $VF was: spr⅕┚ */() {
+      return this.spr_u203C_;
+   }
 
-    @sprtea
-    public long cfr_renamed_1452() {
-        return this.cfr_renamed_4;
-    }
+   @sprtea
+   public long spr_u2525__uFEFF__u2014_/* $VF was: spr┥﻿— */() {
+      return this.spr_u2031_;
+   }
 }
-

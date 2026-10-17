@@ -1,7 +1,5 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
+
 
 import com.spire.presentation.packages.spra;
 import com.spire.presentation.packages.sprbne;
@@ -10,6 +8,7 @@ import com.spire.presentation.packages.sprcae;
 import com.spire.presentation.packages.sprcge;
 import com.spire.presentation.packages.sprcje;
 import com.spire.presentation.packages.sprdbe;
+import com.spire.presentation.packages.sprdce;
 import com.spire.presentation.packages.sprfjb;
 import com.spire.presentation.packages.sprgle;
 import com.spire.presentation.packages.sprgmg;
@@ -21,6 +20,7 @@ import com.spire.presentation.packages.sprmee;
 import com.spire.presentation.packages.sprmma;
 import com.spire.presentation.packages.sprmra;
 import com.spire.presentation.packages.sprnpb;
+import com.spire.presentation.packages.sprok;
 import com.spire.presentation.packages.sprooc;
 import com.spire.presentation.packages.sprope;
 import com.spire.presentation.packages.sprpge;
@@ -39,11 +39,12 @@ import com.spire.presentation.packages.sprx;
 import com.spire.presentation.packages.sprzeo;
 import com.spire.presentation.packages.sprzfe;
 import com.spire.presentation.packages.sprzra;
+import java.io.OutputStream;
+import java.net.InetAddress;
+import java.net.UnknownHostException;
 import java.io.ByteArrayOutputStream;
 import java.io.IOException;
 import java.math.BigInteger;
-import java.net.InetAddress;
-import java.net.UnknownHostException;
 import java.security.InvalidKeyException;
 import java.security.NoSuchAlgorithmException;
 import java.security.NoSuchProviderException;
@@ -70,99 +71,630 @@ import java.util.List;
 import java.util.Set;
 import javax.security.auth.x500.X500Principal;
 
-public class sprbnb
-extends X509Certificate
-implements sprwb {
-    private sprcge cfr_renamed_91;
-    private sprwge cfr_renamed_0;
-    private boolean[] cfr_renamed_1;
-    private sprwb cfr_renamed_2;
-    private int cfr_renamed_3;
-    private boolean cfr_renamed_4;
+public class sprbnb extends X509Certificate implements sprwb {
+   private sprcge spr_u2018_;
+   private sprwge spr_u2020_;
+   private boolean[] spr_u2026_;
+   private sprwb spr_u203C_ = new sprooc();
+   private int spr_u201D_;
+   private boolean spr_u2031_;
 
-    public Collection getSubjectAlternativeNames() throws CertificateParsingException {
-        return sprbnb.cfr_renamed_368(this.cfr_renamed_2145(sprtie.cfr_renamed_107.cfr_renamed_19()));
-    }
+   @Override
+   public Collection getSubjectAlternativeNames() throws CertificateParsingException {
+      return spr_u2030__u201C_/* $VF was: spr‰“ */(this.spr_u2521__u2030_/* $VF was: spr┡‰ */(sprtie.spr_u2122_.spr_u2539__u2018_/* $VF was: spr┹‘ */()));
+   }
 
-    @Override
-    public void checkValidity(Date arg0) throws CertificateExpiredException, CertificateNotYetValidException {
-        if (arg0.getTime() > this.getNotAfter().getTime()) {
-            throw new CertificateExpiredException(new StringBuilder().insert(0, sprgmg.cfr_renamed_9("G>V/M=M8E/A{A#T2V>@{K5\u0004")).append(this.cfr_renamed_91.cfr_renamed_2146().cfr_renamed_2147()).toString());
-        }
-        if (arg0.getTime() < this.getNotBefore().getTime()) {
-            throw new CertificateNotYetValidException(new StringBuilder().insert(0, sprzeo.cfr_renamed_9("\tm\u0018|\u0003n\u0003k\u000b|\u000f(\u0004g\u001e(\u001ci\u0006a\u000e(\u001ea\u0006dJ")).append(this.cfr_renamed_91.cfr_renamed_2148().cfr_renamed_2147()).toString());
-        }
-    }
+   @Override
+   public void checkValidity(Date date) throws CertificateExpiredException, CertificateNotYetValidException {
+      if (date.getTime() > this.getNotAfter().getTime()) {
+         throw new CertificateExpiredException(
+            new StringBuilder()
+               .insert(0, sprgmg.spr_u2156__u201C_/* $VF was: spr⅖“ */("G>V/M=M8E/A{A#T2V>@{K5\u0004"))
+               .append(this.spr_u2018_.spr_u3180__u21A0_/* $VF was: sprㆀ↠ */().spr_u215E__u21A0_/* $VF was: spr⅞↠ */())
+               .toString()
+         );
+      }
 
-    /*
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    @Override
-    public X500Principal getSubjectX500Principal() {
-        try {
-            ByteArrayOutputStream byteArrayOutputStream = new ByteArrayOutputStream();
-            new sprope(byteArrayOutputStream).cfr_renamed_2149(this.cfr_renamed_91.cfr_renamed_1485());
-            return new X500Principal(byteArrayOutputStream.toByteArray());
-        }
-        catch (IOException iOException) {
-            throw new IllegalStateException(sprgmg.cfr_renamed_9("8E5\u0003/\u0004>J8K?A{M(W.A)\u0004\u001fj"));
-        }
-    }
+      if (date.getTime() < this.getNotBefore().getTime()) {
+         throw new CertificateNotYetValidException(
+            new StringBuilder()
+               .insert(0, sprzeo.spr_u2156__u201C_/* $VF was: spr⅖“ */("\tm\u0018|\u0003n\u0003k\u000b|\u000f(\u0004g\u001e(\u001ci\u0006a\u000e(\u001ea\u0006dJ"))
+               .append(this.spr_u2018_.spr_u215C__u21A0_/* $VF was: spr⅜↠ */().spr_u215E__u21A0_/* $VF was: spr⅞↠ */())
+               .toString()
+         );
+      }
+   }
 
-    @Override
-    public String getSigAlgOID() {
-        return this.cfr_renamed_91.cfr_renamed_89().cfr_renamed_593().cfr_renamed_19();
-    }
+   @Override
+   public X500Principal getSubjectX500Principal() {
+      try {
+         ByteArrayOutputStream bytearrayoutputstream = new ByteArrayOutputStream();
+         new sprope(bytearrayoutputstream).spr_u2158__u21C6_/* $VF was: spr⅘⇆ */(this.spr_u2018_.spr_u2019__u203B_/* $VF was: spr’※ */());
+         return new X500Principal(bytearrayoutputstream.toByteArray());
+      } catch (IOException ioexception) {
+         throw new IllegalStateException(sprgmg.spr_u2156__u201C_/* $VF was: spr⅖“ */("8E5\u0003/\u0004>J8K?A{M(W.A)\u0004\u001fj"));
+      }
+   }
 
-    /*
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    private static /* synthetic */ Collection cfr_renamed_368(byte[] arg0) throws CertificateParsingException {
+   @Override
+   public String getSigAlgOID() {
+      return this.spr_u2018_.spr_u2518__u203B_/* $VF was: spr┘※ */().spr_u250F_/* $VF was: spr┏ */().spr_u2539__u2018_/* $VF was: spr┹‘ */();
+   }
+
+   @Override
+   public byte[] getExtensionValue(String s) {
+      sprszd sprszd;
+      sprtie sprtie;
+      if ((sprszd = this.spr_u2018_.spr_u232D__u21AE_/* $VF was: spr⌭↮ */().spr_u25A1__u201D_/* $VF was: spr□” */()) != null
+         && (sprtie = sprszd.spr_u2530__u201D_/* $VF was: spr┰” */(new sprtzd(s))) != null) {
+         try {
+            return sprtie.spr_u2512__u21AE_/* $VF was: spr┒↮ */().spr_u2018_/* $VF was: spr‘ */();
+         } catch (Exception exception) {
+            throw new IllegalStateException(
+               new StringBuilder().insert(0, sprgmg.spr_u2156__u201C_/* $VF was: spr⅖“ */(">V)K)\u0004+E)W2J<\u0004")).append(exception.toString()).toString()
+            );
+         }
+      } else {
+         return null;
+      }
+   }
+
+   @Override
+   public PublicKey getPublicKey() {
+      try {
+         return sprbrb.spr_u322E__u20DE__u2046_/* $VF was: spr㈮⃞⁆ */(this.spr_u2018_.spr_u2503__u203B_/* $VF was: spr┃※ */());
+      } catch (IOException ioexception) {
+         return null;
+      }
+   }
+
+   @Override
+   public void spr_u2582__uFEFF__u2014_/* $VF was: spr▂﻿— */(sprtzd sprtzd, spra spra) {
+      this.spr_u203C_.spr_u2582__uFEFF__u2014_/* $VF was: spr▂﻿— */(sprtzd, spra);
+   }
+
+   @Override
+   public void checkValidity() throws CertificateExpiredException, CertificateNotYetValidException {
+      this.checkValidity(new Date());
+   }
+
+   @Override
+   public byte[] getSigAlgParams() {
+      if (this.spr_u2018_.spr_u2518__u203B_/* $VF was: spr┘※ */().spr_u25D1_/* $VF was: spr◑ */() != null) {
+         try {
+            return this.spr_u2018_.spr_u2518__u203B_/* $VF was: spr┘※ */().spr_u25D1_/* $VF was: spr◑ */().spr_u201C_/* $VF was: spr“ */().spr_u2339__u201C_/* $VF was: spr⌹“ */("DER");
+         } catch (IOException ioexception) {
+            return null;
+         }
+      } else {
+         return null;
+      }
+   }
+
+   @Override
+   public boolean hasUnsupportedCriticalExtension() {
+      sprszd sprszd;
+      if (this.getVersion() == 3 && (sprszd = this.spr_u2018_.spr_u232D__u21AE_/* $VF was: spr⌭↮ */().spr_u25A1__u201D_/* $VF was: spr□” */()) != null) {
+         Enumeration enumeration = sprszd.spr_u201C__u21C7_/* $VF was: spr“⇇ */();
+
+         label57:
+         while (true) {
+            for (Enumeration enumeration1 = enumeration; enumeration1.hasMoreElements(); enumeration1 = enumeration) {
+               sprtzd sprtzd;
+               String s;
+               if ((s = (sprtzd = (sprtzd)enumeration.nextElement()).spr_u2539__u2018_/* $VF was: spr┹‘ */()).equals(sprwmb.spr_u2046_)
+                  || s.equals(sprwmb.spr_u201C_)
+                  || s.equals(sprwmb.spr_u2026_)
+                  || s.equals(sprwmb.spr_u00AE_)
+                  || s.equals(sprwmb.spr_u00B6_)
+                  || s.equals(sprwmb.spr_u2022_)
+                  || s.equals(sprwmb.spr_u2020_)
+                  || s.equals(sprwmb.spr_uFE3B_)
+                  || s.equals(sprwmb.spr_u201D_)
+                  || s.equals(sprwmb.spr_u2122_)) {
+                  continue label57;
+               }
+
+               if (!s.equals(sprwmb.spr_u203B_)) {
+                  if (sprszd.spr_u2530__u201D_/* $VF was: spr┰” */(sprtzd).spr_u2013__u21C7_/* $VF was: spr–⇇ */()) {
+                     return true;
+                  }
+                  continue label57;
+               }
+            }
+
+            return false;
+         }
+      } else {
+         return false;
+      }
+   }
+
+   @Override
+   public boolean[] getIssuerUniqueID() {
+      sprmra sprmra;
+      if ((sprmra = this.spr_u2018_.spr_u232D__u21AE_/* $VF was: spr⌭↮ */().spr_u253D__u21AE_/* $VF was: spr┽↮ */()) != null) {
+         byte[] abyte;
+         boolean[] aboolean1 = new boolean[(abyte = sprmra.spr_u00A7__u00AC_/* $VF was: spr§¬ */()).length * 8 - sprmra.spr_u258C__uFEFF__u2014_/* $VF was: spr▌﻿— */()];
+         boolean flag = true;
+         boolean[] aboolean = aboolean1;
+
+         int i;
+         for (int j = i = 0; j != aboolean.length; j = ++i) {
+            aboolean[i] = (abyte[i / 8] & 128 >>> i % 8) != 0;
+         }
+
+         return aboolean;
+      } else {
+         return null;
+      }
+   }
+
+   @Override
+   public List getExtendedKeyUsage() throws CertificateParsingException {
+      byte[] abyte;
+      if ((abyte = this.spr_u2521__u2030_/* $VF was: spr┡‰ */("2.5.29.37")) != null) {
+         try {
+            sprbne sprbne = (sprbne)new sprgle(abyte).spr_u2500__uFEFF__u2014_/* $VF was: spr─﻿— */();
+            ArrayList arraylist = new ArrayList();
+
+            int i;
+            for (int j = i = 0; j != sprbne.spr_u2339_/* $VF was: spr⌹ */(); j = i) {
+               spra spra = sprbne.spr_u2026__u222B_/* $VF was: spr…∫ */(i);
+               i++;
+               arraylist.add(((sprtzd)spra).spr_u2539__u2018_/* $VF was: spr┹‘ */());
+            }
+
+            return Collections.unmodifiableList(arraylist);
+         } catch (Exception exception) {
+            throw new CertificateParsingException(
+               sprzeo.spr_u2156__u201C_/* $VF was: spr⅖“ */(
+                  "\u000fz\u0018g\u0018(\u001az\u0005k\u000f{\u0019a\u0004oJm\u0012|\u000ff\u000em\u000e(\u0001m\u0013(\u001f{\u000bo\u000f(\u000fp\u001em\u0004{\u0003g\u0004"
+               )
+            );
+         }
+      } else {
+         return null;
+      }
+   }
+
+   @Override
+   public X500Principal getIssuerX500Principal() {
+      try {
+         ByteArrayOutputStream bytearrayoutputstream = new ByteArrayOutputStream();
+         new sprope(bytearrayoutputstream).spr_u2158__u21C6_/* $VF was: spr⅘⇆ */(this.spr_u2018_.spr_u2022_/* $VF was: spr• */());
+         return new X500Principal(bytearrayoutputstream.toByteArray());
+      } catch (IOException ioexception) {
+         throw new IllegalStateException(sprgmg.spr_u2156__u201C_/* $VF was: spr⅖“ */("8E5\u0003/\u0004>J8K?A{M(W.A)\u0004\u001fj"));
+      }
+   }
+
+   @Override
+   public String getSigAlgName() {
+      Provider provider;
+      String s;
+      if ((provider = Security.getProvider("BC")) != null
+         && (s = provider.getProperty(sprzeo.spr_u2156__u201C_/* $VF was: spr⅖“ */("I\u0006oDI\u0006a\u000b{D[\u0003o\u0004i\u001e}\u0018mD") + this.getSigAlgOID()))
+            != null) {
+         return s;
+      }
+
+      Provider[] aprovider = Security.getProviders();
+
+      int i;
+      for (int j = i = 0; j != aprovider.length; j = ++i) {
+         String s1;
+         if ((
+               s1 = aprovider[i]
+                  .getProperty(
+                     new StringBuilder()
+                        .insert(0, sprgmg.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u001aH<\n\u001aH2E(\n\bM<J:P.V>\n"))
+                        .append(this.getSigAlgOID())
+                        .toString()
+                  )
+            )
+            != null) {
+            return s1;
+         }
+      }
+
+      return this.getSigAlgOID();
+   }
+
+   @Override
+   public Principal getIssuerDN() {
+      try {
+         return new sprfjb(spruhe.spr_u2531__u201C_/* $VF was: spr┱“ */(this.spr_u2018_.spr_u2022_/* $VF was: spr• */().spr_u2018_/* $VF was: spr‘ */()));
+      } catch (IOException ioexception) {
+         return null;
+      }
+   }
+
+   @Override
+   public Collection getIssuerAlternativeNames() throws CertificateParsingException {
+      return spr_u2030__u201C_/* $VF was: spr‰“ */(this.spr_u2521__u2030_/* $VF was: spr┡‰ */(sprtie.spr_u2042_.spr_u2539__u2018_/* $VF was: spr┹‘ */()));
+   }
+
+   @Override
+   public boolean equals(Object object) {
+      if (object == this) {
+         return true;
+      }
+
+      if (!(object instanceof Certificate)) {
+         return false;
+      }
+
+      Certificate certificate = (Certificate)object;
+
+      try {
+         byte[] abyte = this.getEncoded();
+         byte[] abyte1 = certificate.getEncoded();
+         return sprzra.spr_u2520__u201D_/* $VF was: spr┠” */(abyte, abyte1);
+      } catch (CertificateEncodingException certificateencodingexception) {
+         return false;
+      }
+   }
+
+   public sprbnb(sprcge sprcge) throws CertificateParsingException {
+      this.spr_u2018_ = sprcge;
+
+      try {
+         byte[] abyte;
+         if ((abyte = this.spr_u2521__u2030_/* $VF was: spr┡‰ */("2.5.29.19")) != null) {
+            this.spr_u2020_ = sprwge.spr_u2531__u201C_/* $VF was: spr┱“ */(sprvva.spr_u25D1__u2019_/* $VF was: spr◑’ */(abyte));
+         }
+      } catch (Exception exception1) {
+         throw new CertificateParsingException(
+            new StringBuilder()
+               .insert(0, sprzeo.spr_u2156__u201C_/* $VF was: spr⅖“ */("\ti\u0004f\u0005|Jk\u0005f\u0019|\u0018}\t|JJ\u000b{\u0003k)g\u0004{\u001ez\u000ba\u0004|\u00192J"))
+               .append(exception1)
+               .toString()
+         );
+      }
+
+      try {
+         byte[] abyte1;
+         if ((abyte1 = this.spr_u2521__u2030_/* $VF was: spr┡‰ */("2.5.29.15")) != null) {
+            sprmra sprmra;
+            byte[] abyte2;
+            int i = (abyte2 = (sprmra = com.spire.presentation.packages.sprmra.spr_u2531__u201C_/* $VF was: spr┱“ */(sprvva.spr_u25D1__u2019_/* $VF was: spr◑’ */(abyte1))).spr_u00A7__u00AC_/* $VF was: spr§¬ */()).length * 8
+               - sprmra.spr_u258C__uFEFF__u2014_/* $VF was: spr▌﻿— */();
+            boolean[] aboolean = new boolean[i < 9 ? 9 : i];
+            boolean flag = true;
+            this.spr_u2026_ = aboolean;
+
+            int j;
+            for (int k = j = 0; k != i; k = ++j) {
+               this.spr_u2026_[j] = (abyte2[j / 8] & 128 >>> j % 8) != 0;
+            }
+         } else {
+            this.spr_u2026_ = null;
+         }
+      } catch (Exception exception) {
+         throw new CertificateParsingException(
+            new StringBuilder().insert(0, sprgmg.spr_u2156__u201C_/* $VF was: spr⅖“ */("G:J5K/\u00048K5W/V.G/\u0004\u0010A\"q(E<Aa\u0004")).append(exception).toString()
+         );
+      }
+   }
+
+   @Override
+   public int getBasicConstraints() {
+      if (this.spr_u2020_ != null) {
+         if (this.spr_u2020_.spr_u2578__u21C7_/* $VF was: spr╸⇇ */()) {
+            return this.spr_u2020_.spr_u2524__u21C6_/* $VF was: spr┤⇆ */() == null ? Integer.MAX_VALUE : this.spr_u2020_.spr_u2524__u21C6_/* $VF was: spr┤⇆ */().intValue();
+         } else {
+            return -1;
+         }
+      } else {
+         return -1;
+      }
+   }
+
+   @Override
+   public synchronized int hashCode() {
+      boolean recoveredValue0 = this.spr_u2031_;
+      if ((recoveredValue0 ? 1 : 0) != 0) {
+         int recoveredValue1 = this.spr_u201D_;
+         return (int)(recoveredValue1);
+      } else {
+         int recoveredValue2 = this.spr_u257C__u2030_();
+         this.spr_u201D_ = recoveredValue2;
+         this.spr_u2031_ = ((1 & 1) != 0);
+         int recoveredValue3 = this.spr_u201D_;
+         return (int)(recoveredValue3);
+      }
+   }
+
+   @Override
+   public final void verify(PublicKey publickey) throws CertificateException, NoSuchAlgorithmException, InvalidKeyException, NoSuchProviderException, SignatureException {
+      String s = sprnpb.spr_u2529__u2042_/* $VF was: spr┩⁂ */(this.spr_u2018_.spr_u2518__u203B_/* $VF was: spr┘※ */());
+
+      Signature signature;
+      sprbnb sprbnb;
+      label14: {
+         try {
+            signature = Signature.getInstance(s, "BC");
+         } catch (Exception exception) {
+            signature = Signature.getInstance(s);
+            sprbnb = this;
+            break label14;
+         }
+
+         sprbnb = this;
+      }
+
+      sprbnb.spr_u257E__u2030_/* $VF was: spr╾‰ */(publickey, signature);
+   }
+
+   @Override
+   public boolean[] getSubjectUniqueID() {
+      sprmra sprmra;
+      if ((sprmra = this.spr_u2018_.spr_u232D__u21AE_/* $VF was: spr⌭↮ */().spr_u2120__u21AE_/* $VF was: spr℠↮ */()) != null) {
+         byte[] abyte;
+         boolean[] aboolean1 = new boolean[(abyte = sprmra.spr_u00A7__u00AC_/* $VF was: spr§¬ */()).length * 8 - sprmra.spr_u258C__uFEFF__u2014_/* $VF was: spr▌﻿— */()];
+         boolean flag = true;
+         boolean[] aboolean = aboolean1;
+
+         int i;
+         for (int j = i = 0; j != aboolean.length; j = ++i) {
+            aboolean[i] = (abyte[i / 8] & 128 >>> i % 8) != 0;
+         }
+
+         return aboolean;
+      } else {
+         return null;
+      }
+   }
+
+   @Override
+   public byte[] getSignature() {
+      return this.spr_u2018_.spr_u2046_/* $VF was: spr⁆ */().spr_u00A7__u00AC_/* $VF was: spr§¬ */();
+   }
+
+   @Override
+   public spra spr_u2523_/* $VF was: spr┣ */(sprtzd sprtzd) {
+      return this.spr_u203C_.spr_u2523_/* $VF was: spr┣ */(sprtzd);
+   }
+
+   @Override
+   public Date getNotBefore() {
+      return this.spr_u2018_.spr_u215C__u21A0_/* $VF was: spr⅜↠ */().spr_u2557__u2031_/* $VF was: spr╗‱ */();
+   }
+
+   @Override
+   public Set getNonCriticalExtensionOIDs() {
+      if (this.getVersion() == 3) {
+         HashSet hashset = new HashSet();
+         sprszd sprszd;
+         if ((sprszd = this.spr_u2018_.spr_u232D__u21AE_/* $VF was: spr⌭↮ */().spr_u25A1__u201D_/* $VF was: spr□” */()) != null) {
+            Enumeration enumeration = sprszd.spr_u201C__u21C7_/* $VF was: spr“⇇ */();
+
+            while (enumeration.hasMoreElements()) {
+               sprtzd sprtzd = (sprtzd)enumeration.nextElement();
+               if (!sprszd.spr_u2530__u201D_/* $VF was: spr┰” */(sprtzd).spr_u2013__u21C7_/* $VF was: spr–⇇ */()) {
+                  hashset.add(sprtzd.spr_u2539__u2018_/* $VF was: spr┹‘ */());
+               }
+            }
+
+            return hashset;
+         }
+      }
+
+      return null;
+   }
+
+   @Override
+   public byte[] getEncoded() throws CertificateEncodingException {
+      try {
+         return this.spr_u2018_.spr_u2339__u201C_/* $VF was: spr⌹“ */("DER");
+      } catch (IOException ioexception) {
+         throw new CertificateEncodingException(ioexception.toString());
+      }
+   }
+
+   @Override
+   public int getVersion() {
+      return this.spr_u2018_.spr_u2546__u21AE_/* $VF was: spr╆↮ */();
+   }
+
+   @Override
+   public String toString() {
+      StringBuffer stringbuffer = new StringBuffer();
+      String s = System.getProperty(sprzeo.spr_u2156__u201C_/* $VF was: spr⅖“ */("d\u0003f\u000f&\u0019m\u001ai\u0018i\u001eg\u0018"));
+      stringbuffer.append(sprgmg.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u0004{\u007fky{\u0004{\u0004{\u0004{\u0004{r>V(M4Ja\u0004")).append(this.getVersion()).append(s);
+      stringbuffer.append(sprzeo.spr_u2156__u201C_/* $VF was: spr⅖“ */("J(J(J(J(J[\u000fz\u0003i\u0006F\u001fe\bm\u00182J")).append(this.getSerialNumber()).append(s);
+      stringbuffer.append(sprgmg.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u0004{\u0004{\u0004{\u0004{\u0004{\u0004{\u0004\u0012W(Q>V\u001fja\u0004"))
+         .append(this.getIssuerDN())
+         .append(s);
+      stringbuffer.append(sprzeo.spr_u2156__u201C_/* $VF was: spr⅖“ */("J(J(J(J(J(J[\u001ei\u0018|JL\u000b|\u000f2J")).append(this.getNotBefore()).append(s);
+      stringbuffer.append(sprgmg.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u0004{\u0004{\u0004{\u0004{\u0004{\u0004\u001dM5E7\u0004\u001fE/Aa\u0004"))
+         .append(this.getNotAfter())
+         .append(s);
+      stringbuffer.append(sprzeo.spr_u2156__u201C_/* $VF was: spr⅖“ */("J(J(J(J(J(J(9}\bb\u000fk\u001eL$2J")).append(this.getSubjectDN()).append(s);
+      stringbuffer.append(sprgmg.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u0004{\u0004{\u0004{\u0004{\u0004{\u0004\u000bQ9H2G{o>]a\u0004"))
+         .append(this.getPublicKey())
+         .append(s);
+      stringbuffer.append(sprzeo.spr_u2156__u201C_/* $VF was: spr⅖“ */("J(9a\rf\u000b|\u001fz\u000f(+d\rg\u0018a\u001e`\u00072J")).append(this.getSigAlgName()).append(s);
+      byte[] abyte = this.getSignature();
+      stringbuffer.append(sprgmg.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u0004{\u0004{\u0004{\u0004{\u0004{\u0004{w2C5E/Q)Aa\u0004"))
+         .append(new String(sprmma.spr_u233B__u201D_/* $VF was: spr⌻” */(abyte, 0, 20)))
+         .append(s);
+      byte b0 = 20;
+
+      for (byte b1 = b0; b1 < abyte.length; b1 = b0) {
+         if (b0 < abyte.length - 20) {
+            stringbuffer.append(sprzeo.spr_u2156__u201C_/* $VF was: spr⅖“ */("J(J(J(J(J(J(J(J(J(J(J(J"))
+               .append(new String(sprmma.spr_u233B__u201D_/* $VF was: spr⌻” */(abyte, b0, 20)))
+               .append(s);
+         } else {
+            stringbuffer.append(sprgmg.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u0004{\u0004{\u0004{\u0004{\u0004{\u0004{\u0004{\u0004{\u0004{\u0004{\u0004{\u0004"))
+               .append(new String(sprmma.spr_u233B__u201D_/* $VF was: spr⌻” */(abyte, b0, abyte.length - b0)))
+               .append(s);
+         }
+
+         b0 += 20;
+      }
+
+      sprszd sprszd;
+      if ((sprszd = this.spr_u2018_.spr_u232D__u21AE_/* $VF was: spr⌭↮ */().spr_u25A1__u201D_/* $VF was: spr□” */()) != null) {
+         Enumeration enumeration;
+         if ((enumeration = sprszd.spr_u201C__u21C7_/* $VF was: spr“⇇ */()).hasMoreElements()) {
+            stringbuffer.append(sprzeo.spr_u2156__u201C_/* $VF was: spr⅖“ */("(J(J(J(/p\u001em\u0004{\u0003g\u0004{P(`"));
+         }
+
+         while (enumeration.hasMoreElements()) {
+            sprtzd sprtzd = (sprtzd)enumeration.nextElement();
+            sprtie sprtie;
+            if ((sprtie = sprszd.spr_u2530__u201D_/* $VF was: spr┰” */(sprtzd)).spr_u2512__u21AE_/* $VF was: spr┒↮ */() != null) {
+               byte[] abyte1 = sprtie.spr_u2512__u21AE_/* $VF was: spr┒↮ */().spr_u222D__u21C6_/* $VF was: spr∭⇆ */();
+               sprgle sprgle = new sprgle(abyte1);
+               stringbuffer.append(sprgmg.spr_u2156__u201C_/* $VF was: spr⅖“ */("{\u0004{\u0004{\u0004{\u0004{\u0004{\u0004{\u0004{\u0004{\u0004{\u0004{\u0004{G)M/M8E7\f"))
+                  .append(sprtie.spr_u2013__u21C7_/* $VF was: spr–⇇ */())
+                  .append(sprzeo.spr_u2156__u201C_/* $VF was: spr⅖“ */("!J"));
+
+               try {
+                  if (sprtzd.equals(sprtie.spr_u2013_)) {
+                     stringbuffer.append(sprwge.spr_u2531__u201C_/* $VF was: spr┱“ */(sprgle.spr_u2500__uFEFF__u2014_/* $VF was: spr─﻿— */())).append(s);
+                  } else if (sprtzd.equals(sprtie.spr_u222E_)) {
+                     stringbuffer.append(sprzfe.spr_u2531__u201C_/* $VF was: spr┱“ */(sprgle.spr_u2500__uFEFF__u2014_/* $VF was: spr─﻿— */())).append(s);
+                  } else if (sprtzd.equals(sprrf.spr_u2122_)) {
+                     stringbuffer.append(new sprpge((sprmra)sprgle.spr_u2500__uFEFF__u2014_/* $VF was: spr─﻿— */())).append(s);
+                  } else if (sprtzd.equals(sprrf.spr_u2026_)) {
+                     stringbuffer.append(new sprhge((sprcae)sprgle.spr_u2500__uFEFF__u2014_/* $VF was: spr─﻿— */())).append(s);
+                  } else if (sprtzd.equals(sprrf.spr_u00AE_)) {
+                     stringbuffer.append(new sprdbe((sprcae)sprgle.spr_u2500__uFEFF__u2014_/* $VF was: spr─﻿— */())).append(s);
+                  } else {
+                     stringbuffer.append(sprtzd.spr_u2539__u2018_/* $VF was: spr┹‘ */());
+                     stringbuffer.append(sprgmg.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u0004-E7Q>\u0004f\u0004"))
+                        .append(sprcje.spr_u251D__u21C7_/* $VF was: spr┝⇇ */(sprgle.spr_u2500__uFEFF__u2014_/* $VF was: spr─﻿— */()))
+                        .append(s);
+                  }
+               } catch (Exception exception) {
+                  stringbuffer.append(sprtzd.spr_u2539__u2018_/* $VF was: spr┹‘ */());
+                  stringbuffer.append(sprzeo.spr_u2156__u201C_/* $VF was: spr⅖“ */("J~\u000bd\u001fmJ5J"))
+                     .append(sprgmg.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u000eq\u000eq\u000e"))
+                     .append(s);
+               }
+            } else {
+               stringbuffer.append(s);
+            }
+         }
+      }
+
+      return stringbuffer.toString();
+   }
+
+   @Override
+   public BigInteger getSerialNumber() {
+      return this.spr_u2018_.spr_u00AC_/* $VF was: spr¬ */().spr_u2540_/* $VF was: spr╀ */();
+   }
+
+   @Override
+   public Enumeration spr_u2109_/* $VF was: spr℉ */() {
+      return this.spr_u203C_.spr_u2109_/* $VF was: spr℉ */();
+   }
+
+   @Override
+   public Date getNotAfter() {
+      return this.spr_u2018_.spr_u3180__u21A0_/* $VF was: sprㆀ↠ */().spr_u2557__u2031_/* $VF was: spr╗‱ */();
+   }
+
+   @Override
+   public byte[] getTBSCertificate() throws CertificateEncodingException {
+      try {
+         return this.spr_u2018_.spr_u232D__u21AE_/* $VF was: spr⌭↮ */().spr_u2339__u201C_/* $VF was: spr⌹“ */("DER");
+      } catch (IOException ioexception) {
+         throw new CertificateEncodingException(ioexception.toString());
+      }
+   }
+
+   @Override
+   public Set getCriticalExtensionOIDs() {
+      if (this.getVersion() == 3) {
+         HashSet hashset = new HashSet();
+         sprszd sprszd;
+         if ((sprszd = this.spr_u2018_.spr_u232D__u21AE_/* $VF was: spr⌭↮ */().spr_u25A1__u201D_/* $VF was: spr□” */()) != null) {
+            Enumeration enumeration = sprszd.spr_u201C__u21C7_/* $VF was: spr“⇇ */();
+
+            while (enumeration.hasMoreElements()) {
+               sprtzd sprtzd = (sprtzd)enumeration.nextElement();
+               if (sprszd.spr_u2530__u201D_/* $VF was: spr┰” */(sprtzd).spr_u2013__u21C7_/* $VF was: spr–⇇ */()) {
+                  hashset.add(sprtzd.spr_u2539__u2018_/* $VF was: spr┹‘ */());
+               }
+            }
+
+            return hashset;
+         }
+      }
+
+      return null;
+   }
+
+   @Override
+   public boolean[] getKeyUsage() {
+      return this.spr_u2026_;
+   }
+
+   @Override
+   public final void verify(PublicKey publickey, String s) throws CertificateException, NoSuchAlgorithmException, InvalidKeyException, NoSuchProviderException, SignatureException {
+      Signature signature = Signature.getInstance(sprnpb.spr_u2529__u2042_/* $VF was: spr┩⁂ */(this.spr_u2018_.spr_u2518__u203B_/* $VF was: spr┘※ */()), s);
+      this.spr_u257E__u2030_/* $VF was: spr╾‰ */(publickey, signature);
+   }
+
+   @Override
+   public Principal getSubjectDN() {
+      return new sprfjb(spruhe.spr_u2531__u201C_/* $VF was: spr┱“ */(this.spr_u2018_.spr_u2019__u203B_/* $VF was: spr’※ */().spr_u201C_/* $VF was: spr“ */()));
+   }
+
+   private byte[] spr_u2521__u2030_(String arg0) {
+      sprszd var2;
+      sprtie var3;
+      return (var2 = this.spr_u2018_.spr_u232D__u21AE_().spr_u25A1__u201D_()) != null && (var3 = var2.spr_u2530__u201D_(new sprtzd(arg0))) != null ? var3.spr_u2512__u21AE_().spr_u222D__u21C6_() : null;
+   }
+
+   private static /* synthetic */ Collection spr_u2030__u201C_(byte[] arg0) throws CertificateParsingException {
         if (arg0 == null) {
             return null;
         }
         try {
             Enumeration enumeration;
             ArrayList arrayList = new ArrayList();
-            Enumeration enumeration2 = enumeration = sprbne.cfr_renamed_23(arg0).cfr_renamed_329();
+            Enumeration enumeration2 = enumeration = sprbne.spr_u2531__u201C_((Object)arg0).spr_u2532__u222B_();
             block11: while (enumeration2.hasMoreElements()) {
                 ArrayList arrayList2;
-                sprmee sprmee2 = sprmee.cfr_renamed_23(enumeration.nextElement());
+                sprmee sprmee2 = sprmee.spr_u2531__u201C_(enumeration.nextElement());
                 ArrayList<Object> arrayList3 = new ArrayList<Object>();
                 sprmee sprmee3 = sprmee2;
-                arrayList3.add(spriwa.cfr_renamed_279(sprmee3.cfr_renamed_312()));
-                switch (sprmee3.cfr_renamed_312()) {
+                arrayList3.add(spriwa.spr_u2449__u201D_((int)sprmee3.spr_u2502__uFEFF__u2014_()));
+                switch (sprmee3.spr_u2502__uFEFF__u2014_()) {
                     case 0: 
                     case 3: 
                     case 5: {
-                        arrayList3.add(sprmee2.cfr_renamed_91());
+                        arrayList3.add(sprmee2.spr_u2018_());
                         arrayList2 = arrayList;
                         break;
                     }
                     case 4: {
-                        arrayList3.add(spruhe.cfr_renamed_2150(sprqce.cfr_renamed_287, sprmee2.cfr_renamed_313()).toString());
+                        arrayList3.add(spruhe.spr_u257E__u21C7_((sprok)sprqce.spr_u224C_, (Object)sprmee2.spr_u232D__uFEFF__u2014_()).toString());
                         arrayList2 = arrayList;
                         break;
                     }
                     case 1: 
                     case 2: 
                     case 6: {
-                        arrayList3.add(((sprx)((Object)sprmee2.cfr_renamed_313())).cfr_renamed_314());
+                        arrayList3.add(((sprx)sprmee2.spr_u232D__uFEFF__u2014_()).spr_u2327_());
                         arrayList2 = arrayList;
                         break;
                     }
                     case 8: {
-                        arrayList3.add(sprtzd.cfr_renamed_23(sprmee2.cfr_renamed_313()).cfr_renamed_19());
+                        arrayList3.add(sprtzd.spr_u2531__u201C_((Object)sprmee2.spr_u232D__uFEFF__u2014_()).spr_u2539__u2018_());
                         arrayList2 = arrayList;
                         break;
                     }
                     case 7: {
                         String string;
-                        byte[] byArray = sprlqe.cfr_renamed_23(sprmee2.cfr_renamed_313()).cfr_renamed_186();
+                        byte[] byArray = sprlqe.spr_u2531__u201C_((Object)sprmee2.spr_u232D__uFEFF__u2014_()).spr_u222D__u21C6_();
                         try {
                             string = InetAddress.getByAddress(byArray).getHostAddress();
                         }
@@ -175,7 +707,7 @@ implements sprwb {
                         break;
                     }
                     default: {
-                        throw new IOException(new StringBuilder().insert(0, sprzeo.cfr_renamed_9("J\u000blJ|\u000boJf\u001fe\bm\u00182J")).append(sprmee2.cfr_renamed_312()).toString());
+                        throw new IOException(new StringBuilder().insert(0, sprzeo.spr_u2156__u201C_((String)"J\u000blJ|\u000boJf\u001fe\bm\u00182J")).append(sprmee2.spr_u2502__uFEFF__u2014_()).toString());
                     }
                 }
                 arrayList2.add(Collections.unmodifiableList(arrayList3));
@@ -191,585 +723,113 @@ implements sprwb {
         }
     }
 
-    /*
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    @Override
-    public byte[] getExtensionValue(String arg0) {
-        sprszd sprszd2 = this.cfr_renamed_91.cfr_renamed_2151().cfr_renamed_98();
-        if (sprszd2 != null) {
-            sprtie sprtie2 = sprszd2.cfr_renamed_100(new sprtzd(arg0));
-            if (sprtie2 != null) {
-                try {
-                    return sprtie2.cfr_renamed_103().cfr_renamed_91();
-                }
-                catch (Exception exception) {
-                    throw new IllegalStateException(new StringBuilder().insert(0, sprgmg.cfr_renamed_9(">V)K)\u0004+E)W2J<\u0004")).append(exception.toString()).toString());
-                }
-            }
-        }
-        return null;
-    }
 
-    private /* synthetic */ byte[] cfr_renamed_2145(String arg0) {
-        sprszd sprszd2 = this.cfr_renamed_91.cfr_renamed_2151().cfr_renamed_98();
-        if (sprszd2 != null) {
-            sprtie sprtie2 = sprszd2.cfr_renamed_100(new sprtzd(arg0));
-            if (sprtie2 != null) {
-                return sprtie2.cfr_renamed_103().cfr_renamed_186();
-            }
-        }
-        return null;
-    }
+       private void spr_u257E__u2030_(java.security.PublicKey arg0, java.security.Signature arg1) throws java.security.cert.CertificateException, java.security.NoSuchAlgorithmException, java.security.SignatureException, java.security.InvalidKeyException {
+      com.spire.presentation.packages.sprcge recoveredValue0 = ((com.spire.presentation.packages.sprbnb)(this)).spr_u2018_;
+      com.spire.presentation.packages.sprije recoveredValue1 = ((com.spire.presentation.packages.sprcge)(recoveredValue0)).spr_u2518__u203B_();
+      com.spire.presentation.packages.sprcge recoveredValue2 = ((com.spire.presentation.packages.sprbnb)(this)).spr_u2018_;
+      com.spire.presentation.packages.sprbee recoveredValue3 = ((com.spire.presentation.packages.sprcge)(recoveredValue2)).spr_u232D__u21AE_();
+      com.spire.presentation.packages.sprije recoveredValue4 = ((com.spire.presentation.packages.sprbee)(recoveredValue3)).spr_u2046_();
+      boolean recoveredValue5 = this.spr_u2536__u2030_((com.spire.presentation.packages.sprije)(recoveredValue1), (com.spire.presentation.packages.sprije)(recoveredValue4));
+      if (!((recoveredValue5 ? 1 : 0) != 0)) {
+         java.security.cert.CertificateException recoveredValue9 = new java.security.cert.CertificateException((java.lang.String)((com.spire.presentation.packages.sprzeo.spr_u2156__u201C_((java.lang.String)(("{\u0003o\u0004i\u001e}\u0018mJi\u0006o\u0005z\u0003|\u0002eJa\u0004(>J9(\tm\u0018|Jf\u0005|J{\u000be\u000f(\u000b{Jg\u001f|\u000fzJk\u000fz\u001e"))))));
+         throw recoveredValue9;
+      }
+      com.spire.presentation.packages.sprcge recoveredValue10 = ((com.spire.presentation.packages.sprbnb)(this)).spr_u2018_;
+      com.spire.presentation.packages.sprije recoveredValue11 = ((com.spire.presentation.packages.sprcge)(recoveredValue10)).spr_u2518__u203B_();
+      com.spire.presentation.packages.spra recoveredValue12 = ((com.spire.presentation.packages.sprije)(recoveredValue11)).spr_u25D1_();
+      com.spire.presentation.packages.spra recoveredValue13 = recoveredValue12;
+      com.spire.presentation.packages.sprnpb.spr_u203B__u2031_((java.security.Signature)(arg1), (com.spire.presentation.packages.spra)(recoveredValue13));
+      ((java.security.Signature)(arg1)).initVerify((java.security.PublicKey)(arg0));
+      byte[] recoveredValue14 = ((com.spire.presentation.packages.sprbnb)(this)).getTBSCertificate();
+      ((java.security.Signature)(arg1)).update((byte[])(recoveredValue14));
+      byte[] recoveredValue15 = ((com.spire.presentation.packages.sprbnb)(this)).getSignature();
+      boolean recoveredValue16 = ((java.security.Signature)(arg1)).verify((byte[])(recoveredValue15));
+      if (!((recoveredValue16 ? 1 : 0) != 0)) {
+         java.security.SignatureException recoveredValue20 = new java.security.SignatureException((java.lang.String)((com.spire.presentation.packages.sprgmg.spr_u2156__u201C_((java.lang.String)(("G>V/M=M8E/A{@4A(\u00045K/\u0004-A)M=]{S2P3\u0004(Q+T7M>@{O>]"))))));
+         throw recoveredValue20;
+      }
+      return;
+   }
 
-    /*
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    @Override
-    public PublicKey getPublicKey() {
-        try {
-            return sprbrb.cfr_renamed_1255(this.cfr_renamed_91.cfr_renamed_1489());
-        }
-        catch (IOException iOException) {
-            return null;
-        }
-    }
-
-    @Override
-    public void cfr_renamed_2152(sprtzd arg0, spra arg1) {
-        this.cfr_renamed_2.cfr_renamed_2152(arg0, arg1);
-    }
-
-    @Override
-    public void checkValidity() throws CertificateExpiredException, CertificateNotYetValidException {
-        this.checkValidity(new Date());
-    }
-
-    /*
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    @Override
-    public byte[] getSigAlgParams() {
-        if (this.cfr_renamed_91.cfr_renamed_89().cfr_renamed_284() == null) {
-            return null;
-        }
-        try {
-            return this.cfr_renamed_91.cfr_renamed_89().cfr_renamed_284().cfr_renamed_119().cfr_renamed_104("DER");
-        }
-        catch (IOException iOException) {
-            return null;
-        }
-    }
-
-    /*
-     * Enabled force condition propagation
-     * Lifted jumps to return sites
-     */
-    @Override
-    public boolean hasUnsupportedCriticalExtension() {
-        sprszd sprszd2;
-        if (this.getVersion() != 3 || (sprszd2 = this.cfr_renamed_91.cfr_renamed_2151().cfr_renamed_98()) == null) return false;
-        Enumeration enumeration = sprszd2.cfr_renamed_99();
-        block0: while (true) {
-            Enumeration enumeration2 = enumeration;
-            while (enumeration2.hasMoreElements()) {
-                sprtzd sprtzd2 = (sprtzd)enumeration.nextElement();
-                String string = sprtzd2.cfr_renamed_19();
-                if (string.equals(sprwmb.cfr_renamed_79) || string.equals(sprwmb.cfr_renamed_119) || string.equals(sprwmb.cfr_renamed_1) || string.equals(sprwmb.cfr_renamed_93) || string.equals(sprwmb.cfr_renamed_112) || string.equals(sprwmb.cfr_renamed_102) || string.equals(sprwmb.cfr_renamed_0) || string.equals(sprwmb.cfr_renamed_96) || string.equals(sprwmb.cfr_renamed_3) || string.equals(sprwmb.cfr_renamed_107)) continue block0;
-                if (string.equals(sprwmb.cfr_renamed_105)) {
-                    enumeration2 = enumeration;
-                    continue;
-                }
-                if (sprszd2.cfr_renamed_100(sprtzd2).cfr_renamed_101()) return true;
-                continue block0;
-            }
-            break;
-        }
-        return false;
-    }
-
-    @Override
-    public boolean[] getIssuerUniqueID() {
-        sprmra sprmra2 = this.cfr_renamed_91.cfr_renamed_2151().cfr_renamed_2153();
-        if (sprmra2 != null) {
-            int n;
-            byte[] byArray = sprmra2.cfr_renamed_81();
-            boolean[] blArray = new boolean[byArray.length * 8 - sprmra2.cfr_renamed_106()];
-            int n2 = n = 0;
-            while (n2 != blArray.length) {
-                int n3 = n;
-                blArray[n3] = (byArray[n / 8] & 128 >>> n3 % 8) != 0;
-                n2 = ++n;
-            }
-            return blArray;
-        }
-        return null;
-    }
-
-    /*
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    public List getExtendedKeyUsage() throws CertificateParsingException {
-        byte[] byArray = this.cfr_renamed_2145("2.5.29.37");
-        if (byArray == null) {
-            return null;
-        }
-        try {
-            int n;
-            sprgle sprgle2 = new sprgle(byArray);
-            sprbne sprbne2 = (sprbne)sprgle2.cfr_renamed_24();
-            ArrayList<String> arrayList = new ArrayList<String>();
-            int n2 = n = 0;
-            while (true) {
-                if (n2 == sprbne2.cfr_renamed_84()) {
-                    return Collections.unmodifiableList(arrayList);
-                }
-                spra spra2 = sprbne2.cfr_renamed_85(n);
-                arrayList.add(((sprtzd)spra2).cfr_renamed_19());
-                n2 = ++n;
-            }
-        }
-        catch (Exception exception) {
-            throw new CertificateParsingException(sprzeo.cfr_renamed_9("\u000fz\u0018g\u0018(\u001az\u0005k\u000f{\u0019a\u0004oJm\u0012|\u000ff\u000em\u000e(\u0001m\u0013(\u001f{\u000bo\u000f(\u000fp\u001em\u0004{\u0003g\u0004"));
-        }
-    }
-
-    /*
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    @Override
-    public X500Principal getIssuerX500Principal() {
-        try {
-            ByteArrayOutputStream byteArrayOutputStream = new ByteArrayOutputStream();
-            new sprope(byteArrayOutputStream).cfr_renamed_2149(this.cfr_renamed_91.cfr_renamed_102());
-            return new X500Principal(byteArrayOutputStream.toByteArray());
-        }
-        catch (IOException iOException) {
-            throw new IllegalStateException(sprgmg.cfr_renamed_9("8E5\u0003/\u0004>J8K?A{M(W.A)\u0004\u001fj"));
-        }
-    }
-
-    @Override
-    public String getSigAlgName() {
-        int n;
-        Object object;
-        Provider provider = Security.getProvider("BC");
-        if (provider != null) {
-            object = provider.getProperty(sprzeo.cfr_renamed_9("I\u0006oDI\u0006a\u000b{D[\u0003o\u0004i\u001e}\u0018mD") + this.getSigAlgOID());
-            if (object != null) {
-                return object;
-            }
-        }
-        object = Security.getProviders();
-        int n2 = n = 0;
-        while (n2 != ((Provider[])object).length) {
-            String string = object[n].getProperty(new StringBuilder().insert(0, sprgmg.cfr_renamed_9("\u001aH<\n\u001aH2E(\n\bM<J:P.V>\n")).append(this.getSigAlgOID()).toString());
-            if (string != null) {
-                return string;
-            }
-            n2 = ++n;
-        }
-        return this.getSigAlgOID();
-    }
-
-    /*
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    @Override
-    public Principal getIssuerDN() {
-        try {
-            return new sprfjb(spruhe.cfr_renamed_23(this.cfr_renamed_91.cfr_renamed_102().cfr_renamed_91()));
-        }
-        catch (IOException iOException) {
-            return null;
-        }
-    }
-
-    public Collection getIssuerAlternativeNames() throws CertificateParsingException {
-        return sprbnb.cfr_renamed_368(this.cfr_renamed_2145(sprtie.cfr_renamed_82.cfr_renamed_19()));
-    }
-
-    @Override
-    public boolean equals(Object arg0) {
-        if (arg0 == this) {
-            return true;
-        }
-        if (!(arg0 instanceof Certificate)) {
-            return false;
-        }
-        Certificate certificate = (Certificate)arg0;
-        try {
-            byte[] byArray = this.getEncoded();
-            byte[] byArray2 = certificate.getEncoded();
-            return sprzra.cfr_renamed_92(byArray, byArray2);
-        }
-        catch (CertificateEncodingException certificateEncodingException) {
-            return false;
-        }
-    }
-
-    /*
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    public sprbnb(sprcge sprcge2) throws CertificateParsingException {
-        byte[] byArray;
-        sprbnb sprbnb2 = this;
-        this.cfr_renamed_2 = new sprooc();
-        this.cfr_renamed_91 = sprcge2;
-        try {
-            byArray = this.cfr_renamed_2145("2.5.29.19");
-            if (byArray != null) {
-                this.cfr_renamed_0 = sprwge.cfr_renamed_23(sprvva.cfr_renamed_184(byArray));
-            }
-        }
-        catch (Exception exception) {
-            throw new CertificateParsingException(new StringBuilder().insert(0, sprzeo.cfr_renamed_9("\ti\u0004f\u0005|Jk\u0005f\u0019|\u0018}\t|JJ\u000b{\u0003k)g\u0004{\u001ez\u000ba\u0004|\u00192J")).append(exception).toString());
-        }
-        try {
-            int n;
-            byArray = this.cfr_renamed_2145("2.5.29.15");
-            if (byArray == null) {
-                this.cfr_renamed_1 = null;
-                return;
-            }
-            sprmra sprmra2 = sprmra.cfr_renamed_23(sprvva.cfr_renamed_184(byArray));
-            int n2 = (byArray = sprmra2.cfr_renamed_81()).length * 8 - sprmra2.cfr_renamed_106();
-            this.cfr_renamed_1 = new boolean[n2 < 9 ? 9 : n2];
-            int n3 = n = 0;
-            while (n3 != n2) {
-                int n4 = n;
-                this.cfr_renamed_1[n4] = (byArray[n / 8] & 128 >>> n4 % 8) != 0;
-                n3 = ++n;
-            }
-            return;
-        }
-        catch (Exception exception) {
-            throw new CertificateParsingException(new StringBuilder().insert(0, sprgmg.cfr_renamed_9("G:J5K/\u00048K5W/V.G/\u0004\u0010A\"q(E<Aa\u0004")).append(exception).toString());
-        }
-    }
-
-    @Override
-    public int getBasicConstraints() {
-        if (this.cfr_renamed_0 != null) {
-            if (this.cfr_renamed_0.cfr_renamed_296()) {
-                if (this.cfr_renamed_0.cfr_renamed_299() == null) {
-                    return Integer.MAX_VALUE;
-                }
-                return this.cfr_renamed_0.cfr_renamed_299().intValue();
-            }
-            return -1;
-        }
-        return -1;
-    }
-
-    @Override
-    public synchronized int hashCode() {
-        if (!this.cfr_renamed_4) {
-            this.cfr_renamed_3 = this.cfr_renamed_2154();
-            this.cfr_renamed_4 = true;
-        }
-        return this.cfr_renamed_3;
-    }
-
-    /*
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    @Override
-    public final void verify(PublicKey arg0) throws CertificateException, NoSuchAlgorithmException, InvalidKeyException, NoSuchProviderException, SignatureException {
-        sprbnb sprbnb2;
-        Signature signature;
-        String string = sprnpb.cfr_renamed_1538(this.cfr_renamed_91.cfr_renamed_89());
-        try {
-            signature = Signature.getInstance(string, "BC");
-            sprbnb2 = this;
-        }
-        catch (Exception exception) {
-            signature = Signature.getInstance(string);
-            sprbnb2 = this;
-        }
-        sprbnb2.cfr_renamed_2155(arg0, signature);
-    }
-
-    @Override
-    public boolean[] getSubjectUniqueID() {
-        sprmra sprmra2 = this.cfr_renamed_91.cfr_renamed_2151().cfr_renamed_2156();
-        if (sprmra2 != null) {
-            int n;
-            byte[] byArray = sprmra2.cfr_renamed_81();
-            boolean[] blArray = new boolean[byArray.length * 8 - sprmra2.cfr_renamed_106()];
-            int n2 = n = 0;
-            while (n2 != blArray.length) {
-                int n3 = n;
-                blArray[n3] = (byArray[n / 8] & 128 >>> n3 % 8) != 0;
-                n2 = ++n;
-            }
-            return blArray;
-        }
-        return null;
-    }
-
-    /*
-     * WARNING - void declaration
-     */
-    private /* synthetic */ void cfr_renamed_2155(PublicKey publicKey, Signature signature) throws CertificateException, NoSuchAlgorithmException, SignatureException, InvalidKeyException {
-        void arg0;
-        void arg1;
-        sprbnb sprbnb2 = this;
-        if (!sprbnb2.cfr_renamed_2157(this.cfr_renamed_91.cfr_renamed_89(), sprbnb2.cfr_renamed_91.cfr_renamed_2151().cfr_renamed_79())) {
-            throw new CertificateException(sprzeo.cfr_renamed_9("{\u0003o\u0004i\u001e}\u0018mJi\u0006o\u0005z\u0003|\u0002eJa\u0004(>J9(\tm\u0018|Jf\u0005|J{\u000be\u000f(\u000b{Jg\u001f|\u000fzJk\u000fz\u001e"));
-        }
-        spra spra2 = this.cfr_renamed_91.cfr_renamed_89().cfr_renamed_284();
-        void v1 = arg1;
-        void v2 = arg1;
-        sprnpb.cfr_renamed_2120((Signature)v2, spra2);
-        v2.initVerify((PublicKey)arg0);
-        v1.update(this.getTBSCertificate());
-        if (!v1.verify(this.getSignature())) {
-            throw new SignatureException(sprgmg.cfr_renamed_9("G>V/M=M8E/A{@4A(\u00045K/\u0004-A)M=]{S2P3\u0004(Q+T7M>@{O>]"));
-        }
-    }
-
-    @Override
-    public byte[] getSignature() {
-        return this.cfr_renamed_91.cfr_renamed_79().cfr_renamed_81();
-    }
-
-    @Override
-    public spra cfr_renamed_1510(sprtzd arg0) {
-        return this.cfr_renamed_2.cfr_renamed_1510(arg0);
-    }
-
-    @Override
-    public Date getNotBefore() {
-        return this.cfr_renamed_91.cfr_renamed_2148().cfr_renamed_110();
-    }
-
-    public Set getNonCriticalExtensionOIDs() {
-        if (this.getVersion() == 3) {
-            HashSet<String> hashSet = new HashSet<String>();
-            sprszd sprszd2 = this.cfr_renamed_91.cfr_renamed_2151().cfr_renamed_98();
-            if (sprszd2 != null) {
-                Enumeration enumeration = sprszd2.cfr_renamed_99();
-                while (enumeration.hasMoreElements()) {
-                    sprtzd sprtzd2 = (sprtzd)enumeration.nextElement();
-                    if (sprszd2.cfr_renamed_100(sprtzd2).cfr_renamed_101()) continue;
-                    hashSet.add(sprtzd2.cfr_renamed_19());
-                }
-                return hashSet;
-            }
-        }
-        return null;
-    }
-
-    private /* synthetic */ boolean cfr_renamed_2157(sprije arg0, sprije arg1) {
-        if (!arg0.cfr_renamed_593().equals(arg1.cfr_renamed_593())) {
-            return false;
-        }
-        if (arg0.cfr_renamed_284() == null) {
-            return arg1.cfr_renamed_284() == null || arg1.cfr_renamed_284().equals(sprume.cfr_renamed_3);
-        }
-        if (arg1.cfr_renamed_284() == null) {
-            return arg0.cfr_renamed_284() == null || arg0.cfr_renamed_284().equals(sprume.cfr_renamed_3);
-        }
-        return arg0.cfr_renamed_284().equals(arg1.cfr_renamed_284());
-    }
-
-    /*
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    @Override
-    public byte[] getEncoded() throws CertificateEncodingException {
-        try {
-            return this.cfr_renamed_91.cfr_renamed_104("DER");
-        }
-        catch (IOException iOException) {
-            throw new CertificateEncodingException(iOException.toString());
-        }
-    }
-
-    @Override
-    public int getVersion() {
-        return this.cfr_renamed_91.cfr_renamed_569();
-    }
-
-    @Override
-    public String toString() {
-        StringBuffer stringBuffer = new StringBuffer();
-        String string = System.getProperty(sprzeo.cfr_renamed_9("d\u0003f\u000f&\u0019m\u001ai\u0018i\u001eg\u0018"));
-        stringBuffer.append(sprgmg.cfr_renamed_9("\u0004{\u007fky{\u0004{\u0004{\u0004{\u0004{r>V(M4Ja\u0004")).append(this.getVersion()).append(string);
-        stringBuffer.append(sprzeo.cfr_renamed_9("J(J(J(J(J[\u000fz\u0003i\u0006F\u001fe\bm\u00182J")).append(this.getSerialNumber()).append(string);
-        stringBuffer.append(sprgmg.cfr_renamed_9("\u0004{\u0004{\u0004{\u0004{\u0004{\u0004{\u0004\u0012W(Q>V\u001fja\u0004")).append(this.getIssuerDN()).append(string);
-        stringBuffer.append(sprzeo.cfr_renamed_9("J(J(J(J(J(J[\u001ei\u0018|JL\u000b|\u000f2J")).append(this.getNotBefore()).append(string);
-        stringBuffer.append(sprgmg.cfr_renamed_9("\u0004{\u0004{\u0004{\u0004{\u0004{\u0004\u001dM5E7\u0004\u001fE/Aa\u0004")).append(this.getNotAfter()).append(string);
-        stringBuffer.append(sprzeo.cfr_renamed_9("J(J(J(J(J(J(9}\bb\u000fk\u001eL$2J")).append(this.getSubjectDN()).append(string);
-        stringBuffer.append(sprgmg.cfr_renamed_9("\u0004{\u0004{\u0004{\u0004{\u0004{\u0004\u000bQ9H2G{o>]a\u0004")).append(this.getPublicKey()).append(string);
-        stringBuffer.append(sprzeo.cfr_renamed_9("J(9a\rf\u000b|\u001fz\u000f(+d\rg\u0018a\u001e`\u00072J")).append(this.getSigAlgName()).append(string);
-        byte[] byArray = this.getSignature();
-        stringBuffer.append(sprgmg.cfr_renamed_9("\u0004{\u0004{\u0004{\u0004{\u0004{\u0004{w2C5E/Q)Aa\u0004")).append(new String(sprmma.cfr_renamed_502(byArray, 0, 20))).append(string);
-        int n = 20;
-        int n2 = n;
-        while (n2 < byArray.length) {
-            if (n < byArray.length - 20) {
-                stringBuffer.append(sprzeo.cfr_renamed_9("J(J(J(J(J(J(J(J(J(J(J(J")).append(new String(sprmma.cfr_renamed_502(byArray, n, 20))).append(string);
+   private boolean spr_u2536__u2030_(com.spire.presentation.packages.sprije arg0, com.spire.presentation.packages.sprije arg1) {
+      com.spire.presentation.packages.sprtzd recoveredValue0 = ((com.spire.presentation.packages.sprije)(arg0)).spr_u250F_();
+      com.spire.presentation.packages.sprtzd recoveredValue1 = ((com.spire.presentation.packages.sprije)(arg1)).spr_u250F_();
+      boolean recoveredValue2 = ((com.spire.presentation.packages.sprtzd)(recoveredValue0)).equals((java.lang.Object)(recoveredValue1));
+      if ((recoveredValue2 ? 1 : 0) != 0) {
+         com.spire.presentation.packages.spra recoveredValue3 = ((com.spire.presentation.packages.sprije)(arg0)).spr_u25D1_();
+         if (recoveredValue3 != null) {
+            com.spire.presentation.packages.spra recoveredValue4 = ((com.spire.presentation.packages.sprije)(arg1)).spr_u25D1_();
+            if (recoveredValue4 != null) {
+               com.spire.presentation.packages.spra recoveredValue5 = ((com.spire.presentation.packages.sprije)(arg0)).spr_u25D1_();
+               com.spire.presentation.packages.spra recoveredValue6 = ((com.spire.presentation.packages.sprije)(arg1)).spr_u25D1_();
+               boolean recoveredValue7 = ((java.lang.Object)(recoveredValue5)).equals((java.lang.Object)(recoveredValue6));
+               return recoveredValue7;
             } else {
-                stringBuffer.append(sprgmg.cfr_renamed_9("\u0004{\u0004{\u0004{\u0004{\u0004{\u0004{\u0004{\u0004{\u0004{\u0004{\u0004{\u0004")).append(new String(sprmma.cfr_renamed_502(byArray, n, byArray.length - n))).append(string);
+               com.spire.presentation.packages.spra recoveredValue8 = ((com.spire.presentation.packages.sprije)(arg0)).spr_u25D1_();
+               if (recoveredValue8 == null) {
+                  return ((1 & 1) != 0);
+               } else {
+                  com.spire.presentation.packages.spra recoveredValue9 = ((com.spire.presentation.packages.sprije)(arg0)).spr_u25D1_();
+                  com.spire.presentation.packages.sprume recoveredValue10 = com.spire.presentation.packages.sprume.spr_u201D_;
+                  boolean recoveredValue11 = ((java.lang.Object)(recoveredValue9)).equals((java.lang.Object)(recoveredValue10));
+                  if ((recoveredValue11 ? 1 : 0) != 0) {
+                     return ((1 & 1) != 0);
+                  } else {
+                     return ((0 & 1) != 0);
+                  }
+               }
             }
-            n2 = n += 20;
-        }
-        sprszd sprszd2 = this.cfr_renamed_91.cfr_renamed_2151().cfr_renamed_98();
-        if (sprszd2 != null) {
-            Enumeration enumeration = sprszd2.cfr_renamed_99();
-            if (enumeration.hasMoreElements()) {
-                stringBuffer.append(sprzeo.cfr_renamed_9("(J(J(J(/p\u001em\u0004{\u0003g\u0004{P(`"));
+         } else {
+            com.spire.presentation.packages.spra recoveredValue12 = ((com.spire.presentation.packages.sprije)(arg1)).spr_u25D1_();
+            if (recoveredValue12 == null) {
+               return ((1 & 1) != 0);
+            } else {
+               com.spire.presentation.packages.spra recoveredValue13 = ((com.spire.presentation.packages.sprije)(arg1)).spr_u25D1_();
+               com.spire.presentation.packages.sprume recoveredValue14 = com.spire.presentation.packages.sprume.spr_u201D_;
+               boolean recoveredValue15 = ((java.lang.Object)(recoveredValue13)).equals((java.lang.Object)(recoveredValue14));
+               if ((recoveredValue15 ? 1 : 0) != 0) {
+                  return ((1 & 1) != 0);
+               } else {
+                  return ((0 & 1) != 0);
+               }
             }
-            while (enumeration.hasMoreElements()) {
-                sprtzd sprtzd2 = (sprtzd)enumeration.nextElement();
-                sprtie sprtie2 = sprszd2.cfr_renamed_100(sprtzd2);
-                if (sprtie2.cfr_renamed_103() != null) {
-                    byte[] byArray2 = sprtie2.cfr_renamed_103().cfr_renamed_186();
-                    sprgle sprgle2 = new sprgle(byArray2);
-                    stringBuffer.append(sprgmg.cfr_renamed_9("{\u0004{\u0004{\u0004{\u0004{\u0004{\u0004{\u0004{\u0004{\u0004{\u0004{\u0004{G)M/M8E7\f")).append(sprtie2.cfr_renamed_101()).append(sprzeo.cfr_renamed_9("!J"));
-                    try {
-                        if (sprtzd2.equals(sprtie.cfr_renamed_272)) {
-                            stringBuffer.append(sprwge.cfr_renamed_23(sprgle2.cfr_renamed_24())).append(string);
-                            continue;
-                        }
-                        if (sprtzd2.equals(sprtie.cfr_renamed_953)) {
-                            stringBuffer.append(sprzfe.cfr_renamed_23(sprgle2.cfr_renamed_24())).append(string);
-                            continue;
-                        }
-                        if (sprtzd2.equals(sprrf.cfr_renamed_107)) {
-                            stringBuffer.append(new sprpge((sprmra)sprgle2.cfr_renamed_24())).append(string);
-                            continue;
-                        }
-                        if (sprtzd2.equals(sprrf.cfr_renamed_1)) {
-                            stringBuffer.append(new sprhge((sprcae)sprgle2.cfr_renamed_24())).append(string);
-                            continue;
-                        }
-                        StringBuffer stringBuffer2 = stringBuffer;
-                        if (sprtzd2.equals(sprrf.cfr_renamed_93)) {
-                            stringBuffer2.append(new sprdbe((sprcae)sprgle2.cfr_renamed_24())).append(string);
-                            continue;
-                        }
-                        stringBuffer2.append(sprtzd2.cfr_renamed_19());
-                        stringBuffer.append(sprgmg.cfr_renamed_9("\u0004-E7Q>\u0004f\u0004")).append(sprcje.cfr_renamed_2138(sprgle2.cfr_renamed_24())).append(string);
-                    }
-                    catch (Exception exception) {
-                        stringBuffer.append(sprtzd2.cfr_renamed_19());
-                        stringBuffer.append(sprzeo.cfr_renamed_9("J~\u000bd\u001fmJ5J")).append(sprgmg.cfr_renamed_9("\u000eq\u000eq\u000e")).append(string);
-                    }
-                    continue;
-                }
-                stringBuffer.append(string);
+         }
+      } else {
+         return ((0 & 1) != 0);
+      }
+   }
+
+   private int spr_u257C__u2030_() {
+      try {
+         int recoveredValue0 = 0;
+         byte[] recoveredValue1 = ((com.spire.presentation.packages.sprbnb)(this)).getEncoded();
+         byte[] recoveredValue2 = recoveredValue1;
+         int recoveredValue3 = 1;
+         int recoveredValue4 = (int)(recoveredValue0);
+         int recoveredValue5 = (int)(recoveredValue3);
+         int recoveredValue6 = (int)(1);
+         looprecoveredValue7: while (true) {
+            int recoveredValue8 = recoveredValue2.length;
+            if (recoveredValue6 >= recoveredValue8) {
+               return (int)(recoveredValue4);
+            } else {
+               byte recoveredValue9 = recoveredValue2[recoveredValue5];
+               int recoveredValue10 = recoveredValue5 + (1);
+               int recoveredValue11 = (recoveredValue9 * recoveredValue5);
+               int recoveredValue12 = (recoveredValue4 + recoveredValue11);
+               int recoveredValue13 = recoveredValue12;
+               int recoveredValue14 = (int)(recoveredValue13);
+               int recoveredValue15 = (int)(recoveredValue10);
+               int recoveredValue16 = (int)(recoveredValue10);
+               recoveredValue4 = recoveredValue14;
+               recoveredValue5 = recoveredValue15;
+               recoveredValue6 = recoveredValue16;
+               continue looprecoveredValue7;
             }
-        }
-        return stringBuffer.toString();
-    }
-
-    @Override
-    public BigInteger getSerialNumber() {
-        return this.cfr_renamed_91.cfr_renamed_114().cfr_renamed_97();
-    }
-
-    /*
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    private /* synthetic */ int cfr_renamed_2154() {
-        try {
-            int n;
-            int n2 = 0;
-            byte[] byArray = this.getEncoded();
-            int n3 = n = 1;
-            while (true) {
-                if (n3 >= byArray.length) {
-                    return n2;
-                }
-                n2 += byArray[n] * n++;
-                n3 = n;
-            }
-        }
-        catch (CertificateEncodingException certificateEncodingException) {
-            return 0;
-        }
-    }
-
-    @Override
-    public Enumeration cfr_renamed_2158() {
-        return this.cfr_renamed_2.cfr_renamed_2158();
-    }
-
-    @Override
-    public Date getNotAfter() {
-        return this.cfr_renamed_91.cfr_renamed_2146().cfr_renamed_110();
-    }
-
-    /*
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    @Override
-    public byte[] getTBSCertificate() throws CertificateEncodingException {
-        try {
-            return this.cfr_renamed_91.cfr_renamed_2151().cfr_renamed_104("DER");
-        }
-        catch (IOException iOException) {
-            throw new CertificateEncodingException(iOException.toString());
-        }
-    }
-
-    public Set getCriticalExtensionOIDs() {
-        if (this.getVersion() == 3) {
-            HashSet<String> hashSet = new HashSet<String>();
-            sprszd sprszd2 = this.cfr_renamed_91.cfr_renamed_2151().cfr_renamed_98();
-            if (sprszd2 != null) {
-                Enumeration enumeration = sprszd2.cfr_renamed_99();
-                while (enumeration.hasMoreElements()) {
-                    sprtzd sprtzd2 = (sprtzd)enumeration.nextElement();
-                    if (!sprszd2.cfr_renamed_100(sprtzd2).cfr_renamed_101()) continue;
-                    hashSet.add(sprtzd2.cfr_renamed_19());
-                }
-                return hashSet;
-            }
-        }
-        return null;
-    }
-
-    @Override
-    public boolean[] getKeyUsage() {
-        return this.cfr_renamed_1;
-    }
-
-    @Override
-    public final void verify(PublicKey arg0, String arg1) throws CertificateException, NoSuchAlgorithmException, InvalidKeyException, NoSuchProviderException, SignatureException {
-        sprbnb sprbnb2 = this;
-        Signature signature = Signature.getInstance(sprnpb.cfr_renamed_1538(sprbnb2.cfr_renamed_91.cfr_renamed_89()), arg1);
-        sprbnb2.cfr_renamed_2155(arg0, signature);
-    }
-
-    @Override
-    public Principal getSubjectDN() {
-        return new sprfjb(spruhe.cfr_renamed_23(this.cfr_renamed_91.cfr_renamed_1485().cfr_renamed_119()));
-    }
+         }
+      } catch (java.security.cert.CertificateEncodingException recoveredValue17) {
+         return (int)(0);
+      }
+   }
 }
-

@@ -1,48 +1,50 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprkxy;
-import com.spire.presentation.packages.sproze;
 import java.security.spec.AlgorithmParameterSpec;
 
-public class sprtci
-implements AlgorithmParameterSpec {
-    private byte[] cfr_renamed_4;
+public class sprtci implements AlgorithmParameterSpec {
+   private byte[] spr_u2031_;
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprtci(byte[] byArray) {
-        void arg0;
-        if (byArray == null) {
-            throw new NullPointerException(sprkxy.cfr_renamed_9(" Hi_=^ B.\f*M'B&XiN,\f'Y%@"));
-        }
-        this.cfr_renamed_4 = sproze.cfr_renamed_158((byte[])arg0);
-    }
+   public sprtci(byte[] abyte) {
+      if (abyte == null) {
+         throw new NullPointerException(sprkxy.spr_u2156__u201C_/* $VF was: spr⅖“ */(" Hi_=^ B.\f*M'B&XiN,\f'Y%@"));
+      }
 
-    public static String cfr_renamed_9(String s) {
-        int n = s.length();
-        int n2 = n - 1;
-        char[] cArray = new char[n];
-        int n3 = 5 << 4 ^ (2 ^ 5) << 1;
-        int cfr_ignored_0 = 5 << 4 ^ 2 << 1;
-        int n4 = n2;
-        int n5 = (2 ^ 5) << 3 ^ 2;
-        while (n4 >= 0) {
-            int n6 = n2--;
-            cArray[n6] = (char)(s.charAt(n6) ^ n5);
-            if (n2 < 0) break;
-            int n7 = n2--;
-            cArray[n7] = (char)(s.charAt(n7) ^ n3);
-            n4 = n2;
-        }
-        return new String(cArray);
-    }
+      this.spr_u2031_ = sproze.spr_u2592__u201D_/* $VF was: spr▒” */(abyte);
+   }
 
-    public byte[] cfr_renamed_6005() {
-        return sproze.cfr_renamed_158(this.cfr_renamed_4);
-    }
+   public static String spr_u2156__u201C_/* $VF was: spr⅖“ */(String s) {
+      int j1 = 5 << 4 ^ 2 << 1;
+      int k1 = (2 ^ 5) << 3 ^ 2;
+      int l1 = 5 << 4 ^ (2 ^ 5) << 1;
+      int i2 = s.length();
+      char[] achar1 = new char[i2];
+      boolean flag = true;
+      int j;
+      int l = j = i2 - 1;
+      char[] achar = achar1;
+      int k = l1;
+      j1 = l;
+      int i = k1;
+
+      while (j1 >= 0) {
+         k1 = j;
+         int i1 = s.charAt(j);
+         j--;
+         achar[k1] = (char)(i1 ^ i);
+         if (j < 0) {
+            break;
+         }
+
+         i1 = j--;
+         achar[i1] = (char)(s.charAt(i1) ^ k);
+         j1 = j;
+      }
+
+      return new String(achar);
+   }
+
+   public byte[] spr_u2544__u00B6_/* $VF was: spr╄¶ */() {
+      return sproze.spr_u2592__u201D_/* $VF was: spr▒” */(this.spr_u2031_);
+   }
 }
-

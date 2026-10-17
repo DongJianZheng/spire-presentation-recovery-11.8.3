@@ -1,7 +1,5 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
+
 
 import com.spire.presentation.packages.sprcen;
 import com.spire.presentation.packages.sprco;
@@ -16,77 +14,71 @@ import com.spire.presentation.packages.sprrvm;
 import com.spire.presentation.packages.sprszm;
 import com.spire.presentation.packages.sprxgf;
 import com.spire.presentation.packages.sprycn;
-import java.math.BigInteger;
 import java.util.Enumeration;
+import java.math.BigInteger;
 
-public class sprofm
-extends sprqqe {
-    private sprszm cfr_renamed_4;
+/** @deprecated */
+public class sprofm extends sprqqe {
+   private sprszm spr_u2031_;
 
-    public sprofm(sprszm sprszm2) {
-        this.cfr_renamed_4 = sprszm2;
-    }
+   public sprofm(sprszm sprszm) {
+      this.spr_u2031_ = sprszm;
+   }
 
-    public sprxgf cfr_renamed_284() {
-        return this.cfr_renamed_4595(0);
-    }
+   public sprxgf spr_u25D1_/* $VF was: spr◑ */() {
+      return this.spr_u201C__u21C6_/* $VF was: spr“⇆ */(0);
+   }
 
-    public sprofm(BigInteger bigInteger) {
-        sprrvm sprrvm2;
-        byte[] byArray = sprhdf.cfr_renamed_514(bigInteger);
-        sprrvm sprrvm3 = sprrvm2 = new sprrvm(2);
-        sprrvm3.cfr_renamed_5004(new sprktm(1L));
-        sprrvm3.cfr_renamed_5004(new sprfvg(byArray));
-        this.cfr_renamed_4 = new sprcen(sprrvm2);
-    }
+   public sprofm(BigInteger biginteger) {
+      byte[] abyte = sprhdf.spr_u2508__u201D_/* $VF was: spr┈” */(biginteger);
+      sprrvm sprrvm = new sprrvm(2);
+      sprrvm.spr_u2153__u2502_/* $VF was: spr⅓│ */(new sprktm(1L));
+      sprrvm.spr_u2153__u2502_/* $VF was: spr⅓│ */(new sprfvg(abyte));
+      this.spr_u2031_ = new sprcen(sprrvm);
+   }
 
-    @Override
-    public sprxgf cfr_renamed_119() {
-        return this.cfr_renamed_4;
-    }
+   @Override
+   public sprxgf spr_u201C_/* $VF was: spr“ */() {
+      return this.spr_u2031_;
+   }
 
-    public sprofm(BigInteger arg0, sprco arg1) {
-        this(arg0, null, arg1);
-    }
+   public sprofm(BigInteger biginteger, sprco sprco) {
+      this(biginteger, null, sprco);
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprofm(BigInteger bigInteger, sprgbf sprgbf2, sprco sprco2) {
-        void arg1;
-        void arg2;
-        sprrvm sprrvm2;
-        byte[] byArray = sprhdf.cfr_renamed_514(bigInteger);
-        sprrvm sprrvm3 = sprrvm2 = new sprrvm(4);
-        sprrvm3.cfr_renamed_5004(new sprktm(1L));
-        sprrvm3.cfr_renamed_5004(new sprfvg(byArray));
-        if (arg2 != null) {
-            sprrvm2.cfr_renamed_5004(new sprycn(true, 0, (sprco)arg2));
-        }
-        if (arg1 != null) {
-            sprrvm2.cfr_renamed_5004(new sprycn(1 != 0, 1, (sprco)arg1));
-        }
-        this.cfr_renamed_4 = new sprcen(sprrvm2);
-    }
+   public sprofm(BigInteger biginteger, sprgbf sprgbf, sprco sprco) {
+      byte[] abyte = sprhdf.spr_u2508__u201D_/* $VF was: spr┈” */(biginteger);
+      sprrvm sprrvm = new sprrvm(4);
+      sprrvm.spr_u2153__u2502_/* $VF was: spr⅓│ */(new sprktm(1L));
+      sprrvm.spr_u2153__u2502_/* $VF was: spr⅓│ */(new sprfvg(abyte));
+      if (sprco != null) {
+         sprrvm.spr_u2153__u2502_/* $VF was: spr⅓│ */(new sprycn(true, 0, sprco));
+      }
 
-    public sprgbf cfr_renamed_1157() {
-        return (sprgbf)this.cfr_renamed_4595(1);
-    }
+      if (sprgbf != null) {
+         sprrvm.spr_u2153__u2502_/* $VF was: spr⅓│ */(new sprycn(true, 1, sprgbf));
+      }
 
-    private /* synthetic */ sprxgf cfr_renamed_4595(int arg0) {
-        Enumeration enumeration = this.cfr_renamed_4.cfr_renamed_329();
+      this.spr_u2031_ = new sprcen(sprrvm);
+   }
+
+   public sprgbf spr_u2157_/* $VF was: spr⅗ */() {
+      return (sprgbf)this.spr_u201C__u21C6_/* $VF was: spr“⇆ */(1);
+   }
+
+   public BigInteger spr_u2447_/* $VF was: spr⑇ */() {
+      sproug sproug = (sproug)this.spr_u2031_.spr_u2026__u222B_/* $VF was: spr…∫ */(1);
+      return new BigInteger(1, sproug.spr_u222D__u21C6_/* $VF was: spr∭⇆ */());
+   }
+
+   private /* synthetic */ sprxgf spr_u201C__u21C6_(int arg0) {
+        Enumeration enumeration = this.spr_u2031_.spr_u2532__u222B_();
         while (enumeration.hasMoreElements()) {
             sprnvm sprnvm2;
             sprco sprco2 = (sprco)enumeration.nextElement();
-            if (!(sprco2 instanceof sprnvm) || (sprnvm2 = (sprnvm)sprco2).cfr_renamed_312() != arg0) continue;
-            return sprnvm2.cfr_renamed_8225().cfr_renamed_119();
+            if (!(sprco2 instanceof sprnvm) || (sprnvm2 = (sprnvm)sprco2).spr_u2502__uFEFF__u2014_() != arg0) continue;
+            return sprnvm2.spr_u2525__u2502_().spr_u201C_();
         }
         return null;
     }
-
-    public BigInteger cfr_renamed_1521() {
-        sproug sproug2 = (sproug)this.cfr_renamed_4.cfr_renamed_85(1);
-        return new BigInteger(1, sproug2.cfr_renamed_186());
-    }
 }
-

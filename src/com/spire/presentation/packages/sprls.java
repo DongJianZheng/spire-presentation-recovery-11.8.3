@@ -1,11 +1,7 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
 public interface sprls {
-    public byte[] cfr_renamed_9699();
+   byte[] spr_u2550__u2013_/* $VF was: spr═– */();
 
-    public boolean cfr_renamed_9700();
+   boolean spr_u2529__u2013_/* $VF was: spr┩– */();
 }
-

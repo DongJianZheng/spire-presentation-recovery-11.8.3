@@ -1,40 +1,27 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprao;
-import com.spire.presentation.packages.sprgre;
-import com.spire.presentation.packages.sprije;
-import com.spire.presentation.packages.sprooe;
 import java.io.IOException;
 
 public class sprlme {
-    private sprooe cfr_renamed_2;
-    private sprgre cfr_renamed_3;
-    private sprije cfr_renamed_4;
+   private sprooe spr_u203C_;
+   private sprgre spr_u201D_;
+   private sprije spr_u2031_;
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprlme(sprao sprao2) throws IOException {
-        void arg0;
-        this.cfr_renamed_2 = (sprooe)sprao2.cfr_renamed_24();
-        this.cfr_renamed_4 = sprije.cfr_renamed_23(arg0.cfr_renamed_24().cfr_renamed_119());
-        sprlme sprlme2 = this;
-        sprlme2.cfr_renamed_3 = new sprgre((sprao)arg0.cfr_renamed_24());
-    }
+   public sprlme(sprao sprao) throws IOException {
+      this.spr_u203C_ = (sprooe)sprao.spr_u2500__uFEFF__u2014_/* $VF was: spr─﻿— */();
+      this.spr_u2031_ = sprije.spr_u2531__u201C_/* $VF was: spr┱“ */(sprao.spr_u2500__uFEFF__u2014_/* $VF was: spr─﻿— */().spr_u201C_/* $VF was: spr“ */());
+      this.spr_u201D_ = new sprgre((sprao)sprao.spr_u2500__uFEFF__u2014_/* $VF was: spr─﻿— */());
+   }
 
-    public sprooe cfr_renamed_3() {
-        return this.cfr_renamed_2;
-    }
+   public sprooe spr_u201D_/* $VF was: spr” */() {
+      return this.spr_u203C_;
+   }
 
-    public sprije cfr_renamed_4187() {
-        return this.cfr_renamed_4;
-    }
+   public sprije spr_u2159__u21C6_/* $VF was: spr⅙⇆ */() {
+      return this.spr_u2031_;
+   }
 
-    public sprgre cfr_renamed_2589() {
-        return this.cfr_renamed_3;
-    }
+   public sprgre spr_u2579__u21C6_/* $VF was: spr╹⇆ */() {
+      return this.spr_u201D_;
+   }
 }
-

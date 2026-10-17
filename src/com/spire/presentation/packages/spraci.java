@@ -1,41 +1,27 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprdki;
-import com.spire.presentation.packages.sprrr;
 import java.security.AlgorithmParameterGeneratorSpi;
 import java.security.AlgorithmParameters;
 import java.security.NoSuchAlgorithmException;
 import java.security.NoSuchProviderException;
 import java.security.SecureRandom;
 
-public abstract class spraci
-extends AlgorithmParameterGeneratorSpi {
-    public SecureRandom cfr_renamed_2;
-    public int cfr_renamed_3;
-    private final sprrr cfr_renamed_4;
+public abstract class spraci extends AlgorithmParameterGeneratorSpi {
+   public SecureRandom spr_u203C_;
+   public int spr_u201D_;
+   private final sprrr spr_u2031_ = new sprdki();
 
-    public final AlgorithmParameters cfr_renamed_9250(String arg0) throws NoSuchAlgorithmException, NoSuchProviderException {
-        return this.cfr_renamed_4.cfr_renamed_1540(arg0);
-    }
+   public final AlgorithmParameters spr_u2157__u233C_/* $VF was: spr⅗⌼ */(String s) throws NoSuchAlgorithmException, NoSuchProviderException {
+      return this.spr_u2031_.spr_u258F__uFEFF__u2014_/* $VF was: spr▏﻿— */(s);
+   }
 
-    public spraci() {
-        spraci spraci2 = this;
-        this.cfr_renamed_4 = new sprdki();
-        this.cfr_renamed_3 = 1024;
-    }
+   public spraci() {
+      this.spr_u201D_ = 1024;
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    @Override
-    public void engineInit(int n, SecureRandom secureRandom) {
-        void arg0;
-        spraci spraci2 = this;
-        spraci2.cfr_renamed_3 = arg0;
-        spraci2.cfr_renamed_2 = secureRandom;
-    }
+   @Override
+   public void engineInit(int i, SecureRandom securerandom) {
+      this.spr_u201D_ = i;
+      this.spr_u203C_ = securerandom;
+   }
 }
-

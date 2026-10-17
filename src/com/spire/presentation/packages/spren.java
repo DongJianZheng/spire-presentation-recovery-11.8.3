@@ -1,11 +1,5 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprjj;
-
 public interface spren {
-    public byte[] cfr_renamed_3221(sprjj var1, byte[] var2);
+   byte[] spr_u2046__uFEFF__u2014_/* $VF was: spr⁆﻿— */(sprjj sprjj, byte[] abyte);
 }
-

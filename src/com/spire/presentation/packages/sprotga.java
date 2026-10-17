@@ -1,0 +1,44 @@
+package com.spire.presentation.packages;
+
+public class sprotga extends sprbwga {
+   private sprfcga spr_u2031_;
+
+   @Override
+   public boolean spr_u2595__u203C__uFEFF__u2014_/* $VF was: spr▕‼﻿— */() {
+      return this.spr_u2031_.spr_u2595__u203C__uFEFF__u2014_/* $VF was: spr▕‼﻿— */();
+   }
+
+   @Override
+   public Object spr_u251D__u203B__uFEFF__u2014_/* $VF was: spr┝※﻿— */(sprnaha sprnaha) {
+      return Math.ceil(this.spr_u2031_.spr_u253D__u203C__uFEFF__u2014_/* $VF was: spr┽‼﻿— */(sprnaha));
+   }
+
+   @Override
+   public boolean spr_u21A1__u2023_/* $VF was: spr↡‣ */() {
+      return this.spr_u2031_.spr_u21A1__u2023_/* $VF was: spr↡‣ */();
+   }
+
+   @Override
+   public String toString() {
+      String[] astring = new String[3];
+      boolean flag = true;
+      astring[0] = sprssp.spr_u2156__u201C_/* $VF was: spr⅖“ */("j\u0012`\u001b!");
+      astring[1] = this.spr_u2031_.toString();
+      astring[2] = ")";
+      return sprraia.spr_u2553__u222B__uFEFF__u2014_/* $VF was: spr╓∫﻿— */(astring);
+   }
+
+   public sprotga(sprteha sprteha) {
+      super(sprteha);
+      if (sprteha != null && sprteha.spr_u2514__u21A0__uFEFF__u2014_/* $VF was: spr└↠﻿— */() == null) {
+         this.spr_u2031_ = sprteha.spr_u2507__u21A0__uFEFF__u2014_/* $VF was: spr┇↠﻿— */();
+      } else {
+         throw new sprmxga(sprsva.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u0004\u0019\u000e\u0010G\b\u0006\u0017\u0002\u000fG\u0013\t\u0019G\u001d\u0015\u001b"));
+      }
+   }
+
+   @Override
+   public double spr_u222C__u203C__uFEFF__u2014_/* $VF was: spr∬‼﻿— */() {
+      return this.spr_u2595__u203C__uFEFF__u2014_/* $VF was: spr▕‼﻿— */() ? Math.ceil(this.spr_u2031_.spr_u222C__u203C__uFEFF__u2014_/* $VF was: spr∬‼﻿— */()) : 0.0;
+   }
+}

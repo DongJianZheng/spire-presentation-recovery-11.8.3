@@ -1,48 +1,33 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
 public class sprcim {
-    public int cfr_renamed_2 = 11994318;
-    public static final int cfr_renamed_3 = 25578747;
-    public static final int cfr_renamed_4 = 11994318;
+   public int spr_u203C_ = 11994318;
+   public static final int spr_u201D_ = 25578747;
+   public static final int spr_u2031_ = 11994318;
 
-    public void cfr_renamed_41() {
-        this.cfr_renamed_2 = 11994318;
-    }
+   public void spr_u2504_/* $VF was: spr┄ */() {
+      this.spr_u203C_ = 11994318;
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public void cfr_renamed_11084(int n) {
-        int n2;
-        void arg0;
-        this.cfr_renamed_2 ^= arg0 << 16;
-        int n3 = n2 = 0;
-        while (n3 < 8) {
-            sprcim sprcim2 = this;
-            int n4 = sprcim2.cfr_renamed_2 << 8 >> 31 & 0x1864CFB;
-            sprcim2.cfr_renamed_2 = sprcim2.cfr_renamed_2 << 1 ^ n4;
-            n3 = ++n2;
-        }
-    }
+   public void spr_u2586__u2476_/* $VF was: spr▆⑶ */(int i) {
+      int l = 0;
+      this.spr_u203C_ ^= i << 16;
 
-    /*
-     * WARNING - void declaration
-     */
-    public void cfr_renamed_11083(byte[] byArray, int n) {
-        void arg1;
-        void arg0;
-        sprcim sprcim2 = this;
-        void v1 = arg0;
-        this.cfr_renamed_11084((int)(v1[arg1 + false] & 0xFF));
-        sprcim2.cfr_renamed_11084((int)(v1[arg1 + true] & 0xFF));
-        sprcim2.cfr_renamed_11084(byArray[arg1 + 2] & 0xFF);
-    }
+      for (int j = 0; l < 8; l = j) {
+         int k = this.spr_u203C_ << 8 >> 31 & 25578747;
+         int i1 = this.spr_u203C_ << 1;
+         j++;
+         this.spr_u203C_ = i1 ^ k;
+      }
+   }
 
-    public int cfr_renamed_97() {
-        return this.cfr_renamed_2 & 0xFFFFFF;
-    }
+   public void spr_u2243__u2476_/* $VF was: spr≃⑶ */(byte[] abyte, int i) {
+      this.spr_u2586__u2476_/* $VF was: spr▆⑶ */(abyte[i + 0] & 255);
+      this.spr_u2586__u2476_/* $VF was: spr▆⑶ */(abyte[i + 1] & 255);
+      this.spr_u2586__u2476_/* $VF was: spr▆⑶ */(abyte[i + 2] & 255);
+   }
+
+   public int spr_u2540_/* $VF was: spr╀ */() {
+      return this.spr_u203C_ & 16777215;
+   }
 }
-

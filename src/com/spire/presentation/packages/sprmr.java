@@ -1,22 +1,14 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
-
-import com.spire.presentation.packages.sprbj;
-import com.spire.presentation.packages.sprddl;
-import com.spire.presentation.packages.sprtea;
 
 @sprtea
 public interface sprmr {
-    public String cfr_renamed_1315();
+   String spr_u2589_/* $VF was: spr▉ */();
 
-    public void cfr_renamed_5535(boolean var1, sprbj var2) throws IllegalArgumentException;
+   void spr_u25A8__uFEFF__u2014_/* $VF was: spr▨﻿— */(boolean flag, sprbj sprbj) throws IllegalArgumentException;
 
-    public int cfr_renamed_3064(byte[] var1, int var2, byte[] var3, int var4) throws sprddl, IllegalStateException;
+   int spr_u2543_/* $VF was: spr╃ */(byte[] abyte, int i, byte[] abyte1, int j) throws sprddl, IllegalStateException;
 
-    public int cfr_renamed_1195();
+   int spr_u257C_/* $VF was: spr╼ */();
 
-    public void cfr_renamed_41();
+   void spr_u2504_/* $VF was: spr┄ */();
 }
-

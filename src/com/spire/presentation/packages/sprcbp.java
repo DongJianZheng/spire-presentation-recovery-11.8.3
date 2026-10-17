@@ -1,43 +1,27 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprhkp;
-import com.spire.presentation.packages.sprovja;
-import com.spire.presentation.packages.sprqep;
-import com.spire.presentation.packages.sprtea;
-import com.spire.presentation.packages.sprwvn;
-
 @sprtea
-public class sprcbp
-extends sprqep {
-    private byte[] cfr_renamed_4;
+public class sprcbp extends sprqep {
+   private byte[] spr_u2031_;
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprcbp(byte[] byArray, int n) {
-        super((int)arg1);
-        void arg1;
-        this.cfr_renamed_4 = byArray;
-    }
+   public sprcbp(byte[] abyte, int i) {
+      super(i);
+      this.spr_u2031_ = abyte;
+   }
 
-    @Override
-    @sprtea
-    public sprwvn cfr_renamed_14371() {
-        sprwvn sprwvn2;
-        sprwvn sprwvn3 = sprwvn2 = new sprwvn(1);
-        sprovja.cfr_renamed_11658(sprwvn3, new sprhkp(this.cfr_renamed_4));
-        return sprwvn3;
-    }
+   @sprtea
+   @Override
+   public sprwvn spr_u2022__u250D_/* $VF was: spr•┍ */() {
+      sprwvn sprwvn = new sprwvn(1);
+      sprovja.spr_u2122__u2446__uFEFF__u2014_/* $VF was: spr™⑆﻿— */(sprwvn, new sprhkp(this.spr_u2031_));
+      return sprwvn;
+   }
 
-    public sprcbp(byte[] byArray) {
-        this.cfr_renamed_4 = byArray;
-    }
+   public sprcbp(byte[] abyte) {
+      this.spr_u2031_ = abyte;
+   }
 
-    public byte[] cfr_renamed_18949() {
-        return this.cfr_renamed_4;
-    }
+   public byte[] spr_u222D__u2527_/* $VF was: spr∭┧ */() {
+      return this.spr_u2031_;
+   }
 }
-

@@ -1,46 +1,36 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprtea;
-import com.spire.presentation.packages.sprwbp;
-import com.spire.presentation.packages.sprwxo;
-import com.spire.presentation.packages.sprwzn;
-
 @sprtea
-public class sprkbo
-extends sprwzn {
-    private static final String cfr_renamed_4 = "Indexed color space should not be used to write individual colors.";
+public class sprkbo extends sprwzn {
+   private static final String spr_u2031_ = "Indexed color space should not be used to write individual colors.";
 
-    @Override
-    @sprtea
-    public String cfr_renamed_14083() {
-        return sprwxo.cfr_renamed_9("VN\u0017c\u001c\u007f\u001cc");
-    }
+   @sprtea
+   @Override
+   public String spr_u2551__u250C_/* $VF was: spr║┌ */() {
+      return sprwxo.spr_u2156__u201C_/* $VF was: spr⅖“ */("VN\u0017c\u001c\u007f\u001cc");
+   }
 
-    @Override
-    @sprtea
-    public String cfr_renamed_14782() {
-        return "";
-    }
+   @sprtea
+   @Override
+   public String spr_u2538__u250C_/* $VF was: spr┸┌ */() {
+      return "";
+   }
 
-    @Override
-    @sprtea
-    public int cfr_renamed_14181() {
-        return 1;
-    }
+   @sprtea
+   @Override
+   public int spr_u2540__u250B_/* $VF was: spr╀┋ */() {
+      return 1;
+   }
 
-    @Override
-    @sprtea
-    public String cfr_renamed_14783() {
-        return "";
-    }
+   @sprtea
+   @Override
+   public String spr_u3180__u250B_/* $VF was: sprㆀ┋ */() {
+      return "";
+   }
 
-    @Override
-    @sprtea
-    public String cfr_renamed_13163(sprwbp arg0) {
-        return "";
-    }
+   @sprtea
+   @Override
+   public String spr_u2588__u2508_/* $VF was: spr█┈ */(sprwbp sprwbp) {
+      return "";
+   }
 }
-

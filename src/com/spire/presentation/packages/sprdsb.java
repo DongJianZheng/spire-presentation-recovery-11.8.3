@@ -1,65 +1,51 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprcqm;
-import com.spire.presentation.packages.sprqb;
 import java.security.PrivateKey;
 import java.security.PublicKey;
 import java.security.spec.KeySpec;
 
-public class sprdsb
-implements KeySpec,
-sprqb {
-    private PrivateKey cfr_renamed_2;
-    private PublicKey cfr_renamed_3;
-    private PrivateKey cfr_renamed_4;
+public class sprdsb implements KeySpec, sprqb {
+   private PrivateKey spr_u203C_;
+   private PublicKey spr_u201D_;
+   private PrivateKey spr_u2031_;
 
-    @Override
-    public String getFormat() {
-        return null;
-    }
+   @Override
+   public String getFormat() {
+      return null;
+   }
 
-    @Override
-    public PrivateKey cfr_renamed_2094() {
-        return this.cfr_renamed_4;
-    }
+   @Override
+   public PrivateKey spr_u251D__uFEFF__u2014_/* $VF was: spr┝﻿— */() {
+      return this.spr_u2031_;
+   }
 
-    public sprdsb(PrivateKey arg0, PrivateKey arg1) {
-        this(arg0, arg1, null);
-    }
+   public sprdsb(PrivateKey privatekey, PrivateKey privatekey1) {
+      this(privatekey, privatekey1, null);
+   }
 
-    @Override
-    public PrivateKey cfr_renamed_2095() {
-        return this.cfr_renamed_2;
-    }
+   @Override
+   public PrivateKey spr_u21A0__uFEFF__u2014_/* $VF was: spr↠﻿— */() {
+      return this.spr_u203C_;
+   }
 
-    @Override
-    public byte[] getEncoded() {
-        return null;
-    }
+   @Override
+   public byte[] getEncoded() {
+      return null;
+   }
 
-    @Override
-    public String getAlgorithm() {
-        return sprcqm.cfr_renamed_9("RDZVA");
-    }
+   @Override
+   public String getAlgorithm() {
+      return sprcqm.spr_u2156__u201C_/* $VF was: spr⅖“ */("RDZVA");
+   }
 
-    @Override
-    public PublicKey cfr_renamed_2096() {
-        return this.cfr_renamed_3;
-    }
+   @Override
+   public PublicKey spr_u2541__uFEFF__u2014_/* $VF was: spr╁﻿— */() {
+      return this.spr_u201D_;
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprdsb(PrivateKey privateKey, PrivateKey privateKey2, PublicKey publicKey) {
-        void arg1;
-        void arg0;
-        sprdsb sprdsb2 = this;
-        this.cfr_renamed_2 = arg0;
-        sprdsb2.cfr_renamed_4 = arg1;
-        sprdsb2.cfr_renamed_3 = publicKey;
-    }
+   public sprdsb(PrivateKey privatekey, PrivateKey privatekey1, PublicKey publickey) {
+      this.spr_u203C_ = privatekey;
+      this.spr_u2031_ = privatekey1;
+      this.spr_u201D_ = publickey;
+   }
 }
-

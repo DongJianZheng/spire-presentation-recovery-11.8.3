@@ -1,101 +1,71 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprchf;
-import com.spire.presentation.packages.spredf;
-import com.spire.presentation.packages.spreye;
-import com.spire.presentation.packages.sprgye;
-import com.spire.presentation.packages.sprhgf;
-import com.spire.presentation.packages.sprhm;
-import com.spire.presentation.packages.sprii;
-import com.spire.presentation.packages.sprmdf;
-import com.spire.presentation.packages.sprnff;
-import com.spire.presentation.packages.sprsil;
-import com.spire.presentation.packages.sprygf;
+public class sprlaf implements sprii {
+   private spredf spr_u2031_;
 
-public class sprlaf
-implements sprii {
-    private spredf cfr_renamed_4;
+   @Override
+   public void spr_u253A_/* $VF was: spr┺ */(sprgye sprgye) {
+      this.spr_u2031_ = (spredf)sprgye;
+   }
 
-    @Override
-    public void cfr_renamed_5536(sprgye arg0) {
-        this.cfr_renamed_4 = (spredf)arg0;
-    }
+   @Override
+   public sprsil spr_u2503_/* $VF was: spr┃ */() {
+      int i = this.spr_u2031_.spr_u2122_;
+      int j = this.spr_u2031_.spr_u2026_;
+      int k = this.spr_u2031_.spr_u201D_;
+      int l = this.spr_u2031_.spr_u00AE_;
+      int i1 = this.spr_u2031_.spr_u00AC_;
+      int j1 = this.spr_u2031_.spr_uFE3B_;
+      int k1 = this.spr_u2031_.spr_u2023_;
+      boolean flag = this.spr_u2031_.spr_u203C_;
+      boolean flag1 = this.spr_u2031_.spr_uFEFF__u2014_;
+      sprhgf sprhgfxxx = null;
+      boolean flag2 = flag;
 
-    @Override
-    public sprsil cfr_renamed_1223() {
-        sprhgf sprhgf2;
-        int n;
-        sprhgf sprhgf3;
-        sprhgf sprhgf4;
-        sprhm sprhm2;
-        sprlaf sprlaf2 = this;
-        int n2 = sprlaf2.cfr_renamed_4.cfr_renamed_107;
-        int n3 = sprlaf2.cfr_renamed_4.cfr_renamed_1;
-        int n4 = sprlaf2.cfr_renamed_4.cfr_renamed_3;
-        int n5 = sprlaf2.cfr_renamed_4.cfr_renamed_93;
-        int n6 = sprlaf2.cfr_renamed_4.cfr_renamed_114;
-        int n7 = sprlaf2.cfr_renamed_4.cfr_renamed_96;
-        int n8 = sprlaf2.cfr_renamed_4.cfr_renamed_31;
-        boolean bl = sprlaf2.cfr_renamed_4.cfr_renamed_2;
-        boolean bl2 = sprlaf2.cfr_renamed_4.cfr_renamed_145;
-        sprhgf sprhgf5 = null;
-        boolean bl3 = bl;
-        while (true) {
-            sprhgf sprhgf6;
-            if (bl3) {
-                sprhm sprhm3;
-                if (this.cfr_renamed_4.cfr_renamed_79 == 0) {
-                    int n9 = n4;
-                    sprhm3 = sprmdf.cfr_renamed_707(n2, n9, n9, bl2, this.cfr_renamed_4.cfr_renamed_1295());
-                } else {
-                    int n10 = n7;
-                    sprhm3 = spreye.cfr_renamed_734(n2, n5, n6, n10, n10, this.cfr_renamed_4.cfr_renamed_1295());
-                }
-                sprhm2 = sprhm3;
-                sprhgf6 = sprhgf4 = sprhm2.cfr_renamed_131();
-                sprhgf4.cfr_renamed_751(3);
-                sprhgf4.cfr_renamed_3[0] = sprhgf4.cfr_renamed_3[0] + 1;
-            } else {
-                sprhm sprhm4;
-                int n11 = n2;
-                if (this.cfr_renamed_4.cfr_renamed_79 == 0) {
-                    int n12 = n4;
-                    sprhm4 = sprmdf.cfr_renamed_707(n11, n12, n12 - 1, bl2, this.cfr_renamed_4.cfr_renamed_1295());
-                } else {
-                    int n13 = n7;
-                    sprhm4 = spreye.cfr_renamed_734(n11, n5, n6, n13, n13 - 1, this.cfr_renamed_4.cfr_renamed_1295());
-                }
-                sprhm2 = sprhm4;
-                sprhgf4 = sprhm2.cfr_renamed_131();
-                sprhgf5 = sprhgf4.cfr_renamed_761();
-                if (sprhgf5 == null) {
-                    bl3 = bl;
-                    continue;
-                }
-                sprhgf6 = sprhgf4;
+      while (true) {
+         sprhm sprhm;
+         sprhgf sprhgfx;
+         if (flag2) {
+            sprhm = this.spr_u2031_.spr_u2046_ == 0
+               ? sprmdf.spr_u233A__u2020_/* $VF was: spr⌺† */(i, k, k, flag1, this.spr_u2031_.spr_u257D__u2046_/* $VF was: spr╽⁆ */())
+               : spreye.spr_u2543__u2020_/* $VF was: spr╃† */(i, l, i1, j1, j1, this.spr_u2031_.spr_u257D__u2046_/* $VF was: spr╽⁆ */());
+            sprhgfx = sprhm.spr_u2247_/* $VF was: spr≇ */();
+            sprhgfx.spr_u222F__u2020_/* $VF was: spr∯† */(3);
+            sprhgfx.spr_u201D_[0]++;
+         } else {
+            sprhm = this.spr_u2031_.spr_u2046_ == 0
+               ? sprmdf.spr_u233A__u2020_/* $VF was: spr⌺† */(i, k, k - 1, flag1, this.spr_u2031_.spr_u257D__u2046_/* $VF was: spr╽⁆ */())
+               : spreye.spr_u2543__u2020_/* $VF was: spr╃† */(i, l, i1, j1, j1 - 1, this.spr_u2031_.spr_u257D__u2046_/* $VF was: spr╽⁆ */());
+            sprhgf sprhgfxx;
+            if ((sprhgfxxx = (sprhgfxx = sprhm.spr_u2247_/* $VF was: spr≇ */()).spr_u257F__u2021_/* $VF was: spr╿‡ */()) == null) {
+               flag2 = flag;
+               continue;
             }
-            sprhgf3 = sprhgf6.cfr_renamed_778(n3);
-            if (sprhgf3 != null) break;
-            bl3 = bl;
-        }
-        if (bl) {
-            sprhgf5 = new sprhgf(n2);
-            sprhgf5.cfr_renamed_3[0] = 1;
-        }
-        do {
-            n = n8;
-        } while ((sprhgf4 = sprchf.cfr_renamed_708(n2, n, n - 1, this.cfr_renamed_4.cfr_renamed_1295())).cfr_renamed_778(n3) == null);
-        sprhgf sprhgf7 = sprhgf2 = ((sprchf)sprhgf4).cfr_renamed_3238(sprhgf3, n3);
-        sprhgf7.cfr_renamed_770(n3);
-        sprhgf7.cfr_renamed_766(n3);
-        sprhgf4.cfr_renamed_722();
-        sprhgf3.cfr_renamed_722();
-        sprnff sprnff2 = new sprnff(sprhgf2, sprhm2, sprhgf5, this.cfr_renamed_4.cfr_renamed_1346());
-        sprygf sprygf2 = new sprygf(sprhgf2, this.cfr_renamed_4.cfr_renamed_1346());
-        return new sprsil(sprygf2, sprnff2);
-    }
-}
 
+            sprhgfx = sprhgfxx;
+         }
+
+         sprhgf sprhgfxx;
+         if ((sprhgfxx = sprhgfx.spr_u215A__u2021_/* $VF was: spr⅚‡ */(j)) != null) {
+            if (flag) {
+               (sprhgfxxx = new sprhgf(i)).spr_u201D_[0] = 1;
+            }
+
+            sprchf sprchf;
+            while ((sprchf = com.spire.presentation.packages.sprchf.spr_u2440__u2020_/* $VF was: spr⑀† */(i, k1, k1 - 1, this.spr_u2031_.spr_u257D__u2046_/* $VF was: spr╽⁆ */())).spr_u215A__u2021_/* $VF was: spr⅚‡ */(j) == null) {
+            }
+
+            sprhgf sprhgfxxx__local58_20 = sprchf.spr_u222E__uFEFF__u2014_/* $VF was: spr∮﻿— */(sprhgfxx, j);
+            sprhgfxxx__local58_20.spr_u251C__u2020_/* $VF was: spr├† */(j);
+            sprhgfxxx__local58_20.spr_u2476__u2020_/* $VF was: spr⑶† */(j);
+            sprchf.spr_u222D_/* $VF was: spr∭ */();
+            sprhgfxx.spr_u222D_/* $VF was: spr∭ */();
+            sprnff sprnff = new sprnff(sprhgfxxx__local58_20, sprhm, sprhgfxxx__local58_20, this.spr_u2031_.spr_u21A0__u203B_/* $VF was: spr↠※ */());
+            sprygf sprygf = new sprygf(sprhgfxxx__local58_20, this.spr_u2031_.spr_u21A0__u203B_/* $VF was: spr↠※ */());
+            return new sprsil(sprygf, sprnff);
+         }
+
+         flag2 = flag;
+      }
+   }
+}

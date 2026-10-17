@@ -1,22 +1,5 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprcvf;
-import com.spire.presentation.packages.sprgef;
-import com.spire.presentation.packages.sprjzf;
-import com.spire.presentation.packages.sprkoe;
-import com.spire.presentation.packages.sprlny;
-import com.spire.presentation.packages.sprobg;
-import com.spire.presentation.packages.sprovf;
-import com.spire.presentation.packages.sprpdf;
-import com.spire.presentation.packages.sprqff;
-import com.spire.presentation.packages.sprraja;
-import com.spire.presentation.packages.sprsil;
-import com.spire.presentation.packages.sprxff;
-import com.spire.presentation.packages.sprybl;
-import com.spire.presentation.packages.spryxf;
 import java.security.InvalidAlgorithmParameterException;
 import java.security.KeyPair;
 import java.security.KeyPairGenerator;
@@ -25,99 +8,95 @@ import java.security.spec.AlgorithmParameterSpec;
 import java.util.HashMap;
 import java.util.Map;
 
-public class sprrwe
-extends KeyPairGenerator {
-    private static Map cfr_renamed_0 = new HashMap();
-    public sprobg cfr_renamed_1;
-    public spryxf cfr_renamed_2;
-    public boolean cfr_renamed_3;
-    public SecureRandom cfr_renamed_4;
+public class sprrwe extends KeyPairGenerator {
+   private static Map spr_u2020_ = new HashMap();
+   public sprobg spr_u2026_ = new sprobg();
+   public spryxf spr_u203C_;
+   public boolean spr_u201D_;
+   public SecureRandom spr_u2031_ = sprybl.spr_u21C6__uFEFF__u2014_/* $VF was: spr⇆﻿— */();
 
-    @Override
-    public void initialize(int arg0, SecureRandom arg1) {
-        throw new IllegalArgumentException(sprraja.cfr_renamed_9("$]4\u000e\u0010B6A#G%F<~0\\0C4Z4\\\u0002^4M"));
-    }
+   @Override
+   public void initialize(int i, SecureRandom securerandom) {
+      throw new IllegalArgumentException(sprraja.spr_u2156__u201C_/* $VF was: spr⅖“ */("$]4\u000e\u0010B6A#G%F<~0\\0C4Z4\\\u0002^4M"));
+   }
 
-    public sprrwe() {
-        sprrwe sprrwe2 = this;
-        super(sprlny.cfr_renamed_9("\u0013?\b&\u000e,\u0013D"));
-        sprrwe sprrwe3 = this;
-        sprrwe2.cfr_renamed_1 = new sprobg();
-        sprrwe2.cfr_renamed_4 = sprybl.cfr_renamed_2794();
-        sprrwe2.cfr_renamed_3 = false;
-    }
+   public sprrwe() {
+      super(sprlny.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u0013?\b&\u000e,\u0013D"));
+      this.spr_u201D_ = false;
+   }
 
-    private static /* synthetic */ String cfr_renamed_5681(AlgorithmParameterSpec arg0) {
-        if (arg0 instanceof sprgef) {
-            return ((sprgef)arg0).cfr_renamed_313();
-        }
-        return sprkoe.cfr_renamed_425(sprqff.cfr_renamed_5672(arg0));
-    }
+   @Override
+   public KeyPair generateKeyPair() {
+      if (!this.spr_u201D_) {
+         this.spr_u203C_ = new spryxf(this.spr_u2031_, sprovf.spr_u2021_);
+         this.spr_u2026_.spr_u253A_/* $VF was: spr┺ */(this.spr_u203C_);
+         this.spr_u201D_ = true;
+      }
 
-    @Override
-    public KeyPair generateKeyPair() {
-        if (!this.cfr_renamed_3) {
-            sprrwe sprrwe2 = this;
-            this.cfr_renamed_2 = new spryxf(this.cfr_renamed_4, sprovf.cfr_renamed_132);
-            this.cfr_renamed_1.cfr_renamed_5536(this.cfr_renamed_2);
-            this.cfr_renamed_3 = true;
-        }
-        sprsil sprsil2 = this.cfr_renamed_1.cfr_renamed_1223();
-        sprjzf sprjzf2 = (sprjzf)sprsil2.cfr_renamed_1224();
-        sprcvf sprcvf2 = (sprcvf)sprsil2.cfr_renamed_1225();
-        return new KeyPair(new sprpdf(sprjzf2), new sprxff(sprcvf2));
-    }
+      sprsil sprsil;
+      sprjzf sprjzf = (sprjzf)(sprsil = this.spr_u2026_.spr_u2503_/* $VF was: spr┃ */()).spr_u2155_/* $VF was: spr⅕ */();
+      sprcvf sprcvf = (sprcvf)sprsil.spr_u252B_/* $VF was: spr┫ */();
+      return new KeyPair(new sprpdf(sprjzf), new sprxff(sprcvf));
+   }
 
-    @Override
-    public void initialize(AlgorithmParameterSpec arg0, SecureRandom arg1) throws InvalidAlgorithmParameterException {
-        String string = sprrwe.cfr_renamed_5681(arg0);
-        if (string != null) {
-            sprrwe sprrwe2 = this;
-            sprrwe2.cfr_renamed_2 = new spryxf(arg1, (sprovf)cfr_renamed_0.get(string));
-            this.cfr_renamed_1.cfr_renamed_5536(this.cfr_renamed_2);
-            this.cfr_renamed_3 = true;
-            return;
-        }
-        throw new InvalidAlgorithmParameterException(new StringBuilder().insert(0, sprraja.cfr_renamed_9("G?X0B8Jq~0\\0C4Z4\\\u0002^4Mk\u000e")).append(arg0).toString());
-    }
+   @Override
+   public void initialize(AlgorithmParameterSpec algorithmparameterspec, SecureRandom securerandom) throws InvalidAlgorithmParameterException {
+      String s;
+      if ((s = spr_u2580__u222F_/* $VF was: spr▀∯ */(algorithmparameterspec)) != null) {
+         this.spr_u203C_ = new spryxf(securerandom, (sprovf)spr_u2020_.get(s));
+         this.spr_u2026_.spr_u253A_/* $VF was: spr┺ */(this.spr_u203C_);
+         this.spr_u201D_ = true;
+      } else {
+         throw new InvalidAlgorithmParameterException(
+            new StringBuilder().insert(0, sprraja.spr_u2156__u201C_/* $VF was: spr⅖“ */("G?X0B8Jq~0\\0C4Z4\\\u0002^4Mk\u000e")).append(algorithmparameterspec).toString()
+         );
+      }
+   }
 
-    static {
-        cfr_renamed_0.put(sprgef.cfr_renamed_2.cfr_renamed_313(), sprovf.cfr_renamed_86);
-        cfr_renamed_0.put(sprgef.cfr_renamed_724.cfr_renamed_313(), sprovf.cfr_renamed_88);
-        cfr_renamed_0.put(sprgef.cfr_renamed_31.cfr_renamed_313(), sprovf.cfr_renamed_31);
-        cfr_renamed_0.put(sprgef.cfr_renamed_132.cfr_renamed_313(), sprovf.cfr_renamed_79);
-        cfr_renamed_0.put(sprgef.cfr_renamed_957.cfr_renamed_313(), sprovf.cfr_renamed_3);
-        cfr_renamed_0.put(sprgef.cfr_renamed_79.cfr_renamed_313(), sprovf.cfr_renamed_132);
-        cfr_renamed_0.put(sprgef.cfr_renamed_91.cfr_renamed_313(), sprovf.cfr_renamed_4);
-        cfr_renamed_0.put(sprgef.cfr_renamed_0.cfr_renamed_313(), sprovf.cfr_renamed_724);
-        cfr_renamed_0.put(sprgef.cfr_renamed_1226.cfr_renamed_313(), sprovf.cfr_renamed_119);
-        cfr_renamed_0.put(sprgef.cfr_renamed_723.cfr_renamed_313(), sprovf.cfr_renamed_272);
-        cfr_renamed_0.put(sprgef.cfr_renamed_951.cfr_renamed_313(), sprovf.cfr_renamed_0);
-        cfr_renamed_0.put(sprgef.cfr_renamed_4.cfr_renamed_313(), sprovf.cfr_renamed_82);
-        cfr_renamed_0.put(sprgef.cfr_renamed_86.cfr_renamed_313(), sprovf.cfr_renamed_126);
-        cfr_renamed_0.put(sprgef.cfr_renamed_145.cfr_renamed_313(), sprovf.cfr_renamed_953);
-        cfr_renamed_0.put(sprgef.cfr_renamed_272.cfr_renamed_313(), sprovf.cfr_renamed_728);
-        cfr_renamed_0.put(sprgef.cfr_renamed_84.cfr_renamed_313(), sprovf.spr\ufe34);
-        cfr_renamed_0.put(sprgef.cfr_renamed_1.cfr_renamed_313(), sprovf.cfr_renamed_93);
-        cfr_renamed_0.put(sprgef.cfr_renamed_105.cfr_renamed_313(), sprovf.cfr_renamed_137);
-        cfr_renamed_0.put(sprgef.cfr_renamed_128.cfr_renamed_313(), sprovf.cfr_renamed_185);
-        cfr_renamed_0.put(sprgef.cfr_renamed_112.cfr_renamed_313(), sprovf.cfr_renamed_2);
-        cfr_renamed_0.put(sprgef.cfr_renamed_93.cfr_renamed_313(), sprovf.cfr_renamed_314);
-        cfr_renamed_0.put(sprgef.cfr_renamed_119.cfr_renamed_313(), sprovf.cfr_renamed_105);
-        cfr_renamed_0.put(sprgef.cfr_renamed_102.cfr_renamed_313(), sprovf.cfr_renamed_957);
-        cfr_renamed_0.put(sprgef.cfr_renamed_114.cfr_renamed_313(), sprovf.cfr_renamed_952);
-        cfr_renamed_0.put(sprgef.cfr_renamed_3.cfr_renamed_313(), sprovf.cfr_renamed_114);
-        cfr_renamed_0.put(sprgef.cfr_renamed_137.cfr_renamed_313(), sprovf.cfr_renamed_1);
-        cfr_renamed_0.put(sprgef.cfr_renamed_88.cfr_renamed_313(), sprovf.cfr_renamed_112);
-        cfr_renamed_0.put(sprgef.cfr_renamed_152.cfr_renamed_313(), sprovf.cfr_renamed_133);
-        cfr_renamed_0.put(sprgef.cfr_renamed_287.cfr_renamed_313(), sprovf.cfr_renamed_107);
-        cfr_renamed_0.put(sprgef.cfr_renamed_82.cfr_renamed_313(), sprovf.cfr_renamed_287);
-        cfr_renamed_0.put(sprgef.spr\ufe34.cfr_renamed_313(), sprovf.cfr_renamed_102);
-        cfr_renamed_0.put(sprgef.cfr_renamed_126.cfr_renamed_313(), sprovf.cfr_renamed_1226);
-        cfr_renamed_0.put(sprgef.cfr_renamed_185.cfr_renamed_313(), sprovf.cfr_renamed_152);
-        cfr_renamed_0.put(sprgef.cfr_renamed_314.cfr_renamed_313(), sprovf.cfr_renamed_145);
-        cfr_renamed_0.put(sprgef.cfr_renamed_96.cfr_renamed_313(), sprovf.cfr_renamed_128);
-        cfr_renamed_0.put(sprgef.cfr_renamed_953.cfr_renamed_313(), sprovf.cfr_renamed_951);
-    }
+   static {
+      spr_u2020_.put(sprgef.spr_u203C_.spr_u232D__uFEFF__u2014_/* $VF was: spr⌭﻿— */(), sprovf.spr_u00A9_);
+      spr_u2020_.put(sprgef.spr_u232D_.spr_u232D__uFEFF__u2014_/* $VF was: spr⌭﻿— */(), sprovf.spr_uFE3C_);
+      spr_u2020_.put(sprgef.spr_u2023_.spr_u232D__uFEFF__u2014_/* $VF was: spr⌭﻿— */(), sprovf.spr_u2023_);
+      spr_u2020_.put(sprgef.spr_u2021_.spr_u232D__uFEFF__u2014_/* $VF was: spr⌭﻿— */(), sprovf.spr_u2046_);
+      spr_u2020_.put(sprgef.spr_u2243_.spr_u232D__uFEFF__u2014_/* $VF was: spr⌭﻿— */(), sprovf.spr_u201D_);
+      spr_u2020_.put(sprgef.spr_u2046_.spr_u232D__uFEFF__u2014_/* $VF was: spr⌭﻿— */(), sprovf.spr_u2021_);
+      spr_u2020_.put(sprgef.spr_u2018_.spr_u232D__uFEFF__u2014_/* $VF was: spr⌭﻿— */(), sprovf.spr_u2031_);
+      spr_u2020_.put(sprgef.spr_u2020_.spr_u232D__uFEFF__u2014_/* $VF was: spr⌭﻿— */(), sprovf.spr_u232D_);
+      spr_u2020_.put(sprgef.spr_u233B_.spr_u232D__uFEFF__u2014_/* $VF was: spr⌭﻿— */(), sprovf.spr_u201C_);
+      spr_u2020_.put(sprgef.spr_u21A0_.spr_u232D__uFEFF__u2014_/* $VF was: spr⌭﻿— */(), sprovf.spr_u2013_);
+      spr_u2020_.put(sprgef.spr_u232B_.spr_u232D__uFEFF__u2014_/* $VF was: spr⌭﻿— */(), sprovf.spr_u2020_);
+      spr_u2020_.put(sprgef.spr_u2031_.spr_u232D__uFEFF__u2014_/* $VF was: spr⌭﻿— */(), sprovf.spr_u2042_);
+      spr_u2020_.put(sprgef.spr_u00A9_.spr_u232D__uFEFF__u2014_/* $VF was: spr⌭﻿— */(), sprovf.spr_u2030_);
+      spr_u2020_.put(sprgef.spr_uFEFF__u2014_.spr_u232D__uFEFF__u2014_/* $VF was: spr⌭﻿— */(), sprovf.spr_u222E_);
+      spr_u2020_.put(sprgef.spr_u2013_.spr_u232D__uFEFF__u2014_/* $VF was: spr⌭﻿— */(), sprovf.spr_u222C_);
+      spr_u2020_.put(sprgef.spr_u2339_.spr_u232D__uFEFF__u2014_/* $VF was: spr⌭﻿— */(), sprovf.spr_uFE34_);
+      spr_u2020_.put(sprgef.spr_u2026_.spr_u232D__uFEFF__u2014_/* $VF was: spr⌭﻿— */(), sprovf.spr_u00AE_);
+      spr_u2020_.put(sprgef.spr_u203B_.spr_u232D__uFEFF__u2014_/* $VF was: spr⌭﻿— */(), sprovf.spr_u00A7_);
+      spr_u2020_.put(sprgef.spr_u2326_.spr_u232D__uFEFF__u2014_/* $VF was: spr⌭﻿— */(), sprovf.spr_u224B_);
+      spr_u2020_.put(sprgef.spr_u00B6_.spr_u232D__uFEFF__u2014_/* $VF was: spr⌭﻿— */(), sprovf.spr_u203C_);
+      spr_u2020_.put(sprgef.spr_u00AE_.spr_u232D__uFEFF__u2014_/* $VF was: spr⌭﻿— */(), sprovf.spr_u2327_);
+      spr_u2020_.put(sprgef.spr_u201C_.spr_u232D__uFEFF__u2014_/* $VF was: spr⌭﻿— */(), sprovf.spr_u203B_);
+      spr_u2020_.put(sprgef.spr_u2022_.spr_u232D__uFEFF__u2014_/* $VF was: spr⌭﻿— */(), sprovf.spr_u2243_);
+      spr_u2020_.put(sprgef.spr_u00AC_.spr_u232D__uFEFF__u2014_/* $VF was: spr⌭﻿— */(), sprovf.spr_u233A_);
+      spr_u2020_.put(sprgef.spr_u201D_.spr_u232D__uFEFF__u2014_/* $VF was: spr⌭﻿— */(), sprovf.spr_u00AC_);
+      spr_u2020_.put(sprgef.spr_u00A7_.spr_u232D__uFEFF__u2014_/* $VF was: spr⌭﻿— */(), sprovf.spr_u2026_);
+      spr_u2020_.put(sprgef.spr_uFE3C_.spr_u232D__uFEFF__u2014_/* $VF was: spr⌭﻿— */(), sprovf.spr_u00B6_);
+      spr_u2020_.put(sprgef.spr_u2019_.spr_u232D__uFEFF__u2014_/* $VF was: spr⌭﻿— */(), sprovf.spr_u232C_);
+      spr_u2020_.put(sprgef.spr_u224C_.spr_u232D__uFEFF__u2014_/* $VF was: spr⌭﻿— */(), sprovf.spr_u2122_);
+      spr_u2020_.put(sprgef.spr_u2042_.spr_u232D__uFEFF__u2014_/* $VF was: spr⌭﻿— */(), sprovf.spr_u224C_);
+      spr_u2020_.put(sprgef.spr_uFE34_.spr_u232D__uFEFF__u2014_/* $VF was: spr⌭﻿— */(), sprovf.spr_u2022_);
+      spr_u2020_.put(sprgef.spr_u2030_.spr_u232D__uFEFF__u2014_/* $VF was: spr⌭﻿— */(), sprovf.spr_u233B_);
+      spr_u2020_.put(sprgef.spr_u224B_.spr_u232D__uFEFF__u2014_/* $VF was: spr⌭﻿— */(), sprovf.spr_u2019_);
+      spr_u2020_.put(sprgef.spr_u2327_.spr_u232D__uFEFF__u2014_/* $VF was: spr⌭﻿— */(), sprovf.spr_uFEFF__u2014_);
+      spr_u2020_.put(sprgef.spr_uFE3B_.spr_u232D__uFEFF__u2014_/* $VF was: spr⌭﻿— */(), sprovf.spr_u2326_);
+      spr_u2020_.put(sprgef.spr_u222E_.spr_u232D__uFEFF__u2014_/* $VF was: spr⌭﻿— */(), sprovf.spr_u232B_);
+   }
+
+
+   private static /* synthetic */ String spr_u2580__u222F_(AlgorithmParameterSpec arg0) {
+           if (arg0 instanceof sprgef) {
+               return ((sprgef)arg0).spr_u232D__uFEFF__u2014_();
+           }
+           return sprkoe.spr_u2578__u201D_(sprqff.spr_u2502__u222F_(arg0));
+       }
 }
-

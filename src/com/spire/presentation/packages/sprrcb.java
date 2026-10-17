@@ -1,78 +1,46 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.spra;
-import com.spire.presentation.packages.sprade;
-import com.spire.presentation.packages.spraje;
-import com.spire.presentation.packages.spraxa;
-import com.spire.presentation.packages.sprcge;
-import com.spire.presentation.packages.sprcwe;
-import com.spire.presentation.packages.sprcyd;
-import com.spire.presentation.packages.spreud;
-import com.spire.presentation.packages.sprfdb;
-import com.spire.presentation.packages.sprlqe;
-import com.spire.presentation.packages.sprlre;
-import com.spire.presentation.packages.sprm;
-import com.spire.presentation.packages.sprmke;
-import com.spire.presentation.packages.sproa;
-import com.spire.presentation.packages.sproje;
-import com.spire.presentation.packages.sprtke;
-import com.spire.presentation.packages.sprtzd;
 import java.io.IOException;
 
 public class sprrcb {
-    private sprlre cfr_renamed_2;
-    private spra cfr_renamed_3;
-    private sprtzd cfr_renamed_4;
+   private sprlre spr_u203C_ = new sprlre();
+   private spra spr_u201D_;
+   private sprtzd spr_u2031_;
 
-    public sprrcb(spreud arg0) throws IOException {
-        this(arg0.cfr_renamed_568());
-    }
+   public sprrcb(spreud spreud) throws IOException {
+      this(spreud.spr_u2509__u201D_/* $VF was: spr┉” */());
+   }
 
-    public sprrcb(sprmke arg0, sproa arg1) {
-        sprrcb sprrcb2 = this;
-        this.cfr_renamed_2 = new sprlre();
-        sprrcb2.cfr_renamed_4 = sprm.cfr_renamed_614;
-        this.cfr_renamed_3 = new spraxa(arg0).cfr_renamed_1441(arg1).cfr_renamed_568();
-    }
+   public sprrcb(sprmke sprmke, sproa sproa) {
+      this.spr_u2031_ = sprm.spr_u2514_;
+      this.spr_u201D_ = new spraxa(sprmke).spr_u253B__u203B_/* $VF was: spr┻※ */(sproa).spr_u2509__u201D_/* $VF was: spr┉” */();
+   }
 
-    public sprfdb cfr_renamed_1451() {
-        sprrcb sprrcb2 = this;
-        return new sprfdb(new spraje(sprrcb2.cfr_renamed_4, sprrcb2.cfr_renamed_3, new sprcwe(this.cfr_renamed_2)));
-    }
+   public sprfdb spr_u2535__u2013_/* $VF was: spr┵– */() {
+      return new sprfdb(new spraje(this.spr_u2031_, this.spr_u201D_, new sprcwe(this.spr_u203C_)));
+   }
 
-    public sprrcb(sprcyd arg0) throws IOException {
-        this(arg0.cfr_renamed_568());
-    }
+   public sprrcb(sprcyd sprcyd) throws IOException {
+      this(sprcyd.spr_u2509__u201D_/* $VF was: spr┉” */());
+   }
 
-    public sprrcb(sproje arg0) throws IOException {
-        sprrcb sprrcb2 = this;
-        this.cfr_renamed_2 = new sprlre();
-        sprrcb2.cfr_renamed_4 = sprm.cfr_renamed_1452;
-        this.cfr_renamed_3 = new sprtke(sprm.cfr_renamed_1453, new sprlqe(arg0.cfr_renamed_91()));
-    }
+   public sprrcb(sproje sproje) throws IOException {
+      this.spr_u2031_ = sprm.spr_u2525__uFEFF__u2014_;
+      this.spr_u201D_ = new sprtke(sprm.spr_u257D_, new sprlqe(sproje.spr_u2018_/* $VF was: spr‘ */()));
+   }
 
-    public sprrcb(sprmke sprmke2) {
-        sprrcb sprrcb2 = this;
-        sprrcb sprrcb3 = this;
-        sprrcb2.cfr_renamed_2 = new sprlre();
-        sprrcb2.cfr_renamed_4 = sprm.cfr_renamed_1328;
-        sprrcb2.cfr_renamed_3 = sprmke2;
-    }
+   public sprrcb(sprmke sprmke) {
+      this.spr_u2031_ = sprm.spr_u2505_;
+      this.spr_u201D_ = sprmke;
+   }
 
-    public sprrcb(sprcge arg0) throws IOException {
-        sprrcb sprrcb2 = this;
-        this.cfr_renamed_2 = new sprlre();
-        sprrcb2.cfr_renamed_4 = sprm.cfr_renamed_114;
-        this.cfr_renamed_3 = new sprtke(sprm.cfr_renamed_1454, new sprlqe(arg0.cfr_renamed_91()));
-    }
+   public sprrcb(sprcge sprcge) throws IOException {
+      this.spr_u2031_ = sprm.spr_u00AC_;
+      this.spr_u201D_ = new sprtke(sprm.spr_u222F__uFEFF__u2014_, new sprlqe(sprcge.spr_u2018_/* $VF was: spr‘ */()));
+   }
 
-    public sprrcb cfr_renamed_1455(sprtzd arg0, spra arg1) {
-        sprrcb sprrcb2 = this;
-        sprrcb2.cfr_renamed_2.cfr_renamed_49(new sprade(arg0, new sprcwe(arg1)));
-        return sprrcb2;
-    }
+   public sprrcb spr_uFEFF__u2014__u203B_/* $VF was: spr﻿—※ */(sprtzd sprtzd, spra spra) {
+      this.spr_u203C_.spr_u2557__u222B_/* $VF was: spr╗∫ */(new sprade(sprtzd, new sprcwe(spra)));
+      return this;
+   }
 }
-

@@ -1,48 +1,25 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprfy;
-import com.spire.presentation.packages.sprkgs;
-import com.spire.presentation.packages.sprtea;
-import com.spire.presentation.packages.sprwon;
-import com.spire.presentation.packages.sprxjy;
-import com.spire.presentation.packages.spryjn;
-
 @sprtea
-public class sprlpn
-extends sprwon {
-    private String cfr_renamed_3;
-    private int cfr_renamed_4;
+public class sprlpn extends sprwon {
+   private String spr_u201D_;
+   private int spr_u2031_;
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprlpn(int n, String string) {
-        void arg0;
-        sprlpn sprlpn2 = this;
-        sprlpn2.cfr_renamed_4 = arg0;
-        sprlpn2.cfr_renamed_3 = string;
-    }
+   public sprlpn(int i, String s) {
+      this.spr_u2031_ = i;
+      this.spr_u201D_ = s;
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    @Override
-    public void cfr_renamed_14680(spryjn spryjn2) {
-        void arg0;
-        void v0 = arg0;
-        void v1 = arg0;
-        v1.cfr_renamed_14086();
-        v1.cfr_renamed_14057(sprkgs.cfr_renamed_9(":^lzp"), sprxjy.cfr_renamed_9("\u000e,b3"));
-        v0.cfr_renamed_14057(sprkgs.cfr_renamed_9(":Zr"), this.cfr_renamed_3);
-        v0.cfr_renamed_14094(sprxjy.cfr_renamed_9("Nl\"h%"), this.cfr_renamed_4);
-        v0.cfr_renamed_14061();
-    }
+   @Override
+   public void spr_u2588__u250B_/* $VF was: spr█┋ */(spryjn spryjn) {
+      spryjn.spr_u251B__u250A_/* $VF was: spr┛┊ */();
+      spryjn.spr_u2544__u250A_/* $VF was: spr╄┊ */(sprkgs.spr_u2156__u201C_/* $VF was: spr⅖“ */(":^lzp"), sprxjy.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u000e,b3"));
+      spryjn.spr_u2544__u250A_/* $VF was: spr╄┊ */(sprkgs.spr_u2156__u201C_/* $VF was: spr⅖“ */(":Zr"), this.spr_u201D_);
+      spryjn.spr_u2525__u250B_/* $VF was: spr┥┋ */(sprxjy.spr_u2156__u201C_/* $VF was: spr⅖“ */("Nl\"h%"), this.spr_u2031_);
+      spryjn.spr_u2502__u250B_/* $VF was: spr│┋ */();
+   }
 
-    @Override
-    public void cfr_renamed_14681(sprfy arg0) {
-    }
+   @Override
+   public void spr_u2530__u250C_/* $VF was: spr┰┌ */(sprfy sprfy) {
+   }
 }
-

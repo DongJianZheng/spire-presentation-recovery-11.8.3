@@ -1,11 +1,5 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprhql;
-import com.spire.presentation.packages.sprpgp;
-import com.spire.presentation.packages.sprzra;
 import java.text.ParseException;
 import java.text.SimpleDateFormat;
 import java.util.Date;
@@ -13,79 +7,83 @@ import java.util.Locale;
 import java.util.SimpleTimeZone;
 
 public class sprkfe {
-    private byte[] cfr_renamed_4;
+   private byte[] spr_u2031_;
 
-    public String toString() {
-        int n;
-        char[] cArray = new char[this.cfr_renamed_4.length];
-        int n2 = n = 0;
-        while (n2 != cArray.length) {
-            int n3 = n++;
-            cArray[n3] = (char)((this.cfr_renamed_4[n3] & 0xFF) + 48);
-            n2 = n;
-        }
-        return new String(cArray);
-    }
+   @Override
+   public String toString() {
+      char[] achar1 = new char[this.spr_u2031_.length];
+      char c0 = '\u0001';
+      char[] achar = achar1;
 
-    public byte[] cfr_renamed_4572() {
-        return this.cfr_renamed_4;
-    }
+      int i;
+      for (int j = i = 0; j != achar.length; j = i) {
+         int k = i;
+         c0 = (char)((this.spr_u2031_[i] & 255) + 48);
+         i++;
+         achar[k] = c0;
+      }
 
-    public sprkfe(Date arg0, Locale arg1) {
-        SimpleDateFormat simpleDateFormat;
-        sprkfe sprkfe2 = this;
-        SimpleDateFormat simpleDateFormat2 = simpleDateFormat = new SimpleDateFormat(sprhql.cfr_renamed_9("^|jHCa\u0000_\u0000"), arg1);
-        SimpleDateFormat simpleDateFormat3 = simpleDateFormat;
-        simpleDateFormat2.setTimeZone(new SimpleTimeZone(0, sprpgp.cfr_renamed_9("\u001d")));
-        sprkfe2.cfr_renamed_4 = sprkfe2.cfr_renamed_4689(simpleDateFormat2.format(arg0));
-    }
+      return new String(achar);
+   }
 
-    private /* synthetic */ byte[] cfr_renamed_4689(String arg0) {
-        int n;
-        char[] cArray = arg0.toCharArray();
-        byte[] byArray = new byte[6];
-        int n2 = n = 0;
-        while (n2 != 6) {
-            int n3 = n++;
-            byArray[n3] = (byte)(cArray[n3] - 48);
-            n2 = n;
-        }
-        return byArray;
-    }
+   public byte[] spr_u2122__u00AE_/* $VF was: spr™® */() {
+      return this.spr_u2031_;
+   }
 
-    public int hashCode() {
-        return sprzra.cfr_renamed_95(this.cfr_renamed_4);
-    }
+   public sprkfe(Date date, Locale locale) {
+      SimpleDateFormat simpledateformat = new SimpleDateFormat(sprhql.spr_u2156__u201C_/* $VF was: spr⅖“ */("^|jHCa\u0000_\u0000"), locale);
+      simpledateformat.setTimeZone(new SimpleTimeZone(0, sprpgp.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u001d")));
+      this.spr_u2031_ = this.spr_u2521__u21C6_/* $VF was: spr┡⇆ */(simpledateformat.format(date));
+   }
 
-    public sprkfe(String string) {
-        sprkfe sprkfe2 = this;
-        sprkfe2.cfr_renamed_4 = sprkfe2.cfr_renamed_4689(string);
-    }
+   @Override
+   public int hashCode() {
+      return sprzra.spr_u06E9__u2021_/* $VF was: spr۩‡ */(this.spr_u2031_);
+   }
 
-    public sprkfe(Date arg0) {
-        SimpleDateFormat simpleDateFormat;
-        sprkfe sprkfe2 = this;
-        SimpleDateFormat simpleDateFormat2 = simpleDateFormat = new SimpleDateFormat(sprhql.cfr_renamed_9("^|jHCa\u0000_\u0000"));
-        SimpleDateFormat simpleDateFormat3 = simpleDateFormat;
-        simpleDateFormat2.setTimeZone(new SimpleTimeZone(0, sprpgp.cfr_renamed_9("\u001d")));
-        sprkfe2.cfr_renamed_4 = sprkfe2.cfr_renamed_4689(simpleDateFormat2.format(arg0));
-    }
+   public sprkfe(String s) {
+      this.spr_u2031_ = this.spr_u2521__u21C6_/* $VF was: spr┡⇆ */(s);
+   }
 
-    public sprkfe(byte[] byArray) {
-        this.cfr_renamed_4 = byArray;
-    }
+   public sprkfe(Date date) {
+      SimpleDateFormat simpledateformat = new SimpleDateFormat(sprhql.spr_u2156__u201C_/* $VF was: spr⅖“ */("^|jHCa\u0000_\u0000"));
+      simpledateformat.setTimeZone(new SimpleTimeZone(0, sprpgp.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u001d")));
+      this.spr_u2031_ = this.spr_u2521__u21C6_/* $VF was: spr┡⇆ */(simpledateformat.format(date));
+   }
 
-    public boolean equals(Object arg0) {
-        if (!(arg0 instanceof sprkfe)) {
-            return false;
-        }
-        sprkfe sprkfe2 = (sprkfe)arg0;
-        return sprzra.cfr_renamed_92(this.cfr_renamed_4, sprkfe2.cfr_renamed_4);
-    }
+   public sprkfe(byte[] abyte) {
+      this.spr_u2031_ = abyte;
+   }
 
-    public Date cfr_renamed_110() throws ParseException {
-        SimpleDateFormat simpleDateFormat = new SimpleDateFormat(sprhql.cfr_renamed_9("|^|^HjaC"));
-        return simpleDateFormat.parse(sprpgp.cfr_renamed_9("\u0000w") + this.toString());
-    }
+   @Override
+   public boolean equals(Object object) {
+      if (!(object instanceof sprkfe)) {
+         return false;
+      }
+
+      sprkfe sprkfe = (sprkfe)object;
+      return sprzra.spr_u2520__u201D_/* $VF was: spr┠” */(this.spr_u2031_, sprkfe.spr_u2031_);
+   }
+
+   public Date spr_u2557__u2031_/* $VF was: spr╗‱ */() throws ParseException {
+      SimpleDateFormat simpledateformat = new SimpleDateFormat(sprhql.spr_u2156__u201C_/* $VF was: spr⅖“ */("|^|^HjaC"));
+      return simpledateformat.parse(sprpgp.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u0000w") + this.toString());
+   }
+
+   private byte[] spr_u2521__u21C6_(String arg0) {
+      char[] var2 = arg0.toCharArray();
+      byte[] var10000 = new byte[6];
+      byte var10002 = 1;
+      byte[] var3 = var10000;
+
+      int var4;
+      for(int var5 = var4 = 0; var5 != 6; var5 = var4) {
+         int var10001 = var4;
+         var10002 = (byte)(var2[var4] - 48);
+         ++var4;
+         var3[var10001] = var10002;
+      }
+
+      return var3;
+   }
 }
-

@@ -1,67 +1,57 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprij;
-import com.spire.presentation.packages.sprkhi;
-import com.spire.presentation.packages.sprrr;
-import com.spire.presentation.packages.sprrul;
-import com.spire.presentation.packages.sprxil;
-import com.spire.presentation.packages.spryig;
 import java.security.Provider;
 
 public class sprsjg {
-    private sprrr cfr_renamed_4;
+   private sprrr spr_u2031_ = new sprrul();
 
-    public sprsjg() {
-        sprsjg sprsjg2 = this;
-        sprsjg2.cfr_renamed_4 = new sprrul();
-    }
+   public sprsjg spr_u253B__u2042_/* $VF was: spr┻⁂ */(String s) {
+      this.spr_u2031_ = new sprxil(s);
+      return this;
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprsjg cfr_renamed_1499(String string) {
-        void arg0;
-        this.cfr_renamed_4 = new sprxil((String)arg0);
-        return this;
-    }
+   public sprij spr_u2535__u2013_/* $VF was: spr┵– */() {
+      return new spryig(this);
+   }
 
-    public sprij cfr_renamed_1451() {
-        return new spryig(this);
-    }
+   public sprsjg spr_u3180__u2042_/* $VF was: sprㆀ⁂ */(Provider provider) {
+      this.spr_u2031_ = new sprkhi(provider);
+      return this;
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprsjg cfr_renamed_1498(Provider provider) {
-        void arg0;
-        this.cfr_renamed_4 = new sprkhi((Provider)arg0);
-        return this;
-    }
+   public static String spr_u2156__u201C_/* $VF was: spr⅖“ */(String s) {
+      int k1 = 2 << 3 ^ 2;
+      int l1 = (2 ^ 5) << 3 ^ 2;
+      int i2 = (3 ^ 5) << 4 ^ 3;
+      int j2 = s.length();
+      char[] achar1 = new char[j2];
+      boolean flag = true;
+      int j;
+      int i1 = j = j2 - 1;
+      char[] achar = achar1;
+      int k = i2;
+      int l = i1;
+      int i = k1;
 
-    public static /* synthetic */ sprrr cfr_renamed_7400(sprsjg arg0) {
-        return arg0.cfr_renamed_4;
-    }
+      while (l >= 0) {
+         l1 = j;
+         int j1 = s.charAt(j);
+         j--;
+         achar[l1] = (char)(j1 ^ i);
+         if (j < 0) {
+            break;
+         }
 
-    public static String cfr_renamed_9(String s) {
-        int n = s.length();
-        int n2 = n - 1;
-        char[] cArray = new char[n];
-        int n3 = (3 ^ 5) << 4 ^ 3;
-        int cfr_ignored_0 = (2 ^ 5) << 3 ^ 2;
-        int n4 = n2;
-        int n5 = 2 << 3 ^ 2;
-        while (n4 >= 0) {
-            int n6 = n2--;
-            cArray[n6] = (char)(s.charAt(n6) ^ n5);
-            if (n2 < 0) break;
-            int n7 = n2--;
-            cArray[n7] = (char)(s.charAt(n7) ^ n3);
-            n4 = n2;
-        }
-        return new String(cArray);
-    }
+         j1 = j--;
+         achar[j1] = (char)(s.charAt(j1) ^ k);
+         l = j;
+      }
+
+      return new String(achar);
+   }
+
+   public static com.spire.presentation.packages.sprrr spr_u2518__u2327_(com.spire.presentation.packages.sprsjg arg0) {
+      com.spire.presentation.packages.sprrr recoveredValue0 = arg0.spr_u2031_;
+      return recoveredValue0;
+   }
 }
-

@@ -1,22 +1,15 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprupm;
+public class sprnrm extends sprupm {
+   public sprnrm(byte[] abyte, boolean i) {
+      super(abyte, (boolean)i);
+   }
 
-public class sprnrm
-extends sprupm {
-    public sprnrm(byte[] arg0, boolean arg1) {
-        super(arg0, arg1);
-    }
+   public sprnrm(String s, boolean i) {
+      super(s, (boolean)i);
+   }
 
-    public sprnrm(String arg0, boolean arg1) {
-        super(arg0, arg1);
-    }
-
-    public sprnrm(String arg0) {
-        this(arg0, false);
-    }
+   public sprnrm(String s) {
+      this(s, false);
+   }
 }
-

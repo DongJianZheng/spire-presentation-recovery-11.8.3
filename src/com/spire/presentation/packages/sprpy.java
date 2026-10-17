@@ -1,15 +1,10 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprlyl;
 import java.io.IOException;
 import java.io.OutputStream;
 
 public interface sprpy {
-    public Object cfr_renamed_480();
+   Object spr_uFE34__uFEFF__u2014_/* $VF was: spr︴﻿— */();
 
-    public void cfr_renamed_624(OutputStream var1) throws IOException, sprlyl;
+   void spr_u21AE__uFEFF__u2014_/* $VF was: spr↮﻿— */(OutputStream outputstream) throws IOException, sprlyl;
 }
-

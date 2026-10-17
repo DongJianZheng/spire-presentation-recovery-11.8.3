@@ -1,19 +1,5 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.spraed;
-import com.spire.presentation.packages.spreyc;
-import com.spire.presentation.packages.sprfbb;
-import com.spire.presentation.packages.sprfeb;
-import com.spire.presentation.packages.sprhgb;
-import com.spire.presentation.packages.sprkcb;
-import com.spire.presentation.packages.sprlc;
-import com.spire.presentation.packages.sprm;
-import com.spire.presentation.packages.sprs;
-import com.spire.presentation.packages.sprseb;
-import com.spire.presentation.packages.sprt;
 import java.security.InvalidAlgorithmParameterException;
 import java.security.InvalidKeyException;
 import java.security.Key;
@@ -24,95 +10,75 @@ import java.security.spec.AlgorithmParameterSpec;
 import javax.crypto.BadPaddingException;
 import javax.crypto.IllegalBlockSizeException;
 
-public class sprqab
-extends sprkcb
-implements sprm,
-sprs {
-    private sprseb cfr_renamed_3;
-    private sprlc cfr_renamed_4;
+public class sprqab extends sprkcb implements sprm, sprs {
+   private sprseb spr_u201D_;
+   private sprlc spr_u2031_;
 
-    @Override
-    public void cfr_renamed_1208(Key arg0, AlgorithmParameterSpec arg1) throws InvalidKeyException, InvalidAlgorithmParameterException {
-        sprhgb sprhgb2 = sprfeb.cfr_renamed_1220((PrivateKey)arg0);
-        sprqab sprqab2 = this;
-        sprqab2.cfr_renamed_4.cfr_renamed_41();
-        sprqab2.cfr_renamed_3.cfr_renamed_1217(false, sprhgb2);
-        sprqab2.cfr_renamed_0 = sprqab2.cfr_renamed_3.cfr_renamed_1;
-        sprqab2.cfr_renamed_1 = sprqab2.cfr_renamed_3.cfr_renamed_0;
-    }
+   @Override
+   public void spr_u3004__u2020_/* $VF was: spr〄† */(Key key, AlgorithmParameterSpec algorithmparameterspec) throws InvalidKeyException, InvalidAlgorithmParameterException {
+      sprhgb sprhgb = sprfeb.spr_u222B__u2046_/* $VF was: spr∫⁆ */((PrivateKey)key);
+      this.spr_u2031_.spr_u2504_/* $VF was: spr┄ */();
+      this.spr_u201D_.spr_u2510_/* $VF was: spr┐ */(false, sprhgb);
+      super.spr_u2020_ = this.spr_u201D_.spr_u2026_;
+      super.spr_u2026_ = this.spr_u201D_.spr_u2020_;
+   }
 
-    @Override
-    public int cfr_renamed_1204(Key arg0) throws InvalidKeyException {
-        sprqab sprqab2;
-        sprfbb sprfbb2;
-        if (arg0 instanceof PublicKey) {
-            sprfbb2 = (sprfbb)sprfeb.cfr_renamed_1216((PublicKey)arg0);
-            sprqab2 = this;
-        } else {
-            sprfbb2 = (sprfbb)sprfeb.cfr_renamed_1220((PrivateKey)arg0);
-            sprqab2 = this;
-        }
-        return sprqab2.cfr_renamed_3.cfr_renamed_1233(sprfbb2);
-    }
+   @Override
+   public int spr_u246B__u2046_/* $VF was: spr⑫⁆ */(Key key) throws InvalidKeyException {
+      sprfbb sprfbb;
+      sprqab sprqab;
+      if (key instanceof PublicKey) {
+         sprfbb = (sprfbb)sprfeb.spr_u215A__u2046_/* $VF was: spr⅚⁆ */((PublicKey)key);
+         sprqab = this;
+      } else {
+         sprfbb = (sprfbb)sprfeb.spr_u222B__u2046_/* $VF was: spr∫⁆ */((PrivateKey)key);
+         sprqab = this;
+      }
 
-    /*
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    @Override
-    public byte[] cfr_renamed_1214(byte[] arg0) throws IllegalBlockSizeException, BadPaddingException {
-        byte[] byArray = null;
-        try {
-            return this.cfr_renamed_3.cfr_renamed_1214(arg0);
-        }
-        catch (Exception exception) {
-            exception.printStackTrace();
-            return byArray;
-        }
-    }
+      return sprqab.spr_u201D_.spr_u232B__u203B_/* $VF was: spr⌫※ */(sprfbb);
+   }
 
-    /*
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    @Override
-    public byte[] cfr_renamed_136(byte[] arg0) throws IllegalBlockSizeException, BadPaddingException {
-        byte[] byArray = null;
-        try {
-            return this.cfr_renamed_3.cfr_renamed_136(arg0);
-        }
-        catch (Exception exception) {
-            exception.printStackTrace();
-            return byArray;
-        }
-    }
+   @Override
+   public byte[] spr_u2509_/* $VF was: spr┉ */(byte[] abyte) throws IllegalBlockSizeException, BadPaddingException {
+      Object object = null;
 
-    @Override
-    public String cfr_renamed_313() {
-        return spreyc.cfr_renamed_9("p`xoTf^fmH~P");
-    }
+      try {
+         return this.spr_u201D_.spr_u2509_/* $VF was: spr┉ */(abyte);
+      } catch (Exception exception) {
+         exception.printStackTrace();
+         return (byte[])object;
+      }
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprqab(sprlc sprlc2, sprseb sprseb2) {
-        void arg0;
-        sprqab sprqab2 = this;
-        sprqab2.cfr_renamed_4 = arg0;
-        sprqab2.cfr_renamed_3 = sprseb2;
-    }
+   @Override
+   public byte[] spr_u250B_/* $VF was: spr┋ */(byte[] abyte) throws IllegalBlockSizeException, BadPaddingException {
+      Object object = null;
 
-    @Override
-    public void cfr_renamed_1210(Key arg0, AlgorithmParameterSpec arg1, SecureRandom arg2) throws InvalidKeyException, InvalidAlgorithmParameterException {
-        sprt sprt2 = sprfeb.cfr_renamed_1216((PublicKey)arg0);
-        sprt2 = new spraed(sprt2, arg2);
-        sprqab sprqab2 = this;
-        sprqab2.cfr_renamed_4.cfr_renamed_41();
-        sprqab2.cfr_renamed_3.cfr_renamed_1217(true, sprt2);
-        sprqab2.cfr_renamed_0 = sprqab2.cfr_renamed_3.cfr_renamed_1;
-        sprqab2.cfr_renamed_1 = sprqab2.cfr_renamed_3.cfr_renamed_0;
-    }
+      try {
+         return this.spr_u201D_.spr_u250B_/* $VF was: spr┋ */(abyte);
+      } catch (Exception exception) {
+         exception.printStackTrace();
+         return (byte[])object;
+      }
+   }
+
+   @Override
+   public String spr_u232D__uFEFF__u2014_/* $VF was: spr⌭﻿— */() {
+      return spreyc.spr_u2156__u201C_/* $VF was: spr⅖“ */("p`xoTf^fmH~P");
+   }
+
+   public sprqab(sprlc sprlc, sprseb sprseb) {
+      this.spr_u2031_ = sprlc;
+      this.spr_u201D_ = sprseb;
+   }
+
+   @Override
+   public void spr_u2328__u2046_/* $VF was: spr⌨⁆ */(Key key, AlgorithmParameterSpec algorithmparameterspec, SecureRandom securerandom) throws InvalidKeyException, InvalidAlgorithmParameterException {
+      sprhgb sprhgb = sprfeb.spr_u215A__u2046_/* $VF was: spr⅚⁆ */((PublicKey)key);
+      spraed spraed = new spraed(sprhgb, securerandom);
+      this.spr_u2031_.spr_u2504_/* $VF was: spr┄ */();
+      this.spr_u201D_.spr_u2510_/* $VF was: spr┐ */(true, spraed);
+      super.spr_u2020_ = this.spr_u201D_.spr_u2026_;
+      super.spr_u2026_ = this.spr_u201D_.spr_u2020_;
+   }
 }
-

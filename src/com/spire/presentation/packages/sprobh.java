@@ -1,52 +1,44 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprduo;
-import com.spire.presentation.packages.sprjjea;
-import com.spire.presentation.packages.sprktm;
-import com.spire.presentation.packages.sprybh;
 import java.math.BigInteger;
 
-public class sprobh
-extends sprybh {
-    private static final BigInteger cfr_renamed_3 = new BigInteger("18446744073709551615");
+public class sprobh extends sprybh {
+   private static final BigInteger spr_u201D_ = new BigInteger("18446744073709551615");
 
-    public sprobh(long arg0) {
-        super(arg0);
-    }
+   public sprobh(long i) {
+      super(i);
+   }
 
-    public sprobh(sprktm arg0) {
-        super(arg0);
-    }
+   public sprobh(sprktm sprktm) {
+      super(sprktm);
+   }
 
-    public sprobh(BigInteger arg0) {
-        super(arg0);
-    }
+   public sprobh(BigInteger biginteger) {
+      super(biginteger);
+   }
 
-    public sprobh(int arg0) {
-        super(arg0);
-    }
+   public sprobh(int i) {
+      super(i);
+   }
 
-    public static sprobh cfr_renamed_23(Object arg0) {
-        if (arg0 instanceof sprobh) {
-            return (sprobh)arg0;
-        }
-        if (arg0 != null) {
-            return new sprobh(sprktm.cfr_renamed_23(arg0));
-        }
-        return null;
-    }
+   public static sprobh spr_u2531__u201C_/* $VF was: spr┱“ */(Object object) {
+      if (object instanceof sprobh) {
+         return (sprobh)object;
+      } else {
+         return object != null ? new sprobh(sprktm.spr_u2531__u201C_/* $VF was: spr┱“ */(object)) : null;
+      }
+   }
 
-    @Override
-    public void cfr_renamed_8334() {
-        if (this.cfr_renamed_4.signum() < 0) {
-            throw new IllegalArgumentException(sprjjea.cfr_renamed_9("'/=;4n<;\":q >:q,4n?+6/%''+"));
-        }
-        if (this.cfr_renamed_4.compareTo(cfr_renamed_3) > 0) {
-            throw new IllegalArgumentException(new StringBuilder().insert(0, sprduo.cfr_renamed_9(" V:B3\u0017;B%CvY9CvR.T3R2\u0017")).append(cfr_renamed_3.toString(16)).toString());
-        }
-    }
+   @Override
+   public void spr_u25A0__u232C_/* $VF was: spr■⌬ */() {
+      if (this.spr_u2031_.signum() < 0) {
+         throw new IllegalArgumentException(sprjjea.spr_u2156__u201C_/* $VF was: spr⅖“ */("'/=;4n<;\":q >:q,4n?+6/%''+"));
+      }
+
+      if (this.spr_u2031_.compareTo(spr_u201D_) > 0) {
+         throw new IllegalArgumentException(
+            new StringBuilder().insert(0, sprduo.spr_u2156__u201C_/* $VF was: spr⅖“ */(" V:B3\u0017;B%CvY9CvR.T3R2\u0017")).append(spr_u201D_.toString(16)).toString()
+         );
+      }
+   }
 }
-

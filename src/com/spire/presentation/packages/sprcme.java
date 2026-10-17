@@ -1,10 +1,5 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprgle;
-import com.spire.presentation.packages.sprgqe;
 import java.io.ByteArrayInputStream;
 import java.io.FileInputStream;
 import java.io.IOException;
@@ -12,72 +7,77 @@ import java.io.InputStream;
 import java.nio.channels.FileChannel;
 
 public class sprcme {
-    private static final long cfr_renamed_4 = Runtime.getRuntime().maxMemory();
+   private static final long spr_u2031_ = Runtime.getRuntime().maxMemory();
 
-    public static int cfr_renamed_4582(InputStream arg0) {
-        if (arg0 instanceof sprgqe) {
-            return ((sprgqe)arg0).cfr_renamed_4583();
-        }
-        if (arg0 instanceof sprgle) {
-            return ((sprgle)arg0).cfr_renamed_4584();
-        }
-        if (arg0 instanceof ByteArrayInputStream) {
-            return ((ByteArrayInputStream)arg0).available();
-        }
-        if (arg0 instanceof FileInputStream) {
-            try {
-                long l;
-                FileChannel fileChannel = ((FileInputStream)arg0).getChannel();
-                long l2 = l = fileChannel != null ? fileChannel.size() : Integer.MAX_VALUE;
-                if (l < Integer.MAX_VALUE) {
-                    return (int)l;
-                }
-            }
-            catch (IOException iOException) {
-                // empty catch block
-            }
-        }
-        if (cfr_renamed_4 > Integer.MAX_VALUE) {
-            return Integer.MAX_VALUE;
-        }
-        return (int)cfr_renamed_4;
-    }
+   public static int spr_u2594__u21C6_/* $VF was: spr▔⇆ */(InputStream inputstream) {
+      if (inputstream instanceof sprgqe) {
+         return ((sprgqe)inputstream).spr_u257A__u21C6_/* $VF was: spr╺⇆ */();
+      }
 
-    public static int cfr_renamed_4585(int arg0) throws IOException {
-        int n = 1;
-        if (arg0 >= 31) {
-            if (arg0 < 128) {
-                return ++n;
-            }
-            byte[] byArray = new byte[5];
-            int n2 = byArray.length;
-            byArray[--n2] = (byte)(arg0 & 0x7F);
-            do {
-                byArray[--n2] = (byte)((arg0 >>= 7) & 0x7F | 0x80);
-            } while (arg0 > 127);
-            n += byArray.length - n2;
-        }
-        return n;
-    }
+      if (inputstream instanceof sprgle) {
+         return ((sprgle)inputstream).spr_u2589__u222B_/* $VF was: spr▉∫ */();
+      }
 
-    public static int cfr_renamed_4586(int arg0) {
-        int n = 1;
-        if (arg0 > 127) {
-            int n2;
-            int n3;
-            int n4 = 1;
-            int n5 = n3 = arg0;
-            while ((n3 = n5 >>> 8) != 0) {
-                n5 = n3;
-                ++n4;
+      if (inputstream instanceof ByteArrayInputStream) {
+         return ((ByteArrayInputStream)inputstream).available();
+      }
+
+      if (inputstream instanceof FileInputStream) {
+         try {
+            FileChannel filechannel;
+            long i = (filechannel = ((FileInputStream)inputstream).getChannel()) != null ? filechannel.size() : 2147483647L;
+            if (i < 2147483647L) {
+               return (int)i;
             }
-            int n6 = n2 = (n4 - 1) * 8;
-            while (n6 >= 0) {
-                n6 = n2 -= 8;
-                ++n;
-            }
-        }
-        return n;
-    }
+         } catch (IOException ioexception) {
+         }
+      }
+
+      return spr_u2031_ > 2147483647L ? Integer.MAX_VALUE : (int)spr_u2031_;
+   }
+
+   public static int spr_uFEFF__u2014__u222C_/* $VF was: spr﻿—∬ */(int i) throws IOException {
+      int j = 1;
+      if (i >= 31) {
+         if (i < 128) {
+            return j + 1;
+         }
+
+         byte[] abyte1 = new byte[5];
+         boolean flag = true;
+         byte[] abyte = abyte1;
+         int k = abyte1.length;
+         abyte[--k] = (byte)(i & 127);
+
+         do {
+            k--;
+            i >>= 7;
+            abyte[k] = (byte)(i & 127 | 128);
+         } while (i > 127);
+
+         j += abyte.length - k;
+      }
+
+      return j;
+   }
+
+   public static int spr_u252C__u222B_/* $VF was: spr┬∫ */(int i) {
+      int j = 1;
+      if (i > 127) {
+         int k = 1;
+
+         int l;
+         for (int k1 = i; (l = k1 >>> 8) != 0; k++) {
+            k1 = l;
+         }
+
+         int i1;
+         for (int j1 = i1 = (k - 1) * 8; j1 >= 0; j++) {
+            i1 -= 8;
+            j1 = i1;
+         }
+      }
+
+      return j;
+   }
 }
-

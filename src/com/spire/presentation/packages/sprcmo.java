@@ -1,67 +1,52 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprhml;
-import com.spire.presentation.packages.sprkjo;
-import com.spire.presentation.packages.sprlgo;
-import com.spire.presentation.packages.sprmqfa;
-import com.spire.presentation.packages.sprnco;
-import com.spire.presentation.packages.sprrzn;
-import com.spire.presentation.packages.sprtea;
-import com.spire.presentation.packages.sprzjo;
-
 @sprtea
-public class sprcmo
-extends sprrzn {
-    @sprtea
-    public sprcmo cfr_renamed_15922(sprzjo arg0) {
-        if (arg0 == null) {
-            throw new IllegalArgumentException(sprmqfa.cfr_renamed_9("\u5f13\u7554\u6cee\u91b6\u6246\u5754\u9873\u971e\u7682\u687b\u8bc0\uff74V\u001da\u0019O8\uff0f\u4e71\u80fb\u4e46\u7a7c"));
-        }
-        sprcmo sprcmo2 = this;
-        sprcmo2.cfr_renamed_15480(sprhml.cfr_renamed_9("8\u0013\u000f\u0017!6"), arg0.toString());
-        return sprcmo2;
-    }
+public class sprcmo extends sprrzn {
+   @sprtea
+   public sprcmo spr_u2030__u2513_/* $VF was: spr‰┓ */(sprzjo sprzjo) {
+      if (sprzjo == null) {
+         throw new IllegalArgumentException(sprmqfa.spr_u2156__u201C_/* $VF was: spr⅖“ */("弓畔泮醶扆坔顳霞皂桻诀ｴV\u001da\u0019O8／乱胻乆穼"));
+      }
 
-    @sprtea
-    public sprcmo cfr_renamed_15767(sprlgo arg0) {
-        if (arg0 == null) {
-            throw new IllegalArgumentException(sprmqfa.cfr_renamed_9("\u637b\u5417\u5379\u5183\u76f8\u5200\u9809\u6cee\u91b6\u6581\u4e8a\uff0e:o\u0010c0i\u001f\uff0f\u4e71\u80fb\u4e46\u7a7c"));
-        }
-        sprcmo sprcmo2 = this;
-        sprcmo2.cfr_renamed_15421(sprhml.cfr_renamed_9("4\u0001\u001e\r>\u0007\u0011"), arg0);
-        return sprcmo2;
-    }
+      this.spr_u258E__u2511_/* $VF was: spr▎┑ */(sprhml.spr_u2156__u201C_/* $VF was: spr⅖“ */("8\u0013\u000f\u0017!6"), sprzjo.toString());
+      return this;
+   }
 
-    @sprtea
-    public sprcmo cfr_renamed_15923(sprkjo arg0) {
-        return this.cfr_renamed_15922(arg0.cfr_renamed_15175());
-    }
+   @sprtea
+   public sprcmo spr_u2519__u2512_/* $VF was: spr┙┒ */(sprlgo sprlgo) {
+      if (sprlgo == null) {
+         throw new IllegalArgumentException(sprmqfa.spr_u2156__u201C_/* $VF was: spr⅖“ */("捻吗卹冃相刀頉泮醶斁亊．:o\u0010c0i\u001f／乱胻乆穼"));
+      }
 
-    @sprtea
-    public sprlgo cfr_renamed_15770() {
-        sprnco sprnco2 = this.cfr_renamed_15494(sprmqfa.cfr_renamed_9("@\u0015j\u0019J\u0013e"));
-        if (sprnco2 == null) {
-            return null;
-        }
-        return new sprlgo(sprnco2.cfr_renamed_15495());
-    }
+      this.spr_u2122__u250E_/* $VF was: spr™┎ */(sprhml.spr_u2156__u201C_/* $VF was: spr⅖“ */("4\u0001\u001e\r>\u0007\u0011"), sprlgo);
+      return this;
+   }
 
-    @sprtea
-    public sprcmo(sprnco arg0) {
-        super(arg0);
-    }
+   @sprtea
+   public sprcmo spr_u203C__u2513_/* $VF was: spr‼┓ */(sprkjo sprkjo) {
+      return this.spr_u2030__u2513_/* $VF was: spr‰┓ */(sprkjo.spr_u2121__u2512_/* $VF was: spr℡┒ */());
+   }
 
-    @sprtea
-    public sprzjo cfr_renamed_15924() {
-        return sprzjo.cfr_renamed_141(this.cfr_renamed_15482(sprhml.cfr_renamed_9("8\u0013\u000f\u0017!6")));
-    }
+   @sprtea
+   public sprlgo spr_u2031__u250F_/* $VF was: spr‱┏ */() {
+      sprnco sprnco;
+      return (sprnco = this.spr_u2022__u250E_/* $VF was: spr•┎ */(sprmqfa.spr_u2156__u201C_/* $VF was: spr⅖“ */("@\u0015j\u0019J\u0013e"))) == null
+         ? null
+         : new sprlgo(sprnco.spr_u2529__u250E_/* $VF was: spr┩┎ */());
+   }
 
-    @sprtea
-    public sprcmo() {
-        super(sprmqfa.cfr_renamed_9(",g\u001bc"));
-    }
+   @sprtea
+   public sprcmo(sprnco sprnco) {
+      super(sprnco);
+   }
+
+   @sprtea
+   public sprzjo spr_u250F__u2513_/* $VF was: spr┏┓ */() {
+      return sprzjo.spr_u2544__u201C_/* $VF was: spr╄“ */(this.spr_u215F__u2511_/* $VF was: spr⅟┑ */(sprhml.spr_u2156__u201C_/* $VF was: spr⅖“ */("8\u0013\u000f\u0017!6")));
+   }
+
+   @sprtea
+   public sprcmo() {
+      super(sprmqfa.spr_u2156__u201C_/* $VF was: spr⅖“ */(",g\u001bc"));
+   }
 }
-

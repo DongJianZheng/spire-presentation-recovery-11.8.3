@@ -1,7 +1,5 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
+
 
 import com.spire.presentation.packages.sprbrg;
 import com.spire.presentation.packages.sprmwg;
@@ -10,18 +8,16 @@ import com.spire.presentation.packages.sprtqg;
 import java.io.IOException;
 import java.io.InputStream;
 
-public class spruah
-extends sprbrg {
-    public spruah(InputStream arg0) throws IOException, sprtqg {
-        super(arg0, spruah.cfr_renamed_8055());
-    }
+public class spruah extends sprbrg {
+   public spruah(InputStream inputstream) throws IOException, sprtqg {
+      super(inputstream, spr_u2327__u232B_/* $VF was: spr⌧⌫ */());
+   }
 
-    private static /* synthetic */ sprrk cfr_renamed_8055() {
+   public spruah(byte[] abyte) throws IOException, sprtqg {
+      super(abyte, spr_u2327__u232B_/* $VF was: spr⌧⌫ */());
+   }
+
+   private static /* synthetic */ sprrk spr_u2327__u232B_() {
         return new sprmwg();
     }
-
-    public spruah(byte[] arg0) throws IOException, sprtqg {
-        super(arg0, spruah.cfr_renamed_8055());
-    }
 }
-

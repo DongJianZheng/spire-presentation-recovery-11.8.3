@@ -1,40 +1,30 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprblk;
-import com.spire.presentation.packages.sprboc;
-import com.spire.presentation.packages.sprcik;
-import com.spire.presentation.packages.sprfqm;
-import com.spire.presentation.packages.sprirm;
-import com.spire.presentation.packages.sprpfk;
 import java.util.ArrayList;
 import java.util.Collections;
 import java.util.List;
 
-public class sprxpk
-extends sprblk {
-    private List cfr_renamed_4;
+public class sprxpk extends sprblk {
+   private List spr_u2031_;
 
-    public sprxpk(sprirm arg0) throws sprpfk {
-        int n;
-        sprirm sprirm2 = arg0;
-        super(sprirm2);
-        sprfqm[] sprfqmArray = sprirm2.cfr_renamed_626();
-        if (sprfqmArray == null) {
-            throw new sprpfk(sprboc.cfr_renamed_9("xl\u007fin_MOYIH\u0014X[H[\u0012YYHHI\u001cITUIVX\u001a^_\u001cIL__SZSY^\u001c\\SH\u001cllq\u007f\u001aO_NLUYY"));
-        }
-        this.cfr_renamed_4 = new ArrayList(sprfqmArray.length);
-        int n2 = n = 0;
-        while (n2 != sprfqmArray.length) {
-            this.cfr_renamed_4.add(new sprcik(sprfqmArray[n++]));
-            n2 = n;
-        }
-    }
+   public sprxpk(sprirm sprirm) throws sprpfk {
+      super(sprirm);
+      sprfqm[] asprfqm;
+      if ((asprfqm = sprirm.spr_u2529__u2031_/* $VF was: spr┩‱ */()) == null) {
+         throw new sprpfk(
+            sprboc.spr_u2156__u201C_/* $VF was: spr⅖“ */("xl\u007fin_MOYIH\u0014X[H[\u0012YYHHI\u001cITUIVX\u001a^_\u001cIL__SZSY^\u001c\\SH\u001cllq\u007f\u001aO_NLUYY")
+         );
+      }
 
-    public List cfr_renamed_626() {
-        return Collections.unmodifiableList(this.cfr_renamed_4);
-    }
+      this.spr_u2031_ = new ArrayList(asprfqm.length);
+
+      int i;
+      for (int j = i = 0; j != asprfqm.length; j = i) {
+         this.spr_u2031_.add(new sprcik(asprfqm[i++]));
+      }
+   }
+
+   public List spr_u2529__u2031_/* $VF was: spr┩‱ */() {
+      return Collections.unmodifiableList(this.spr_u2031_);
+   }
 }
-

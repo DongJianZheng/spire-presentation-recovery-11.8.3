@@ -1,107 +1,88 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprdz;
-import com.spire.presentation.packages.sprnas;
-import com.spire.presentation.packages.sprraia;
-import com.spire.presentation.packages.sprriia;
-import com.spire.presentation.packages.sprtea;
-import com.spire.presentation.packages.sprusca;
-import com.spire.presentation.packages.sprvrx;
+import java.util.Iterator;
 
 @sprtea
 public final class sprjoo {
-    private static int cfr_renamed_86;
-    @sprtea
-    public static sprjoo cfr_renamed_152;
-    private static sprdz cfr_renamed_112;
-    private int cfr_renamed_119;
-    @sprtea
-    public static sprjoo cfr_renamed_91;
-    @sprtea
-    public static sprjoo cfr_renamed_0;
-    private String cfr_renamed_1;
-    private static final sprusca cfr_renamed_2;
-    @sprtea
-    public static sprjoo cfr_renamed_3;
-    @sprtea
-    public int cfr_renamed_4;
+   private static int spr_u00A9_ = 0;
+   @sprtea
+   public static sprjoo spr_u2019_ = new sprjoo("Normal", 0);
+   private static sprdz spr_u00B6_ = new sprvrx();
+   private int spr_u201C_;
+   @sprtea
+   public static sprjoo spr_u2018_ = new sprjoo(sprnas.spr_u2156__u201C_/* $VF was: spr⅖“ */("`}@DVcDC@A"), 2);
+   @sprtea
+   public static sprjoo spr_u2020_ = new sprjoo(sprnas.spr_u2156__u201C_/* $VF was: spr⅖“ */("`~DT_ZKV"), 3);
+   private String spr_u2026_;
+   private static final sprusca spr_u203C_;
+   @sprtea
+   public static sprjoo spr_u201D_ = new sprjoo(sprnas.spr_u2156__u201C_/* $VF was: spr⅖“ */("vg\\JX"), 1);
+   @sprtea
+   public int spr_u2031_;
 
-    static {
-        cfr_renamed_152 = new sprjoo("Normal", 0);
-        cfr_renamed_3 = new sprjoo(sprnas.cfr_renamed_9("vg\\JX"), 1);
-        cfr_renamed_91 = new sprjoo(sprnas.cfr_renamed_9("`}@DVcDC@A"), 2);
-        cfr_renamed_0 = new sprjoo(sprnas.cfr_renamed_9("`~DT_ZKV"), 3);
-        cfr_renamed_112 = new sprvrx();
-        cfr_renamed_86 = 0;
-        cfr_renamed_112.cfr_renamed_12808(cfr_renamed_152);
-        cfr_renamed_112.cfr_renamed_12808(cfr_renamed_3);
-        cfr_renamed_112.cfr_renamed_12808(cfr_renamed_91);
-        cfr_renamed_112.cfr_renamed_12808(cfr_renamed_0);
-        String[] stringArray = new String[4];
-        stringArray[0] = "Normal";
-        stringArray[1] = sprnas.cfr_renamed_9("vg\\JX");
-        stringArray[2] = sprnas.cfr_renamed_9("`}@DVcDC@A");
-        stringArray[3] = sprnas.cfr_renamed_9("`~DT_ZKV");
-        cfr_renamed_2 = new sprusca(stringArray);
-    }
+   static {
+      spr_u00B6_.spr_u3028__u00AC_/* $VF was: spr〨¬ */(spr_u2019_);
+      spr_u00B6_.spr_u3028__u00AC_/* $VF was: spr〨¬ */(spr_u201D_);
+      spr_u00B6_.spr_u3028__u00AC_/* $VF was: spr〨¬ */(spr_u2018_);
+      spr_u00B6_.spr_u3028__u00AC_/* $VF was: spr〨¬ */(spr_u2020_);
+      String[] astring = new String[4];
+      boolean flag = true;
+      astring[0] = "Normal";
+      astring[1] = sprnas.spr_u2156__u201C_/* $VF was: spr⅖“ */("vg\\JX");
+      astring[2] = sprnas.spr_u2156__u201C_/* $VF was: spr⅖“ */("`}@DVcDC@A");
+      astring[3] = sprnas.spr_u2156__u201C_/* $VF was: spr⅖“ */("`~DT_ZKV");
+      spr_u203C_ = new sprusca(astring);
+   }
 
-    /*
-     * Enabled aggressive block sorting
-     */
-    @sprtea
-    public static sprjoo cfr_renamed_141(String arg0) {
-        arg0 = sprriia.cfr_renamed_15321(arg0, null) ? "" : sprraia.cfr_renamed_12806(arg0);
-        switch (cfr_renamed_2.cfr_renamed_12854(arg0)) {
-            case 0: {
-                return cfr_renamed_152;
-            }
-            case 1: {
-                return cfr_renamed_3;
-            }
-            case 2: {
-                return cfr_renamed_91;
-            }
-            case 3: {
-                return cfr_renamed_0;
-            }
-        }
-        return cfr_renamed_152;
-    }
+   @sprtea
+   public static sprjoo spr_u2544__u201C_/* $VF was: spr╄“ */(String s) {
+      s = sprriia.spr_u250F__u2242__uFEFF__u2014_/* $VF was: spr┏≂﻿— */(s, null) ? "" : sprraia.spr_u2542__u222B__uFEFF__u2014_/* $VF was: spr╂∫﻿— */(s);
+      switch (spr_u203C_.spr_u2327__u2157_/* $VF was: spr⌧⅗ */(s)) {
+         case 0:
 
-    public static sprjoo cfr_renamed_15474(String arg0) {
-        for (sprjoo sprjoo2 : cfr_renamed_112) {
-            if (!sprraia.cfr_renamed_11730(sprjoo2.cfr_renamed_1, arg0)) continue;
-            return sprjoo2;
-        }
-        throw new IllegalArgumentException(arg0);
-    }
+            return spr_u2019_;
+         case 1:
+            return spr_u201D_;
+         case 2:
+            return spr_u2018_;
+         case 3:
+            return spr_u2020_;
+         default:
+            return spr_u2019_;
+      }
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    private /* synthetic */ sprjoo(String string, int n) {
-        void arg0;
-        sprjoo sprjoo2 = this;
-        sprjoo2.cfr_renamed_1 = arg0;
-        sprjoo2.cfr_renamed_119 = cfr_renamed_86++;
-        sprjoo2.cfr_renamed_4 = n;
-    }
+   public static sprjoo spr_u215A__u2511_/* $VF was: spr⅚┑ */(String s) {
+      Iterator iterator = spr_u00B6_.iterator();
 
-    @sprtea
-    public static sprdz cfr_renamed_15473() {
-        return cfr_renamed_112;
-    }
+      while (iterator.hasNext()) {
+         sprjoo sprjoo;
+         if (sprraia.spr_u25A5__u21C6__uFEFF__u2014_/* $VF was: spr▥⇆﻿— */((sprjoo = (sprjoo)iterator.next()).spr_u2026_, s)) {
+            return sprjoo;
+         }
+      }
 
-    @sprtea
-    public int cfr_renamed_15472() {
-        return this.cfr_renamed_119;
-    }
+      throw new IllegalArgumentException(s);
+   }
 
-    public String toString() {
-        return this.cfr_renamed_1;
-    }
+   @sprtea
+   public static sprdz spr_u2588__u250E_/* $VF was: spr█┎ */() {
+      return spr_u00B6_;
+   }
+
+   @sprtea
+   public int spr_u244A__u250E_/* $VF was: spr⑊┎ */() {
+      return this.spr_u201C_;
+   }
+
+   @Override
+   public String toString() {
+      return this.spr_u2026_;
+   }
+
+   private sprjoo(String name, int value) {
+      this.spr_u2026_ = name;
+      this.spr_u201C_ = value;
+      this.spr_u2031_ = spr_u00A9_++;
+   }
 }
-

@@ -1,7 +1,5 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
+
 
 import com.spire.presentation.packages.sprcrg;
 import com.spire.presentation.packages.sprdm;
@@ -13,28 +11,22 @@ import com.spire.presentation.packages.sprvbh;
 import com.spire.presentation.packages.spryye;
 import java.util.Date;
 
-public class sprwtg
-extends sprcrg {
-    public sprwtg(int arg0, sprdm arg1, sprsil arg2, Date arg3) throws sprtqg {
-        sprwtg sprwtg2 = this;
-        sprwtg sprwtg3 = this;
-        sprwtg2.cfr_renamed_3 = sprwtg.cfr_renamed_8008(arg0, arg1, arg2.cfr_renamed_1224(), arg3);
-        sprwtg2.cfr_renamed_4 = sprwtg.cfr_renamed_8009(sprwtg3.cfr_renamed_3, arg2.cfr_renamed_1225());
+public class sprwtg extends sprcrg {
+   public sprwtg(int i, sprdm sprdm, sprsil sprsil, Date date) throws sprtqg {
+      this.spr_u201D_ = spr_u25A2__u2326_/* $VF was: spr▢⌦ */(i, sprdm, sprsil.spr_u2155_/* $VF was: spr⅕ */(), date);
+      this.spr_u2031_ = spr_u233A__u232B_/* $VF was: spr⌺⌫ */(this.spr_u201D_, sprsil.spr_u252B_/* $VF was: spr┫ */());
+   }
+
+   public sprwtg(int i, sprsil sprsil, Date date) throws sprtqg {
+      this.spr_u201D_ = spr_u25A2__u2326_/* $VF was: spr▢⌦ */(i, null, sprsil.spr_u2155_/* $VF was: spr⅕ */(), date);
+      this.spr_u2031_ = spr_u233A__u232B_/* $VF was: spr⌺⌫ */(this.spr_u201D_, sprsil.spr_u252B_/* $VF was: spr┫ */());
+   }
+
+   private static /* synthetic */ sprvbh spr_u25A2__u2326_(int arg0, sprdm arg1, spryye arg2, Date arg3) throws sprtqg {
+        return new sprrwg().spr_u2554__u2326_(arg0, arg1, arg2, arg3);
     }
 
-    private static /* synthetic */ sprmah cfr_renamed_8009(sprvbh arg0, spryye arg1) throws sprtqg {
-        return new sprrwg().cfr_renamed_8010(arg0, arg1);
-    }
-
-    public sprwtg(int arg0, sprsil arg1, Date arg2) throws sprtqg {
-        sprwtg sprwtg2 = this;
-        sprwtg sprwtg3 = this;
-        sprwtg2.cfr_renamed_3 = sprwtg.cfr_renamed_8008(arg0, null, arg1.cfr_renamed_1224(), arg2);
-        sprwtg2.cfr_renamed_4 = sprwtg.cfr_renamed_8009(sprwtg3.cfr_renamed_3, arg1.cfr_renamed_1225());
-    }
-
-    private static /* synthetic */ sprvbh cfr_renamed_8008(int arg0, sprdm arg1, spryye arg2, Date arg3) throws sprtqg {
-        return new sprrwg().cfr_renamed_8011(arg0, arg1, arg2, arg3);
+   private static /* synthetic */ sprmah spr_u233A__u232B_(sprvbh arg0, spryye arg1) throws sprtqg {
+        return new sprrwg().spr_u252D__u2326_(arg0, arg1);
     }
 }
-

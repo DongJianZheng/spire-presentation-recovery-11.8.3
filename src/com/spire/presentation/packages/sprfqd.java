@@ -1,57 +1,31 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.spripb;
-import com.spire.presentation.packages.sprizd;
-import com.spire.presentation.packages.sprkra;
-import com.spire.presentation.packages.sprlqe;
-import com.spire.presentation.packages.sprvva;
-import com.spire.presentation.packages.sprwkb;
-import com.spire.presentation.packages.sprwtb;
-import com.spire.presentation.packages.sprxue;
 import java.math.BigInteger;
 
-public class sprfqd
-extends sprkra {
-    private static sprizd cfr_renamed_3 = new sprizd();
-    public sprwtb cfr_renamed_4;
+public class sprfqd extends sprkra {
+   private static sprizd spr_u201D_ = new sprizd();
+   public sprwtb spr_u2031_;
 
-    @Override
-    public sprvva cfr_renamed_119() {
-        int n = cfr_renamed_3.cfr_renamed_4435(this.cfr_renamed_4);
-        byte[] byArray = cfr_renamed_3.cfr_renamed_2500(this.cfr_renamed_4.cfr_renamed_1779(), n);
-        return new sprlqe(byArray);
-    }
+   @Override
+   public sprvva spr_u201C_/* $VF was: spr“ */() {
+      int i = spr_u201D_.spr_u2326__u21AE_/* $VF was: spr⌦↮ */(this.spr_u2031_);
+      byte[] abyte = spr_u201D_.spr_u250D__u21AE_/* $VF was: spr┍↮ */(this.spr_u2031_.spr_u2158__u203C_/* $VF was: spr⅘‼ */(), i);
+      return new sprlqe(abyte);
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprfqd(int n, int n2, int n3, int n4, sprxue sprxue2) {
-        this(new spripb((int)arg0, (int)arg1, (int)arg2, (int)arg3, new BigInteger(1, arg4.cfr_renamed_186())));
-        void arg4;
-        void arg3;
-        void arg2;
-        void arg1;
-        void arg0;
-    }
+   public sprfqd(int i, int j, int k, int l, sprxue sprxue) {
+      this(new spripb(i, j, k, l, new BigInteger(1, sprxue.spr_u222D__u21C6_/* $VF was: spr∭⇆ */())));
+   }
 
-    public sprfqd(sprwtb sprwtb2) {
-        this.cfr_renamed_4 = sprwtb2;
-    }
+   public sprfqd(sprwtb sprwtb) {
+      this.spr_u2031_ = sprwtb;
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprfqd(BigInteger bigInteger, sprxue sprxue2) {
-        this(new sprwkb((BigInteger)arg0, new BigInteger(1, arg1.cfr_renamed_186())));
-        void arg1;
-        void arg0;
-    }
+   public sprfqd(BigInteger biginteger, sprxue sprxue) {
+      this(new sprwkb(biginteger, new BigInteger(1, sprxue.spr_u222D__u21C6_/* $VF was: spr∭⇆ */())));
+   }
 
-    public sprwtb cfr_renamed_97() {
-        return this.cfr_renamed_4;
-    }
+   public sprwtb spr_u2540_/* $VF was: spr╀ */() {
+      return this.spr_u2031_;
+   }
 }
-

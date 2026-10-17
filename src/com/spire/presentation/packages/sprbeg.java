@@ -1,60 +1,42 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprbj;
-import com.spire.presentation.packages.sprbxf;
-import com.spire.presentation.packages.sprcnx;
-import com.spire.presentation.packages.sprgm;
-import com.spire.presentation.packages.spriyf;
-import com.spire.presentation.packages.sprlyf;
-import com.spire.presentation.packages.sproxl;
-import com.spire.presentation.packages.spruzf;
 import java.io.IOException;
 
-public class sprbeg
-implements sprgm {
-    private sprbxf cfr_renamed_3;
-    private spriyf cfr_renamed_4;
+public class sprbeg implements sprgm {
+   private sprbxf spr_u201D_;
+   private spriyf spr_u2031_;
 
-    /*
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    @Override
-    public boolean cfr_renamed_129(byte[] arg0, byte[] arg1) {
-        try {
-            return spruzf.cfr_renamed_6468(this.cfr_renamed_3, sprlyf.cfr_renamed_23(arg1), arg0);
-        }
-        catch (IOException iOException) {
-            throw new IllegalStateException(new StringBuilder().insert(0, sproxl.cfr_renamed_9("\u0002L\u0016@\u001bGWV\u0018\u0002\u0013G\u0014M\u0013GWQ\u001eE\u0019C\u0003W\u0005GM\u0002")).append(iOException.getMessage()).toString());
-        }
-    }
+   @Override
+   public boolean spr_u2506_/* $VF was: spr┆ */(byte[] abyte, byte[] abyte1) {
+      try {
+         return spruzf.spr_u2544__u224B_/* $VF was: spr╄≋ */(this.spr_u201D_, sprlyf.spr_u2531__u201C_/* $VF was: spr┱“ */(abyte1), abyte);
+      } catch (IOException ioexception) {
+         throw new IllegalStateException(
+            new StringBuilder()
+               .insert(0, sproxl.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u0002L\u0016@\u001bGWV\u0018\u0002\u0013G\u0014M\u0013GWQ\u001eE\u0019C\u0003W\u0005GM\u0002"))
+               .append(ioexception.getMessage())
+               .toString()
+         );
+      }
+   }
 
-    /*
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    @Override
-    public byte[] cfr_renamed_125(byte[] arg0) {
-        try {
-            return spruzf.cfr_renamed_6469(this.cfr_renamed_4, arg0).cfr_renamed_91();
-        }
-        catch (IOException iOException) {
-            throw new IllegalStateException(new StringBuilder().insert(0, sprcnx.cfr_renamed_9("9+-'  l1#e)+/*( l6%\"\"$80> ve")).append(iOException.getMessage()).toString());
-        }
-    }
+   @Override
+   public byte[] spr_u2476_/* $VF was: spr⑶ */(byte[] abyte) {
+      try {
+         return spruzf.spr_u257B__u2243_/* $VF was: spr╻≃ */(this.spr_u2031_, abyte).spr_u2018_/* $VF was: spr‘ */();
+      } catch (IOException ioexception) {
+         throw new IllegalStateException(
+            new StringBuilder().insert(0, sprcnx.spr_u2156__u201C_/* $VF was: spr⅖“ */("9+-'  l1#e)+/*( l6%\"\"$80> ve")).append(ioexception.getMessage()).toString()
+         );
+      }
+   }
 
-    @Override
-    public void cfr_renamed_5535(boolean arg0, sprbj arg1) {
-        if (arg0) {
-            this.cfr_renamed_4 = (spriyf)arg1;
-            return;
-        }
-        this.cfr_renamed_3 = (sprbxf)arg1;
-    }
+   @Override
+   public void spr_u25A8__uFEFF__u2014_/* $VF was: spr▨﻿— */(boolean i, sprbj sprbj) {
+      if (i) {
+         this.spr_u2031_ = (spriyf)sprbj;
+      } else {
+         this.spr_u201D_ = (sprbxf)sprbj;
+      }
+   }
 }
-

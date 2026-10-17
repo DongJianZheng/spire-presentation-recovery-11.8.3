@@ -1,54 +1,37 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprddm;
-import com.spire.presentation.packages.sprdl;
-import com.spire.presentation.packages.sprdt;
-import com.spire.presentation.packages.spret;
-import com.spire.presentation.packages.sprgt;
-import com.spire.presentation.packages.spris;
-import com.spire.presentation.packages.sprpen;
-import com.spire.presentation.packages.sprqo;
 import java.util.HashMap;
 import java.util.HashSet;
 import java.util.Map;
 import java.util.Set;
 
-public class sprjwl
-implements spret {
-    public static final Map cfr_renamed_3;
-    public static final Set cfr_renamed_4;
+public class sprjwl implements spret {
+   public static final Map spr_u201D_ = new HashMap();
+   public static final Set spr_u2031_ = new HashSet();
 
-    static {
-        cfr_renamed_4 = new HashSet();
-        cfr_renamed_3 = new HashMap();
-        cfr_renamed_4.add(sprdl.cfr_renamed_1762);
-        cfr_renamed_4.add(sprdl.cfr_renamed_957);
-        cfr_renamed_4.add(sprdl.cfr_renamed_614);
-        cfr_renamed_4.add(sprdl.cfr_renamed_3051);
-        cfr_renamed_4.add(sprgt.cfr_renamed_3);
-        cfr_renamed_4.add(sprgt.cfr_renamed_119);
-        cfr_renamed_4.add(sprgt.cfr_renamed_86);
-        cfr_renamed_4.add(sprgt.cfr_renamed_4);
-        cfr_renamed_4.add(spris.cfr_renamed_86);
-        cfr_renamed_4.add(spris.cfr_renamed_133);
-        cfr_renamed_4.add(spris.cfr_renamed_112);
-        cfr_renamed_3.put(sprqo.cfr_renamed_96, new sprddm(sprqo.cfr_renamed_93, sprpen.cfr_renamed_4));
-        cfr_renamed_3.put(sprdt.cfr_renamed_1, new sprddm(sprdt.cfr_renamed_96, sprpen.cfr_renamed_4));
-        cfr_renamed_3.put(sprdt.cfr_renamed_107, new sprddm(sprdt.cfr_renamed_91, sprpen.cfr_renamed_4));
-    }
+   static {
+      spr_u2031_.add(sprdl.spr_u2518_);
+      spr_u2031_.add(sprdl.spr_u2243_);
+      spr_u2031_.add(sprdl.spr_u2514_);
+      spr_u2031_.add(sprdl.spr_u2538_);
+      spr_u2031_.add(sprgt.spr_u201D_);
+      spr_u2031_.add(sprgt.spr_u201C_);
+      spr_u2031_.add(sprgt.spr_u00A9_);
+      spr_u2031_.add(sprgt.spr_u2031_);
+      spr_u2031_.add(spris.spr_u00A9_);
+      spr_u2031_.add(spris.spr_u232C_);
+      spr_u2031_.add(spris.spr_u00B6_);
+      spr_u201D_.put(sprqo.spr_uFE3B_, new sprddm(sprqo.spr_u00AE_, sprpen.spr_u2031_));
+      spr_u201D_.put(sprdt.spr_u2026_, new sprddm(sprdt.spr_uFE3B_, sprpen.spr_u2031_));
+      spr_u201D_.put(sprdt.spr_u2122_, new sprddm(sprdt.spr_u2018_, sprpen.spr_u2031_));
+   }
 
-    @Override
-    public sprddm cfr_renamed_10659(sprddm arg0) {
-        if (cfr_renamed_4.contains(arg0.cfr_renamed_593())) {
-            return new sprddm(sprdl.cfr_renamed_1205, sprpen.cfr_renamed_4);
-        }
-        if (cfr_renamed_3.containsKey(arg0.cfr_renamed_593())) {
-            return (sprddm)cfr_renamed_3.get(arg0.cfr_renamed_593());
-        }
-        return arg0;
-    }
+   @Override
+   public sprddm spr_u201C__u00AC_/* $VF was: spr“¬ */(sprddm sprddm) {
+      if (spr_u2031_.contains(sprddm.spr_u250F_/* $VF was: spr┏ */())) {
+         return new sprddm(sprdl.spr_u252A_, sprpen.spr_u2031_);
+      } else {
+         return spr_u201D_.containsKey(sprddm.spr_u250F_/* $VF was: spr┏ */()) ? (sprddm)spr_u201D_.get(sprddm.spr_u250F_/* $VF was: spr┏ */()) : sprddm;
+      }
+   }
 }
-

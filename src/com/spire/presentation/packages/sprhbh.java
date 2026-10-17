@@ -1,48 +1,55 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprkyg;
-import com.spire.presentation.packages.sprvxg;
 import java.util.List;
 
 public class sprhbh {
-    private final List<Object> cfr_renamed_4;
+   private final List<Object> spr_u2031_;
 
-    public List<Object> cfr_renamed_205() {
-        return this.cfr_renamed_4;
-    }
+   public List<Object> spr_u2551__u00AC_/* $VF was: spr║¬ */() {
+      return this.spr_u2031_;
+   }
 
-    public static sprvxg cfr_renamed_7843() {
-        return new sprvxg();
-    }
+   public static sprvxg spr_u244A__u232C_/* $VF was: spr⑊⌬ */() {
+      return new sprvxg();
+   }
 
-    public static String cfr_renamed_9(String s) {
-        int n = s.length();
-        int n2 = n - 1;
-        char[] cArray = new char[n];
-        int n3 = 1 << 3 ^ 4;
-        int cfr_ignored_0 = (3 ^ 5) << 4 ^ 3;
-        int n4 = n2;
-        int n5 = 4 << 3 ^ 3;
-        while (n4 >= 0) {
-            int n6 = n2--;
-            cArray[n6] = (char)(s.charAt(n6) ^ n5);
-            if (n2 < 0) break;
-            int n7 = n2--;
-            cArray[n7] = (char)(s.charAt(n7) ^ n3);
-            n4 = n2;
-        }
-        return new String(cArray);
-    }
+   public static String spr_u2156__u201C_/* $VF was: spr⅖“ */(String s) {
+      int k1 = 4 << 3 ^ 3;
+      int l1 = (3 ^ 5) << 4 ^ 3;
+      int i2 = 1 << 3 ^ 4;
+      int j2 = s.length();
+      char[] achar1 = new char[j2];
+      boolean flag = true;
+      int j;
+      int i1 = j = j2 - 1;
+      char[] achar = achar1;
+      int k = i2;
+      int l = i1;
+      int i = k1;
 
-    public /* synthetic */ sprhbh(List arg0, sprkyg arg1) {
-        this(arg0);
-    }
+      while (l >= 0) {
+         l1 = j;
+         int j1 = s.charAt(j);
+         j--;
+         achar[l1] = (char)(j1 ^ i);
+         if (j < 0) {
+            break;
+         }
 
-    private /* synthetic */ sprhbh(List<Object> list) {
-        this.cfr_renamed_4 = list;
-    }
+         j1 = j--;
+         achar[j1] = (char)(s.charAt(j1) ^ k);
+         l = j;
+      }
+
+      return new String(achar);
+   }
+
+   public sprhbh(java.util.List arg0, com.spire.presentation.packages.sprkyg arg1) {
+      this((java.util.List)(arg0));
+   }
+
+   private sprhbh(java.util.List arg0) {
+      super();
+      this.spr_u2031_ = arg0;
+   }
 }
-

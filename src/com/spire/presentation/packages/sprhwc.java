@@ -1,37 +1,28 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprgad;
-import com.spire.presentation.packages.sprnje;
-import com.spire.presentation.packages.sprpa;
-import com.spire.presentation.packages.spruxc;
-import com.spire.presentation.packages.sprvfk;
 import java.io.OutputStream;
 
 public class sprhwc {
-    private final sprpa cfr_renamed_4;
+   private final sprpa spr_u2031_;
 
-    public sprhwc(sprpa sprpa2) {
-        this.cfr_renamed_4 = sprpa2;
-    }
+   public sprhwc(sprpa sprpa) {
+      this.spr_u2031_ = sprpa;
+   }
 
-    /*
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    public sprgad cfr_renamed_2588(byte[] arg0) throws spruxc {
-        try {
-            OutputStream outputStream = this.cfr_renamed_4.cfr_renamed_470();
-            outputStream.write(arg0);
-            outputStream.close();
-            return new sprgad(new sprnje(this.cfr_renamed_4.cfr_renamed_615(), this.cfr_renamed_4.cfr_renamed_580()));
-        }
-        catch (Exception exception) {
-            throw new spruxc(new StringBuilder().insert(0, sprvfk.cfr_renamed_9("SpG|J{\u0006jI>DkOrB>k{UmGyCWKnTwHj\u001c>")).append(exception.getMessage()).toString(), exception);
-        }
-    }
+   public sprgad spr_u2542__u2013_/* $VF was: spr╂– */(byte[] abyte) throws spruxc {
+      try {
+         OutputStream outputstream = this.spr_u2031_.spr_u233C_/* $VF was: spr⌼ */();
+         outputstream.write(abyte);
+         outputstream.close();
+         return new sprgad(new sprnje(this.spr_u2031_.spr_u250C_/* $VF was: spr┌ */(), this.spr_u2031_.spr_u2525_/* $VF was: spr┥ */()));
+      } catch (Exception exception) {
+         throw new spruxc(
+            new StringBuilder()
+               .insert(0, sprvfk.spr_u2156__u201C_/* $VF was: spr⅖“ */("SpG|J{\u0006jI>DkOrB>k{UmGyCWKnTwHj\u001c>"))
+               .append(exception.getMessage())
+               .toString(),
+            exception
+         );
+      }
+   }
 }
-

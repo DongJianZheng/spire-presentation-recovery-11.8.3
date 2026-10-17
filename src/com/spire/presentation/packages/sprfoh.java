@@ -1,134 +1,135 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprco;
-import com.spire.presentation.packages.sprcrh;
-import com.spire.presentation.packages.sprdl;
-import com.spire.presentation.packages.sprese;
-import com.spire.presentation.packages.spridn;
-import com.spire.presentation.packages.sprjth;
-import com.spire.presentation.packages.sprlem;
-import com.spire.presentation.packages.sprndm;
-import com.spire.presentation.packages.sprnvm;
-import com.spire.presentation.packages.sprqyl;
-import com.spire.presentation.packages.sprrzm;
-import com.spire.presentation.packages.sprszm;
-import com.spire.presentation.packages.sprzth;
+import java.security.cert.CertificateParsingException;
+
 import java.io.BufferedInputStream;
-import java.io.IOException;
 import java.io.InputStream;
 import java.security.cert.Certificate;
-import java.security.cert.CertificateParsingException;
 import java.util.ArrayList;
 import java.util.Collection;
 
-public class sprfoh
-extends sprjth {
-    private int cfr_renamed_1;
-    private static final sprcrh cfr_renamed_2 = new sprcrh("CERTIFICATE");
-    private InputStream cfr_renamed_3;
-    private spridn cfr_renamed_4;
+/** @deprecated */
+public class sprfoh extends sprjth {
+   private int spr_u2026_;
+   private static final sprcrh spr_u203C_ = new sprcrh("CERTIFICATE");
+   private InputStream spr_u201D_;
+   private spridn spr_u2031_ = null;
 
-    private /* synthetic */ Certificate cfr_renamed_2143(InputStream arg0) throws IOException, CertificateParsingException {
-        sprszm sprszm2 = (sprszm)new sprrzm(arg0).cfr_renamed_24();
-        if (sprszm2.cfr_renamed_84() > 1 && sprszm2.cfr_renamed_85(0) instanceof sprlem && sprszm2.cfr_renamed_85(0).equals(sprdl.cfr_renamed_128)) {
-            sprfoh sprfoh2 = this;
-            sprfoh2.cfr_renamed_4 = new sprqyl(sprszm.cfr_renamed_5085((sprnvm)sprszm2.cfr_renamed_85(1), true)).cfr_renamed_617();
-            return this.cfr_renamed_2141();
-        }
-        return new sprzth(sprndm.cfr_renamed_23(sprszm2));
-    }
+   public sprfoh() {
+      this.spr_u2026_ = 0;
+      this.spr_u201D_ = null;
+   }
 
-    private /* synthetic */ Certificate cfr_renamed_2141() throws CertificateParsingException {
+   @Override
+   public Object spr_u2243__u2031_/* $VF was: spr≃‱ */() throws sprese {
+      try {
+         if (this.spr_u2031_ != null) {
+            if (this.spr_u2026_ != this.spr_u2031_.spr_u2339_/* $VF was: spr⌹ */()) {
+               return this.spr_u2023__uFEFF__u2014_/* $VF was: spr‣﻿— */();
+            }
+
+            this.spr_u2031_ = null;
+            this.spr_u2026_ = 0;
+            return null;
+         } else {
+            this.spr_u201D_.mark(10);
+            int i;
+            if ((i = this.spr_u201D_.read()) == -1) {
+               return null;
+            } else if (i != 48) {
+               this.spr_u201D_.reset();
+               return this.spr_u251B__u2030_/* $VF was: spr┛‰ */(this.spr_u201D_);
+            } else {
+               this.spr_u201D_.reset();
+               return this.spr_u2520__u2030_/* $VF was: spr┠‰ */(this.spr_u201D_);
+            }
+         }
+      } catch (Exception exception) {
+         throw new sprese(exception.toString(), exception);
+      }
+   }
+
+   @Override
+   public Collection spr_u201D__u2030_/* $VF was: spr”‰ */() throws sprese {
+      ArrayList arraylist = new ArrayList();
+      sprfoh sprfoh = this;
+
+      Certificate certificate;
+      while ((certificate = (Certificate)sprfoh.spr_u2243__u2031_/* $VF was: spr≃‱ */()) != null) {
+         sprfoh = this;
+         arraylist.add(certificate);
+      }
+
+      return arraylist;
+   }
+
+   @Override
+   public void spr_u2514__u2030_/* $VF was: spr└‰ */(InputStream inputstream) {
+      this.spr_u201D_ = inputstream;
+      this.spr_u2031_ = null;
+      this.spr_u2026_ = 0;
+      if (!this.spr_u201D_.markSupported()) {
+         this.spr_u201D_ = new BufferedInputStream(this.spr_u201D_);
+      }
+   }
+
+
+       private /* synthetic */ Certificate spr_u2023__uFEFF__u2014_() throws CertificateParsingException {
         block2: {
-            if (this.cfr_renamed_4 != null) {
+            if (this.spr_u2031_ != null) {
                 sprco sprco2;
                 do {
                     sprfoh sprfoh2 = this;
-                    if (sprfoh2.cfr_renamed_1 >= sprfoh2.cfr_renamed_4.cfr_renamed_84()) break block2;
-                } while (!((sprco2 = this.cfr_renamed_4.cfr_renamed_85(this.cfr_renamed_1++)) instanceof sprszm));
-                return new sprzth(sprndm.cfr_renamed_23(sprco2));
+                    if (sprfoh2.spr_u2026_ >= sprfoh2.spr_u2031_.spr_u2339_()) break block2;
+                } while (!((sprco2 = this.spr_u2031_.spr_u2026__u222B_(this.spr_u2026_++)) instanceof sprszm));
+                return new sprzth(sprndm.spr_u2531__u201C_(sprco2));
             }
         }
         return null;
     }
 
-    public sprfoh() {
-        sprfoh sprfoh2 = this;
-        this.cfr_renamed_4 = null;
-        sprfoh2.cfr_renamed_1 = 0;
-        sprfoh2.cfr_renamed_3 = null;
-    }
+   private java.security.cert.Certificate spr_u251B__u2030_(java.io.InputStream arg0) throws java.io.IOException, java.security.cert.CertificateParsingException {
+      com.spire.presentation.packages.sprcrh recoveredValue0 = com.spire.presentation.packages.sprfoh.spr_u203C_;
+      com.spire.presentation.packages.sprszm recoveredValue1 = ((com.spire.presentation.packages.sprcrh)(recoveredValue0)).spr_u2022__u2030_((java.io.InputStream)(arg0));
+      com.spire.presentation.packages.sprszm recoveredValue2 = recoveredValue1;
+      if (recoveredValue1 == null) {
+         return (java.security.cert.Certificate)(null);
+      } else {
+         com.spire.presentation.packages.sprzth recoveredValue5 = new com.spire.presentation.packages.sprzth((com.spire.presentation.packages.sprndm)((com.spire.presentation.packages.sprndm.spr_u2531__u201C_((java.lang.Object)(recoveredValue2)))));
+         return (java.security.cert.Certificate)(recoveredValue5);
+      }
+   }
 
-    private /* synthetic */ Certificate cfr_renamed_2142(InputStream arg0) throws IOException, CertificateParsingException {
-        sprszm sprszm2 = cfr_renamed_2.cfr_renamed_2129(arg0);
-        if (sprszm2 != null) {
-            return new sprzth(sprndm.cfr_renamed_23(sprszm2));
-        }
-        return null;
-    }
-
-    @Override
-    public Object cfr_renamed_139() throws sprese {
-        block6: {
-            block7: {
-                try {
-                    if (this.cfr_renamed_4 == null) break block6;
-                    sprfoh sprfoh2 = this;
-                    if (sprfoh2.cfr_renamed_1 == sprfoh2.cfr_renamed_4.cfr_renamed_84()) break block7;
-                    return this.cfr_renamed_2141();
-                }
-                catch (Exception exception) {
-                    throw new sprese(exception.toString(), exception);
-                }
+   private java.security.cert.Certificate spr_u2520__u2030_(java.io.InputStream arg0) throws java.io.IOException, java.security.cert.CertificateParsingException {
+      com.spire.presentation.packages.sprrzm recoveredValue1 = new com.spire.presentation.packages.sprrzm((java.io.InputStream)(arg0));
+      com.spire.presentation.packages.sprxgf recoveredValue2 = ((com.spire.presentation.packages.sprrzm)(recoveredValue1)).spr_u2500__uFEFF__u2014_();
+      com.spire.presentation.packages.sprszm recoveredValue3 = (com.spire.presentation.packages.sprszm)(recoveredValue2);
+      com.spire.presentation.packages.sprszm recoveredValue4 = recoveredValue3;
+      int recoveredValue5 = ((com.spire.presentation.packages.sprszm)(recoveredValue3)).spr_u2339_();
+      if (recoveredValue5 <= 1) {
+         com.spire.presentation.packages.sprzth recoveredValue8 = new com.spire.presentation.packages.sprzth((com.spire.presentation.packages.sprndm)((com.spire.presentation.packages.sprndm.spr_u2531__u201C_((java.lang.Object)(recoveredValue4)))));
+         return (java.security.cert.Certificate)(recoveredValue8);
+      } else {
+         com.spire.presentation.packages.sprco recoveredValue9 = ((com.spire.presentation.packages.sprszm)(recoveredValue4)).spr_u2026__u222B_((int)(0));
+         boolean recoveredValue10 = (recoveredValue9 instanceof com.spire.presentation.packages.sprlem);
+         if ((recoveredValue10 ? 1 : 0) == 0) {
+            com.spire.presentation.packages.sprzth recoveredValue13 = new com.spire.presentation.packages.sprzth((com.spire.presentation.packages.sprndm)((com.spire.presentation.packages.sprndm.spr_u2531__u201C_((java.lang.Object)(recoveredValue4)))));
+            return (java.security.cert.Certificate)(recoveredValue13);
+         } else {
+            com.spire.presentation.packages.sprco recoveredValue14 = ((com.spire.presentation.packages.sprszm)(recoveredValue4)).spr_u2026__u222B_((int)(0));
+            com.spire.presentation.packages.sprlem recoveredValue15 = com.spire.presentation.packages.sprdl.spr_u2326_;
+            boolean recoveredValue16 = ((java.lang.Object)(recoveredValue14)).equals((java.lang.Object)(recoveredValue15));
+            if ((recoveredValue16 ? 1 : 0) == 0) {
+               com.spire.presentation.packages.sprzth recoveredValue19 = new com.spire.presentation.packages.sprzth((com.spire.presentation.packages.sprndm)((com.spire.presentation.packages.sprndm.spr_u2531__u201C_((java.lang.Object)(recoveredValue4)))));
+               return (java.security.cert.Certificate)(recoveredValue19);
+            } else {
+               com.spire.presentation.packages.sprqyl recoveredValue24 = new com.spire.presentation.packages.sprqyl((com.spire.presentation.packages.sprszm)((com.spire.presentation.packages.sprszm.spr_u250B__u222D_((com.spire.presentation.packages.sprnvm)(((com.spire.presentation.packages.sprnvm)((((com.spire.presentation.packages.sprszm)(recoveredValue4)).spr_u2026__u222B_((int)(1)))))), (boolean)(((1 & 1) != 0))))));
+               com.spire.presentation.packages.spridn recoveredValue25 = ((com.spire.presentation.packages.sprqyl)(recoveredValue24)).spr_u233B__u2021_();
+               ((com.spire.presentation.packages.sprfoh)(this)).spr_u2031_ = recoveredValue25;
+               java.security.cert.Certificate recoveredValue26 = this.spr_u2023__uFEFF__u2014_();
+               return (java.security.cert.Certificate)(recoveredValue26);
             }
-            this.cfr_renamed_4 = null;
-            this.cfr_renamed_1 = 0;
-            return null;
-        }
-        sprfoh sprfoh3 = this;
-        sprfoh3.cfr_renamed_3.mark(10);
-        int n = sprfoh3.cfr_renamed_3.read();
-        if (n == -1) {
-            return null;
-        }
-        if (n != 48) {
-            sprfoh sprfoh4 = this;
-            sprfoh4.cfr_renamed_3.reset();
-            return sprfoh4.cfr_renamed_2142(sprfoh4.cfr_renamed_3);
-        }
-        sprfoh sprfoh5 = this;
-        sprfoh5.cfr_renamed_3.reset();
-        return sprfoh5.cfr_renamed_2143(sprfoh5.cfr_renamed_3);
-    }
-
-    @Override
-    public Collection cfr_renamed_140() throws sprese {
-        Certificate certificate;
-        ArrayList<Certificate> arrayList = new ArrayList<Certificate>();
-        sprfoh sprfoh2 = this;
-        while ((certificate = (Certificate)sprfoh2.cfr_renamed_139()) != null) {
-            sprfoh2 = this;
-            arrayList.add(certificate);
-        }
-        return arrayList;
-    }
-
-    /*
-     * WARNING - void declaration
-     */
-    @Override
-    public void cfr_renamed_138(InputStream inputStream) {
-        void arg0;
-        this.cfr_renamed_3 = arg0;
-        this.cfr_renamed_4 = null;
-        this.cfr_renamed_1 = 0;
-        if (!this.cfr_renamed_3.markSupported()) {
-            sprfoh sprfoh2 = this;
-            this.cfr_renamed_3 = new BufferedInputStream(this.cfr_renamed_3);
-        }
-    }
+         }
+      }
+   }
 }
-

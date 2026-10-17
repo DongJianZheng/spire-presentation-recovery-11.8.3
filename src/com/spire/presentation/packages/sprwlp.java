@@ -1,46 +1,49 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
-
-import com.spire.presentation.packages.sprfzo;
-import com.spire.presentation.packages.sprhhp;
-import com.spire.presentation.packages.sprtea;
 
 @sprtea
 public abstract class sprwlp {
-    public sprhhp cfr_renamed_19051(String arg0, float arg1, int arg2, String arg3, int arg4) {
-        return new sprhhp(arg1, arg2, this.cfr_renamed_19052(arg0, arg4, arg3));
-    }
+   public sprhhp spr_u251F__u251F_/* $VF was: spr┟┟ */(String s, float f, int i, String s1, int j) {
+      return new sprhhp(f, i, this.spr_u2018__u251F_/* $VF was: spr‘┟ */(s, j, s1));
+   }
 
-    public sprhhp cfr_renamed_19053(String arg0, float arg1, int arg2, String arg3) {
-        int n = arg2;
-        return this.cfr_renamed_19051(arg0, arg1, n, arg3, n);
-    }
+   public sprhhp spr_u2327__u2527_/* $VF was: spr⌧┧ */(String s, float f, int i, String s1) {
+      return this.spr_u251F__u251F_/* $VF was: spr┟┟ */(s, f, i, s1, i);
+   }
 
-    public static String cfr_renamed_9(String s) {
-        int n = s.length();
-        int n2 = n - 1;
-        char[] cArray = new char[n];
-        int n3 = (2 ^ 5) << 4 ^ 2 << 1;
-        int cfr_ignored_0 = 3 << 3;
-        int n4 = n2;
-        int n5 = 1 << 3 ^ (2 ^ 5);
-        while (n4 >= 0) {
-            int n6 = n2--;
-            cArray[n6] = (char)(s.charAt(n6) ^ n5);
-            if (n2 < 0) break;
-            int n7 = n2--;
-            cArray[n7] = (char)(s.charAt(n7) ^ n3);
-            n4 = n2;
-        }
-        return new String(cArray);
-    }
+   public static String spr_u2156__u201C_/* $VF was: spr⅖“ */(String s) {
+      int k1 = 1 << 3 ^ 2 ^ 5;
+      int l1 = 3 << 3;
+      int i2 = (2 ^ 5) << 4 ^ 2 << 1;
+      int j2 = s.length();
+      char[] achar1 = new char[j2];
+      boolean flag = true;
+      int j;
+      int i1 = j = j2 - 1;
+      char[] achar = achar1;
+      int k = i2;
+      int l = i1;
+      int i = k1;
 
-    public abstract sprfzo cfr_renamed_19052(String var1, int var2, String var3);
+      while (l >= 0) {
+         l1 = j;
+         int j1 = s.charAt(j);
+         j--;
+         achar[l1] = (char)(j1 ^ i);
+         if (j < 0) {
+            break;
+         }
 
-    public sprhhp cfr_renamed_14804(String arg0, float arg1, int arg2) {
-        return this.cfr_renamed_19053(arg0, arg1, arg2, null);
-    }
+         j1 = j--;
+         achar[j1] = (char)(s.charAt(j1) ^ k);
+         l = j;
+      }
+
+      return new String(achar);
+   }
+
+   public abstract sprfzo spr_u2018__u251F_/* $VF was: spr‘┟ */(String s, int i, String s1);
+
+   public sprhhp spr_u2544__u00A9_/* $VF was: spr╄© */(String s, float f, int i) {
+      return this.spr_u2327__u2527_/* $VF was: spr⌧┧ */(s, f, i, null);
+   }
 }
-

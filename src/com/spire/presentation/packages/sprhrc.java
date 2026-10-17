@@ -1,75 +1,73 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprdce;
-import com.spire.presentation.packages.sprfae;
-import com.spire.presentation.packages.sprfpd;
-import com.spire.presentation.packages.sprhgb;
-import com.spire.presentation.packages.sprhud;
-import com.spire.presentation.packages.sprije;
-import com.spire.presentation.packages.sprkra;
-import com.spire.presentation.packages.sprm;
-import com.spire.presentation.packages.sprmjd;
-import com.spire.presentation.packages.sprmtc;
-import com.spire.presentation.packages.sprooe;
-import com.spire.presentation.packages.sprqid;
-import com.spire.presentation.packages.sprtk;
-import com.spire.presentation.packages.spruld;
-import com.spire.presentation.packages.sprume;
-import com.spire.presentation.packages.spruxd;
-import com.spire.presentation.packages.sprwmd;
-import com.spire.presentation.packages.sprwtba;
-import com.spire.presentation.packages.sprxue;
 import java.io.IOException;
 
 public class sprhrc {
-    public static sprdce cfr_renamed_1530(sprhgb arg0) throws IOException {
-        if (arg0 instanceof sprmtc) {
-            sprmtc sprmtc2 = (sprmtc)arg0;
-            return new sprdce(new sprije(sprm.cfr_renamed_1510, sprume.cfr_renamed_3), new sprfae(sprmtc2.cfr_renamed_2295(), sprmtc2.cfr_renamed_360()));
-        }
-        if (arg0 instanceof spruld) {
-            spruld spruld2 = (spruld)arg0;
-            return new sprdce(new sprije(sprtk.cfr_renamed_314), new sprooe(spruld2.spr\u3181()));
-        }
-        if (arg0 instanceof sprwmd) {
-            sprkra sprkra2;
-            spruxd spruxd2;
-            sprwmd sprwmd2 = (sprwmd)arg0;
-            sprqid sprqid2 = sprwmd2.cfr_renamed_284();
-            if (sprqid2 == null) {
-                spruxd2 = new spruxd(sprume.cfr_renamed_3);
-            } else if (sprqid2 instanceof sprmjd) {
-                spruxd2 = new spruxd(((sprmjd)sprqid2).cfr_renamed_313());
-            } else {
-                sprkra2 = new sprfpd(sprqid2.cfr_renamed_1769(), sprqid2.cfr_renamed_1145(), sprqid2.cfr_renamed_1146(), sprqid2.cfr_renamed_1153(), sprqid2.cfr_renamed_2113());
-                spruxd2 = new spruxd((sprfpd)sprkra2);
-            }
-            sprkra2 = (sprxue)new sprhud(sprwmd2.cfr_renamed_1604()).cfr_renamed_119();
-            return new sprdce(new sprije(sprtk.cfr_renamed_137, spruxd2), ((sprxue)sprkra2).cfr_renamed_186());
-        }
-        throw new IOException(sprwtba.cfr_renamed_9("S:A\u007fH>J>U:L:J,\u00181W+\u0018-]<W8V6K:\\q"));
-    }
+   public static sprdce spr_u2556__u2031_/* $VF was: spr╖‱ */(sprhgb sprhgb) throws IOException {
+      if (sprhgb instanceof sprmtc) {
+         sprmtc sprmtc = (sprmtc)sprhgb;
+         return new sprdce(new sprije(sprm.spr_u2523_, sprume.spr_u201D_), new sprfae(sprmtc.spr_u2542__uFE3B_/* $VF was: spr╂︻ */(), sprmtc.spr_u2555__uFE3B_/* $VF was: spr╕︻ */()));
+      }
 
-    public static String cfr_renamed_9(String s) {
-        int n = s.length();
-        int n2 = n - 1;
-        char[] cArray = new char[n];
-        int n3 = 1 << 3 ^ 4;
-        int cfr_ignored_0 = (3 ^ 5) << 4 ^ 5 << 1;
-        int n4 = n2;
-        int n5 = 5 << 4 ^ 5;
-        while (n4 >= 0) {
-            int n6 = n2--;
-            cArray[n6] = (char)(s.charAt(n6) ^ n5);
-            if (n2 < 0) break;
-            int n7 = n2--;
-            cArray[n7] = (char)(s.charAt(n7) ^ n3);
-            n4 = n2;
-        }
-        return new String(cArray);
-    }
+      if (sprhgb instanceof spruld) {
+         spruld spruld = (spruld)sprhgb;
+         return new sprdce(new sprije(sprtk.spr_u2327_), new sprooe(spruld.spr_u3181_()));
+      }
+
+      if (sprhgb instanceof sprwmd) {
+         sprwmd sprwmd;
+         sprqid sprqid;
+         spruxd spruxd;
+         if ((sprqid = (sprwmd = (sprwmd)sprhgb).spr_u25D1_/* $VF was: spr◑ */()) == null) {
+            spruxd = new spruxd(sprume.spr_u201D_);
+         } else if (sprqid instanceof sprmjd) {
+            spruxd = new spruxd(((sprmjd)sprqid).spr_u232D__uFEFF__u2014_/* $VF was: spr⌭﻿— */());
+         } else {
+            sprfpd sprfpd = new sprfpd(
+               sprqid.spr_u00AC__u203C_/* $VF was: spr¬‼ */(),
+               sprqid.spr_u2584__u2020_/* $VF was: spr▄† */(),
+               sprqid.spr_u2444__u00AC_/* $VF was: spr⑄¬ */(),
+               sprqid.spr_u2507__u2046_/* $VF was: spr┇⁆ */(),
+               sprqid.spr_u222E__u2031_/* $VF was: spr∮‱ */()
+            );
+            spruxd = new spruxd(sprfpd);
+         }
+
+         sprxue sprxue = (sprxue)new sprhud(sprwmd.spr_u322C__u20DD_/* $VF was: spr㈬⃝ */()).spr_u201C_/* $VF was: spr“ */();
+         return new sprdce(new sprije(sprtk.spr_u00A7_, spruxd), sprxue.spr_u222D__u21C6_/* $VF was: spr∭⇆ */());
+      } else {
+         throw new IOException(sprwtba.spr_u2156__u201C_/* $VF was: spr⅖“ */("S:A\u007fH>J>U:L:J,\u00181W+\u0018-]<W8V6K:\\q"));
+      }
+   }
+
+   public static String spr_u2156__u201C_/* $VF was: spr⅖“ */(String s) {
+      int j1 = (3 ^ 5) << 4 ^ 5 << 1;
+      int k1 = 5 << 4 ^ 5;
+      int l1 = 1 << 3 ^ 4;
+      int i2 = s.length();
+      char[] achar1 = new char[i2];
+      boolean flag = true;
+      int j;
+      int l = j = i2 - 1;
+      char[] achar = achar1;
+      int k = l1;
+      j1 = l;
+      int i = k1;
+
+      while (j1 >= 0) {
+         k1 = j;
+         int i1 = s.charAt(j);
+         j--;
+         achar[k1] = (char)(i1 ^ i);
+         if (j < 0) {
+            break;
+         }
+
+         i1 = j--;
+         achar[i1] = (char)(s.charAt(i1) ^ k);
+         j1 = j;
+      }
+
+      return new String(achar);
+   }
 }
-

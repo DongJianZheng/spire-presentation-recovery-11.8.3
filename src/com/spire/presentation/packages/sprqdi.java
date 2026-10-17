@@ -1,35 +1,23 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprdl;
-import com.spire.presentation.packages.sprlem;
-import com.spire.presentation.packages.sprsx;
-import com.spire.presentation.packages.spruaf;
-import com.spire.presentation.packages.sprwr;
 import java.util.HashMap;
 import java.util.Map;
 
 public class sprqdi {
-    private static Map cfr_renamed_4 = new HashMap();
+   private static Map spr_u2031_ = new HashMap();
 
-    static {
-        cfr_renamed_4.put(sprdl.cfr_renamed_2797.cfr_renamed_19(), spruaf.cfr_renamed_279(192));
-        cfr_renamed_4.put(sprwr.cfr_renamed_88, spruaf.cfr_renamed_279(128));
-        cfr_renamed_4.put(sprwr.cfr_renamed_1223, spruaf.cfr_renamed_279(192));
-        cfr_renamed_4.put(sprwr.cfr_renamed_724, spruaf.cfr_renamed_279(256));
-        cfr_renamed_4.put(sprsx.cfr_renamed_2, spruaf.cfr_renamed_279(128));
-        cfr_renamed_4.put(sprsx.cfr_renamed_1, spruaf.cfr_renamed_279(192));
-        cfr_renamed_4.put(sprsx.cfr_renamed_4, spruaf.cfr_renamed_279(256));
-    }
+   static {
+      spr_u2031_.put(sprdl.spr_u252F_.spr_u2539__u2018_/* $VF was: spr┹‘ */(), spruaf.spr_u2449__u201D_/* $VF was: spr⑉” */(192));
+      spr_u2031_.put(sprwr.spr_uFE3C_, spruaf.spr_u2449__u201D_/* $VF was: spr⑉” */(128));
+      spr_u2031_.put(sprwr.spr_u2503_, spruaf.spr_u2449__u201D_/* $VF was: spr⑉” */(192));
+      spr_u2031_.put(sprwr.spr_u232D_, spruaf.spr_u2449__u201D_/* $VF was: spr⑉” */(256));
+      spr_u2031_.put(sprsx.spr_u203C_, spruaf.spr_u2449__u201D_/* $VF was: spr⑉” */(128));
+      spr_u2031_.put(sprsx.spr_u2026_, spruaf.spr_u2449__u201D_/* $VF was: spr⑉” */(192));
+      spr_u2031_.put(sprsx.spr_u2031_, spruaf.spr_u2449__u201D_/* $VF was: spr⑉” */(256));
+   }
 
-    public static int cfr_renamed_7413(sprlem arg0) {
-        Integer n = (Integer)cfr_renamed_4.get(arg0);
-        if (n != null) {
-            return n;
-        }
-        return -1;
-    }
+   public static int spr_u2586__u2013_/* $VF was: spr▆– */(sprlem sprlem) {
+      Integer integer;
+      return (integer = (Integer)spr_u2031_.get(sprlem)) != null ? integer : -1;
+   }
 }
-

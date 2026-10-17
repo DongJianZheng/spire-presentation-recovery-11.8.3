@@ -1,11 +1,7 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
 public class sprzwc {
-    public static final int cfr_renamed_2 = 2;
-    public static final int cfr_renamed_3 = 0;
-    public static final int cfr_renamed_4 = 1;
+   public static final int spr_u203C_ = 2;
+   public static final int spr_u201D_ = 0;
+   public static final int spr_u2031_ = 1;
 }
-

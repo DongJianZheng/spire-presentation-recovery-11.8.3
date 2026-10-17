@@ -1,80 +1,66 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprbqn;
-import com.spire.presentation.packages.sprdx;
-import com.spire.presentation.packages.sprtea;
-
 @sprtea
-public abstract class sprjym
-implements sprdx {
-    public sprbqn cfr_renamed_12649;
-    private sprdx cfr_renamed_12763;
+public abstract class sprjym implements sprdx {
+   public sprbqn spr_u2031_bqn;
+   private sprdx spr_u2031_;
 
-    @Override
-    public sprdx cfr_renamed_12689() {
-        if (!this.cfr_renamed_12763.cfr_renamed_12532()) {
-            return null;
-        }
-        sprjym sprjym2 = this;
-        sprjym2.cfr_renamed_12763 = sprjym2.cfr_renamed_12763.cfr_renamed_12689();
-        return sprjym2;
-    }
+   @Override
+   public sprdx spr_u2511__u00A9_/* $VF was: spr┑© */() {
+      if (!this.spr_u2031_.spr_u2518__u00A9_/* $VF was: spr┘© */()) {
+         return null;
+      }
 
-    @Override
-    public boolean cfr_renamed_12730() {
-        if (this.cfr_renamed_12763 != null) {
-            return this.cfr_renamed_12763.cfr_renamed_12730();
-        }
-        return false;
-    }
+      this.spr_u2031_ = this.spr_u2031_.spr_u2511__u00A9_/* $VF was: spr┑© */();
+      return this;
+   }
 
-    @sprtea
-    public sprdx cfr_renamed_3940() {
-        return this.cfr_renamed_12763;
-    }
+   @Override
+   public boolean spr_u2505__u00AC_/* $VF was: spr┅¬ */() {
+      return this.spr_u2031_ != null ? this.spr_u2031_.spr_u2505__u00AC_/* $VF was: spr┅¬ */() : false;
+   }
 
-    @Override
-    public abstract Object cfr_renamed_12099();
+   @sprtea
+   public sprdx spr_u244A__u21A0_/* $VF was: spr⑊↠ */() {
+      return this.spr_u2031_;
+   }
 
-    public void cfr_renamed_12686(String arg0) {
-        if (this.cfr_renamed_12649 != null) {
-            this.cfr_renamed_12649.cfr_renamed_12648(arg0);
-        }
-    }
+   @Override
+   public abstract Object spr_u322E__u20DE__u2013_/* $VF was: spr㈮⃞– */();
 
-    @Override
-    public boolean cfr_renamed_12532() {
-        if (this.cfr_renamed_12763 != null) {
-            return this.cfr_renamed_12763.cfr_renamed_12532();
-        }
-        return false;
-    }
+   public void spr_u251D__u2506_(java.lang.String arg0) {
+      com.spire.presentation.packages.sprbqn recoveredValue0 = ((com.spire.presentation.packages.sprjym)(this)).spr_u2031_bqn;
+      if (recoveredValue0 == null) {
+         return;
+      } else {
+         com.spire.presentation.packages.sprbqn recoveredValue1 = ((com.spire.presentation.packages.sprjym)(this)).spr_u2031_bqn;
+         ((com.spire.presentation.packages.sprbqn)(recoveredValue1)).spr_u25A7__u2506_((java.lang.String)(arg0));
+         return;
+      }
+   }
 
-    public void cfr_renamed_11665() {
-        if (this.cfr_renamed_3940() != null) {
-            this.cfr_renamed_3940().cfr_renamed_12689();
-        }
-    }
+   @Override
+   public boolean spr_u2518__u00A9_/* $VF was: spr┘© */() {
+      return this.spr_u2031_ != null ? this.spr_u2031_.spr_u2518__u00A9_/* $VF was: spr┘© */() : false;
+   }
 
-    @Override
-    public sprdx cfr_renamed_11632() {
-        sprjym sprjym2 = this;
-        sprjym2.cfr_renamed_12763 = sprjym2.cfr_renamed_12763.cfr_renamed_11632();
-        return sprjym2;
-    }
+   public void spr_u215D__u2122_/* $VF was: spr⅝™ */() {
+      if (this.spr_u244A__u21A0_/* $VF was: spr⑊↠ */() != null) {
+         this.spr_u244A__u21A0_/* $VF was: spr⑊↠ */().spr_u2511__u00A9_/* $VF was: spr┑© */();
+      }
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprjym(sprdx sprdx2) {
-        void arg0;
-        if (sprdx2 == null) {
-            throw new NullPointerException("state");
-        }
-        this.cfr_renamed_12763 = arg0;
-    }
+   @Override
+   public sprdx spr_u2513__u00A9_/* $VF was: spr┓© */() {
+      this.spr_u2031_ = this.spr_u2031_.spr_u2513__u00A9_/* $VF was: spr┓© */();
+      return this;
+   }
+
+   public sprjym(sprdx sprdx) {
+      if (sprdx == null) {
+         throw new NullPointerException("state");
+      }
+
+      this.spr_u2031_ = sprdx;
+   }
 }
-

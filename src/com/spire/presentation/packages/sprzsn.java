@@ -1,75 +1,56 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
-
-import com.spire.presentation.packages.sprkdo;
-import com.spire.presentation.packages.sprown;
-import com.spire.presentation.packages.sprszm;
-import com.spire.presentation.packages.sprtea;
-import com.spire.presentation.packages.sprwao;
 
 @sprtea
 public class sprzsn<T> {
-    private sprszm cfr_renamed_3;
-    private sprkdo cfr_renamed_4;
+   private sprszm spr_u201D_;
+   private sprkdo spr_u2031_;
 
-    /*
-     * Enabled aggressive block sorting
-     */
-    public T cfr_renamed_15469() {
-        sprown sprown2 = null;
-        switch (this.cfr_renamed_4.cfr_renamed_112) {
-            case 0: {
-                if (this.cfr_renamed_3.cfr_renamed_84() != 2) return (T)sprown2;
-                sprown2 = new sprown(this.cfr_renamed_3);
-                return (T)sprown2;
+   public T spr_u232C__u250E_/* $VF was: spr⌬┎ */() {
+      sprown sprown = null;
+      switch (this.spr_u2031_.spr_u00B6_) {
+         case 0:
+
+            if (this.spr_u201D_.spr_u2339_/* $VF was: spr⌹ */() == 2) {
+               return (T)(new sprown(this.spr_u201D_));
             }
-            case 1: {
-                if (this.cfr_renamed_3.cfr_renamed_84() != 4) return (T)sprown2;
-                sprown2 = new sprown(this.cfr_renamed_3);
-                return (T)sprown2;
+            break;
+         case 1:
+            if (this.spr_u201D_.spr_u2339_/* $VF was: spr⌹ */() == 4) {
+               sprown = new sprown(this.spr_u201D_);
             }
-        }
-        return (T)sprown2;
-    }
+      }
 
-    public sprszm cfr_renamed_15470() {
-        return this.cfr_renamed_3;
-    }
+      return (T)sprown;
+   }
 
-    public sprkdo cfr_renamed_3() {
-        return this.cfr_renamed_4;
-    }
+   public sprszm spr_u2328__u250E_/* $VF was: spr⌨┎ */() {
+      return this.spr_u201D_;
+   }
 
-    /*
-     * Enabled aggressive block sorting
-     */
-    public T cfr_renamed_15471() {
-        sprwao sprwao2 = null;
-        switch (this.cfr_renamed_4.cfr_renamed_112) {
-            case 0: {
-                if (this.cfr_renamed_3.cfr_renamed_84() != 2) return (T)sprwao2;
-                sprwao2 = new sprwao(this.cfr_renamed_3);
-                return (T)sprwao2;
+   public sprkdo spr_u201D_/* $VF was: spr” */() {
+      return this.spr_u2031_;
+   }
+
+   public T spr_uFE34__u2512_/* $VF was: spr︴┒ */() {
+      sprwao sprwao = null;
+      switch (this.spr_u2031_.spr_u00B6_) {
+         case 0:
+
+            if (this.spr_u201D_.spr_u2339_/* $VF was: spr⌹ */() == 2) {
+               return (T)(new sprwao(this.spr_u201D_));
             }
-            case 1: {
-                if (this.cfr_renamed_3.cfr_renamed_84() < 4) return (T)sprwao2;
-                sprwao2 = new sprwao(this.cfr_renamed_3);
-                return (T)sprwao2;
+            break;
+         case 1:
+            if (this.spr_u201D_.spr_u2339_/* $VF was: spr⌹ */() >= 4) {
+               sprwao = new sprwao(this.spr_u201D_);
             }
-        }
-        return (T)sprwao2;
-    }
+      }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprzsn(sprkdo sprkdo2, sprszm sprszm2) {
-        void arg0;
-        sprzsn sprzsn2 = this;
-        sprzsn2.cfr_renamed_4 = arg0;
-        sprzsn2.cfr_renamed_3 = sprszm2;
-    }
+      return (T)sprwao;
+   }
+
+   public sprzsn(sprkdo sprkdo, sprszm sprszm) {
+      this.spr_u2031_ = sprkdo;
+      this.spr_u201D_ = sprszm;
+   }
 }
-

@@ -1,37 +1,27 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprlem;
-import com.spire.presentation.packages.sprqqe;
-import com.spire.presentation.packages.sprxgf;
+public class sprdjm extends sprqqe {
+   private sprlem spr_u2031_;
 
-public class sprdjm
-extends sprqqe {
-    private sprlem cfr_renamed_4;
+   public String spr_u2539__u2018_/* $VF was: spr┹‘ */() {
+      return this.spr_u2031_.spr_u2539__u2018_/* $VF was: spr┹‘ */();
+   }
 
-    public String cfr_renamed_19() {
-        return this.cfr_renamed_4.cfr_renamed_19();
-    }
+   @Override
+   public sprxgf spr_u201C_/* $VF was: spr“ */() {
+      return this.spr_u2031_;
+   }
 
-    private /* synthetic */ sprdjm(sprlem sprlem2) {
-        this.cfr_renamed_4 = sprlem2;
-    }
+   public static sprdjm spr_u2531__u201C_/* $VF was: spr┱“ */(Object object) {
+      if (object instanceof sprdjm) {
+         return (sprdjm)object;
+      } else {
+         return object != null ? new sprdjm(sprlem.spr_u2531__u201C_/* $VF was: spr┱“ */(object)) : null;
+      }
+   }
 
-    @Override
-    public sprxgf cfr_renamed_119() {
-        return this.cfr_renamed_4;
-    }
-
-    public static sprdjm cfr_renamed_23(Object arg0) {
-        if (arg0 instanceof sprdjm) {
-            return (sprdjm)arg0;
-        }
-        if (arg0 != null) {
-            return new sprdjm(sprlem.cfr_renamed_23(arg0));
-        }
-        return null;
-    }
+   private sprdjm(com.spire.presentation.packages.sprlem arg0) {
+      super();
+      this.spr_u2031_ = arg0;
+   }
 }
-

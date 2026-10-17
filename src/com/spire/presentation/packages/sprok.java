@@ -1,28 +1,19 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.spra;
-import com.spire.presentation.packages.sprnke;
-import com.spire.presentation.packages.sprtzd;
-import com.spire.presentation.packages.spruhe;
-
 public interface sprok {
-    public String cfr_renamed_2419(sprtzd var1);
+   String spr_u2589__uFEFF__u2014_/* $VF was: spr▉﻿— */(sprtzd sprtzd);
 
-    public boolean cfr_renamed_3220(spruhe var1, spruhe var2);
+   boolean spr_u322E__u20DE_/* $VF was: spr㈮⃞ */(spruhe spruhe, spruhe spruhe2);
 
-    public spra cfr_renamed_3218(sprtzd var1, String var2);
+   spra spr_u233A__uFEFF__u2014_/* $VF was: spr⌺﻿— */(sprtzd sprtzd, String s);
 
-    public int cfr_renamed_2415(spruhe var1);
+   int spr_u232E__uFEFF__u2014_/* $VF was: spr⌮﻿— */(spruhe spruhe);
 
-    public sprnke[] cfr_renamed_3246(String var1);
+   sprnke[] spr_u00B6__uFEFF__u2014_/* $VF was: spr¶﻿— */(String s);
 
-    public String cfr_renamed_4530(spruhe var1);
+   String spr_u2583__uFEFF__u2014_/* $VF was: spr▃﻿— */(spruhe spruhe);
 
-    public String[] cfr_renamed_2478(sprtzd var1);
+   String[] spr_u257A_/* $VF was: spr╺ */(sprtzd sprtzd);
 
-    public sprtzd cfr_renamed_4531(String var1);
+   sprtzd spr_u215D_/* $VF was: spr⅝ */(String s);
 }
-

@@ -1,39 +1,31 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprdnaa;
-import com.spire.presentation.packages.sprfdl;
-import com.spire.presentation.packages.sprgye;
-import com.spire.presentation.packages.spriil;
-import com.spire.presentation.packages.sprjyk;
-import com.spire.presentation.packages.sproal;
-import com.spire.presentation.packages.sprpjc;
-import com.spire.presentation.packages.sprybl;
+public class sprixk extends sprjyk {
+   @Override
+   public void spr_u253A_/* $VF was: spr┺ */(sprgye sprgye) {
+      super.spr_u253A_/* $VF was: spr┺ */(sprgye);
+      if (this.spr_u2031_ != 0 && this.spr_u2031_ != 7) {
+         if (this.spr_u2031_ != 8) {
+            throw new IllegalArgumentException(sprdnaa.spr_u2156__u201C_/* $VF was: spr⅖“ */("Y\nNov*dop:n;=-xo+{=-t;noq s(3"));
+         }
+      } else {
+         this.spr_u2031_ = 8;
+      }
 
-public class sprixk
-extends sprjyk {
-    @Override
-    public void cfr_renamed_5536(sprgye arg0) {
-        sprixk sprixk2 = this;
-        super.cfr_renamed_5536(arg0);
-        if (sprixk2.cfr_renamed_4 == 0 || this.cfr_renamed_4 == 7) {
-            this.cfr_renamed_4 = 8;
-        } else if (this.cfr_renamed_4 != 8) {
-            throw new IllegalArgumentException(sprdnaa.cfr_renamed_9("Y\nNov*dop:n;=-xo+{=-t;noq s(3"));
-        }
-        sprybl.cfr_renamed_9170(new sprfdl(sprpjc.cfr_renamed_9("<`+n\u001d\\?@\u0016"), 56, null, spriil.cfr_renamed_91));
-    }
+      sprybl.spr_u322C__u20DD__u246B_/* $VF was: spr㈬⃝⑫ */(new sprfdl(sprpjc.spr_u2156__u201C_/* $VF was: spr⅖“ */("<`+n\u001d\\?@\u0016"), 56, null, spriil.spr_u2018_));
+   }
 
-    @Override
-    public byte[] cfr_renamed_2405() {
-        byte[] byArray = new byte[8];
-        do {
-            this.cfr_renamed_3.nextBytes(byArray);
-            sproal.cfr_renamed_1520(byArray);
-        } while (sproal.cfr_renamed_3378(byArray, 0));
-        return byArray;
-    }
+   @Override
+   public byte[] spr_u258B__uFE3C_/* $VF was: spr▋︼ */() {
+      byte[] abyte1 = new byte[8];
+      boolean flag = true;
+      byte[] abyte = abyte1;
+
+      do {
+         this.spr_u201D_.nextBytes(abyte);
+         sproal.spr_u2509__u2030_/* $VF was: spr┉‰ */(abyte);
+      } while (sproal.spr_u2545__uFE3C_/* $VF was: spr╅︼ */(abyte, 0));
+
+      return abyte;
+   }
 }
-

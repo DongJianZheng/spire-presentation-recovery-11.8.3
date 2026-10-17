@@ -1,13 +1,5 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprfjb;
-import com.spire.presentation.packages.sprqzd;
-import com.spire.presentation.packages.spruib;
-import com.spire.presentation.packages.sprvva;
-import com.spire.presentation.packages.sprxbe;
 import java.io.IOException;
 import java.security.cert.CRLException;
 import java.security.cert.CertificateEncodingException;
@@ -15,49 +7,30 @@ import java.security.cert.X509CRL;
 import java.security.cert.X509Certificate;
 
 public class sprfrb {
-    /*
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    public static sprfjb cfr_renamed_373(X509Certificate arg0) throws CertificateEncodingException {
-        try {
-            sprqzd sprqzd2 = sprqzd.cfr_renamed_23(sprvva.cfr_renamed_184(arg0.getTBSCertificate()));
-            return new sprfjb(spruib.cfr_renamed_23(sprqzd2.cfr_renamed_102()));
-        }
-        catch (IOException iOException) {
-            throw new CertificateEncodingException(iOException.toString());
-        }
-    }
+   public static sprfjb spr_u2580__u2031_/* $VF was: spr▀‱ */(X509Certificate x509certificate) throws CertificateEncodingException {
+      try {
+         sprqzd sprqzd = com.spire.presentation.packages.sprqzd.spr_u2531__u201C_/* $VF was: spr┱“ */(sprvva.spr_u25D1__u2019_/* $VF was: spr◑’ */(x509certificate.getTBSCertificate()));
+         return new sprfjb(spruib.spr_u2531__u201C_/* $VF was: spr┱“ */(sprqzd.spr_u2022_/* $VF was: spr• */()));
+      } catch (IOException ioexception) {
+         throw new CertificateEncodingException(ioexception.toString());
+      }
+   }
 
-    /*
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    public static sprfjb cfr_renamed_2364(X509CRL arg0) throws CRLException {
-        try {
-            sprxbe sprxbe2 = sprxbe.cfr_renamed_23(sprvva.cfr_renamed_184(arg0.getTBSCertList()));
-            return new sprfjb(spruib.cfr_renamed_23(sprxbe2.cfr_renamed_102()));
-        }
-        catch (IOException iOException) {
-            throw new CRLException(iOException.toString());
-        }
-    }
+   public static sprfjb spr_u2594__u2031_/* $VF was: spr▔‱ */(X509CRL x509crl) throws CRLException {
+      try {
+         sprxbe sprxbe = com.spire.presentation.packages.sprxbe.spr_u2531__u201C_/* $VF was: spr┱“ */(sprvva.spr_u25D1__u2019_/* $VF was: spr◑’ */(x509crl.getTBSCertList()));
+         return new sprfjb(spruib.spr_u2531__u201C_/* $VF was: spr┱“ */(sprxbe.spr_u2022_/* $VF was: spr• */()));
+      } catch (IOException ioexception) {
+         throw new CRLException(ioexception.toString());
+      }
+   }
 
-    /*
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    public static sprfjb cfr_renamed_408(X509Certificate arg0) throws CertificateEncodingException {
-        try {
-            sprqzd sprqzd2 = sprqzd.cfr_renamed_23(sprvva.cfr_renamed_184(arg0.getTBSCertificate()));
-            return new sprfjb(spruib.cfr_renamed_23(sprqzd2.cfr_renamed_1485()));
-        }
-        catch (IOException iOException) {
-            throw new CertificateEncodingException(iOException.toString());
-        }
-    }
+   public static sprfjb spr_u250A__u2022_/* $VF was: spr┊• */(X509Certificate x509certificate) throws CertificateEncodingException {
+      try {
+         sprqzd sprqzd = com.spire.presentation.packages.sprqzd.spr_u2531__u201C_/* $VF was: spr┱“ */(sprvva.spr_u25D1__u2019_/* $VF was: spr◑’ */(x509certificate.getTBSCertificate()));
+         return new sprfjb(spruib.spr_u2531__u201C_/* $VF was: spr┱“ */(sprqzd.spr_u2019__u203B_/* $VF was: spr’※ */()));
+      } catch (IOException ioexception) {
+         throw new CertificateEncodingException(ioexception.toString());
+      }
+   }
 }
-

@@ -1,125 +1,111 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprjtg;
-import com.spire.presentation.packages.sprlbd;
-import com.spire.presentation.packages.sprmbh;
-import com.spire.presentation.packages.sprtada;
-import com.spire.presentation.packages.sprtqg;
-import com.spire.presentation.packages.sprvd;
-import com.spire.presentation.packages.sprvl;
 import java.security.SecureRandom;
 
-public class sprtah
-implements sprvd {
-    private int cfr_renamed_91;
-    private SecureRandom cfr_renamed_0;
-    private boolean cfr_renamed_1;
-    private int cfr_renamed_2;
-    private int cfr_renamed_3;
-    private boolean cfr_renamed_4;
+public class sprtah implements sprvd {
+   private int spr_u2018_;
+   private SecureRandom spr_u2020_;
+   private boolean spr_u2026_;
+   private int spr_u203C_;
+   private int spr_u201D_;
+   private boolean spr_u2031_ = true;
 
-    public sprtah(int arg0) {
-        sprtah sprtah2 = this;
-        this.cfr_renamed_4 = true;
-        sprtah2.cfr_renamed_1 = true;
-        sprtah2.cfr_renamed_2 = -1;
-        this.cfr_renamed_3 = arg0;
-        if (this.cfr_renamed_3 == 0) {
-            throw new IllegalArgumentException(sprtada.cfr_renamed_9(".A,X`W)D(Q2\u00143D%W)R)Q$"));
-        }
-    }
+   public sprtah(int i) {
+      this.spr_u2026_ = true;
+      this.spr_u203C_ = -1;
+      this.spr_u201D_ = i;
+      if (i == 0) {
+         throw new IllegalArgumentException(sprtada.spr_u2156__u201C_/* $VF was: spr⅖“ */(".A,X`W)D(Q2\u00143D%W)R)Q$"));
+      }
+   }
 
-    public sprtah cfr_renamed_1555(SecureRandom arg0) {
-        this.cfr_renamed_0 = arg0;
-        return this;
-    }
+   public sprtah spr_u2159__u2042_/* $VF was: spr⅙⁂ */(SecureRandom securerandom) {
+      this.spr_u2020_ = securerandom;
+      return this;
+   }
 
-    @Override
-    public sprtah cfr_renamed_7906(boolean arg0) {
-        this.cfr_renamed_4 = arg0;
-        return this;
-    }
+   public sprtah spr_u2154__u2013_/* $VF was: spr⅔– */(boolean i) {
+      this.spr_u2031_ = (boolean)i;
+      return this;
+   }
 
-    @Override
-    public SecureRandom cfr_renamed_2794() {
-        if (this.cfr_renamed_0 == null) {
-            sprtah sprtah2 = this;
-            sprtah2.cfr_renamed_0 = new SecureRandom();
-        }
-        return this.cfr_renamed_0;
-    }
+   @Override
+   public SecureRandom spr_u21C6__uFEFF__u2014_/* $VF was: spr⇆﻿— */() {
+      if (this.spr_u2020_ == null) {
+         this.spr_u2020_ = new SecureRandom();
+      }
 
-    @Override
-    public sprtah cfr_renamed_7904() {
-        this.cfr_renamed_1 = false;
-        return this;
-    }
+      return this.spr_u2020_;
+   }
 
-    @Override
-    public sprtah cfr_renamed_7907() {
-        this.cfr_renamed_1 = true;
-        return this;
-    }
+   public sprtah spr_u244A__u2013_/* $VF was: spr⑊– */() {
+      this.spr_u2026_ = false;
+      return this;
+   }
 
-    @Override
-    public int cfr_renamed_593() {
-        return this.cfr_renamed_3;
-    }
+   public sprtah spr_u2447__u00AC_/* $VF was: spr⑇¬ */() {
+      this.spr_u2026_ = true;
+      return this;
+   }
 
-    public static /* synthetic */ boolean cfr_renamed_8019(sprtah arg0) {
-        return arg0.cfr_renamed_4;
-    }
+   @Override
+   public int spr_u250F_/* $VF was: spr┏ */() {
+      return this.spr_u201D_;
+   }
 
-    public static /* synthetic */ int cfr_renamed_8020(sprtah arg0) {
-        return arg0.cfr_renamed_91;
-    }
+   @Override
+   public boolean spr_u252C__u2013_/* $VF was: spr┬– */() {
+      return this.spr_u2026_;
+   }
 
-    @Override
-    public boolean cfr_renamed_7862() {
-        return this.cfr_renamed_1;
-    }
+   public sprtah spr_u21C6__u00AC_/* $VF was: spr⇆¬ */(int i, int j) {
+      if (this.spr_u201D_ != 7 && this.spr_u201D_ != 8 && this.spr_u201D_ != 9) {
+         throw new IllegalStateException(
+            sprlbd.spr_u2156__u201C_/* $VF was: spr⅖“ */(
+               "7\u00017\u0000V%\u001a#\u00196\u001f0\u001e)\u0005d\u0015%\u0018d\u0019*\u001a=V&\u0013d\u00037\u0013 V3\u001f0\u001ed7\u0001%"
+            )
+         );
+      }
 
-    @Override
-    public sprtah cfr_renamed_7905(int arg0, int arg1) {
-        if (this.cfr_renamed_3 != 7 && this.cfr_renamed_3 != 8 && this.cfr_renamed_3 != 9) {
-            throw new IllegalStateException(sprlbd.cfr_renamed_9("7\u00017\u0000V%\u001a#\u00196\u001f0\u001e)\u0005d\u0015%\u0018d\u0019*\u001a=V&\u0013d\u00037\u0013 V3\u001f0\u001ed7\u0001%"));
-        }
-        if (arg1 < 6) {
-            throw new IllegalArgumentException(sprtada.cfr_renamed_9("Y)Z)Y5Y`W(A._\u0013]:Q`]3\u0014v"));
-        }
-        sprtah sprtah2 = this;
-        sprtah2.cfr_renamed_2 = arg0;
-        sprtah2.cfr_renamed_91 = arg1 - 6;
-        return this;
-    }
+      if (j < 6) {
+         throw new IllegalArgumentException(sprtada.spr_u2156__u201C_/* $VF was: spr⅖“ */("Y)Z)Y5Y`W(A._\u0013]:Q`]3\u0014v"));
+      }
 
-    @Override
-    public int cfr_renamed_7855() {
-        return this.cfr_renamed_2;
-    }
+      this.spr_u203C_ = i;
+      this.spr_u2018_ = j - 6;
+      return this;
+   }
 
-    public static /* synthetic */ int cfr_renamed_8021(sprtah arg0) {
-        return arg0.cfr_renamed_3;
-    }
+   @Override
+   public int spr_u2247__u2013_/* $VF was: spr≇– */() {
+      return this.spr_u203C_;
+   }
 
-    public static /* synthetic */ int cfr_renamed_8022(sprtah arg0) {
-        return arg0.cfr_renamed_2;
-    }
+   @Override
+   public sprvl spr_u2542__u2013_/* $VF was: spr╂– */(byte[] abyte) throws sprtqg {
+      return this.spr_u203C_ > 0 ? new sprjtg(this, abyte) : new sprmbh(this, abyte);
+   }
 
-    @Override
-    public sprvl cfr_renamed_2588(byte[] arg0) throws sprtqg {
-        if (this.cfr_renamed_2 > 0) {
-            return new sprjtg(this, arg0);
-        }
-        return new sprmbh(this, arg0);
-    }
+   @Override
+   public int spr_u233E__u00AC_/* $VF was: spr⌾¬ */() {
+      return this.spr_u2018_;
+   }
 
-    @Override
-    public int cfr_renamed_7864() {
-        return this.cfr_renamed_91;
-    }
+   public static int spr_u215B__u2326_(sprtah arg0) {
+      return arg0.spr_u201D_;
+   }
+
+   public static int spr_u2522__u232B_(sprtah arg0) {
+      return arg0.spr_u203C_;
+   }
+
+   public static boolean spr_u2520__u232B_(com.spire.presentation.packages.sprtah arg0) {
+      boolean recoveredValue0 = arg0.spr_u2031_;
+      return recoveredValue0;
+   }
+
+   public static int spr_u3028__u2326_(com.spire.presentation.packages.sprtah arg0) {
+      int recoveredValue0 = arg0.spr_u2018_;
+      return recoveredValue0;
+   }
 }
-

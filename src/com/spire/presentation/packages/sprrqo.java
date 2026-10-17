@@ -1,43 +1,35 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprbv;
-import com.spire.presentation.packages.sprtea;
-import com.spire.presentation.packages.sprvrx;
 import java.util.Iterator;
 
 @sprtea
 public class sprrqo {
-    private sprvrx cfr_renamed_4;
+   private sprvrx spr_u2031_;
 
-    @sprtea
-    public void cfr_renamed_17322(sprvrx arg0) {
-        this.cfr_renamed_4 = arg0;
-    }
+   @sprtea
+   public void spr_u2555__u2516_/* $VF was: spr╕┖ */(sprvrx sprvrx) {
+      this.spr_u2031_ = sprvrx;
+   }
 
-    @sprtea
-    public sprvrx cfr_renamed_13978() {
-        if (this.cfr_renamed_4 == null) {
-            sprrqo sprrqo2 = this;
-            sprrqo2.cfr_renamed_4 = new sprvrx();
-        }
-        return this.cfr_renamed_4;
-    }
+   @sprtea
+   public sprvrx spr_u2339__u00A7_/* $VF was: spr⌹§ */() {
+      if (this.spr_u2031_ == null) {
+         this.spr_u2031_ = new sprvrx();
+      }
 
-    @sprtea
-    public void cfr_renamed_2637() {
-        Iterator iterator;
-        Iterator iterator2 = iterator = this.cfr_renamed_13978().iterator();
-        while (iterator2.hasNext()) {
-            ((sprbv)iterator.next()).cfr_renamed_2637();
-            iterator2 = iterator;
-        }
-        if (this.cfr_renamed_4 != null) {
-            this.cfr_renamed_4.clear();
-            this.cfr_renamed_4 = null;
-        }
-    }
+      return this.spr_u2031_;
+   }
+
+   @sprtea
+   public void spr_u222C__uFEFF__u2014_/* $VF was: spr∬﻿— */() {
+      Iterator iterator;
+      for (Iterator iterator1 = iterator = this.spr_u2339__u00A7_/* $VF was: spr⌹§ */().iterator(); iterator1.hasNext(); iterator1 = iterator) {
+         ((sprbv)iterator.next()).spr_u222C__uFEFF__u2014_/* $VF was: spr∬﻿— */();
+      }
+
+      if (this.spr_u2031_ != null) {
+         this.spr_u2031_.clear();
+         this.spr_u2031_ = null;
+      }
+   }
 }
-

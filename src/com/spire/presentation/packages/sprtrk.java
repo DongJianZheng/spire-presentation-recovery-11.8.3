@@ -1,39 +1,25 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprbj;
-import com.spire.presentation.packages.sproze;
+public class sprtrk implements sprbj {
+   private byte[] spr_u203C_;
+   private byte[] spr_u201D_;
+   private int spr_u2031_;
 
-public class sprtrk
-implements sprbj {
-    private byte[] cfr_renamed_2;
-    private byte[] cfr_renamed_3;
-    private int cfr_renamed_4;
+   public sprtrk(byte[] abyte, byte[] abyte1, int i) {
+      this.spr_u201D_ = sproze.spr_u2592__u201D_/* $VF was: spr▒” */(abyte);
+      this.spr_u203C_ = sproze.spr_u2592__u201D_/* $VF was: spr▒” */(abyte1);
+      this.spr_u2031_ = i;
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprtrk(byte[] byArray, byte[] byArray2, int n) {
-        void arg1;
-        void arg0;
-        sprtrk sprtrk2 = this;
-        this.cfr_renamed_3 = sproze.cfr_renamed_158((byte[])arg0);
-        sprtrk2.cfr_renamed_2 = sproze.cfr_renamed_158((byte[])arg1);
-        sprtrk2.cfr_renamed_4 = n;
-    }
+   public byte[] spr_u2527__u2030_/* $VF was: spr┧‰ */() {
+      return sproze.spr_u2592__u201D_/* $VF was: spr▒” */(this.spr_u201D_);
+   }
 
-    public byte[] cfr_renamed_2097() {
-        return sproze.cfr_renamed_158(this.cfr_renamed_3);
-    }
+   public byte[] spr_u2529__u2030_/* $VF was: spr┩‰ */() {
+      return sproze.spr_u2592__u201D_/* $VF was: spr▒” */(this.spr_u203C_);
+   }
 
-    public byte[] cfr_renamed_2099() {
-        return sproze.cfr_renamed_158(this.cfr_renamed_2);
-    }
-
-    public int cfr_renamed_2100() {
-        return this.cfr_renamed_4;
-    }
+   public int spr_u2506__u2031_/* $VF was: spr┆‱ */() {
+      return this.spr_u2031_;
+   }
 }
-

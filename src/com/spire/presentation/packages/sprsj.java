@@ -1,11 +1,5 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprbbd;
-
 public interface sprsj {
-    public sprbbd cfr_renamed_2141();
+   sprbbd spr_u2023__uFEFF__u2014_/* $VF was: spr‣﻿— */();
 }
-

@@ -1,17 +1,13 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
 import java.security.PrivateKey;
 import java.security.PublicKey;
 
-public interface sprso
-extends PrivateKey {
-    public PrivateKey cfr_renamed_2095();
+/** @deprecated */
+public interface sprso extends PrivateKey {
+   PrivateKey spr_u21A0__uFEFF__u2014_/* $VF was: spr↠﻿— */();
 
-    public PublicKey cfr_renamed_2096();
+   PublicKey spr_u2541__uFEFF__u2014_/* $VF was: spr╁﻿— */();
 
-    public PrivateKey cfr_renamed_2094();
+   PrivateKey spr_u251D__uFEFF__u2014_/* $VF was: spr┝﻿— */();
 }
-

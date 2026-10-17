@@ -1,48 +1,38 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprfo;
 import java.util.Date;
 
-public class sprfph
-implements sprfo {
-    private final int cfr_renamed_3;
-    private final long cfr_renamed_4;
+public class sprfph implements sprfo {
+   private final int spr_u201D_;
+   private final long spr_u2031_;
 
-    @Override
-    public sprfo cfr_renamed_9004() {
-        return this;
-    }
+   @Override
+   public sprfo spr_u2242__u2013_/* $VF was: spr≂– */() {
+      return this;
+   }
 
-    @Override
-    public long cfr_renamed_806() {
-        return 8L;
-    }
+   @Override
+   public long spr_u2031__u2013_/* $VF was: spr‱– */() {
+      return 8L;
+   }
 
-    @Override
-    public byte cfr_renamed_324() {
-        return 9;
-    }
+   @Override
+   public byte spr_u2583_/* $VF was: spr▃ */() {
+      return 9;
+   }
 
-    public Object cfr_renamed_97() {
-        return new Date(this.cfr_renamed_4);
-    }
+   @Override
+   public Object spr_u2540_/* $VF was: spr╀ */() {
+      return new Date(this.spr_u2031_);
+   }
 
-    @Override
-    public int cfr_renamed_8159() {
-        return this.cfr_renamed_3;
-    }
+   @Override
+   public int spr_u232E__u00AC_/* $VF was: spr⌮¬ */() {
+      return this.spr_u201D_;
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprfph(int n, Date date) {
-        void arg0;
-        sprfph sprfph2 = this;
-        sprfph2.cfr_renamed_3 = arg0;
-        sprfph2.cfr_renamed_4 = date.getTime();
-    }
+   public sprfph(int i, Date date) {
+      this.spr_u201D_ = i;
+      this.spr_u2031_ = date.getTime();
+   }
 }
-

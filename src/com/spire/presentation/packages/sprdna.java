@@ -1,89 +1,52 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprgsa;
-import com.spire.presentation.packages.spryvc;
 import java.security.cert.CertPath;
 
-public class sprdna
-extends sprgsa {
-    private int cfr_renamed_3;
-    private CertPath cfr_renamed_4;
+public class sprdna extends sprgsa {
+   private int spr_u201D_ = -1;
+   private CertPath spr_u2031_ = null;
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprdna(spryvc spryvc2, CertPath certPath, int n) {
-        void arg1;
-        void arg2;
-        void arg0;
-        sprdna sprdna2 = this;
-        super((spryvc)arg0);
-        sprdna2.cfr_renamed_3 = -1;
-        sprdna2.cfr_renamed_4 = null;
-        if (certPath == null || arg2 == -1) {
-            throw new IllegalArgumentException();
-        }
-        if (arg2 < -1 || arg1 != null && arg2 >= arg1.getCertificates().size()) {
+   public sprdna(spryvc spryvc, CertPath certpath, int i) {
+      super(spryvc);
+      if (certpath != null && i != -1) {
+         if (i >= -1 && (certpath == null || i < certpath.getCertificates().size())) {
+            this.spr_u2031_ = certpath;
+            this.spr_u201D_ = i;
+         } else {
             throw new IndexOutOfBoundsException();
-        }
-        this.cfr_renamed_4 = arg1;
-        this.cfr_renamed_3 = arg2;
-    }
+         }
+      } else {
+         throw new IllegalArgumentException();
+      }
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprdna(spryvc spryvc2, Throwable throwable, CertPath certPath, int n) {
-        void arg2;
-        void arg3;
-        void arg1;
-        void arg0;
-        sprdna sprdna2 = this;
-        super((spryvc)arg0, (Throwable)arg1);
-        sprdna2.cfr_renamed_3 = -1;
-        sprdna2.cfr_renamed_4 = null;
-        if (certPath == null || arg3 == -1) {
-            throw new IllegalArgumentException();
-        }
-        if (arg3 < -1 || arg2 != null && arg3 >= arg2.getCertificates().size()) {
+   public sprdna(spryvc spryvc, Throwable throwable, CertPath certpath, int i) {
+      super(spryvc, throwable);
+      if (certpath != null && i != -1) {
+         if (i >= -1 && (certpath == null || i < certpath.getCertificates().size())) {
+            this.spr_u2031_ = certpath;
+            this.spr_u201D_ = i;
+         } else {
             throw new IndexOutOfBoundsException();
-        }
-        this.cfr_renamed_4 = arg2;
-        this.cfr_renamed_3 = arg3;
-    }
+         }
+      } else {
+         throw new IllegalArgumentException();
+      }
+   }
 
-    public CertPath cfr_renamed_315() {
-        return this.cfr_renamed_4;
-    }
+   public CertPath spr_u3027__u2019_/* $VF was: spr〧’ */() {
+      return this.spr_u2031_;
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprdna(spryvc spryvc2, Throwable throwable) {
-        void arg1;
-        void arg0;
-        sprdna sprdna2 = this;
-        super((spryvc)arg0, (Throwable)arg1);
-        sprdna2.cfr_renamed_3 = -1;
-        sprdna2.cfr_renamed_4 = null;
-    }
+   public sprdna(spryvc spryvc, Throwable throwable) {
+      super(spryvc, throwable);
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprdna(spryvc spryvc2) {
-        void arg0;
-        sprdna sprdna2 = this;
-        super((spryvc)arg0);
-        sprdna2.cfr_renamed_3 = -1;
-        sprdna2.cfr_renamed_4 = null;
-    }
+   public sprdna(spryvc spryvc) {
+      super(spryvc);
+   }
 
-    public int cfr_renamed_320() {
-        return this.cfr_renamed_3;
-    }
+   public int spr_u250D__uFEFF__u2014_/* $VF was: spr┍﻿— */() {
+      return this.spr_u201D_;
+   }
 }
-

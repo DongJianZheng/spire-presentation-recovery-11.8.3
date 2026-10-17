@@ -1,40 +1,31 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprfag;
-import com.spire.presentation.packages.sprfyf;
-import com.spire.presentation.packages.sproh;
-import com.spire.presentation.packages.sprrbg;
-import com.spire.presentation.packages.sprxuf;
+public class sprotf implements sproh {
+   private sprfag spr_u201D_;
+   private sprfyf spr_u2031_;
 
-public class sprotf
-implements sproh {
-    private sprfag cfr_renamed_3;
-    private sprfyf cfr_renamed_4;
+   @Override
+   public int spr_u3028__uFEFF__u2014_/* $VF was: spr〨﻿— */() {
+      return this.spr_u2031_.spr_u2527__u2243_/* $VF was: spr┧≃ */();
+   }
 
-    @Override
-    public int cfr_renamed_5687() {
-        return this.cfr_renamed_4.cfr_renamed_6096();
-    }
+   public sprotf(sprfag sprfag) {
+      this.spr_u201D_ = sprfag;
+      this.spr_u21C6__u2243_/* $VF was: spr⇆≃ */(this.spr_u201D_.spr_u25D1_/* $VF was: spr◑ */());
+   }
 
-    private /* synthetic */ void cfr_renamed_6098(sprxuf arg0) {
-        this.cfr_renamed_4 = arg0.cfr_renamed_143();
-    }
+   @Override
+   public byte[] spr_u00AC__u00AC_/* $VF was: spr¬¬ */(byte[] abyte) {
+      byte[] abyte2 = new byte[this.spr_u2031_.spr_u244A__u2243_/* $VF was: spr⑊≃ */()];
+      boolean flag = true;
+      byte[] abyte1 = abyte2;
+      this.spr_u2031_.spr_u252A__u2242_/* $VF was: spr┪≂ */(abyte1, abyte, ((sprrbg)this.spr_u201D_).spr_u25D1__u2042_/* $VF was: spr◑⁂ */());
+      return abyte1;
+   }
 
-    public sprotf(sprfag arg0) {
-        sprotf sprotf2 = this;
-        this.cfr_renamed_3 = arg0;
-        this.cfr_renamed_6098(sprotf2.cfr_renamed_3.cfr_renamed_284());
-    }
-
-    @Override
-    public byte[] cfr_renamed_5685(byte[] arg0) {
-        sprotf sprotf2 = this;
-        byte[] byArray = new byte[sprotf2.cfr_renamed_4.cfr_renamed_6092()];
-        sprotf2.cfr_renamed_4.cfr_renamed_6099(byArray, arg0, ((sprrbg)this.cfr_renamed_3).cfr_renamed_1369());
-        return byArray;
-    }
+   private void spr_u21C6__u2243_(com.spire.presentation.packages.sprxuf arg0) {
+      com.spire.presentation.packages.sprfyf recoveredValue0 = ((com.spire.presentation.packages.sprxuf)(arg0)).spr_u2541__u201C_();
+      this.spr_u2031_ = recoveredValue0;
+      return;
+   }
 }
-

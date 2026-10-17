@@ -1,44 +1,31 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprhfd;
-import com.spire.presentation.packages.sprjgg;
-import com.spire.presentation.packages.sprkoe;
-import com.spire.presentation.packages.sprwlp;
 import java.security.spec.AlgorithmParameterSpec;
 import java.util.HashMap;
 import java.util.Map;
 
-public class sprwwe
-implements AlgorithmParameterSpec {
-    public static final sprwwe cfr_renamed_0;
-    private final String cfr_renamed_1;
-    public static final sprwwe cfr_renamed_2;
-    public static final sprwwe cfr_renamed_3;
-    private static Map cfr_renamed_4;
+public class sprwwe implements AlgorithmParameterSpec {
+   public static final sprwwe spr_u2020_ = new sprwwe(sprjgg.spr_u00B6_);
+   private final String spr_u2026_;
+   public static final sprwwe spr_u203C_ = new sprwwe(sprjgg.spr_u2026_);
+   public static final sprwwe spr_u201D_ = new sprwwe(sprjgg.spr_u2031_);
+   private static Map spr_u2031_ = new HashMap();
 
-    public String cfr_renamed_313() {
-        return this.cfr_renamed_1;
-    }
+   private sprwwe(sprjgg parameters) {
+      this.spr_u2026_ = parameters.spr_u232D__uFEFF__u2014_/* $VF was: spr⌭﻿— */();
+   }
 
-    public static sprwwe cfr_renamed_5644(String arg0) {
-        return (sprwwe)cfr_renamed_4.get(sprkoe.cfr_renamed_425(arg0));
-    }
+   public String spr_u232D__uFEFF__u2014_/* $VF was: spr⌭﻿— */() {
+      return this.spr_u2026_;
+   }
 
-    private /* synthetic */ sprwwe(sprjgg sprjgg2) {
-        this.cfr_renamed_1 = sprjgg2.cfr_renamed_313();
-    }
+   public static sprwwe spr_u322B__u20E1__u222F_/* $VF was: spr㈫⃡∯ */(String s) {
+      return (sprwwe)spr_u2031_.get(sprkoe.spr_u2578__u201D_/* $VF was: spr╸” */(s));
+   }
 
-    static {
-        cfr_renamed_3 = new sprwwe(sprjgg.cfr_renamed_4);
-        cfr_renamed_2 = new sprwwe(sprjgg.cfr_renamed_1);
-        cfr_renamed_0 = new sprwwe(sprjgg.cfr_renamed_112);
-        cfr_renamed_4 = new HashMap();
-        cfr_renamed_4.put(sprwlp.cfr_renamed_9("m\u001dd\u0011>F7"), cfr_renamed_3);
-        cfr_renamed_4.put(sprhfd.cfr_renamed_9("\nE\u0003IY\u0015Z"), cfr_renamed_2);
-        cfr_renamed_4.put(sprwlp.cfr_renamed_9("m\u001dd\u0011=A9"), cfr_renamed_0);
-    }
+   static {
+      spr_u2031_.put(sprwlp.spr_u2156__u201C_/* $VF was: spr⅖“ */("m\u001dd\u0011>F7"), spr_u201D_);
+      spr_u2031_.put(sprhfd.spr_u2156__u201C_/* $VF was: spr⅖“ */("\nE\u0003IY\u0015Z"), spr_u203C_);
+      spr_u2031_.put(sprwlp.spr_u2156__u201C_/* $VF was: spr⅖“ */("m\u001dd\u0011=A9"), spr_u2020_);
+   }
 }
-

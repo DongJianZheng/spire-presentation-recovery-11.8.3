@@ -1,54 +1,44 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprdz;
-import com.spire.presentation.packages.spreco;
-import com.spire.presentation.packages.sprnco;
-import com.spire.presentation.packages.sprnkr;
-import com.spire.presentation.packages.sprrzn;
-import com.spire.presentation.packages.sprtea;
-import com.spire.presentation.packages.sprvrx;
 import java.util.Iterator;
 
 @sprtea
-public class sprdwn
-extends sprrzn {
-    @sprtea
-    public sprdwn cfr_renamed_15748(spreco arg0) {
-        if (arg0 == null) {
-            return this;
-        }
-        sprdwn sprdwn2 = this;
-        sprdwn2.cfr_renamed_15271(arg0);
-        return sprdwn2;
-    }
+public class sprdwn extends sprrzn {
+   @sprtea
+   public sprdwn spr_u322D__u20DF__u2512_/* $VF was: spr㈭⃟┒ */(spreco spreco) {
+      if (spreco == null) {
+         return this;
+      }
 
-    @sprtea
-    public sprdwn() {
-        super(sprnkr.cfr_renamed_9("(t\u0019i\u0003\u007f\u0004c\u0003\u007f"));
-    }
+      this.spr_u224B__u250E_/* $VF was: spr≋┎ */(spreco);
+      return this;
+   }
 
-    @sprtea
-    public sprdwn(sprnco arg0) {
-        super(arg0);
-    }
+   @sprtea
+   public sprdwn() {
+      super(sprnkr.spr_u2156__u201C_/* $VF was: spr⅖“ */("(t\u0019i\u0003\u007f\u0004c\u0003\u007f"));
+   }
 
-    @sprtea
-    public sprdz cfr_renamed_98() {
-        Iterator iterator;
-        sprdz sprdz2 = this.cfr_renamed_15477("Extension");
-        sprvrx<spreco> sprvrx2 = new sprvrx<spreco>(sprdz2.size());
-        spreco spreco2 = null;
-        Iterator iterator2 = iterator = sprdz2.iterator();
-        while (iterator2.hasNext()) {
-            sprnco sprnco2 = (sprnco)iterator.next();
-            spreco2 = new spreco(sprnco2);
-            iterator2 = iterator;
-            sprvrx2.cfr_renamed_12808(spreco2);
-        }
-        return sprvrx2;
-    }
+   @sprtea
+   public sprdwn(sprnco sprnco) {
+      super(sprnco);
+   }
+
+   @sprtea
+   public sprdz spr_u25A1__u201D_/* $VF was: spr□” */() {
+      sprdz sprdz = this.spr_u21A1__u250E_/* $VF was: spr↡┎ */("Extension");
+      sprvrx sprvrx = new sprvrx(sprdz.size());
+      Object object = null;
+      Iterator iterator;
+      Iterator iterator1 = iterator = sprdz.iterator();
+
+      while (iterator1.hasNext()) {
+         sprnco sprnco = (sprnco)iterator.next();
+         object = new spreco(sprnco);
+         iterator1 = iterator;
+         sprvrx.spr_u3028__u00AC_/* $VF was: spr〨¬ */(object);
+      }
+
+      return sprvrx;
+   }
 }
-

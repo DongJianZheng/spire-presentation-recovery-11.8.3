@@ -1,70 +1,46 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprktm;
-import com.spire.presentation.packages.sprqqe;
-import com.spire.presentation.packages.sprxgf;
 import java.math.BigInteger;
 
-public class sprwqm
-extends sprqqe {
-    public static final sprwqm cfr_renamed_79;
-    public static final sprwqm cfr_renamed_107;
-    public static final int cfr_renamed_132 = 6;
-    public static final sprwqm cfr_renamed_102;
-    public static final sprwqm cfr_renamed_93;
-    public static final sprwqm cfr_renamed_86;
-    public static final int cfr_renamed_152 = 2;
-    public static final int cfr_renamed_112 = 4;
-    public static final sprwqm cfr_renamed_119;
-    public static final int cfr_renamed_91 = 1;
-    public static final int cfr_renamed_0 = 3;
-    public static final int cfr_renamed_1 = 0;
-    public static final sprwqm cfr_renamed_2;
-    public static final int cfr_renamed_3 = 5;
-    private final sprktm cfr_renamed_4;
+public class sprwqm extends sprqqe {
+   private sprwqm(int value) {
+      this(new sprktm((long)value));
+   }
 
-    @Override
-    public sprxgf cfr_renamed_119() {
-        return this.cfr_renamed_4;
-    }
+   private sprwqm(sprktm value) {
+      this.spr_u2031_ = value;
+   }
 
-    public static sprwqm cfr_renamed_23(Object arg0) {
-        if (arg0 instanceof sprwqm) {
-            return (sprwqm)arg0;
-        }
-        if (arg0 != null) {
-            return new sprwqm(sprktm.cfr_renamed_23(arg0));
-        }
-        return null;
-    }
+   public static final sprwqm spr_u2046_ = new sprwqm(4);
+   public static final sprwqm spr_u2122_ = new sprwqm(2);
+   public static final int spr_u2021_ = 6;
+   public static final sprwqm spr_u2022_ = new sprwqm(5);
+   public static final sprwqm spr_u00AE_ = new sprwqm(3);
+   public static final sprwqm spr_u00A9_ = new sprwqm(1);
+   public static final int spr_u2019_ = 2;
+   public static final int spr_u00B6_ = 4;
+   public static final sprwqm spr_u201C_ = new sprwqm(0);
+   public static final int spr_u2018_ = 1;
+   public static final int spr_u2020_ = 3;
+   public static final int spr_u2026_ = 0;
+   public static final sprwqm spr_u203C_ = new sprwqm(6);
+   public static final int spr_u201D_ = 5;
+   private final sprktm spr_u2031_;
 
-    static {
-        cfr_renamed_119 = new sprwqm(0);
-        cfr_renamed_86 = new sprwqm(1);
-        cfr_renamed_107 = new sprwqm(2);
-        cfr_renamed_93 = new sprwqm(3);
-        cfr_renamed_79 = new sprwqm(4);
-        cfr_renamed_102 = new sprwqm(5);
-        cfr_renamed_2 = new sprwqm(6);
-    }
+   @Override
+   public sprxgf spr_u201C_/* $VF was: spr“ */() {
+      return this.spr_u2031_;
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    private /* synthetic */ sprwqm(int n) {
-        this(new sprktm((long)arg0));
-        void arg0;
-    }
+   public static sprwqm spr_u2531__u201C_/* $VF was: spr┱“ */(Object object) {
+      if (object instanceof sprwqm) {
+         return (sprwqm)object;
+      } else {
+         return object != null ? new sprwqm(sprktm.spr_u2531__u201C_/* $VF was: spr┱“ */(object)) : null;
+      }
+   }
 
-    private /* synthetic */ sprwqm(sprktm sprktm2) {
-        this.cfr_renamed_4 = sprktm2;
-    }
-
-    public BigInteger cfr_renamed_97() {
-        return this.cfr_renamed_4.cfr_renamed_97();
-    }
+   public BigInteger spr_u2540_/* $VF was: spr╀ */() {
+      return this.spr_u2031_.spr_u2540_/* $VF was: spr╀ */();
+   }
 }
-

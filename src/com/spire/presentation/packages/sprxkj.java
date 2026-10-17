@@ -1,147 +1,104 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprfnj;
-import com.spire.presentation.packages.sprjcf;
-import com.spire.presentation.packages.sprnoj;
-import com.spire.presentation.packages.sprnuia;
-import com.spire.presentation.packages.sprnuk;
-import com.spire.presentation.packages.sproze;
-import com.spire.presentation.packages.sprpxk;
-import com.spire.presentation.packages.sprqx;
-import com.spire.presentation.packages.sprsod;
-import com.spire.presentation.packages.sprtu;
-import com.spire.presentation.packages.sprvhm;
-import com.spire.presentation.packages.spryye;
-import java.io.IOException;
-import java.io.ObjectInputStream;
-import java.io.ObjectOutputStream;
 import java.security.PublicKey;
 import java.security.spec.InvalidKeySpecException;
 
-public class sprxkj
-implements sprqx {
-    public static final long cfr_renamed_3 = 1L;
-    public transient spryye cfr_renamed_4;
+public class sprxkj implements sprqx {
+   public static final long spr_u201D_ = 1L;
+   public transient spryye spr_u2031_;
 
-    /*
-     * WARNING - void declaration
-     */
-    private /* synthetic */ void cfr_renamed_2291(ObjectOutputStream objectOutputStream) throws IOException {
-        void arg0;
-        void v0 = arg0;
-        v0.defaultWriteObject();
-        v0.writeObject(this.getEncoded());
-    }
+   @Override
+   public String toString() {
+      return sprfnj.spr_u222B__u2440_/* $VF was: spr∫⑀ */(sprsod.spr_u2156__u201C_/* $VF was: spr⅖“ */("R/`6k9\"\u0011g#"), this.getAlgorithm(), this.spr_u2031_);
+   }
 
-    private /* synthetic */ void cfr_renamed_9152(sprvhm arg0) {
-        byte[] byArray = arg0.cfr_renamed_2314().cfr_renamed_186();
-        if (sprtu.cfr_renamed_2.cfr_renamed_5078(arg0.cfr_renamed_593().cfr_renamed_593())) {
+   @Override
+   public String getAlgorithm() {
+      if (sprjcf.spr_u2042__u222D_/* $VF was: spr⁂∭ */("com.spire.psmodel.security.emulate.oracle")) {
+         return sprnuia.spr_u2156__u201C_/* $VF was: spr⅖“ */("rssDv");
+      } else {
+         return this.spr_u2031_ instanceof sprpxk ? "Ed448" : "Ed25519";
+      }
+   }
+
+   public sprxkj(sprvhm sprvhm) {
+      this.spr_u2546__u233C_/* $VF was: spr╆⌼ */(sprvhm);
+   }
+
+   public sprxkj(spryye spryye) {
+      this.spr_u2031_ = spryye;
+   }
+
+   @Override
+   public byte[] spr_u3181__u2013_/* $VF was: sprㆁ– */() {
+      return this.spr_u2031_ instanceof sprpxk ? ((sprpxk)this.spr_u2031_).spr_u2018_/* $VF was: spr‘ */() : ((sprnuk)this.spr_u2031_).spr_u2018_/* $VF was: spr‘ */();
+   }
+
+   public spryye spr_u2158__u233C_/* $VF was: spr⅘⌼ */() {
+      return this.spr_u2031_;
+   }
+
+   @Override
+   public boolean equals(Object object) {
+      if (object == this) {
+         return true;
+      } else {
+         return !(object instanceof PublicKey) ? false : sproze.spr_u2520__u201D_/* $VF was: spr┠” */(((PublicKey)object).getEncoded(), this.getEncoded());
+      }
+   }
+
+   @Override
+   public String getFormat() {
+      return sprsod.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u0002,o2c");
+   }
+
+   @Override
+   public int hashCode() {
+      return sproze.spr_u06E9__u2021_/* $VF was: spr۩‡ */(this.getEncoded());
+   }
+
+   @Override
+   public byte[] getEncoded() {
+      if (this.spr_u2031_ instanceof sprpxk) {
+         byte[] abyte2 = new byte[sprnoj.spr_u2018_.length + 57];
+         boolean flag = true;
+         byte[] abyte1 = abyte2;
+         System.arraycopy(sprnoj.spr_u2018_, 0, abyte1, 0, sprnoj.spr_u2018_.length);
+         ((sprpxk)this.spr_u2031_).spr_u2587__u2444_/* $VF was: spr▇⑄ */(abyte1, sprnoj.spr_u2018_.length);
+         return abyte1;
+      } else {
+         byte[] abyte3 = new byte[sprnoj.spr_u00B6_.length + 32];
+         boolean flag1 = true;
+         byte[] abyte = abyte3;
+         System.arraycopy(sprnoj.spr_u00B6_, 0, abyte, 0, sprnoj.spr_u00B6_.length);
+         ((sprnuk)this.spr_u2031_).spr_u2587__u2444_/* $VF was: spr▇⑄ */(abyte, sprnoj.spr_u00B6_.length);
+         return abyte;
+      }
+   }
+
+   public sprxkj(byte[] abyte, byte[] abyte1) throws InvalidKeySpecException {
+      int i = abyte.length;
+      if (sprfnj.spr_u2031__u2444_/* $VF was: spr‱⑄ */(abyte, abyte1)) {
+         if (abyte1.length - i == 57) {
+            this.spr_u2031_ = new sprpxk(abyte1, i);
+         } else if (abyte1.length - i == 32) {
+            this.spr_u2031_ = new sprnuk(abyte1, i);
+         } else {
+            throw new InvalidKeySpecException(sprnuia.spr_u2156__u201C_/* $VF was: spr⅖“ */("Ev@7\\rN7SvCv\u0017yXc\u0017eRtXpY~DrS"));
+         }
+      } else {
+         throw new InvalidKeySpecException(sprsod.spr_u2156__u201C_/* $VF was: spr⅖“ */("(c-\"1g#\">c.czl5vzp?a5e4k)g>"));
+      }
+   }
+
+
+   private /* synthetic */ void spr_u2546__u233C_(sprvhm arg0) {
+        byte[] byArray = arg0.spr_u2153__u21A0_().spr_u222D__u21C6_();
+        if (sprtu.spr_u203C_.spr_u2327__u222E_((sprxgf)arg0.spr_u250F_().spr_u250F_())) {
             sprxkj sprxkj2 = this;
-            sprxkj2.cfr_renamed_4 = new sprpxk(byArray);
+            sprxkj2.spr_u2031_ = new sprpxk(byArray);
             return;
         }
-        this.cfr_renamed_4 = new sprnuk(byArray);
-    }
-
-    public String toString() {
-        return sprfnj.cfr_renamed_9414(sprsod.cfr_renamed_9("R/`6k9\"\u0011g#"), this.getAlgorithm(), this.cfr_renamed_4);
-    }
-
-    @Override
-    public String getAlgorithm() {
-        if (sprjcf.cfr_renamed_5159("com.spire.psmodel.security.emulate.oracle")) {
-            return sprnuia.cfr_renamed_9("rssDv");
-        }
-        if (this.cfr_renamed_4 instanceof sprpxk) {
-            return "Ed448";
-        }
-        return "Ed25519";
-    }
-
-    public sprxkj(sprvhm sprvhm2) {
-        sprxkj sprxkj2 = this;
-        sprxkj2.cfr_renamed_9152(sprvhm2);
-    }
-
-    public sprxkj(spryye spryye2) {
-        this.cfr_renamed_4 = spryye2;
-    }
-
-    @Override
-    public byte[] cfr_renamed_9425() {
-        if (this.cfr_renamed_4 instanceof sprpxk) {
-            return ((sprpxk)this.cfr_renamed_4).cfr_renamed_91();
-        }
-        return ((sprnuk)this.cfr_renamed_4).cfr_renamed_91();
-    }
-
-    public spryye cfr_renamed_9389() {
-        return this.cfr_renamed_4;
-    }
-
-    public boolean equals(Object arg0) {
-        if (arg0 == this) {
-            return true;
-        }
-        if (!(arg0 instanceof PublicKey)) {
-            return false;
-        }
-        return sproze.cfr_renamed_92(((PublicKey)arg0).getEncoded(), this.getEncoded());
-    }
-
-    @Override
-    public String getFormat() {
-        return sprsod.cfr_renamed_9("\u0002,o2c");
-    }
-
-    public int hashCode() {
-        return sproze.cfr_renamed_95(this.getEncoded());
-    }
-
-    @Override
-    public byte[] getEncoded() {
-        if (this.cfr_renamed_4 instanceof sprpxk) {
-            byte[] byArray = new byte[sprnoj.cfr_renamed_91.length + 57];
-            System.arraycopy(sprnoj.cfr_renamed_91, 0, byArray, 0, sprnoj.cfr_renamed_91.length);
-            ((sprpxk)this.cfr_renamed_4).cfr_renamed_8007(byArray, sprnoj.cfr_renamed_91.length);
-            return byArray;
-        }
-        byte[] byArray = new byte[sprnoj.cfr_renamed_112.length + 32];
-        System.arraycopy(sprnoj.cfr_renamed_112, 0, byArray, 0, sprnoj.cfr_renamed_112.length);
-        ((sprnuk)this.cfr_renamed_4).cfr_renamed_8007(byArray, sprnoj.cfr_renamed_112.length);
-        return byArray;
-    }
-
-    private /* synthetic */ void cfr_renamed_2290(ObjectInputStream arg0) throws IOException, ClassNotFoundException {
-        ObjectInputStream objectInputStream = arg0;
-        objectInputStream.defaultReadObject();
-        byte[] byArray = (byte[])objectInputStream.readObject();
-        this.cfr_renamed_9152(sprvhm.cfr_renamed_23(byArray));
-    }
-
-    /*
-     * WARNING - void declaration
-     */
-    public sprxkj(byte[] byArray, byte[] byArray2) throws InvalidKeySpecException {
-        void arg1;
-        void arg0;
-        int n = byArray.length;
-        if (sprfnj.cfr_renamed_9416((byte[])arg0, (byte[])arg1)) {
-            if (((void)arg1).length - n == 57) {
-                sprxkj sprxkj2 = this;
-                sprxkj2.cfr_renamed_4 = new sprpxk((byte[])arg1, n);
-                return;
-            }
-            if (((void)arg1).length - n == 32) {
-                this.cfr_renamed_4 = new sprnuk((byte[])arg1, n);
-                return;
-            }
-            throw new InvalidKeySpecException(sprnuia.cfr_renamed_9("Ev@7\\rN7SvCv\u0017yXc\u0017eRtXpY~DrS"));
-        }
-        throw new InvalidKeySpecException(sprsod.cfr_renamed_9("(c-\"1g#\">c.czl5vzp?a5e4k)g>"));
+        this.spr_u2031_ = new sprnuk(byArray);
     }
 }
-

@@ -1,51 +1,40 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprbvg;
-import com.spire.presentation.packages.sprktm;
-import com.spire.presentation.packages.sprqqe;
-import com.spire.presentation.packages.sprxgf;
 import java.math.BigInteger;
 
-public class sprhmh
-extends sprqqe {
-    private final BigInteger cfr_renamed_4;
+public class sprhmh extends sprqqe {
+   private final BigInteger spr_u2031_;
 
-    public BigInteger cfr_renamed_3() {
-        return this.cfr_renamed_4;
-    }
+   public BigInteger spr_u201D_/* $VF was: spr” */() {
+      return this.spr_u2031_;
+   }
 
-    public sprhmh(long arg0) {
-        this(BigInteger.valueOf(arg0));
-    }
+   public sprhmh(long i) {
+      this(BigInteger.valueOf(i));
+   }
 
-    public sprhmh(BigInteger bigInteger) {
-        this.cfr_renamed_4 = bigInteger;
-    }
+   public sprhmh(BigInteger biginteger) {
+      this.spr_u2031_ = biginteger;
+   }
 
-    public sprhmh(sprktm sprktm2) {
-        this.cfr_renamed_4 = sprktm2.cfr_renamed_97();
-    }
+   public sprhmh(sprktm sprktm) {
+      this.spr_u2031_ = sprktm.spr_u2540_/* $VF was: spr╀ */();
+   }
 
-    public static sprhmh cfr_renamed_23(Object arg0) {
-        if (arg0 instanceof sprbvg) {
-            return (sprhmh)arg0;
-        }
-        if (arg0 != null) {
-            return new sprhmh(sprktm.cfr_renamed_23(arg0));
-        }
-        return null;
-    }
+   public static sprhmh spr_u2531__u201C_/* $VF was: spr┱“ */(Object object) {
+      if (object instanceof sprbvg) {
+         return (sprhmh)object;
+      } else {
+         return object != null ? new sprhmh(sprktm.spr_u2531__u201C_/* $VF was: spr┱“ */(object)) : null;
+      }
+   }
 
-    @Override
-    public sprxgf cfr_renamed_119() {
-        return new sprktm(this.cfr_renamed_4);
-    }
+   @Override
+   public sprxgf spr_u201C_/* $VF was: spr“ */() {
+      return new sprktm(this.spr_u2031_);
+   }
 
-    public sprhmh(int arg0) {
-        this(BigInteger.valueOf(arg0));
-    }
+   public sprhmh(int i) {
+      this(BigInteger.valueOf(i));
+   }
 }
-

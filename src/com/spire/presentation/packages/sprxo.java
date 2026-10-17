@@ -1,15 +1,8 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprzg;
 import java.math.BigInteger;
 import java.security.PrivateKey;
 
-public interface sprxo
-extends sprzg,
-PrivateKey {
-    public BigInteger cfr_renamed_2112();
+public interface sprxo extends sprzg, PrivateKey {
+   BigInteger spr_u2026__uFEFF__u2014_/* $VF was: spr…﻿— */();
 }
-

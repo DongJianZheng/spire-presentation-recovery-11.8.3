@@ -1,78 +1,66 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprdfj;
-import com.spire.presentation.packages.sprewl;
-import com.spire.presentation.packages.sproze;
 import java.security.KeyPair;
 import java.security.PrivateKey;
 import java.security.PublicKey;
 import java.security.spec.AlgorithmParameterSpec;
 
-public class spreai
-implements AlgorithmParameterSpec {
-    private final PublicKey cfr_renamed_1;
-    private final PublicKey cfr_renamed_2;
-    private final byte[] cfr_renamed_3;
-    private final PrivateKey cfr_renamed_4;
+public class spreai implements AlgorithmParameterSpec {
+   private final PublicKey spr_u2026_;
+   private final PublicKey spr_u203C_;
+   private final byte[] spr_u201D_;
+   private final PrivateKey spr_u2031_;
 
-    public spreai(PrivateKey arg0, PublicKey arg1) {
-        this(null, arg0, arg1, null);
-    }
+   public spreai(PrivateKey privatekey, PublicKey publickey) {
+      this(null, privatekey, publickey, null);
+   }
 
-    public PublicKey cfr_renamed_9200() {
-        return this.cfr_renamed_2;
-    }
+   public PublicKey spr_u2109__u233C_/* $VF was: spr℉⌼ */() {
+      return this.spr_u203C_;
+   }
 
-    public spreai(KeyPair arg0, PublicKey arg1, byte[] arg2) {
-        this(arg0.getPublic(), arg0.getPrivate(), arg1, arg2);
-    }
+   public spreai(KeyPair keypair, PublicKey publickey, byte[] abyte) {
+      this(keypair.getPublic(), keypair.getPrivate(), publickey, abyte);
+   }
 
-    public spreai(PrivateKey arg0, PublicKey arg1, byte[] arg2) {
-        this(null, arg0, arg1, arg2);
-    }
+   public spreai(PrivateKey privatekey, PublicKey publickey, byte[] abyte) {
+      this(null, privatekey, publickey, abyte);
+   }
 
-    public byte[] cfr_renamed_4032() {
-        return sproze.cfr_renamed_158(this.cfr_renamed_3);
-    }
+   public byte[] spr_u2578__u222B_/* $VF was: spr╸∫ */() {
+      return sproze.spr_u2592__u201D_/* $VF was: spr▒” */(this.spr_u201D_);
+   }
 
-    public PublicKey cfr_renamed_2096() {
-        return this.cfr_renamed_1;
-    }
+   public PublicKey spr_u2541__uFEFF__u2014_/* $VF was: spr╁﻿— */() {
+      return this.spr_u2026_;
+   }
 
-    public spreai(KeyPair arg0, PublicKey arg1) {
-        this(arg0.getPublic(), arg0.getPrivate(), arg1, null);
-    }
+   public spreai(KeyPair keypair, PublicKey publickey) {
+      this(keypair.getPublic(), keypair.getPrivate(), publickey, null);
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public spreai(PublicKey publicKey, PrivateKey privateKey, PublicKey publicKey2, byte[] byArray) {
-        void arg3;
-        void arg1;
-        void arg0;
-        void arg2;
-        if (privateKey == null) {
-            throw new IllegalArgumentException(sprewl.cfr_renamed_9("p\u001d}\bx\bg\fyMe\u001f|\u001bt\u0019pM~\blMv\f{\u0003z\u00195\u000fpM{\u0018y\u0001"));
-        }
-        if (arg2 == null) {
-            throw new IllegalArgumentException(sprdfj.cfr_renamed_9("u'r6hsj2h'cs\u007f#r6w6h2vsq6csy2t=u':1\u007fst&v?"));
-        }
-        spreai spreai2 = this;
-        this.cfr_renamed_1 = arg0;
-        spreai2.cfr_renamed_4 = arg1;
-        spreai2.cfr_renamed_2 = arg2;
-        this.cfr_renamed_3 = sproze.cfr_renamed_158((byte[])arg3);
-    }
+   public spreai(PublicKey publickey, PrivateKey privatekey, PublicKey publickey1, byte[] abyte) {
+      if (privatekey == null) {
+         throw new IllegalArgumentException(
+            sprewl.spr_u2156__u201C_/* $VF was: spr⅖“ */("p\u001d}\bx\bg\fyMe\u001f|\u001bt\u0019pM~\blMv\f{\u0003z\u00195\u000fpM{\u0018y\u0001")
+         );
+      }
 
-    public spreai(PublicKey arg0, PrivateKey arg1, PublicKey arg2) {
-        this(arg0, arg1, arg2, null);
-    }
+      if (publickey1 == null) {
+         throw new IllegalArgumentException(sprdfj.spr_u2156__u201C_/* $VF was: spr⅖“ */("u'r6hsj2h'cs\u007f#r6w6h2vsq6csy2t=u':1\u007fst&v?"));
+      }
 
-    public PrivateKey cfr_renamed_2094() {
-        return this.cfr_renamed_4;
-    }
+      this.spr_u2026_ = publickey;
+      this.spr_u2031_ = privatekey;
+      this.spr_u203C_ = publickey1;
+      this.spr_u201D_ = sproze.spr_u2592__u201D_/* $VF was: spr▒” */(abyte);
+   }
+
+   public spreai(PublicKey publickey, PrivateKey privatekey, PublicKey publickey1) {
+      this(publickey, privatekey, publickey1, null);
+   }
+
+   public PrivateKey spr_u251D__uFEFF__u2014_/* $VF was: spr┝﻿— */() {
+      return this.spr_u2031_;
+   }
 }
-

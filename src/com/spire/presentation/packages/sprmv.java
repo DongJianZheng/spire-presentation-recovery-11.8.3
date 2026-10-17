@@ -1,50 +1,42 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
-
-import com.spire.presentation.packages.spreen;
-import com.spire.presentation.packages.sprgtja;
-import com.spire.presentation.packages.sprtea;
 
 @sprtea
 public interface sprmv {
-    public void cfr_renamed_12423(String var1);
+   void spr_u2541__u00A9_/* $VF was: spr╁© */(String s);
 
-    public void cfr_renamed_12439();
+   void spr_u2109__u00AC_/* $VF was: spr℉¬ */();
 
-    public void cfr_renamed_12417(String var1, boolean var2);
+   void spr_u2522__u00AC_/* $VF was: spr┢¬ */(String s, boolean flag);
 
-    public void cfr_renamed_12411(String var1, int var2);
+   void spr_u2584__u00AC_/* $VF was: spr▄¬ */(String s, int i);
 
-    public void cfr_renamed_12444(byte[] var1, int var2, int var3);
+   void spr_u251C__u00AC_/* $VF was: spr├¬ */(byte[] abyte, int i, int j);
 
-    public void cfr_renamed_12410(String var1);
+   void spr_u2539__u00AC_/* $VF was: spr┹¬ */(String s);
 
-    public void cfr_renamed_12402(String var1);
+   void spr_u21C6__u00A9_/* $VF was: spr⇆© */(String s);
 
-    public void cfr_renamed_12408(String var1);
+   void spr_u2546__u00A9_/* $VF was: spr╆© */(String s);
 
-    public void cfr_renamed_12453();
+   void spr_u322E__u20DE__u00AC_/* $VF was: spr㈮⃞¬ */();
 
-    public void cfr_renamed_12456(String var1);
+   void spr_u2585__u00AC_/* $VF was: spr▅¬ */(String s);
 
-    public void cfr_renamed_12404(String var1, String var2, String var3);
+   void spr_u253C__u00AC_/* $VF was: spr┼¬ */(String s, String s1, String s2);
 
-    public void cfr_renamed_12391(String var1, String var2);
+   void spr_u2020__u00A9_/* $VF was: spr†© */(String s, String s1);
 
-    public void cfr_renamed_9853(String var1);
+   void spr_u2525__u00AC_/* $VF was: spr┥¬ */(String s);
 
-    public void cfr_renamed_12390(String var1, sprgtja var2);
+   void spr_u2592__u00AC_/* $VF was: spr▒¬ */(String s, sprgtja sprgtja);
 
-    public void cfr_renamed_12418();
+   void spr_u2582__u00AC_/* $VF was: spr▂¬ */();
 
-    public void cfr_renamed_12433(String var1, String var2);
+   void spr_u2539__u00A9_/* $VF was: spr┹© */(String s, String s1);
 
-    public void cfr_renamed_12451(spreen var1);
+   void spr_u2591__u00AC_/* $VF was: spr░¬ */(spreen spreen);
 
-    public void cfr_renamed_12458(String var1);
+   void spr_u2594__u00AC_/* $VF was: spr▔¬ */(String s);
 
-    public void cfr_renamed_12405(String var1, String var2);
+   void spr_u253B__u00A9_/* $VF was: spr┻© */(String s, String s1);
 }
-

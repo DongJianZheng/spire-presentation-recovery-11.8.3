@@ -1,53 +1,42 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprazc;
-import com.spire.presentation.packages.sprcbd;
-import com.spire.presentation.packages.sprery;
-import com.spire.presentation.packages.spreue;
-import com.spire.presentation.packages.sprfud;
-import com.spire.presentation.packages.sprlqd;
-import com.spire.presentation.packages.sprovy;
+public class sprkcd extends sprazc {
+   private sprfud spr_u2031_;
 
-public class sprkcd
-extends sprazc {
-    private sprfud cfr_renamed_4;
+   public sprfud spr_u3180__u2031_/* $VF was: sprㆀ‱ */() {
+      return this.spr_u2031_;
+   }
 
-    public sprfud cfr_renamed_2577() {
-        return this.cfr_renamed_4;
-    }
+   public byte[] spr_u2546__u2022_() {
+      com.spire.presentation.packages.spreue recoveredValue0 = ((com.spire.presentation.packages.sprazc)(this)).spr_u2031_;
+      com.spire.presentation.packages.sprxue recoveredValue1 = ((com.spire.presentation.packages.spreue)(recoveredValue0)).spr_u2546__u2022_();
+      byte[] recoveredValue2 = ((com.spire.presentation.packages.sprxue)(recoveredValue1)).spr_u222D__u21C6_();
+      return (byte[])(recoveredValue2);
+   }
 
-    public byte[] cfr_renamed_2578() {
-        return ((spreue)((Object)this.cfr_renamed_4)).cfr_renamed_2578().cfr_renamed_186();
-    }
+   public sprkcd(spreue spreue) throws sprcbd {
+      super(spreue);
+      this.spr_u322E__u20DE__u2031_/* $VF was: spr㈮⃞‱ */();
+   }
 
-    public sprkcd(spreue arg0) throws sprcbd {
-        sprkcd sprkcd2 = this;
-        super(arg0);
-        sprkcd2.cfr_renamed_2579();
-    }
-
-    /*
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    private /* synthetic */ void cfr_renamed_2579() throws sprcbd {
-        if (this.cfr_renamed_4 != null) {
+   private void spr_u322E__u20DE__u2031_() throws com.spire.presentation.packages.sprcbd {
+      com.spire.presentation.packages.sprfud recoveredValue0 = ((com.spire.presentation.packages.sprkcd)(this)).spr_u2031_;
+      if (!(recoveredValue0 != null)) {
+         com.spire.presentation.packages.spreue recoveredValue1 = ((com.spire.presentation.packages.sprazc)(this)).spr_u2031_;
+         com.spire.presentation.packages.sprxue recoveredValue2 = ((com.spire.presentation.packages.spreue)(recoveredValue1)).spr_u2546__u2022_();
+         if (!(recoveredValue2 != null)) {
+            com.spire.presentation.packages.sprcbd recoveredValue6 = new com.spire.presentation.packages.sprcbd((java.lang.String)((com.spire.presentation.packages.sprery.spr_u2156__u201C_((java.lang.String)(("|{{~jHIX]^L\u0003\\LLL\u0016@]^KL_H\u0018^PBMA\\\rZH\u0018^HH[D^D]I\u0018KW_\u0018{ki\u0018^]_ND[H"))))));
+            throw recoveredValue6;
+         }
+         try {
+            com.spire.presentation.packages.sprfud recoveredValue11 = new com.spire.presentation.packages.sprfud((byte[])((((com.spire.presentation.packages.sprxue)((((com.spire.presentation.packages.spreue)((((com.spire.presentation.packages.sprazc)(this)).spr_u2031_))).spr_u2546__u2022_()))).spr_u222D__u21C6_())));
+            ((com.spire.presentation.packages.sprkcd)(this)).spr_u2031_ = recoveredValue11;
             return;
-        }
-        if (((spreue)((Object)this.cfr_renamed_4)).cfr_renamed_2578() == null) {
-            throw new sprcbd(sprery.cfr_renamed_9("|{{~jHIX]^L\u0003\\LLL\u0016@]^KL_H\u0018^PBMA\\\rZH\u0018^HH[D^D]I\u0018KW_\u0018{ki\u0018^]_ND[H"));
-        }
-        try {
-            this.cfr_renamed_4 = new sprfud(((spreue)((Object)this.cfr_renamed_4)).cfr_renamed_2578().cfr_renamed_186());
-            return;
-        }
-        catch (sprlqd sprlqd2) {
-            throw new sprcbd(sprovy.cfr_renamed_9("V\u0000{FaAg\u0004t\u00055\"X252|\u0006{\u0004q%t\u0015tAs\u0013z\f5\b{\u0011`\u0015"), sprlqd2);
-        }
-    }
+         } catch (com.spire.presentation.packages.sprlqd recoveredValue12) {
+            com.spire.presentation.packages.sprcbd recoveredValue16 = new com.spire.presentation.packages.sprcbd((java.lang.String)((com.spire.presentation.packages.sprovy.spr_u2156__u201C_((java.lang.String)(("V\u0000{FaAg\u0004t\u00055\"X252|\u0006{\u0004q%t\u0015tAs\u0013z\f5\b{\u0011`\u0015"))))), (java.lang.Throwable)(recoveredValue12));
+            throw recoveredValue16;
+         }
+      }
+      return;
+   }
 }
-

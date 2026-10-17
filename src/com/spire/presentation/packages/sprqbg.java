@@ -1,68 +1,78 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
 public class sprqbg {
-    public static long cfr_renamed_6698(long arg0) {
-        long l = arg0;
-        arg0 = l ^ l << 1;
-        arg0 ^= arg0 << 2;
-        return (arg0 & 0x8888888888888888L) * 0x1111111111111111L >>> 63;
-    }
+   public static long spr_u250A__u2247_/* $VF was: spr┊≇ */(long i) {
+      long j;
+      long k = j = i ^ i << 1;
+      return ((k ^ k << 2) & -8608480567731124088L) * 1229782938247303441L >>> 63;
+   }
 
-    public static String cfr_renamed_9(String s) {
-        int n = s.length();
-        int n2 = n - 1;
-        char[] cArray = new char[n];
-        int n3 = (3 ^ 5) << 3;
-        int cfr_ignored_0 = (3 ^ 5) << 3 ^ 4;
-        int n4 = n2;
-        int n5 = 1 << 3;
-        while (n4 >= 0) {
-            int n6 = n2--;
-            cArray[n6] = (char)(s.charAt(n6) ^ n5);
-            if (n2 < 0) break;
-            int n7 = n2--;
-            cArray[n7] = (char)(s.charAt(n7) ^ n3);
-            n4 = n2;
-        }
-        return new String(cArray);
-    }
+   public static String spr_u2156__u201C_/* $VF was: spr⅖“ */(String s) {
+      int j1 = (3 ^ 5) << 3 ^ 4;
+      int k1 = 1 << 3;
+      int l1 = (3 ^ 5) << 3;
+      int i2 = s.length();
+      char[] achar1 = new char[i2];
+      boolean flag = true;
+      int j;
+      int l = j = i2 - 1;
+      char[] achar = achar1;
+      int k = l1;
+      j1 = l;
+      int i = k1;
 
-    public static int cfr_renamed_6699(int arg0) {
-        int n = arg0;
-        arg0 = n | n >>> 1;
-        arg0 |= arg0 >>> 2;
-        arg0 |= arg0 >>> 4;
-        arg0 |= arg0 >>> 8;
-        arg0 |= arg0 >>> 16;
-        return arg0 ^ arg0 >>> 1;
-    }
+      while (j1 >= 0) {
+         k1 = j;
+         int i1 = s.charAt(j);
+         j--;
+         achar[k1] = (char)(i1 ^ i);
+         if (j < 0) {
+            break;
+         }
 
-    public static long cfr_renamed_6626(long arg0) {
-        long l = arg0;
-        arg0 = l | l << 32;
-        arg0 >>>= 32;
-        return (arg0 += 0xFFFFFFFFL) >>> 32;
-    }
+         i1 = j--;
+         achar[i1] = (char)(s.charAt(i1) ^ k);
+         j1 = j;
+      }
 
-    public static long cfr_renamed_6700(int arg0) {
-        if (arg0 != 0) {
-            return (1L << arg0) - 1L;
-        }
-        return -1L;
-    }
+      return new String(achar);
+   }
 
-    public static long cfr_renamed_6656(long arg0) {
-        long l = arg0;
-        arg0 = l | l << 32;
-        arg0 >>>= 32;
-        return --arg0 >>> 63;
-    }
+   public static int spr_u250B__u224C_/* $VF was: spr┋≌ */(int i) {
+      int j;
+      int k = j = i | i >>> 1;
+      return (
+            k
+               | k >>> 2
+               | (k | k >>> 2) >>> 4
+               | (k | k >>> 2 | (k | k >>> 2) >>> 4) >>> 8
+               | (k | k >>> 2 | (k | k >>> 2) >>> 4 | (k | k >>> 2 | (k | k >>> 2) >>> 4) >>> 8) >>> 16
+         )
+         ^ (
+               k
+                  | k >>> 2
+                  | (k | k >>> 2) >>> 4
+                  | (k | k >>> 2 | (k | k >>> 2) >>> 4) >>> 8
+                  | (k | k >>> 2 | (k | k >>> 2) >>> 4 | (k | k >>> 2 | (k | k >>> 2) >>> 4) >>> 8) >>> 16
+            )
+            >>> 1;
+   }
 
-    public static long cfr_renamed_6701(long arg0, long arg1) {
-        return (arg0 >>> 63 ^ arg1 >>> 63) & (arg0 >>> 63) - (arg1 >>> 63) >>> 63 ^ (arg0 >>> 63 ^ arg1 >>> 63 ^ 1L) & (arg0 & Long.MAX_VALUE) - (arg1 & Long.MAX_VALUE) >>> 63;
-    }
+   public static long spr_u251F__u224C_/* $VF was: spr┟≌ */(long i) {
+      long j;
+      return ((j = i | i << 32) >>> 32) + 4294967295L >>> 32;
+   }
+
+   public static long spr_u250F__u2247_/* $VF was: spr┏≇ */(int i) {
+      return i != 0 ? (1L << i) - 1L : -1L;
+   }
+
+   public static long spr_u2326__u2247_/* $VF was: spr⌦≇ */(long i) {
+      long j;
+      return ((j = i | i << 32) >>> 32) - 1L >>> 63;
+   }
+
+   public static long spr_u2586__u224C_/* $VF was: spr▆≌ */(long i, long j) {
+      return (i >>> 63 ^ j >>> 63) & (i >>> 63) - (j >>> 63) >>> 63 ^ (i >>> 63 ^ j >>> 63 ^ 1L) & (i & Long.MAX_VALUE) - (j & Long.MAX_VALUE) >>> 63;
+   }
 }
-

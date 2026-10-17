@@ -1,64 +1,51 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprtea;
-
 @sprtea
-public class sprgln
-implements Cloneable {
-    private String cfr_renamed_2;
-    private boolean cfr_renamed_3 = true;
-    private String cfr_renamed_4;
+public class sprgln implements Cloneable {
+   private String spr_u203C_;
+   private boolean spr_u201D_ = true;
+   private String spr_u2031_;
 
-    @sprtea
-    public String cfr_renamed_97() {
-        return this.cfr_renamed_2;
-    }
+   @sprtea
+   public String spr_u2540_/* $VF was: spr╀ */() {
+      return this.spr_u203C_;
+   }
 
-    @sprtea
-    public sprgln cfr_renamed_12099() {
-        return (sprgln)this.cfr_renamed_12100();
-    }
+   @sprtea
+   public sprgln spr_u322E__u20DE__u2013_/* $VF was: spr㈮⃞– */() {
+      return (sprgln)this.spr_u201C__u2503_/* $VF was: spr“┃ */();
+   }
 
-    @sprtea
-    public void cfr_renamed_11893(boolean arg0) {
-        this.cfr_renamed_3 = arg0;
-    }
+   @sprtea
+   public void spr_u2155__u2504_/* $VF was: spr⅕┄ */(boolean i) {
+      this.spr_u201D_ = (boolean)i;
+   }
 
-    /*
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    public Object cfr_renamed_12100() {
-        try {
-            return this.clone();
-        }
-        catch (CloneNotSupportedException cloneNotSupportedException) {
-            throw new IllegalStateException(cloneNotSupportedException);
-        }
-    }
+   public Object spr_u201C__u2503_/* $VF was: spr“┃ */() {
+      try {
+         return this.clone();
+      } catch (CloneNotSupportedException clonenotsupportedexception) {
+         throw new IllegalStateException(clonenotsupportedexception);
+      }
+   }
 
-    @sprtea
-    public void cfr_renamed_12807(String arg0) {
-        this.cfr_renamed_2 = arg0;
-    }
+   @sprtea
+   public void spr_u25CD__u2506_/* $VF was: spr◍┆ */(String s) {
+      this.spr_u203C_ = s;
+   }
 
-    @sprtea
-    public boolean cfr_renamed_11946() {
-        return this.cfr_renamed_3;
-    }
+   @sprtea
+   public boolean spr_u2046__u2505_/* $VF was: spr⁆┅ */() {
+      return this.spr_u201D_;
+   }
 
-    @sprtea
-    public void cfr_renamed_11640(String arg0) {
-        this.cfr_renamed_4 = arg0;
-    }
+   @sprtea
+   public void spr_u2503__u00AC_/* $VF was: spr┃¬ */(String s) {
+      this.spr_u2031_ = s;
+   }
 
-    @sprtea
-    public String cfr_renamed_313() {
-        return this.cfr_renamed_4;
-    }
+   @sprtea
+   public String spr_u232D__uFEFF__u2014_/* $VF was: spr⌭﻿— */() {
+      return this.spr_u2031_;
+   }
 }
-

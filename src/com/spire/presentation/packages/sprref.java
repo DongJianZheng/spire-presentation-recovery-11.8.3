@@ -1,83 +1,74 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprgf;
-import com.spire.presentation.packages.sprjto;
-import com.spire.presentation.packages.sprlem;
-import com.spire.presentation.packages.sprnil;
-import com.spire.presentation.packages.sprocl;
-import com.spire.presentation.packages.sprohl;
-import com.spire.presentation.packages.sprqbb;
-import com.spire.presentation.packages.sprud;
-import com.spire.presentation.packages.sprwr;
-
 public class sprref {
-    public static sprgf cfr_renamed_5654(sprlem arg0) {
-        if (arg0.cfr_renamed_5078(sprwr.cfr_renamed_1226)) {
-            return new sprohl();
-        }
-        if (arg0.cfr_renamed_5078(sprwr.cfr_renamed_272)) {
-            return new sprocl();
-        }
-        if (arg0.cfr_renamed_5078(sprwr.cfr_renamed_1)) {
-            return new sprnil(128);
-        }
-        if (arg0.cfr_renamed_5078(sprwr.spr\ufe34)) {
-            return new sprnil(256);
-        }
-        throw new IllegalArgumentException(new StringBuilder().insert(0, sprjto.cfr_renamed_9("g\u001d`\u0016q\u001cu\u001d{\tw\u00172\u0017{\u0014w\u0000fS]:VI2")).append(arg0).toString());
-    }
+   public static sprgf spr_u2121__u222F_/* $VF was: spr℡∯ */(sprlem sprlem) {
+      if (sprlem.spr_u2327__u222E_/* $VF was: spr⌧∮ */(sprwr.spr_u233B_)) {
+         return new sprohl();
+      } else if (sprlem.spr_u2327__u222E_/* $VF was: spr⌧∮ */(sprwr.spr_u2013_)) {
+         return new sprocl();
+      } else if (sprlem.spr_u2327__u222E_/* $VF was: spr⌧∮ */(sprwr.spr_u2026_)) {
+         return new sprnil(128);
+      } else if (sprlem.spr_u2327__u222E_/* $VF was: spr⌧∮ */(sprwr.spr_uFE34_)) {
+         return new sprnil(256);
+      } else {
+         throw new IllegalArgumentException(
+            new StringBuilder()
+               .insert(0, sprjto.spr_u2156__u201C_/* $VF was: spr⅖“ */("g\u001d`\u0016q\u001cu\u001d{\tw\u00172\u0017{\u0014w\u0000fS]:VI2"))
+               .append(sprlem)
+               .toString()
+         );
+      }
+   }
 
-    public static sprlem cfr_renamed_5655(String arg0) {
-        if (arg0.equals("SHA-256")) {
-            return sprwr.cfr_renamed_1226;
-        }
-        if (arg0.equals("SHA-512")) {
-            return sprwr.cfr_renamed_272;
-        }
-        if (arg0.equals("SHAKE128")) {
-            return sprwr.cfr_renamed_1;
-        }
-        if (arg0.equals("SHAKE256")) {
-            return sprwr.spr\ufe34;
-        }
-        throw new IllegalArgumentException(new StringBuilder().insert(0, sprqbb.cfr_renamed_9("\u001dc\u001ah\u000bb\u000fc\u0001w\riHi\u0001j\r~\u001c7H")).append(arg0).toString());
-    }
+   public static sprlem spr_u00A9__u2242_/* $VF was: spr©≂ */(String s) {
+      if (s.equals("SHA-256")) {
+         return sprwr.spr_u233B_;
+      } else if (s.equals("SHA-512")) {
+         return sprwr.spr_u2013_;
+      } else if (s.equals("SHAKE128")) {
+         return sprwr.spr_u2026_;
+      } else if (s.equals("SHAKE256")) {
+         return sprwr.spr_uFE34_;
+      } else {
+         throw new IllegalArgumentException(
+            new StringBuilder().insert(0, sprqbb.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u001dc\u001ah\u000bb\u000fc\u0001w\riHi\u0001j\r~\u001c7H")).append(s).toString()
+         );
+      }
+   }
 
-    public static String cfr_renamed_5656(sprlem arg0) {
-        if (arg0.cfr_renamed_5078(sprwr.cfr_renamed_1226)) {
-            return "SHA256";
-        }
-        if (arg0.cfr_renamed_5078(sprwr.cfr_renamed_272)) {
-            return "SHA512";
-        }
-        if (arg0.cfr_renamed_5078(sprwr.cfr_renamed_1)) {
-            return "SHAKE128";
-        }
-        if (arg0.cfr_renamed_5078(sprwr.spr\ufe34)) {
-            return "SHAKE256";
-        }
-        throw new IllegalArgumentException(new StringBuilder().insert(0, sprjto.cfr_renamed_9("g\u001d`\u0016q\u001cu\u001d{\tw\u00172\u0017{\u0014w\u0000fS]:VI2")).append(arg0).toString());
-    }
+   public static String spr_u00AC__u2242_/* $VF was: spr¬≂ */(sprlem sprlem) {
+      if (sprlem.spr_u2327__u222E_/* $VF was: spr⌧∮ */(sprwr.spr_u233B_)) {
+         return "SHA256";
+      } else if (sprlem.spr_u2327__u222E_/* $VF was: spr⌧∮ */(sprwr.spr_u2013_)) {
+         return "SHA512";
+      } else if (sprlem.spr_u2327__u222E_/* $VF was: spr⌧∮ */(sprwr.spr_u2026_)) {
+         return "SHAKE128";
+      } else if (sprlem.spr_u2327__u222E_/* $VF was: spr⌧∮ */(sprwr.spr_uFE34_)) {
+         return "SHAKE256";
+      } else {
+         throw new IllegalArgumentException(
+            new StringBuilder()
+               .insert(0, sprjto.spr_u2156__u201C_/* $VF was: spr⅖“ */("g\u001d`\u0016q\u001cu\u001d{\tw\u00172\u0017{\u0014w\u0000fS]:VI2"))
+               .append(sprlem)
+               .toString()
+         );
+      }
+   }
 
-    public static int cfr_renamed_5657(sprgf arg0) {
-        if (arg0 instanceof sprud) {
-            return arg0.cfr_renamed_1218() * 2;
-        }
-        return arg0.cfr_renamed_1218();
-    }
+   public static int spr_u2122__u2242_/* $VF was: spr™≂ */(sprgf sprgf) {
+      return sprgf instanceof sprud ? sprgf.spr_u2522__uFEFF__u2014_/* $VF was: spr┢﻿— */() * 2 : sprgf.spr_u2522__uFEFF__u2014_/* $VF was: spr┢﻿— */();
+   }
 
-    public static byte[] cfr_renamed_5652(sprgf arg0) {
-        sprgf sprgf2 = arg0;
-        byte[] byArray = new byte[sprref.cfr_renamed_5657(sprgf2)];
-        if (sprgf2 instanceof sprud) {
-            ((sprud)arg0).cfr_renamed_1199(byArray, 0, byArray.length);
-            return byArray;
-        }
-        arg0.cfr_renamed_1219(byArray, 0);
-        return byArray;
-    }
+   public static byte[] spr_u322E__u20DE__u222F_/* $VF was: spr㈮⃞∯ */(sprgf sprgf) {
+      byte[] abyte1 = new byte[spr_u2122__u2242_/* $VF was: spr™≂ */(sprgf)];
+      boolean flag = true;
+      byte[] abyte = abyte1;
+      if (sprgf instanceof sprud) {
+         ((sprud)sprgf).spr_u2543__u2013_/* $VF was: spr╃– */(abyte, 0, abyte.length);
+         return abyte;
+      } else {
+         sprgf.spr_u257E_/* $VF was: spr╾ */(abyte, 0);
+         return abyte;
+      }
+   }
 }
-

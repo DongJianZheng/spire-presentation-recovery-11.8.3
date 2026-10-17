@@ -1,25 +1,22 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
 public class sprwhk {
-    public Object cfr_renamed_4;
+   public Object spr_u2031_;
 
-    public sprwhk(Object object) {
-        this.cfr_renamed_4 = object;
-    }
+   public sprwhk(Object object) {
+      this.spr_u2031_ = object;
+   }
 
-    public String toString() {
-        return this.cfr_renamed_4.toString();
-    }
+   @Override
+   public String toString() {
+      return this.spr_u2031_.toString();
+   }
 
-    public String cfr_renamed_314() {
-        return this.cfr_renamed_4.toString();
-    }
+   public String spr_u2327_/* $VF was: spr⌧ */() {
+      return this.spr_u2031_.toString();
+   }
 
-    public Object cfr_renamed_2539() {
-        return this.cfr_renamed_4;
-    }
+   public Object spr_u253D__u2031_/* $VF was: spr┽‱ */() {
+      return this.spr_u2031_;
+   }
 }
-

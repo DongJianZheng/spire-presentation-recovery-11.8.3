@@ -1,230 +1,250 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
+/** @deprecated */
 public abstract class sprxrc {
-    public static byte[] cfr_renamed_452(long arg0) {
-        byte[] byArray = new byte[8];
-        sprxrc.cfr_renamed_444(arg0, byArray, 0);
-        return byArray;
-    }
+   public static byte[] spr_u2155__u201D_/* $VF was: spr⅕” */(long i) {
+      byte[] abyte1 = new byte[8];
+      boolean flag = true;
+      byte[] abyte = abyte1;
+      spr_u233E__u2021_/* $VF was: spr⌾‡ */(i, abyte, 0);
+      return abyte;
+   }
 
-    public static void cfr_renamed_442(int arg0, byte[] arg1, int arg2) {
-        byte[] byArray = arg1;
-        byte[] byArray2 = arg1;
-        byArray[arg2++] = (byte)(arg0 >>> 24);
-        byArray2[arg2++] = (byte)(arg0 >>> 16);
-        byArray[arg2++] = (byte)(arg0 >>> 8);
-        byArray2[arg2] = (byte)arg0;
-    }
+   public static void spr_u2503__u2021_/* $VF was: spr┃‡ */(int i, byte[] abyte, int j) {
+      int i1 = j;
+      byte b2 = (byte)(i >>> 24);
+      j++;
+      abyte[i1] = b2;
+      int l = j;
+      byte b1 = (byte)(i >>> 16);
+      j++;
+      abyte[l] = b1;
+      int k = j;
+      byte b0 = (byte)(i >>> 8);
+      j++;
+      abyte[k] = b0;
+      abyte[j] = (byte)i;
+   }
 
-    public static String cfr_renamed_9(String s) {
-        int n = s.length();
-        int n2 = n - 1;
-        char[] cArray = new char[n];
-        int n3 = (2 ^ 5) << 3 ^ (2 ^ 5);
-        int cfr_ignored_0 = 5 << 3;
-        int n4 = n2;
-        int n5 = (3 ^ 5) << 3 ^ 4;
-        while (n4 >= 0) {
-            int n6 = n2--;
-            cArray[n6] = (char)(s.charAt(n6) ^ n5);
-            if (n2 < 0) break;
-            int n7 = n2--;
-            cArray[n7] = (char)(s.charAt(n7) ^ n3);
-            n4 = n2;
-        }
-        return new String(cArray);
-    }
+   public static String spr_u2156__u201C_/* $VF was: spr⅖“ */(String s) {
+      int k1 = (3 ^ 5) << 3 ^ 4;
+      int l1 = 5 << 3;
+      int i2 = (2 ^ 5) << 3 ^ 2 ^ 5;
+      int j2 = s.length();
+      char[] achar1 = new char[j2];
+      boolean flag = true;
+      int j;
+      int i1 = j = j2 - 1;
+      char[] achar = achar1;
+      int k = i2;
+      int l = i1;
+      int i = k1;
 
-    public static byte[] cfr_renamed_436(int arg0) {
-        byte[] byArray = new byte[4];
-        sprxrc.cfr_renamed_437(arg0, byArray, 0);
-        return byArray;
-    }
+      while (l >= 0) {
+         l1 = j;
+         int j1 = s.charAt(j);
+         j--;
+         achar[l1] = (char)(j1 ^ i);
+         if (j < 0) {
+            break;
+         }
 
-    public static long cfr_renamed_456(byte[] arg0, int arg1) {
-        int n = sprxrc.cfr_renamed_446(arg0, arg1);
-        int n2 = sprxrc.cfr_renamed_446(arg0, arg1 + 4);
-        return ((long)n & 0xFFFFFFFFL) << 32 | (long)n2 & 0xFFFFFFFFL;
-    }
+         j1 = j--;
+         achar[j1] = (char)(s.charAt(j1) ^ k);
+         l = j;
+      }
 
-    public static void cfr_renamed_454(byte[] arg0, int arg1, int[] arg2) {
-        int n;
-        int n2 = n = 0;
-        while (n2 < arg2.length) {
-            int n3 = sprxrc.cfr_renamed_439(arg0, arg1);
-            arg1 += 4;
-            arg2[n] = n3;
-            n2 = ++n;
-        }
-    }
+      return new String(achar);
+   }
 
-    public static void cfr_renamed_459(long[] arg0, byte[] arg1, int arg2) {
-        int n;
-        int n2 = n = 0;
-        while (n2 < arg0.length) {
-            sprxrc.cfr_renamed_444(arg0[n], arg1, arg2);
-            n2 = ++n;
-            arg2 += 8;
-        }
-    }
+   public static byte[] spr_u2512__u2021_/* $VF was: spr┒‡ */(int i) {
+      byte[] abyte1 = new byte[4];
+      boolean flag = true;
+      byte[] abyte = abyte1;
+      spr_u2581__u201D_/* $VF was: spr▁” */(i, abyte, 0);
+      return abyte;
+   }
 
-    public static void cfr_renamed_437(int arg0, byte[] arg1, int arg2) {
-        byte[] byArray = arg1;
-        byte[] byArray2 = arg1;
-        byArray[arg2++] = (byte)arg0;
-        byArray2[arg2++] = (byte)(arg0 >>> 8);
-        byArray[arg2++] = (byte)(arg0 >>> 16);
-        byArray2[arg2] = (byte)(arg0 >>> 24);
-    }
+   public static long spr_u251B__u2021_/* $VF was: spr┛‡ */(byte[] abyte, int i) {
+      int j = spr_u246B__u201D_/* $VF was: spr⑫” */(abyte, i);
+      int k = spr_u246B__u201D_/* $VF was: spr⑫” */(abyte, i + 4);
+      return (j & 4294967295L) << 32 | k & 4294967295L;
+   }
 
-    public static byte[] cfr_renamed_451(long arg0) {
-        byte[] byArray = new byte[8];
-        sprxrc.cfr_renamed_450(arg0, byArray, 0);
-        return byArray;
-    }
+   public static void spr_uFE34__u2021_/* $VF was: spr︴‡ */(byte[] abyte, int i, int[] aint) {
+      int j;
+      for (int k = j = 0; k < aint.length; k = ++j) {
+         int l = spr_u2503__u201D_/* $VF was: spr┃” */(abyte, i);
+         i += 4;
+         aint[j] = l;
+      }
+   }
 
-    public static void cfr_renamed_444(long arg0, byte[] arg1, int arg2) {
-        sprxrc.cfr_renamed_437((int)(arg0 & 0xFFFFFFFFL), arg1, arg2);
-        sprxrc.cfr_renamed_437((int)(arg0 >>> 32), arg1, arg2 + 4);
-    }
+   public static void spr_u222F__u2021_/* $VF was: spr∯‡ */(long[] along, byte[] abyte, int i) {
+      int j;
+      int k = j = 0;
 
-    public static byte[] cfr_renamed_440(long[] arg0) {
-        byte[] byArray = new byte[8 * arg0.length];
-        sprxrc.cfr_renamed_441(arg0, byArray, 0);
-        return byArray;
-    }
+      while (k < along.length) {
+         spr_u233E__u2021_/* $VF was: spr⌾‡ */(along[j], abyte, i);
+         k = ++j;
+         i += 8;
+      }
+   }
 
-    public static void cfr_renamed_438(byte[] arg0, int arg1, int[] arg2, int arg3, int arg4) {
-        int n;
-        int n2 = n = 0;
-        while (n2 < arg4) {
-            int n3 = sprxrc.cfr_renamed_439(arg0, arg1);
-            arg1 += 4;
-            arg2[arg3 + n] = n3;
-            n2 = ++n;
-        }
-    }
+   public static void spr_u2581__u201D_/* $VF was: spr▁” */(int i, byte[] abyte, int j) {
+      int i1 = j;
+      byte b2 = (byte)i;
+      j++;
+      abyte[i1] = b2;
+      int l = j;
+      byte b1 = (byte)(i >>> 8);
+      j++;
+      abyte[l] = b1;
+      int k = j;
+      byte b0 = (byte)(i >>> 16);
+      j++;
+      abyte[k] = b0;
+      abyte[j] = (byte)(i >>> 24);
+   }
 
-    public static void cfr_renamed_447(byte[] arg0, int arg1, long[] arg2) {
-        int n;
-        int n2 = n = 0;
-        while (n2 < arg2.length) {
-            long l = sprxrc.cfr_renamed_443(arg0, arg1);
-            arg1 += 8;
-            arg2[n] = l;
-            n2 = ++n;
-        }
-    }
+   public static byte[] spr_u201C__u2021_/* $VF was: spr“‡ */(long i) {
+      byte[] abyte1 = new byte[8];
+      boolean flag = true;
+      byte[] abyte = abyte1;
+      spr_u232B__u201D_/* $VF was: spr⌫” */(i, abyte, 0);
+      return abyte;
+   }
 
-    public static void cfr_renamed_457(int[] arg0, byte[] arg1, int arg2) {
-        int n;
-        int n2 = n = 0;
-        while (n2 < arg0.length) {
-            sprxrc.cfr_renamed_442(arg0[n], arg1, arg2);
-            n2 = ++n;
-            arg2 += 4;
-        }
-    }
+   public static void spr_u233E__u2021_/* $VF was: spr⌾‡ */(long i, byte[] abyte, int j) {
+      spr_u2581__u201D_/* $VF was: spr▁” */((int)(i & 4294967295L), abyte, j);
+      spr_u2581__u201D_/* $VF was: spr▁” */((int)(i >>> 32), abyte, j + 4);
+   }
 
-    public static void cfr_renamed_449(int[] arg0, byte[] arg1, int arg2) {
-        int n;
-        int n2 = n = 0;
-        while (n2 < arg0.length) {
-            sprxrc.cfr_renamed_437(arg0[n], arg1, arg2);
-            n2 = ++n;
-            arg2 += 4;
-        }
-    }
+   public static byte[] spr_u2501__u201D_/* $VF was: spr━” */(long[] along) {
+      byte[] abyte1 = new byte[8 * along.length];
+      boolean flag = true;
+      byte[] abyte = abyte1;
+      spr_u2156__u201D_/* $VF was: spr⅖” */(along, abyte, 0);
+      return abyte;
+   }
 
-    public static long cfr_renamed_443(byte[] arg0, int arg1) {
-        int n = sprxrc.cfr_renamed_439(arg0, arg1);
-        return ((long)sprxrc.cfr_renamed_439(arg0, arg1 + 4) & 0xFFFFFFFFL) << 32 | (long)n & 0xFFFFFFFFL;
-    }
+   public static void spr_u322D__u20DF__u201D_/* $VF was: spr㈭⃟” */(byte[] abyte, int i, int[] aint, int j, int k) {
+      int l;
+      for (int i1 = l = 0; i1 < k; i1 = ++l) {
+         int j1 = j + l;
+         int k1 = spr_u2503__u201D_/* $VF was: spr┃” */(abyte, i);
+         i += 4;
+         aint[j1] = k1;
+      }
+   }
 
-    public static int cfr_renamed_439(byte[] arg0, int arg1) {
-        int n;
-        int n2;
-        int n3;
-        int n4 = n3;
-        n4 = n2;
-        n4 = n;
-        n4 = arg0[arg1] & 0xFF | (arg0[++arg1] & 0xFF) << 8 | (arg0[++arg1] & 0xFF) << 16 | arg0[++arg1] << 24;
-        return n4;
-    }
+   public static void spr_u2243__u2021_/* $VF was: spr≃‡ */(byte[] abyte, int i, long[] along) {
+      int j;
+      for (int k = j = 0; k < along.length; k = ++j) {
+         long l = spr_u253E__u201D_/* $VF was: spr┾” */(abyte, i);
+         i += 8;
+         along[j] = l;
+      }
+   }
 
-    public static byte[] cfr_renamed_460(int[] arg0) {
-        byte[] byArray = new byte[4 * arg0.length];
-        sprxrc.cfr_renamed_457(arg0, byArray, 0);
-        return byArray;
-    }
+   public static void spr_u3020__u201D_/* $VF was: spr〠” */(int[] aint, byte[] abyte, int i) {
+      int j;
+      int k = j = 0;
 
-    public static void cfr_renamed_455(byte[] arg0, int arg1, long[] arg2) {
-        int n;
-        int n2 = n = 0;
-        while (n2 < arg2.length) {
-            long l = sprxrc.cfr_renamed_456(arg0, arg1);
-            arg1 += 8;
-            arg2[n] = l;
-            n2 = ++n;
-        }
-    }
+      while (k < aint.length) {
+         spr_u2503__u2021_/* $VF was: spr┃‡ */(aint[j], abyte, i);
+         k = ++j;
+         i += 4;
+      }
+   }
 
-    public static byte[] cfr_renamed_453(int arg0) {
-        byte[] byArray = new byte[4];
-        sprxrc.cfr_renamed_442(arg0, byArray, 0);
-        return byArray;
-    }
+   public static void spr_u2440__u201D_/* $VF was: spr⑀” */(int[] aint, byte[] abyte, int i) {
+      int j;
+      int k = j = 0;
 
-    public static int cfr_renamed_446(byte[] arg0, int arg1) {
-        int n;
-        int n2;
-        int n3;
-        int n4 = n3;
-        n4 = n2;
-        n4 = n;
-        n4 = arg0[arg1] << 24 | (arg0[++arg1] & 0xFF) << 16 | (arg0[++arg1] & 0xFF) << 8 | arg0[++arg1] & 0xFF;
-        return n4;
-    }
+      while (k < aint.length) {
+         spr_u2581__u201D_/* $VF was: spr▁” */(aint[j], abyte, i);
+         k = ++j;
+         i += 4;
+      }
+   }
 
-    public static byte[] cfr_renamed_458(long[] arg0) {
-        byte[] byArray = new byte[8 * arg0.length];
-        sprxrc.cfr_renamed_459(arg0, byArray, 0);
-        return byArray;
-    }
+   public static long spr_u253E__u201D_/* $VF was: spr┾” */(byte[] abyte, int i) {
+      int j = spr_u2503__u201D_/* $VF was: spr┃” */(abyte, i);
+      return (spr_u2503__u201D_/* $VF was: spr┃” */(abyte, i + 4) & 4294967295L) << 32 | j & 4294967295L;
+   }
 
-    public static byte[] cfr_renamed_448(int[] arg0) {
-        byte[] byArray = new byte[4 * arg0.length];
-        sprxrc.cfr_renamed_449(arg0, byArray, 0);
-        return byArray;
-    }
+   public static int spr_u2503__u201D_/* $VF was: spr┃” */(byte[] abyte, int i) {
+      return abyte[i] & 0xFF | (abyte[++i] & 0xFF) << 8 | (abyte[++i] & 0xFF) << 16 | abyte[++i] << 24;
+   }
 
-    public static void cfr_renamed_441(long[] arg0, byte[] arg1, int arg2) {
-        int n;
-        int n2 = n = 0;
-        while (n2 < arg0.length) {
-            sprxrc.cfr_renamed_450(arg0[n], arg1, arg2);
-            n2 = ++n;
-            arg2 += 8;
-        }
-    }
+   public static byte[] spr_u258B__u201D_/* $VF was: spr▋” */(int[] aint) {
+      byte[] abyte1 = new byte[4 * aint.length];
+      boolean flag = true;
+      byte[] abyte = abyte1;
+      spr_u3020__u201D_/* $VF was: spr〠” */(aint, abyte, 0);
+      return abyte;
+   }
 
-    public static void cfr_renamed_445(byte[] arg0, int arg1, int[] arg2) {
-        int n;
-        int n2 = n = 0;
-        while (n2 < arg2.length) {
-            int n3 = sprxrc.cfr_renamed_446(arg0, arg1);
-            arg1 += 4;
-            arg2[n] = n3;
-            n2 = ++n;
-        }
-    }
+   public static void spr_u21A0__u201D_/* $VF was: spr↠” */(byte[] abyte, int i, long[] along) {
+      int j;
+      for (int k = j = 0; k < along.length; k = ++j) {
+         long l = spr_u251B__u2021_/* $VF was: spr┛‡ */(abyte, i);
+         i += 8;
+         along[j] = l;
+      }
+   }
 
-    public static void cfr_renamed_450(long arg0, byte[] arg1, int arg2) {
-        sprxrc.cfr_renamed_442((int)(arg0 >>> 32), arg1, arg2);
-        sprxrc.cfr_renamed_442((int)(arg0 & 0xFFFFFFFFL), arg1, arg2 + 4);
-    }
+   public static byte[] spr_u2046__u2021_/* $VF was: spr⁆‡ */(int i) {
+      byte[] abyte1 = new byte[4];
+      boolean flag = true;
+      byte[] abyte = abyte1;
+      spr_u2503__u2021_/* $VF was: spr┃‡ */(i, abyte, 0);
+      return abyte;
+   }
+
+   public static int spr_u246B__u201D_/* $VF was: spr⑫” */(byte[] abyte, int i) {
+      return abyte[i] << 24 | (abyte[++i] & 0xFF) << 16 | (abyte[++i] & 0xFF) << 8 | abyte[++i] & 0xFF;
+   }
+
+   public static byte[] spr_u2512__u201D_/* $VF was: spr┒” */(long[] along) {
+      byte[] abyte1 = new byte[8 * along.length];
+      boolean flag = true;
+      byte[] abyte = abyte1;
+      spr_u222F__u2021_/* $VF was: spr∯‡ */(along, abyte, 0);
+      return abyte;
+   }
+
+   public static byte[] spr_u2551__u201D_/* $VF was: spr║” */(int[] aint) {
+      byte[] abyte1 = new byte[4 * aint.length];
+      boolean flag = true;
+      byte[] abyte = abyte1;
+      spr_u2440__u201D_/* $VF was: spr⑀” */(aint, abyte, 0);
+      return abyte;
+   }
+
+   public static void spr_u2156__u201D_/* $VF was: spr⅖” */(long[] along, byte[] abyte, int i) {
+      int j;
+      int k = j = 0;
+
+      while (k < along.length) {
+         spr_u232B__u201D_/* $VF was: spr⌫” */(along[j], abyte, i);
+         k = ++j;
+         i += 8;
+      }
+   }
+
+   public static void spr_u2531__u201D_/* $VF was: spr┱” */(byte[] abyte, int i, int[] aint) {
+      int j;
+      for (int k = j = 0; k < aint.length; k = ++j) {
+         int l = spr_u246B__u201D_/* $VF was: spr⑫” */(abyte, i);
+         i += 4;
+         aint[j] = l;
+      }
+   }
+
+   public static void spr_u232B__u201D_/* $VF was: spr⌫” */(long i, byte[] abyte, int j) {
+      spr_u2503__u2021_/* $VF was: spr┃‡ */((int)(i >>> 32), abyte, j);
+      spr_u2503__u2021_/* $VF was: spr┃‡ */((int)(i & 4294967295L), abyte, j + 4);
+   }
 }
-

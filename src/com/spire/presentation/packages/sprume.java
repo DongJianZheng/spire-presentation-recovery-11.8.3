@@ -1,30 +1,29 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprcre;
-import com.spire.presentation.packages.sprope;
 import java.io.IOException;
 
-public class sprume
-extends sprcre {
-    public static final sprume cfr_renamed_3 = new sprume();
-    private static final byte[] cfr_renamed_4 = new byte[0];
+public class sprume extends sprcre {
+   public static final sprume spr_u201D_ = new sprume();
+   private static final byte[] spr_u2031_;
 
-    @Override
-    public void cfr_renamed_4613(sprope arg0) throws IOException {
-        arg0.cfr_renamed_4614(5, cfr_renamed_4);
-    }
+   @Override
+   public void spr_u2588__u201D_/* $VF was: spr█” */(sprope sprope) throws IOException {
+      sprope.spr_u2506__u222B_/* $VF was: spr┆∫ */(5, spr_u2031_);
+   }
 
-    @Override
-    public boolean cfr_renamed_4575() {
-        return false;
-    }
+   static {
+      byte[] abyte = new byte[0];
+      boolean flag = true;
+      spr_u2031_ = abyte;
+   }
 
-    @Override
-    public int cfr_renamed_4616() {
-        return 2;
-    }
+   @Override
+   public boolean spr_u252F__u201D_/* $VF was: spr┯” */() {
+      return false;
+   }
+
+   @Override
+   public int spr_u201D__u2021_/* $VF was: spr”‡ */() {
+      return 2;
+   }
 }
-

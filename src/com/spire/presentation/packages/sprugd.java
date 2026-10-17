@@ -1,7 +1,5 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
+
 
 import com.spire.presentation.packages.spreid;
 import com.spire.presentation.packages.sprff;
@@ -15,1252 +13,1523 @@ import com.spire.presentation.packages.sprywa;
 import com.spire.presentation.packages.sprzra;
 import java.util.Hashtable;
 
-public class sprugd
-implements sprff {
-    private static byte[] cfr_renamed_132;
-    private byte[] cfr_renamed_102 = cfr_renamed_132;
-    private static byte[] cfr_renamed_93;
-    private static byte[] cfr_renamed_86;
-    private static Hashtable cfr_renamed_152;
-    public static final int cfr_renamed_112 = 8;
-    private static byte[] cfr_renamed_119;
-    private static byte[] cfr_renamed_91;
-    private static byte[] cfr_renamed_0;
-    private boolean cfr_renamed_1;
-    private static byte[] cfr_renamed_2;
-    private static byte[] cfr_renamed_3;
-    private int[] cfr_renamed_4 = null;
+public class sprugd implements sprff {
+   private static byte[] spr_u2021_;
+   private byte[] spr_u2022_;
+   private static byte[] spr_u00AE_;
+   private static byte[] spr_u00A9_;
+   private static Hashtable spr_u2019_ = new Hashtable();
+   public static final int spr_u00B6_ = 8;
+   private static byte[] spr_u201C_ = new byte[]{
+      1,
+      11,
+      12,
+      2,
+      9,
+      13,
+      0,
+      15,
+      4,
+      5,
+      8,
+      14,
+      10,
+      7,
+      6,
+      3,
+      0,
+      1,
+      7,
+      13,
+      11,
+      4,
+      5,
+      2,
+      8,
+      14,
+      15,
+      12,
+      9,
+      10,
+      6,
+      3,
+      8,
+      2,
+      5,
+      0,
+      4,
+      9,
+      15,
+      10,
+      3,
+      7,
+      12,
+      13,
+      6,
+      14,
+      1,
+      11,
+      3,
+      6,
+      0,
+      1,
+      5,
+      13,
+      10,
+      8,
+      11,
+      2,
+      9,
+      7,
+      14,
+      15,
+      12,
+      4,
+      8,
+      13,
+      11,
+      0,
+      4,
+      5,
+      1,
+      2,
+      9,
+      3,
+      12,
+      14,
+      6,
+      15,
+      10,
+      7,
+      12,
+      9,
+      11,
+      1,
+      8,
+      14,
+      2,
+      4,
+      7,
+      3,
+      6,
+      5,
+      10,
+      0,
+      15,
+      13,
+      10,
+      9,
+      6,
+      8,
+      13,
+      14,
+      2,
+      0,
+      15,
+      3,
+      5,
+      11,
+      4,
+      1,
+      12,
+      7,
+      7,
+      4,
+      0,
+      5,
+      10,
+      2,
+      15,
+      14,
+      12,
+      6,
+      1,
+      11,
+      13,
+      9,
+      3,
+      8
+   };
+   private static byte[] spr_u2018_;
+   private static byte[] spr_u2020_;
+   private boolean spr_u2026_;
+   private static byte[] spr_u203C_;
+   private static byte[] spr_u201D_;
+   private int[] spr_u2031_ = null;
 
-    @Override
-    public String cfr_renamed_1315() {
-        return sprxjy.cfr_renamed_9("&n2uS\u0019P\u0015V");
-    }
+   @Override
+   public String spr_u2589_/* $VF was: spr▉ */() {
+      return sprxjy.spr_u2156__u201C_/* $VF was: spr⅖“ */("&n2uS\u0019P\u0015V");
+   }
 
-    @Override
-    public void cfr_renamed_1217(boolean arg0, sprt arg1) {
-        if (arg1 instanceof sprrfd) {
-            sprrfd sprrfd2 = (sprrfd)arg1;
-            byte[] byArray = sprrfd2.cfr_renamed_3345();
-            if (byArray.length != cfr_renamed_132.length) {
-                throw new IllegalArgumentException(sprraz.cfr_renamed_9("\u0006L\u0019C\u0003K\u000b\u0002<\u000f\rM\u0017\u0002\u001fC\u001cQ\nFOV\u0000\u0002(m<v]\u001a^\u0016X\u0002\u0006L\u0006V"));
+   @Override
+   public void spr_u2510_(boolean arg0, com.spire.presentation.packages.sprt arg1) {
+      boolean recoveredValue0 = ((java.lang.Object)(arg1) instanceof com.spire.presentation.packages.sprrfd);
+      if ((recoveredValue0 ? 1 : 0) == 0) {
+         boolean recoveredValue1 = ((java.lang.Object)(arg1) instanceof com.spire.presentation.packages.sprnld);
+         if (!((recoveredValue1 ? 1 : 0) == 0)) {
+            com.spire.presentation.packages.sprnld recoveredValue2 = (com.spire.presentation.packages.sprnld)((java.lang.Object)(arg1));
+            byte[] recoveredValue3 = ((com.spire.presentation.packages.sprnld)(recoveredValue2)).spr_u2447_();
+            int[] recoveredValue4 = this.spr_u2540__u06E9_((boolean)(arg0), (byte[])(recoveredValue3));
+            ((com.spire.presentation.packages.sprugd)(this)).spr_u2031_ = recoveredValue4;
+            return;
+         }
+         if (!(arg1 == null)) {
+            java.lang.IllegalArgumentException recoveredValue15 = new java.lang.IllegalArgumentException((java.lang.String)((((java.lang.StringBuilder)((((java.lang.StringBuilder)((((java.lang.StringBuilder)((new java.lang.StringBuilder()))).insert((int)(0), (java.lang.String)((com.spire.presentation.packages.sprxjy.spr_u2156__u201C_((java.lang.String)(("\bO\u0017@\rH\u0005\u0001\u0011@\u0013@\fD\u0015D\u0013\u0001\u0011@\u0012R\u0004EAU\u000e\u0001&n2uS\u0019P\u0015V\u0001\bO\bUA\fA"))))))))).append((java.lang.String)((((java.lang.Class)((((java.lang.Object)(arg1)).getClass()))).getName())))))).toString())));
+            throw recoveredValue15;
+         }
+         return;
+      } else {
+         com.spire.presentation.packages.sprrfd recoveredValue16 = (com.spire.presentation.packages.sprrfd)((java.lang.Object)(arg1));
+         com.spire.presentation.packages.sprrfd recoveredValue17 = recoveredValue16;
+         byte[] recoveredValue18 = ((com.spire.presentation.packages.sprrfd)(recoveredValue16)).spr_u251D__uFE34_();
+         byte[] recoveredValue19 = recoveredValue18;
+         int recoveredValue20 = recoveredValue18.length;
+         byte[] recoveredValue21 = com.spire.presentation.packages.sprugd.spr_u2021_;
+         int recoveredValue22 = recoveredValue21.length;
+         if (!(recoveredValue20 == recoveredValue22)) {
+            java.lang.IllegalArgumentException recoveredValue26 = new java.lang.IllegalArgumentException((java.lang.String)((com.spire.presentation.packages.sprraz.spr_u2156__u201C_((java.lang.String)(("\u0006L\u0019C\u0003K\u000b\u0002<\u000f\rM\u0017\u0002\u001fC\u001cQ\nFOV\u0000\u0002(m<v]\u001a^\u0016X\u0002\u0006L\u0006V"))))));
+            throw recoveredValue26;
+         }
+         byte[] recoveredValue27 = com.spire.presentation.packages.sprzra.spr_u2592__u201D_((byte[])(recoveredValue19));
+         ((com.spire.presentation.packages.sprugd)(this)).spr_u2022_ = recoveredValue27;
+         com.spire.presentation.packages.sprt recoveredValue28 = ((com.spire.presentation.packages.sprrfd)(recoveredValue17)).spr_u25D1_();
+         if (!(recoveredValue28 == null)) {
+            com.spire.presentation.packages.sprt recoveredValue29 = ((com.spire.presentation.packages.sprrfd)(recoveredValue17)).spr_u25D1_();
+            com.spire.presentation.packages.sprnld recoveredValue30 = (com.spire.presentation.packages.sprnld)((java.lang.Object)(recoveredValue29));
+            byte[] recoveredValue31 = ((com.spire.presentation.packages.sprnld)(recoveredValue30)).spr_u2447_();
+            int[] recoveredValue32 = this.spr_u2540__u06E9_((boolean)(arg0), (byte[])(recoveredValue31));
+            ((com.spire.presentation.packages.sprugd)(this)).spr_u2031_ = recoveredValue32;
+            return;
+         }
+         return;
+      }
+   }
+
+   public sprugd() {
+      this.spr_u2022_ = spr_u2021_;
+   }
+
+   static {
+      byte[] abyte = new byte[128];
+      boolean flag = true;
+      abyte[0] = 4;
+      abyte[1] = 10;
+      abyte[2] = 9;
+      abyte[3] = 2;
+      abyte[4] = 13;
+      abyte[5] = 8;
+      abyte[6] = 0;
+      abyte[7] = 14;
+      abyte[8] = 6;
+      abyte[9] = 11;
+      abyte[10] = 1;
+      abyte[11] = 12;
+      abyte[12] = 7;
+      abyte[13] = 15;
+      abyte[14] = 5;
+      abyte[15] = 3;
+      abyte[16] = 14;
+      abyte[17] = 11;
+      abyte[18] = 4;
+      abyte[19] = 12;
+      abyte[20] = 6;
+      abyte[21] = 13;
+      abyte[22] = 15;
+      abyte[23] = 10;
+      abyte[24] = 2;
+      abyte[25] = 3;
+      abyte[26] = 8;
+      abyte[27] = 1;
+      abyte[28] = 0;
+      abyte[29] = 7;
+      abyte[30] = 5;
+      abyte[31] = 9;
+      abyte[32] = 5;
+      abyte[33] = 8;
+      abyte[34] = 1;
+      abyte[35] = 13;
+      abyte[36] = 10;
+      abyte[37] = 3;
+      abyte[38] = 4;
+      abyte[39] = 2;
+      abyte[40] = 14;
+      abyte[41] = 15;
+      abyte[42] = 12;
+      abyte[43] = 7;
+      abyte[44] = 6;
+      abyte[45] = 0;
+      abyte[46] = 9;
+      abyte[47] = 11;
+      abyte[48] = 7;
+      abyte[49] = 13;
+      abyte[50] = 10;
+      abyte[51] = 1;
+      abyte[52] = 0;
+      abyte[53] = 8;
+      abyte[54] = 9;
+      abyte[55] = 15;
+      abyte[56] = 14;
+      abyte[57] = 4;
+      abyte[58] = 6;
+      abyte[59] = 12;
+      abyte[60] = 11;
+      abyte[61] = 2;
+      abyte[62] = 5;
+      abyte[63] = 3;
+      abyte[64] = 6;
+      abyte[65] = 12;
+      abyte[66] = 7;
+      abyte[67] = 1;
+      abyte[68] = 5;
+      abyte[69] = 15;
+      abyte[70] = 13;
+      abyte[71] = 8;
+      abyte[72] = 4;
+      abyte[73] = 10;
+      abyte[74] = 9;
+      abyte[75] = 14;
+      abyte[76] = 0;
+      abyte[77] = 3;
+      abyte[78] = 11;
+      abyte[79] = 2;
+      abyte[80] = 4;
+      abyte[81] = 11;
+      abyte[82] = 10;
+      abyte[83] = 0;
+      abyte[84] = 7;
+      abyte[85] = 2;
+      abyte[86] = 1;
+      abyte[87] = 13;
+      abyte[88] = 3;
+      abyte[89] = 6;
+      abyte[90] = 8;
+      abyte[91] = 5;
+      abyte[92] = 9;
+      abyte[93] = 12;
+      abyte[94] = 15;
+      abyte[95] = 14;
+      abyte[96] = 13;
+      abyte[97] = 11;
+      abyte[98] = 4;
+      abyte[99] = 1;
+      abyte[100] = 3;
+      abyte[101] = 15;
+      abyte[102] = 5;
+      abyte[103] = 9;
+      abyte[104] = 0;
+      abyte[105] = 10;
+      abyte[106] = 14;
+      abyte[107] = 7;
+      abyte[108] = 6;
+      abyte[109] = 8;
+      abyte[110] = 2;
+      abyte[111] = 12;
+      abyte[112] = 1;
+      abyte[113] = 15;
+      abyte[114] = 13;
+      abyte[115] = 0;
+      abyte[116] = 5;
+      abyte[117] = 7;
+      abyte[118] = 10;
+      abyte[119] = 4;
+      abyte[120] = 9;
+      abyte[121] = 2;
+      abyte[122] = 3;
+      abyte[123] = 14;
+      abyte[124] = 6;
+      abyte[125] = 11;
+      abyte[126] = 8;
+      abyte[127] = 12;
+      spr_u2021_ = abyte;
+      abyte = new byte[128];
+      flag = true;
+      abyte[0] = 4;
+      abyte[1] = 2;
+      abyte[2] = 15;
+      abyte[3] = 5;
+      abyte[4] = 9;
+      abyte[5] = 1;
+      abyte[6] = 0;
+      abyte[7] = 8;
+      abyte[8] = 14;
+      abyte[9] = 3;
+      abyte[10] = 11;
+      abyte[11] = 12;
+      abyte[12] = 13;
+      abyte[13] = 7;
+      abyte[14] = 10;
+      abyte[15] = 6;
+      abyte[16] = 12;
+      abyte[17] = 9;
+      abyte[18] = 15;
+      abyte[19] = 14;
+      abyte[20] = 8;
+      abyte[21] = 1;
+      abyte[22] = 3;
+      abyte[23] = 10;
+      abyte[24] = 2;
+      abyte[25] = 7;
+      abyte[26] = 4;
+      abyte[27] = 13;
+      abyte[28] = 6;
+      abyte[29] = 0;
+      abyte[30] = 11;
+      abyte[31] = 5;
+      abyte[32] = 13;
+      abyte[33] = 8;
+      abyte[34] = 14;
+      abyte[35] = 12;
+      abyte[36] = 7;
+      abyte[37] = 3;
+      abyte[38] = 9;
+      abyte[39] = 10;
+      abyte[40] = 1;
+      abyte[41] = 5;
+      abyte[42] = 2;
+      abyte[43] = 4;
+      abyte[44] = 6;
+      abyte[45] = 15;
+      abyte[46] = 0;
+      abyte[47] = 11;
+      abyte[48] = 14;
+      abyte[49] = 9;
+      abyte[50] = 11;
+      abyte[51] = 2;
+      abyte[52] = 5;
+      abyte[53] = 15;
+      abyte[54] = 7;
+      abyte[55] = 1;
+      abyte[56] = 0;
+      abyte[57] = 13;
+      abyte[58] = 12;
+      abyte[59] = 6;
+      abyte[60] = 10;
+      abyte[61] = 4;
+      abyte[62] = 3;
+      abyte[63] = 8;
+      abyte[64] = 3;
+      abyte[65] = 14;
+      abyte[66] = 5;
+      abyte[67] = 9;
+      abyte[68] = 6;
+      abyte[69] = 8;
+      abyte[70] = 0;
+      abyte[71] = 13;
+      abyte[72] = 10;
+      abyte[73] = 11;
+      abyte[74] = 7;
+      abyte[75] = 12;
+      abyte[76] = 2;
+      abyte[77] = 1;
+      abyte[78] = 15;
+      abyte[79] = 4;
+      abyte[80] = 8;
+      abyte[81] = 15;
+      abyte[82] = 6;
+      abyte[83] = 11;
+      abyte[84] = 1;
+      abyte[85] = 9;
+      abyte[86] = 12;
+      abyte[87] = 5;
+      abyte[88] = 13;
+      abyte[89] = 3;
+      abyte[90] = 7;
+      abyte[91] = 10;
+      abyte[92] = 0;
+      abyte[93] = 14;
+      abyte[94] = 2;
+      abyte[95] = 4;
+      abyte[96] = 9;
+      abyte[97] = 11;
+      abyte[98] = 12;
+      abyte[99] = 0;
+      abyte[100] = 3;
+      abyte[101] = 6;
+      abyte[102] = 7;
+      abyte[103] = 5;
+      abyte[104] = 4;
+      abyte[105] = 8;
+      abyte[106] = 14;
+      abyte[107] = 15;
+      abyte[108] = 1;
+      abyte[109] = 10;
+      abyte[110] = 2;
+      abyte[111] = 13;
+      abyte[112] = 12;
+      abyte[113] = 6;
+      abyte[114] = 5;
+      abyte[115] = 2;
+      abyte[116] = 11;
+      abyte[117] = 0;
+      abyte[118] = 9;
+      abyte[119] = 13;
+      abyte[120] = 3;
+      abyte[121] = 14;
+      abyte[122] = 7;
+      abyte[123] = 10;
+      abyte[124] = 15;
+      abyte[125] = 4;
+      abyte[126] = 1;
+      abyte[127] = 8;
+      spr_u00A9_ = abyte;
+      abyte = new byte[128];
+      flag = true;
+      abyte[0] = 9;
+      abyte[1] = 6;
+      abyte[2] = 3;
+      abyte[3] = 2;
+      abyte[4] = 8;
+      abyte[5] = 11;
+      abyte[6] = 1;
+      abyte[7] = 7;
+      abyte[8] = 10;
+      abyte[9] = 4;
+      abyte[10] = 14;
+      abyte[11] = 15;
+      abyte[12] = 12;
+      abyte[13] = 0;
+      abyte[14] = 13;
+      abyte[15] = 5;
+      abyte[16] = 3;
+      abyte[17] = 7;
+      abyte[18] = 14;
+      abyte[19] = 9;
+      abyte[20] = 8;
+      abyte[21] = 10;
+      abyte[22] = 15;
+      abyte[23] = 0;
+      abyte[24] = 5;
+      abyte[25] = 2;
+      abyte[26] = 6;
+      abyte[27] = 12;
+      abyte[28] = 11;
+      abyte[29] = 4;
+      abyte[30] = 13;
+      abyte[31] = 1;
+      abyte[32] = 14;
+      abyte[33] = 4;
+      abyte[34] = 6;
+      abyte[35] = 2;
+      abyte[36] = 11;
+      abyte[37] = 3;
+      abyte[38] = 13;
+      abyte[39] = 8;
+      abyte[40] = 12;
+      abyte[41] = 15;
+      abyte[42] = 5;
+      abyte[43] = 10;
+      abyte[44] = 0;
+      abyte[45] = 7;
+      abyte[46] = 1;
+      abyte[47] = 9;
+      abyte[48] = 14;
+      abyte[49] = 7;
+      abyte[50] = 10;
+      abyte[51] = 12;
+      abyte[52] = 13;
+      abyte[53] = 1;
+      abyte[54] = 3;
+      abyte[55] = 9;
+      abyte[56] = 0;
+      abyte[57] = 2;
+      abyte[58] = 11;
+      abyte[59] = 4;
+      abyte[60] = 15;
+      abyte[61] = 8;
+      abyte[62] = 5;
+      abyte[63] = 6;
+      abyte[64] = 11;
+      abyte[65] = 5;
+      abyte[66] = 1;
+      abyte[67] = 9;
+      abyte[68] = 8;
+      abyte[69] = 13;
+      abyte[70] = 15;
+      abyte[71] = 0;
+      abyte[72] = 14;
+      abyte[73] = 4;
+      abyte[74] = 2;
+      abyte[75] = 3;
+      abyte[76] = 12;
+      abyte[77] = 7;
+      abyte[78] = 10;
+      abyte[79] = 6;
+      abyte[80] = 3;
+      abyte[81] = 10;
+      abyte[82] = 13;
+      abyte[83] = 12;
+      abyte[84] = 1;
+      abyte[85] = 2;
+      abyte[86] = 0;
+      abyte[87] = 11;
+      abyte[88] = 7;
+      abyte[89] = 5;
+      abyte[90] = 9;
+      abyte[91] = 4;
+      abyte[92] = 8;
+      abyte[93] = 15;
+      abyte[94] = 14;
+      abyte[95] = 6;
+      abyte[96] = 1;
+      abyte[97] = 13;
+      abyte[98] = 2;
+      abyte[99] = 9;
+      abyte[100] = 7;
+      abyte[101] = 10;
+      abyte[102] = 6;
+      abyte[103] = 0;
+      abyte[104] = 8;
+      abyte[105] = 12;
+      abyte[106] = 4;
+      abyte[107] = 5;
+      abyte[108] = 15;
+      abyte[109] = 3;
+      abyte[110] = 11;
+      abyte[111] = 14;
+      abyte[112] = 11;
+      abyte[113] = 10;
+      abyte[114] = 15;
+      abyte[115] = 5;
+      abyte[116] = 0;
+      abyte[117] = 12;
+      abyte[118] = 14;
+      abyte[119] = 8;
+      abyte[120] = 6;
+      abyte[121] = 2;
+      abyte[122] = 3;
+      abyte[123] = 9;
+      abyte[124] = 1;
+      abyte[125] = 7;
+      abyte[126] = 13;
+      abyte[127] = 4;
+      spr_u00AE_ = abyte;
+      abyte = new byte[128];
+      flag = true;
+      abyte[0] = 8;
+      abyte[1] = 4;
+      abyte[2] = 11;
+      abyte[3] = 1;
+      abyte[4] = 3;
+      abyte[5] = 5;
+      abyte[6] = 0;
+      abyte[7] = 9;
+      abyte[8] = 2;
+      abyte[9] = 14;
+      abyte[10] = 10;
+      abyte[11] = 12;
+      abyte[12] = 13;
+      abyte[13] = 6;
+      abyte[14] = 7;
+      abyte[15] = 15;
+      abyte[16] = 0;
+      abyte[17] = 1;
+      abyte[18] = 2;
+      abyte[19] = 10;
+      abyte[20] = 4;
+      abyte[21] = 13;
+      abyte[22] = 5;
+      abyte[23] = 12;
+      abyte[24] = 9;
+      abyte[25] = 7;
+      abyte[26] = 3;
+      abyte[27] = 15;
+      abyte[28] = 11;
+      abyte[29] = 8;
+      abyte[30] = 6;
+      abyte[31] = 14;
+      abyte[32] = 14;
+      abyte[33] = 12;
+      abyte[34] = 0;
+      abyte[35] = 10;
+      abyte[36] = 9;
+      abyte[37] = 2;
+      abyte[38] = 13;
+      abyte[39] = 11;
+      abyte[40] = 7;
+      abyte[41] = 5;
+      abyte[42] = 8;
+      abyte[43] = 15;
+      abyte[44] = 3;
+      abyte[45] = 6;
+      abyte[46] = 1;
+      abyte[47] = 4;
+      abyte[48] = 7;
+      abyte[49] = 5;
+      abyte[50] = 0;
+      abyte[51] = 13;
+      abyte[52] = 11;
+      abyte[53] = 6;
+      abyte[54] = 1;
+      abyte[55] = 2;
+      abyte[56] = 3;
+      abyte[57] = 10;
+      abyte[58] = 12;
+      abyte[59] = 15;
+      abyte[60] = 4;
+      abyte[61] = 14;
+      abyte[62] = 9;
+      abyte[63] = 8;
+      abyte[64] = 2;
+      abyte[65] = 7;
+      abyte[66] = 12;
+      abyte[67] = 15;
+      abyte[68] = 9;
+      abyte[69] = 5;
+      abyte[70] = 10;
+      abyte[71] = 11;
+      abyte[72] = 1;
+      abyte[73] = 4;
+      abyte[74] = 0;
+      abyte[75] = 13;
+      abyte[76] = 6;
+      abyte[77] = 8;
+      abyte[78] = 14;
+      abyte[79] = 3;
+      abyte[80] = 8;
+      abyte[81] = 3;
+      abyte[82] = 2;
+      abyte[83] = 6;
+      abyte[84] = 4;
+      abyte[85] = 13;
+      abyte[86] = 14;
+      abyte[87] = 11;
+      abyte[88] = 12;
+      abyte[89] = 1;
+      abyte[90] = 7;
+      abyte[91] = 15;
+      abyte[92] = 10;
+      abyte[93] = 0;
+      abyte[94] = 9;
+      abyte[95] = 5;
+      abyte[96] = 5;
+      abyte[97] = 2;
+      abyte[98] = 10;
+      abyte[99] = 11;
+      abyte[100] = 9;
+      abyte[101] = 1;
+      abyte[102] = 12;
+      abyte[103] = 3;
+      abyte[104] = 7;
+      abyte[105] = 4;
+      abyte[106] = 13;
+      abyte[107] = 0;
+      abyte[108] = 6;
+      abyte[109] = 15;
+      abyte[110] = 8;
+      abyte[111] = 14;
+      abyte[112] = 0;
+      abyte[113] = 4;
+      abyte[114] = 11;
+      abyte[115] = 14;
+      abyte[116] = 8;
+      abyte[117] = 3;
+      abyte[118] = 7;
+      abyte[119] = 1;
+      abyte[120] = 10;
+      abyte[121] = 2;
+      abyte[122] = 9;
+      abyte[123] = 6;
+      abyte[124] = 15;
+      abyte[125] = 13;
+      abyte[126] = 5;
+      abyte[127] = 12;
+      spr_u2018_ = abyte;
+      abyte = new byte[128];
+      flag = true;
+      abyte[0] = 15;
+      abyte[1] = 12;
+      abyte[2] = 2;
+      abyte[3] = 10;
+      abyte[4] = 6;
+      abyte[5] = 4;
+      abyte[6] = 5;
+      abyte[7] = 0;
+      abyte[8] = 7;
+      abyte[9] = 9;
+      abyte[10] = 14;
+      abyte[11] = 13;
+      abyte[12] = 1;
+      abyte[13] = 11;
+      abyte[14] = 8;
+      abyte[15] = 3;
+      abyte[16] = 11;
+      abyte[17] = 6;
+      abyte[18] = 3;
+      abyte[19] = 4;
+      abyte[20] = 12;
+      abyte[21] = 15;
+      abyte[22] = 14;
+      abyte[23] = 2;
+      abyte[24] = 7;
+      abyte[25] = 13;
+      abyte[26] = 8;
+      abyte[27] = 0;
+      abyte[28] = 5;
+      abyte[29] = 10;
+      abyte[30] = 9;
+      abyte[31] = 1;
+      abyte[32] = 1;
+      abyte[33] = 12;
+      abyte[34] = 11;
+      abyte[35] = 0;
+      abyte[36] = 15;
+      abyte[37] = 14;
+      abyte[38] = 6;
+      abyte[39] = 5;
+      abyte[40] = 10;
+      abyte[41] = 13;
+      abyte[42] = 4;
+      abyte[43] = 8;
+      abyte[44] = 9;
+      abyte[45] = 3;
+      abyte[46] = 7;
+      abyte[47] = 2;
+      abyte[48] = 1;
+      abyte[49] = 5;
+      abyte[50] = 14;
+      abyte[51] = 12;
+      abyte[52] = 10;
+      abyte[53] = 7;
+      abyte[54] = 0;
+      abyte[55] = 13;
+      abyte[56] = 6;
+      abyte[57] = 2;
+      abyte[58] = 11;
+      abyte[59] = 4;
+      abyte[60] = 9;
+      abyte[61] = 3;
+      abyte[62] = 15;
+      abyte[63] = 8;
+      abyte[64] = 0;
+      abyte[65] = 12;
+      abyte[66] = 8;
+      abyte[67] = 9;
+      abyte[68] = 13;
+      abyte[69] = 2;
+      abyte[70] = 10;
+      abyte[71] = 11;
+      abyte[72] = 7;
+      abyte[73] = 3;
+      abyte[74] = 6;
+      abyte[75] = 5;
+      abyte[76] = 4;
+      abyte[77] = 14;
+      abyte[78] = 15;
+      abyte[79] = 1;
+      abyte[80] = 8;
+      abyte[81] = 0;
+      abyte[82] = 15;
+      abyte[83] = 3;
+      abyte[84] = 2;
+      abyte[85] = 5;
+      abyte[86] = 14;
+      abyte[87] = 11;
+      abyte[88] = 1;
+      abyte[89] = 10;
+      abyte[90] = 4;
+      abyte[91] = 7;
+      abyte[92] = 12;
+      abyte[93] = 9;
+      abyte[94] = 13;
+      abyte[95] = 6;
+      abyte[96] = 3;
+      abyte[97] = 0;
+      abyte[98] = 6;
+      abyte[99] = 15;
+      abyte[100] = 1;
+      abyte[101] = 14;
+      abyte[102] = 9;
+      abyte[103] = 2;
+      abyte[104] = 13;
+      abyte[105] = 8;
+      abyte[106] = 12;
+      abyte[107] = 4;
+      abyte[108] = 11;
+      abyte[109] = 10;
+      abyte[110] = 5;
+      abyte[111] = 7;
+      abyte[112] = 1;
+      abyte[113] = 10;
+      abyte[114] = 6;
+      abyte[115] = 8;
+      abyte[116] = 15;
+      abyte[117] = 11;
+      abyte[118] = 0;
+      abyte[119] = 4;
+      abyte[120] = 12;
+      abyte[121] = 3;
+      abyte[122] = 5;
+      abyte[123] = 9;
+      abyte[124] = 7;
+      abyte[125] = 13;
+      abyte[126] = 2;
+      abyte[127] = 14;
+      spr_u203C_ = abyte;
+      abyte = new byte[128];
+      flag = true;
+      abyte[0] = 4;
+      abyte[1] = 10;
+      abyte[2] = 9;
+      abyte[3] = 2;
+      abyte[4] = 13;
+      abyte[5] = 8;
+      abyte[6] = 0;
+      abyte[7] = 14;
+      abyte[8] = 6;
+      abyte[9] = 11;
+      abyte[10] = 1;
+      abyte[11] = 12;
+      abyte[12] = 7;
+      abyte[13] = 15;
+      abyte[14] = 5;
+      abyte[15] = 3;
+      abyte[16] = 14;
+      abyte[17] = 11;
+      abyte[18] = 4;
+      abyte[19] = 12;
+      abyte[20] = 6;
+      abyte[21] = 13;
+      abyte[22] = 15;
+      abyte[23] = 10;
+      abyte[24] = 2;
+      abyte[25] = 3;
+      abyte[26] = 8;
+      abyte[27] = 1;
+      abyte[28] = 0;
+      abyte[29] = 7;
+      abyte[30] = 5;
+      abyte[31] = 9;
+      abyte[32] = 5;
+      abyte[33] = 8;
+      abyte[34] = 1;
+      abyte[35] = 13;
+      abyte[36] = 10;
+      abyte[37] = 3;
+      abyte[38] = 4;
+      abyte[39] = 2;
+      abyte[40] = 14;
+      abyte[41] = 15;
+      abyte[42] = 12;
+      abyte[43] = 7;
+      abyte[44] = 6;
+      abyte[45] = 0;
+      abyte[46] = 9;
+      abyte[47] = 11;
+      abyte[48] = 7;
+      abyte[49] = 13;
+      abyte[50] = 10;
+      abyte[51] = 1;
+      abyte[52] = 0;
+      abyte[53] = 8;
+      abyte[54] = 9;
+      abyte[55] = 15;
+      abyte[56] = 14;
+      abyte[57] = 4;
+      abyte[58] = 6;
+      abyte[59] = 12;
+      abyte[60] = 11;
+      abyte[61] = 2;
+      abyte[62] = 5;
+      abyte[63] = 3;
+      abyte[64] = 6;
+      abyte[65] = 12;
+      abyte[66] = 7;
+      abyte[67] = 1;
+      abyte[68] = 5;
+      abyte[69] = 15;
+      abyte[70] = 13;
+      abyte[71] = 8;
+      abyte[72] = 4;
+      abyte[73] = 10;
+      abyte[74] = 9;
+      abyte[75] = 14;
+      abyte[76] = 0;
+      abyte[77] = 3;
+      abyte[78] = 11;
+      abyte[79] = 2;
+      abyte[80] = 4;
+      abyte[81] = 11;
+      abyte[82] = 10;
+      abyte[83] = 0;
+      abyte[84] = 7;
+      abyte[85] = 2;
+      abyte[86] = 1;
+      abyte[87] = 13;
+      abyte[88] = 3;
+      abyte[89] = 6;
+      abyte[90] = 8;
+      abyte[91] = 5;
+      abyte[92] = 9;
+      abyte[93] = 12;
+      abyte[94] = 15;
+      abyte[95] = 14;
+      abyte[96] = 13;
+      abyte[97] = 11;
+      abyte[98] = 4;
+      abyte[99] = 1;
+      abyte[100] = 3;
+      abyte[101] = 15;
+      abyte[102] = 5;
+      abyte[103] = 9;
+      abyte[104] = 0;
+      abyte[105] = 10;
+      abyte[106] = 14;
+      abyte[107] = 7;
+      abyte[108] = 6;
+      abyte[109] = 8;
+      abyte[110] = 2;
+      abyte[111] = 12;
+      abyte[112] = 1;
+      abyte[113] = 15;
+      abyte[114] = 13;
+      abyte[115] = 0;
+      abyte[116] = 5;
+      abyte[117] = 7;
+      abyte[118] = 10;
+      abyte[119] = 4;
+      abyte[120] = 9;
+      abyte[121] = 2;
+      abyte[122] = 3;
+      abyte[123] = 14;
+      abyte[124] = 6;
+      abyte[125] = 11;
+      abyte[126] = 8;
+      abyte[127] = 12;
+      spr_u2020_ = abyte;
+      abyte = new byte[128];
+      flag = true;
+      abyte[0] = 10;
+      abyte[1] = 4;
+      abyte[2] = 5;
+      abyte[3] = 6;
+      abyte[4] = 8;
+      abyte[5] = 1;
+      abyte[6] = 3;
+      abyte[7] = 7;
+      abyte[8] = 13;
+      abyte[9] = 12;
+      abyte[10] = 14;
+      abyte[11] = 0;
+      abyte[12] = 9;
+      abyte[13] = 2;
+      abyte[14] = 11;
+      abyte[15] = 15;
+      abyte[16] = 5;
+      abyte[17] = 15;
+      abyte[18] = 4;
+      abyte[19] = 0;
+      abyte[20] = 2;
+      abyte[21] = 13;
+      abyte[22] = 11;
+      abyte[23] = 9;
+      abyte[24] = 1;
+      abyte[25] = 7;
+      abyte[26] = 6;
+      abyte[27] = 3;
+      abyte[28] = 12;
+      abyte[29] = 14;
+      abyte[30] = 10;
+      abyte[31] = 8;
+      abyte[32] = 7;
+      abyte[33] = 15;
+      abyte[34] = 12;
+      abyte[35] = 14;
+      abyte[36] = 9;
+      abyte[37] = 4;
+      abyte[38] = 1;
+      abyte[39] = 0;
+      abyte[40] = 3;
+      abyte[41] = 11;
+      abyte[42] = 5;
+      abyte[43] = 2;
+      abyte[44] = 6;
+      abyte[45] = 10;
+      abyte[46] = 8;
+      abyte[47] = 13;
+      abyte[48] = 4;
+      abyte[49] = 10;
+      abyte[50] = 7;
+      abyte[51] = 12;
+      abyte[52] = 0;
+      abyte[53] = 15;
+      abyte[54] = 2;
+      abyte[55] = 8;
+      abyte[56] = 14;
+      abyte[57] = 1;
+      abyte[58] = 6;
+      abyte[59] = 5;
+      abyte[60] = 13;
+      abyte[61] = 11;
+      abyte[62] = 9;
+      abyte[63] = 3;
+      abyte[64] = 7;
+      abyte[65] = 6;
+      abyte[66] = 4;
+      abyte[67] = 11;
+      abyte[68] = 9;
+      abyte[69] = 12;
+      abyte[70] = 2;
+      abyte[71] = 10;
+      abyte[72] = 1;
+      abyte[73] = 8;
+      abyte[74] = 0;
+      abyte[75] = 14;
+      abyte[76] = 15;
+      abyte[77] = 13;
+      abyte[78] = 3;
+      abyte[79] = 5;
+      abyte[80] = 7;
+      abyte[81] = 6;
+      abyte[82] = 2;
+      abyte[83] = 4;
+      abyte[84] = 13;
+      abyte[85] = 9;
+      abyte[86] = 15;
+      abyte[87] = 0;
+      abyte[88] = 10;
+      abyte[89] = 1;
+      abyte[90] = 5;
+      abyte[91] = 11;
+      abyte[92] = 8;
+      abyte[93] = 14;
+      abyte[94] = 12;
+      abyte[95] = 3;
+      abyte[96] = 13;
+      abyte[97] = 14;
+      abyte[98] = 4;
+      abyte[99] = 1;
+      abyte[100] = 7;
+      abyte[101] = 0;
+      abyte[102] = 5;
+      abyte[103] = 10;
+      abyte[104] = 3;
+      abyte[105] = 12;
+      abyte[106] = 8;
+      abyte[107] = 15;
+      abyte[108] = 6;
+      abyte[109] = 2;
+      abyte[110] = 9;
+      abyte[111] = 11;
+      abyte[112] = 1;
+      abyte[113] = 3;
+      abyte[114] = 10;
+      abyte[115] = 9;
+      abyte[116] = 5;
+      abyte[117] = 11;
+      abyte[118] = 4;
+      abyte[119] = 15;
+      abyte[120] = 8;
+      abyte[121] = 6;
+      abyte[122] = 7;
+      abyte[123] = 14;
+      abyte[124] = 13;
+      abyte[125] = 0;
+      abyte[126] = 2;
+      abyte[127] = 12;
+      spr_u201D_ = abyte;
+      spr_u2021__u21A1_/* $VF was: spr‡↡ */("Default", spr_u2021_);
+      spr_u2021__u21A1_/* $VF was: spr‡↡ */(sprraz.spr_u2156__u201C_/* $VF was: spr⅖“ */("*\u000f;g<v"), spr_u00A9_);
+      spr_u2021__u21A1_/* $VF was: spr‡↡ */(sprxjy.spr_u2156__u201C_/* $VF was: spr⅖“ */("$\f "), spr_u00AE_);
+      spr_u2021__u21A1_/* $VF was: spr‡↡ */(sprraz.spr_u2156__u201C_/* $VF was: spr⅖“ */("gB`"), spr_u2018_);
+      spr_u2021__u21A1_/* $VF was: spr‡↡ */(sprxjy.spr_u2156__u201C_/* $VF was: spr⅖“ */("$\f\""), spr_u201C_);
+      spr_u2021__u21A1_/* $VF was: spr‡↡ */(sprraz.spr_u2156__u201C_/* $VF was: spr⅖“ */("gBf"), spr_u203C_);
+      spr_u2021__u21A1_/* $VF was: spr‡↡ */(sprxjy.spr_u2156__u201C_/* $VF was: spr⅖“ */("eLu$r5"), spr_u2020_);
+      spr_u2021__u21A1_/* $VF was: spr‡↡ */(sprraz.spr_u2156__u201C_/* $VF was: spr⅖“ */("fBc"), spr_u201D_);
+   }
+
+   @Override
+   public void spr_u2504_/* $VF was: spr┄ */() {
+   }
+
+   @Override
+   public int spr_u257C_/* $VF was: spr╼ */() {
+      return 8;
+   }
+
+   @Override
+   public int spr_u2543_(byte[] arg0, int arg1, byte[] arg2, int arg3) {
+      int[] recoveredValue0 = ((com.spire.presentation.packages.sprugd)(this)).spr_u2031_;
+      if (!(recoveredValue0 != null)) {
+         java.lang.IllegalStateException recoveredValue4 = new java.lang.IllegalStateException((java.lang.String)((com.spire.presentation.packages.sprraz.spr_u2156__u201C_((java.lang.String)(("(m<v]\u001a^\u0016X\u0002\nL\bK\u0001GOL\u0000VOK\u0001K\u001bK\u000eN\u0006Q\nF"))))));
+         throw recoveredValue4;
+      }
+      int recoveredValue5 = (arg1 + 8);
+      int recoveredValue6 = arg0.length;
+      if (!(recoveredValue5 <= recoveredValue6)) {
+         com.spire.presentation.packages.sprjkd recoveredValue10 = new com.spire.presentation.packages.sprjkd((java.lang.String)((com.spire.presentation.packages.sprxjy.spr_u2156__u201C_((java.lang.String)(("H\u000fQ\u0014UAC\u0014G\u0007D\u0013\u0001\u0015N\u000e\u0001\u0012I\u000eS\u0015"))))));
+         throw recoveredValue10;
+      }
+      int recoveredValue11 = (arg3 + 8);
+      int recoveredValue12 = arg2.length;
+      if (!(recoveredValue11 <= recoveredValue12)) {
+         com.spire.presentation.packages.spreid recoveredValue16 = new com.spire.presentation.packages.spreid((java.lang.String)((com.spire.presentation.packages.sprraz.spr_u2156__u201C_((java.lang.String)(("M\u001aV\u001fW\u001b\u0002\rW\tD\nPOV\u0000MOQ\u0007M\u001dV"))))));
+         throw recoveredValue16;
+      }
+      int[] recoveredValue17 = ((com.spire.presentation.packages.sprugd)(this)).spr_u2031_;
+      this.spr_u322E__u20DE__u06E9_((int[])(recoveredValue17), (byte[])(arg0), (int)(arg1), (byte[])(arg2), (int)(arg3));
+      return (int)(8);
+   }
+
+   public static byte[] spr_u233E__u21A1_/* $VF was: spr⌾↡ */(String s) {
+      byte[] abyte;
+      if ((abyte = (byte[])spr_u2019_.get(sprywa.spr_u2543__u201D_/* $VF was: spr╃” */(s))) == null) {
+         throw new IllegalArgumentException(
+            sprxjy.spr_u2156__u201C_/* $VF was: spr⅖“ */(
+               "4O\nO\u000eV\u000f\u00012\f#N\u0019\u0001L\u0001\u0011N\u0012R\bC\rDAU\u0018Q\u0004R[\u0001Ce\u0004G\u0000T\rUC\rA\u0003$\f5D\u0012UC\rA\u0003$\f \u0003M\u0001CdLcC\rA\u0003$\f\"\u0003M\u0001CdLeC\rA\u0003%\f5D\u0012UC\rA\u0003%\f \u0003O"
+            )
+         );
+      } else {
+         return sprzra.spr_u2592__u201D_/* $VF was: spr▒” */(abyte);
+      }
+   }
+
+   private static void spr_u2021__u21A1_(String arg0, byte[] arg1) {
+      spr_u2019_.put(sprywa.spr_u2543__u201D_(arg0), arg1);
+   }
+
+
+   private void spr_u322E__u20DE__u06E9_(int[] arg0, byte[] arg1, int arg2, byte[] arg3, int arg4) {
+      int recoveredValue0 = this.spr_u258C__uFE3B_((byte[])(arg1), (int)(arg2));
+      int recoveredValue1 = recoveredValue0;
+      int recoveredValue2 = (arg2 + 4);
+      int recoveredValue3 = this.spr_u258C__uFE3B_((byte[])(arg1), (int)(recoveredValue2));
+      int recoveredValue4 = recoveredValue3;
+      boolean recoveredValue5 = ((com.spire.presentation.packages.sprugd)(this)).spr_u2026_;
+      if ((recoveredValue5 ? 1 : 0) == 0) {
+         int recoveredValue6 = 0;
+         int recoveredValue7 = (int)(recoveredValue1);
+         int recoveredValue8 = (int)(recoveredValue4);
+         int recoveredValue9 = (int)(recoveredValue6);
+         int recoveredValue10 = (int)(0);
+         looprecoveredValue11: while (true) {
+            if (recoveredValue10 >= 8) {
+               int recoveredValue12 = 0;
+               int recoveredValue13 = (int)(recoveredValue7);
+               int recoveredValue14 = (int)(recoveredValue8);
+               int recoveredValue15 = (int)(recoveredValue12);
+               int recoveredValue16 = (int)(0);
+               looprecoveredValue17: while (true) {
+                  if (recoveredValue16 >= 3) {
+                     int recoveredValue18 = arg0[0];
+                     int recoveredValue19 = this.spr_u222D__u21A1_((int)(recoveredValue13), (int)(recoveredValue18));
+                     int recoveredValue20 = (recoveredValue14 ^ recoveredValue19);
+                     int recoveredValue21 = recoveredValue20;
+                     this.spr_u2517__uFE3C_((int)(recoveredValue13), (byte[])(arg3), (int)(arg4));
+                     int recoveredValue22 = (arg4 + 4);
+                     this.spr_u2517__uFE3C_((int)(recoveredValue20), (byte[])(arg3), (int)(recoveredValue22));
+                     return;
+                  } else {
+                     int recoveredValue23 = 7;
+                     int recoveredValue24 = (int)(recoveredValue13);
+                     int recoveredValue25 = (int)(recoveredValue14);
+                     int recoveredValue26 = (int)(recoveredValue23);
+                     int recoveredValue27 = (int)(7);
+                     looprecoveredValue28: while (true) {
+                        if (recoveredValue27 < 0) {
+                           int recoveredValue29 = recoveredValue15 + (1);
+                           int recoveredValue30 = (int)(recoveredValue24);
+                           int recoveredValue31 = (int)(recoveredValue25);
+                           int recoveredValue32 = (int)(recoveredValue29);
+                           int recoveredValue33 = (int)(recoveredValue29);
+                           recoveredValue13 = recoveredValue30;
+                           recoveredValue14 = recoveredValue31;
+                           recoveredValue15 = recoveredValue32;
+                           recoveredValue16 = recoveredValue33;
+                           continue looprecoveredValue17;
+                        } else {
+                           if (recoveredValue15 != 2) {
+                              int recoveredValue34 = recoveredValue24;
+                              int recoveredValue35 = arg0[recoveredValue26];
+                              int recoveredValue36 = this.spr_u222D__u21A1_((int)(recoveredValue24), (int)(recoveredValue35));
+                              int recoveredValue37 = (recoveredValue25 ^ recoveredValue36);
+                              int recoveredValue38 = recoveredValue26 + (-1);
+                              int recoveredValue39 = recoveredValue37;
+                              int recoveredValue40 = recoveredValue34;
+                              int recoveredValue41 = (int)(recoveredValue39);
+                              int recoveredValue42 = (int)(recoveredValue40);
+                              int recoveredValue43 = (int)(recoveredValue38);
+                              int recoveredValue44 = (int)(recoveredValue38);
+                              recoveredValue24 = recoveredValue41;
+                              recoveredValue25 = recoveredValue42;
+                              recoveredValue26 = recoveredValue43;
+                              recoveredValue27 = recoveredValue44;
+                              continue looprecoveredValue28;
+                           } else {
+                              if (recoveredValue26 != 0) {
+                                 int recoveredValue45 = recoveredValue24;
+                                 int recoveredValue46 = arg0[recoveredValue26];
+                                 int recoveredValue47 = this.spr_u222D__u21A1_((int)(recoveredValue24), (int)(recoveredValue46));
+                                 int recoveredValue48 = (recoveredValue25 ^ recoveredValue47);
+                                 int recoveredValue49 = recoveredValue26 + (-1);
+                                 int recoveredValue50 = recoveredValue48;
+                                 int recoveredValue51 = recoveredValue45;
+                                 int recoveredValue52 = (int)(recoveredValue50);
+                                 int recoveredValue53 = (int)(recoveredValue51);
+                                 int recoveredValue54 = (int)(recoveredValue49);
+                                 int recoveredValue55 = (int)(recoveredValue49);
+                                 recoveredValue24 = recoveredValue52;
+                                 recoveredValue25 = recoveredValue53;
+                                 recoveredValue26 = recoveredValue54;
+                                 recoveredValue27 = recoveredValue55;
+                                 continue looprecoveredValue28;
+                              } else {
+                                 int recoveredValue56 = recoveredValue15 + (1);
+                                 int recoveredValue57 = (int)(recoveredValue24);
+                                 int recoveredValue58 = (int)(recoveredValue25);
+                                 int recoveredValue59 = (int)(recoveredValue56);
+                                 int recoveredValue60 = (int)(recoveredValue56);
+                                 recoveredValue13 = recoveredValue57;
+                                 recoveredValue14 = recoveredValue58;
+                                 recoveredValue15 = recoveredValue59;
+                                 recoveredValue16 = recoveredValue60;
+                                 continue looprecoveredValue17;
+                              }
+                           }
+                        }
+                     }
+                  }
+               }
+            } else {
+               int recoveredValue61 = recoveredValue7;
+               int recoveredValue62 = arg0[recoveredValue9];
+               int recoveredValue63 = this.spr_u222D__u21A1_((int)(recoveredValue7), (int)(recoveredValue62));
+               int recoveredValue64 = (recoveredValue8 ^ recoveredValue63);
+               int recoveredValue65 = recoveredValue9 + (1);
+               int recoveredValue66 = recoveredValue64;
+               int recoveredValue67 = recoveredValue61;
+               int recoveredValue68 = (int)(recoveredValue66);
+               int recoveredValue69 = (int)(recoveredValue67);
+               int recoveredValue70 = (int)(recoveredValue65);
+               int recoveredValue71 = (int)(recoveredValue65);
+               recoveredValue7 = recoveredValue68;
+               recoveredValue8 = recoveredValue69;
+               recoveredValue9 = recoveredValue70;
+               recoveredValue10 = recoveredValue71;
+               continue looprecoveredValue11;
             }
-            this.cfr_renamed_102 = sprzra.cfr_renamed_158(byArray);
-            if (sprrfd2.cfr_renamed_284() != null) {
-                this.cfr_renamed_4 = this.cfr_renamed_3661(arg0, ((sprnld)sprrfd2.cfr_renamed_284()).cfr_renamed_1521());
-                return;
+         }
+      } else {
+         int recoveredValue72 = 0;
+         int recoveredValue73 = (int)(recoveredValue1);
+         int recoveredValue74 = (int)(recoveredValue4);
+         int recoveredValue75 = (int)(recoveredValue72);
+         int recoveredValue76 = (int)(0);
+         looprecoveredValue77: while (true) {
+            if (recoveredValue76 >= 3) {
+               int recoveredValue78 = 7;
+               int recoveredValue79 = (int)(recoveredValue73);
+               int recoveredValue80 = (int)(recoveredValue74);
+               int recoveredValue81 = (int)(recoveredValue78);
+               int recoveredValue82 = (int)(7);
+               looprecoveredValue83: while (true) {
+                  if (recoveredValue82 <= 0) {
+                     int recoveredValue84 = arg0[0];
+                     int recoveredValue85 = this.spr_u222D__u21A1_((int)(recoveredValue79), (int)(recoveredValue84));
+                     int recoveredValue86 = (recoveredValue80 ^ recoveredValue85);
+                     int recoveredValue87 = recoveredValue86;
+                     this.spr_u2517__uFE3C_((int)(recoveredValue79), (byte[])(arg3), (int)(arg4));
+                     int recoveredValue88 = (arg4 + 4);
+                     this.spr_u2517__uFE3C_((int)(recoveredValue86), (byte[])(arg3), (int)(recoveredValue88));
+                     return;
+                  } else {
+                     int recoveredValue89 = recoveredValue79;
+                     int recoveredValue90 = arg0[recoveredValue81];
+                     int recoveredValue91 = this.spr_u222D__u21A1_((int)(recoveredValue79), (int)(recoveredValue90));
+                     int recoveredValue92 = (recoveredValue80 ^ recoveredValue91);
+                     int recoveredValue93 = recoveredValue81 + (-1);
+                     int recoveredValue94 = recoveredValue92;
+                     int recoveredValue95 = recoveredValue89;
+                     int recoveredValue96 = (int)(recoveredValue94);
+                     int recoveredValue97 = (int)(recoveredValue95);
+                     int recoveredValue98 = (int)(recoveredValue93);
+                     int recoveredValue99 = (int)(recoveredValue93);
+                     recoveredValue79 = recoveredValue96;
+                     recoveredValue80 = recoveredValue97;
+                     recoveredValue81 = recoveredValue98;
+                     recoveredValue82 = recoveredValue99;
+                     continue looprecoveredValue83;
+                  }
+               }
+            } else {
+               int recoveredValue100 = 0;
+               int recoveredValue101 = (int)(recoveredValue73);
+               int recoveredValue102 = (int)(recoveredValue74);
+               int recoveredValue103 = (int)(recoveredValue100);
+               int recoveredValue104 = (int)(0);
+               looprecoveredValue105: while (true) {
+                  if (recoveredValue104 >= 8) {
+                     int recoveredValue106 = recoveredValue75 + (1);
+                     int recoveredValue107 = (int)(recoveredValue101);
+                     int recoveredValue108 = (int)(recoveredValue102);
+                     int recoveredValue109 = (int)(recoveredValue106);
+                     int recoveredValue110 = (int)(recoveredValue106);
+                     recoveredValue73 = recoveredValue107;
+                     recoveredValue74 = recoveredValue108;
+                     recoveredValue75 = recoveredValue109;
+                     recoveredValue76 = recoveredValue110;
+                     continue looprecoveredValue77;
+                  } else {
+                     int recoveredValue111 = recoveredValue101;
+                     int recoveredValue112 = arg0[recoveredValue103];
+                     int recoveredValue113 = this.spr_u222D__u21A1_((int)(recoveredValue101), (int)(recoveredValue112));
+                     int recoveredValue114 = (recoveredValue102 ^ recoveredValue113);
+                     int recoveredValue115 = recoveredValue103 + (1);
+                     int recoveredValue116 = recoveredValue114;
+                     int recoveredValue117 = recoveredValue111;
+                     int recoveredValue118 = (int)(recoveredValue116);
+                     int recoveredValue119 = (int)(recoveredValue117);
+                     int recoveredValue120 = (int)(recoveredValue115);
+                     int recoveredValue121 = (int)(recoveredValue115);
+                     recoveredValue101 = recoveredValue118;
+                     recoveredValue102 = recoveredValue119;
+                     recoveredValue103 = recoveredValue120;
+                     recoveredValue104 = recoveredValue121;
+                     continue looprecoveredValue105;
+                  }
+               }
             }
-        } else {
-            if (arg1 instanceof sprnld) {
-                this.cfr_renamed_4 = this.cfr_renamed_3661(arg0, ((sprnld)arg1).cfr_renamed_1521());
-                return;
-            }
-            if (arg1 != null) {
-                throw new IllegalArgumentException(new StringBuilder().insert(0, sprxjy.cfr_renamed_9("\bO\u0017@\rH\u0005\u0001\u0011@\u0013@\fD\u0015D\u0013\u0001\u0011@\u0012R\u0004EAU\u000e\u0001&n2uS\u0019P\u0015V\u0001\bO\bUA\fA")).append(arg1.getClass().getName()).toString());
-            }
-        }
-    }
+         }
+      }
+   }
 
-    static {
-        byte[] byArray = new byte[128];
-        byArray[0] = 4;
-        byArray[1] = 10;
-        byArray[2] = 9;
-        byArray[3] = 2;
-        byArray[4] = 13;
-        byArray[5] = 8;
-        byArray[6] = 0;
-        byArray[7] = 14;
-        byArray[8] = 6;
-        byArray[9] = 11;
-        byArray[10] = 1;
-        byArray[11] = 12;
-        byArray[12] = 7;
-        byArray[13] = 15;
-        byArray[14] = 5;
-        byArray[15] = 3;
-        byArray[16] = 14;
-        byArray[17] = 11;
-        byArray[18] = 4;
-        byArray[19] = 12;
-        byArray[20] = 6;
-        byArray[21] = 13;
-        byArray[22] = 15;
-        byArray[23] = 10;
-        byArray[24] = 2;
-        byArray[25] = 3;
-        byArray[26] = 8;
-        byArray[27] = 1;
-        byArray[28] = 0;
-        byArray[29] = 7;
-        byArray[30] = 5;
-        byArray[31] = 9;
-        byArray[32] = 5;
-        byArray[33] = 8;
-        byArray[34] = 1;
-        byArray[35] = 13;
-        byArray[36] = 10;
-        byArray[37] = 3;
-        byArray[38] = 4;
-        byArray[39] = 2;
-        byArray[40] = 14;
-        byArray[41] = 15;
-        byArray[42] = 12;
-        byArray[43] = 7;
-        byArray[44] = 6;
-        byArray[45] = 0;
-        byArray[46] = 9;
-        byArray[47] = 11;
-        byArray[48] = 7;
-        byArray[49] = 13;
-        byArray[50] = 10;
-        byArray[51] = 1;
-        byArray[52] = 0;
-        byArray[53] = 8;
-        byArray[54] = 9;
-        byArray[55] = 15;
-        byArray[56] = 14;
-        byArray[57] = 4;
-        byArray[58] = 6;
-        byArray[59] = 12;
-        byArray[60] = 11;
-        byArray[61] = 2;
-        byArray[62] = 5;
-        byArray[63] = 3;
-        byArray[64] = 6;
-        byArray[65] = 12;
-        byArray[66] = 7;
-        byArray[67] = 1;
-        byArray[68] = 5;
-        byArray[69] = 15;
-        byArray[70] = 13;
-        byArray[71] = 8;
-        byArray[72] = 4;
-        byArray[73] = 10;
-        byArray[74] = 9;
-        byArray[75] = 14;
-        byArray[76] = 0;
-        byArray[77] = 3;
-        byArray[78] = 11;
-        byArray[79] = 2;
-        byArray[80] = 4;
-        byArray[81] = 11;
-        byArray[82] = 10;
-        byArray[83] = 0;
-        byArray[84] = 7;
-        byArray[85] = 2;
-        byArray[86] = 1;
-        byArray[87] = 13;
-        byArray[88] = 3;
-        byArray[89] = 6;
-        byArray[90] = 8;
-        byArray[91] = 5;
-        byArray[92] = 9;
-        byArray[93] = 12;
-        byArray[94] = 15;
-        byArray[95] = 14;
-        byArray[96] = 13;
-        byArray[97] = 11;
-        byArray[98] = 4;
-        byArray[99] = 1;
-        byArray[100] = 3;
-        byArray[101] = 15;
-        byArray[102] = 5;
-        byArray[103] = 9;
-        byArray[104] = 0;
-        byArray[105] = 10;
-        byArray[106] = 14;
-        byArray[107] = 7;
-        byArray[108] = 6;
-        byArray[109] = 8;
-        byArray[110] = 2;
-        byArray[111] = 12;
-        byArray[112] = 1;
-        byArray[113] = 15;
-        byArray[114] = 13;
-        byArray[115] = 0;
-        byArray[116] = 5;
-        byArray[117] = 7;
-        byArray[118] = 10;
-        byArray[119] = 4;
-        byArray[120] = 9;
-        byArray[121] = 2;
-        byArray[122] = 3;
-        byArray[123] = 14;
-        byArray[124] = 6;
-        byArray[125] = 11;
-        byArray[126] = 8;
-        byArray[127] = 12;
-        cfr_renamed_132 = byArray;
-        byte[] byArray2 = new byte[128];
-        byArray2[0] = 4;
-        byArray2[1] = 2;
-        byArray2[2] = 15;
-        byArray2[3] = 5;
-        byArray2[4] = 9;
-        byArray2[5] = 1;
-        byArray2[6] = 0;
-        byArray2[7] = 8;
-        byArray2[8] = 14;
-        byArray2[9] = 3;
-        byArray2[10] = 11;
-        byArray2[11] = 12;
-        byArray2[12] = 13;
-        byArray2[13] = 7;
-        byArray2[14] = 10;
-        byArray2[15] = 6;
-        byArray2[16] = 12;
-        byArray2[17] = 9;
-        byArray2[18] = 15;
-        byArray2[19] = 14;
-        byArray2[20] = 8;
-        byArray2[21] = 1;
-        byArray2[22] = 3;
-        byArray2[23] = 10;
-        byArray2[24] = 2;
-        byArray2[25] = 7;
-        byArray2[26] = 4;
-        byArray2[27] = 13;
-        byArray2[28] = 6;
-        byArray2[29] = 0;
-        byArray2[30] = 11;
-        byArray2[31] = 5;
-        byArray2[32] = 13;
-        byArray2[33] = 8;
-        byArray2[34] = 14;
-        byArray2[35] = 12;
-        byArray2[36] = 7;
-        byArray2[37] = 3;
-        byArray2[38] = 9;
-        byArray2[39] = 10;
-        byArray2[40] = 1;
-        byArray2[41] = 5;
-        byArray2[42] = 2;
-        byArray2[43] = 4;
-        byArray2[44] = 6;
-        byArray2[45] = 15;
-        byArray2[46] = 0;
-        byArray2[47] = 11;
-        byArray2[48] = 14;
-        byArray2[49] = 9;
-        byArray2[50] = 11;
-        byArray2[51] = 2;
-        byArray2[52] = 5;
-        byArray2[53] = 15;
-        byArray2[54] = 7;
-        byArray2[55] = 1;
-        byArray2[56] = 0;
-        byArray2[57] = 13;
-        byArray2[58] = 12;
-        byArray2[59] = 6;
-        byArray2[60] = 10;
-        byArray2[61] = 4;
-        byArray2[62] = 3;
-        byArray2[63] = 8;
-        byArray2[64] = 3;
-        byArray2[65] = 14;
-        byArray2[66] = 5;
-        byArray2[67] = 9;
-        byArray2[68] = 6;
-        byArray2[69] = 8;
-        byArray2[70] = 0;
-        byArray2[71] = 13;
-        byArray2[72] = 10;
-        byArray2[73] = 11;
-        byArray2[74] = 7;
-        byArray2[75] = 12;
-        byArray2[76] = 2;
-        byArray2[77] = 1;
-        byArray2[78] = 15;
-        byArray2[79] = 4;
-        byArray2[80] = 8;
-        byArray2[81] = 15;
-        byArray2[82] = 6;
-        byArray2[83] = 11;
-        byArray2[84] = 1;
-        byArray2[85] = 9;
-        byArray2[86] = 12;
-        byArray2[87] = 5;
-        byArray2[88] = 13;
-        byArray2[89] = 3;
-        byArray2[90] = 7;
-        byArray2[91] = 10;
-        byArray2[92] = 0;
-        byArray2[93] = 14;
-        byArray2[94] = 2;
-        byArray2[95] = 4;
-        byArray2[96] = 9;
-        byArray2[97] = 11;
-        byArray2[98] = 12;
-        byArray2[99] = 0;
-        byArray2[100] = 3;
-        byArray2[101] = 6;
-        byArray2[102] = 7;
-        byArray2[103] = 5;
-        byArray2[104] = 4;
-        byArray2[105] = 8;
-        byArray2[106] = 14;
-        byArray2[107] = 15;
-        byArray2[108] = 1;
-        byArray2[109] = 10;
-        byArray2[110] = 2;
-        byArray2[111] = 13;
-        byArray2[112] = 12;
-        byArray2[113] = 6;
-        byArray2[114] = 5;
-        byArray2[115] = 2;
-        byArray2[116] = 11;
-        byArray2[117] = 0;
-        byArray2[118] = 9;
-        byArray2[119] = 13;
-        byArray2[120] = 3;
-        byArray2[121] = 14;
-        byArray2[122] = 7;
-        byArray2[123] = 10;
-        byArray2[124] = 15;
-        byArray2[125] = 4;
-        byArray2[126] = 1;
-        byArray2[127] = 8;
-        cfr_renamed_86 = byArray2;
-        byte[] byArray3 = new byte[128];
-        byArray3[0] = 9;
-        byArray3[1] = 6;
-        byArray3[2] = 3;
-        byArray3[3] = 2;
-        byArray3[4] = 8;
-        byArray3[5] = 11;
-        byArray3[6] = 1;
-        byArray3[7] = 7;
-        byArray3[8] = 10;
-        byArray3[9] = 4;
-        byArray3[10] = 14;
-        byArray3[11] = 15;
-        byArray3[12] = 12;
-        byArray3[13] = 0;
-        byArray3[14] = 13;
-        byArray3[15] = 5;
-        byArray3[16] = 3;
-        byArray3[17] = 7;
-        byArray3[18] = 14;
-        byArray3[19] = 9;
-        byArray3[20] = 8;
-        byArray3[21] = 10;
-        byArray3[22] = 15;
-        byArray3[23] = 0;
-        byArray3[24] = 5;
-        byArray3[25] = 2;
-        byArray3[26] = 6;
-        byArray3[27] = 12;
-        byArray3[28] = 11;
-        byArray3[29] = 4;
-        byArray3[30] = 13;
-        byArray3[31] = 1;
-        byArray3[32] = 14;
-        byArray3[33] = 4;
-        byArray3[34] = 6;
-        byArray3[35] = 2;
-        byArray3[36] = 11;
-        byArray3[37] = 3;
-        byArray3[38] = 13;
-        byArray3[39] = 8;
-        byArray3[40] = 12;
-        byArray3[41] = 15;
-        byArray3[42] = 5;
-        byArray3[43] = 10;
-        byArray3[44] = 0;
-        byArray3[45] = 7;
-        byArray3[46] = 1;
-        byArray3[47] = 9;
-        byArray3[48] = 14;
-        byArray3[49] = 7;
-        byArray3[50] = 10;
-        byArray3[51] = 12;
-        byArray3[52] = 13;
-        byArray3[53] = 1;
-        byArray3[54] = 3;
-        byArray3[55] = 9;
-        byArray3[56] = 0;
-        byArray3[57] = 2;
-        byArray3[58] = 11;
-        byArray3[59] = 4;
-        byArray3[60] = 15;
-        byArray3[61] = 8;
-        byArray3[62] = 5;
-        byArray3[63] = 6;
-        byArray3[64] = 11;
-        byArray3[65] = 5;
-        byArray3[66] = 1;
-        byArray3[67] = 9;
-        byArray3[68] = 8;
-        byArray3[69] = 13;
-        byArray3[70] = 15;
-        byArray3[71] = 0;
-        byArray3[72] = 14;
-        byArray3[73] = 4;
-        byArray3[74] = 2;
-        byArray3[75] = 3;
-        byArray3[76] = 12;
-        byArray3[77] = 7;
-        byArray3[78] = 10;
-        byArray3[79] = 6;
-        byArray3[80] = 3;
-        byArray3[81] = 10;
-        byArray3[82] = 13;
-        byArray3[83] = 12;
-        byArray3[84] = 1;
-        byArray3[85] = 2;
-        byArray3[86] = 0;
-        byArray3[87] = 11;
-        byArray3[88] = 7;
-        byArray3[89] = 5;
-        byArray3[90] = 9;
-        byArray3[91] = 4;
-        byArray3[92] = 8;
-        byArray3[93] = 15;
-        byArray3[94] = 14;
-        byArray3[95] = 6;
-        byArray3[96] = 1;
-        byArray3[97] = 13;
-        byArray3[98] = 2;
-        byArray3[99] = 9;
-        byArray3[100] = 7;
-        byArray3[101] = 10;
-        byArray3[102] = 6;
-        byArray3[103] = 0;
-        byArray3[104] = 8;
-        byArray3[105] = 12;
-        byArray3[106] = 4;
-        byArray3[107] = 5;
-        byArray3[108] = 15;
-        byArray3[109] = 3;
-        byArray3[110] = 11;
-        byArray3[111] = 14;
-        byArray3[112] = 11;
-        byArray3[113] = 10;
-        byArray3[114] = 15;
-        byArray3[115] = 5;
-        byArray3[116] = 0;
-        byArray3[117] = 12;
-        byArray3[118] = 14;
-        byArray3[119] = 8;
-        byArray3[120] = 6;
-        byArray3[121] = 2;
-        byArray3[122] = 3;
-        byArray3[123] = 9;
-        byArray3[124] = 1;
-        byArray3[125] = 7;
-        byArray3[126] = 13;
-        byArray3[127] = 4;
-        cfr_renamed_93 = byArray3;
-        byte[] byArray4 = new byte[128];
-        byArray4[0] = 8;
-        byArray4[1] = 4;
-        byArray4[2] = 11;
-        byArray4[3] = 1;
-        byArray4[4] = 3;
-        byArray4[5] = 5;
-        byArray4[6] = 0;
-        byArray4[7] = 9;
-        byArray4[8] = 2;
-        byArray4[9] = 14;
-        byArray4[10] = 10;
-        byArray4[11] = 12;
-        byArray4[12] = 13;
-        byArray4[13] = 6;
-        byArray4[14] = 7;
-        byArray4[15] = 15;
-        byArray4[16] = 0;
-        byArray4[17] = 1;
-        byArray4[18] = 2;
-        byArray4[19] = 10;
-        byArray4[20] = 4;
-        byArray4[21] = 13;
-        byArray4[22] = 5;
-        byArray4[23] = 12;
-        byArray4[24] = 9;
-        byArray4[25] = 7;
-        byArray4[26] = 3;
-        byArray4[27] = 15;
-        byArray4[28] = 11;
-        byArray4[29] = 8;
-        byArray4[30] = 6;
-        byArray4[31] = 14;
-        byArray4[32] = 14;
-        byArray4[33] = 12;
-        byArray4[34] = 0;
-        byArray4[35] = 10;
-        byArray4[36] = 9;
-        byArray4[37] = 2;
-        byArray4[38] = 13;
-        byArray4[39] = 11;
-        byArray4[40] = 7;
-        byArray4[41] = 5;
-        byArray4[42] = 8;
-        byArray4[43] = 15;
-        byArray4[44] = 3;
-        byArray4[45] = 6;
-        byArray4[46] = 1;
-        byArray4[47] = 4;
-        byArray4[48] = 7;
-        byArray4[49] = 5;
-        byArray4[50] = 0;
-        byArray4[51] = 13;
-        byArray4[52] = 11;
-        byArray4[53] = 6;
-        byArray4[54] = 1;
-        byArray4[55] = 2;
-        byArray4[56] = 3;
-        byArray4[57] = 10;
-        byArray4[58] = 12;
-        byArray4[59] = 15;
-        byArray4[60] = 4;
-        byArray4[61] = 14;
-        byArray4[62] = 9;
-        byArray4[63] = 8;
-        byArray4[64] = 2;
-        byArray4[65] = 7;
-        byArray4[66] = 12;
-        byArray4[67] = 15;
-        byArray4[68] = 9;
-        byArray4[69] = 5;
-        byArray4[70] = 10;
-        byArray4[71] = 11;
-        byArray4[72] = 1;
-        byArray4[73] = 4;
-        byArray4[74] = 0;
-        byArray4[75] = 13;
-        byArray4[76] = 6;
-        byArray4[77] = 8;
-        byArray4[78] = 14;
-        byArray4[79] = 3;
-        byArray4[80] = 8;
-        byArray4[81] = 3;
-        byArray4[82] = 2;
-        byArray4[83] = 6;
-        byArray4[84] = 4;
-        byArray4[85] = 13;
-        byArray4[86] = 14;
-        byArray4[87] = 11;
-        byArray4[88] = 12;
-        byArray4[89] = 1;
-        byArray4[90] = 7;
-        byArray4[91] = 15;
-        byArray4[92] = 10;
-        byArray4[93] = 0;
-        byArray4[94] = 9;
-        byArray4[95] = 5;
-        byArray4[96] = 5;
-        byArray4[97] = 2;
-        byArray4[98] = 10;
-        byArray4[99] = 11;
-        byArray4[100] = 9;
-        byArray4[101] = 1;
-        byArray4[102] = 12;
-        byArray4[103] = 3;
-        byArray4[104] = 7;
-        byArray4[105] = 4;
-        byArray4[106] = 13;
-        byArray4[107] = 0;
-        byArray4[108] = 6;
-        byArray4[109] = 15;
-        byArray4[110] = 8;
-        byArray4[111] = 14;
-        byArray4[112] = 0;
-        byArray4[113] = 4;
-        byArray4[114] = 11;
-        byArray4[115] = 14;
-        byArray4[116] = 8;
-        byArray4[117] = 3;
-        byArray4[118] = 7;
-        byArray4[119] = 1;
-        byArray4[120] = 10;
-        byArray4[121] = 2;
-        byArray4[122] = 9;
-        byArray4[123] = 6;
-        byArray4[124] = 15;
-        byArray4[125] = 13;
-        byArray4[126] = 5;
-        byArray4[127] = 12;
-        cfr_renamed_91 = byArray4;
-        byte[] byArray5 = new byte[128];
-        byArray5[0] = 1;
-        byArray5[1] = 11;
-        byArray5[2] = 12;
-        byArray5[3] = 2;
-        byArray5[4] = 9;
-        byArray5[5] = 13;
-        byArray5[6] = 0;
-        byArray5[7] = 15;
-        byArray5[8] = 4;
-        byArray5[9] = 5;
-        byArray5[10] = 8;
-        byArray5[11] = 14;
-        byArray5[12] = 10;
-        byArray5[13] = 7;
-        byArray5[14] = 6;
-        byArray5[15] = 3;
-        byArray5[16] = 0;
-        byArray5[17] = 1;
-        byArray5[18] = 7;
-        byArray5[19] = 13;
-        byArray5[20] = 11;
-        byArray5[21] = 4;
-        byArray5[22] = 5;
-        byArray5[23] = 2;
-        byArray5[24] = 8;
-        byArray5[25] = 14;
-        byArray5[26] = 15;
-        byArray5[27] = 12;
-        byArray5[28] = 9;
-        byArray5[29] = 10;
-        byArray5[30] = 6;
-        byArray5[31] = 3;
-        byArray5[32] = 8;
-        byArray5[33] = 2;
-        byArray5[34] = 5;
-        byArray5[35] = 0;
-        byArray5[36] = 4;
-        byArray5[37] = 9;
-        byArray5[38] = 15;
-        byArray5[39] = 10;
-        byArray5[40] = 3;
-        byArray5[41] = 7;
-        byArray5[42] = 12;
-        byArray5[43] = 13;
-        byArray5[44] = 6;
-        byArray5[45] = 14;
-        byArray5[46] = 1;
-        byArray5[47] = 11;
-        byArray5[48] = 3;
-        byArray5[49] = 6;
-        byArray5[50] = 0;
-        byArray5[51] = 1;
-        byArray5[52] = 5;
-        byArray5[53] = 13;
-        byArray5[54] = 10;
-        byArray5[55] = 8;
-        byArray5[56] = 11;
-        byArray5[57] = 2;
-        byArray5[58] = 9;
-        byArray5[59] = 7;
-        byArray5[60] = 14;
-        byArray5[61] = 15;
-        byArray5[62] = 12;
-        byArray5[63] = 4;
-        byArray5[64] = 8;
-        byArray5[65] = 13;
-        byArray5[66] = 11;
-        byArray5[67] = 0;
-        byArray5[68] = 4;
-        byArray5[69] = 5;
-        byArray5[70] = 1;
-        byArray5[71] = 2;
-        byArray5[72] = 9;
-        byArray5[73] = 3;
-        byArray5[74] = 12;
-        byArray5[75] = 14;
-        byArray5[76] = 6;
-        byArray5[77] = 15;
-        byArray5[78] = 10;
-        byArray5[79] = 7;
-        byArray5[80] = 12;
-        byArray5[81] = 9;
-        byArray5[82] = 11;
-        byArray5[83] = 1;
-        byArray5[84] = 8;
-        byArray5[85] = 14;
-        byArray5[86] = 2;
-        byArray5[87] = 4;
-        byArray5[88] = 7;
-        byArray5[89] = 3;
-        byArray5[90] = 6;
-        byArray5[91] = 5;
-        byArray5[92] = 10;
-        byArray5[93] = 0;
-        byArray5[94] = 15;
-        byArray5[95] = 13;
-        byArray5[96] = 10;
-        byArray5[97] = 9;
-        byArray5[98] = 6;
-        byArray5[99] = 8;
-        byArray5[100] = 13;
-        byArray5[101] = 14;
-        byArray5[102] = 2;
-        byArray5[103] = 0;
-        byArray5[104] = 15;
-        byArray5[105] = 3;
-        byArray5[106] = 5;
-        byArray5[107] = 11;
-        byArray5[108] = 4;
-        byArray5[109] = 1;
-        byArray5[110] = 12;
-        byArray5[111] = 7;
-        byArray5[112] = 7;
-        byArray5[113] = 4;
-        byArray5[114] = 0;
-        byArray5[115] = 5;
-        byArray5[116] = 10;
-        byArray5[117] = 2;
-        byArray5[118] = 15;
-        byArray5[119] = 14;
-        byArray5[120] = 12;
-        byArray5[121] = 6;
-        byArray5[122] = 1;
-        byArray5[123] = 11;
-        byArray5[124] = 13;
-        byArray5[125] = 9;
-        byArray5[126] = 3;
-        byArray5[127] = 8;
-        cfr_renamed_119 = byArray5;
-        byte[] byArray6 = new byte[128];
-        byArray6[0] = 15;
-        byArray6[1] = 12;
-        byArray6[2] = 2;
-        byArray6[3] = 10;
-        byArray6[4] = 6;
-        byArray6[5] = 4;
-        byArray6[6] = 5;
-        byArray6[7] = 0;
-        byArray6[8] = 7;
-        byArray6[9] = 9;
-        byArray6[10] = 14;
-        byArray6[11] = 13;
-        byArray6[12] = 1;
-        byArray6[13] = 11;
-        byArray6[14] = 8;
-        byArray6[15] = 3;
-        byArray6[16] = 11;
-        byArray6[17] = 6;
-        byArray6[18] = 3;
-        byArray6[19] = 4;
-        byArray6[20] = 12;
-        byArray6[21] = 15;
-        byArray6[22] = 14;
-        byArray6[23] = 2;
-        byArray6[24] = 7;
-        byArray6[25] = 13;
-        byArray6[26] = 8;
-        byArray6[27] = 0;
-        byArray6[28] = 5;
-        byArray6[29] = 10;
-        byArray6[30] = 9;
-        byArray6[31] = 1;
-        byArray6[32] = 1;
-        byArray6[33] = 12;
-        byArray6[34] = 11;
-        byArray6[35] = 0;
-        byArray6[36] = 15;
-        byArray6[37] = 14;
-        byArray6[38] = 6;
-        byArray6[39] = 5;
-        byArray6[40] = 10;
-        byArray6[41] = 13;
-        byArray6[42] = 4;
-        byArray6[43] = 8;
-        byArray6[44] = 9;
-        byArray6[45] = 3;
-        byArray6[46] = 7;
-        byArray6[47] = 2;
-        byArray6[48] = 1;
-        byArray6[49] = 5;
-        byArray6[50] = 14;
-        byArray6[51] = 12;
-        byArray6[52] = 10;
-        byArray6[53] = 7;
-        byArray6[54] = 0;
-        byArray6[55] = 13;
-        byArray6[56] = 6;
-        byArray6[57] = 2;
-        byArray6[58] = 11;
-        byArray6[59] = 4;
-        byArray6[60] = 9;
-        byArray6[61] = 3;
-        byArray6[62] = 15;
-        byArray6[63] = 8;
-        byArray6[64] = 0;
-        byArray6[65] = 12;
-        byArray6[66] = 8;
-        byArray6[67] = 9;
-        byArray6[68] = 13;
-        byArray6[69] = 2;
-        byArray6[70] = 10;
-        byArray6[71] = 11;
-        byArray6[72] = 7;
-        byArray6[73] = 3;
-        byArray6[74] = 6;
-        byArray6[75] = 5;
-        byArray6[76] = 4;
-        byArray6[77] = 14;
-        byArray6[78] = 15;
-        byArray6[79] = 1;
-        byArray6[80] = 8;
-        byArray6[81] = 0;
-        byArray6[82] = 15;
-        byArray6[83] = 3;
-        byArray6[84] = 2;
-        byArray6[85] = 5;
-        byArray6[86] = 14;
-        byArray6[87] = 11;
-        byArray6[88] = 1;
-        byArray6[89] = 10;
-        byArray6[90] = 4;
-        byArray6[91] = 7;
-        byArray6[92] = 12;
-        byArray6[93] = 9;
-        byArray6[94] = 13;
-        byArray6[95] = 6;
-        byArray6[96] = 3;
-        byArray6[97] = 0;
-        byArray6[98] = 6;
-        byArray6[99] = 15;
-        byArray6[100] = 1;
-        byArray6[101] = 14;
-        byArray6[102] = 9;
-        byArray6[103] = 2;
-        byArray6[104] = 13;
-        byArray6[105] = 8;
-        byArray6[106] = 12;
-        byArray6[107] = 4;
-        byArray6[108] = 11;
-        byArray6[109] = 10;
-        byArray6[110] = 5;
-        byArray6[111] = 7;
-        byArray6[112] = 1;
-        byArray6[113] = 10;
-        byArray6[114] = 6;
-        byArray6[115] = 8;
-        byArray6[116] = 15;
-        byArray6[117] = 11;
-        byArray6[118] = 0;
-        byArray6[119] = 4;
-        byArray6[120] = 12;
-        byArray6[121] = 3;
-        byArray6[122] = 5;
-        byArray6[123] = 9;
-        byArray6[124] = 7;
-        byArray6[125] = 13;
-        byArray6[126] = 2;
-        byArray6[127] = 14;
-        cfr_renamed_2 = byArray6;
-        byte[] byArray7 = new byte[128];
-        byArray7[0] = 4;
-        byArray7[1] = 10;
-        byArray7[2] = 9;
-        byArray7[3] = 2;
-        byArray7[4] = 13;
-        byArray7[5] = 8;
-        byArray7[6] = 0;
-        byArray7[7] = 14;
-        byArray7[8] = 6;
-        byArray7[9] = 11;
-        byArray7[10] = 1;
-        byArray7[11] = 12;
-        byArray7[12] = 7;
-        byArray7[13] = 15;
-        byArray7[14] = 5;
-        byArray7[15] = 3;
-        byArray7[16] = 14;
-        byArray7[17] = 11;
-        byArray7[18] = 4;
-        byArray7[19] = 12;
-        byArray7[20] = 6;
-        byArray7[21] = 13;
-        byArray7[22] = 15;
-        byArray7[23] = 10;
-        byArray7[24] = 2;
-        byArray7[25] = 3;
-        byArray7[26] = 8;
-        byArray7[27] = 1;
-        byArray7[28] = 0;
-        byArray7[29] = 7;
-        byArray7[30] = 5;
-        byArray7[31] = 9;
-        byArray7[32] = 5;
-        byArray7[33] = 8;
-        byArray7[34] = 1;
-        byArray7[35] = 13;
-        byArray7[36] = 10;
-        byArray7[37] = 3;
-        byArray7[38] = 4;
-        byArray7[39] = 2;
-        byArray7[40] = 14;
-        byArray7[41] = 15;
-        byArray7[42] = 12;
-        byArray7[43] = 7;
-        byArray7[44] = 6;
-        byArray7[45] = 0;
-        byArray7[46] = 9;
-        byArray7[47] = 11;
-        byArray7[48] = 7;
-        byArray7[49] = 13;
-        byArray7[50] = 10;
-        byArray7[51] = 1;
-        byArray7[52] = 0;
-        byArray7[53] = 8;
-        byArray7[54] = 9;
-        byArray7[55] = 15;
-        byArray7[56] = 14;
-        byArray7[57] = 4;
-        byArray7[58] = 6;
-        byArray7[59] = 12;
-        byArray7[60] = 11;
-        byArray7[61] = 2;
-        byArray7[62] = 5;
-        byArray7[63] = 3;
-        byArray7[64] = 6;
-        byArray7[65] = 12;
-        byArray7[66] = 7;
-        byArray7[67] = 1;
-        byArray7[68] = 5;
-        byArray7[69] = 15;
-        byArray7[70] = 13;
-        byArray7[71] = 8;
-        byArray7[72] = 4;
-        byArray7[73] = 10;
-        byArray7[74] = 9;
-        byArray7[75] = 14;
-        byArray7[76] = 0;
-        byArray7[77] = 3;
-        byArray7[78] = 11;
-        byArray7[79] = 2;
-        byArray7[80] = 4;
-        byArray7[81] = 11;
-        byArray7[82] = 10;
-        byArray7[83] = 0;
-        byArray7[84] = 7;
-        byArray7[85] = 2;
-        byArray7[86] = 1;
-        byArray7[87] = 13;
-        byArray7[88] = 3;
-        byArray7[89] = 6;
-        byArray7[90] = 8;
-        byArray7[91] = 5;
-        byArray7[92] = 9;
-        byArray7[93] = 12;
-        byArray7[94] = 15;
-        byArray7[95] = 14;
-        byArray7[96] = 13;
-        byArray7[97] = 11;
-        byArray7[98] = 4;
-        byArray7[99] = 1;
-        byArray7[100] = 3;
-        byArray7[101] = 15;
-        byArray7[102] = 5;
-        byArray7[103] = 9;
-        byArray7[104] = 0;
-        byArray7[105] = 10;
-        byArray7[106] = 14;
-        byArray7[107] = 7;
-        byArray7[108] = 6;
-        byArray7[109] = 8;
-        byArray7[110] = 2;
-        byArray7[111] = 12;
-        byArray7[112] = 1;
-        byArray7[113] = 15;
-        byArray7[114] = 13;
-        byArray7[115] = 0;
-        byArray7[116] = 5;
-        byArray7[117] = 7;
-        byArray7[118] = 10;
-        byArray7[119] = 4;
-        byArray7[120] = 9;
-        byArray7[121] = 2;
-        byArray7[122] = 3;
-        byArray7[123] = 14;
-        byArray7[124] = 6;
-        byArray7[125] = 11;
-        byArray7[126] = 8;
-        byArray7[127] = 12;
-        cfr_renamed_0 = byArray7;
-        byte[] byArray8 = new byte[128];
-        byArray8[0] = 10;
-        byArray8[1] = 4;
-        byArray8[2] = 5;
-        byArray8[3] = 6;
-        byArray8[4] = 8;
-        byArray8[5] = 1;
-        byArray8[6] = 3;
-        byArray8[7] = 7;
-        byArray8[8] = 13;
-        byArray8[9] = 12;
-        byArray8[10] = 14;
-        byArray8[11] = 0;
-        byArray8[12] = 9;
-        byArray8[13] = 2;
-        byArray8[14] = 11;
-        byArray8[15] = 15;
-        byArray8[16] = 5;
-        byArray8[17] = 15;
-        byArray8[18] = 4;
-        byArray8[19] = 0;
-        byArray8[20] = 2;
-        byArray8[21] = 13;
-        byArray8[22] = 11;
-        byArray8[23] = 9;
-        byArray8[24] = 1;
-        byArray8[25] = 7;
-        byArray8[26] = 6;
-        byArray8[27] = 3;
-        byArray8[28] = 12;
-        byArray8[29] = 14;
-        byArray8[30] = 10;
-        byArray8[31] = 8;
-        byArray8[32] = 7;
-        byArray8[33] = 15;
-        byArray8[34] = 12;
-        byArray8[35] = 14;
-        byArray8[36] = 9;
-        byArray8[37] = 4;
-        byArray8[38] = 1;
-        byArray8[39] = 0;
-        byArray8[40] = 3;
-        byArray8[41] = 11;
-        byArray8[42] = 5;
-        byArray8[43] = 2;
-        byArray8[44] = 6;
-        byArray8[45] = 10;
-        byArray8[46] = 8;
-        byArray8[47] = 13;
-        byArray8[48] = 4;
-        byArray8[49] = 10;
-        byArray8[50] = 7;
-        byArray8[51] = 12;
-        byArray8[52] = 0;
-        byArray8[53] = 15;
-        byArray8[54] = 2;
-        byArray8[55] = 8;
-        byArray8[56] = 14;
-        byArray8[57] = 1;
-        byArray8[58] = 6;
-        byArray8[59] = 5;
-        byArray8[60] = 13;
-        byArray8[61] = 11;
-        byArray8[62] = 9;
-        byArray8[63] = 3;
-        byArray8[64] = 7;
-        byArray8[65] = 6;
-        byArray8[66] = 4;
-        byArray8[67] = 11;
-        byArray8[68] = 9;
-        byArray8[69] = 12;
-        byArray8[70] = 2;
-        byArray8[71] = 10;
-        byArray8[72] = 1;
-        byArray8[73] = 8;
-        byArray8[74] = 0;
-        byArray8[75] = 14;
-        byArray8[76] = 15;
-        byArray8[77] = 13;
-        byArray8[78] = 3;
-        byArray8[79] = 5;
-        byArray8[80] = 7;
-        byArray8[81] = 6;
-        byArray8[82] = 2;
-        byArray8[83] = 4;
-        byArray8[84] = 13;
-        byArray8[85] = 9;
-        byArray8[86] = 15;
-        byArray8[87] = 0;
-        byArray8[88] = 10;
-        byArray8[89] = 1;
-        byArray8[90] = 5;
-        byArray8[91] = 11;
-        byArray8[92] = 8;
-        byArray8[93] = 14;
-        byArray8[94] = 12;
-        byArray8[95] = 3;
-        byArray8[96] = 13;
-        byArray8[97] = 14;
-        byArray8[98] = 4;
-        byArray8[99] = 1;
-        byArray8[100] = 7;
-        byArray8[101] = 0;
-        byArray8[102] = 5;
-        byArray8[103] = 10;
-        byArray8[104] = 3;
-        byArray8[105] = 12;
-        byArray8[106] = 8;
-        byArray8[107] = 15;
-        byArray8[108] = 6;
-        byArray8[109] = 2;
-        byArray8[110] = 9;
-        byArray8[111] = 11;
-        byArray8[112] = 1;
-        byArray8[113] = 3;
-        byArray8[114] = 10;
-        byArray8[115] = 9;
-        byArray8[116] = 5;
-        byArray8[117] = 11;
-        byArray8[118] = 4;
-        byArray8[119] = 15;
-        byArray8[120] = 8;
-        byArray8[121] = 6;
-        byArray8[122] = 7;
-        byArray8[123] = 14;
-        byArray8[124] = 13;
-        byArray8[125] = 0;
-        byArray8[126] = 2;
-        byArray8[127] = 12;
-        cfr_renamed_3 = byArray8;
-        cfr_renamed_152 = new Hashtable();
-        sprugd.cfr_renamed_152.put(sprywa.cfr_renamed_116("Default"), sprugd.cfr_renamed_132);
-        sprugd.cfr_renamed_152.put(sprywa.cfr_renamed_116(sprraz.cfr_renamed_9("*\u000f;g<v")), sprugd.cfr_renamed_86);
-        sprugd.cfr_renamed_152.put(sprywa.cfr_renamed_116(sprxjy.cfr_renamed_9("$\f ")), sprugd.cfr_renamed_93);
-        sprugd.cfr_renamed_152.put(sprywa.cfr_renamed_116(sprraz.cfr_renamed_9("gB`")), sprugd.cfr_renamed_91);
-        sprugd.cfr_renamed_152.put(sprywa.cfr_renamed_116(sprxjy.cfr_renamed_9("$\f\"")), sprugd.cfr_renamed_119);
-        sprugd.cfr_renamed_152.put(sprywa.cfr_renamed_116(sprraz.cfr_renamed_9("gBf")), sprugd.cfr_renamed_2);
-        sprugd.cfr_renamed_152.put(sprywa.cfr_renamed_116(sprxjy.cfr_renamed_9("eLu$r5")), sprugd.cfr_renamed_0);
-        sprugd.cfr_renamed_152.put(sprywa.cfr_renamed_116(sprraz.cfr_renamed_9("fBc")), sprugd.cfr_renamed_3);
-    }
+   private int[] spr_u2540__u06E9_(boolean arg0, byte[] arg1) {
+      ((com.spire.presentation.packages.sprugd)(this)).spr_u2026_ = arg0;
+      int recoveredValue0 = arg1.length;
+      if (!(recoveredValue0 == 32)) {
+         java.lang.IllegalArgumentException recoveredValue4 = new java.lang.IllegalArgumentException((java.lang.String)((com.spire.presentation.packages.sprxjy.spr_u2156__u201C_((java.lang.String)(("j\u0004XAM\u0004O\u0006U\t\u0001\bO\u0017@\rH\u0005\u000fAj\u0004XAO\u0004D\u0005RAU\u000e\u0001\u0003DA\u0012S\u0001\u0003X\u0015DA\fA\u0013T\u0017AC\bU@\u0000@"))))));
+         throw recoveredValue4;
+      }
+      int[] recoveredValue5 = new int[8];
+      int[] recoveredValue6 = recoveredValue5;
+      int recoveredValue7 = 0;
+      int recoveredValue8 = (int)(recoveredValue7);
+      int recoveredValue9 = (int)(0);
+      looprecoveredValue10: while (true) {
+         if (recoveredValue9 == 8) {
+            return (int[])(recoveredValue6);
+         } else {
+            int recoveredValue11 = (recoveredValue8 * 4);
+            int recoveredValue12 = this.spr_u258C__uFE3B_((byte[])(arg1), (int)(recoveredValue11));
+            int recoveredValue13 = recoveredValue8 + (1);
+            recoveredValue6[recoveredValue8] = recoveredValue12;
+            int recoveredValue14 = (int)(recoveredValue13);
+            int recoveredValue15 = (int)(recoveredValue13);
+            recoveredValue8 = recoveredValue14;
+            recoveredValue9 = recoveredValue15;
+            continue looprecoveredValue10;
+         }
+      }
+   }
 
-    @Override
-    public void cfr_renamed_41() {
-    }
+   private void spr_u2517__uFE3C_(int arg0, byte[] arg1, int arg2) {
+      int recoveredValue0 = (arg2 + 3);
+      int recoveredValue1 = (arg0 >>> 24);
+      byte recoveredValue2 = (byte)(recoveredValue1);
+      arg1[recoveredValue0] = recoveredValue2;
+      int recoveredValue3 = (arg2 + 2);
+      int recoveredValue4 = (arg0 >>> 16);
+      byte recoveredValue5 = (byte)(recoveredValue4);
+      arg1[recoveredValue3] = recoveredValue5;
+      int recoveredValue6 = (arg2 + 1);
+      int recoveredValue7 = (arg0 >>> 8);
+      byte recoveredValue8 = (byte)(recoveredValue7);
+      arg1[recoveredValue6] = recoveredValue8;
+      byte recoveredValue9 = (byte)(arg0);
+      arg1[arg2] = recoveredValue9;
+      return;
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    private /* synthetic */ void cfr_renamed_3410(int n, byte[] byArray, int n2) {
-        void arg0;
-        void arg2;
-        void arg1;
-        void v0 = arg1;
-        void v1 = arg2;
-        arg1[arg2 + 3] = (byte)(arg0 >>> 24);
-        arg1[v1 + 2] = (byte)(arg0 >>> 16);
-        v0[v1 + true] = (byte)(arg0 >>> 8);
-        v0[n2] = (byte)arg0;
-    }
+   private int spr_u222D__u21A1_(int arg0, int arg1) {
+      int recoveredValue0 = (arg1 + arg0);
+      int recoveredValue1 = recoveredValue0;
+      byte[] recoveredValue2 = ((com.spire.presentation.packages.sprugd)(this)).spr_u2022_;
+      int recoveredValue3 = (recoveredValue1 >> 0);
+      int recoveredValue4 = (recoveredValue3 & 15);
+      int recoveredValue5 = (0 + recoveredValue4);
+      byte recoveredValue6 = recoveredValue2[recoveredValue5];
+      int recoveredValue7 = (recoveredValue6 << 0);
+      int recoveredValue8 = recoveredValue7;
+      byte[] recoveredValue9 = ((com.spire.presentation.packages.sprugd)(this)).spr_u2022_;
+      int recoveredValue10 = (recoveredValue1 >> 4);
+      int recoveredValue11 = (recoveredValue10 & 15);
+      int recoveredValue12 = (16 + recoveredValue11);
+      byte recoveredValue13 = recoveredValue9[recoveredValue12];
+      int recoveredValue14 = (recoveredValue13 << 4);
+      int recoveredValue15 = (recoveredValue7 + recoveredValue14);
+      int recoveredValue16 = recoveredValue15;
+      byte[] recoveredValue17 = ((com.spire.presentation.packages.sprugd)(this)).spr_u2022_;
+      int recoveredValue18 = (recoveredValue1 >> 8);
+      int recoveredValue19 = (recoveredValue18 & 15);
+      int recoveredValue20 = (32 + recoveredValue19);
+      byte recoveredValue21 = recoveredValue17[recoveredValue20];
+      int recoveredValue22 = (recoveredValue21 << 8);
+      int recoveredValue23 = (recoveredValue15 + recoveredValue22);
+      int recoveredValue24 = recoveredValue23;
+      byte[] recoveredValue25 = ((com.spire.presentation.packages.sprugd)(this)).spr_u2022_;
+      int recoveredValue26 = (recoveredValue1 >> 12);
+      int recoveredValue27 = (recoveredValue26 & 15);
+      int recoveredValue28 = (48 + recoveredValue27);
+      byte recoveredValue29 = recoveredValue25[recoveredValue28];
+      int recoveredValue30 = (recoveredValue29 << 12);
+      int recoveredValue31 = (recoveredValue23 + recoveredValue30);
+      int recoveredValue32 = recoveredValue31;
+      byte[] recoveredValue33 = ((com.spire.presentation.packages.sprugd)(this)).spr_u2022_;
+      int recoveredValue34 = (recoveredValue1 >> 16);
+      int recoveredValue35 = (recoveredValue34 & 15);
+      int recoveredValue36 = (64 + recoveredValue35);
+      byte recoveredValue37 = recoveredValue33[recoveredValue36];
+      int recoveredValue38 = (recoveredValue37 << 16);
+      int recoveredValue39 = (recoveredValue31 + recoveredValue38);
+      int recoveredValue40 = recoveredValue39;
+      byte[] recoveredValue41 = ((com.spire.presentation.packages.sprugd)(this)).spr_u2022_;
+      int recoveredValue42 = (recoveredValue1 >> 20);
+      int recoveredValue43 = (recoveredValue42 & 15);
+      int recoveredValue44 = (80 + recoveredValue43);
+      byte recoveredValue45 = recoveredValue41[recoveredValue44];
+      int recoveredValue46 = (recoveredValue45 << 20);
+      int recoveredValue47 = (recoveredValue39 + recoveredValue46);
+      int recoveredValue48 = recoveredValue47;
+      byte[] recoveredValue49 = ((com.spire.presentation.packages.sprugd)(this)).spr_u2022_;
+      int recoveredValue50 = (recoveredValue1 >> 24);
+      int recoveredValue51 = (recoveredValue50 & 15);
+      int recoveredValue52 = (96 + recoveredValue51);
+      byte recoveredValue53 = recoveredValue49[recoveredValue52];
+      int recoveredValue54 = (recoveredValue53 << 24);
+      int recoveredValue55 = (recoveredValue47 + recoveredValue54);
+      int recoveredValue56 = recoveredValue55;
+      byte[] recoveredValue57 = ((com.spire.presentation.packages.sprugd)(this)).spr_u2022_;
+      int recoveredValue58 = (recoveredValue1 >> 28);
+      int recoveredValue59 = (recoveredValue58 & 15);
+      int recoveredValue60 = (112 + recoveredValue59);
+      byte recoveredValue61 = recoveredValue57[recoveredValue60];
+      int recoveredValue62 = (recoveredValue61 << 28);
+      int recoveredValue63 = (recoveredValue55 + recoveredValue62);
+      int recoveredValue64 = recoveredValue63;
+      int recoveredValue65 = (recoveredValue63 << 11);
+      int recoveredValue66 = (recoveredValue64 >>> 21);
+      int recoveredValue67 = (recoveredValue65 | recoveredValue66);
+      return (int)(recoveredValue67);
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    private /* synthetic */ void cfr_renamed_3679(int[] nArray, byte[] byArray, int n, byte[] byArray2, int n2) {
-        void arg4;
-        void arg3;
-        void arg0;
-        void arg2;
-        void arg1;
-        sprugd sprugd2 = this;
-        int n3 = sprugd2.cfr_renamed_3409((byte[])arg1, (int)arg2);
-        int n4 = sprugd2.cfr_renamed_3409(byArray, (int)(arg2 + 4));
-        if (sprugd2.cfr_renamed_1) {
-            int n5;
-            int n6;
-            int n7 = n6 = 0;
-            while (n7 < 3) {
-                int n8;
-                int n9 = n8 = 0;
-                while (n9 < 8) {
-                    n5 = n3;
-                    int n10 = n4 ^ this.cfr_renamed_3680(n3, (int)arg0[n8]);
-                    n3 = n10;
-                    n4 = n5;
-                    n9 = ++n8;
-                }
-                n7 = ++n6;
-            }
-            int n11 = n6 = 7;
-            while (n11 > 0) {
-                n5 = n3;
-                int n12 = n4 ^ this.cfr_renamed_3680(n3, (int)arg0[n6]);
-                n3 = n12;
-                n4 = n5;
-                n11 = --n6;
-            }
-        } else {
-            int n13;
-            int n14;
-            int n15 = n14 = 0;
-            while (n15 < 8) {
-                n13 = n3;
-                int n16 = n4 ^ this.cfr_renamed_3680(n3, (int)arg0[n14]);
-                n3 = n16;
-                n4 = n13;
-                n15 = ++n14;
-            }
-            int n17 = n14 = 0;
-            while (n17 < 3) {
-                int n18;
-                int n19 = n18 = 7;
-                while (n19 >= 0 && (n14 != 2 || n18 != 0)) {
-                    n13 = n3;
-                    int n20 = n4 ^ this.cfr_renamed_3680(n3, (int)arg0[n18]);
-                    n3 = n20;
-                    n4 = n13;
-                    n19 = --n18;
-                }
-                n17 = ++n14;
-            }
-        }
-        sprugd sprugd3 = this;
-        sprugd3.cfr_renamed_3410(n3, (byte[])arg3, (int)arg4);
-        sprugd3.cfr_renamed_3410(n4 ^= this.cfr_renamed_3680(n3, (int)arg0[0]), (byte[])arg3, (int)(arg4 + 4));
-    }
-
-    /*
-     * WARNING - void declaration
-     */
-    private /* synthetic */ int[] cfr_renamed_3661(boolean bl, byte[] byArray) {
-        int n;
-        void arg0;
-        this.cfr_renamed_1 = arg0;
-        if (byArray.length != 32) {
-            throw new IllegalArgumentException(sprxjy.cfr_renamed_9("j\u0004XAM\u0004O\u0006U\t\u0001\bO\u0017@\rH\u0005\u000fAj\u0004XAO\u0004D\u0005RAU\u000e\u0001\u0003DA\u0012S\u0001\u0003X\u0015DA\fA\u0013T\u0017AC\bU@\u0000@"));
-        }
-        int[] nArray = new int[8];
-        int n2 = n = 0;
-        while (n2 != 8) {
-            void arg1;
-            int n3 = n++;
-            nArray[n3] = this.cfr_renamed_3409((byte[])arg1, n3 * 4);
-            n2 = n;
-        }
-        return nArray;
-    }
-
-    @Override
-    public int cfr_renamed_1195() {
-        return 8;
-    }
-
-    @Override
-    public int cfr_renamed_3064(byte[] arg0, int arg1, byte[] arg2, int arg3) {
-        if (this.cfr_renamed_4 == null) {
-            throw new IllegalStateException(sprraz.cfr_renamed_9("(m<v]\u001a^\u0016X\u0002\nL\bK\u0001GOL\u0000VOK\u0001K\u001bK\u000eN\u0006Q\nF"));
-        }
-        if (arg1 + 8 > arg0.length) {
-            throw new sprjkd(sprxjy.cfr_renamed_9("H\u000fQ\u0014UAC\u0014G\u0007D\u0013\u0001\u0015N\u000e\u0001\u0012I\u000eS\u0015"));
-        }
-        if (arg3 + 8 > arg2.length) {
-            throw new spreid(sprraz.cfr_renamed_9("M\u001aV\u001fW\u001b\u0002\rW\tD\nPOV\u0000MOQ\u0007M\u001dV"));
-        }
-        sprugd sprugd2 = this;
-        sprugd2.cfr_renamed_3679(sprugd2.cfr_renamed_4, arg0, arg1, arg2, arg3);
-        return 8;
-    }
-
-    public static byte[] cfr_renamed_2388(String arg0) {
-        byte[] byArray = (byte[])cfr_renamed_152.get(sprywa.cfr_renamed_116(arg0));
-        if (byArray == null) {
-            throw new IllegalArgumentException(sprxjy.cfr_renamed_9("4O\nO\u000eV\u000f\u00012\f#N\u0019\u0001L\u0001\u0011N\u0012R\bC\rDAU\u0018Q\u0004R[\u0001Ce\u0004G\u0000T\rUC\rA\u0003$\f5D\u0012UC\rA\u0003$\f \u0003M\u0001CdLcC\rA\u0003$\f\"\u0003M\u0001CdLeC\rA\u0003%\f5D\u0012UC\rA\u0003%\f \u0003O"));
-        }
-        return sprzra.cfr_renamed_158(byArray);
-    }
-
-    private /* synthetic */ int cfr_renamed_3680(int arg0, int arg1) {
-        int n = arg1 + arg0;
-        int n2 = this.cfr_renamed_102[0 + (n >> 0 & 0xF)] << 0;
-        n2 += this.cfr_renamed_102[16 + (n >> 4 & 0xF)] << 4;
-        n2 += this.cfr_renamed_102[32 + (n >> 8 & 0xF)] << 8;
-        n2 += this.cfr_renamed_102[48 + (n >> 12 & 0xF)] << 12;
-        n2 += this.cfr_renamed_102[64 + (n >> 16 & 0xF)] << 16;
-        n2 += this.cfr_renamed_102[80 + (n >> 20 & 0xF)] << 20;
-        n2 += this.cfr_renamed_102[96 + (n >> 24 & 0xF)] << 24;
-        return (n2 += this.cfr_renamed_102[112 + (n >> 28 & 0xF)] << 28) << 11 | n2 >>> 21;
-    }
-
-    private /* synthetic */ int cfr_renamed_3409(byte[] arg0, int arg1) {
-        return (arg0[arg1 + 3] << 24 & 0xFF000000) + (arg0[arg1 + 2] << 16 & 0xFF0000) + (arg0[arg1 + 1] << 8 & 0xFF00) + (arg0[arg1] & 0xFF);
-    }
+   private int spr_u258C__uFE3B_(byte[] arg0, int arg1) {
+      int recoveredValue0 = (arg1 + 3);
+      byte recoveredValue1 = arg0[recoveredValue0];
+      int recoveredValue2 = (recoveredValue1 << 24);
+      int recoveredValue3 = (recoveredValue2 & -16777216);
+      int recoveredValue4 = (arg1 + 2);
+      byte recoveredValue5 = arg0[recoveredValue4];
+      int recoveredValue6 = (recoveredValue5 << 16);
+      int recoveredValue7 = (recoveredValue6 & 16711680);
+      int recoveredValue8 = (recoveredValue3 + recoveredValue7);
+      int recoveredValue9 = (arg1 + 1);
+      byte recoveredValue10 = arg0[recoveredValue9];
+      int recoveredValue11 = (recoveredValue10 << 8);
+      int recoveredValue12 = (recoveredValue11 & 65280);
+      int recoveredValue13 = (recoveredValue8 + recoveredValue12);
+      byte recoveredValue14 = arg0[arg1];
+      int recoveredValue15 = (recoveredValue14 & 255);
+      int recoveredValue16 = (recoveredValue13 + recoveredValue15);
+      return (int)(recoveredValue16);
+   }
 }
-

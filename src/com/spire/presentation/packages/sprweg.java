@@ -1,28 +1,19 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
 public class sprweg {
-    public final byte[][] cfr_renamed_3;
-    public final byte[] cfr_renamed_4;
+   public final byte[][] spr_u201D_;
+   public final byte[] spr_u2031_;
 
-    public byte[][] cfr_renamed_1415() {
-        return this.cfr_renamed_3;
-    }
+   public byte[][] spr_u2526__u203B_/* $VF was: spr┦※ */() {
+      return this.spr_u201D_;
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprweg(byte[] byArray, byte[][] byArray2) {
-        void arg1;
-        sprweg sprweg2 = this;
-        sprweg2.cfr_renamed_3 = arg1;
-        sprweg2.cfr_renamed_4 = byArray;
-    }
+   public sprweg(byte[] abyte, byte[][] abyte1) {
+      this.spr_u201D_ = abyte1;
+      this.spr_u2031_ = abyte;
+   }
 
-    public byte[] cfr_renamed_6012() {
-        return this.cfr_renamed_4;
-    }
+   public byte[] spr_u2529__u2242_/* $VF was: spr┩≂ */() {
+      return this.spr_u2031_;
+   }
 }
-

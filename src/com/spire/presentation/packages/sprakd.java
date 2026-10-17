@@ -1,41 +1,28 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprhgb;
 import java.math.BigInteger;
 
-public class sprakd
-extends sprhgb {
-    private BigInteger cfr_renamed_2;
-    public int cfr_renamed_3;
-    private BigInteger cfr_renamed_4;
+public class sprakd extends sprhgb {
+   private BigInteger spr_u203C_;
+   public int spr_u201D_;
+   private BigInteger spr_u2031_;
 
-    public BigInteger cfr_renamed_2295() {
-        return this.cfr_renamed_2;
-    }
+   public BigInteger spr_u2542__uFE3B_/* $VF was: spr╂︻ */() {
+      return this.spr_u203C_;
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprakd(boolean bl, BigInteger bigInteger, BigInteger bigInteger2, int n) {
-        void arg2;
-        void arg1;
-        void arg0;
-        sprakd sprakd2 = this;
-        super((boolean)arg0);
-        this.cfr_renamed_4 = arg1;
-        sprakd2.cfr_renamed_2 = arg2;
-        sprakd2.cfr_renamed_3 = n;
-    }
+   public sprakd(boolean i, BigInteger biginteger, BigInteger biginteger1, int j) {
+      super((boolean)i);
+      this.spr_u2031_ = biginteger;
+      this.spr_u203C_ = biginteger1;
+      this.spr_u201D_ = j;
+   }
 
-    public BigInteger cfr_renamed_1145() {
-        return this.cfr_renamed_4;
-    }
+   public BigInteger spr_u2584__u2020_/* $VF was: spr▄† */() {
+      return this.spr_u2031_;
+   }
 
-    public int cfr_renamed_3348() {
-        return this.cfr_renamed_3;
-    }
+   public int spr_u2326__uFE3B_/* $VF was: spr⌦︻ */() {
+      return this.spr_u201D_;
+   }
 }
-

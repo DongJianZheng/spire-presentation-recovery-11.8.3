@@ -1,16 +1,9 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprjj;
-import com.spire.presentation.packages.sprqgf;
-
 public interface sprri {
-    public sprqgf[] cfr_renamed_5327(sprjj var1, sprqgf var2, int var3);
+   sprqgf[] spr_u251A__uFEFF__u2014_/* $VF was: spr┚﻿— */(sprjj sprjj, sprqgf sprqgf, int i);
 
-    public byte[] cfr_renamed_3217(sprjj var1, sprqgf[] var2);
+   byte[] spr_u00AE__uFEFF__u2014_/* $VF was: spr®﻿— */(sprjj sprjj, sprqgf[] asprqgf);
 
-    public byte[] cfr_renamed_3235(sprjj var1, sprqgf[] var2);
+   byte[] spr_u258B__uFEFF__u2014_/* $VF was: spr▋﻿— */(sprjj sprjj, sprqgf[] asprqgf);
 }
-

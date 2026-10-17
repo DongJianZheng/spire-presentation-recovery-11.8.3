@@ -1,46 +1,34 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprhgb;
-import com.spire.presentation.packages.sprygd;
+public class sprzdd extends sprhgb {
+   private sprygd spr_u2031_;
 
-public class sprzdd
-extends sprhgb {
-    private sprygd cfr_renamed_4;
+   @Override
+   public int hashCode() {
+      int i = this.spr_uFEFF__u2014__u2046_/* $VF was: spr﻿—⁆ */() ? 0 : 1;
+      if (this.spr_u2031_ != null) {
+         i ^= this.spr_u2031_.hashCode();
+      }
 
-    public int hashCode() {
-        int n;
-        int n2 = n = this.cfr_renamed_1352() ? 0 : 1;
-        if (this.cfr_renamed_4 != null) {
-            n ^= this.cfr_renamed_4.hashCode();
-        }
-        return n;
-    }
+      return i;
+   }
 
-    public boolean equals(Object arg0) {
-        if (!(arg0 instanceof sprzdd)) {
-            return false;
-        }
-        sprzdd sprzdd2 = (sprzdd)arg0;
-        if (this.cfr_renamed_4 == null) {
-            return sprzdd2.cfr_renamed_284() == null;
-        }
-        return this.cfr_renamed_4.equals(sprzdd2.cfr_renamed_284());
-    }
+   @Override
+   public boolean equals(Object object) {
+      if (!(object instanceof sprzdd)) {
+         return false;
+      }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprzdd(boolean bl, sprygd sprygd2) {
-        super((boolean)arg0);
-        void arg0;
-        this.cfr_renamed_4 = sprygd2;
-    }
+      sprzdd sprzdd = (sprzdd)object;
+      return this.spr_u2031_ == null ? sprzdd.spr_u25D1_/* $VF was: spr◑ */() == null : this.spr_u2031_.equals(sprzdd.spr_u25D1_/* $VF was: spr◑ */());
+   }
 
-    public sprygd cfr_renamed_284() {
-        return this.cfr_renamed_4;
-    }
+   public sprzdd(boolean i, sprygd sprygd) {
+      super((boolean)i);
+      this.spr_u2031_ = sprygd;
+   }
+
+   public sprygd spr_u25D1_/* $VF was: spr◑ */() {
+      return this.spr_u2031_;
+   }
 }
-

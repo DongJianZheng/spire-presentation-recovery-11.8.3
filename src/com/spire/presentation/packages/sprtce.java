@@ -1,53 +1,35 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprbne;
-import com.spire.presentation.packages.sprkra;
-import com.spire.presentation.packages.sprlre;
-import com.spire.presentation.packages.sprpse;
-import com.spire.presentation.packages.sprtzd;
-import com.spire.presentation.packages.sprvva;
-import com.spire.presentation.packages.sprxue;
 import java.util.Enumeration;
 
-public class sprtce
-extends sprkra {
-    private sprxue cfr_renamed_3;
-    private sprtzd cfr_renamed_4;
+public class sprtce extends sprkra {
+   private sprxue spr_u201D_;
+   private sprtzd spr_u2031_;
 
-    public sprxue cfr_renamed_3374() {
-        return this.cfr_renamed_3;
-    }
+   public sprxue spr_u322D__u20DF__uFE3B_/* $VF was: spr㈭⃟︻ */() {
+      return this.spr_u201D_;
+   }
 
-    public sprtce(sprbne sprbne2) {
-        Enumeration enumeration = sprbne2.cfr_renamed_329();
-        this.cfr_renamed_4 = (sprtzd)enumeration.nextElement();
-        this.cfr_renamed_3 = (sprxue)enumeration.nextElement();
-    }
+   public sprtce(sprbne sprbne) {
+      Enumeration enumeration;
+      this.spr_u2031_ = (sprtzd)(enumeration = sprbne.spr_u2532__u222B_/* $VF was: spr┲∫ */()).nextElement();
+      this.spr_u201D_ = (sprxue)enumeration.nextElement();
+   }
 
-    @Override
-    public sprvva cfr_renamed_119() {
-        sprlre sprlre2;
-        sprlre sprlre3 = sprlre2 = new sprlre();
-        sprlre3.cfr_renamed_49(this.cfr_renamed_4);
-        sprlre3.cfr_renamed_49(this.cfr_renamed_3);
-        return new sprpse(sprlre2);
-    }
+   @Override
+   public sprvva spr_u201C_/* $VF was: spr“ */() {
+      sprlre sprlre = new sprlre();
+      sprlre.spr_u2557__u222B_/* $VF was: spr╗∫ */(this.spr_u2031_);
+      sprlre.spr_u2557__u222B_/* $VF was: spr╗∫ */(this.spr_u201D_);
+      return new sprpse(sprlre);
+   }
 
-    public sprtzd cfr_renamed_593() {
-        return this.cfr_renamed_4;
-    }
+   public sprtzd spr_u250F_/* $VF was: spr┏ */() {
+      return this.spr_u2031_;
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprtce(sprtzd sprtzd2, sprxue sprxue2) {
-        void arg0;
-        sprtce sprtce2 = this;
-        sprtce2.cfr_renamed_4 = arg0;
-        sprtce2.cfr_renamed_3 = sprxue2;
-    }
+   public sprtce(sprtzd sprtzd, sprxue sprxue) {
+      this.spr_u2031_ = sprtzd;
+      this.spr_u201D_ = sprxue;
+   }
 }
-

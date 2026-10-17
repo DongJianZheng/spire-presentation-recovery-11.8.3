@@ -1,24 +1,18 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
-
-import com.spire.presentation.packages.sprtea;
 
 @sprtea
 public interface sprur {
-    public void cfr_renamed_18844(int var1, short[] var2, short[] var3);
+   void spr_u2545__u00A9_/* $VF was: spr╅© */(int i, short[] ashort, short[] ashort1);
 
-    public int cfr_renamed_18845(int var1, short[] var2);
+   int spr_u2521__u00A9_/* $VF was: spr┡© */(int i, short[] ashort);
 
-    public int cfr_renamed_11861();
+   int spr_u2593__u00AC_/* $VF was: spr▓¬ */();
 
-    public int cfr_renamed_18846(int var1, int[] var2, short[] var3, short[] var4, short[] var5);
+   int spr_u21A1__u00A9_/* $VF was: spr↡© */(int i, int[] aint, short[] ashort, short[] ashort1, short[] ashort2);
 
-    public void cfr_renamed_18847(int var1, short var2, short var3);
+   void spr_u2517__u00AC_/* $VF was: spr┗¬ */(int i, short short1, short short2);
 
-    public void cfr_renamed_18848(int var1, short var2, short var3);
+   void spr_u2120__u00AC_/* $VF was: spr℠¬ */(int i, short short1, short short2);
 
-    public byte cfr_renamed_18849(int var1);
+   byte spr_u2509__u00AC_/* $VF was: spr┉¬ */(int i);
 }
-

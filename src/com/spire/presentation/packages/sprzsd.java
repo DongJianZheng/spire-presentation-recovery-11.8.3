@@ -1,80 +1,85 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.spra;
-import com.spire.presentation.packages.sprbne;
-import com.spire.presentation.packages.sprcge;
-import com.spire.presentation.packages.sprcyd;
-import com.spire.presentation.packages.sprere;
-import com.spire.presentation.packages.spreud;
-import com.spire.presentation.packages.sprltd;
-import com.spire.presentation.packages.spro;
-import com.spire.presentation.packages.sproje;
-import com.spire.presentation.packages.sprrve;
-import com.spire.presentation.packages.sprvva;
 import java.util.ArrayList;
 import java.util.Enumeration;
 
 public class sprzsd {
-    private sprrve cfr_renamed_4;
+   private sprrve spr_u2031_;
 
-    public sprzsd(sprrve sprrve2) {
-        this.cfr_renamed_4 = sprrve2;
-    }
+   public sprzsd(sprrve sprrve) {
+      this.spr_u2031_ = sprrve;
+   }
 
-    public spro cfr_renamed_633() {
-        sprere sprere2 = this.cfr_renamed_4.cfr_renamed_633();
-        if (sprere2 != null) {
-            ArrayList<spreud> arrayList = new ArrayList<spreud>(sprere2.cfr_renamed_84());
-            Enumeration enumeration = sprere2.cfr_renamed_329();
-            while (enumeration.hasMoreElements()) {
-                sprvva sprvva2 = ((spra)enumeration.nextElement()).cfr_renamed_119();
-                if (!(sprvva2 instanceof sprbne)) continue;
-                arrayList.add(new spreud(sproje.cfr_renamed_23(sprvva2)));
+   public spro spr_u2121__u201D_/* $VF was: spr℡” */() {
+      sprere sprere;
+      if ((sprere = this.spr_u2031_.spr_u2121__u201D_/* $VF was: spr℡” */()) != null) {
+         ArrayList arraylist = new ArrayList(sprere.spr_u2339_/* $VF was: spr⌹ */());
+         Enumeration enumeration = sprere.spr_u2532__u222B_/* $VF was: spr┲∫ */();
+
+         while (enumeration.hasMoreElements()) {
+            sprvva sprvva;
+            if ((sprvva = ((spra)enumeration.nextElement()).spr_u201C_/* $VF was: spr“ */()) instanceof sprbne) {
+               arraylist.add(new spreud(sproje.spr_u2531__u201C_/* $VF was: spr┱“ */(sprvva)));
             }
-            return new sprltd(arrayList);
-        }
-        return new sprltd(new ArrayList());
-    }
+         }
 
-    public static String cfr_renamed_9(String s) {
-        int n = s.length();
-        int n2 = n - 1;
-        char[] cArray = new char[n];
-        int n3 = (2 ^ 5) << 3;
-        int cfr_ignored_0 = (3 ^ 5) << 4 ^ (2 ^ 5) << 1;
-        int n4 = n2;
-        int n5 = (2 ^ 5) << 4 ^ (3 ^ 5) << 1;
-        while (n4 >= 0) {
-            int n6 = n2--;
-            cArray[n6] = (char)(s.charAt(n6) ^ n5);
-            if (n2 < 0) break;
-            int n7 = n2--;
-            cArray[n7] = (char)(s.charAt(n7) ^ n3);
-            n4 = n2;
-        }
-        return new String(cArray);
-    }
+         return new sprltd(arraylist);
+      } else {
+         return new sprltd(new ArrayList());
+      }
+   }
 
-    public spro cfr_renamed_617() {
-        sprere sprere2 = this.cfr_renamed_4.cfr_renamed_617();
-        if (sprere2 != null) {
-            ArrayList<sprcyd> arrayList = new ArrayList<sprcyd>(sprere2.cfr_renamed_84());
-            Enumeration enumeration = sprere2.cfr_renamed_329();
-            while (enumeration.hasMoreElements()) {
-                sprvva sprvva2 = ((spra)enumeration.nextElement()).cfr_renamed_119();
-                if (!(sprvva2 instanceof sprbne)) continue;
-                arrayList.add(new sprcyd(sprcge.cfr_renamed_23(sprvva2)));
+   public static String spr_u2156__u201C_/* $VF was: spr⅖“ */(String s) {
+      int k1 = (2 ^ 5) << 4 ^ (3 ^ 5) << 1;
+      int l1 = (3 ^ 5) << 4 ^ (2 ^ 5) << 1;
+      int i2 = (2 ^ 5) << 3;
+      int j2 = s.length();
+      char[] achar1 = new char[j2];
+      boolean flag = true;
+      int j;
+      int i1 = j = j2 - 1;
+      char[] achar = achar1;
+      int k = i2;
+      int l = i1;
+      int i = k1;
+
+      while (l >= 0) {
+         l1 = j;
+         int j1 = s.charAt(j);
+         j--;
+         achar[l1] = (char)(j1 ^ i);
+         if (j < 0) {
+            break;
+         }
+
+         j1 = j--;
+         achar[j1] = (char)(s.charAt(j1) ^ k);
+         l = j;
+      }
+
+      return new String(achar);
+   }
+
+   public spro spr_u233B__u2021_/* $VF was: spr⌻‡ */() {
+      sprere sprere;
+      if ((sprere = this.spr_u2031_.spr_u233B__u2021_/* $VF was: spr⌻‡ */()) != null) {
+         ArrayList arraylist = new ArrayList(sprere.spr_u2339_/* $VF was: spr⌹ */());
+         Enumeration enumeration = sprere.spr_u2532__u222B_/* $VF was: spr┲∫ */();
+
+         while (enumeration.hasMoreElements()) {
+            sprvva sprvva;
+            if ((sprvva = ((spra)enumeration.nextElement()).spr_u201C_/* $VF was: spr“ */()) instanceof sprbne) {
+               arraylist.add(new sprcyd(sprcge.spr_u2531__u201C_/* $VF was: spr┱“ */(sprvva)));
             }
-            return new sprltd(arrayList);
-        }
-        return new sprltd(new ArrayList());
-    }
+         }
 
-    public sprrve cfr_renamed_568() {
-        return this.cfr_renamed_4;
-    }
+         return new sprltd(arraylist);
+      } else {
+         return new sprltd(new ArrayList());
+      }
+   }
+
+   public sprrve spr_u2509__u201D_/* $VF was: spr┉” */() {
+      return this.spr_u2031_;
+   }
 }
-

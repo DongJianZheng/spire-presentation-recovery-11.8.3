@@ -1,71 +1,51 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprcph;
-import com.spire.presentation.packages.sprdvh;
-import com.spire.presentation.packages.spreuh;
-import com.spire.presentation.packages.sprssh;
-import com.spire.presentation.packages.spruaf;
 import java.math.BigInteger;
 
-public class sprexh
-extends sprcph {
-    /*
-     * WARNING - void declaration
-     */
-    @Override
-    public spreuh cfr_renamed_8631(spreuh spreuh2, BigInteger bigInteger) {
-        spreuh[] spreuhArray;
-        int n;
-        int n2;
-        int n3;
-        int n4;
-        void arg0;
-        void arg1;
-        int n5 = sprdvh.cfr_renamed_1807(arg1.bitLength());
-        sprssh sprssh2 = sprdvh.cfr_renamed_8642((spreuh)arg0, n5, true);
-        spreuh[] spreuhArray2 = sprssh2.cfr_renamed_1777();
-        spreuh[] spreuhArray3 = sprssh2.cfr_renamed_1806();
-        int n6 = sprssh2.cfr_renamed_1942();
-        int[] nArray = sprdvh.cfr_renamed_1811(n6, (BigInteger)arg1);
-        spreuh spreuh3 = spreuh2.cfr_renamed_1769().cfr_renamed_1770();
-        int n7 = nArray.length;
-        if (n7 > 1) {
-            spreuh spreuh4;
-            n4 = nArray[--n7];
-            n3 = n4 >> 16;
-            n2 = n4 & 0xFFFF;
-            n = Math.abs(n3);
-            spreuh[] spreuhArray4 = spreuhArray = n3 < 0 ? spreuhArray3 : spreuhArray2;
-            if (n << 2 < 1 << n6) {
-                int n8 = 32 - spruaf.cfr_renamed_5201(n);
-                int n9 = n6 - n8;
-                int n10 = n ^ 1 << n8 - 1;
-                int n11 = (1 << n6 - 1) - 1;
-                int n12 = (n10 << n9) + 1;
-                spreuh3 = spreuhArray[n11 >>> 1].cfr_renamed_8630(spreuhArray[n12 >>> 1]);
-                n2 -= n9;
-                spreuh4 = spreuh3;
-            } else {
-                spreuh4 = spreuh3 = spreuhArray[n >>> 1];
-            }
-            spreuh3 = spreuh4.cfr_renamed_1771(n2);
-        }
-        int n13 = n7;
-        while (n13 > 0) {
-            n4 = nArray[--n7];
-            n3 = n4 >> 16;
-            n2 = n4 & 0xFFFF;
-            n = Math.abs(n3);
-            spreuhArray = n3 < 0 ? spreuhArray3 : spreuhArray2;
-            spreuh spreuh5 = spreuhArray[n >>> 1];
-            spreuh3 = spreuh3.cfr_renamed_8652(spreuh5);
-            spreuh3 = spreuh3.cfr_renamed_1771(n2);
-            n13 = n7;
-        }
-        return spreuh3;
-    }
-}
+public class sprexh extends sprcph {
+   @Override
+   public spreuh spr_u2535__u233B_/* $VF was: spr┵⌻ */(spreuh spreuh, BigInteger biginteger) {
+      int i = sprdvh.spr_u322D__u20DF__u203B_/* $VF was: spr㈭⃟※ */(biginteger.bitLength());
+      sprssh sprssh = sprdvh.spr_u00AC__u233C_/* $VF was: spr¬⌼ */(spreuh, i, true);
+      spreuh[] aspreuh = sprssh.spr_u2023__u203C_/* $VF was: spr‣‼ */();
+      spreuh[] aspreuh1 = sprssh.spr_u2523__u203C_/* $VF was: spr┣‼ */();
+      int j;
+      int[] aint = sprdvh.spr_u258C__u203C_/* $VF was: spr▌‼ */(j = sprssh.spr_u222B__u00AC_/* $VF was: spr∫¬ */(), biginteger);
+      spreuh spreuhx = spreuh.spr_u00AC__u203C_/* $VF was: spr¬‼ */().spr_u252D__u203C_/* $VF was: spr┭‼ */();
+      int k;
+      if ((k = aint.length) > 1) {
+         int l;
+         int i1 = (l = aint[--k]) >> 16;
+         int j1 = l & 65535;
+         int k1 = Math.abs(i1);
+         spreuh[] aspreuh2 = i1 < 0 ? aspreuh1 : aspreuh;
+         spreuh spreuhxx;
+         if (k1 << 2 < 1 << j) {
+            int l1 = 32 - spruaf.spr_u2444__u222C_/* $VF was: spr⑄∬ */(k1);
+            int i2 = j - l1;
+            int j2 = k1 ^ 1 << l1 - 1;
+            int k2 = (1 << j - 1) - 1;
+            int l2 = (j2 << i2) + 1;
+            spreuhx = aspreuh2[k2 >>> 1].spr_u201C__u233C_/* $VF was: spr“⌼ */(aspreuh2[l2 >>> 1]);
+            j1 -= i2;
+            spreuhxx = spreuhx;
+         } else {
+            spreuhxx = spreuhx = aspreuh2[k1 >>> 1];
+         }
 
+         spreuhx = spreuhxx.spr_u25D1__u203B_/* $VF was: spr◑※ */(j1);
+      }
+
+      for (int i4 = k; i4 > 0; i4 = k) {
+         int i3;
+         int j3 = (i3 = aint[--k]) >> 16;
+         int k3 = i3 & 65535;
+         int l3 = Math.abs(j3);
+         spreuh[] aspreuh3 = j3 < 0 ? aspreuh1 : aspreuh;
+         spreuh spreuhxx = aspreuh3[l3 >>> 1];
+         spreuhx = spreuhx.spr_u2514__u233C_/* $VF was: spr└⌼ */(spreuhxx).spr_u25D1__u203B_/* $VF was: spr◑※ */(k3);
+      }
+
+      return spreuhx;
+   }
+}

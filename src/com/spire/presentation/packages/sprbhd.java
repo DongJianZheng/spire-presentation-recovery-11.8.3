@@ -1,19 +1,18 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprpb;
 import java.math.BigInteger;
 import java.security.SecureRandom;
 
 public class sprbhd {
-    public static BigInteger cfr_renamed_3743(BigInteger arg0, SecureRandom arg1) {
-        BigInteger bigInteger;
-        int n = arg0.bitLength();
-        while ((bigInteger = new BigInteger(n, arg1)).equals(sprpb.cfr_renamed_1) || bigInteger.compareTo(arg0) >= 0) {
-        }
-        return bigInteger;
-    }
-}
+   public static BigInteger spr_u21C7__u21A1_/* $VF was: spr⇇↡ */(BigInteger biginteger, SecureRandom securerandom) {
+      int i = biginteger.bitLength();
 
+      BigInteger biginteger1;
+      do {
+         while ((biginteger1 = new BigInteger(i, securerandom)).equals(sprpb.spr_u2026_)) {
+         }
+      } while (biginteger1.compareTo(biginteger) >= 0);
+
+      return biginteger1;
+   }
+}

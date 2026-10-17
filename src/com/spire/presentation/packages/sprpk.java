@@ -1,11 +1,5 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprzi;
-
 public interface sprpk {
-    public sprzi cfr_renamed_8888(sprzi var1);
+   sprzi spr_u2521__u2013_/* $VF was: spr┡– */(sprzi sprzi);
 }
-

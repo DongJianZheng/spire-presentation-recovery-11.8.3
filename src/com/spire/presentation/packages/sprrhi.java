@@ -1,73 +1,58 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprsuk;
-import com.spire.presentation.packages.sprwsk;
 import java.math.BigInteger;
 import javax.crypto.spec.DHParameterSpec;
 
-public class sprrhi
-extends DHParameterSpec {
-    private sprsuk cfr_renamed_1;
-    private final BigInteger cfr_renamed_2;
-    private final int cfr_renamed_3;
-    private final BigInteger cfr_renamed_4;
+public class sprrhi extends DHParameterSpec {
+   private sprsuk spr_u2026_;
+   private final BigInteger spr_u203C_;
+   private final int spr_u201D_;
+   private final BigInteger spr_u2031_;
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprrhi(BigInteger bigInteger, BigInteger bigInteger2, BigInteger bigInteger3, BigInteger bigInteger4, int n, int n2) {
-        void arg3;
-        void arg1;
-        void arg5;
-        void arg2;
-        void arg0;
-        sprrhi sprrhi2 = this;
-        super((BigInteger)arg0, (BigInteger)arg2, (int)arg5);
-        this.cfr_renamed_4 = arg1;
-        sprrhi2.cfr_renamed_2 = arg3;
-        sprrhi2.cfr_renamed_3 = n;
-    }
+   public sprrhi(BigInteger biginteger, BigInteger biginteger1, BigInteger biginteger2, BigInteger biginteger3, int i, int j) {
+      super(biginteger, biginteger2, j);
+      this.spr_u2031_ = biginteger1;
+      this.spr_u203C_ = biginteger3;
+      this.spr_u201D_ = i;
+   }
 
-    public BigInteger cfr_renamed_1604() {
-        return this.cfr_renamed_4;
-    }
+   public BigInteger spr_u322C__u20DD_/* $VF was: spr㈬⃝ */() {
+      return this.spr_u2031_;
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprrhi(sprwsk sprwsk2) {
-        this(arg0.cfr_renamed_1155(), arg0.cfr_renamed_1604(), arg0.cfr_renamed_1145(), arg0.cfr_renamed_2616(), arg0.cfr_renamed_1186(), arg0.cfr_renamed_2331());
-        void arg0;
-        this.cfr_renamed_1 = sprwsk2.cfr_renamed_3371();
-    }
+   public sprrhi(sprwsk sprwsk) {
+      this(
+         sprwsk.spr_u2523__u2046_/* $VF was: spr┣⁆ */(),
+         sprwsk.spr_u322C__u20DD_/* $VF was: spr㈬⃝ */(),
+         sprwsk.spr_u2584__u2020_/* $VF was: spr▄† */(),
+         sprwsk.spr_u215B__uFE3B_/* $VF was: spr⅛︻ */(),
+         sprwsk.spr_u21AE__u2042_/* $VF was: spr↮⁂ */(),
+         sprwsk.spr_u2535__uFE3C_/* $VF was: spr┵︼ */()
+      );
+      this.spr_u2026_ = sprwsk.spr_u232D__uFE3C_/* $VF was: spr⌭︼ */();
+   }
 
-    public sprrhi(BigInteger arg0, BigInteger arg1, BigInteger arg2, int arg3) {
-        this(arg0, arg1, arg2, null, arg3);
-    }
+   public sprrhi(BigInteger biginteger, BigInteger biginteger1, BigInteger biginteger2, int i) {
+      this(biginteger, biginteger1, biginteger2, null, i);
+   }
 
-    public sprrhi(BigInteger arg0, BigInteger arg1, BigInteger arg2, BigInteger arg3, int arg4) {
-        this(arg0, arg1, arg2, arg3, 0, arg4);
-    }
+   public sprrhi(BigInteger biginteger, BigInteger biginteger1, BigInteger biginteger2, BigInteger biginteger3, int i) {
+      this(biginteger, biginteger1, biginteger2, biginteger3, 0, i);
+   }
 
-    public int cfr_renamed_1186() {
-        return this.cfr_renamed_3;
-    }
+   public int spr_u21AE__u2042_/* $VF was: spr↮⁂ */() {
+      return this.spr_u201D_;
+   }
 
-    public sprrhi(BigInteger arg0, BigInteger arg1, BigInteger arg2) {
-        this(arg0, arg1, arg2, null, 0);
-    }
+   public sprrhi(BigInteger biginteger, BigInteger biginteger1, BigInteger biginteger2) {
+      this(biginteger, biginteger1, biginteger2, null, 0);
+   }
 
-    public sprwsk cfr_renamed_3373() {
-        sprrhi sprrhi2 = this;
-        sprrhi sprrhi3 = this;
-        return new sprwsk(this.getP(), this.getG(), sprrhi2.cfr_renamed_4, sprrhi2.cfr_renamed_3, this.getL(), sprrhi3.cfr_renamed_2, sprrhi3.cfr_renamed_1);
-    }
+   public sprwsk spr_u2121__uFE3B_/* $VF was: spr℡︻ */() {
+      return new sprwsk(this.getP(), this.getG(), this.spr_u2031_, this.spr_u201D_, this.getL(), this.spr_u203C_, this.spr_u2026_);
+   }
 
-    public BigInteger cfr_renamed_2616() {
-        return this.cfr_renamed_2;
-    }
+   public BigInteger spr_u215B__uFE3B_/* $VF was: spr⅛︻ */() {
+      return this.spr_u203C_;
+   }
 }
-

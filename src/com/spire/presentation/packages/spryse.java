@@ -1,35 +1,27 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprgo;
-import com.spire.presentation.packages.sprwj;
-import com.spire.presentation.packages.sprwne;
 import java.security.SecureRandom;
 
-public class spryse
-implements sprgo {
-    private final boolean cfr_renamed_3;
-    private final SecureRandom cfr_renamed_4;
+public class spryse implements sprgo {
+   private final boolean spr_u201D_;
+   private final SecureRandom spr_u2031_ = new SecureRandom();
 
-    public static /* synthetic */ boolean cfr_renamed_5110(spryse arg0) {
-        return arg0.cfr_renamed_3;
-    }
+   @Override
+   public sprwj spr_u2534_/* $VF was: spr┴ */(int i) {
+      return new sprwne(this, i);
+   }
 
-    public static /* synthetic */ SecureRandom cfr_renamed_5111(spryse arg0) {
-        return arg0.cfr_renamed_4;
-    }
+   public spryse(boolean i) {
+      this.spr_u201D_ = (boolean)i;
+   }
 
-    @Override
-    public sprwj cfr_renamed_576(int arg0) {
-        return new sprwne(this, arg0);
-    }
+   public static boolean spr_u2590__u222C_(com.spire.presentation.packages.spryse arg0) {
+      boolean recoveredValue0 = arg0.spr_u201D_;
+      return recoveredValue0;
+   }
 
-    public spryse(boolean bl) {
-        spryse spryse2 = this;
-        this.cfr_renamed_4 = new SecureRandom();
-        this.cfr_renamed_3 = bl;
-    }
+   public static java.security.SecureRandom spr_u2540__u222C_(com.spire.presentation.packages.spryse arg0) {
+      java.security.SecureRandom recoveredValue0 = arg0.spr_u2031_;
+      return recoveredValue0;
+   }
 }
-

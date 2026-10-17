@@ -1,27 +1,13 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprddm;
-import com.spire.presentation.packages.sprfpl;
-import com.spire.presentation.packages.sprllg;
-import com.spire.presentation.packages.sprmhg;
-import com.spire.presentation.packages.sprtpl;
-import com.spire.presentation.packages.spryye;
 import java.io.IOException;
 
-public class sprjyl
-extends sprfpl {
-    public sprjyl(sprtpl arg0) throws IOException {
-        sprtpl sprtpl2 = arg0;
-        sprtpl sprtpl3 = arg0;
-        super(sprtpl3, (sprmhg)new sprllg(sprtpl3.cfr_renamed_1489().cfr_renamed_593(), arg0.cfr_renamed_1489()));
-    }
+public class sprjyl extends sprfpl {
+   public sprjyl(sprtpl sprtpl) throws IOException {
+      super(sprtpl, new sprllg(sprtpl.spr_u2503__u203B_/* $VF was: spr┃※ */().spr_u250F_/* $VF was: spr┏ */(), sprtpl.spr_u2503__u203B_/* $VF was: spr┃※ */()));
+   }
 
-    public sprjyl(byte[] arg0, sprddm arg1, spryye arg2) {
-        byte[] byArray = arg0;
-        super(arg0, (sprmhg)new sprllg(arg1, arg2));
-    }
+   public sprjyl(byte[] abyte, sprddm sprddm, spryye spryye) {
+      super(abyte, new sprllg(sprddm, spryye));
+   }
 }
-

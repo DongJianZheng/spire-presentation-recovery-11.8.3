@@ -1,27 +1,15 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprfbg;
-import com.spire.presentation.packages.sprpbg;
-import com.spire.presentation.packages.sprrtf;
-
 public class sprkuf {
-    public sprpbg cfr_renamed_0;
-    public sprpbg cfr_renamed_1;
-    public sprfbg cfr_renamed_2;
-    public sprpbg cfr_renamed_3;
-    public sprpbg cfr_renamed_4;
+   public sprpbg spr_u2020_;
+   public sprpbg spr_u2026_;
+   public sprfbg spr_u203C_ = new sprfbg();
+   public sprpbg spr_u201D_;
+   public sprpbg spr_u2031_;
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprkuf(sprrtf sprrtf2) {
-        void arg0;
-        sprkuf sprkuf2 = this;
-        this.cfr_renamed_2 = new sprfbg();
-        sprkuf2.cfr_renamed_2.cfr_renamed_4 = new int[arg0.cfr_renamed_805];
-    }
+   public sprkuf(sprrtf sprrtf) {
+      int[] aint = new int[sprrtf.spr_u21AE_];
+      boolean flag = true;
+      this.spr_u203C_.spr_u2031_ = aint;
+   }
 }
-

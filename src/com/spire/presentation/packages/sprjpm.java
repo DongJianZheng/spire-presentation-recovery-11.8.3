@@ -1,209 +1,190 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprco;
-import com.spire.presentation.packages.spridn;
-import com.spire.presentation.packages.sprlem;
-import com.spire.presentation.packages.sprocn;
-import com.spire.presentation.packages.sprrvm;
-import com.spire.presentation.packages.spruem;
-import com.spire.presentation.packages.sprypm;
 import java.util.Enumeration;
 import java.util.Hashtable;
 import java.util.Vector;
 
 public class sprjpm {
-    private Hashtable cfr_renamed_4;
+   private Hashtable spr_u2031_ = new Hashtable();
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprjpm(sprrvm sprrvm2) {
-        void arg0;
-        int n;
-        sprjpm sprjpm2 = this;
-        sprjpm2.cfr_renamed_4 = new Hashtable();
-        int n2 = n = 0;
-        while (n2 != arg0.cfr_renamed_84()) {
-            spruem spruem2 = spruem.cfr_renamed_23(arg0.cfr_renamed_576(n));
-            this.cfr_renamed_11334(spruem2.cfr_renamed_204(), spruem2);
-            n2 = ++n;
-        }
-    }
+   public sprjpm(sprrvm sprrvm) {
+      super();
+      int j = 0;
+      this.spr_u2031_ = new Hashtable();
 
-    public sprjpm cfr_renamed_11335(sprlem arg0, sprco arg1) {
-        sprjpm sprjpm2 = new sprjpm(this.cfr_renamed_4);
-        sprlem sprlem2 = arg0;
-        sprlem sprlem3 = arg0;
-        sprjpm2.cfr_renamed_11334(sprlem3, new spruem(sprlem3, new sprocn(arg1)));
-        return sprjpm2;
-    }
+      for (int i = 0; j != sprrvm.spr_u2339_/* $VF was: spr⌹ */(); j = i) {
+         spruem spruem = com.spire.presentation.packages.spruem.spr_u2531__u201C_/* $VF was: spr┱“ */(sprrvm.spr_u2534_/* $VF was: spr┴ */(i));
+         i++;
+         this.spr_u257B__u2501_/* $VF was: spr╻━ */(spruem.spr_u2509__u21C6_/* $VF was: spr┉⇆ */(), spruem);
+      }
+   }
 
-    public spruem cfr_renamed_5299(sprlem arg0) {
-        Object v = this.cfr_renamed_4.get(arg0);
-        if (v instanceof Vector) {
-            return (spruem)((Vector)v).elementAt(0);
-        }
-        return (spruem)v;
-    }
+   public sprjpm spr_u246B__u2501_/* $VF was: spr⑫━ */(sprlem sprlem, sprco sprco) {
+      sprjpm sprjpm = new sprjpm(this.spr_u2031_);
+      sprjpm.spr_u257B__u2501_/* $VF was: spr╻━ */(sprlem, new spruem(sprlem, new sprocn(sprco)));
+      return sprjpm;
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprjpm(spruem spruem2) {
-        void arg0;
-        sprjpm sprjpm2 = this;
-        sprjpm sprjpm3 = this;
-        sprjpm2.cfr_renamed_4 = new Hashtable();
-        sprjpm2.cfr_renamed_11334(spruem2.cfr_renamed_204(), (spruem)arg0);
-    }
+   public spruem spr_u250F__u2501_/* $VF was: spr┏━ */(sprlem sprlem) {
+      Object object;
+      return (object = this.spr_u2031_.get(sprlem)) instanceof Vector ? (spruem)((Vector)object).elementAt(0) : (spruem)object;
+   }
 
-    public sprjpm(Hashtable hashtable) {
-        sprjpm sprjpm2 = this;
-        this.cfr_renamed_4 = new Hashtable();
-        this.cfr_renamed_4 = this.cfr_renamed_4841(hashtable);
-    }
+   public sprjpm(spruem spruem) {
+      this.spr_u257B__u2501_/* $VF was: spr╻━ */(spruem.spr_u2509__u21C6_/* $VF was: spr┉⇆ */(), spruem);
+   }
 
-    private /* synthetic */ Hashtable cfr_renamed_4841(Hashtable arg0) {
-        Enumeration enumeration;
-        Hashtable hashtable = new Hashtable();
-        Enumeration enumeration2 = enumeration = arg0.keys();
-        while (enumeration2.hasMoreElements()) {
-            Object k;
-            Enumeration enumeration3 = enumeration;
-            enumeration2 = enumeration3;
-            Object k2 = k = enumeration3.nextElement();
-            hashtable.put(k2, arg0.get(k2));
-        }
-        return hashtable;
-    }
+   public sprjpm(Hashtable hashtable) {
+      this.spr_u2031_ = this.spr_u3027__u222B_/* $VF was: spr〧∫ */(hashtable);
+   }
 
-    private /* synthetic */ void cfr_renamed_11334(sprlem arg0, spruem arg1) {
-        sprjpm sprjpm2;
-        Vector<Object> vector;
-        Object v = this.cfr_renamed_4.get(arg0);
-        if (v == null) {
-            this.cfr_renamed_4.put(arg0, arg1);
-            return;
-        }
-        if (v instanceof spruem) {
-            vector = new Vector<Object>();
-            sprjpm2 = this;
-            Vector<Object> vector2 = vector;
-            vector2.addElement(v);
-            vector2.addElement(arg1);
-        } else {
-            vector = (Vector<Object>)v;
-            sprjpm2 = this;
-            vector.addElement(arg1);
-        }
-        sprjpm2.cfr_renamed_4.put(arg0, vector);
-    }
+   public sprrvm spr_u2585__u2500_/* $VF was: spr▅─ */(sprlem sprlem) {
+      sprrvm sprrvm = new sprrvm();
+      Object object;
+      Enumeration enumeration;
+      if ((object = this.spr_u2031_.get(sprlem)) instanceof Vector) {
+         for (Enumeration enumeration1 = enumeration = ((Vector)object).elements(); enumeration1.hasMoreElements(); enumeration1 = enumeration) {
+            sprrvm.spr_u2153__u2502_/* $VF was: spr⅓│ */((spruem)enumeration.nextElement());
+         }
+      } else if (object != null) {
+         sprrvm.spr_u2153__u2502_/* $VF was: spr⅓│ */((spruem)object);
+      }
 
-    public sprrvm cfr_renamed_5278(sprlem arg0) {
-        sprrvm sprrvm2 = new sprrvm();
-        Object v = this.cfr_renamed_4.get(arg0);
-        if (v instanceof Vector) {
-            Enumeration enumeration;
-            Enumeration enumeration2 = enumeration = ((Vector)v).elements();
+      return sprrvm;
+   }
+
+   public sprjpm spr_u322E__u20DE__u2500_/* $VF was: spr㈮⃞─ */(sprlem sprlem) {
+      sprjpm sprjpm = new sprjpm(this.spr_u2031_);
+      sprjpm.spr_u2031_.remove(sprlem);
+      return sprjpm;
+   }
+
+   public sprrvm spr_u251F__u21C7_/* $VF was: spr┟⇇ */() {
+      sprrvm sprrvm = new sprrvm();
+      Enumeration enumeration = this.spr_u2031_.elements();
+
+      while (enumeration.hasMoreElements()) {
+         Object object;
+         if ((object = enumeration.nextElement()) instanceof Vector) {
+            Enumeration enumeration1;
+            Enumeration enumeration2 = enumeration1 = ((Vector)object).elements();
+
             while (enumeration2.hasMoreElements()) {
-                sprrvm2.cfr_renamed_5004((spruem)enumeration.nextElement());
-                enumeration2 = enumeration;
+               enumeration2 = enumeration1;
+               sprrvm.spr_u2153__u2502_/* $VF was: spr⅓│ */(spruem.spr_u2531__u201C_/* $VF was: spr┱“ */(enumeration1.nextElement()));
             }
-        } else if (v != null) {
-            sprrvm2.cfr_renamed_5004((spruem)v);
-        }
-        return sprrvm2;
-    }
+         } else {
+            sprrvm.spr_u2153__u2502_/* $VF was: spr⅓│ */(spruem.spr_u2531__u201C_/* $VF was: spr┱“ */(object));
+         }
+      }
 
-    public sprjpm cfr_renamed_11336(sprlem arg0) {
-        sprjpm sprjpm2 = new sprjpm(this.cfr_renamed_4);
-        sprjpm2.cfr_renamed_4.remove(arg0);
-        return sprjpm2;
-    }
+      return sprrvm;
+   }
 
-    public sprrvm cfr_renamed_3968() {
-        sprrvm sprrvm2 = new sprrvm();
-        Enumeration enumeration = this.cfr_renamed_4.elements();
-        while (enumeration.hasMoreElements()) {
-            Object v = enumeration.nextElement();
-            if (v instanceof Vector) {
-                Enumeration enumeration2 = ((Vector)v).elements();
-                while (enumeration2.hasMoreElements()) {
-                    Enumeration enumeration3;
-                    Enumeration enumeration4 = enumeration3;
-                    enumeration2 = enumeration4;
-                    sprrvm2.cfr_renamed_5004(spruem.cfr_renamed_23(enumeration4.nextElement()));
-                }
-                continue;
-            }
-            sprrvm2.cfr_renamed_5004(spruem.cfr_renamed_23(v));
-        }
-        return sprrvm2;
-    }
+   public static String spr_u2156__u201C_/* $VF was: spr⅖“ */(String s) {
+      int k1 = 3 << 3 ^ 1;
+      int l1 = (3 ^ 5) << 3 ^ 3 ^ 5;
+      int i2 = 5 << 4 ^ 2 << 2 ^ 3;
+      int j2 = s.length();
+      char[] achar1 = new char[j2];
+      boolean flag = true;
+      int j;
+      int i1 = j = j2 - 1;
+      char[] achar = achar1;
+      int k = i2;
+      int l = i1;
+      int i = k1;
 
-    public static String cfr_renamed_9(String s) {
-        int n = s.length();
-        int n2 = n - 1;
-        char[] cArray = new char[n];
-        int n3 = 5 << 4 ^ (2 << 2 ^ 3);
-        int cfr_ignored_0 = (3 ^ 5) << 3 ^ (3 ^ 5);
-        int n4 = n2;
-        int n5 = 3 << 3 ^ 1;
-        while (n4 >= 0) {
-            int n6 = n2--;
-            cArray[n6] = (char)(s.charAt(n6) ^ n5);
-            if (n2 < 0) break;
-            int n7 = n2--;
-            cArray[n7] = (char)(s.charAt(n7) ^ n3);
-            n4 = n2;
-        }
-        return new String(cArray);
-    }
+      while (l >= 0) {
+         l1 = j;
+         int j1 = s.charAt(j);
+         j--;
+         achar[l1] = (char)(j1 ^ i);
+         if (j < 0) {
+            break;
+         }
 
-    public sprjpm(sprypm arg0) {
-        this(spridn.cfr_renamed_23(arg0.cfr_renamed_119()));
-    }
+         j1 = j--;
+         achar[j1] = (char)(s.charAt(j1) ^ k);
+         l = j;
+      }
 
-    public int cfr_renamed_84() {
-        int n = 0;
-        Enumeration enumeration = this.cfr_renamed_4.elements();
-        while (enumeration.hasMoreElements()) {
-            Object v = enumeration.nextElement();
-            if (v instanceof Vector) {
-                n += ((Vector)v).size();
-                continue;
-            }
-            ++n;
-        }
-        return n;
-    }
+      return new String(achar);
+   }
 
-    public sprypm cfr_renamed_568() {
-        return new sprypm(this.cfr_renamed_3968());
-    }
+   public sprjpm(sprypm sprypm) {
+      this(spridn.spr_u2531__u201C_/* $VF was: spr┱“ */(sprypm.spr_u201C_/* $VF was: spr“ */()));
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprjpm(spridn spridn2) {
-        void arg0;
-        int n;
-        sprjpm sprjpm2 = this;
-        sprjpm2.cfr_renamed_4 = new Hashtable();
-        int n2 = n = 0;
-        while (n2 != arg0.cfr_renamed_84()) {
-            spruem spruem2 = spruem.cfr_renamed_23(arg0.cfr_renamed_85(n));
-            this.cfr_renamed_11334(spruem2.cfr_renamed_204(), spruem2);
-            n2 = ++n;
-        }
-    }
+   public int spr_u2339_/* $VF was: spr⌹ */() {
+      int i = 0;
+      Enumeration enumeration = this.spr_u2031_.elements();
 
-    public Hashtable cfr_renamed_4095() {
-        sprjpm sprjpm2 = this;
-        return sprjpm2.cfr_renamed_4841(sprjpm2.cfr_renamed_4);
-    }
+      while (enumeration.hasMoreElements()) {
+         Object object;
+         if ((object = enumeration.nextElement()) instanceof Vector) {
+            i += ((Vector)object).size();
+         } else {
+            i++;
+         }
+      }
+
+      return i;
+   }
+
+   public sprypm spr_u2509__u201D_/* $VF was: spr┉” */() {
+      return new sprypm(this.spr_u251F__u21C7_/* $VF was: spr┟⇇ */());
+   }
+
+   public sprjpm(spridn spridn) {
+      super();
+      int j = 0;
+      this.spr_u2031_ = new Hashtable();
+
+      for (int i = 0; j != spridn.spr_u2339_/* $VF was: spr⌹ */(); j = i) {
+         spruem spruem = com.spire.presentation.packages.spruem.spr_u2531__u201C_/* $VF was: spr┱“ */(spridn.spr_u2026__u222B_/* $VF was: spr…∫ */(i));
+         i++;
+         this.spr_u257B__u2501_/* $VF was: spr╻━ */(spruem.spr_u2509__u21C6_/* $VF was: spr┉⇆ */(), spruem);
+      }
+   }
+
+   public Hashtable spr_u2046__u222B_/* $VF was: spr⁆∫ */() {
+      return this.spr_u3027__u222B_/* $VF was: spr〧∫ */(this.spr_u2031_);
+   }
+
+   private void spr_u257B__u2501_(sprlem arg0, spruem arg1) {
+      Object var3;
+      if ((var3 = this.spr_u2031_.get(arg0)) == null) {
+         this.spr_u2031_.put(arg0, arg1);
+      } else {
+         Vector var4;
+         sprjpm var10000;
+         if (var3 instanceof spruem) {
+            var4 = new Vector();
+            var10000 = this;
+            var4.addElement(var3);
+            var4.addElement(arg1);
+         } else {
+            var4 = (Vector)var3;
+            var10000 = this;
+            var4.addElement(arg1);
+         }
+
+         var10000.spr_u2031_.put(arg0, var4);
+      }
+   }
+
+   private Hashtable spr_u3027__u222B_(Hashtable arg0) {
+      Hashtable var2 = new Hashtable();
+      Enumeration var3;
+      Enumeration var10000 = var3 = arg0.keys();
+
+      while(var10000.hasMoreElements()) {
+         var10000 = var3;
+         Object var4 = var3.nextElement();
+         var2.put(var4, arg0.get(var4));
+      }
+
+      return var2;
+   }
 }
-

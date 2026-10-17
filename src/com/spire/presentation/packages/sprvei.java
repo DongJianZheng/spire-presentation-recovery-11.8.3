@@ -1,74 +1,70 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprddm;
-import com.spire.presentation.packages.sproze;
 import java.security.spec.AlgorithmParameterSpec;
 
-public class sprvei
-implements AlgorithmParameterSpec {
-    private final String cfr_renamed_0;
-    private final sprddm cfr_renamed_1;
-    private byte[] cfr_renamed_2;
-    private final AlgorithmParameterSpec cfr_renamed_3;
-    private final int cfr_renamed_4;
+public class sprvei implements AlgorithmParameterSpec {
+   private final String spr_u2020_;
+   private final sprddm spr_u2026_;
+   private byte[] spr_u203C_;
+   private final AlgorithmParameterSpec spr_u201D_;
+   private final int spr_u2031_;
 
-    public String cfr_renamed_5666() {
-        return this.cfr_renamed_0;
-    }
+   public String spr_u2593__u233C_/* $VF was: spr▓⌼ */() {
+      return this.spr_u2020_;
+   }
 
-    public sprddm cfr_renamed_5667() {
-        return this.cfr_renamed_1;
-    }
+   public sprddm spr_u2587__u233E_/* $VF was: spr▇⌾ */() {
+      return this.spr_u2026_;
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprvei(String string, int n, AlgorithmParameterSpec algorithmParameterSpec, sprddm sprddm2, byte[] byArray) {
-        void arg3;
-        void arg2;
-        void arg1;
-        void arg0;
-        sprvei sprvei2 = this;
-        sprvei sprvei3 = this;
-        this.cfr_renamed_0 = arg0;
-        sprvei3.cfr_renamed_4 = arg1;
-        sprvei3.cfr_renamed_3 = arg2;
-        sprvei2.cfr_renamed_1 = arg3;
-        sprvei2.cfr_renamed_2 = byArray;
-    }
+   public sprvei(String s, int i, AlgorithmParameterSpec algorithmparameterspec, sprddm sprddm, byte[] abyte) {
+      this.spr_u2020_ = s;
+      this.spr_u2031_ = i;
+      this.spr_u201D_ = algorithmparameterspec;
+      this.spr_u2026_ = sprddm;
+      this.spr_u203C_ = abyte;
+   }
 
-    public int cfr_renamed_2398() {
-        return this.cfr_renamed_4;
-    }
+   public int spr_u251B__u2022_/* $VF was: spr┛• */() {
+      return this.spr_u2031_;
+   }
 
-    public AlgorithmParameterSpec cfr_renamed_5682() {
-        return this.cfr_renamed_3;
-    }
+   public AlgorithmParameterSpec spr_u2587__uFEFF__u2014_/* $VF was: spr▇﻿— */() {
+      return this.spr_u201D_;
+   }
 
-    public byte[] cfr_renamed_5670() {
-        return sproze.cfr_renamed_158(this.cfr_renamed_2);
-    }
+   public byte[] spr_u25A2__u233E_/* $VF was: spr▢⌾ */() {
+      return sproze.spr_u2592__u201D_/* $VF was: spr▒” */(this.spr_u203C_);
+   }
 
-    public static String cfr_renamed_9(String s) {
-        int n = s.length();
-        int n2 = n - 1;
-        char[] cArray = new char[n];
-        int n3 = 5 << 4 ^ 3;
-        int cfr_ignored_0 = (3 ^ 5) << 4 ^ 3;
-        int n4 = n2;
-        int n5 = 3 ^ 5;
-        while (n4 >= 0) {
-            int n6 = n2--;
-            cArray[n6] = (char)(s.charAt(n6) ^ n5);
-            if (n2 < 0) break;
-            int n7 = n2--;
-            cArray[n7] = (char)(s.charAt(n7) ^ n3);
-            n4 = n2;
-        }
-        return new String(cArray);
-    }
+   public static String spr_u2156__u201C_/* $VF was: spr⅖“ */(String s) {
+      int k1 = 3 ^ 5;
+      int l1 = (3 ^ 5) << 4 ^ 3;
+      int i2 = 5 << 4 ^ 3;
+      int j2 = s.length();
+      char[] achar1 = new char[j2];
+      boolean flag = true;
+      int j;
+      int i1 = j = j2 - 1;
+      char[] achar = achar1;
+      int k = i2;
+      int l = i1;
+      int i = k1;
+
+      while (l >= 0) {
+         l1 = j;
+         int j1 = s.charAt(j);
+         j--;
+         achar[l1] = (char)(j1 ^ i);
+         if (j < 0) {
+            break;
+         }
+
+         j1 = j--;
+         achar[j1] = (char)(s.charAt(j1) ^ k);
+         l = j;
+      }
+
+      return new String(achar);
+   }
 }
-

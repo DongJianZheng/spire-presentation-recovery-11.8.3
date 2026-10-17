@@ -1,45 +1,44 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprqhm;
-import com.spire.presentation.packages.sprqqe;
-import com.spire.presentation.packages.sprxgf;
+public class spryom extends sprqqe {
+   private sprqhm spr_u2031_;
 
-public class spryom
-extends sprqqe {
-    private sprqhm cfr_renamed_4;
+   public sprqhm spr_u2582__u21C7_/* $VF was: spr▂⇇ */() {
+      return this.spr_u2031_;
+   }
 
-    public sprqhm cfr_renamed_4635() {
-        return this.cfr_renamed_4;
-    }
+   @Override
+   public sprxgf spr_u201C_/* $VF was: spr“ */() {
+      return this.spr_u2031_.spr_u201C_/* $VF was: spr“ */();
+   }
 
-    @Override
-    public sprxgf cfr_renamed_119() {
-        return this.cfr_renamed_4.cfr_renamed_119();
-    }
+   public static com.spire.presentation.packages.spryom spr_u2531__u201C_(java.lang.Object arg0) {
+      boolean recoveredValue0 = (arg0 instanceof com.spire.presentation.packages.spryom);
+      if ((recoveredValue0 ? 1 : 0) == 0) {
+         if (arg0 == null) {
+            return (com.spire.presentation.packages.spryom)(null);
+         } else {
+            com.spire.presentation.packages.spryom recoveredValue3 = new com.spire.presentation.packages.spryom((com.spire.presentation.packages.sprqhm)((com.spire.presentation.packages.sprqhm.spr_u2531__u201C_((java.lang.Object)(arg0)))));
+            return (com.spire.presentation.packages.spryom)(recoveredValue3);
+         }
+      } else {
+         com.spire.presentation.packages.spryom recoveredValue4 = (com.spire.presentation.packages.spryom)(arg0);
+         return (com.spire.presentation.packages.spryom)(recoveredValue4);
+      }
+   }
 
-    public static spryom cfr_renamed_23(Object arg0) {
-        if (arg0 instanceof spryom) {
-            return (spryom)arg0;
-        }
-        if (arg0 != null) {
-            return new spryom(sprqhm.cfr_renamed_23(arg0));
-        }
-        return null;
-    }
+   
 
-    /*
-     * WARNING - void declaration
-     */
-    public spryom(String string) {
-        this(new sprqhm((String)arg0));
-        void arg0;
-    }
 
-    private /* synthetic */ spryom(sprqhm sprqhm2) {
-        this.cfr_renamed_4 = sprqhm2;
-    }
+   public spryom(java.lang.String arg0) {
+      com.spire.presentation.packages.sprqhm recoveredValue1 = new com.spire.presentation.packages.sprqhm((java.lang.String)(arg0));
+      this((com.spire.presentation.packages.sprqhm)(recoveredValue1));
+      return;
+   }
+
+   private spryom(com.spire.presentation.packages.sprqhm arg0) {
+      super();
+      this.spr_u2031_ = arg0;
+      return;
+   }
 }
-

@@ -1,56 +1,56 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprkhh;
-import com.spire.presentation.packages.sprnvz;
-import com.spire.presentation.packages.sproih;
-import com.spire.presentation.packages.sprrqg;
-import com.spire.presentation.packages.sprsqg;
-import com.spire.presentation.packages.sprvkba;
 import java.math.BigInteger;
 
 public class sprtzg {
-    public static final sprkhh cfr_renamed_1;
-    public static final sprkhh cfr_renamed_2;
-    public static final sprkhh cfr_renamed_3;
-    public static final sprkhh cfr_renamed_4;
+   public static final sprkhh spr_u2026_;
+   public static final sprkhh spr_u203C_;
+   public static final sprkhh spr_u201D_ = sprrqg.spr_u2019_
+      .spr_u246B__u2339_/* $VF was: spr⑫⌹ */(sprnvz.spr_u2156__u201C_/* $VF was: spr⅖“ */("\b /+3\u000b\"\u001c$?4+2:\u0012'& $*\u0007!3\u001e.>"));
+   public static final sprkhh spr_u2031_;
 
-    static {
-        Object[] objectArray = new Object[15];
-        objectArray[0] = sproih.cfr_renamed_8179(sprnvz.cfr_renamed_9(".%"), BigInteger.ZERO);
-        objectArray[1] = sprvkba.cfr_renamed_9("iSdFzSxAo");
-        objectArray[2] = sprnvz.cfr_renamed_9("#/%-. 5+/:571+");
-        objectArray[3] = sprvkba.cfr_renamed_9("c_d]~FbWxWi[z[o\\~");
-        objectArray[4] = sprnvz.cfr_renamed_9("4 * .9/+/-371:(!//-).<(:)#");
-        objectArray[5] = sprvkba.cfr_renamed_9("VoQxKzFc]dTk[fWn");
-        objectArray[6] = sprnvz.cfr_renamed_9("4 * .9/'5=");
-        objectArray[7] = sprvkba.cfr_renamed_9("[dDk^cVy[m\\kF\u007f@o");
-        objectArray[8] = sprnvz.cfr_renamed_9("( 7/-'%+/-371:(!/%$7");
-        objectArray[9] = sprvkba.cfr_renamed_9("PkVcFyA~S~Gy");
-        objectArray[10] = sprnvz.cfr_renamed_9("'/-.#1\"$:$<$?4+2:");
-        objectArray[11] = sprvkba.cfr_renamed_9("nWd[oVzWx_cAy[e\\y");
-        objectArray[12] = sprnvz.cfr_renamed_9("'/8 \"(**+8=");
-        objectArray[13] = sprvkba.cfr_renamed_9("nWd[oVxW{GoA~");
-        objectArray[14] = sproih.cfr_renamed_8198(new Object[0]);
-        cfr_renamed_2 = sproih.cfr_renamed_8170(objectArray).cfr_renamed_8207(sprnvz.cfr_renamed_9("\u000b/<.\",+/:\u0013+2>. 2+\u0002!%+"));
-        Object[] objectArray2 = new Object[4];
-        objectArray2[0] = sproih.cfr_renamed_8192(16).cfr_renamed_8181(sprvkba.cfr_renamed_9("xW{GoA~zkAb"));
-        objectArray2[1] = cfr_renamed_2.cfr_renamed_8181(sprnvz.cfr_renamed_9("3+2>. 2+\u0002!%+"));
-        Object[] objectArray3 = new Object[1];
-        objectArray3[0] = sprrqg.cfr_renamed_2.cfr_renamed_8181(sprvkba.cfr_renamed_9("iWxFcTcQkFo"));
-        objectArray2[2] = sproih.cfr_renamed_8174(objectArray3);
-        objectArray2[3] = sproih.cfr_renamed_8198(new Object[0]);
-        cfr_renamed_1 = sproih.cfr_renamed_8182(objectArray2).cfr_renamed_8207(sprnvz.cfr_renamed_9("\u0007/ $<\u0004-\u0013+2>. 2+"));
-        Object[] objectArray4 = new Object[5];
-        objectArray4[0] = sproih.cfr_renamed_8177().cfr_renamed_8181(sprvkba.cfr_renamed_9("cFy{n"));
-        objectArray4[1] = sprsqg.cfr_renamed_3.cfr_renamed_8181(sprnvz.cfr_renamed_9("-$<5'''\"/5+\u0007!3# :"));
-        objectArray4[2] = sprsqg.cfr_renamed_4.cfr_renamed_8181(sprvkba.cfr_renamed_9("B\u007fPf[iyoKy"));
-        objectArray4[3] = sprsqg.cfr_renamed_0.cfr_renamed_8181(sprnvz.cfr_renamed_9("3+0;$=5+%\u001d4,++\":\u0000:5<(,4:$="));
-        objectArray4[4] = sproih.cfr_renamed_8198(new Object[0]);
-        cfr_renamed_4 = sproih.cfr_renamed_8182(objectArray4).cfr_renamed_8207(sprvkba.cfr_renamed_9("{d\\o@OQXW{GoA~"));
-        cfr_renamed_3 = sprrqg.cfr_renamed_152.cfr_renamed_8207(sprnvz.cfr_renamed_9("\b /+3\u000b\"\u001c$?4+2:\u0012'& $*\u0007!3\u001e.>"));
-    }
+   static {
+      Object[] aobject = new Object[15];
+      boolean flag = true;
+      aobject[0] = sproih.spr_u2587__u232E_/* $VF was: spr▇⌮ */(sprnvz.spr_u2156__u201C_/* $VF was: spr⅖“ */(".%"), BigInteger.ZERO);
+      aobject[1] = sprvkba.spr_u2156__u201C_/* $VF was: spr⅖“ */("iSdFzSxAo");
+      aobject[2] = sprnvz.spr_u2156__u201C_/* $VF was: spr⅖“ */("#/%-. 5+/:571+");
+      aobject[3] = sprvkba.spr_u2156__u201C_/* $VF was: spr⅖“ */("c_d]~FbWxWi[z[o\\~");
+      aobject[4] = sprnvz.spr_u2156__u201C_/* $VF was: spr⅖“ */("4 * .9/+/-371:(!//-).<(:)#");
+      aobject[5] = sprvkba.spr_u2156__u201C_/* $VF was: spr⅖“ */("VoQxKzFc]dTk[fWn");
+      aobject[6] = sprnvz.spr_u2156__u201C_/* $VF was: spr⅖“ */("4 * .9/'5=");
+      aobject[7] = sprvkba.spr_u2156__u201C_/* $VF was: spr⅖“ */("[dDk^cVy[m\\kF\u007f@o");
+      aobject[8] = sprnvz.spr_u2156__u201C_/* $VF was: spr⅖“ */("( 7/-'%+/-371:(!/%$7");
+      aobject[9] = sprvkba.spr_u2156__u201C_/* $VF was: spr⅖“ */("PkVcFyA~S~Gy");
+      aobject[10] = sprnvz.spr_u2156__u201C_/* $VF was: spr⅖“ */("'/-.#1\"$:$<$?4+2:");
+      aobject[11] = sprvkba.spr_u2156__u201C_/* $VF was: spr⅖“ */("nWd[oVzWx_cAy[e\\y");
+      aobject[12] = sprnvz.spr_u2156__u201C_/* $VF was: spr⅖“ */("'/8 \"(**+8=");
+      aobject[13] = sprvkba.spr_u2156__u201C_/* $VF was: spr⅖“ */("nWd[oVxW{GoA~");
+      Object[] aobject1 = new Object[0];
+      boolean flag1 = true;
+      aobject[14] = sproih.spr_u253F__u232E_/* $VF was: spr┿⌮ */(aobject1);
+      spr_u203C_ = sproih.spr_u2524__u2339_/* $VF was: spr┤⌹ */(aobject).spr_u246B__u2339_/* $VF was: spr⑫⌹ */(sprnvz.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u000b/<.\",+/:\u0013+2>. 2+\u0002!%+"));
+      aobject = new Object[4];
+      flag = true;
+      aobject[0] = sproih.spr_u2594__u232E_/* $VF was: spr▔⌮ */(16).spr_u2103__u232E_/* $VF was: spr℃⌮ */(sprvkba.spr_u2156__u201C_/* $VF was: spr⅖“ */("xW{GoA~zkAb"));
+      aobject[1] = spr_u203C_.spr_u2103__u232E_/* $VF was: spr℃⌮ */(sprnvz.spr_u2156__u201C_/* $VF was: spr⅖“ */("3+2>. 2+\u0002!%+"));
+      aobject1 = new Object[1];
+      flag1 = true;
+      aobject1[0] = sprrqg.spr_u203C_.spr_u2103__u232E_/* $VF was: spr℃⌮ */(sprvkba.spr_u2156__u201C_/* $VF was: spr⅖“ */("iWxFcTcQkFo"));
+      aobject[2] = sproih.spr_u2507__u2339_/* $VF was: spr┇⌹ */(aobject1);
+      aobject1 = new Object[0];
+      flag1 = true;
+      aobject[3] = sproih.spr_u253F__u232E_/* $VF was: spr┿⌮ */(aobject1);
+      spr_u2026_ = sproih.spr_u2505__u2339_/* $VF was: spr┅⌹ */(aobject).spr_u246B__u2339_/* $VF was: spr⑫⌹ */(sprnvz.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u0007/ $<\u0004-\u0013+2>. 2+"));
+      aobject = new Object[5];
+      flag = true;
+      aobject[0] = sproih.spr_u2588__u2339_/* $VF was: spr█⌹ */().spr_u2103__u232E_/* $VF was: spr℃⌮ */(sprvkba.spr_u2156__u201C_/* $VF was: spr⅖“ */("cFy{n"));
+      aobject[1] = sprsqg.spr_u201D_.spr_u2103__u232E_/* $VF was: spr℃⌮ */(sprnvz.spr_u2156__u201C_/* $VF was: spr⅖“ */("-$<5'''\"/5+\u0007!3# :"));
+      aobject[2] = sprsqg.spr_u2031_.spr_u2103__u232E_/* $VF was: spr℃⌮ */(sprvkba.spr_u2156__u201C_/* $VF was: spr⅖“ */("B\u007fPf[iyoKy"));
+      aobject[3] = sprsqg.spr_u2020_.spr_u2103__u232E_/* $VF was: spr℃⌮ */(sprnvz.spr_u2156__u201C_/* $VF was: spr⅖“ */("3+0;$=5+%\u001d4,++\":\u0000:5<(,4:$="));
+      aobject1 = new Object[0];
+      flag1 = true;
+      aobject[4] = sproih.spr_u253F__u232E_/* $VF was: spr┿⌮ */(aobject1);
+      spr_u2031_ = sproih.spr_u2505__u2339_/* $VF was: spr┅⌹ */(aobject).spr_u246B__u2339_/* $VF was: spr⑫⌹ */(sprvkba.spr_u2156__u201C_/* $VF was: spr⅖“ */("{d\\o@OQXW{GoA~"));
+   }
 }
-

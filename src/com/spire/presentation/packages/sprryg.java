@@ -1,22 +1,5 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprdcka;
-import com.spire.presentation.packages.sprjah;
-import com.spire.presentation.packages.sprkoe;
-import com.spire.presentation.packages.sprpug;
-import com.spire.presentation.packages.sprqug;
-import com.spire.presentation.packages.sprrk;
-import com.spire.presentation.packages.sprse;
-import com.spire.presentation.packages.sprtbh;
-import com.spire.presentation.packages.sprtqg;
-import com.spire.presentation.packages.sprttg;
-import com.spire.presentation.packages.sprtwe;
-import com.spire.presentation.packages.sprvbh;
-import com.spire.presentation.packages.sprxan;
-import com.spire.presentation.packages.spryah;
 import java.io.ByteArrayInputStream;
 import java.io.ByteArrayOutputStream;
 import java.io.IOException;
@@ -29,242 +12,329 @@ import java.util.Iterator;
 import java.util.List;
 import java.util.Map;
 
-public class sprryg
-implements sprse<sprtbh> {
-    private List<Long> cfr_renamed_3;
-    private Map<Long, sprtbh> cfr_renamed_4;
+public class sprryg implements sprse<sprtbh> {
+   private List<Long> spr_u201D_;
+   private Map<Long, sprtbh> spr_u2031_ ;
 
-    public static sprryg cfr_renamed_7765(sprryg arg0, sprtbh arg1) {
-        Long l = sprtwe.cfr_renamed_5187(arg1.cfr_renamed_1157().cfr_renamed_7541());
-        if (arg0.cfr_renamed_4.containsKey(l)) {
-            throw new IllegalArgumentException(sprxan.cfr_renamed_9(",\u0012\u0003\u0011\n\u001e\u001b\u0014\u0000\u0013O\u001c\u0003\u000f\n\u001c\u000b\u0004O\u001e\u0000\u0013\u001b\u001c\u0006\u0013\u001c]\u000e]\u0004\u0018\u0016]\u0018\u0014\u001b\u0015O\u001cO\u0016\n\u0004&9O\u001b\u0000\u000fO\t\u0007\u0018O\r\u000e\u000e\u001c\u0018\u000b]\u0006\u0013O\u000f\u0006\u0013\bS"));
-        }
-        HashMap<Long, sprtbh> hashMap = new HashMap<Long, sprtbh>(arg0.cfr_renamed_4);
-        ArrayList<Long> arrayList = new ArrayList<Long>(arg0.cfr_renamed_3);
-        hashMap.put(l, arg1);
-        arrayList.add(l);
-        return new sprryg(hashMap, arrayList);
-    }
+   public static com.spire.presentation.packages.sprryg spr_u2545__u2326_(com.spire.presentation.packages.sprryg arg0, com.spire.presentation.packages.sprtbh arg1) {
+      com.spire.presentation.packages.sprvbh recoveredValue0 = ((com.spire.presentation.packages.sprtbh)(arg1)).spr_u2157_();
+      long recoveredValue1 = ((com.spire.presentation.packages.sprvbh)(recoveredValue0)).spr_u2595__u2013_();
+      java.lang.Long recoveredValue2 = com.spire.presentation.packages.sprtwe.spr_u06E9__u222C_((long)(recoveredValue1));
+      java.lang.Long recoveredValue3 = recoveredValue2;
+      java.util.Map recoveredValue4 = ((com.spire.presentation.packages.sprryg)(arg0)).spr_u2031_;
+      boolean recoveredValue5 = ((java.util.Map)(recoveredValue4)).containsKey((java.lang.Object)(recoveredValue3));
+      if (!((recoveredValue5 ? 1 : 0) == 0)) {
+         java.lang.IllegalArgumentException recoveredValue9 = new java.lang.IllegalArgumentException((java.lang.String)((com.spire.presentation.packages.sprxan.spr_u2156__u201C_((java.lang.String)((",\u0012\u0003\u0011\n\u001e\u001b\u0014\u0000\u0013O\u001c\u0003\u000f\n\u001c\u000b\u0004O\u001e\u0000\u0013\u001b\u001c\u0006\u0013\u001c]\u000e]\u0004\u0018\u0016]\u0018\u0014\u001b\u0015O\u001cO\u0016\n\u0004&9O\u001b\u0000\u000fO\t\u0007\u0018O\r\u000e\u000e\u001c\u0018\u000b]\u0006\u0013O\u000f\u0006\u0013\bS"))))));
+         throw recoveredValue9;
+      }
+      java.util.HashMap recoveredValue12 = new java.util.HashMap((java.util.Map)((((com.spire.presentation.packages.sprryg)(arg0)).spr_u2031_)));
+      java.util.HashMap recoveredValue13 = recoveredValue12;
+      java.util.ArrayList recoveredValue16 = new java.util.ArrayList((java.util.Collection)((((com.spire.presentation.packages.sprryg)(arg0)).spr_u201D_)));
+      java.util.ArrayList recoveredValue17 = recoveredValue16;
+      java.lang.Object recoveredValue18 = ((java.util.Map)(recoveredValue13)).put((java.lang.Object)(recoveredValue3), (java.lang.Object)(arg1));
+      boolean recoveredValue19 = ((java.util.List)(recoveredValue17)).add((java.lang.Object)(recoveredValue3));
+      com.spire.presentation.packages.sprryg recoveredValue21 = new com.spire.presentation.packages.sprryg((java.util.Map)(recoveredValue13), (java.util.List)(recoveredValue17));
+      return (com.spire.presentation.packages.sprryg)(recoveredValue21);
+   }
 
-    public void cfr_renamed_2623(OutputStream arg0) throws IOException {
-        Iterator<Long> iterator;
-        sprjah sprjah2 = sprjah.cfr_renamed_7679(arg0);
-        Iterator<Long> iterator2 = iterator = this.cfr_renamed_3.iterator();
-        while (iterator2.hasNext()) {
-            this.cfr_renamed_4.get(iterator.next()).cfr_renamed_2623(sprjah2);
-            iterator2 = iterator;
-        }
-    }
+   public void spr_u251C__u2023_/* $VF was: spr├‣ */(OutputStream outputstream) throws IOException {
+      sprjah sprjah = com.spire.presentation.packages.sprjah.spr_u252B__u232C_/* $VF was: spr┫⌬ */(outputstream);
 
-    public Iterator<sprtbh> cfr_renamed_7705(String arg0) {
-        return this.cfr_renamed_7706(arg0, false, false);
-    }
+      Iterator iterator;
+      for (Iterator iterator1 = iterator = this.spr_u201D_.iterator(); iterator1.hasNext(); iterator1 = iterator) {
+         this.spr_u2031_.get(iterator.next()).spr_u251C__u2023_/* $VF was: spr├‣ */(sprjah);
+      }
+   }
 
-    public sprtbh cfr_renamed_7766(byte[] arg0) {
-        Iterator<sprtbh> iterator = this.cfr_renamed_7704();
-        while (iterator.hasNext()) {
-            sprtbh sprtbh2 = iterator.next();
-            if (sprtbh2.cfr_renamed_5981(arg0) == null) continue;
-            return sprtbh2;
-        }
-        return null;
-    }
+   public Iterator<sprtbh> spr_u222D__u232B_/* $VF was: spr∭⌫ */(String s) {
+      return this.spr_u2519__u232B_/* $VF was: spr┙⌫ */(s, false, false);
+   }
 
-    public sprryg(Collection<sprtbh> collection) {
-        Iterator<sprtbh> iterator;
-        sprryg sprryg2 = this;
-        this.cfr_renamed_4 = new HashMap<Long, sprtbh>();
-        sprryg2.cfr_renamed_3 = new ArrayList<Long>();
-        Iterator<sprtbh> iterator2 = iterator = collection.iterator();
-        while (iterator2.hasNext()) {
-            sprtbh sprtbh2 = iterator.next();
-            Long l = sprtwe.cfr_renamed_5187(sprtbh2.cfr_renamed_1157().cfr_renamed_7541());
-            iterator2 = iterator;
-            this.cfr_renamed_4.put(l, sprtbh2);
-            this.cfr_renamed_3.add(l);
-        }
-    }
+   public sprtbh spr_u2446__u2326_/* $VF was: spr⑆⌦ */(byte[] abyte) {
+      Iterator iterator = this.spr_u258D__u2326_/* $VF was: spr▍⌦ */();
 
-    public sprtbh cfr_renamed_7767(long arg0) {
-        Long l = sprtwe.cfr_renamed_5187(arg0);
-        if (this.cfr_renamed_4.containsKey(l)) {
-            return this.cfr_renamed_4.get(l);
-        }
-        Iterator<sprtbh> iterator = this.cfr_renamed_7704();
-        while (iterator.hasNext()) {
-            sprtbh sprtbh2 = iterator.next();
-            if (sprtbh2.cfr_renamed_7720(arg0) == null) continue;
-            return sprtbh2;
-        }
-        return null;
-    }
+      while (iterator.hasNext()) {
+         sprtbh sprtbh;
+         if ((sprtbh = (sprtbh)iterator.next()).spr_u2157__u222F_/* $VF was: spr⅗∯ */(abyte) != null) {
+            return sprtbh;
+         }
+      }
 
-    public static sprryg cfr_renamed_7768(sprryg arg0, sprtbh arg1) {
-        Long l = sprtwe.cfr_renamed_5187(arg1.cfr_renamed_1157().cfr_renamed_7541());
-        if (!arg0.cfr_renamed_4.containsKey(l)) {
-            throw new IllegalArgumentException(sprdcka.cfr_renamed_9("e&J%C*R I'\u0006-I,UiH&RiE&H=G HiGiM,_iQ R!\u0006(\u0006\"C0o\r\u0006/I;\u0006=N,\u00069G:U,BiO'\u0006;O'Ag"));
-        }
-        HashMap<Long, sprtbh> hashMap = new HashMap<Long, sprtbh>(arg0.cfr_renamed_4);
-        ArrayList<Long> arrayList = new ArrayList<Long>(arg0.cfr_renamed_3);
-        hashMap.remove(l);
-        int n = 0;
-        int n2 = n;
-        while (n2 < arrayList.size()) {
-            if (((Long)arrayList.get(n)).longValue() == l.longValue()) {
-                arrayList.remove(n);
-                break;
+      return null;
+   }
+
+   
+
+   public sprtbh spr_u2503__u232B_/* $VF was: spr┃⌫ */(long i) {
+      Long olong = sprtwe.spr_u06E9__u222C_/* $VF was: spr۩∬ */(i);
+      if (this.spr_u2031_.containsKey(olong)) {
+         return this.spr_u2031_.get(olong);
+      }
+
+      Iterator iterator = this.spr_u258D__u2326_/* $VF was: spr▍⌦ */();
+
+      while (iterator.hasNext()) {
+         sprtbh sprtbh;
+         if ((sprtbh = (sprtbh)iterator.next()).spr_u2500__u2326_/* $VF was: spr─⌦ */(i) != null) {
+            return sprtbh;
+         }
+      }
+
+      return null;
+   }
+
+   public static com.spire.presentation.packages.sprryg spr_u253B__u232B_(com.spire.presentation.packages.sprryg arg0, com.spire.presentation.packages.sprtbh arg1) {
+      com.spire.presentation.packages.sprvbh recoveredValue0 = ((com.spire.presentation.packages.sprtbh)(arg1)).spr_u2157_();
+      long recoveredValue1 = ((com.spire.presentation.packages.sprvbh)(recoveredValue0)).spr_u2595__u2013_();
+      java.lang.Long recoveredValue2 = com.spire.presentation.packages.sprtwe.spr_u06E9__u222C_((long)(recoveredValue1));
+      java.lang.Long recoveredValue3 = recoveredValue2;
+      java.util.Map recoveredValue4 = ((com.spire.presentation.packages.sprryg)(arg0)).spr_u2031_;
+      boolean recoveredValue5 = ((java.util.Map)(recoveredValue4)).containsKey((java.lang.Object)(recoveredValue3));
+      if (!((recoveredValue5 ? 1 : 0) != 0)) {
+         java.lang.IllegalArgumentException recoveredValue9 = new java.lang.IllegalArgumentException((java.lang.String)((com.spire.presentation.packages.sprdcka.spr_u2156__u201C_((java.lang.String)(("e&J%C*R I'\u0006-I,UiH&RiE&H=G HiGiM,_iQ R!\u0006(\u0006\"C0o\r\u0006/I;\u0006=N,\u00069G:U,BiO'\u0006;O'Ag"))))));
+         throw recoveredValue9;
+      }
+      java.util.HashMap recoveredValue12 = new java.util.HashMap((java.util.Map)((((com.spire.presentation.packages.sprryg)(arg0)).spr_u2031_)));
+      java.util.HashMap recoveredValue13 = recoveredValue12;
+      java.util.ArrayList recoveredValue16 = new java.util.ArrayList((java.util.Collection)((((com.spire.presentation.packages.sprryg)(arg0)).spr_u201D_)));
+      java.util.ArrayList recoveredValue17 = recoveredValue16;
+      java.lang.Object recoveredValue18 = ((java.util.Map)(recoveredValue13)).remove((java.lang.Object)(recoveredValue3));
+      int recoveredValue19 = 0;
+      int recoveredValue20 = (int)(recoveredValue19);
+      int recoveredValue21 = (int)(recoveredValue19);
+      looprecoveredValue22: while (true) {
+         int recoveredValue23 = ((java.util.List)(recoveredValue17)).size();
+         if (recoveredValue21 >= recoveredValue23) {
+            com.spire.presentation.packages.sprryg recoveredValue25 = new com.spire.presentation.packages.sprryg((java.util.Map)(recoveredValue13), (java.util.List)(recoveredValue17));
+            return (com.spire.presentation.packages.sprryg)(recoveredValue25);
+         } else {
+            java.lang.Object recoveredValue26 = ((java.util.List)(recoveredValue17)).get((int)(recoveredValue20));
+            java.lang.Long recoveredValue27 = (java.lang.Long)((java.lang.Object)(recoveredValue26));
+            long recoveredValue28 = ((java.lang.Long)(recoveredValue27)).longValue();
+            long recoveredValue29 = ((java.lang.Long)(recoveredValue3)).longValue();
+            int recoveredValue30 = (recoveredValue28 > recoveredValue29 ? 1 : recoveredValue28 == recoveredValue29 ? 0 : -1);
+            if (recoveredValue30 != 0) {
+               int recoveredValue31 = recoveredValue20 + (1);
+               int recoveredValue32 = (int)(recoveredValue31);
+               int recoveredValue33 = (int)(recoveredValue31);
+               recoveredValue20 = recoveredValue32;
+               recoveredValue21 = recoveredValue33;
+               continue looprecoveredValue22;
+            } else {
+               java.lang.Object recoveredValue34 = ((java.util.List)(recoveredValue17)).remove((int)(recoveredValue20));
+               com.spire.presentation.packages.sprryg recoveredValue36 = new com.spire.presentation.packages.sprryg((java.util.Map)(recoveredValue13), (java.util.List)(recoveredValue17));
+               return (com.spire.presentation.packages.sprryg)(recoveredValue36);
             }
-            n2 = ++n;
-        }
-        return new sprryg(hashMap, arrayList);
-    }
+         }
+      }
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    private /* synthetic */ sprryg(Map<Long, sprtbh> map, List<Long> list) {
-        void arg0;
-        sprryg sprryg2 = this;
-        sprryg sprryg3 = this;
-        this.cfr_renamed_4 = new HashMap<Long, sprtbh>();
-        sprryg3.cfr_renamed_3 = new ArrayList<Long>();
-        sprryg2.cfr_renamed_4 = arg0;
-        sprryg2.cfr_renamed_3 = list;
-    }
+   public Iterator<sprtbh> spr_u258D__u2326_/* $VF was: spr▍⌦ */() {
+      return this.spr_u2031_.values().iterator();
+   }
 
-    public Iterator<sprtbh> cfr_renamed_7704() {
-        return this.cfr_renamed_4.values().iterator();
-    }
+   @Override
+   public Iterator<sprtbh> iterator() {
+      return new spryah<>(this.spr_u201D_, this.spr_u2031_);
+   }
 
-    @Override
-    public Iterator<sprtbh> iterator() {
-        sprryg sprryg2 = this;
-        return new spryah<sprtbh>(sprryg2.cfr_renamed_3, sprryg2.cfr_renamed_4);
-    }
+   public sprvbh spr_u2500__u2326_/* $VF was: spr─⌦ */(long i) {
+      Iterator iterator = this.spr_u258D__u2326_/* $VF was: spr▍⌦ */();
 
-    public sprvbh cfr_renamed_7720(long arg0) {
-        Iterator<sprtbh> iterator = this.cfr_renamed_7704();
-        while (iterator.hasNext()) {
-            sprvbh sprvbh2 = iterator.next().cfr_renamed_7720(arg0);
-            if (sprvbh2 == null) continue;
-            return sprvbh2;
-        }
-        return null;
-    }
+      while (iterator.hasNext()) {
+         sprvbh sprvbh;
+         if ((sprvbh = ((sprtbh)iterator.next()).spr_u2500__u2326_/* $VF was: spr─⌦ */(i)) != null) {
+            return sprvbh;
+         }
+      }
 
-    public Iterator<sprtbh> cfr_renamed_7709(String arg0, boolean arg1) {
-        return this.cfr_renamed_7706(arg0, arg1, false);
-    }
+      return null;
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprryg(InputStream inputStream, sprrk sprrk2) throws IOException, sprtqg {
-        void arg1;
-        void arg0;
-        sprryg sprryg2 = this;
-        this.cfr_renamed_4 = new HashMap<Long, sprtbh>();
-        sprryg2.cfr_renamed_3 = new ArrayList<Long>();
-        sprqug sprqug2 = new sprqug((InputStream)arg0, (sprrk)arg1);
-        block0: while (true) {
-            Object object;
-            sprqug sprqug3 = sprqug2;
-            while ((object = sprqug3.cfr_renamed_7703()) != null) {
-                if (object instanceof sprttg) continue block0;
-                if (object instanceof sprpug) {
-                    sprqug3 = sprqug2;
-                    continue;
-                }
-                if (!(object instanceof sprtbh)) {
-                    throw new sprtqg(new StringBuilder().insert(0, object.getClass().getName()).append(sprxan.cfr_renamed_9("O\u001b\u0000\b\u0001\u0019O\n\u0007\u0018\u001d\u0018O-(-?\b\r\u0011\u0006\u001e$\u0018\u0016/\u0006\u0013\b]\n\u0005\u001f\u0018\f\t\n\u0019")).toString());
-                }
-                sprtbh sprtbh2 = (sprtbh)object;
-                Long l = sprtwe.cfr_renamed_5187(sprtbh2.cfr_renamed_1157().cfr_renamed_7541());
-                sprqug3 = sprqug2;
-                this.cfr_renamed_4.put(l, sprtbh2);
-                this.cfr_renamed_3.add(l);
+   public Iterator<sprtbh> spr_u2543__u2326_/* $VF was: spr╃⌦ */(String s, boolean i) {
+      return this.spr_u2519__u232B_/* $VF was: spr┙⌫ */(s, (boolean)i, false);
+   }
+
+   
+
+   public byte[] spr_u2018_/* $VF was: spr‘ */() throws IOException {
+      ByteArrayOutputStream bytearrayoutputstream = new ByteArrayOutputStream();
+      this.spr_u251C__u2023_/* $VF was: spr├‣ */(bytearrayoutputstream);
+      return bytearrayoutputstream.toByteArray();
+   }
+
+   public int spr_u2339_/* $VF was: spr⌹ */() {
+      return this.spr_u201D_.size();
+   }
+
+   public boolean spr_u2507__u232B_/* $VF was: spr┇⌫ */(long i) {
+      return this.spr_u2500__u2326_/* $VF was: spr─⌦ */(i) != null;
+   }
+
+   
+
+   public Iterator<sprtbh> spr_u2519__u232B_/* $VF was: spr┙⌫ */(String s, boolean i, boolean j) {
+      Iterator iterator = this.spr_u258D__u2326_/* $VF was: spr▍⌦ */();
+      ArrayList arraylist = new ArrayList();
+      if (j) {
+         s = sprkoe.spr_u2578__u201D_/* $VF was: spr╸” */(s);
+      }
+
+      while (iterator.hasNext()) {
+         sprtbh sprtbh;
+         Iterator iterator1 = (sprtbh = (sprtbh)iterator.next()).spr_u2157_/* $VF was: spr⅗ */().spr_u2580__u232B_/* $VF was: spr▀⌫ */();
+
+         while (iterator1.hasNext()) {
+            String s1 = (String)iterator1.next();
+            if (j) {
+               s1 = sprkoe.spr_u2578__u201D_/* $VF was: spr╸” */(s1);
             }
-            break;
-        }
-    }
 
-    public byte[] cfr_renamed_91() throws IOException {
-        ByteArrayOutputStream byteArrayOutputStream;
-        ByteArrayOutputStream byteArrayOutputStream2 = byteArrayOutputStream = new ByteArrayOutputStream();
-        this.cfr_renamed_2623(byteArrayOutputStream2);
-        return byteArrayOutputStream2.toByteArray();
-    }
-
-    public int cfr_renamed_84() {
-        return this.cfr_renamed_3.size();
-    }
-
-    public boolean cfr_renamed_7714(long arg0) {
-        return this.cfr_renamed_7720(arg0) != null;
-    }
-
-    /*
-     * WARNING - void declaration
-     */
-    public sprryg(byte[] byArray, sprrk sprrk2) throws IOException, sprtqg {
-        this(new ByteArrayInputStream((byte[])arg0), (sprrk)arg1);
-        void arg1;
-        void arg0;
-    }
-
-    public Iterator<sprtbh> cfr_renamed_7706(String arg0, boolean arg1, boolean arg2) {
-        Iterator<sprtbh> iterator = this.cfr_renamed_7704();
-        ArrayList<sprtbh> arrayList = new ArrayList<sprtbh>();
-        if (arg2) {
-            arg0 = sprkoe.cfr_renamed_425(arg0);
-        }
-        while (iterator.hasNext()) {
-            sprtbh sprtbh2 = iterator.next();
-            Iterator<String> iterator2 = sprtbh2.cfr_renamed_1157().cfr_renamed_7712();
-            while (iterator2.hasNext()) {
-                String string = iterator2.next();
-                if (arg2) {
-                    string = sprkoe.cfr_renamed_425(string);
-                }
-                if (arg1) {
-                    if (string.indexOf(arg0) < 0) continue;
-                    arrayList.add(sprtbh2);
-                    continue;
-                }
-                if (!string.equals(arg0)) continue;
-                arrayList.add(sprtbh2);
+            if (i) {
+               if (s1.indexOf(s) >= 0) {
+                  arraylist.add(sprtbh);
+               }
+            } else if (s1.equals(s)) {
+               arraylist.add(sprtbh);
             }
-        }
-        return arrayList.iterator();
-    }
+         }
+      }
 
-    public sprvbh cfr_renamed_5981(byte[] arg0) {
-        Iterator<sprtbh> iterator = this.cfr_renamed_7704();
-        while (iterator.hasNext()) {
-            sprvbh sprvbh2 = iterator.next().cfr_renamed_5981(arg0);
-            if (sprvbh2 == null) continue;
-            return sprvbh2;
-        }
-        return null;
-    }
+      return arraylist.iterator();
+   }
 
-    public Iterator<sprvbh> cfr_renamed_7726(long arg0) {
-        ArrayList<sprvbh> arrayList = new ArrayList<sprvbh>();
-        Iterator<sprtbh> iterator = this.iterator();
-        while (iterator.hasNext()) {
-            Iterator<sprvbh> iterator2 = iterator.next().cfr_renamed_7726(arg0);
-            while (iterator2.hasNext()) {
-                Iterator<sprvbh> iterator3;
-                Iterator<sprvbh> iterator4 = iterator3;
-                iterator2 = iterator4;
-                arrayList.add(iterator4.next());
+   public sprvbh spr_u2157__u222F_/* $VF was: spr⅗∯ */(byte[] abyte) {
+      Iterator iterator = this.spr_u258D__u2326_/* $VF was: spr▍⌦ */();
+
+      while (iterator.hasNext()) {
+         sprvbh sprvbh;
+         if ((sprvbh = ((sprtbh)iterator.next()).spr_u2157__u222F_/* $VF was: spr⅗∯ */(abyte)) != null) {
+            return sprvbh;
+         }
+      }
+
+      return null;
+   }
+
+   public Iterator<sprvbh> spr_u201C__u232B_/* $VF was: spr“⌫ */(long i) {
+      ArrayList arraylist = new ArrayList();
+      Iterator iterator = this.iterator();
+
+      while (iterator.hasNext()) {
+         Iterator iterator1;
+         Iterator iterator2 = iterator1 = ((sprtbh)iterator.next()).spr_u201C__u232B_/* $VF was: spr“⌫ */(i);
+
+         while (iterator2.hasNext()) {
+            iterator2 = iterator1;
+            arraylist.add(iterator1.next());
+         }
+      }
+
+      return arraylist.iterator();
+   }
+
+   public boolean spr_u244A__u232B_/* $VF was: spr⑊⌫ */(byte[] abyte) {
+      return this.spr_u2157__u222F_/* $VF was: spr⅗∯ */(abyte) != null;
+   }
+
+
+   public sprryg(java.util.Collection<com.spire.presentation.packages.sprtbh> arg0) {
+      super();
+      java.util.HashMap recoveredValue1 = new java.util.HashMap();
+      this.spr_u2031_ = (java.util.Map<java.lang.Long, com.spire.presentation.packages.sprtbh>)(recoveredValue1);
+      java.util.ArrayList recoveredValue3 = new java.util.ArrayList();
+      this.spr_u201D_ = (java.util.List<java.lang.Long>)(recoveredValue3);
+      java.util.Iterator recoveredValue4 = ((java.util.Collection)(arg0)).iterator();
+      java.util.Iterator recoveredValue5 = recoveredValue4;
+      java.util.Iterator recoveredValue6 = (java.util.Iterator)(recoveredValue4);
+      looprecoveredValue7: while (true) {
+         boolean recoveredValue8 = ((java.util.Iterator)(recoveredValue6)).hasNext();
+         if ((recoveredValue8 ? 1 : 0) == 0) {
+            return;
+         } else {
+            java.lang.Object recoveredValue9 = ((java.util.Iterator)(recoveredValue5)).next();
+            com.spire.presentation.packages.sprtbh recoveredValue10 = (com.spire.presentation.packages.sprtbh)((java.lang.Object)(recoveredValue9));
+            com.spire.presentation.packages.sprtbh recoveredValue11 = recoveredValue10;
+            com.spire.presentation.packages.sprvbh recoveredValue12 = ((com.spire.presentation.packages.sprtbh)(recoveredValue10)).spr_u2157_();
+            long recoveredValue13 = ((com.spire.presentation.packages.sprvbh)(recoveredValue12)).spr_u2595__u2013_();
+            java.lang.Long recoveredValue14 = com.spire.presentation.packages.sprtwe.spr_u06E9__u222C_((long)(recoveredValue13));
+            java.lang.Long recoveredValue15 = recoveredValue14;
+            java.util.Map recoveredValue16 = ((com.spire.presentation.packages.sprryg)(this)).spr_u2031_;
+            java.lang.Object recoveredValue17 = ((java.util.Map)(recoveredValue16)).put((java.lang.Object)(recoveredValue15), (java.lang.Object)(recoveredValue11));
+            java.util.List recoveredValue18 = ((com.spire.presentation.packages.sprryg)(this)).spr_u201D_;
+            boolean recoveredValue19 = ((java.util.List)(recoveredValue18)).add((java.lang.Object)(recoveredValue15));
+            java.util.Iterator recoveredValue20 = (java.util.Iterator)(recoveredValue5);
+            recoveredValue6 = recoveredValue20;
+            continue looprecoveredValue7;
+         }
+      }
+   }
+
+   private sprryg(java.util.Map<java.lang.Long, com.spire.presentation.packages.sprtbh> arg0, java.util.List<java.lang.Long> arg1) {
+      super();
+      java.util.HashMap recoveredValue1 = new java.util.HashMap();
+      this.spr_u2031_ = (java.util.Map<java.lang.Long, com.spire.presentation.packages.sprtbh>)(recoveredValue1);
+      java.util.ArrayList recoveredValue3 = new java.util.ArrayList();
+      this.spr_u201D_ = (java.util.List<java.lang.Long>)(recoveredValue3);
+      this.spr_u2031_ = (java.util.Map<java.lang.Long, com.spire.presentation.packages.sprtbh>)(arg0);
+      this.spr_u201D_ = (java.util.List<java.lang.Long>)(arg1);
+      return;
+   }
+
+   public sprryg(java.io.InputStream arg0, com.spire.presentation.packages.sprrk arg1) throws java.io.IOException, com.spire.presentation.packages.sprtqg {
+      super();
+      java.util.HashMap recoveredValue1 = new java.util.HashMap();
+      this.spr_u2031_ = (java.util.Map<java.lang.Long, com.spire.presentation.packages.sprtbh>)(recoveredValue1);
+      java.util.ArrayList recoveredValue3 = new java.util.ArrayList();
+      this.spr_u201D_ = (java.util.List<java.lang.Long>)(recoveredValue3);
+      com.spire.presentation.packages.sprqug recoveredValue5 = new com.spire.presentation.packages.sprqug((java.io.InputStream)(arg0), (com.spire.presentation.packages.sprrk)(arg1));
+      com.spire.presentation.packages.sprqug recoveredValue6 = recoveredValue5;
+      looprecoveredValue7: while (true) {
+         com.spire.presentation.packages.sprqug recoveredValue8 = (com.spire.presentation.packages.sprqug)(recoveredValue6);
+         looprecoveredValue9: while (true) {
+            java.lang.Object recoveredValue10 = ((com.spire.presentation.packages.sprqug)(recoveredValue8)).spr_u203C__u232B_();
+            java.lang.Object recoveredValue11 = recoveredValue10;
+            if (recoveredValue10 == null) {
+               return;
+            } else {
+               boolean recoveredValue12 = ((java.lang.Object)(recoveredValue11) instanceof com.spire.presentation.packages.sprttg);
+               if ((recoveredValue12 ? 1 : 0) != 0) {
+                  continue looprecoveredValue7;
+               } else {
+                  boolean recoveredValue13 = ((java.lang.Object)(recoveredValue11) instanceof com.spire.presentation.packages.sprpug);
+                  if ((recoveredValue13 ? 1 : 0) == 0) {
+                     boolean recoveredValue14 = ((java.lang.Object)(recoveredValue11) instanceof com.spire.presentation.packages.sprtbh);
+                     if (!((recoveredValue14 ? 1 : 0) != 0)) {
+                        com.spire.presentation.packages.sprtqg recoveredValue25 = new com.spire.presentation.packages.sprtqg((java.lang.String)((((java.lang.StringBuilder)((((java.lang.StringBuilder)((((java.lang.StringBuilder)((new java.lang.StringBuilder()))).insert((int)(0), (java.lang.String)((((java.lang.Class)((((java.lang.Object)(recoveredValue11)).getClass()))).getName())))))).append((java.lang.String)((com.spire.presentation.packages.sprxan.spr_u2156__u201C_((java.lang.String)(("O\u001b\u0000\b\u0001\u0019O\n\u0007\u0018\u001d\u0018O-(-?\b\r\u0011\u0006\u001e$\u0018\u0016/\u0006\u0013\b]\n\u0005\u001f\u0018\f\t\n\u0019"))))))))).toString())));
+                        throw recoveredValue25;
+                     }
+                     com.spire.presentation.packages.sprtbh recoveredValue26 = (com.spire.presentation.packages.sprtbh)((java.lang.Object)(recoveredValue11));
+                     com.spire.presentation.packages.sprtbh recoveredValue27 = recoveredValue26;
+                     com.spire.presentation.packages.sprvbh recoveredValue28 = ((com.spire.presentation.packages.sprtbh)(recoveredValue26)).spr_u2157_();
+                     long recoveredValue29 = ((com.spire.presentation.packages.sprvbh)(recoveredValue28)).spr_u2595__u2013_();
+                     java.lang.Long recoveredValue30 = com.spire.presentation.packages.sprtwe.spr_u06E9__u222C_((long)(recoveredValue29));
+                     java.lang.Long recoveredValue31 = recoveredValue30;
+                     java.util.Map recoveredValue32 = ((com.spire.presentation.packages.sprryg)(this)).spr_u2031_;
+                     java.lang.Object recoveredValue33 = ((java.util.Map)(recoveredValue32)).put((java.lang.Object)(recoveredValue31), (java.lang.Object)(recoveredValue27));
+                     java.util.List recoveredValue34 = ((com.spire.presentation.packages.sprryg)(this)).spr_u201D_;
+                     boolean recoveredValue35 = ((java.util.List)(recoveredValue34)).add((java.lang.Object)(recoveredValue31));
+                     com.spire.presentation.packages.sprqug recoveredValue36 = (com.spire.presentation.packages.sprqug)(recoveredValue6);
+                     recoveredValue8 = recoveredValue36;
+                     continue looprecoveredValue9;
+                  } else {
+                     com.spire.presentation.packages.sprqug recoveredValue37 = (com.spire.presentation.packages.sprqug)(recoveredValue6);
+                     recoveredValue8 = recoveredValue37;
+                     continue looprecoveredValue9;
+                  }
+               }
             }
-        }
-        return arrayList.iterator();
-    }
+         }
+      }
+   }
 
-    public boolean cfr_renamed_7769(byte[] arg0) {
-        return this.cfr_renamed_5981(arg0) != null;
-    }
+   public sprryg(byte[] arg0, com.spire.presentation.packages.sprrk arg1) throws java.io.IOException, com.spire.presentation.packages.sprtqg {
+      java.io.ByteArrayInputStream recoveredValue1 = new java.io.ByteArrayInputStream((byte[])(arg0));
+      this((java.io.InputStream)(recoveredValue1), (com.spire.presentation.packages.sprrk)(arg1));
+      return;
+   }
 }
-

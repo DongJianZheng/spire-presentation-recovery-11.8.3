@@ -1,34 +1,21 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
-
-import com.spire.presentation.packages.sprakja;
-import com.spire.presentation.packages.sprpmo;
-import com.spire.presentation.packages.sprtea;
 
 @sprtea
 public class sprwvo {
-    @sprtea
-    public sprakja cfr_renamed_4;
+   @sprtea
+   public sprakja spr_u2031_;
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprwvo(sprpmo sprpmo2) {
-        void arg0;
-        sprwvo sprwvo2 = this;
-        sprwvo2.cfr_renamed_4 = new sprakja(arg0.cfr_renamed_4);
-    }
+   public sprwvo(sprpmo sprpmo) {
+      this.spr_u2031_ = new sprakja(sprpmo.spr_u2031_);
+   }
 
-    @sprtea
-    public int cfr_renamed_17029(int[] arg0, int[] arg1, boolean[] arg2) {
-        return this.cfr_renamed_4.cfr_renamed_17029(arg0, arg1, arg2);
-    }
+   @sprtea
+   public int spr_u2584__u2519_/* $VF was: spr▄┙ */(int[] aint, int[] aint1, boolean[] aboolean) {
+      return this.spr_u2031_.spr_u2584__u2519_/* $VF was: spr▄┙ */(aint, aint1, aboolean);
+   }
 
-    @sprtea
-    public int cfr_renamed_17030(byte[] arg0, int[] arg1, int[] arg2) {
-        return this.cfr_renamed_4.cfr_renamed_17030(arg0, arg1, arg2);
-    }
+   @sprtea
+   public int spr_u2591__u2515_/* $VF was: spr░┕ */(byte[] abyte, int[] aint, int[] aint1) {
+      return this.spr_u2031_.spr_u2591__u2515_/* $VF was: spr░┕ */(abyte, aint, aint1);
+   }
 }
-

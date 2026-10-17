@@ -1,62 +1,45 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprjya;
 import java.security.spec.KeySpec;
 
-public class sprlva
-implements KeySpec {
-    private short[] cfr_renamed_91;
-    private short[][] cfr_renamed_0;
-    private short[][] cfr_renamed_1;
-    private short[] cfr_renamed_2;
-    private sprjya[] cfr_renamed_3;
-    private int[] cfr_renamed_4;
+public class sprlva implements KeySpec {
+   private short[] spr_u2018_;
+   private short[][] spr_u2020_;
+   private short[][] spr_u2026_;
+   private short[] spr_u203C_;
+   private sprjya[] spr_u201D_;
+   private int[] spr_u2031_;
 
-    public sprjya[] cfr_renamed_1134() {
-        return this.cfr_renamed_3;
-    }
+   public sprjya[] spr_u322E__u20DE__uFEFF__u2014_/* $VF was: spr㈮⃞﻿— */() {
+      return this.spr_u201D_;
+   }
 
-    public short[][] cfr_renamed_1135() {
-        return this.cfr_renamed_1;
-    }
+   public short[][] spr_u322D__u20DF__u2046_/* $VF was: spr㈭⃟⁆ */() {
+      return this.spr_u2026_;
+   }
 
-    public short[] cfr_renamed_1136() {
-        return this.cfr_renamed_2;
-    }
+   public short[] spr_u2328__u2042_/* $VF was: spr⌨⁂ */() {
+      return this.spr_u203C_;
+   }
 
-    public short[][] cfr_renamed_1137() {
-        return this.cfr_renamed_0;
-    }
+   public short[][] spr_u00AC__u2046_/* $VF was: spr¬⁆ */() {
+      return this.spr_u2020_;
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprlva(short[][] sArray, short[] sArray2, short[][] sArray3, short[] sArray4, int[] nArray, sprjya[] sprjyaArray) {
-        void arg4;
-        void arg3;
-        void arg2;
-        void arg1;
-        void arg0;
-        sprlva sprlva2 = this;
-        sprlva sprlva3 = this;
-        sprlva sprlva4 = this;
-        sprlva4.cfr_renamed_1 = arg0;
-        sprlva4.cfr_renamed_2 = arg1;
-        sprlva3.cfr_renamed_0 = arg2;
-        sprlva3.cfr_renamed_91 = arg3;
-        sprlva2.cfr_renamed_4 = arg4;
-        sprlva2.cfr_renamed_3 = sprjyaArray;
-    }
+   public sprlva(short[][] ashort, short[] ashort1, short[][] ashort2, short[] ashort3, int[] aint, sprjya[] asprjya) {
+      this.spr_u2026_ = ashort;
+      this.spr_u203C_ = ashort1;
+      this.spr_u2020_ = ashort2;
+      this.spr_u2018_ = ashort3;
+      this.spr_u2031_ = aint;
+      this.spr_u201D_ = asprjya;
+   }
 
-    public short[] cfr_renamed_1138() {
-        return this.cfr_renamed_91;
-    }
+   public short[] spr_u2155__u2020_/* $VF was: spr⅕† */() {
+      return this.spr_u2018_;
+   }
 
-    public int[] cfr_renamed_1139() {
-        return this.cfr_renamed_4;
-    }
+   public int[] spr_u2019__u2042_/* $VF was: spr’⁂ */() {
+      return this.spr_u2031_;
+   }
 }
-

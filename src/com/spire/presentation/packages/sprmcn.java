@@ -1,38 +1,22 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprby;
-import com.spire.presentation.packages.sprcfn;
-import com.spire.presentation.packages.sprkz;
-import com.spire.presentation.packages.sprtea;
-
 @sprtea
-public class sprmcn
-extends sprcfn
-implements sprby {
-    private double[] cfr_renamed_3;
-    private sprkz cfr_renamed_4;
+public class sprmcn extends sprcfn implements sprby {
+   private double[] spr_u201D_;
+   private sprkz spr_u2031_;
 
-    @Override
-    public double[] cfr_renamed_12638() {
-        return this.cfr_renamed_3;
-    }
+   @Override
+   public double[] spr_u00A9__u2013_/* $VF was: spr©– */() {
+      return this.spr_u201D_;
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprmcn(sprkz sprkz2, double[] dArray) {
-        void arg0;
-        sprmcn sprmcn2 = this;
-        sprmcn2.cfr_renamed_4 = arg0;
-        sprmcn2.cfr_renamed_3 = dArray;
-    }
+   public sprmcn(sprkz sprkz, double[] adouble) {
+      this.spr_u2031_ = sprkz;
+      this.spr_u201D_ = adouble;
+   }
 
-    @Override
-    public sprkz cfr_renamed_12637() {
-        return this.cfr_renamed_4;
-    }
+   @Override
+   public sprkz spr_u215C__uFEFF__u2014_/* $VF was: spr⅜﻿— */() {
+      return this.spr_u2031_;
+   }
 }
-

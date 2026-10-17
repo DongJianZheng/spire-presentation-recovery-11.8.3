@@ -1,83 +1,60 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprcez;
-import com.spire.presentation.packages.sprdce;
-import com.spire.presentation.packages.spritd;
-import com.spire.presentation.packages.sprkvd;
-import com.spire.presentation.packages.sproyd;
-import com.spire.presentation.packages.sprqoe;
-import com.spire.presentation.packages.sprrwd;
-import com.spire.presentation.packages.sprsud;
-import com.spire.presentation.packages.spruhe;
-import com.spire.presentation.packages.sprzod;
 import java.io.IOException;
 import java.security.Provider;
 import java.security.PublicKey;
 import javax.security.auth.x500.X500Principal;
 
-public class sprdpd
-extends sproyd {
-    private sprsud cfr_renamed_4;
+public class sprdpd extends sproyd {
+   private sprsud spr_u2031_ = new sprsud(new sprkvd());
 
-    public PublicKey cfr_renamed_1157() throws sprzod {
-        sprdce sprdce2 = this.cfr_renamed_4351().cfr_renamed_1157();
-        if (sprdce2 != null) {
-            return this.cfr_renamed_4.cfr_renamed_4352(sprdce2);
-        }
-        return null;
-    }
+   public PublicKey spr_u2157_/* $VF was: spr⅗ */() throws sprzod {
+      sprdce sprdce;
+      return (sprdce = this.spr_u203C__u21AE_/* $VF was: spr‼↮ */().spr_u2157_/* $VF was: spr⅗ */()) != null ? this.spr_u2031_.spr_u25D0__u21AE_/* $VF was: spr◐↮ */(sprdce) : null;
+   }
 
-    public sprdpd(sproyd arg0) {
-        this(arg0.cfr_renamed_568());
-    }
+   public sprdpd(sproyd sproyd) {
+      this(sproyd.spr_u2509__u201D_/* $VF was: spr┉” */());
+   }
 
-    /*
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    public X500Principal cfr_renamed_4353() {
-        spruhe spruhe2 = this.cfr_renamed_4351().cfr_renamed_1485();
-        if (spruhe2 == null) {
-            return null;
-        }
-        try {
-            return new X500Principal(spruhe2.cfr_renamed_104("DER"));
-        }
-        catch (IOException iOException) {
-            throw new IllegalStateException(new StringBuilder().insert(0, sprcez.cfr_renamed_9("\u007f\u001bk\u0017f\u0010*\u0001eUi\u001ad\u0006~\u0007\u007f\u0016~UN0XUo\u001bi\u001an\u001cd\u0012*\u001alUd\u0014g\u00100U")).append(iOException.getMessage()).toString());
-        }
-    }
+   public X500Principal spr_u2500__u21AE_/* $VF was: spr─↮ */() {
+      spruhe spruhe;
+      if ((spruhe = this.spr_u203C__u21AE_/* $VF was: spr‼↮ */().spr_u2019__u203B_/* $VF was: spr’※ */()) != null) {
+         try {
+            return new X500Principal(spruhe.spr_u2339__u201C_/* $VF was: spr⌹“ */("DER"));
+         } catch (IOException ioexception) {
+            throw new IllegalStateException(
+               new StringBuilder()
+                  .insert(
+                     0,
+                     sprcez.spr_u2156__u201C_/* $VF was: spr⅖“ */(
+                        "\u007f\u001bk\u0017f\u0010*\u0001eUi\u001ad\u0006~\u0007\u007f\u0016~UN0XUo\u001bi\u001an\u001cd\u0012*\u001alUd\u0014g\u00100U"
+                     )
+                  )
+                  .append(ioexception.getMessage())
+                  .toString()
+            );
+         }
+      } else {
+         return null;
+      }
+   }
 
-    public sprdpd(sprqoe sprqoe2) {
-        super(sprqoe2);
-        sprdpd sprdpd2 = this;
-        sprdpd2.cfr_renamed_4 = new sprsud(new sprkvd());
-    }
+   public sprdpd(sprqoe sprqoe) {
+      super(sprqoe);
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprdpd cfr_renamed_1498(Provider provider) {
-        void arg0;
-        this.cfr_renamed_4 = new sprsud(new spritd((Provider)arg0));
-        return this;
-    }
+   public sprdpd spr_u3180__u2042_/* $VF was: sprㆀ⁂ */(Provider provider) {
+      this.spr_u2031_ = new sprsud(new spritd(provider));
+      return this;
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprdpd cfr_renamed_1499(String string) {
-        void arg0;
-        this.cfr_renamed_4 = new sprsud(new sprrwd((String)arg0));
-        return this;
-    }
+   public sprdpd spr_u253B__u2042_/* $VF was: spr┻⁂ */(String s) {
+      this.spr_u2031_ = new sprsud(new sprrwd(s));
+      return this;
+   }
 
-    public sprdpd(byte[] arg0) {
-        this(sprqoe.cfr_renamed_23(arg0));
-    }
+   public sprdpd(byte[] abyte) {
+      this(sprqoe.spr_u2531__u201C_/* $VF was: spr┱“ */(abyte));
+   }
 }
-

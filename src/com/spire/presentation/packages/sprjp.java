@@ -1,13 +1,7 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprmw;
 import java.math.BigInteger;
 
-public interface sprjp
-extends sprmw {
-    public BigInteger cfr_renamed_1932();
+public interface sprjp extends sprmw {
+   BigInteger spr_u252D__u2013_/* $VF was: spr┭– */();
 }
-

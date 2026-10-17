@@ -1,73 +1,62 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.spreap;
-import com.spire.presentation.packages.sprjt;
-import com.spire.presentation.packages.sprtea;
-import com.spire.presentation.packages.sprtvp;
-import com.spire.presentation.packages.sprvrx;
 import java.util.Iterator;
 
 @sprtea
-public class sprppo
-implements sprjt {
-    private sprtvp cfr_renamed_3;
-    private sprvrx<spreap> cfr_renamed_4;
+public class sprppo implements sprjt {
+   private sprtvp spr_u201D_;
+   private sprvrx<spreap> spr_u2031_;
 
-    @sprtea
-    public sprtvp cfr_renamed_17323() {
-        if (this.cfr_renamed_3 == null) {
-            sprppo sprppo2 = this;
-            sprppo2.cfr_renamed_3 = new sprtvp();
-        }
-        return this.cfr_renamed_3;
-    }
+   @sprtea
+   public sprtvp spr_u258F__u2516_/* $VF was: spr▏┖ */() {
+      if (this.spr_u201D_ == null) {
+         this.spr_u201D_ = new sprtvp();
+      }
 
-    @Override
-    public void cfr_renamed_2637() {
-        Iterator iterator;
-        Iterator iterator2 = iterator = this.cfr_renamed_6328().iterator();
-        while (iterator2.hasNext()) {
-            ((spreap)iterator.next()).cfr_renamed_2637();
-            iterator2 = iterator;
-        }
-        if (this.cfr_renamed_4 != null) {
-            this.cfr_renamed_4.clear();
-            this.cfr_renamed_4 = null;
-        }
-        if (this.cfr_renamed_3 != null) {
-            this.cfr_renamed_3.cfr_renamed_722();
-            this.cfr_renamed_3 = null;
-        }
-    }
+      return this.spr_u201D_;
+   }
 
-    @sprtea
-    public spreap cfr_renamed_17324() {
-        spreap spreap2;
-        spreap spreap3 = spreap2 = new spreap();
-        this.cfr_renamed_6328().add(spreap3);
-        return spreap3;
-    }
+   @Override
+   public void spr_u222C__uFEFF__u2014_/* $VF was: spr∬﻿— */() {
+      Iterator iterator;
+      for (Iterator iterator1 = iterator = this.spr_u21A1__u224B_/* $VF was: spr↡≋ */().iterator(); iterator1.hasNext(); iterator1 = iterator) {
+         ((spreap)iterator.next()).spr_u222C__uFEFF__u2014_/* $VF was: spr∬﻿— */();
+      }
 
-    @sprtea
-    public void cfr_renamed_17325(sprtvp arg0) {
-        this.cfr_renamed_3 = arg0;
-    }
+      if (this.spr_u2031_ != null) {
+         this.spr_u2031_.clear();
+         this.spr_u2031_ = null;
+      }
 
-    @sprtea
-    public void cfr_renamed_17326(sprvrx<spreap> arg0) {
-        this.cfr_renamed_4 = arg0;
-    }
+      if (this.spr_u201D_ != null) {
+         this.spr_u201D_.spr_u222D_/* $VF was: spr∭ */();
+         this.spr_u201D_ = null;
+      }
+   }
 
-    @sprtea
-    public sprvrx<spreap> cfr_renamed_6328() {
-        if (this.cfr_renamed_4 == null) {
-            sprppo sprppo2 = this;
-            sprppo2.cfr_renamed_4 = new sprvrx();
-        }
-        return this.cfr_renamed_4;
-    }
+   @sprtea
+   public spreap spr_u251C__u2516_/* $VF was: spr├┖ */() {
+      spreap spreap = new spreap();
+      this.spr_u21A1__u224B_/* $VF was: spr↡≋ */().add(spreap);
+      return spreap;
+   }
+
+   @sprtea
+   public void spr_u2531__u2516_/* $VF was: spr┱┖ */(sprtvp sprtvp) {
+      this.spr_u201D_ = sprtvp;
+   }
+
+   @sprtea
+   public void spr_u2541__u2516_/* $VF was: spr╁┖ */(sprvrx<spreap> sprvrx) {
+      this.spr_u2031_ = sprvrx;
+   }
+
+   @sprtea
+   public sprvrx<spreap> spr_u21A1__u224B_/* $VF was: spr↡≋ */() {
+      if (this.spr_u2031_ == null) {
+         this.spr_u2031_ = new sprvrx<>();
+      }
+
+      return this.spr_u2031_;
+   }
 }
-

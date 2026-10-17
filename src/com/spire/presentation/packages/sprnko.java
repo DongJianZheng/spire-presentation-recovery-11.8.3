@@ -1,64 +1,58 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprcmo;
-import com.spire.presentation.packages.sprdz;
-import com.spire.presentation.packages.sprnco;
-import com.spire.presentation.packages.sprrzn;
-import com.spire.presentation.packages.sprtea;
-import com.spire.presentation.packages.sprtsa;
-import com.spire.presentation.packages.sprtyba;
-import com.spire.presentation.packages.sprvrx;
 import java.util.Iterator;
 
 @sprtea
-public class sprnko
-extends sprrzn {
-    @sprtea
-    public sprnko cfr_renamed_15942(sprcmo arg0) {
-        if (arg0 == null) {
-            return this;
-        }
-        sprnko sprnko2 = this;
-        sprnko2.cfr_renamed_15271(arg0);
-        return sprnko2;
-    }
+public class sprnko extends sprrzn {
+   @sprtea
+   public sprnko spr_u2589__u2513_/* $VF was: spr▉┓ */(sprcmo sprcmo) {
+      if (sprcmo == null) {
+         return this;
+      }
 
-    @sprtea
-    public sprdz cfr_renamed_14426() {
-        Iterator iterator;
-        sprdz sprdz2 = this.cfr_renamed_15477(sprtsa.cfr_renamed_9(",I\u001bM"));
-        sprvrx<sprcmo> sprvrx2 = new sprvrx<sprcmo>(sprdz2.size());
-        sprcmo sprcmo2 = null;
-        Iterator iterator2 = iterator = sprdz2.iterator();
-        while (iterator2.hasNext()) {
-            sprnco sprnco2 = (sprnco)iterator.next();
-            sprcmo2 = new sprcmo(sprnco2);
-            iterator2 = iterator;
-            sprvrx2.cfr_renamed_12808(sprcmo2);
-        }
-        return sprvrx2;
-    }
+      this.spr_u224B__u250E_/* $VF was: spr≋┎ */(sprcmo);
+      return this;
+   }
 
-    @sprtea
-    public sprnko(sprnco arg0) {
-        super(arg0);
-    }
+   @sprtea
+   public sprdz spr_u258D__u250D_/* $VF was: spr▍┍ */() {
+      sprdz sprdz = this.spr_u21A1__u250E_/* $VF was: spr↡┎ */(sprtsa.spr_u2156__u201C_/* $VF was: spr⅖“ */(",I\u001bM"));
+      sprvrx sprvrx = new sprvrx(sprdz.size());
+      Object object = null;
+      Iterator iterator;
+      Iterator iterator1 = iterator = sprdz.iterator();
 
-    @sprtea
-    public sprcmo cfr_renamed_15943(String arg0) {
-        for (sprcmo sprcmo2 : this.cfr_renamed_14426()) {
-            if (!sprcmo2.cfr_renamed_15924().toString().equals(arg0)) continue;
-            return sprcmo2;
-        }
-        return null;
-    }
+      while (iterator1.hasNext()) {
+         sprnco sprnco = (sprnco)iterator.next();
+         object = new sprcmo(sprnco);
+         iterator1 = iterator;
+         sprvrx.spr_u3028__u00AC_/* $VF was: spr〨¬ */(object);
+      }
 
-    @sprtea
-    public sprnko() {
-        super(sprtyba.cfr_renamed_9("\u0004\u0007+\u00061\b1\u0000*\u00076"));
-    }
+      return sprvrx;
+   }
+
+   @sprtea
+   public sprnko(sprnco sprnco) {
+      super(sprnco);
+   }
+
+   @sprtea
+   public sprcmo spr_u322D__u20DF__u2513_/* $VF was: spr㈭⃟┓ */(String s) {
+      Iterator iterator = this.spr_u258D__u250D_/* $VF was: spr▍┍ */().iterator();
+
+      while (iterator.hasNext()) {
+         sprcmo sprcmo;
+         if ((sprcmo = (sprcmo)iterator.next()).spr_u250F__u2513_/* $VF was: spr┏┓ */().toString().equals(s)) {
+            return sprcmo;
+         }
+      }
+
+      return null;
+   }
+
+   @sprtea
+   public sprnko() {
+      super(sprtyba.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u0004\u0007+\u00061\b1\u0000*\u00076"));
+   }
 }
-

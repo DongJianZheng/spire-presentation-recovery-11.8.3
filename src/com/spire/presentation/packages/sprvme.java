@@ -1,70 +1,46 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprkra;
-import com.spire.presentation.packages.sprooe;
-import com.spire.presentation.packages.sprvva;
 import java.math.BigInteger;
 
-public class sprvme
-extends sprkra {
-    public static final int cfr_renamed_79 = 3;
-    public static final sprvme cfr_renamed_107;
-    public static final int cfr_renamed_132 = 2;
-    public static final sprvme cfr_renamed_102;
-    public static final sprvme cfr_renamed_93;
-    public static final int cfr_renamed_86 = 0;
-    public static final int cfr_renamed_152 = 6;
-    public static final sprvme cfr_renamed_112;
-    public static final int cfr_renamed_119 = 1;
-    public static final sprvme cfr_renamed_91;
-    private sprooe cfr_renamed_0;
-    public static final int cfr_renamed_1 = 5;
-    public static final sprvme cfr_renamed_2;
-    public static final sprvme cfr_renamed_3;
-    public static final int cfr_renamed_4 = 4;
+public class sprvme extends sprkra {
+   private sprvme(sprooe value) {
+      this.spr_u2020_ = value;
+   }
 
-    private /* synthetic */ sprvme(sprooe sprooe2) {
-        this.cfr_renamed_0 = sprooe2;
-    }
+   private sprvme(int value) {
+      this(new sprooe((long)value));
+   }
 
-    public static sprvme cfr_renamed_23(Object arg0) {
-        if (arg0 instanceof sprvme) {
-            return (sprvme)arg0;
-        }
-        if (arg0 != null) {
-            return new sprvme(sprooe.cfr_renamed_23(arg0));
-        }
-        return null;
-    }
+   public static final int spr_u2046_ = 3;
+   public static final sprvme spr_u2122_ = new sprvme(3);
+   public static final int spr_u2021_ = 2;
+   public static final sprvme spr_u2022_ = new sprvme(2);
+   public static final sprvme spr_u00AE_ = new sprvme(6);
+   public static final int spr_u00A9_ = 0;
+   public static final int spr_u2019_ = 6;
+   public static final sprvme spr_u00B6_ = new sprvme(0);
+   public static final int spr_u201C_ = 1;
+   public static final sprvme spr_u2018_ = new sprvme(1);
+   private sprooe spr_u2020_;
+   public static final int spr_u2026_ = 5;
+   public static final sprvme spr_u203C_ = new sprvme(5);
+   public static final sprvme spr_u201D_ = new sprvme(4);
+   public static final int spr_u2031_ = 4;
 
-    @Override
-    public sprvva cfr_renamed_119() {
-        return this.cfr_renamed_0;
-    }
+   public static sprvme spr_u2531__u201C_/* $VF was: spr┱“ */(Object object) {
+      if (object instanceof sprvme) {
+         return (sprvme)object;
+      } else {
+         return object != null ? new sprvme(sprooe.spr_u2531__u201C_/* $VF was: spr┱“ */(object)) : null;
+      }
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    private /* synthetic */ sprvme(int n) {
-        this(new sprooe((long)arg0));
-        void arg0;
-    }
+   @Override
+   public sprvva spr_u201C_/* $VF was: spr“ */() {
+      return this.spr_u2020_;
+   }
 
-    static {
-        cfr_renamed_112 = new sprvme(0);
-        cfr_renamed_91 = new sprvme(1);
-        cfr_renamed_102 = new sprvme(2);
-        cfr_renamed_107 = new sprvme(3);
-        cfr_renamed_3 = new sprvme(4);
-        cfr_renamed_2 = new sprvme(5);
-        cfr_renamed_93 = new sprvme(6);
-    }
-
-    public BigInteger cfr_renamed_97() {
-        return this.cfr_renamed_0.cfr_renamed_97();
-    }
+   public BigInteger spr_u2540_/* $VF was: spr╀ */() {
+      return this.spr_u2020_.spr_u2540_/* $VF was: spr╀ */();
+   }
 }
-

@@ -1,26 +1,24 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprprh;
+/** @deprecated */
+public class sproqh extends sprprh {
+   /** @deprecated */
+   public sproqh(String s) {
+      super(s);
+   }
 
-public class sproqh
-extends sprprh {
-    public sproqh(String arg0) {
-        super(arg0);
-    }
+   /** @deprecated */
+   public sproqh(String s, byte[] abyte) {
+      super(s, abyte);
+   }
 
-    public sproqh(String arg0, byte[] arg1) {
-        super(arg0, arg1);
-    }
+   /** @deprecated */
+   public sproqh(byte[] abyte, byte[] abyte1) {
+      super(abyte, abyte1);
+   }
 
-    public sproqh(byte[] arg0, byte[] arg1) {
-        super(arg0, arg1);
-    }
-
-    public sproqh(byte[] arg0) {
-        super(arg0);
-    }
+   /** @deprecated */
+   public sproqh(byte[] abyte) {
+      super(abyte);
+   }
 }
-

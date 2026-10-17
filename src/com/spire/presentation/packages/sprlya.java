@@ -1,80 +1,75 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.spraed;
-import com.spire.presentation.packages.sprfya;
-import com.spire.presentation.packages.sprhgb;
-import com.spire.presentation.packages.sprije;
-import com.spire.presentation.packages.sprqa;
-import com.spire.presentation.packages.sprt;
-import com.spire.presentation.packages.sprta;
-import com.spire.presentation.packages.sprudb;
-import com.spire.presentation.packages.sprva;
-import com.spire.presentation.packages.sprzfb;
 import java.security.SecureRandom;
 
 public abstract class sprlya {
-    private SecureRandom cfr_renamed_1;
-    private sprije cfr_renamed_2;
-    public sprva cfr_renamed_3;
-    private sprije cfr_renamed_4;
+   private SecureRandom spr_u2026_;
+   private sprije spr_u203C_;
+   public sprva spr_u201D_;
+   private sprije spr_u2031_;
 
-    public static /* synthetic */ sprije cfr_renamed_1589(sprlya arg0) {
-        return arg0.cfr_renamed_2;
-    }
+      public sprlya(com.spire.presentation.packages.sprije arg0, com.spire.presentation.packages.sprije arg1) {
+      super();
+      this.spr_u203C_ = arg0;
+      this.spr_u2031_ = arg1;
+      com.spire.presentation.packages.sprva recoveredValue0 = com.spire.presentation.packages.sprudb.spr_u2031_;
+      this.spr_u201D_ = recoveredValue0;
+      return;
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprlya(sprije sprije2, sprije sprije3) {
-        void arg0;
-        sprlya sprlya2 = this;
-        sprlya2.cfr_renamed_2 = arg0;
-        sprlya2.cfr_renamed_4 = sprije3;
-        sprlya2.cfr_renamed_3 = sprudb.cfr_renamed_4;
-    }
 
-    public static String cfr_renamed_9(String s) {
-        int n = s.length();
-        int n2 = n - 1;
-        char[] cArray = new char[n];
-        int n3 = 3 ^ 5;
-        int n4 = n2;
-        int n5 = (3 ^ 5) << 3 ^ 4;
-        while (n4 >= 0) {
-            int n6 = n2--;
-            cArray[n6] = (char)(s.charAt(n6) ^ n5);
-            if (n2 < 0) break;
-            int n7 = n2--;
-            cArray[n7] = (char)(s.charAt(n7) ^ n3);
-            n4 = n2;
-        }
-        return new String(cArray);
-    }
+   public static String spr_u2156__u201C_/* $VF was: spr⅖“ */(String s) {
+      int l1 = (3 ^ 5) << 3 ^ 4;
+      int i2 = 3 ^ 5;
+      int j2 = s.length();
+      char[] achar1 = new char[j2];
+      boolean flag = true;
+      int j;
+      int j1 = j = j2 - 1;
+      char[] achar = achar1;
+      int k = i2;
+      int k1 = 2;
+      int l = j1;
+      int i = l1;
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprqa cfr_renamed_1588(sprhgb sprhgb2) throws sprfya {
-        void arg0;
-        sprlya sprlya2 = this;
-        sprlya sprlya3 = this;
-        sprta sprta2 = sprlya2.cfr_renamed_1582(sprlya2.cfr_renamed_2, sprlya3.cfr_renamed_4);
-        if (sprlya3.cfr_renamed_1 != null) {
-            sprta2.cfr_renamed_1217(true, new spraed((sprt)arg0, this.cfr_renamed_1));
-        } else {
-            sprta2.cfr_renamed_1217(true, (sprt)arg0);
-        }
-        return new sprzfb(this, sprta2);
-    }
+      while (l >= 0) {
+         int i1 = j;
+         char c0 = s.charAt(j);
+         j--;
+         achar[i1] = (char)(c0 ^ i);
+         if (j < 0) {
+            break;
+         }
 
-    public abstract sprta cfr_renamed_1582(sprije var1, sprije var2) throws sprfya;
+         k1 = j--;
+         achar[k1] = (char)(s.charAt(k1) ^ k);
+         l = j;
+      }
 
-    public sprlya cfr_renamed_1555(SecureRandom arg0) {
-        this.cfr_renamed_1 = arg0;
-        return this;
-    }
+      return new String(achar);
+   }
+
+   public sprqa spr_u2511__u203B_/* $VF was: spr┑※ */(sprhgb sprhgb) throws sprfya {
+      sprta sprta = this.spr_u2511__u2042_/* $VF was: spr┑⁂ */(this.spr_u203C_, this.spr_u2031_);
+      if (this.spr_u2026_ != null) {
+         boolean flag = true;
+         sprta.spr_u2510_/* $VF was: spr┐ */(true, new spraed(sprhgb, this.spr_u2026_));
+      } else {
+         sprta.spr_u2510_/* $VF was: spr┐ */(true, sprhgb);
+      }
+
+      return new sprzfb(this, sprta);
+   }
+
+   public abstract sprta spr_u2511__u2042_/* $VF was: spr┑⁂ */(sprije sprije, sprije sprije2) throws sprfya;
+
+   public sprlya spr_u2159__u2042_/* $VF was: spr⅙⁂ */(SecureRandom securerandom) {
+      this.spr_u2026_ = securerandom;
+      return this;
+   }
+
+   public static com.spire.presentation.packages.sprije spr_u252C__u2042_(com.spire.presentation.packages.sprlya arg0) {
+      com.spire.presentation.packages.sprije recoveredValue0 = arg0.spr_u203C_;
+      return recoveredValue0;
+   }
 }
-

@@ -6,6 +6,7 @@ package com.spire.presentation.packages;
 import com.spire.presentation.packages.sprabe;
 import com.spire.presentation.packages.sprbce;
 import com.spire.presentation.packages.sprbje;
+import com.spire.presentation.packages.sprcb;
 import com.spire.presentation.packages.sprcd;
 import com.spire.presentation.packages.sprcde;
 import com.spire.presentation.packages.sprceea;
@@ -51,168 +52,171 @@ import java.math.BigInteger;
 import java.util.Enumeration;
 import java.util.Hashtable;
 
+/*
+ * Illegal identifiers - consider using --renameillegalidents true
+ */
 public class sprsie {
-    public static sprvid cfr_renamed_314;
-    public static sprvid cfr_renamed_951;
-    public static sprvid cfr_renamed_84;
-    public static sprvid cfr_renamed_723;
-    public static sprvid cfr_renamed_1226;
-    public static sprvid cfr_renamed_287;
-    public static sprvid cfr_renamed_724;
-    public static sprvid cfr_renamed_953;
-    public static final Hashtable cfr_renamed_133;
-    public static sprvid cfr_renamed_185;
-    public static sprvid spr\ufe34;
-    public static sprvid cfr_renamed_82;
-    public static sprvid cfr_renamed_126;
-    public static sprvid cfr_renamed_88;
-    public static sprvid cfr_renamed_31;
-    public static sprvid cfr_renamed_272;
-    public static sprvid cfr_renamed_145;
-    public static final Hashtable cfr_renamed_114;
-    public static sprvid cfr_renamed_96;
-    public static sprvid cfr_renamed_105;
-    public static sprvid cfr_renamed_137;
-    public static sprvid cfr_renamed_79;
-    public static sprvid cfr_renamed_107;
-    public static sprvid cfr_renamed_132;
-    public static sprvid cfr_renamed_102;
-    public static sprvid cfr_renamed_93;
-    public static final Hashtable cfr_renamed_86;
-    public static sprvid cfr_renamed_152;
-    public static sprvid cfr_renamed_112;
-    public static sprvid cfr_renamed_119;
-    public static sprvid cfr_renamed_91;
-    public static sprvid cfr_renamed_0;
-    public static sprvid cfr_renamed_1;
-    public static sprvid cfr_renamed_2;
-    public static sprvid cfr_renamed_3;
-    public static sprvid cfr_renamed_4;
+    public static sprvid spr_u2327_;
+    public static sprvid spr_u232B_;
+    public static sprvid spr_u2339_;
+    public static sprvid spr_u21A0_;
+    public static sprvid spr_u233B_;
+    public static sprvid spr_u224C_;
+    public static sprvid spr_u232D_;
+    public static sprvid spr_u222E_;
+    public static final Hashtable spr_u232C_;
+    public static sprvid spr_u224B_;
+    public static sprvid spr_uFE34_;
+    public static sprvid spr_u2042_;
+    public static sprvid spr_u2030_;
+    public static sprvid spr_uFE3C_;
+    public static sprvid spr_u2023_;
+    public static sprvid spr_u2013_;
+    public static sprvid spr_uFEFF__u2014_;
+    public static final Hashtable spr_u00AC_;
+    public static sprvid spr_uFE3B_;
+    public static sprvid spr_u203B_;
+    public static sprvid spr_u00A7_;
+    public static sprvid spr_u2046_;
+    public static sprvid spr_u2122_;
+    public static sprvid spr_u2021_;
+    public static sprvid spr_u2022_;
+    public static sprvid spr_u00AE_;
+    public static final Hashtable spr_u00A9_;
+    public static sprvid spr_u2019_;
+    public static sprvid spr_u00B6_;
+    public static sprvid spr_u201C_;
+    public static sprvid spr_u2018_;
+    public static sprvid spr_u2020_;
+    public static sprvid spr_u2026_;
+    public static sprvid spr_u203C_;
+    public static sprvid spr_u201D_;
+    public static sprvid spr_u2031_;
 
-    public static String cfr_renamed_2316(sprtzd arg0) {
-        return (String)cfr_renamed_86.get(arg0);
+    public static String spr_u251A__u2031_(sprtzd arg0) {
+        return (String)spr_u00A9_.get(arg0);
     }
 
-    public static void cfr_renamed_4438(String arg0, sprtzd arg1, sprvid arg2) {
-        cfr_renamed_114.put(arg0, arg1);
-        cfr_renamed_86.put(arg1, arg0);
-        cfr_renamed_133.put(arg1, arg2);
+    public static void spr_u258E__u21AE_(String arg0, sprtzd arg1, sprvid arg2) {
+        spr_u00AC_.put(arg0, arg1);
+        spr_u00A9_.put(arg1, arg0);
+        spr_u232C_.put(arg1, arg2);
     }
 
-    public static Enumeration cfr_renamed_289() {
-        return cfr_renamed_114.keys();
+    public static Enumeration spr_u2542__u2019_() {
+        return spr_u00AC_.keys();
     }
 
-    private static /* synthetic */ sprpib cfr_renamed_3750(sprpib arg0, sprllb arg1) {
-        return arg0.cfr_renamed_1876().cfr_renamed_3751(new sprxpb(arg0, arg1)).cfr_renamed_1631();
+    private static /* synthetic */ sprpib spr_u258A__u06E9_(sprpib arg0, sprllb arg1) {
+        return arg0.spr_u2042__u203C_().spr_u2327__u2031_((sprcb)new sprxpb(arg0, arg1)).spr_u2447__u203B_();
     }
 
-    private static /* synthetic */ BigInteger cfr_renamed_4592(String arg0) {
-        return new BigInteger(1, sprmma.cfr_renamed_488(arg0));
+    private static /* synthetic */ BigInteger spr_u2503__u21C6_(String arg0) {
+        return new BigInteger(1, sprmma.spr_u250A__u201D_((String)arg0));
     }
 
     static {
-        cfr_renamed_1226 = new spreee();
-        spr\ufe34 = new sprdde();
-        cfr_renamed_185 = new sprthe();
-        cfr_renamed_3 = new sprlce();
-        cfr_renamed_314 = new sprihe();
-        cfr_renamed_91 = new sprqbe();
-        cfr_renamed_93 = new sprqae();
-        cfr_renamed_84 = new sprebe();
-        cfr_renamed_119 = new sprwee();
-        cfr_renamed_152 = new sprhce();
-        cfr_renamed_88 = new sprbce();
-        cfr_renamed_953 = new sprzce();
-        cfr_renamed_723 = new sprrde();
-        cfr_renamed_272 = new sprxke();
-        cfr_renamed_132 = new sprkje();
-        cfr_renamed_79 = new sprqfe();
-        cfr_renamed_2 = new sprpfe();
-        cfr_renamed_724 = new sprwzd();
-        cfr_renamed_145 = new sprvzd();
-        cfr_renamed_287 = new sprwie();
-        cfr_renamed_31 = new sprfde();
-        cfr_renamed_4 = new sprwhe();
-        cfr_renamed_137 = new sprtbe();
-        cfr_renamed_107 = new sprabe();
-        cfr_renamed_112 = new sprrie();
-        cfr_renamed_82 = new sprjke();
-        cfr_renamed_126 = new sprhfe();
-        cfr_renamed_951 = new sprbje();
-        cfr_renamed_1 = new sprvee();
-        cfr_renamed_0 = new sprcde();
-        cfr_renamed_102 = new sprfge();
-        cfr_renamed_96 = new sprwfe();
-        cfr_renamed_105 = new sprsge();
-        cfr_renamed_114 = new Hashtable();
-        cfr_renamed_133 = new Hashtable();
-        cfr_renamed_86 = new Hashtable();
-        sprsie.cfr_renamed_4438(sprceea.cfr_renamed_9("9r)g{&xe{"), sprcd.cfr_renamed_91, cfr_renamed_1226);
-        sprsie.cfr_renamed_4438(sprkhfa.cfr_renamed_9("\u0006Q\u0016DD\u0005GFG"), sprcd.cfr_renamed_724, spr\ufe34);
-        sprsie.cfr_renamed_4438(sprceea.cfr_renamed_9("9r)g{%re{"), sprcd.cfr_renamed_86, cfr_renamed_185);
-        sprsie.cfr_renamed_4438(sprkhfa.cfr_renamed_9("\u0006Q\u0016DD\u0006MFG"), sprcd.cfr_renamed_1, cfr_renamed_3);
-        sprsie.cfr_renamed_4438(sprceea.cfr_renamed_9("9r)g{!z|{"), sprcd.spr\ufe34, cfr_renamed_314);
-        sprsie.cfr_renamed_4438(sprkhfa.cfr_renamed_9("\u0006Q\u0016DD\u0002EFD"), sprcd.cfr_renamed_126, cfr_renamed_91);
-        sprsie.cfr_renamed_4438(sprceea.cfr_renamed_9("9r)g{!zex"), sprcd.cfr_renamed_953, cfr_renamed_93);
-        sprsie.cfr_renamed_4438(sprkhfa.cfr_renamed_9("\u0006Q\u0016DD\rG_D"), sprcd.cfr_renamed_2, cfr_renamed_84);
-        sprsie.cfr_renamed_4438(sprceea.cfr_renamed_9("9r)g{.xe{"), sprcd.cfr_renamed_723, cfr_renamed_119);
-        sprsie.cfr_renamed_4438(sprkhfa.cfr_renamed_9("\u0006Q\u0016DG\u0006A_D"), sprcd.cfr_renamed_96, cfr_renamed_152);
-        sprsie.cfr_renamed_4438(sprceea.cfr_renamed_9("9r)gx%~e{"), sprcd.cfr_renamed_133, cfr_renamed_88);
-        sprsie.cfr_renamed_4438(sprkhfa.cfr_renamed_9("\u0006Q\u0016DG\u0001C_D"), sprcd.cfr_renamed_107, cfr_renamed_953);
-        sprsie.cfr_renamed_4438(sprceea.cfr_renamed_9("9r)gx\"|e{"), sprcd.cfr_renamed_114, cfr_renamed_723);
-        sprsie.cfr_renamed_4438(sprkhfa.cfr_renamed_9("\u0006Q\u0016DF\fAFD"), sprcd.cfr_renamed_4, cfr_renamed_272);
-        sprsie.cfr_renamed_4438(sprceea.cfr_renamed_9("9r)g\u007f%{e{"), sprcd.cfr_renamed_119, cfr_renamed_132);
-        sprsie.cfr_renamed_4438(sprkhfa.cfr_renamed_9("\u0006Q\u0016@D\u0005FFD"), sprcd.cfr_renamed_31, cfr_renamed_79);
-        sprsie.cfr_renamed_4438(sprceea.cfr_renamed_9("9r)c{&yex"), sprcd.cfr_renamed_79, cfr_renamed_2);
-        sprsie.cfr_renamed_4438(sprkhfa.cfr_renamed_9("\u0006Q\u0016@D\u0007DFD"), sprcd.cfr_renamed_1226, cfr_renamed_724);
-        sprsie.cfr_renamed_4438(sprceea.cfr_renamed_9("9r)c{${ex"), sprcd.cfr_renamed_0, cfr_renamed_145);
-        sprsie.cfr_renamed_4438(sprkhfa.cfr_renamed_9("\u0006Q\u0016@D\u0002F_D"), sprcd.cfr_renamed_137, cfr_renamed_287);
-        sprsie.cfr_renamed_4438(sprceea.cfr_renamed_9("9r)c{!ye{"), sprcd.cfr_renamed_287, cfr_renamed_31);
-        sprsie.cfr_renamed_4438(sprkhfa.cfr_renamed_9("\u0006Q\u0016@D\u0002FFG"), sprcd.cfr_renamed_3, cfr_renamed_4);
-        sprsie.cfr_renamed_4438(sprceea.cfr_renamed_9("9r)c{.ye{"), sprcd.cfr_renamed_145, cfr_renamed_137);
-        sprsie.cfr_renamed_4438(sprkhfa.cfr_renamed_9("\u0006Q\u0016@D\rFFG"), sprcd.cfr_renamed_112, cfr_renamed_107);
-        sprsie.cfr_renamed_4438(sprceea.cfr_renamed_9("9r)cx$y|{"), sprcd.cfr_renamed_185, cfr_renamed_112);
-        sprsie.cfr_renamed_4438(sprkhfa.cfr_renamed_9("\u0006Q\u0016@G\u0007FFD"), sprcd.cfr_renamed_84, cfr_renamed_82);
-        sprsie.cfr_renamed_4438(sprceea.cfr_renamed_9("9r)cx$s|{"), sprcd.cfr_renamed_88, cfr_renamed_126);
-        sprsie.cfr_renamed_4438(sprkhfa.cfr_renamed_9("\u0006Q\u0016@G\fF_D"), sprcd.cfr_renamed_272, cfr_renamed_951);
-        sprsie.cfr_renamed_4438(sprceea.cfr_renamed_9("9r)cx/ye{"), sprcd.cfr_renamed_93, cfr_renamed_1);
-        sprsie.cfr_renamed_4438(sprkhfa.cfr_renamed_9("\u0006Q\u0016@A\u0004L_D"), sprcd.cfr_renamed_102, cfr_renamed_0);
-        sprsie.cfr_renamed_4438(sprceea.cfr_renamed_9("9r)c~'se{"), sprcd.cfr_renamed_82, cfr_renamed_102);
-        sprsie.cfr_renamed_4438(sprkhfa.cfr_renamed_9("\u0006Q\u0016@@\u0003D_D"), sprcd.cfr_renamed_132, cfr_renamed_96);
-        sprsie.cfr_renamed_4438(sprceea.cfr_renamed_9("9r)c\u007f {e{"), sprcd.cfr_renamed_105, cfr_renamed_105);
+        spr_u233B_ = new spreee();
+        spr_uFE34_ = new sprdde();
+        spr_u224B_ = new sprthe();
+        spr_u201D_ = new sprlce();
+        spr_u2327_ = new sprihe();
+        spr_u2018_ = new sprqbe();
+        spr_u00AE_ = new sprqae();
+        spr_u2339_ = new sprebe();
+        spr_u201C_ = new sprwee();
+        spr_u2019_ = new sprhce();
+        spr_uFE3C_ = new sprbce();
+        spr_u222E_ = new sprzce();
+        spr_u21A0_ = new sprrde();
+        spr_u2013_ = new sprxke();
+        spr_u2021_ = new sprkje();
+        spr_u2046_ = new sprqfe();
+        spr_u203C_ = new sprpfe();
+        spr_u232D_ = new sprwzd();
+        spr_uFEFF__u2014_ = new sprvzd();
+        spr_u224C_ = new sprwie();
+        spr_u2023_ = new sprfde();
+        spr_u2031_ = new sprwhe();
+        spr_u00A7_ = new sprtbe();
+        spr_u2122_ = new sprabe();
+        spr_u00B6_ = new sprrie();
+        spr_u2042_ = new sprjke();
+        spr_u2030_ = new sprhfe();
+        spr_u232B_ = new sprbje();
+        spr_u2026_ = new sprvee();
+        spr_u2020_ = new sprcde();
+        spr_u2022_ = new sprfge();
+        spr_uFE3B_ = new sprwfe();
+        spr_u203B_ = new sprsge();
+        spr_u00AC_ = new Hashtable();
+        spr_u232C_ = new Hashtable();
+        spr_u00A9_ = new Hashtable();
+        sprsie.spr_u258E__u21AE_(sprceea.spr_u2156__u201C_((String)"9r)g{&xe{"), sprcd.spr_u2018_, spr_u233B_);
+        sprsie.spr_u258E__u21AE_(sprkhfa.spr_u2156__u201C_((String)"\u0006Q\u0016DD\u0005GFG"), sprcd.spr_u232D_, spr_uFE34_);
+        sprsie.spr_u258E__u21AE_(sprceea.spr_u2156__u201C_((String)"9r)g{%re{"), sprcd.spr_u00A9_, spr_u224B_);
+        sprsie.spr_u258E__u21AE_(sprkhfa.spr_u2156__u201C_((String)"\u0006Q\u0016DD\u0006MFG"), sprcd.spr_u2026_, spr_u201D_);
+        sprsie.spr_u258E__u21AE_(sprceea.spr_u2156__u201C_((String)"9r)g{!z|{"), sprcd.spr_uFE34_, spr_u2327_);
+        sprsie.spr_u258E__u21AE_(sprkhfa.spr_u2156__u201C_((String)"\u0006Q\u0016DD\u0002EFD"), sprcd.spr_u2030_, spr_u2018_);
+        sprsie.spr_u258E__u21AE_(sprceea.spr_u2156__u201C_((String)"9r)g{!zex"), sprcd.spr_u222E_, spr_u00AE_);
+        sprsie.spr_u258E__u21AE_(sprkhfa.spr_u2156__u201C_((String)"\u0006Q\u0016DD\rG_D"), sprcd.spr_u203C_, spr_u2339_);
+        sprsie.spr_u258E__u21AE_(sprceea.spr_u2156__u201C_((String)"9r)g{.xe{"), sprcd.spr_u21A0_, spr_u201C_);
+        sprsie.spr_u258E__u21AE_(sprkhfa.spr_u2156__u201C_((String)"\u0006Q\u0016DG\u0006A_D"), sprcd.spr_uFE3B_, spr_u2019_);
+        sprsie.spr_u258E__u21AE_(sprceea.spr_u2156__u201C_((String)"9r)gx%~e{"), sprcd.spr_u232C_, spr_uFE3C_);
+        sprsie.spr_u258E__u21AE_(sprkhfa.spr_u2156__u201C_((String)"\u0006Q\u0016DG\u0001C_D"), sprcd.spr_u2122_, spr_u222E_);
+        sprsie.spr_u258E__u21AE_(sprceea.spr_u2156__u201C_((String)"9r)gx\"|e{"), sprcd.spr_u00AC_, spr_u21A0_);
+        sprsie.spr_u258E__u21AE_(sprkhfa.spr_u2156__u201C_((String)"\u0006Q\u0016DF\fAFD"), sprcd.spr_u2031_, spr_u2013_);
+        sprsie.spr_u258E__u21AE_(sprceea.spr_u2156__u201C_((String)"9r)g\u007f%{e{"), sprcd.spr_u201C_, spr_u2021_);
+        sprsie.spr_u258E__u21AE_(sprkhfa.spr_u2156__u201C_((String)"\u0006Q\u0016@D\u0005FFD"), sprcd.spr_u2023_, spr_u2046_);
+        sprsie.spr_u258E__u21AE_(sprceea.spr_u2156__u201C_((String)"9r)c{&yex"), sprcd.spr_u2046_, spr_u203C_);
+        sprsie.spr_u258E__u21AE_(sprkhfa.spr_u2156__u201C_((String)"\u0006Q\u0016@D\u0007DFD"), sprcd.spr_u233B_, spr_u232D_);
+        sprsie.spr_u258E__u21AE_(sprceea.spr_u2156__u201C_((String)"9r)c{${ex"), sprcd.spr_u2020_, spr_uFEFF__u2014_);
+        sprsie.spr_u258E__u21AE_(sprkhfa.spr_u2156__u201C_((String)"\u0006Q\u0016@D\u0002F_D"), sprcd.spr_u00A7_, spr_u224C_);
+        sprsie.spr_u258E__u21AE_(sprceea.spr_u2156__u201C_((String)"9r)c{!ye{"), sprcd.spr_u224C_, spr_u2023_);
+        sprsie.spr_u258E__u21AE_(sprkhfa.spr_u2156__u201C_((String)"\u0006Q\u0016@D\u0002FFG"), sprcd.spr_u201D_, spr_u2031_);
+        sprsie.spr_u258E__u21AE_(sprceea.spr_u2156__u201C_((String)"9r)c{.ye{"), sprcd.spr_uFEFF__u2014_, spr_u00A7_);
+        sprsie.spr_u258E__u21AE_(sprkhfa.spr_u2156__u201C_((String)"\u0006Q\u0016@D\rFFG"), sprcd.spr_u00B6_, spr_u2122_);
+        sprsie.spr_u258E__u21AE_(sprceea.spr_u2156__u201C_((String)"9r)cx$y|{"), sprcd.spr_u224B_, spr_u00B6_);
+        sprsie.spr_u258E__u21AE_(sprkhfa.spr_u2156__u201C_((String)"\u0006Q\u0016@G\u0007FFD"), sprcd.spr_u2339_, spr_u2042_);
+        sprsie.spr_u258E__u21AE_(sprceea.spr_u2156__u201C_((String)"9r)cx$s|{"), sprcd.spr_uFE3C_, spr_u2030_);
+        sprsie.spr_u258E__u21AE_(sprkhfa.spr_u2156__u201C_((String)"\u0006Q\u0016@G\fF_D"), sprcd.spr_u2013_, spr_u232B_);
+        sprsie.spr_u258E__u21AE_(sprceea.spr_u2156__u201C_((String)"9r)cx/ye{"), sprcd.spr_u00AE_, spr_u2026_);
+        sprsie.spr_u258E__u21AE_(sprkhfa.spr_u2156__u201C_((String)"\u0006Q\u0016@A\u0004L_D"), sprcd.spr_u2022_, spr_u2020_);
+        sprsie.spr_u258E__u21AE_(sprceea.spr_u2156__u201C_((String)"9r)c~'se{"), sprcd.spr_u2042_, spr_u2022_);
+        sprsie.spr_u258E__u21AE_(sprkhfa.spr_u2156__u201C_((String)"\u0006Q\u0016@@\u0003D_D"), sprcd.spr_u2021_, spr_uFE3B_);
+        sprsie.spr_u258E__u21AE_(sprceea.spr_u2156__u201C_((String)"9r)c\u007f {e{"), sprcd.spr_u203B_, spr_u203B_);
     }
 
-    public static sprfpd cfr_renamed_2102(sprtzd arg0) {
-        sprvid sprvid2 = (sprvid)cfr_renamed_133.get(arg0);
+    public static sprfpd spr_u2046__u06E9_(sprtzd arg0) {
+        sprvid sprvid2 = (sprvid)spr_u232C_.get(arg0);
         if (sprvid2 != null) {
-            return sprvid2.cfr_renamed_284();
+            return sprvid2.spr_u25D1_();
         }
         return null;
     }
 
-    public static sprtzd cfr_renamed_2103(String arg0) {
-        return (sprtzd)cfr_renamed_114.get(sprywa.cfr_renamed_425(arg0));
+    public static sprtzd spr_u215B__u2031_(String arg0) {
+        return (sprtzd)spr_u00AC_.get(sprywa.spr_u2578__u201D_((String)arg0));
     }
 
-    public static sprfpd cfr_renamed_1837(String arg0) {
-        sprtzd sprtzd2 = (sprtzd)cfr_renamed_114.get(sprywa.cfr_renamed_425(arg0));
+    public static sprfpd spr_u2507__u06E9_(String arg0) {
+        sprtzd sprtzd2 = (sprtzd)spr_u00AC_.get(sprywa.spr_u2578__u201D_((String)arg0));
         if (sprtzd2 != null) {
-            return sprsie.cfr_renamed_2102(sprtzd2);
+            return sprsie.spr_u2046__u06E9_(sprtzd2);
         }
         return null;
     }
 
-    public static /* synthetic */ BigInteger cfr_renamed_2408(String arg0) {
-        return sprsie.cfr_renamed_4592(arg0);
+    public static /* synthetic */ BigInteger spr_u2339__u2022_(String arg0) {
+        return sprsie.spr_u2503__u21C6_(arg0);
     }
 
-    public static /* synthetic */ sprpib cfr_renamed_4593(sprpib arg0) {
+    public static /* synthetic */ sprpib spr_u2440__u21C7_(sprpib arg0) {
         return arg0;
     }
 
-    public static /* synthetic */ sprpib cfr_renamed_4594(sprpib arg0, sprllb arg1) {
-        return sprsie.cfr_renamed_3750(arg0, arg1);
+    public static /* synthetic */ sprpib spr_u2531__u21C7_(sprpib arg0, sprllb arg1) {
+        return sprsie.spr_u258A__u06E9_(arg0, arg1);
     }
 }
 

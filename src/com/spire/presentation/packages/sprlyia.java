@@ -1,0 +1,11 @@
+package com.spire.presentation.packages;
+
+@sprtwa
+public final class sprlyia extends sprjeq {
+   public static final int spr_u201D_ = 48;
+   public static final int spr_u2031_ = 192;
+
+   static {
+      sprjeq.spr_u251A__u252F_/* $VF was: spr┚┯ */(new spreqia(sprlyia.class, Integer.class));
+   }
+}

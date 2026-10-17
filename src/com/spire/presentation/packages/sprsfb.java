@@ -1,20 +1,5 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprcbaa;
-import com.spire.presentation.packages.sprdbd;
-import com.spire.presentation.packages.sprdce;
-import com.spire.presentation.packages.sprfab;
-import com.spire.presentation.packages.sprj;
-import com.spire.presentation.packages.sprlva;
-import com.spire.presentation.packages.sprmke;
-import com.spire.presentation.packages.sprndb;
-import com.spire.presentation.packages.sproma;
-import com.spire.presentation.packages.sprtfb;
-import com.spire.presentation.packages.sprvva;
-import com.spire.presentation.packages.sprvxa;
 import java.io.IOException;
 import java.security.InvalidKeyException;
 import java.security.Key;
@@ -26,94 +11,126 @@ import java.security.spec.KeySpec;
 import java.security.spec.PKCS8EncodedKeySpec;
 import java.security.spec.X509EncodedKeySpec;
 
-public class sprsfb
-extends KeyFactorySpi
-implements sprj {
-    @Override
-    public PublicKey cfr_renamed_1226(sprdce arg0) throws IOException {
-        sprvxa sprvxa2 = sprvxa.cfr_renamed_23(arg0.cfr_renamed_1227());
-        return new sprndb(sprvxa2.cfr_renamed_1130(), sprvxa2.cfr_renamed_1132(), sprvxa2.cfr_renamed_1131(), sprvxa2.cfr_renamed_1133());
-    }
+public class sprsfb extends KeyFactorySpi implements sprj {
+   @Override
+   public PublicKey spr_u233B_/* $VF was: spr⌻ */(sprdce sprdce) throws IOException {
+      sprvxa sprvxa = com.spire.presentation.packages.sprvxa.spr_u2531__u201C_/* $VF was: spr┱“ */(sprdce.spr_u2156__u21A0_/* $VF was: spr⅖↠ */());
+      return new sprndb(
+         sprvxa.spr_u258D__u2046_/* $VF was: spr▍⁆ */(), sprvxa.spr_u257E__u2046_/* $VF was: spr╾⁆ */(), sprvxa.spr_u258E__u2046_/* $VF was: spr▎⁆ */(), sprvxa.spr_u233E__u2042_/* $VF was: spr⌾⁂ */()
+      );
+   }
 
-    /*
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    @Override
-    public PublicKey engineGeneratePublic(KeySpec arg0) throws InvalidKeySpecException {
-        if (arg0 instanceof sproma) {
-            return new sprndb((sproma)arg0);
-        }
-        if (!(arg0 instanceof X509EncodedKeySpec)) {
-            throw new InvalidKeySpecException(new StringBuilder().insert(0, sprcbaa.cfr_renamed_9("W`i`myl.ik{.q~gmkhkmczkal4\"")).append(arg0).append(".").toString());
-        }
-        byte[] byArray = ((X509EncodedKeySpec)arg0).getEncoded();
-        try {
-            return this.cfr_renamed_1226(sprdce.cfr_renamed_23(byArray));
-        }
-        catch (Exception exception) {
+   @Override
+   public PublicKey engineGeneratePublic(KeySpec keyspec) throws InvalidKeySpecException {
+      if (keyspec instanceof sproma) {
+         return new sprndb((sproma)keyspec);
+      }
+
+      if (keyspec instanceof X509EncodedKeySpec) {
+         byte[] abyte = ((X509EncodedKeySpec)keyspec).getEncoded();
+
+         try {
+            return this.spr_u233B_/* $VF was: spr⌻ */(sprdce.spr_u2531__u201C_/* $VF was: spr┱“ */(abyte));
+         } catch (Exception exception) {
             throw new InvalidKeySpecException(exception.toString());
-        }
-    }
+         }
+      } else {
+         throw new InvalidKeySpecException(
+            new StringBuilder().insert(0, sprcbaa.spr_u2156__u201C_/* $VF was: spr⅖“ */("W`i`myl.ik{.q~gmkhkmczkal4\"")).append(keyspec).append(".").toString()
+         );
+      }
+   }
 
-    @Override
-    public PrivateKey cfr_renamed_1228(sprmke arg0) throws IOException {
-        sprfab sprfab2 = sprfab.cfr_renamed_23(arg0.cfr_renamed_1229());
-        return new sprtfb(sprfab2.cfr_renamed_1135(), sprfab2.cfr_renamed_1136(), sprfab2.cfr_renamed_1137(), sprfab2.cfr_renamed_1138(), sprfab2.cfr_renamed_1139(), sprfab2.cfr_renamed_1134());
-    }
+   @Override
+   public PrivateKey spr_u2328_/* $VF was: spr⌨ */(sprmke sprmke) throws IOException {
+      sprfab sprfab = com.spire.presentation.packages.sprfab.spr_u2531__u201C_/* $VF was: spr┱“ */(sprmke.spr_u2518__u21C7_/* $VF was: spr┘⇇ */());
+      return new sprtfb(
+         sprfab.spr_u322D__u20DF__u2046_/* $VF was: spr㈭⃟⁆ */(),
+         sprfab.spr_u2328__u2042_/* $VF was: spr⌨⁂ */(),
+         sprfab.spr_u00AC__u2046_/* $VF was: spr¬⁆ */(),
+         sprfab.spr_u2155__u2020_/* $VF was: spr⅕† */(),
+         sprfab.spr_u2019__u2042_/* $VF was: spr’⁂ */(),
+         sprfab.spr_u322E__u20DE__uFEFF__u2014_/* $VF was: spr㈮⃞﻿— */()
+      );
+   }
 
-    public final KeySpec engineGetKeySpec(Key arg0, Class arg1) throws InvalidKeySpecException {
-        if (arg0 instanceof sprtfb) {
-            if (PKCS8EncodedKeySpec.class.isAssignableFrom(arg1)) {
-                return new PKCS8EncodedKeySpec(arg0.getEncoded());
-            }
-            if (sprlva.class.isAssignableFrom(arg1)) {
-                sprtfb sprtfb2 = (sprtfb)arg0;
-                return new sprlva(sprtfb2.cfr_renamed_1135(), sprtfb2.cfr_renamed_1136(), sprtfb2.cfr_renamed_1137(), sprtfb2.cfr_renamed_1138(), sprtfb2.cfr_renamed_1139(), sprtfb2.cfr_renamed_1134());
-            }
-        } else if (arg0 instanceof sprndb) {
-            if (X509EncodedKeySpec.class.isAssignableFrom(arg1)) {
-                return new X509EncodedKeySpec(arg0.getEncoded());
-            }
-            if (sproma.class.isAssignableFrom(arg1)) {
-                sprndb sprndb2 = (sprndb)arg0;
-                return new sproma(sprndb2.cfr_renamed_1130(), sprndb2.cfr_renamed_1132(), sprndb2.cfr_renamed_1131(), sprndb2.cfr_renamed_1133());
-            }
-        } else {
-            throw new InvalidKeySpecException(new StringBuilder().insert(0, sprdbd.cfr_renamed_9("yF_]\\XCZXMH\bGMU\bXQ\\M\u0016\b")).append(arg0.getClass()).append(".").toString());
-        }
-        throw new InvalidKeySpecException(new StringBuilder().insert(0, sprcbaa.cfr_renamed_9("W`i`myl.ik{.q~gmkhkmczkal4\"")).append(arg1).append(".").toString());
-    }
+   @Override
+   public final KeySpec engineGetKeySpec(Key key, Class oclass) throws InvalidKeySpecException {
+      if (key instanceof sprtfb) {
+         if (PKCS8EncodedKeySpec.class.isAssignableFrom(oclass)) {
+            return new PKCS8EncodedKeySpec(key.getEncoded());
+         }
 
-    /*
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    @Override
-    public PrivateKey engineGeneratePrivate(KeySpec arg0) throws InvalidKeySpecException {
-        if (arg0 instanceof sprlva) {
-            return new sprtfb((sprlva)arg0);
-        }
-        if (!(arg0 instanceof PKCS8EncodedKeySpec)) {
-            throw new InvalidKeySpecException(new StringBuilder().insert(0, sprdbd.cfr_renamed_9("}B[YX\\G^\\IL\fCIQ\f[\\MOAJAOIXACF\u0016\b")).append(arg0.getClass()).append(".").toString());
-        }
-        byte[] byArray = ((PKCS8EncodedKeySpec)arg0).getEncoded();
-        try {
-            return this.cfr_renamed_1228(sprmke.cfr_renamed_23(sprvva.cfr_renamed_184(byArray)));
-        }
-        catch (Exception exception) {
+         if (sprlva.class.isAssignableFrom(oclass)) {
+            sprtfb sprtfb = (sprtfb)key;
+            return new sprlva(
+               sprtfb.spr_u322D__u20DF__u2046_/* $VF was: spr㈭⃟⁆ */(),
+               sprtfb.spr_u2328__u2042_/* $VF was: spr⌨⁂ */(),
+               sprtfb.spr_u00AC__u2046_/* $VF was: spr¬⁆ */(),
+               sprtfb.spr_u2155__u2020_/* $VF was: spr⅕† */(),
+               sprtfb.spr_u2019__u2042_/* $VF was: spr’⁂ */(),
+               sprtfb.spr_u322E__u20DE__uFEFF__u2014_/* $VF was: spr㈮⃞﻿— */()
+            );
+         }
+      } else {
+         if (!(key instanceof sprndb)) {
+            throw new InvalidKeySpecException(
+               new StringBuilder()
+                  .insert(0, sprdbd.spr_u2156__u201C_/* $VF was: spr⅖“ */("yF_]\\XCZXMH\bGMU\bXQ\\M\u0016\b"))
+                  .append(key.getClass())
+                  .append(".")
+                  .toString()
+            );
+         }
+
+         if (X509EncodedKeySpec.class.isAssignableFrom(oclass)) {
+            return new X509EncodedKeySpec(key.getEncoded());
+         }
+
+         if (sproma.class.isAssignableFrom(oclass)) {
+            sprndb sprndb = (sprndb)key;
+            return new sproma(
+               sprndb.spr_u258D__u2046_/* $VF was: spr▍⁆ */(), sprndb.spr_u257E__u2046_/* $VF was: spr╾⁆ */(), sprndb.spr_u258E__u2046_/* $VF was: spr▎⁆ */(), sprndb.spr_u233E__u2042_/* $VF was: spr⌾⁂ */()
+            );
+         }
+      }
+
+      throw new InvalidKeySpecException(
+         new StringBuilder().insert(0, sprcbaa.spr_u2156__u201C_/* $VF was: spr⅖“ */("W`i`myl.ik{.q~gmkhkmczkal4\"")).append(oclass).append(".").toString()
+      );
+   }
+
+   @Override
+   public PrivateKey engineGeneratePrivate(KeySpec keyspec) throws InvalidKeySpecException {
+      if (keyspec instanceof sprlva) {
+         return new sprtfb((sprlva)keyspec);
+      }
+
+      if (keyspec instanceof PKCS8EncodedKeySpec) {
+         byte[] abyte = ((PKCS8EncodedKeySpec)keyspec).getEncoded();
+
+         try {
+            return this.spr_u2328_/* $VF was: spr⌨ */(sprmke.spr_u2531__u201C_/* $VF was: spr┱“ */(sprvva.spr_u25D1__u2019_/* $VF was: spr◑’ */(abyte)));
+         } catch (Exception exception) {
             throw new InvalidKeySpecException(exception.toString());
-        }
-    }
+         }
+      } else {
+         throw new InvalidKeySpecException(
+            new StringBuilder()
+               .insert(0, sprdbd.spr_u2156__u201C_/* $VF was: spr⅖“ */("}B[YX\\G^\\IL\fCIQ\f[\\MOAJAOIXACF\u0016\b"))
+               .append(keyspec.getClass())
+               .append(".")
+               .toString()
+         );
+      }
+   }
 
-    @Override
-    public final Key engineTranslateKey(Key arg0) throws InvalidKeyException {
-        if (arg0 instanceof sprtfb || arg0 instanceof sprndb) {
-            return arg0;
-        }
-        throw new InvalidKeyException(sprcbaa.cfr_renamed_9("[l}w~rapzgj\"egw\"z{~g"));
-    }
+   @Override
+   public final Key engineTranslateKey(Key key) throws InvalidKeyException {
+      if (!(key instanceof sprtfb) && !(key instanceof sprndb)) {
+         throw new InvalidKeyException(sprcbaa.spr_u2156__u201C_/* $VF was: spr⅖“ */("[l}w~rapzgj\"egw\"z{~g"));
+      } else {
+         return key;
+      }
+   }
 }
-

@@ -1,97 +1,73 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprdt;
-import com.spire.presentation.packages.sprehea;
-import com.spire.presentation.packages.sprjth;
-import com.spire.presentation.packages.sprlem;
-import com.spire.presentation.packages.sproze;
-import com.spire.presentation.packages.sprqo;
-import com.spire.presentation.packages.spruml;
 import java.security.spec.AlgorithmParameterSpec;
 import java.util.HashMap;
 import java.util.Map;
 
-public class sprwci
-implements AlgorithmParameterSpec {
-    private byte[] cfr_renamed_2;
-    private static Map cfr_renamed_3 = new HashMap();
-    private byte[] cfr_renamed_4;
+public class sprwci implements AlgorithmParameterSpec {
+   private byte[] spr_u203C_;
+   private static Map spr_u201D_ = new HashMap();
+   private byte[] spr_u2031_ = null;
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprwci(String string, byte[] byArray) {
-        this((String)arg0);
-        void arg1;
-        void arg0;
-        this.cfr_renamed_4 = new byte[byArray.length];
-        System.arraycopy(arg1, 0, this.cfr_renamed_4, 0, ((void)arg1).length);
-    }
+   public sprwci(String s, byte[] abyte) {
+      this(s);
+      byte[] abyte1 = new byte[abyte.length];
+      boolean flag = true;
+      this.spr_u2031_ = abyte1;
+      System.arraycopy(abyte, 0, this.spr_u2031_, 0, abyte.length);
+   }
 
-    public sprwci(String string) {
-        sprwci sprwci2 = this;
-        this.cfr_renamed_4 = null;
-        sprwci2.cfr_renamed_2 = null;
-        sprwci2.cfr_renamed_2 = spruml.cfr_renamed_2388(string);
-    }
+   public sprwci(String s) {
+      this.spr_u203C_ = null;
+      this.spr_u203C_ = spruml.spr_u233E__u21A1_/* $VF was: spr⌾↡ */(s);
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprwci(byte[] byArray, byte[] byArray2) {
-        this((byte[])arg0);
-        void arg1;
-        void arg0;
-        this.cfr_renamed_4 = new byte[byArray2.length];
-        System.arraycopy(arg1, 0, this.cfr_renamed_4, 0, ((void)arg1).length);
-    }
+   public sprwci(byte[] abyte, byte[] abyte1) {
+      this(abyte);
+      byte[] abyte2 = new byte[abyte1.length];
+      boolean flag = true;
+      this.spr_u2031_ = abyte2;
+      System.arraycopy(abyte1, 0, this.spr_u2031_, 0, abyte1.length);
+   }
 
-    public byte[] cfr_renamed_9207() {
-        return sproze.cfr_renamed_158(this.cfr_renamed_4);
-    }
+   public byte[] spr_u250A__u233E_/* $VF was: spr┊⌾ */() {
+      return sproze.spr_u2592__u201D_/* $VF was: spr▒” */(this.spr_u2031_);
+   }
 
-    public byte[] cfr_renamed_3345() {
-        return sproze.cfr_renamed_158(this.cfr_renamed_2);
-    }
+   public byte[] spr_u251D__uFE34_/* $VF was: spr┝︴ */() {
+      return sproze.spr_u2592__u201D_/* $VF was: spr▒” */(this.spr_u203C_);
+   }
 
-    static {
-        cfr_renamed_3.put(sprqo.cfr_renamed_145, sprjth.cfr_renamed_9("h&l"));
-        cfr_renamed_3.put(sprqo.cfr_renamed_724, sprehea.cfr_renamed_9("MIJ"));
-        cfr_renamed_3.put(sprqo.cfr_renamed_102, sprjth.cfr_renamed_9("h&n"));
-        cfr_renamed_3.put(sprqo.cfr_renamed_79, sprehea.cfr_renamed_9("MIL"));
-        cfr_renamed_3.put(sprdt.cfr_renamed_0, sprjth.cfr_renamed_9("}j_j@&w"));
-    }
+   static {
+      spr_u201D_.put(sprqo.spr_uFEFF__u2014_, sprjth.spr_u2156__u201C_/* $VF was: spr⅖“ */("h&l"));
+      spr_u201D_.put(sprqo.spr_u232D_, sprehea.spr_u2156__u201C_/* $VF was: spr⅖“ */("MIJ"));
+      spr_u201D_.put(sprqo.spr_u2022_, sprjth.spr_u2156__u201C_/* $VF was: spr⅖“ */("h&n"));
+      spr_u201D_.put(sprqo.spr_u2046_, sprehea.spr_u2156__u201C_/* $VF was: spr⅖“ */("MIL"));
+      spr_u201D_.put(sprdt.spr_u2020_, sprjth.spr_u2156__u201C_/* $VF was: spr⅖“ */("}j_j@&w"));
+   }
 
-    private static /* synthetic */ String cfr_renamed_7555(sprlem arg0) {
-        String string = (String)cfr_renamed_3.get(arg0);
-        if (string == null) {
-            throw new IllegalArgumentException(new StringBuilder().insert(0, sprehea.cfr_renamed_9("}\nc\ng\u0013fDG-L^(")).append(arg0).toString());
-        }
-        return string;
-    }
+   public sprwci(sprlem sprlem, byte[] abyte) {
+      this(spr_u251E__u233C_/* $VF was: spr┞⌼ */(sprlem));
+      this.spr_u2031_ = sproze.spr_u2592__u201D_/* $VF was: spr▒” */(abyte);
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprwci(sprlem sprlem2, byte[] byArray) {
-        this(sprwci.cfr_renamed_7555((sprlem)arg0));
-        void arg0;
-        this.cfr_renamed_4 = sproze.cfr_renamed_158(byArray);
-    }
+   public sprwci(byte[] abyte) {
+      this.spr_u203C_ = null;
+      byte[] abyte1 = new byte[abyte.length];
+      boolean flag = true;
+      this.spr_u203C_ = abyte1;
+      System.arraycopy(abyte, 0, this.spr_u203C_, 0, abyte.length);
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprwci(byte[] byArray) {
-        void arg0;
-        sprwci sprwci2 = this;
-        this.cfr_renamed_4 = null;
-        sprwci2.cfr_renamed_2 = null;
-        sprwci2.cfr_renamed_2 = new byte[byArray.length];
-        System.arraycopy(arg0, 0, this.cfr_renamed_2, 0, ((void)arg0).length);
-    }
+   private static java.lang.String spr_u251E__u233C_(com.spire.presentation.packages.sprlem arg0) {
+      java.util.Map recoveredValue0 = com.spire.presentation.packages.sprwci.spr_u201D_;
+      java.lang.Object recoveredValue1 = ((java.util.Map)(recoveredValue0)).get((java.lang.Object)(arg0));
+      java.lang.String recoveredValue2 = (java.lang.String)((java.lang.Object)(recoveredValue1));
+      java.lang.String recoveredValue3 = recoveredValue2;
+      if (!(recoveredValue2 != null)) {
+         java.lang.IllegalArgumentException recoveredValue12 = new java.lang.IllegalArgumentException((java.lang.String)((((java.lang.StringBuilder)((((java.lang.StringBuilder)((((java.lang.StringBuilder)((new java.lang.StringBuilder()))).insert((int)(0), (java.lang.String)((com.spire.presentation.packages.sprehea.spr_u2156__u201C_((java.lang.String)(("}\nc\ng\u0013fDG-L^("))))))))).append((java.lang.Object)(arg0))))).toString())));
+         throw recoveredValue12;
+      }
+      return (java.lang.String)(recoveredValue3);
+   }
 }
-

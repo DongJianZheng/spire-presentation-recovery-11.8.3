@@ -1,31 +1,22 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprddm;
-import com.spire.presentation.packages.sprldl;
-import com.spire.presentation.packages.sprlyl;
-import com.spire.presentation.packages.sprmtl;
-import com.spire.presentation.packages.sproug;
-import com.spire.presentation.packages.sprrhl;
-import com.spire.presentation.packages.sprvhm;
 import java.security.Key;
 import java.security.PrivateKey;
 import javax.crypto.Mac;
 
-public class sprqml
-extends sprrhl {
-    @Override
-    public sprmtl cfr_renamed_10683(sprddm arg0, sprddm arg1, sprvhm arg2, sproug arg3, byte[] arg4) throws sprlyl {
-        sprqml sprqml2 = this;
-        Key key = sprqml2.cfr_renamed_10722(arg0, arg1, arg2, arg3, arg4);
-        Mac mac = sprqml2.cfr_renamed_3.cfr_renamed_10702(key, arg1);
-        return new sprmtl(new sprldl(this, arg1, key, mac));
-    }
+public class sprqml extends sprrhl {
+      public com.spire.presentation.packages.sprmtl spr_u2046__u00AC_(com.spire.presentation.packages.sprddm arg0, com.spire.presentation.packages.sprddm arg1, com.spire.presentation.packages.sprvhm arg2, com.spire.presentation.packages.sproug arg3, byte[] arg4) throws com.spire.presentation.packages.sprlyl {
+      java.security.Key recoveredValue0 = ((com.spire.presentation.packages.sprqml)(this)).spr_u257E__u246B_((com.spire.presentation.packages.sprddm)(arg0), (com.spire.presentation.packages.sprddm)(arg1), (com.spire.presentation.packages.sprvhm)(arg2), (com.spire.presentation.packages.sproug)(arg3), (byte[])(arg4));
+      java.security.Key recoveredValue1 = recoveredValue0;
+      com.spire.presentation.packages.sprdul recoveredValue2 = ((com.spire.presentation.packages.sprrhl)(this)).spr_u201D_;
+      javax.crypto.Mac recoveredValue3 = ((com.spire.presentation.packages.sprdul)(recoveredValue2)).spr_u2013__u246B_((java.security.Key)(recoveredValue1), (com.spire.presentation.packages.sprddm)(arg1));
+      javax.crypto.Mac recoveredValue4 = recoveredValue3;
+      com.spire.presentation.packages.sprmtl recoveredValue8 = new com.spire.presentation.packages.sprmtl((com.spire.presentation.packages.sprsf)((new com.spire.presentation.packages.sprldl((com.spire.presentation.packages.sprqml)(this), (com.spire.presentation.packages.sprddm)(arg1), (java.security.Key)(recoveredValue1), (javax.crypto.Mac)(recoveredValue4)))));
+      return (com.spire.presentation.packages.sprmtl)(recoveredValue8);
+   }
 
-    public sprqml(PrivateKey arg0) {
-        super(arg0);
-    }
+
+   public sprqml(PrivateKey privatekey) {
+      super(privatekey);
+   }
 }
-

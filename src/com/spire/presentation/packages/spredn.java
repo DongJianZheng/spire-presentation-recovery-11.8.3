@@ -1,92 +1,99 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprco;
-import com.spire.presentation.packages.sprfdn;
-import com.spire.presentation.packages.sprnvm;
-import com.spire.presentation.packages.sproen;
-import com.spire.presentation.packages.sprszm;
-import com.spire.presentation.packages.sprxgf;
 import java.io.IOException;
 
-public class spredn
-extends sprnvm {
-    @Override
-    public int cfr_renamed_11213(boolean arg0) throws IOException {
-        spredn spredn2 = this;
-        sprxgf sprxgf2 = spredn2.cfr_renamed_4.cfr_renamed_119().cfr_renamed_4612();
-        boolean bl = spredn2.cfr_renamed_4567();
-        int n = sprxgf2.cfr_renamed_11213(bl);
-        if (bl) {
-            int n2 = n;
-            n = n2 + sproen.cfr_renamed_11275(n2);
-        }
-        return n += arg0 ? sproen.cfr_renamed_11276(this.cfr_renamed_0) : 0;
-    }
+public class spredn extends sprnvm {
+   @Override
+   public int spr_u2578__u222E_/* $VF was: spr╸∮ */(boolean i) throws IOException {
+      sprxgf sprxgf = this.spr_u2031_.spr_u201C_/* $VF was: spr“ */().spr_u06E9__u201D_/* $VF was: spr۩” */();
+      boolean flag = this.spr_u2546__u222B_/* $VF was: spr╆∫ */();
+      int j = sprxgf.spr_u2578__u222E_/* $VF was: spr╸∮ */(flag);
+      if (flag) {
+         j += sproen.spr_u215F__u2501_/* $VF was: spr⅟━ */(j);
+      }
 
-    @Override
-    public boolean cfr_renamed_11277() {
-        return this.cfr_renamed_4567() || this.cfr_renamed_4.cfr_renamed_119().cfr_renamed_4612().cfr_renamed_11277();
-    }
+      int k;
+      return k = j + (i ? sproen.spr_u252F__u2502_/* $VF was: spr┯│ */(this.spr_u2020_) : 0);
+   }
 
-    @Override
-    public sprszm cfr_renamed_11278(sprxgf arg0) {
-        return new sprfdn(arg0);
-    }
+   @Override
+   public boolean spr_u25CD__u222D_/* $VF was: spr◍∭ */() {
+      return this.spr_u2546__u222B_/* $VF was: spr╆∫ */() || this.spr_u2031_.spr_u201C_/* $VF was: spr“ */().spr_u06E9__u201D_/* $VF was: spr۩” */().spr_u25CD__u222D_/* $VF was: spr◍∭ */();
+   }
 
-    public spredn(boolean arg0, int arg1, int arg2, sprco arg3) {
-        super(arg0, arg1, arg2, arg3);
-    }
+   @Override
+   public sprszm spr_u3004__u2502_/* $VF was: spr〄│ */(sprxgf sprxgf) {
+      return new sprfdn(sprxgf);
+   }
 
-    @Override
-    public sprnvm cfr_renamed_11279(int arg0, int arg1) {
-        return new spredn(this.cfr_renamed_112, arg0, arg1, this.cfr_renamed_4);
-    }
+   
 
-    public spredn(int arg0, int arg1, int arg2, sprco arg3) {
-        super(arg0, arg1, arg2, arg3);
-    }
+   @Override
+   public sprnvm spr_u2534__u2502_/* $VF was: spr┴│ */(int i, int j) {
+      return new spredn(this.spr_u00B6_, i, j, this.spr_u2031_);
+   }
 
-    public spredn(int arg0, sprco arg1) {
-        super(true, arg0, arg1);
-    }
+   
 
-    @Override
-    public void cfr_renamed_11218(sproen arg0, boolean arg1) throws IOException {
-        spredn spredn2 = this;
-        sprxgf sprxgf2 = spredn2.cfr_renamed_4.cfr_renamed_119().cfr_renamed_4612();
-        boolean bl = spredn2.cfr_renamed_4567();
-        if (arg1) {
-            int n = this.cfr_renamed_119;
-            if (bl || sprxgf2.cfr_renamed_11277()) {
-                n |= 0x20;
-            }
-            arg0.cfr_renamed_11280(true, n, this.cfr_renamed_0);
-        }
-        if (bl) {
-            arg0.cfr_renamed_11281(sprxgf2.cfr_renamed_11213(true));
-        }
-        sprxgf2.cfr_renamed_11218(arg0.cfr_renamed_4785(), bl);
-    }
+   
 
-    public spredn(int arg0, int arg1, sprco arg2) {
-        super(true, arg0, arg1, arg2);
-    }
+   @Override
+   public void spr_u25A2__u222D_/* $VF was: spr▢∭ */(sproen sproen, boolean i) throws IOException {
+      sprxgf sprxgf = this.spr_u2031_.spr_u201C_/* $VF was: spr“ */().spr_u06E9__u201D_/* $VF was: spr۩” */();
+      boolean flag = this.spr_u2546__u222B_/* $VF was: spr╆∫ */();
+      if (i) {
+         int j = this.spr_u201C_;
+         if (flag || sprxgf.spr_u25CD__u222D_/* $VF was: spr◍∭ */()) {
+            j |= 32;
+         }
 
-    @Override
-    public sprxgf cfr_renamed_4612() {
-        return this;
-    }
+         sproen.spr_u2154__u2502_/* $VF was: spr⅔│ */(true, j, this.spr_u2020_);
+      }
 
-    public spredn(boolean arg0, int arg1, sprco arg2) {
-        super(arg0, arg1, arg2);
-    }
+      if (flag) {
+         sproen.spr_u2531__u2502_/* $VF was: spr┱│ */(sprxgf.spr_u2578__u222E_/* $VF was: spr╸∮ */(true));
+      }
 
-    @Override
-    public String cfr_renamed_11282() {
-        return "DL";
-    }
+      sprxgf.spr_u25A2__u222D_/* $VF was: spr▢∭ */(sproen.spr_u00A9__u222B_/* $VF was: spr©∫ */(), flag);
+   }
+
+   
+
+   @Override
+   public sprxgf spr_u06E9__u201D_/* $VF was: spr۩” */() {
+      return this;
+   }
+
+   
+
+   @Override
+   public String spr_u2532__u2502_/* $VF was: spr┲│ */() {
+      return "DL";
+   }
+
+
+   public spredn(boolean arg0, int arg1, int arg2, com.spire.presentation.packages.sprco arg3) {
+      super((boolean)(arg0), (int)(arg1), (int)(arg2), (com.spire.presentation.packages.sprco)(arg3));
+      return;
+   }
+
+   public spredn(int arg0, int arg1, int arg2, com.spire.presentation.packages.sprco arg3) {
+      super((int)(arg0), (int)(arg1), (int)(arg2), (com.spire.presentation.packages.sprco)(arg3));
+      return;
+   }
+
+   public spredn(int arg0, com.spire.presentation.packages.sprco arg1) {
+      super((boolean)(((1 & 1) != 0)), (int)(arg0), (com.spire.presentation.packages.sprco)(arg1));
+      return;
+   }
+
+   public spredn(int arg0, int arg1, com.spire.presentation.packages.sprco arg2) {
+      super((boolean)(((1 & 1) != 0)), (int)(arg0), (int)(arg1), (com.spire.presentation.packages.sprco)(arg2));
+      return;
+   }
+
+   public spredn(boolean arg0, int arg1, com.spire.presentation.packages.sprco arg2) {
+      super((boolean)(arg0), (int)(arg1), (com.spire.presentation.packages.sprco)(arg2));
+      return;
+   }
 }
-

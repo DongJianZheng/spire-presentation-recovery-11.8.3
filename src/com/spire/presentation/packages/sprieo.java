@@ -1,33 +1,23 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprioo;
-import com.spire.presentation.packages.sprpln;
-import com.spire.presentation.packages.sprrt;
-import com.spire.presentation.packages.sprtea;
-
 @sprtea
-public abstract class sprieo
-implements sprrt {
-    private int cfr_renamed_4;
+public abstract class sprieo implements sprrt {
+   private int spr_u2031_;
 
-    @Override
-    public int cfr_renamed_12977() {
-        return this.cfr_renamed_4;
-    }
+   @Override
+   public int spr_u2157__u00AC_/* $VF was: spr⅗¬ */() {
+      return this.spr_u2031_;
+   }
 
-    @Override
-    public void cfr_renamed_16244(int arg0) {
-        this.cfr_renamed_4 = arg0;
-    }
+   @Override
+   public void spr_u2555__u00A9_/* $VF was: spr╕© */(int i) {
+      this.spr_u2031_ = i;
+   }
 
-    @Override
-    public int cfr_renamed_324() {
-        return 1;
-    }
+   @Override
+   public int spr_u2583_/* $VF was: spr▃ */() {
+      return 1;
+   }
 
-    public abstract sprpln cfr_renamed_16280(sprioo var1);
+   public abstract sprpln spr_u2156__u250F_/* $VF was: spr⅖┏ */(sprioo sprioo);
 }
-

@@ -1,57 +1,57 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
-
-import com.spire.presentation.packages.sprtea;
 
 @sprtea
 public final class sprmro {
-    public short cfr_renamed_2;
-    public short cfr_renamed_3;
-    public short cfr_renamed_4;
+   public short spr_u203C_;
+   public short spr_u201D_;
+   public short spr_u2031_;
 
-    public static sprmro cfr_renamed_18031(short[] arg0, int arg1) {
-        int n = arg1 * 3;
-        return new sprmro(arg0[n], arg0[n + 1], arg0[n + 2]);
-    }
+   public static sprmro spr_u2013__u251B_/* $VF was: spr–┛ */(short[] ashort, int i) {
+      int j = i * 3;
+      return new sprmro(ashort[j], ashort[j + 1], ashort[j + 2]);
+   }
 
-    public sprmro(int arg0, int arg1, int arg2) {
-        this((short)arg0, (short)arg1, (short)arg2);
-    }
+   public sprmro(int i, int j, int k) {
+      this((short)i, (short)j, (short)k);
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprmro(short s, short s2, short s3) {
-        void arg1;
-        void arg0;
-        sprmro sprmro2 = this;
-        this.cfr_renamed_3 = arg0;
-        sprmro2.cfr_renamed_4 = arg1;
-        sprmro2.cfr_renamed_2 = s3;
-    }
+   public sprmro(short i, short j, short k) {
+      this.spr_u201D_ = (short)i;
+      this.spr_u2031_ = (short)j;
+      this.spr_u203C_ = (short)k;
+   }
 
-    public sprmro() {
-    }
+   public sprmro() {
+   }
 
-    public static String cfr_renamed_9(String s) {
-        int n = s.length();
-        int n2 = n - 1;
-        char[] cArray = new char[n];
-        int n3 = (3 ^ 5) << 3 ^ 4;
-        int cfr_ignored_0 = (3 ^ 5) << 4 ^ (2 << 2 ^ 3);
-        int n4 = n2;
-        int n5 = (2 ^ 5) << 4 ^ (3 ^ 5) << 1;
-        while (n4 >= 0) {
-            int n6 = n2--;
-            cArray[n6] = (char)(s.charAt(n6) ^ n5);
-            if (n2 < 0) break;
-            int n7 = n2--;
-            cArray[n7] = (char)(s.charAt(n7) ^ n3);
-            n4 = n2;
-        }
-        return new String(cArray);
-    }
+   public static String spr_u2156__u201C_/* $VF was: spr⅖“ */(String s) {
+      int k1 = (2 ^ 5) << 4 ^ (3 ^ 5) << 1;
+      int l1 = (3 ^ 5) << 4 ^ 2 << 2 ^ 3;
+      int i2 = (3 ^ 5) << 3 ^ 4;
+      int j2 = s.length();
+      char[] achar1 = new char[j2];
+      boolean flag = true;
+      int j;
+      int i1 = j = j2 - 1;
+      char[] achar = achar1;
+      int k = i2;
+      int l = i1;
+      int i = k1;
+
+      while (l >= 0) {
+         l1 = j;
+         int j1 = s.charAt(j);
+         j--;
+         achar[l1] = (char)(j1 ^ i);
+         if (j < 0) {
+            break;
+         }
+
+         j1 = j--;
+         achar[j1] = (char)(s.charAt(j1) ^ k);
+         l = j;
+      }
+
+      return new String(achar);
+   }
 }
-

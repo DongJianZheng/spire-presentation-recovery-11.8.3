@@ -1,27 +1,14 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprtrk;
+public class sprctk extends sprtrk {
+   private int spr_u2031_;
 
-public class sprctk
-extends sprtrk {
-    private int cfr_renamed_4;
+   public sprctk(byte[] abyte, byte[] abyte1, int i, int j) {
+      super(abyte, abyte1, i);
+      this.spr_u2031_ = j;
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprctk(byte[] byArray, byte[] byArray2, int n, int n2) {
-        super((byte[])arg0, (byte[])arg1, (int)arg2);
-        void arg2;
-        void arg1;
-        void arg0;
-        this.cfr_renamed_4 = n2;
-    }
-
-    public int cfr_renamed_2098() {
-        return this.cfr_renamed_4;
-    }
+   public int spr_u2539__u2030_/* $VF was: spr┹‰ */() {
+      return this.spr_u2031_;
+   }
 }
-

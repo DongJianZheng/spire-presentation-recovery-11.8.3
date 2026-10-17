@@ -1,42 +1,34 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
-
-import com.spire.presentation.packages.sprbj;
-import com.spire.presentation.packages.sprtea;
-import com.spire.presentation.packages.spryye;
 
 @sprtea
 public class sprsil {
-    private spryye cfr_renamed_3;
-    private spryye cfr_renamed_4;
+   private spryye spr_u201D_;
+   private spryye spr_u2031_;
 
-    public spryye cfr_renamed_1225() {
-        return this.cfr_renamed_4;
-    }
+   public spryye spr_u252B_/* $VF was: spr┫ */() {
+      return this.spr_u2031_;
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprsil(spryye spryye2, spryye spryye3) {
-        void arg0;
-        sprsil sprsil2 = this;
-        sprsil2.cfr_renamed_3 = arg0;
-        sprsil2.cfr_renamed_4 = spryye3;
-    }
+      public sprsil(com.spire.presentation.packages.spryye arg0, com.spire.presentation.packages.spryye arg1) {
+      super();
+      this.spr_u201D_ = arg0;
+      this.spr_u2031_ = arg1;
+      return;
+   }
 
-    public spryye cfr_renamed_1224() {
-        return this.cfr_renamed_3;
-    }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprsil(sprbj sprbj2, sprbj sprbj3) {
-        void arg1;
-        this.cfr_renamed_3 = (spryye)sprbj2;
-        this.cfr_renamed_4 = (spryye)arg1;
-    }
+   public spryye spr_u2155_/* $VF was: spr⅕ */() {
+      return this.spr_u201D_;
+   }
+
+   /** @deprecated */
+      public sprsil(com.spire.presentation.packages.sprbj arg0, com.spire.presentation.packages.sprbj arg1) {
+      super();
+      com.spire.presentation.packages.spryye recoveredValue0 = (com.spire.presentation.packages.spryye)((java.lang.Object)(arg0));
+      this.spr_u201D_ = recoveredValue0;
+      com.spire.presentation.packages.spryye recoveredValue1 = (com.spire.presentation.packages.spryye)((java.lang.Object)(arg1));
+      this.spr_u2031_ = recoveredValue1;
+      return;
+   }
+
 }
-

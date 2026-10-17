@@ -1,115 +1,108 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.spresca;
-import com.spire.presentation.packages.sprgdp;
-import com.spire.presentation.packages.sprgeja;
-import com.spire.presentation.packages.sprghp;
-import com.spire.presentation.packages.sprhlp;
-import com.spire.presentation.packages.sprpip;
-import com.spire.presentation.packages.sprpln;
-import com.spire.presentation.packages.sprqgp;
-import com.spire.presentation.packages.sprru;
-import com.spire.presentation.packages.sprrw;
-import com.spire.presentation.packages.sprtea;
-import com.spire.presentation.packages.sprvnn;
-import com.spire.presentation.packages.sprwbp;
-import com.spire.presentation.packages.spryvm;
-import com.spire.presentation.packages.spryx;
-import com.spire.presentation.packages.sprzx;
-
 @sprtea
-public class spriwm
-implements sprzx {
-    private spryx cfr_renamed_3;
-    private sprpln cfr_renamed_4;
+public class spriwm implements sprzx {
+   private spryx spr_u201D_;
+   private sprpln spr_u2031_;
 
-    public void cfr_renamed_11665() {
-    }
+   public void spr_u215D__u2122_/* $VF was: spr⅝™ */() {
+   }
 
-    public void cfr_renamed_12497(Object arg0) {
-        this.cfr_renamed_4 = (sprpln)arg0;
-    }
+   public void spr_u2026__u2506_/* $VF was: spr…┆ */(Object object) {
+      this.spr_u2031_ = (sprpln)object;
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public spriwm(int n, sprwbp sprwbp2, sprwbp sprwbp3) {
-        void arg2;
-        void arg1;
-        void arg0;
-        spriwm spriwm2 = this;
-        spriwm2.cfr_renamed_4 = new sprhlp((int)arg0, (sprwbp)arg1, (sprwbp)arg2);
-    }
+      public spriwm(int arg0, com.spire.presentation.packages.sprwbp arg1, com.spire.presentation.packages.sprwbp arg2) {
+      super();
+      com.spire.presentation.packages.sprhlp recoveredValue1 = new com.spire.presentation.packages.sprhlp((int)(arg0), (com.spire.presentation.packages.sprwbp)(arg1), (com.spire.presentation.packages.sprwbp)(arg2));
+      this.spr_u2031_ = recoveredValue1;
+      return;
+   }
 
-    @Override
-    public Object cfr_renamed_12496() {
-        return this.cfr_renamed_4;
-    }
 
-    /*
-     * WARNING - void declaration
-     */
-    public spriwm(byte[] byArray, sprqgp sprqgp2) {
-        void arg1;
-        void arg0;
-        this.cfr_renamed_4 = new sprpip((byte[])arg0);
-        spresca.cfr_renamed_11777(this.cfr_renamed_4, sprpip.class).cfr_renamed_12643((sprqgp)arg1);
-    }
+   @Override
+   public Object spr_u21A0__u00AC_/* $VF was: spr↠¬ */() {
+      return this.spr_u2031_;
+   }
 
-    public spriwm(spryx arg0, double arg1) {
-        this.cfr_renamed_3 = arg0;
-        if (this.cfr_renamed_3 instanceof sprvnn) {
-            spriwm spriwm2 = this;
-            spriwm2.cfr_renamed_4 = new sprghp(spryvm.cfr_renamed_12601(arg0, arg1));
+      public spriwm(byte[] arg0, com.spire.presentation.packages.sprqgp arg1) {
+      super();
+      com.spire.presentation.packages.sprpip recoveredValue1 = new com.spire.presentation.packages.sprpip((byte[])(arg0));
+      this.spr_u2031_ = recoveredValue1;
+      com.spire.presentation.packages.sprpln recoveredValue2 = ((com.spire.presentation.packages.spriwm)(this)).spr_u2031_;
+      java.lang.Class recoveredValue3 = com.spire.presentation.packages.sprpip.class;
+      java.lang.Object recoveredValue4 = com.spire.presentation.packages.spresca.spr_u2527__u2158_((java.lang.Object)(recoveredValue2), (java.lang.Class)(recoveredValue3));
+      com.spire.presentation.packages.sprpip recoveredValue5 = (com.spire.presentation.packages.sprpip)((java.lang.Object)(recoveredValue4));
+      ((com.spire.presentation.packages.sprpip)(recoveredValue5)).spr_u2523__u250B_((com.spire.presentation.packages.sprqgp)(arg1));
+      return;
+   }
+
+
+      public spriwm(com.spire.presentation.packages.spryx arg0, double arg1) {
+      super();
+      this.spr_u201D_ = arg0;
+      boolean recoveredValue0 = ((java.lang.Object)(arg0) instanceof com.spire.presentation.packages.sprvnn);
+      if (!((recoveredValue0 ? 1 : 0) == 0)) {
+         com.spire.presentation.packages.sprghp recoveredValue3 = new com.spire.presentation.packages.sprghp((com.spire.presentation.packages.sprwbp)((com.spire.presentation.packages.spryvm.spr_u21AE__u2506_((com.spire.presentation.packages.spryx)(arg0), (double)(arg1)))));
+         this.spr_u2031_ = recoveredValue3;
+         return;
+      }
+      java.lang.UnsupportedOperationException recoveredValue5 = new java.lang.UnsupportedOperationException();
+      throw recoveredValue5;
+   }
+
+
+   @Override
+   public void spr_u203C__u00AC_/* $VF was: spr‼¬ */(sprru sprru, float f, float f1) {
+      throw new UnsupportedOperationException();
+   }
+
+      public spriwm(com.spire.presentation.packages.spryx arg0, double arg1, com.spire.presentation.packages.sprrw arg2) {
+      super();
+      this.spr_u201D_ = arg0;
+      boolean recoveredValue0 = ((java.lang.Object)(arg0) instanceof com.spire.presentation.packages.sprwbp);
+      if ((recoveredValue0 ? 1 : 0) == 0) {
+         boolean recoveredValue1 = ((java.lang.Object)(arg0) instanceof com.spire.presentation.packages.sprvnn);
+         if (!((recoveredValue1 ? 1 : 0) == 0)) {
+            com.spire.presentation.packages.sprghp recoveredValue4 = new com.spire.presentation.packages.sprghp((com.spire.presentation.packages.sprwbp)((com.spire.presentation.packages.spryvm.spr_u21AE__u2506_((com.spire.presentation.packages.spryx)(arg0), (double)(arg1)))));
+            this.spr_u2031_ = recoveredValue4;
             return;
-        }
-        throw new UnsupportedOperationException();
-    }
-
-    @Override
-    public void cfr_renamed_12605(sprru arg0, float arg1, float arg2) {
-        throw new UnsupportedOperationException();
-    }
-
-    public spriwm(spryx arg0, double arg1, sprrw arg2) {
-        this.cfr_renamed_3 = arg0;
-        if (this.cfr_renamed_3 instanceof sprwbp) {
-            spriwm spriwm2 = this;
-            spriwm2.cfr_renamed_4 = new sprghp(spryvm.cfr_renamed_12601(arg0, arg1));
-        }
-        if (arg0 instanceof sprvnn) {
-            this.cfr_renamed_4 = new sprghp(spryvm.cfr_renamed_12601(arg0, arg1));
+         }
+         java.lang.UnsupportedOperationException recoveredValue6 = new java.lang.UnsupportedOperationException();
+         throw recoveredValue6;
+      } else {
+         com.spire.presentation.packages.sprghp recoveredValue9 = new com.spire.presentation.packages.sprghp((com.spire.presentation.packages.sprwbp)((com.spire.presentation.packages.spryvm.spr_u21AE__u2506_((com.spire.presentation.packages.spryx)(arg0), (double)(arg1)))));
+         this.spr_u2031_ = recoveredValue9;
+         boolean recoveredValue10 = ((java.lang.Object)(arg0) instanceof com.spire.presentation.packages.sprvnn);
+         if (!((recoveredValue10 ? 1 : 0) == 0)) {
+            com.spire.presentation.packages.sprghp recoveredValue13 = new com.spire.presentation.packages.sprghp((com.spire.presentation.packages.sprwbp)((com.spire.presentation.packages.spryvm.spr_u21AE__u2506_((com.spire.presentation.packages.spryx)(arg0), (double)(arg1)))));
+            this.spr_u2031_ = recoveredValue13;
             return;
-        }
-        throw new UnsupportedOperationException();
-    }
+         }
+         java.lang.UnsupportedOperationException recoveredValue15 = new java.lang.UnsupportedOperationException();
+         throw recoveredValue15;
+      }
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public spriwm(sprgeja sprgeja2, sprwbp sprwbp2, sprwbp sprwbp3) {
-        void arg2;
-        void arg1;
-        void arg0;
-        spriwm spriwm2 = this;
-        spriwm2.cfr_renamed_4 = new sprgdp((sprgeja)arg0, (sprwbp)arg1, (sprwbp)arg2);
-    }
 
-    /*
-     * WARNING - void declaration
-     */
-    public spriwm(sprgdp sprgdp2) {
-        void arg0;
-        spriwm spriwm2 = this;
-        spriwm2.cfr_renamed_4 = new sprgdp(arg0.cfr_renamed_12644(), arg0.cfr_renamed_12645(), arg0.cfr_renamed_12646());
-    }
+      public spriwm(com.spire.presentation.packages.sprgeja arg0, com.spire.presentation.packages.sprwbp arg1, com.spire.presentation.packages.sprwbp arg2) {
+      super();
+      com.spire.presentation.packages.sprgdp recoveredValue1 = new com.spire.presentation.packages.sprgdp((com.spire.presentation.packages.sprgeja)(arg0), (com.spire.presentation.packages.sprwbp)(arg1), (com.spire.presentation.packages.sprwbp)(arg2));
+      this.spr_u2031_ = recoveredValue1;
+      return;
+   }
 
-    @Override
-    public spryx cfr_renamed_12606() {
-        return this.cfr_renamed_3;
-    }
+
+      public spriwm(com.spire.presentation.packages.sprgdp arg0) {
+      super();
+      com.spire.presentation.packages.sprgdp recoveredValue4 = new com.spire.presentation.packages.sprgdp((com.spire.presentation.packages.sprgeja)((((com.spire.presentation.packages.sprgdp)(arg0)).spr_u2534__u2026_())), (com.spire.presentation.packages.sprwbp)((((com.spire.presentation.packages.sprgdp)(arg0)).spr_u2545__u2520_())), (com.spire.presentation.packages.sprwbp)((((com.spire.presentation.packages.sprgdp)(arg0)).spr_u2556__u2527_())));
+      this.spr_u2031_ = recoveredValue4;
+      return;
+   }
+
+
+   @Override
+   public spryx spr_u2121__uFEFF__u2014_/* $VF was: spr℡﻿— */() {
+      return this.spr_u201D_;
+   }
 }
-

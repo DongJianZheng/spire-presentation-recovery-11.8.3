@@ -1,58 +1,76 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
-
-import com.spire.presentation.packages.sprdln;
-import com.spire.presentation.packages.sprekn;
-import com.spire.presentation.packages.sprovja;
-import com.spire.presentation.packages.sprsjn;
-import com.spire.presentation.packages.sprtea;
-import com.spire.presentation.packages.sprwvn;
-import java.util.ArrayList;
 
 @sprtea
 public class sprakn {
-    private float[] cfr_renamed_0;
-    private float[] cfr_renamed_1;
-    private Byte[] cfr_renamed_2;
-    private sprekn[] cfr_renamed_3;
-    private float[] cfr_renamed_4;
+   private float[] spr_u2020_;
+   private float[] spr_u2026_;
+   private Byte[] spr_u203C_;
+   private sprekn[] spr_u201D_;
+   private float[] spr_u2031_;
 
-    /*
-     * WARNING - void declaration
-     */
-    private /* synthetic */ sprakn(sprdln sprdln2) {
-        void arg0;
-        this.cfr_renamed_4 = sprovja.cfr_renamed_13717((ArrayList)sprwvn.cfr_renamed_13437(sprdln2.cfr_renamed_13718()));
-        this.cfr_renamed_1 = sprovja.cfr_renamed_13717((ArrayList)sprwvn.cfr_renamed_13437(arg0.cfr_renamed_13719()));
-        this.cfr_renamed_0 = sprovja.cfr_renamed_13717((ArrayList)sprwvn.cfr_renamed_13437(arg0.cfr_renamed_13720()));
-        this.cfr_renamed_3 = (sprekn[])sprovja.cfr_renamed_13436((ArrayList)sprwvn.cfr_renamed_13437(arg0.cfr_renamed_13721()), sprekn.class);
-        this.cfr_renamed_2 = (Byte[])sprovja.cfr_renamed_13436((ArrayList)sprwvn.cfr_renamed_13437(arg0.cfr_renamed_13722()), Byte.class);
-    }
+   public static Byte[] spr_u2508__u2509_(sprakn arg0) {
+      return arg0.spr_u203C_;
+   }
 
-    public static /* synthetic */ Byte[] cfr_renamed_13723(sprakn arg0) {
-        return arg0.cfr_renamed_2;
-    }
+   public static float[] spr_u2102__u2508_(com.spire.presentation.packages.sprakn arg0) {
+      float[] recoveredValue0 = arg0.spr_u2026_;
+      return recoveredValue0;
+   }
 
-    public static /* synthetic */ float[] cfr_renamed_13724(sprakn arg0) {
-        return arg0.cfr_renamed_1;
-    }
+   public static float[] spr_u00B6__u250A_(com.spire.presentation.packages.sprakn arg0) {
+      float[] recoveredValue0 = arg0.spr_u2020_;
+      return recoveredValue0;
+   }
 
-    public static /* synthetic */ float[] cfr_renamed_13725(sprakn arg0) {
-        return arg0.cfr_renamed_0;
-    }
+   public static float[] spr_u322D__u20DF__u2509_(com.spire.presentation.packages.sprakn arg0) {
+      float[] recoveredValue0 = arg0.spr_u2031_;
+      return recoveredValue0;
+   }
 
-    public /* synthetic */ sprakn(sprdln arg0, sprsjn arg1) {
-        this(arg0);
-    }
+   public static com.spire.presentation.packages.sprekn[] spr_u222B__u2509_(com.spire.presentation.packages.sprakn arg0) {
+      com.spire.presentation.packages.sprekn[] recoveredValue0 = arg0.spr_u201D_;
+      return recoveredValue0;
+   }
 
-    public static /* synthetic */ float[] cfr_renamed_13726(sprakn arg0) {
-        return arg0.cfr_renamed_4;
-    }
 
-    public static /* synthetic */ sprekn[] cfr_renamed_13727(sprakn arg0) {
-        return arg0.cfr_renamed_3;
-    }
+   private sprakn(com.spire.presentation.packages.sprdln arg0) {
+      super();
+      com.spire.presentation.packages.sprwvn recoveredValue0 = ((com.spire.presentation.packages.sprdln)(arg0)).spr_u232C__u2509_();
+      java.util.List recoveredValue1 = com.spire.presentation.packages.sprwvn.spr_u233C__u2510_((com.spire.presentation.packages.sprwvn)(recoveredValue0));
+      java.util.ArrayList recoveredValue2 = (java.util.ArrayList)((java.lang.Object)(recoveredValue1));
+      float[] recoveredValue3 = com.spire.presentation.packages.sprovja.spr_u2591__u2444__uFEFF__u2014_((java.util.ArrayList)(recoveredValue2));
+      this.spr_u2031_ = recoveredValue3;
+      com.spire.presentation.packages.sprwvn recoveredValue4 = ((com.spire.presentation.packages.sprdln)(arg0)).spr_u2019__u250A_();
+      java.util.List recoveredValue5 = com.spire.presentation.packages.sprwvn.spr_u233C__u2510_((com.spire.presentation.packages.sprwvn)(recoveredValue4));
+      java.util.ArrayList recoveredValue6 = (java.util.ArrayList)((java.lang.Object)(recoveredValue5));
+      float[] recoveredValue7 = com.spire.presentation.packages.sprovja.spr_u2591__u2444__uFEFF__u2014_((java.util.ArrayList)(recoveredValue6));
+      this.spr_u2026_ = recoveredValue7;
+      com.spire.presentation.packages.sprwvn recoveredValue8 = ((com.spire.presentation.packages.sprdln)(arg0)).spr_u258A__u2509_();
+      java.util.List recoveredValue9 = com.spire.presentation.packages.sprwvn.spr_u233C__u2510_((com.spire.presentation.packages.sprwvn)(recoveredValue8));
+      java.util.ArrayList recoveredValue10 = (java.util.ArrayList)((java.lang.Object)(recoveredValue9));
+      float[] recoveredValue11 = com.spire.presentation.packages.sprovja.spr_u2591__u2444__uFEFF__u2014_((java.util.ArrayList)(recoveredValue10));
+      this.spr_u2020_ = recoveredValue11;
+      com.spire.presentation.packages.sprwvn recoveredValue12 = ((com.spire.presentation.packages.sprdln)(arg0)).spr_u2503__u2509_();
+      java.util.List recoveredValue13 = com.spire.presentation.packages.sprwvn.spr_u233C__u2510_((com.spire.presentation.packages.sprwvn)(recoveredValue12));
+      java.util.ArrayList recoveredValue14 = (java.util.ArrayList)((java.lang.Object)(recoveredValue13));
+      java.lang.Class recoveredValue15 = com.spire.presentation.packages.sprekn.class;
+      java.lang.Object[] recoveredValue16 = com.spire.presentation.packages.sprovja.spr_u2509__u2444__uFEFF__u2014_((java.util.ArrayList)(recoveredValue14), (java.lang.Class)(recoveredValue15));
+      com.spire.presentation.packages.sprekn[] recoveredValue17 = (com.spire.presentation.packages.sprekn[])((java.lang.Object)(recoveredValue16));
+      com.spire.presentation.packages.sprekn[] recoveredValue18 = (com.spire.presentation.packages.sprekn[])((java.lang.Object)(recoveredValue17));
+      this.spr_u201D_ = recoveredValue18;
+      com.spire.presentation.packages.sprwvn recoveredValue19 = ((com.spire.presentation.packages.sprdln)(arg0)).spr_u2247__u2509_();
+      java.util.List recoveredValue20 = com.spire.presentation.packages.sprwvn.spr_u233C__u2510_((com.spire.presentation.packages.sprwvn)(recoveredValue19));
+      java.util.ArrayList recoveredValue21 = (java.util.ArrayList)((java.lang.Object)(recoveredValue20));
+      java.lang.Class recoveredValue22 = java.lang.Byte.class;
+      java.lang.Object[] recoveredValue23 = com.spire.presentation.packages.sprovja.spr_u2509__u2444__uFEFF__u2014_((java.util.ArrayList)(recoveredValue21), (java.lang.Class)(recoveredValue22));
+      java.lang.Byte[] recoveredValue24 = (java.lang.Byte[])((java.lang.Object)(recoveredValue23));
+      java.lang.Byte[] recoveredValue25 = (java.lang.Byte[])((java.lang.Object)(recoveredValue24));
+      this.spr_u203C_ = recoveredValue25;
+      return;
+   }
+
+   public sprakn(com.spire.presentation.packages.sprdln arg0, com.spire.presentation.packages.sprsjn arg1) {
+      this((com.spire.presentation.packages.sprdln)(arg0));
+      return;
+   }
 }
-

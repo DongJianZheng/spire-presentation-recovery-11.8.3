@@ -1,110 +1,82 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
-
-import com.spire.presentation.packages.spriko;
-import com.spire.presentation.packages.sprnoda;
-import com.spire.presentation.packages.sprtea;
 
 @sprtea
 public final class sprvzo {
-    public static final int cfr_renamed_119 = 0;
-    public static final int cfr_renamed_91 = 3;
-    public static final int cfr_renamed_0 = 4;
-    public static final int cfr_renamed_1 = 5;
-    public static final int cfr_renamed_2 = 2;
-    public static final int cfr_renamed_3 = 1;
-    public static final int cfr_renamed_4 = 6;
+   public static final int spr_u201C_ = 0;
+   public static final int spr_u2018_ = 3;
+   public static final int spr_u2020_ = 4;
+   public static final int spr_u2026_ = 5;
+   public static final int spr_u203C_ = 2;
+   public static final int spr_u201D_ = 1;
+   public static final int spr_u2031_ = 6;
 
-    /*
-     * Enabled aggressive block sorting
-     */
-    public static String cfr_renamed_957(int arg0) {
-        switch (arg0) {
-            case 0: {
-                return spriko.cfr_renamed_9("hOAZB]");
-            }
-            case 1: {
-                return sprnoda.cfr_renamed_9("V\"g/~(");
-            }
-            case 2: {
-                return spriko.cfr_renamed_9("u@DA");
-            }
-            case 3: {
-                return sprnoda.cfr_renamed_9("\u001ez,b(");
-            }
-            case 4: {
-                return spriko.cfr_renamed_9("mUHP@IN");
-            }
-            case 5: {
-                return sprnoda.cfr_renamed_9("\b\u007f/}>a\u0002`\b|*`,d(");
-            }
-        }
-        return spriko.cfr_renamed_9("rGLGH^I\teHT@DzOHCFP}^YB\tQHK\\B\u0007");
-    }
+   public static String spr_u2243_/* $VF was: spr≃ */(int i) {
+      switch (i) {
+         case 0:
 
-    /*
-     * Enabled aggressive block sorting
-     */
-    public static String cfr_renamed_5544(int arg0) {
-        switch (arg0) {
-            case 0: {
-                return sprnoda.cfr_renamed_9("]+t>w9");
-            }
-            case 1: {
-                return spriko.cfr_renamed_9("cFRKKL");
-            }
-            case 2: {
-                return sprnoda.cfr_renamed_9("@$q%");
-            }
-            case 3: {
-                return spriko.cfr_renamed_9("zOHWL");
-            }
-            case 4: {
-                return sprnoda.cfr_renamed_9("\t`,e$|*");
-            }
-            case 5: {
-                return spriko.cfr_renamed_9("lJKHZTfUlINUHQL");
-            }
-        }
-        return sprnoda.cfr_renamed_9("G#y#}:|mP,a$q\u001ez,v\"e\u0019k=wmd,~8wc");
-    }
+            return spriko.spr_u2156__u201C_/* $VF was: spr⅖“ */("hOAZB]");
+         case 1:
+            return sprnoda.spr_u2156__u201C_/* $VF was: spr⅖“ */("V\"g/~(");
+         case 2:
+            return spriko.spr_u2156__u201C_/* $VF was: spr⅖“ */("u@DA");
+         case 3:
+            return sprnoda.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u001ez,b(");
+         case 4:
+            return spriko.spr_u2156__u201C_/* $VF was: spr⅖“ */("mUHP@IN");
+         case 5:
+            return sprnoda.spr_u2156__u201C_/* $VF was: spr⅖“ */("\b\u007f/}>a\u0002`\b|*`,d(");
+         default:
+            return spriko.spr_u2156__u201C_/* $VF was: spr⅖“ */("rGLGH^I\teHT@DzOHCFP}^YB\tQHK\\B\u0007");
+      }
+   }
 
-    private /* synthetic */ sprvzo() {
-    }
+   public static String spr_u253E__u2019_/* $VF was: spr┾’ */(int i) {
+      switch (i) {
+         case 0:
 
-    public static int cfr_renamed_5644(String arg0) {
-        if (spriko.cfr_renamed_9("hOAZB]").equals(arg0)) {
-            return 0;
-        }
-        if (sprnoda.cfr_renamed_9("V\"g/~(").equals(arg0)) {
-            return 1;
-        }
-        if (spriko.cfr_renamed_9("u@DA").equals(arg0)) {
-            return 2;
-        }
-        if (sprnoda.cfr_renamed_9("\u001ez,b(").equals(arg0)) {
-            return 3;
-        }
-        if (spriko.cfr_renamed_9("mUHP@IN").equals(arg0)) {
-            return 4;
-        }
-        if (sprnoda.cfr_renamed_9("\b\u007f/}>a\u0002`\b|*`,d(").equals(arg0)) {
-            return 5;
-        }
-        throw new IllegalArgumentException(spriko.cfr_renamed_9("|IBIFPG\u0007kFZNJtAFMH^sPWL\u0007GFDB\u0007"));
-    }
+            return sprnoda.spr_u2156__u201C_/* $VF was: spr⅖“ */("]+t>w9");
+         case 1:
+            return spriko.spr_u2156__u201C_/* $VF was: spr⅖“ */("cFRKKL");
+         case 2:
+            return sprnoda.spr_u2156__u201C_/* $VF was: spr⅖“ */("@$q%");
+         case 3:
+            return spriko.spr_u2156__u201C_/* $VF was: spr⅖“ */("zOHWL");
+         case 4:
+            return sprnoda.spr_u2156__u201C_/* $VF was: spr⅖“ */("\t`,e$|*");
+         case 5:
+            return spriko.spr_u2156__u201C_/* $VF was: spr⅖“ */("lJKHZTfUlINUHQL");
+         default:
+            return sprnoda.spr_u2156__u201C_/* $VF was: spr⅖“ */("G#y#}:|mP,a$q\u001ez,v\"e\u0019k=wmd,~8wc");
+      }
+   }
 
-    public static int[] cfr_renamed_205() {
-        int[] nArray = new int[6];
-        nArray[0] = 0;
-        nArray[1] = 1;
-        nArray[2] = 2;
-        nArray[3] = 3;
-        nArray[4] = 4;
-        nArray[5] = 5;
-        return nArray;
-    }
+   public static int spr_u322B__u20E1__u222F_/* $VF was: spr㈫⃡∯ */(String s) {
+      if (spriko.spr_u2156__u201C_/* $VF was: spr⅖“ */("hOAZB]").equals(s)) {
+         return 0;
+      } else if (sprnoda.spr_u2156__u201C_/* $VF was: spr⅖“ */("V\"g/~(").equals(s)) {
+         return 1;
+      } else if (spriko.spr_u2156__u201C_/* $VF was: spr⅖“ */("u@DA").equals(s)) {
+         return 2;
+      } else if (sprnoda.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u001ez,b(").equals(s)) {
+         return 3;
+      } else if (spriko.spr_u2156__u201C_/* $VF was: spr⅖“ */("mUHP@IN").equals(s)) {
+         return 4;
+      } else if (sprnoda.spr_u2156__u201C_/* $VF was: spr⅖“ */("\b\u007f/}>a\u0002`\b|*`,d(").equals(s)) {
+         return 5;
+      } else {
+         throw new IllegalArgumentException(spriko.spr_u2156__u201C_/* $VF was: spr⅖“ */("|IBIFPG\u0007kFZNJtAFMH^sPWL\u0007GFDB\u0007"));
+      }
+   }
+
+   public static int[] spr_u2551__u00AC_/* $VF was: spr║¬ */() {
+      int[] aint = new int[6];
+      boolean flag = true;
+      aint[0] = 0;
+      aint[1] = 1;
+      aint[2] = 2;
+      aint[3] = 3;
+      aint[4] = 4;
+      aint[5] = 5;
+      return aint;
+   }
 }
-

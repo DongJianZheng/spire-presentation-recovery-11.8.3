@@ -1,41 +1,40 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
 import java.math.BigInteger;
 
 public interface sprzd {
-    public sprzd cfr_renamed_5491(sprzd var1) throws RuntimeException;
+   sprzd spr_u25A4__uFEFF__u2014_/* $VF was: spr▤﻿— */(sprzd sprzd) throws RuntimeException;
 
-    public sprzd cfr_renamed_5492(sprzd var1) throws RuntimeException;
+   sprzd spr_u2524__uFEFF__u2014_/* $VF was: spr┤﻿— */(sprzd sprzd) throws RuntimeException;
 
-    public void cfr_renamed_5493(sprzd var1) throws RuntimeException;
+   void spr_u322D__u20DF_/* $VF was: spr㈭⃟ */(sprzd sprzd) throws RuntimeException;
 
-    public Object clone();
+   Object clone();
 
-    public boolean cfr_renamed_805();
+   boolean spr_u21AE_/* $VF was: spr↮ */();
 
-    public boolean cfr_renamed_287();
+   boolean spr_u224C_/* $VF was: spr≌ */();
 
-    public BigInteger cfr_renamed_953();
+   BigInteger spr_u222E_/* $VF was: spr∮ */();
 
-    public sprzd cfr_renamed_952() throws ArithmeticException;
+   sprzd spr_u233A_/* $VF was: spr⌺ */() throws ArithmeticException;
 
-    public int hashCode();
+   @Override
+   int hashCode();
 
-    public String cfr_renamed_957(int var1);
+   String spr_u2243_/* $VF was: spr≃ */(int i);
 
-    public boolean equals(Object var1);
+   @Override
+   boolean equals(Object object);
 
-    public void cfr_renamed_3229(sprzd var1) throws RuntimeException;
+   void spr_u2550__uFEFF__u2014_/* $VF was: spr═﻿— */(sprzd sprzd) throws RuntimeException;
 
-    public byte[] cfr_renamed_954();
+   byte[] spr_u21C7_/* $VF was: spr⇇ */();
 
-    public sprzd cfr_renamed_5494(sprzd var1) throws RuntimeException;
+   sprzd spr_u2505__uFEFF__u2014_/* $VF was: spr┅﻿— */(sprzd sprzd) throws RuntimeException;
 
-    public String toString();
+   @Override
+   String toString();
 
-    public void cfr_renamed_5495(sprzd var1);
+   void spr_u215A_/* $VF was: spr⅚ */(sprzd sprzd);
 }
-

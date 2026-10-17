@@ -1,33 +1,22 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprkqe;
-import com.spire.presentation.packages.sprlnk;
-import com.spire.presentation.packages.sprrs;
-import com.spire.presentation.packages.sprwgk;
-import com.spire.presentation.packages.spryye;
 import java.io.IOException;
 import java.io.InputStream;
 
-public class sprmhk
-implements sprrs {
-    private final boolean cfr_renamed_4;
+public class sprmhk implements sprrs {
+   private final boolean spr_u2031_;
 
-    @Override
-    public spryye cfr_renamed_3338(InputStream arg0) throws IOException {
-        int n = this.cfr_renamed_4 ? 32 : 56;
-        byte[] byArray = new byte[n];
-        sprkqe.cfr_renamed_473(arg0, byArray, 0, byArray.length);
-        if (this.cfr_renamed_4) {
-            return new sprwgk(byArray, 0);
-        }
-        return new sprlnk(byArray, 0);
-    }
+   @Override
+   public spryye spr_u2328__uFEFF__u2014_/* $VF was: spr⌨﻿— */(InputStream inputstream) throws IOException {
+      int i = this.spr_u2031_ ? 32 : 56;
+      byte[] abyte1 = new byte[i];
+      boolean flag = true;
+      byte[] abyte = abyte1;
+      sprkqe.spr_u2542__u201D_/* $VF was: spr╂” */(inputstream, abyte, 0, abyte.length);
+      return this.spr_u2031_ ? new sprwgk(abyte, 0) : new sprlnk(abyte, 0);
+   }
 
-    public sprmhk(boolean bl) {
-        this.cfr_renamed_4 = bl;
-    }
+   public sprmhk(boolean i) {
+      this.spr_u2031_ = (boolean)i;
+   }
 }
-

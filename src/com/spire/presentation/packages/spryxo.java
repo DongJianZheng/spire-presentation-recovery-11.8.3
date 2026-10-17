@@ -1,33 +1,25 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
-
-import com.spire.presentation.packages.sprsap;
-import com.spire.presentation.packages.sprtea;
 
 @sprtea
 public final class spryxo {
-    public sprsap cfr_renamed_1;
-    public sprsap cfr_renamed_2;
-    public sprsap cfr_renamed_3;
-    public sprsap cfr_renamed_4;
+   public sprsap spr_u2026_;
+   public sprsap spr_u203C_;
+   public sprsap spr_u201D_;
+   public sprsap spr_u2031_;
 
-    /*
-     * WARNING - void declaration
-     */
-    public spryxo(sprsap sprsap2, sprsap sprsap3, sprsap sprsap4, sprsap sprsap5) {
-        void arg2;
-        void arg1;
-        spryxo spryxo2 = this;
-        spryxo spryxo3 = this;
-        spryxo3.cfr_renamed_2 = arg1;
-        spryxo3.cfr_renamed_4 = arg1;
-        spryxo2.cfr_renamed_3 = arg2;
-        spryxo2.cfr_renamed_1 = sprsap5;
-    }
+      public spryxo(com.spire.presentation.packages.sprsap arg0, com.spire.presentation.packages.sprsap arg1, com.spire.presentation.packages.sprsap arg2, com.spire.presentation.packages.sprsap arg3) {
+      super();
+      this.spr_u203C_ = arg1;
+      this.spr_u2031_ = arg1;
+      this.spr_u201D_ = arg2;
+      this.spr_u2026_ = arg3;
+      return;
+   }
 
-    public spryxo() {
-    }
+
+      public spryxo() {
+      super();
+      return;
+   }
+
 }
-

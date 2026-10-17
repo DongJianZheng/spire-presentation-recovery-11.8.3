@@ -1,37 +1,30 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprblg;
-import com.spire.presentation.packages.sprcfg;
-import com.spire.presentation.packages.sprki;
-import com.spire.presentation.packages.sprkjf;
-import com.spire.presentation.packages.sprxk;
-import com.spire.presentation.packages.spryye;
 import java.security.SecureRandom;
 
-public class sprnhg
-implements sprxk {
-    private final SecureRandom cfr_renamed_4;
+public class sprnhg implements sprxk {
+   private final SecureRandom spr_u2031_;
 
-    @Override
-    public sprki cfr_renamed_5686(spryye arg0) {
-        sprblg sprblg2 = ((sprcfg)arg0).cfr_renamed_284().cfr_renamed_143();
-        return this.cfr_renamed_7152(arg0, sprblg2.cfr_renamed_7153());
-    }
+   @Override
+   public sprki spr_u2247__u00AC_/* $VF was: spr≇¬ */(spryye spryye) {
+      sprblg sprblg = ((sprcfg)spryye).spr_u25D1_/* $VF was: spr◑ */().spr_u2541__u201C_/* $VF was: spr╁“ */();
+      return this.spr_u2525__u2327_/* $VF was: spr┥⌧ */(spryye, sprblg.spr_u2023__u2326_/* $VF was: spr‣⌦ */());
+   }
 
-    public sprki cfr_renamed_7152(spryye arg0, int arg1) {
-        sprcfg sprcfg2 = (sprcfg)arg0;
-        sprblg sprblg2 = sprcfg2.cfr_renamed_284().cfr_renamed_143();
-        byte[] byArray = new byte[sprblg2.cfr_renamed_6096()];
-        byte[] byArray2 = new byte[arg1 / 8];
-        sprblg2.cfr_renamed_6790(byArray, byArray2, sprcfg2.cfr_renamed_1157(), this.cfr_renamed_4);
-        return new sprkjf(byArray2, byArray);
-    }
+   public sprki spr_u2525__u2327_/* $VF was: spr┥⌧ */(spryye spryye, int i) {
+      sprcfg sprcfg;
+      sprblg sprblg = (sprcfg = (sprcfg)spryye).spr_u25D1_/* $VF was: spr◑ */().spr_u2541__u201C_/* $VF was: spr╁“ */();
+      byte[] abyte2 = new byte[sprblg.spr_u2527__u2243_/* $VF was: spr┧≃ */()];
+      boolean flag = true;
+      byte[] abyte = abyte2;
+      abyte2 = new byte[i / 8];
+      flag = true;
+      byte[] abyte1 = abyte2;
+      sprblg.spr_u2588__u224C_/* $VF was: spr█≌ */(abyte, abyte1, sprcfg.spr_u2157_/* $VF was: spr⅗ */(), this.spr_u2031_);
+      return new sprkjf(abyte1, abyte);
+   }
 
-    public sprnhg(SecureRandom secureRandom) {
-        this.cfr_renamed_4 = secureRandom;
-    }
+   public sprnhg(SecureRandom securerandom) {
+      this.spr_u2031_ = securerandom;
+   }
 }
-

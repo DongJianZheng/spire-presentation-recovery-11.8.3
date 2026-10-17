@@ -1,32 +1,22 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
 import java.math.BigInteger;
 import java.security.spec.AlgorithmParameterSpec;
 
-public class spraob
-implements AlgorithmParameterSpec {
-    private BigInteger cfr_renamed_3;
-    private BigInteger cfr_renamed_4;
+public class spraob implements AlgorithmParameterSpec {
+   private BigInteger spr_u201D_;
+   private BigInteger spr_u2031_;
 
-    /*
-     * WARNING - void declaration
-     */
-    public spraob(BigInteger bigInteger, BigInteger bigInteger2) {
-        void arg0;
-        spraob spraob2 = this;
-        spraob2.cfr_renamed_3 = arg0;
-        spraob2.cfr_renamed_4 = bigInteger2;
-    }
+   public spraob(BigInteger biginteger, BigInteger biginteger1) {
+      this.spr_u201D_ = biginteger;
+      this.spr_u2031_ = biginteger1;
+   }
 
-    public BigInteger cfr_renamed_1155() {
-        return this.cfr_renamed_3;
-    }
+   public BigInteger spr_u2523__u2046_/* $VF was: spr┣⁆ */() {
+      return this.spr_u201D_;
+   }
 
-    public BigInteger cfr_renamed_1145() {
-        return this.cfr_renamed_4;
-    }
+   public BigInteger spr_u2584__u2020_/* $VF was: spr▄† */() {
+      return this.spr_u2031_;
+   }
 }
-

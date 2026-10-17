@@ -1,198 +1,232 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
-
-import com.spire.presentation.packages.sprcma;
-import com.spire.presentation.packages.sprtbp;
-import com.spire.presentation.packages.sprtea;
-import com.spire.presentation.packages.spryxp;
 
 @sprtea
 public class sprhto {
-    private static float[] cfr_renamed_0;
-    private static float[] cfr_renamed_1;
-    private static float[] cfr_renamed_2;
-    private static float[] cfr_renamed_3;
-    private static float[] cfr_renamed_4;
+   private static float[] spr_u2020_;
+   private static float[] spr_u2026_;
+   private static float[] spr_u203C_;
+   private static float[] spr_u201D_;
+   private static float[] spr_u2031_;
 
-    /*
-     * Enabled aggressive block sorting
-     */
-    @sprtea
-    public static boolean cfr_renamed_14246(int arg0, int arg1) {
-        switch (arg1) {
-            case 0: {
-                return arg0 == 0;
-            }
-            case 1: {
-                return arg0 == 2;
-            }
-            case 2: {
-                return arg0 == 1;
-            }
-        }
-        return false;
-    }
+   @sprtea
+   public static boolean spr_u257A__u250A_/* $VF was: spr╺┊ */(int i, int j) {
+      switch (j) {
+         case 0:
 
-    /*
-     * Enabled aggressive block sorting
-     */
-    @sprtea
-    public static boolean cfr_renamed_14243(int arg0, int arg1) {
-        switch (arg1) {
-            case 0: {
-                return arg0 == 0;
+            return i == 0;
+         case 1:
+            if (i == 2) {
+               return true;
             }
-            case 1: {
-                return arg0 == 2;
-            }
-        }
-        return false;
-    }
 
-    private /* synthetic */ sprhto() {
-    }
+            return false;
+         case 2:
+            if (i == 1) {
+               return true;
+            }
 
-    /*
-     * Enabled aggressive block sorting
-     */
-    @sprtea
-    public static int cfr_renamed_14124(sprtbp arg0) {
-        switch (arg0.cfr_renamed_12576()) {
-            case 2: {
-                return 1;
-            }
-            case 1: {
-                return 2;
-            }
-        }
-        return 0;
-    }
+            return false;
+         default:
+            return false;
+      }
+   }
 
-    /*
-     * Enabled aggressive block sorting
-     */
-    @sprtea
-    public static float[] cfr_renamed_14125(sprtbp arg0, boolean arg1) {
-        float[] fArray;
-        float[] fArray2;
-        switch (arg0.cfr_renamed_13153()) {
-            case 0: {
-                fArray = fArray2 = cfr_renamed_3;
-                break;
-            }
-            case 1: {
-                fArray = fArray2 = cfr_renamed_0;
-                break;
-            }
-            case 2: {
-                fArray = fArray2 = cfr_renamed_1;
-                break;
-            }
-            case 3: {
-                fArray = fArray2 = cfr_renamed_4;
-                break;
-            }
-            case 4: {
-                fArray = fArray2 = cfr_renamed_2;
-                break;
-            }
-            case 5: {
-                fArray = fArray2 = arg0.cfr_renamed_13157();
-                break;
-            }
-            default: {
-                throw new IllegalStateException(sprcma.cfr_renamed_9("\u0012\u0014,\u0014(\r)Z#\u001b4\u0012g\t3\u0003+\u001fi"));
-            }
-        }
-        float[] fArray3 = new float[fArray.length];
-        System.arraycopy(fArray2, 0, fArray3, 0, fArray2.length);
-        sprhto.cfr_renamed_14244(arg0, fArray3, arg1);
-        return fArray3;
-    }
+   @sprtea
+   public static boolean spr_u232D__u250B_/* $VF was: spr⌭┋ */(int i, int j) {
+      switch (j) {
+         case 0:
 
-    private static /* synthetic */ void cfr_renamed_14244(sprtbp arg0, float[] arg1, boolean arg2) {
-        int n;
-        float[] fArray = new float[2];
-        fArray[0] = 1.0f;
-        fArray[1] = arg0.cfr_renamed_1942();
-        float f = spryxp.cfr_renamed_17123(fArray);
-        int n2 = n = 0;
-        while (n2 < arg1.length) {
-            float f2;
-            if (spryxp.cfr_renamed_14245(n)) {
-                f2 = arg1[n];
-                if (arg2) {
-                    f2 += 1.0f;
-                }
-                arg1[n] = f2 * f;
+            return i == 0;
+         case 1:
+            if (i == 2) {
+               return true;
+            }
+
+            return false;
+         default:
+            return false;
+      }
+   }
+
+   @sprtea
+   public static int spr_u25A6__u250A_/* $VF was: spr▦┊ */(sprtbp sprtbp) {
+      switch (sprtbp.spr_u2547__u00A9_/* $VF was: spr╇© */()) {
+         case 1:
+
+            return 2;
+         case 2:
+            return 1;
+         default:
+            return 0;
+      }
+   }
+
+   @sprtea
+   public static float[] spr_u2516__u250A_/* $VF was: spr┖┊ */(sprtbp sprtbp, boolean i) {
+      float[] afloat;
+      float[] afloat2;
+      switch (sprtbp.spr_u252E__u00A7_/* $VF was: spr┮§ */()) {
+         case 0:
+            afloat2 = spr_u201D_;
+
+
+            afloat = spr_u201D_;
+            break;
+         case 1:
+            afloat2 = afloat = spr_u2020_;
+            break;
+         case 2:
+            afloat2 = afloat = spr_u2026_;
+            break;
+         case 3:
+            afloat2 = afloat = spr_u2031_;
+            break;
+         case 4:
+            afloat2 = afloat = spr_u203C_;
+            break;
+         case 5:
+            afloat2 = afloat = sprtbp.spr_u2500__u250F_/* $VF was: spr─┏ */();
+            break;
+         default:
+            throw new IllegalStateException(sprcma.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u0012\u0014,\u0014(\r)Z#\u001b4\u0012g\t3\u0003+\u001fi"));
+      }
+
+      afloat2 = new float[afloat2.length];
+      boolean flag = true;
+      float[] afloat1 = afloat2;
+      System.arraycopy(afloat, 0, afloat1, 0, afloat.length);
+      spr_u244A__u250B_/* $VF was: spr⑊┋ */(sprtbp, afloat1, (boolean)i);
+      return afloat1;
+   }
+
+   static {
+      float[] afloat = new float[0];
+      boolean flag = true;
+      spr_u201D_ = afloat;
+      afloat = new float[2];
+      flag = true;
+      afloat[0] = 3.0F;
+      afloat[1] = 1.0F;
+      spr_u2020_ = afloat;
+      afloat = new float[2];
+      flag = true;
+      afloat[0] = 1.0F;
+      afloat[1] = 1.0F;
+      spr_u2026_ = afloat;
+      afloat = new float[4];
+      flag = true;
+      afloat[0] = 3.0F;
+      afloat[1] = 1.0F;
+      afloat[2] = 1.0F;
+      afloat[3] = 1.0F;
+      spr_u2031_ = afloat;
+      afloat = new float[6];
+      flag = true;
+      afloat[0] = 3.0F;
+      afloat[1] = 1.0F;
+      afloat[2] = 1.0F;
+      afloat[3] = 1.0F;
+      afloat[4] = 1.0F;
+      afloat[5] = 1.0F;
+      spr_u203C_ = afloat;
+   }
+
+   @sprtea
+   public static int spr_u2243__u250B_/* $VF was: spr≃┋ */(sprtbp sprtbp) {
+      switch (sprtbp.spr_u2525__u2520_/* $VF was: spr┥┠ */()) {
+         case 1:
+
+            return 2;
+         case 2:
+            return 1;
+         default:
+            switch (sprtbp.spr_u257F__u2527_/* $VF was: spr╿┧ */()) {
+               case 1:
+
+                  return 2;
+               case 2:
+                  return 1;
+               default:
+                  if (sprtbp.spr_u252E__u00A7_/* $VF was: spr┮§ */() != 0) {
+                     switch (sprtbp.spr_u252A__u2527_/* $VF was: spr┪┧ */()) {
+                        case 2:
+
+                           return 1;
+                     }
+                  }
+
+                  return 0;
+            }
+      }
+   }
+
+   private static void spr_u244A__u250B_(com.spire.presentation.packages.sprtbp arg0, float[] arg1, boolean arg2) {
+      float[] recoveredValue0 = new float[2];
+      recoveredValue0[0] = 1.0F;
+      float recoveredValue1 = ((com.spire.presentation.packages.sprtbp)(arg0)).spr_u222B__u00AC_();
+      recoveredValue0[1] = recoveredValue1;
+      float recoveredValue2 = com.spire.presentation.packages.spryxp.spr_u2512__u252B_((float[])(recoveredValue0));
+      float recoveredValue3 = recoveredValue2;
+      int recoveredValue4 = 0;
+      int recoveredValue5 = (int)(recoveredValue4);
+      int recoveredValue6 = (int)(0);
+      looprecoveredValue7: while (true) {
+         int recoveredValue8 = arg1.length;
+         if (recoveredValue6 >= recoveredValue8) {
+            return;
+         } else {
+            long recoveredValue9 = (long)(recoveredValue5);
+            boolean recoveredValue10 = com.spire.presentation.packages.spryxp.spr_u253C__u2523_((long)(recoveredValue9));
+            if ((recoveredValue10 ? 1 : 0) == 0) {
+               float recoveredValue11 = arg1[recoveredValue5];
+               float recoveredValue12 = recoveredValue11;
+               if ((arg2 ? 1 : 0) == 0) {
+                  float recoveredValue13 = (recoveredValue12 * recoveredValue3);
+                  arg1[recoveredValue5] = recoveredValue13;
+                  int recoveredValue14 = recoveredValue5 + (1);
+                  int recoveredValue15 = (int)(recoveredValue14);
+                  int recoveredValue16 = (int)(recoveredValue14);
+                  recoveredValue5 = recoveredValue15;
+                  recoveredValue6 = recoveredValue16;
+                  continue looprecoveredValue7;
+               } else {
+                  float recoveredValue17 = (recoveredValue12 - 1.0F);
+                  float recoveredValue18 = recoveredValue17;
+                  float recoveredValue19 = (recoveredValue18 * recoveredValue3);
+                  arg1[recoveredValue5] = recoveredValue19;
+                  int recoveredValue20 = recoveredValue5 + (1);
+                  int recoveredValue21 = (int)(recoveredValue20);
+                  int recoveredValue22 = (int)(recoveredValue20);
+                  recoveredValue5 = recoveredValue21;
+                  recoveredValue6 = recoveredValue22;
+                  continue looprecoveredValue7;
+               }
             } else {
-                f2 = arg1[n];
-                if (arg2) {
-                    f2 -= 1.0f;
-                }
-                arg1[n] = f2 * f;
+               float recoveredValue23 = arg1[recoveredValue5];
+               float recoveredValue24 = recoveredValue23;
+               if ((arg2 ? 1 : 0) == 0) {
+                  float recoveredValue25 = (recoveredValue24 * recoveredValue3);
+                  arg1[recoveredValue5] = recoveredValue25;
+                  int recoveredValue26 = recoveredValue5 + (1);
+                  int recoveredValue27 = (int)(recoveredValue26);
+                  int recoveredValue28 = (int)(recoveredValue26);
+                  recoveredValue5 = recoveredValue27;
+                  recoveredValue6 = recoveredValue28;
+                  continue looprecoveredValue7;
+               } else {
+                  float recoveredValue29 = (recoveredValue24 + 1.0F);
+                  float recoveredValue30 = recoveredValue29;
+                  float recoveredValue31 = (recoveredValue30 * recoveredValue3);
+                  arg1[recoveredValue5] = recoveredValue31;
+                  int recoveredValue32 = recoveredValue5 + (1);
+                  int recoveredValue33 = (int)(recoveredValue32);
+                  int recoveredValue34 = (int)(recoveredValue32);
+                  recoveredValue5 = recoveredValue33;
+                  recoveredValue6 = recoveredValue34;
+                  continue looprecoveredValue7;
+               }
             }
-            n2 = ++n;
-        }
-    }
-
-    static {
-        cfr_renamed_3 = new float[0];
-        float[] fArray = new float[2];
-        fArray[0] = 3.0f;
-        fArray[1] = 1.0f;
-        cfr_renamed_0 = fArray;
-        float[] fArray2 = new float[2];
-        fArray2[0] = 1.0f;
-        fArray2[1] = 1.0f;
-        cfr_renamed_1 = fArray2;
-        float[] fArray3 = new float[4];
-        fArray3[0] = 3.0f;
-        fArray3[1] = 1.0f;
-        fArray3[2] = 1.0f;
-        fArray3[3] = 1.0f;
-        cfr_renamed_4 = fArray3;
-        float[] fArray4 = new float[6];
-        fArray4[0] = 3.0f;
-        fArray4[1] = 1.0f;
-        fArray4[2] = 1.0f;
-        fArray4[3] = 1.0f;
-        fArray4[4] = 1.0f;
-        fArray4[5] = 1.0f;
-        cfr_renamed_2 = fArray4;
-    }
-
-    /*
-     * Enabled aggressive block sorting
-     */
-    @sprtea
-    public static int cfr_renamed_14123(sprtbp arg0) {
-        switch (arg0.cfr_renamed_13151()) {
-            case 2: {
-                return 1;
-            }
-            case 1: {
-                return 2;
-            }
-        }
-        switch (arg0.cfr_renamed_13152()) {
-            case 2: {
-                return 1;
-            }
-            case 1: {
-                return 2;
-            }
-        }
-        if (arg0.cfr_renamed_13153() != 0) {
-            switch (arg0.cfr_renamed_13156()) {
-                case 2: {
-                    return 1;
-                }
-            }
-        }
-        return 0;
-    }
+         }
+      }
+   }
 }
-

@@ -1,46 +1,43 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
-
-import com.spire.presentation.packages.sprtea;
 
 @sprtea
 public class spryfn {
-    private static final int cfr_renamed_2 = 65521;
-    private static final int cfr_renamed_3 = 3800;
-    private static final int cfr_renamed_4 = 16;
+   private static final int spr_u203C_ = 65521;
+   private static final int spr_u201D_ = 3800;
+   private static final int spr_u2031_ = 16;
 
-    public static long cfr_renamed_12268(byte[] arg0, int arg1, int arg2) {
-        long l = 1L;
-        long[] lArray = new long[1];
-        lArray[0] = l;
-        long[] lArray2 = lArray;
-        spryfn.cfr_renamed_12235(lArray2, arg0, arg1, arg2);
-        l = lArray2[0];
-        return l;
-    }
+   public static long spr_u258F__u2503_/* $VF was: spr▏┃ */(byte[] abyte, int i, int j) {
+      long k = 1L;
+      long[] along1 = new long[1];
+      boolean flag = true;
+      along1[0] = k;
+      long[] along = along1;
+      spr_u251B__u2504_/* $VF was: spr┛┄ */(along, abyte, i, j);
+      return k = along[0];
+   }
 
-    public static void cfr_renamed_12235(long[] arg0, byte[] arg1, int arg2, int arg3) {
-        long l = arg0[0];
-        long l2 = l & 0xFFFFFFFFL & 0xFFFFL;
-        long l3 = (l & 0xFFFFFFFFL) >> 16;
-        int n = arg3;
-        while (n > 0) {
-            int n2 = Math.min(arg3, 3800);
-            arg3 -= n2;
-            while (--n2 >= 0) {
-                int n3 = arg1[arg2] & 0xFF;
-                ++arg2;
-                l2 = (l2 & 0xFFFFFFFFL) + ((long)(n3 & 0x7F) & 0xFFFFFFFFL);
-                l3 = (l3 & 0xFFFFFFFFL) + (l2 & 0xFFFFFFFFL);
-            }
-            l2 = (l2 & 0xFFFFFFFFL) % 65521L;
-            l3 = (l3 & 0xFFFFFFFFL) % 65521L;
-            n = arg3;
-        }
-        l = l3 << 16 & 0xFFFFFFFFL | l2 & 0xFFFFFFFFL;
-        arg0[0] = l & 0xFFFFFFFFL;
-    }
+   public static void spr_u251B__u2504_/* $VF was: spr┛┄ */(long[] along, byte[] abyte, int i, int j) {
+      long k;
+      long l = (k = along[0]) & 4294967295L & 65535L;
+      long i1 = (k & 4294967295L) >> 16;
+
+      for (int l1 = j; l1 > 0; l1 = j) {
+         int j1 = Math.min(j, 3800);
+         j -= j1;
+
+         while (--j1 >= 0) {
+            long k1 = l & 4294967295L;
+            int i2 = abyte[i] & 255;
+            i++;
+            l = k1 + (i2 & 127 & 4294967295L);
+            i1 = (i1 & 4294967295L) + (l & 4294967295L);
+         }
+
+         l = (l & 4294967295L) % 65521L;
+         i1 = (i1 & 4294967295L) % 65521L;
+      }
+
+      k = i1 << 16 & 4294967295L | l & 4294967295L;
+      along[0] = k & 4294967295L;
+   }
 }
-

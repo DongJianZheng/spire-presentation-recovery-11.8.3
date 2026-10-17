@@ -1,657 +1,648 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
-
-import com.spire.presentation.packages.sprtea;
 
 @sprtea
 public class sprmlp {
-    public static boolean cfr_renamed_18089(int arg0) {
-        return arg0 >= 6656 && arg0 <= 6687;
-    }
-
-    public static boolean cfr_renamed_18090(int arg0) {
-        return arg0 >= 12288 && arg0 <= 12351;
-    }
-
-    public static boolean cfr_renamed_18091(int arg0) {
-        return arg0 >= 128992 && arg0 <= 129003;
-    }
-
-    public static boolean cfr_renamed_18092(int arg0) {
-        return arg0 >= 126976 && arg0 <= 127023;
-    }
-
-    public static boolean cfr_renamed_18093(int arg0) {
-        return arg0 >= 129280 && arg0 <= 129535;
-    }
-
-    public static boolean cfr_renamed_18094(int arg0) {
-        return arg0 >= 43008 && arg0 <= 43055;
-    }
-
-    public static boolean cfr_renamed_18095(int arg0) {
-        return arg0 >= 7424 && arg0 <= 7551;
-    }
-
-    public static boolean cfr_renamed_18096(int arg0) {
-        return arg0 >= 6400 && arg0 <= 6479;
-    }
-
-    public static boolean cfr_renamed_18097(int arg0) {
-        return arg0 >= 1280 && arg0 <= 1327;
-    }
-
-    public static boolean cfr_renamed_18098(int arg0) {
-        return arg0 >= 6624 && arg0 <= 6655;
-    }
-
-    public static boolean cfr_renamed_18099(int arg0) {
-        return arg0 >= 3200 && arg0 <= 3327;
-    }
-
-    public static boolean cfr_renamed_18100(int arg0) {
-        return arg0 >= 5792 && arg0 <= 5887;
-    }
-
-    public static boolean cfr_renamed_18101(int arg0) {
-        return arg0 >= 880 && arg0 <= 1023;
-    }
-
-    public static boolean cfr_renamed_18102(int arg0) {
-        return arg0 >= 3840 && arg0 <= 4095;
-    }
-
-    public static boolean cfr_renamed_18103(int arg0) {
-        return arg0 >= 10176 && arg0 <= 10223;
-    }
-
-    public static boolean cfr_renamed_18104(int arg0) {
-        return arg0 >= 2176 && arg0 <= 2223;
-    }
-
-    public static boolean cfr_renamed_18105(int arg0) {
-        return arg0 >= 384 && arg0 <= 591;
-    }
-
-    public static boolean cfr_renamed_18106(int arg0) {
-        return arg0 >= 43888 && arg0 <= 43967;
-    }
-
-    public static boolean cfr_renamed_18107(int arg0) {
-        return arg0 >= 8960 && arg0 <= 9215;
-    }
-
-    public static boolean cfr_renamed_18108(int arg0) {
-        return arg0 >= 11264 && arg0 <= 11359;
-    }
-
-    public static boolean cfr_renamed_18109(int arg0) {
-        return arg0 >= 42592 && arg0 <= 42751;
-    }
-
-    public static boolean cfr_renamed_18110(int arg0) {
-        return arg0 >= 9312 && arg0 <= 9471;
-    }
-
-    public static boolean cfr_renamed_18111(int arg0) {
-        return arg0 >= 1920 && arg0 <= 1983;
-    }
-
-    public static boolean cfr_renamed_18112(int arg0) {
-        return arg0 >= 4608 && arg0 <= 4991;
-    }
-
-    public static boolean cfr_renamed_18113(int arg0) {
-        return arg0 >= 3072 && arg0 <= 3199;
-    }
-
-    public static boolean cfr_renamed_18114(int arg0) {
-        return arg0 >= 127024 && arg0 <= 127135;
-    }
-
-    public static boolean cfr_renamed_18115(int arg0) {
-        return arg0 >= 65040 && arg0 <= 65055;
-    }
-
-    public static boolean cfr_renamed_18116(int arg0) {
-        return arg0 >= 768 && arg0 <= 879;
-    }
-
-    public static boolean cfr_renamed_13736(int arg0) {
-        return arg0 >= 1536 && arg0 <= 1791;
-    }
-
-    public static boolean cfr_renamed_18117(int arg0) {
-        return arg0 >= 11776 && arg0 <= 11903;
-    }
-
-    public static boolean cfr_renamed_18118(int arg0) {
-        return arg0 >= 1984 && arg0 <= 1919;
-    }
-
-    public static boolean cfr_renamed_18119(int arg0) {
-        return arg0 >= 65520 && arg0 <= 65535;
-    }
-
-    public static boolean cfr_renamed_18120(int arg0) {
-        return arg0 >= 6016 && arg0 <= 6143;
-    }
-
-    public static boolean cfr_renamed_18121(int arg0) {
-        return arg0 >= 7616 && arg0 <= 7679;
-    }
-
-    public static boolean cfr_renamed_18122(int arg0) {
-        return arg0 >= 7936 && arg0 <= 8191;
-    }
-
-    public static boolean cfr_renamed_18123(int arg0) {
-        return arg0 >= 3584 && arg0 <= 3711;
-    }
-
-    public static boolean cfr_renamed_18124(int arg0) {
-        return arg0 >= 13312 && arg0 <= 19903;
-    }
-
-    public static boolean cfr_renamed_18125(int arg0) {
-        return arg0 >= 0 && arg0 <= 127;
-    }
-
-    public static boolean cfr_renamed_18126(int arg0) {
-        return arg0 >= 12704 && arg0 <= 12735;
-    }
-
-    public static boolean cfr_renamed_18127(int arg0) {
-        return arg0 >= 2048 && arg0 <= 2143;
-    }
-
-    public static boolean cfr_renamed_18128(int arg0) {
-        return arg0 >= 6320 && arg0 <= 6399;
-    }
-
-    public static boolean cfr_renamed_18129(int arg0) {
-        return arg0 >= 7680 && arg0 <= 7935;
-    }
-
-    public static boolean cfr_renamed_18130(int arg0) {
-        return arg0 >= 65072 && arg0 <= 65103;
-    }
-
-    public static boolean cfr_renamed_18131(int arg0) {
-        return arg0 >= 4352 && arg0 <= 4607;
-    }
-
-    public static boolean cfr_renamed_18132(int arg0) {
-        return arg0 >= 128 && arg0 <= 255;
-    }
-
-    public static boolean cfr_renamed_18133(int arg0) {
-        return arg0 >= 256 && arg0 <= 383;
-    }
-
-    public static boolean cfr_renamed_18134(int arg0) {
-        return arg0 >= 12272 && arg0 <= 12287;
-    }
-
-    public static boolean cfr_renamed_18135(int arg0) {
-        return arg0 >= 11360 && arg0 <= 11391;
-    }
-
-    public static boolean cfr_renamed_18136(int arg0) {
-        return arg0 >= 11392 && arg0 <= 11519;
-    }
-
-    public static boolean cfr_renamed_18137(int arg0) {
-        return arg0 >= 63744 && arg0 <= 64255;
-    }
-
-    public static boolean cfr_renamed_18138(int arg0) {
-        return arg0 >= 5760 && arg0 <= 5791;
-    }
-
-    public static boolean cfr_renamed_18139(int arg0) {
-        return arg0 >= 43648 && arg0 <= 43743;
-    }
-
-    public static boolean cfr_renamed_18140(int arg0) {
-        return arg0 >= 12544 && arg0 <= 12591;
-    }
-
-    public static boolean cfr_renamed_18141(int arg0) {
-        return arg0 >= 11568 && arg0 <= 11647;
-    }
-
-    public static boolean cfr_renamed_18142(int arg0) {
-        return arg0 >= 128512 && arg0 <= 128591;
-    }
-
-    public static boolean cfr_renamed_18143(int arg0) {
-        return arg0 >= 2432 && arg0 <= 2559;
-    }
-
-    public static boolean cfr_renamed_18144(int arg0) {
-        return arg0 >= 7296 && arg0 <= 7391;
-    }
-
-    public static boolean cfr_renamed_18145(int arg0) {
-        return arg0 >= 1024 && arg0 <= 1279;
-    }
-
-    public static boolean cfr_renamed_18146(int arg0) {
-        return arg0 >= 42784 && arg0 <= 43007;
-    }
-
-    public static boolean cfr_renamed_18147(int arg0) {
-        return arg0 >= 9600 && arg0 <= 9631;
-    }
-
-    public static boolean cfr_renamed_18148(int arg0) {
-        return arg0 >= 42240 && arg0 <= 42527;
-    }
-
-    public static boolean cfr_renamed_18149(int arg0) {
-        return arg0 >= 13056 && arg0 <= 13311;
-    }
-
-    public static boolean cfr_renamed_18150(int arg0) {
-        return arg0 >= 19968 && arg0 <= 40959;
-    }
-
-    public static boolean cfr_renamed_18151(int arg0) {
-        return arg0 >= 3456 && arg0 <= 3583;
-    }
-
-    public static boolean cfr_renamed_18152(int arg0) {
-        return arg0 >= 6688 && arg0 <= 6751;
-    }
-
-    public static boolean cfr_renamed_18153(int arg0) {
-        return arg0 >= 3328 && arg0 <= 3455;
-    }
-
-    public static boolean cfr_renamed_18154(int arg0) {
-        return arg0 >= 5984 && arg0 <= 6015;
-    }
-
-    private /* synthetic */ sprmlp() {
-    }
-
-    public static boolean cfr_renamed_18155(int arg0) {
-        return arg0 >= 8448 && arg0 <= 8527;
-    }
-
-    public static boolean cfr_renamed_18156(int arg0) {
-        return arg0 >= 10496 && arg0 <= 10623;
-    }
-
-    public static boolean cfr_renamed_18157(int arg0) {
-        return arg0 >= 129648 && arg0 <= 129791;
-    }
-
-    public static boolean cfr_renamed_18158(int arg0) {
-        return arg0 >= 42752 && arg0 <= 42783;
-    }
-
-    public static boolean cfr_renamed_18159(int arg0) {
-        return arg0 >= 9728 && arg0 <= 9983;
-    }
-
-    public static boolean cfr_renamed_18160(int arg0) {
-        return arg0 >= 119808 && arg0 <= 120831;
-    }
-
-    public static boolean cfr_renamed_18161(int arg0) {
-        return arg0 >= 4256 && arg0 <= 4351;
-    }
-
-    public static boolean cfr_renamed_18162(int arg0) {
-        return arg0 >= 43904 && arg0 <= 43936;
-    }
-
-    public static boolean cfr_renamed_18163(int arg0) {
-        return arg0 >= 592 && arg0 <= 687;
-    }
-
-    public static boolean cfr_renamed_18164(int arg0) {
-        return arg0 >= 12352 && arg0 <= 12447;
-    }
-
-    public static boolean cfr_renamed_18165(int arg0) {
-        return arg0 >= 43776 && arg0 <= 43823;
-    }
-
-    public static boolean cfr_renamed_18166(int arg0) {
-        return arg0 >= 8592 && arg0 <= 8703;
-    }
-
-    public static boolean cfr_renamed_18167(int arg0) {
-        return arg0 >= 40960 && arg0 <= 42127;
-    }
-
-    public static boolean cfr_renamed_18168(int arg0) {
-        return arg0 >= 4992 && arg0 <= 5023;
-    }
-
-    public static boolean cfr_renamed_18169(int arg0) {
-        return arg0 >= 1792 && arg0 <= 1871;
-    }
-
-    public static boolean cfr_renamed_18170(int arg0) {
-        return arg0 >= 9216 && arg0 <= 9279;
-    }
-
-    public static boolean cfr_renamed_18171(int arg0) {
-        return arg0 >= 56192 && arg0 <= 56319;
-    }
-
-    public static boolean cfr_renamed_18172(int arg0) {
-        return arg0 >= 7168 && arg0 <= 7247;
-    }
-
-    public static boolean cfr_renamed_18173(int arg0) {
-        return arg0 >= 12784 && arg0 <= 12799;
-    }
-
-    public static boolean cfr_renamed_18174(int arg0) {
-        return arg0 >= 9472 && arg0 <= 9599;
-    }
-
-    public static boolean cfr_renamed_18175(int arg0) {
-        return arg0 >= 2944 && arg0 <= 3071;
-    }
-
-    public static boolean cfr_renamed_18176(int arg0) {
-        return arg0 >= 128640 && arg0 <= 128767;
-    }
-
-    public static boolean cfr_renamed_18177(int arg0) {
-        return arg0 >= 10624 && arg0 <= 10751;
-    }
-
-    public static boolean cfr_renamed_18178(int arg0) {
-        return arg0 >= 7040 && arg0 <= 7088;
-    }
-
-    public static boolean cfr_renamed_18179(int arg0) {
-        return arg0 >= 11008 && arg0 <= 11263;
-    }
-
-    public static boolean cfr_renamed_18180(int arg0) {
-        return arg0 >= 127488 && arg0 <= 127743;
-    }
-
-    public static boolean cfr_renamed_18181(int arg0) {
-        return arg0 >= 12800 && arg0 <= 13055;
-    }
-
-    public static boolean cfr_renamed_18182(int arg0) {
-        return arg0 >= 65104 && arg0 <= 65135;
-    }
-
-    public static boolean cfr_renamed_18183(int arg0) {
-        return arg0 >= 12592 && arg0 <= 12687;
-    }
-
-    public static boolean cfr_renamed_18184(int arg0) {
-        return arg0 >= 7552 && arg0 <= 7615;
-    }
-
-    public static boolean cfr_renamed_18185(int arg0) {
-        return arg0 >= 2304 && arg0 <= 2431;
-    }
-
-    public static boolean cfr_renamed_18186(int arg0) {
-        return arg0 >= 6912 && arg0 <= 7039;
-    }
-
-    public static boolean cfr_renamed_18187(int arg0) {
-        return arg0 >= 43520 && arg0 <= 43583;
-    }
-
-    public static boolean cfr_renamed_18188(int arg0) {
-        return arg0 >= 55216 && arg0 <= 55295;
-    }
-
-    public static boolean cfr_renamed_18189(int arg0) {
-        return arg0 >= 64285 && arg0 <= 64335;
-    }
-
-    public static boolean cfr_renamed_18190(int arg0) {
-        return arg0 >= 8528 && arg0 <= 8591;
-    }
-
-    public static boolean cfr_renamed_18191(int arg0) {
-        return arg0 >= 127744 && arg0 <= 128511;
-    }
-
-    public static boolean cfr_renamed_18192(int arg0) {
-        return arg0 >= 65280 && arg0 <= 65519;
-    }
-
-    public static boolean cfr_renamed_18193(int arg0) {
-        return arg0 >= 6144 && arg0 <= 6319;
-    }
-
-    public static boolean cfr_renamed_18194(int arg0) {
-        return arg0 >= 11904 && arg0 <= 12031;
-    }
-
-    public static boolean cfr_renamed_18195(int arg0) {
-        return arg0 >= 10224 && arg0 <= 10239;
-    }
-
-    public static boolean cfr_renamed_18196(int arg0) {
-        return arg0 >= 8704 && arg0 <= 8959;
-    }
-
-    public static boolean cfr_renamed_18197(int arg0) {
-        return arg0 >= 11520 && arg0 <= 11567;
-    }
-
-    public static boolean cfr_renamed_18198(int arg0) {
-        return arg0 >= 9984 && arg0 <= 10175;
-    }
-
-    public static boolean cfr_renamed_18199(int arg0) {
-        return arg0 >= 11648 && arg0 <= 11743;
-    }
-
-    public static boolean cfr_renamed_18200(int arg0) {
-        return arg0 >= 5024 && arg0 <= 5119;
-    }
-
-    public static boolean cfr_renamed_18201(int arg0) {
-        return arg0 >= 7248 && arg0 <= 7295;
-    }
-
-    public static boolean cfr_renamed_18202(int arg0) {
-        return arg0 >= 43584 && arg0 <= 43631;
-    }
-
-    public static boolean cfr_renamed_18203(int arg0) {
-        return arg0 >= 12736 && arg0 <= 12783;
-    }
-
-    public static boolean cfr_renamed_18204(int arg0) {
-        return arg0 >= 2816 && arg0 <= 2943;
-    }
-
-    public static boolean cfr_renamed_18205(int arg0) {
-        return arg0 >= 8304 && arg0 <= 8351;
-    }
-
-    public static boolean cfr_renamed_18206(int arg0) {
-        return arg0 >= 5952 && arg0 <= 5983;
-    }
-
-    public static boolean cfr_renamed_18207(int arg0) {
-        return arg0 >= 8192 && arg0 <= 8303;
-    }
-
-    public static boolean cfr_renamed_18208(int arg0) {
-        return arg0 >= 7104 && arg0 <= 7167;
-    }
-
-    public static boolean cfr_renamed_18209(int arg0) {
-        return arg0 >= 12448 && arg0 <= 12543;
-    }
-
-    public static boolean cfr_renamed_18210(int arg0) {
-        return arg0 >= 44032 && arg0 <= 55215;
-    }
-
-    public static boolean cfr_renamed_18211(int arg0) {
-        return arg0 >= 43136 && arg0 <= 43231;
-    }
-
-    public static boolean cfr_renamed_18212(int arg0) {
-        return arg0 >= 10240 && arg0 <= 10495;
-    }
-
-    public static boolean cfr_renamed_18213(int arg0) {
-        return arg0 >= 57344 && arg0 <= 63743;
-    }
-
-    public static boolean cfr_renamed_18214(int arg0) {
-        return arg0 >= 56320 && arg0 <= 57343;
-    }
-
-    public static boolean cfr_renamed_18215(int arg0) {
-        return arg0 >= 6480 && arg0 <= 6527;
-    }
-
-    public static boolean cfr_renamed_18216(int arg0) {
-        return arg0 >= 55296 && arg0 <= 56191;
-    }
-
-    public static boolean cfr_renamed_18217(int arg0) {
-        return arg0 >= 65056 && arg0 <= 65071;
-    }
-
-    public static boolean cfr_renamed_18218(int arg0) {
-        return arg0 >= 9632 && arg0 <= 9727;
-    }
-
-    public static boolean cfr_renamed_18219(int arg0) {
-        return arg0 >= 2688 && arg0 <= 2815;
-    }
-
-    public static boolean cfr_renamed_18220(int arg0) {
-        return arg0 >= 43264 && arg0 <= 43391;
-    }
-
-    public static boolean cfr_renamed_18221(int arg0) {
-        return arg0 >= 128592 && arg0 <= 128639;
-    }
-
-    public static boolean cfr_renamed_18222(int arg0) {
-        return arg0 >= 127136 && arg0 <= 127231;
-    }
-
-    public static boolean cfr_renamed_18223(int arg0) {
-        return arg0 >= 127232 && arg0 <= 127487;
-    }
-
-    public static boolean cfr_renamed_18224(int arg0) {
-        return arg0 >= 43072 && arg0 <= 43135;
-    }
-
-    public static boolean cfr_renamed_18225(int arg0) {
-        return arg0 >= 1424 && arg0 <= 1535;
-    }
-
-    public static boolean cfr_renamed_18226(int arg0) {
-        return arg0 >= 42128 && arg0 <= 42191;
-    }
-
-    public static boolean cfr_renamed_18227(int arg0) {
-        return arg0 >= 43968 && arg0 <= 44031;
-    }
-
-    public static boolean cfr_renamed_18228(int arg0) {
-        return arg0 >= 64336 && arg0 <= 65023;
-    }
-
-    public static boolean cfr_renamed_18229(int arg0) {
-        return arg0 >= 8400 && arg0 <= 8447;
-    }
-
-    public static boolean cfr_renamed_18230(int arg0) {
-        return arg0 >= 64256 && arg0 <= 64284;
-    }
-
-    public static boolean cfr_renamed_18231(int arg0) {
-        return arg0 >= 5888 && arg0 <= 5919;
-    }
-
-    public static boolean cfr_renamed_18232(int arg0) {
-        return arg0 >= 10752 && arg0 <= 11007;
-    }
-
-    public static boolean cfr_renamed_18233(int arg0) {
-        return arg0 >= 688 && arg0 <= 767;
-    }
-
-    public static boolean cfr_renamed_18234(int arg0) {
-        return arg0 >= 5120 && arg0 <= 5759;
-    }
-
-    public static boolean cfr_renamed_18235(int arg0) {
-        return arg0 >= 65136 && arg0 <= 65279;
-    }
-
-    public static boolean cfr_renamed_18236(int arg0) {
-        return arg0 >= 5920 && arg0 <= 5951;
-    }
-
-    public static boolean cfr_renamed_18237(int arg0) {
-        return arg0 >= 4096 && arg0 <= 4255;
-    }
-
-    public static boolean cfr_renamed_18238(int arg0) {
-        return arg0 >= 6784 && arg0 <= 6895;
-    }
-
-    public static boolean cfr_renamed_18239(int arg0) {
-        return arg0 >= 43392 && arg0 <= 43487;
-    }
-
-    public static boolean cfr_renamed_18240(int arg0) {
-        return arg0 >= 12032 && arg0 <= 12255;
-    }
-
-    public static boolean cfr_renamed_18241(int arg0) {
-        return arg0 >= 2560 && arg0 <= 2687;
-    }
-
-    public static boolean cfr_renamed_18242(int arg0) {
-        return arg0 >= 2144 && arg0 <= 2175;
-    }
-
-    public static boolean cfr_renamed_18243(int arg0) {
-        return arg0 >= 12688 && arg0 <= 12703;
-    }
-
-    public static boolean cfr_renamed_18244(int arg0) {
-        return arg0 >= 6528 && arg0 <= 6623;
-    }
-
-    public static boolean cfr_renamed_18245(int arg0) {
-        return arg0 >= 3712 && arg0 <= 3839;
-    }
-
-    public static boolean cfr_renamed_18246(int arg0) {
-        return arg0 >= 1872 && arg0 <= 1919;
-    }
-
-    public static boolean cfr_renamed_18247(int arg0) {
-        return arg0 >= 9280 && arg0 <= 9311;
-    }
-
-    public static boolean cfr_renamed_18248(int arg0) {
-        return arg0 >= 8352 && arg0 <= 8399;
-    }
+   public static boolean spr_u232E__u2527_/* $VF was: spr⌮┧ */(int i) {
+      return i >= 6656 && i <= 6687;
+   }
+
+   public static boolean spr_u2153__u251F_/* $VF was: spr⅓┟ */(int i) {
+      return i >= 12288 && i <= 12351;
+   }
+
+   public static boolean spr_u222F__u2527_/* $VF was: spr∯┧ */(int i) {
+      return i >= 128992 && i <= 129003;
+   }
+
+   public static boolean spr_u215A__u251F_/* $VF was: spr⅚┟ */(int i) {
+      return i >= 126976 && i <= 127023;
+   }
+
+   public static boolean spr_u252F__u251F_/* $VF was: spr┯┟ */(int i) {
+      return i >= 129280 && i <= 129535;
+   }
+
+   public static boolean spr_u2046__u2527_/* $VF was: spr⁆┧ */(int i) {
+      return i >= 43008 && i <= 43055;
+   }
+
+   public static boolean spr_u2023__u2527_/* $VF was: spr‣┧ */(int i) {
+      return i >= 7424 && i <= 7551;
+   }
+
+   public static boolean spr_u2328__u2527_/* $VF was: spr⌨┧ */(int i) {
+      return i >= 6400 && i <= 6479;
+   }
+
+   public static boolean spr_u253D__u251F_/* $VF was: spr┽┟ */(int i) {
+      return i >= 1280 && i <= 1327;
+   }
+
+   public static boolean spr_u2157__u251F_/* $VF was: spr⅗┟ */(int i) {
+      return i >= 6624 && i <= 6655;
+   }
+
+   public static boolean spr_u2542__u251F_/* $VF was: spr╂┟ */(int i) {
+      return i >= 3200 && i <= 3327;
+   }
+
+   public static boolean spr_u253F__u251F_/* $VF was: spr┿┟ */(int i) {
+      return i >= 5792 && i <= 5887;
+   }
+
+   public static boolean spr_u233E__u251F_/* $VF was: spr⌾┟ */(int i) {
+      return i >= 880 && i <= 1023;
+   }
+
+   public static boolean spr_u00A7__u2527_/* $VF was: spr§┧ */(int i) {
+      return i >= 3840 && i <= 4095;
+   }
+
+   public static boolean spr_u2154__u251F_/* $VF was: spr⅔┟ */(int i) {
+      return i >= 10176 && i <= 10223;
+   }
+
+   public static boolean spr_u2328__u251F_/* $VF was: spr⌨┟ */(int i) {
+      return i >= 2176 && i <= 2223;
+   }
+
+   public static boolean spr_uFE3B__u2527_/* $VF was: spr︻┧ */(int i) {
+      return i >= 384 && i <= 591;
+   }
+
+   public static boolean spr_u2595__u251F_/* $VF was: spr▕┟ */(int i) {
+      return i >= 43888 && i <= 43967;
+   }
+
+   public static boolean spr_u2546__u251F_/* $VF was: spr╆┟ */(int i) {
+      return i >= 8960 && i <= 9215;
+   }
+
+   public static boolean spr_u2554__u251F_/* $VF was: spr╔┟ */(int i) {
+      return i >= 11264 && i <= 11359;
+   }
+
+   public static boolean spr_u2109__u251F_/* $VF was: spr℉┟ */(int i) {
+      return i >= 42592 && i <= 42751;
+   }
+
+   public static boolean spr_u2550__u251F_/* $VF was: spr═┟ */(int i) {
+      return i >= 9312 && i <= 9471;
+   }
+
+   public static boolean spr_u2581__u251F_/* $VF was: spr▁┟ */(int i) {
+      return i >= 1920 && i <= 1983;
+   }
+
+   public static boolean spr_u3027__u2526_/* $VF was: spr〧┦ */(int i) {
+      return i >= 4608 && i <= 4991;
+   }
+
+   public static boolean spr_u253A__u251F_/* $VF was: spr┺┟ */(int i) {
+      return i >= 3072 && i <= 3199;
+   }
+
+   public static boolean spr_u224B__u2527_/* $VF was: spr≋┧ */(int i) {
+      return i >= 127024 && i <= 127135;
+   }
+
+   public static boolean spr_u3020__u251F_/* $VF was: spr〠┟ */(int i) {
+      return i >= 65040 && i <= 65055;
+   }
+
+   public static boolean spr_u00A9__u2527_/* $VF was: spr©┧ */(int i) {
+      return i >= 768 && i <= 879;
+   }
+
+   public static boolean spr_u252C__u251F_/* $VF was: spr┬┟ */(int i) {
+      return i >= 1536 && i <= 1791;
+   }
+
+   public static boolean spr_u250F__u251F_/* $VF was: spr┏┟ */(int i) {
+      return i >= 11776 && i <= 11903;
+   }
+
+   public static boolean spr_u2578__u251F_/* $VF was: spr╸┟ */(int i) {
+      return i >= 1984 && i <= 1919;
+   }
+
+   public static boolean spr_u2556__u251F_/* $VF was: spr╖┟ */(int i) {
+      return i >= 65520 && i <= 65535;
+   }
+
+   public static boolean spr_u232D__u251F_/* $VF was: spr⌭┟ */(int i) {
+      return i >= 6016 && i <= 6143;
+   }
+
+   public static boolean spr_u2243__u2527_/* $VF was: spr≃┧ */(int i) {
+      return i >= 7616 && i <= 7679;
+   }
+
+   public static boolean spr_u2158__u251F_/* $VF was: spr⅘┟ */(int i) {
+      return i >= 7936 && i <= 8191;
+   }
+
+   public static boolean spr_u2120__u251F_/* $VF was: spr℠┟ */(int i) {
+      return i >= 3584 && i <= 3711;
+   }
+
+   public static boolean spr_u232B__u251F_/* $VF was: spr⌫┟ */(int i) {
+      return i >= 13312 && i <= 19903;
+   }
+
+   public static boolean spr_u25CF__u251F_/* $VF was: spr●┟ */(int i) {
+      return i >= 0 && i <= 127;
+   }
+
+   public static boolean spr_u233C__u251F_/* $VF was: spr⌼┟ */(int i) {
+      return i >= 12704 && i <= 12735;
+   }
+
+   public static boolean spr_u257D__u2526_/* $VF was: spr╽┦ */(int i) {
+      return i >= 2048 && i <= 2143;
+   }
+
+   public static boolean spr_u258C__u251E_/* $VF was: spr▌┞ */(int i) {
+      return i >= 6320 && i <= 6399;
+   }
+
+   public static boolean spr_u244A__u2526_/* $VF was: spr⑊┦ */(int i) {
+      return i >= 7680 && i <= 7935;
+   }
+
+   public static boolean spr_u2515__u2526_/* $VF was: spr┕┦ */(int i) {
+      return i >= 65072 && i <= 65103;
+   }
+
+   public static boolean spr_u2026__u2526_/* $VF was: spr…┦ */(int i) {
+      return i >= 4352 && i <= 4607;
+   }
+
+   public static boolean spr_u25D0__u2526_/* $VF was: spr◐┦ */(int i) {
+      return i >= 128 && i <= 255;
+   }
+
+   public static boolean spr_u258B__u251E_/* $VF was: spr▋┞ */(int i) {
+      return i >= 256 && i <= 383;
+   }
+
+   public static boolean spr_uFE3C__u2526_/* $VF was: spr︼┦ */(int i) {
+      return i >= 12272 && i <= 12287;
+   }
+
+   public static boolean spr_u06E9__u2526_/* $VF was: spr۩┦ */(int i) {
+      return i >= 11360 && i <= 11391;
+   }
+
+   public static boolean spr_u250C__u2526_/* $VF was: spr┌┦ */(int i) {
+      return i >= 11392 && i <= 11519;
+   }
+
+   public static boolean spr_u322D__u20DF__u2526_/* $VF was: spr㈭⃟┦ */(int i) {
+      return i >= 63744 && i <= 64255;
+   }
+
+   public static boolean spr_u2536__u2526_/* $VF was: spr┶┦ */(int i) {
+      return i >= 5760 && i <= 5791;
+   }
+
+   public static boolean spr_u2579__u2526_/* $VF was: spr╹┦ */(int i) {
+      return i >= 43648 && i <= 43743;
+   }
+
+   public static boolean spr_u257C__u251E_/* $VF was: spr╼┞ */(int i) {
+      return i >= 12544 && i <= 12591;
+   }
+
+   public static boolean spr_u258D__u2526_/* $VF was: spr▍┦ */(int i) {
+      return i >= 11568 && i <= 11647;
+   }
+
+   public static boolean spr_u2533__u2526_/* $VF was: spr┳┦ */(int i) {
+      return i >= 128512 && i <= 128591;
+   }
+
+   public static boolean spr_u2554__u251E_/* $VF was: spr╔┞ */(int i) {
+      return i >= 2432 && i <= 2559;
+   }
+
+   public static boolean spr_u2447__u2526_/* $VF was: spr⑇┦ */(int i) {
+      return i >= 7296 && i <= 7391;
+   }
+
+   public static boolean spr_u246B__u2526_/* $VF was: spr⑫┦ */(int i) {
+      return i >= 1024 && i <= 1279;
+   }
+
+   public static boolean spr_u2524__u2526_/* $VF was: spr┤┦ */(int i) {
+      return i >= 42784 && i <= 43007;
+   }
+
+   public static boolean spr_u215C__u251E_/* $VF was: spr⅜┞ */(int i) {
+      return i >= 9600 && i <= 9631;
+   }
+
+   public static boolean spr_u253E__u251E_/* $VF was: spr┾┞ */(int i) {
+      return i >= 42240 && i <= 42527;
+   }
+
+   public static boolean spr_u2556__u251E_/* $VF was: spr╖┞ */(int i) {
+      return i >= 13056 && i <= 13311;
+   }
+
+   public static boolean spr_u2328__u2526_/* $VF was: spr⌨┦ */(int i) {
+      return i >= 19968 && i <= 40959;
+   }
+
+   public static boolean spr_u2555__u2526_/* $VF was: spr╕┦ */(int i) {
+      return i >= 3456 && i <= 3583;
+   }
+
+   public static boolean spr_u2046__u2526_/* $VF was: spr⁆┦ */(int i) {
+      return i >= 6688 && i <= 6751;
+   }
+
+   public static boolean spr_u251F__u2526_/* $VF was: spr┟┦ */(int i) {
+      return i >= 3328 && i <= 3455;
+   }
+
+   public static boolean spr_u2122__u251E_/* $VF was: spr™┞ */(int i) {
+      return i >= 5984 && i <= 6015;
+   }
+
+   public static boolean spr_u251B__u2526_/* $VF was: spr┛┦ */(int i) {
+      return i >= 8448 && i <= 8527;
+   }
+
+   public static boolean spr_u21C7__u2526_/* $VF was: spr⇇┦ */(int i) {
+      return i >= 10496 && i <= 10623;
+   }
+
+   public static boolean spr_u2449__u2526_/* $VF was: spr⑉┦ */(int i) {
+      return i >= 129648 && i <= 129791;
+   }
+
+   public static boolean spr_u233C__u2526_/* $VF was: spr⌼┦ */(int i) {
+      return i >= 42752 && i <= 42783;
+   }
+
+   public static boolean spr_u25A2__u2526_/* $VF was: spr▢┦ */(int i) {
+      return i >= 9728 && i <= 9983;
+   }
+
+   public static boolean spr_u2243__u2526_/* $VF was: spr≃┦ */(int i) {
+      return i >= 119808 && i <= 120831;
+   }
+
+   public static boolean spr_u25D0__u251E_/* $VF was: spr◐┞ */(int i) {
+      return i >= 4256 && i <= 4351;
+   }
+
+   public static boolean spr_u2514__u2526_/* $VF was: spr└┦ */(int i) {
+      return i >= 43904 && i <= 43936;
+   }
+
+   public static boolean spr_u25A8__u2526_/* $VF was: spr▨┦ */(int i) {
+      return i >= 592 && i <= 687;
+   }
+
+   public static boolean spr_u2581__u251E_/* $VF was: spr▁┞ */(int i) {
+      return i >= 12352 && i <= 12447;
+   }
+
+   public static boolean spr_u257B__u251E_/* $VF was: spr╻┞ */(int i) {
+      return i >= 43776 && i <= 43823;
+   }
+
+   public static boolean spr_u2122__u2526_/* $VF was: spr™┦ */(int i) {
+      return i >= 8592 && i <= 8703;
+   }
+
+   public static boolean spr_u3020__u251E_/* $VF was: spr〠┞ */(int i) {
+      return i >= 40960 && i <= 42127;
+   }
+
+   public static boolean spr_u2542__u251E_/* $VF was: spr╂┞ */(int i) {
+      return i >= 4992 && i <= 5023;
+   }
+
+   public static boolean spr_u258E__u251E_/* $VF was: spr▎┞ */(int i) {
+      return i >= 1792 && i <= 1871;
+   }
+
+   public static boolean spr_uFEFF__u2014__u2526_/* $VF was: spr﻿—┦ */(int i) {
+      return i >= 9216 && i <= 9279;
+   }
+
+   public static boolean spr_u2521__u2526_/* $VF was: spr┡┦ */(int i) {
+      return i >= 56192 && i <= 56319;
+   }
+
+   public static boolean spr_u25D1__u2526_/* $VF was: spr◑┦ */(int i) {
+      return i >= 7168 && i <= 7247;
+   }
+
+   public static boolean spr_u2592__u251E_/* $VF was: spr▒┞ */(int i) {
+      return i >= 12784 && i <= 12799;
+   }
+
+   public static boolean spr_u253C__u2526_/* $VF was: spr┼┦ */(int i) {
+      return i >= 9472 && i <= 9599;
+   }
+
+   public static boolean spr_u2509__u2526_/* $VF was: spr┉┦ */(int i) {
+      return i >= 2944 && i <= 3071;
+   }
+
+   public static boolean spr_u2505__u2526_/* $VF was: spr┅┦ */(int i) {
+      return i >= 128640 && i <= 128767;
+   }
+
+   public static boolean spr_u25A9__u2526_/* $VF was: spr▩┦ */(int i) {
+      return i >= 10624 && i <= 10751;
+   }
+
+   public static boolean spr_u232D__u2526_/* $VF was: spr⌭┦ */(int i) {
+      return i >= 7040 && i <= 7088;
+   }
+
+   public static boolean spr_u322E__u20DE__u2526_/* $VF was: spr㈮⃞┦ */(int i) {
+      return i >= 11008 && i <= 11263;
+   }
+
+   public static boolean spr_u253A__u251E_/* $VF was: spr┺┞ */(int i) {
+      return i >= 127488 && i <= 127743;
+   }
+
+   public static boolean spr_u2580__u251E_/* $VF was: spr▀┞ */(int i) {
+      return i >= 12800 && i <= 13055;
+   }
+
+   public static boolean spr_u2551__u2526_/* $VF was: spr║┦ */(int i) {
+      return i >= 65104 && i <= 65135;
+   }
+
+   public static boolean spr_u222F__u2526_/* $VF was: spr∯┦ */(int i) {
+      return i >= 12592 && i <= 12687;
+   }
+
+   public static boolean spr_u258A__u251E_/* $VF was: spr▊┞ */(int i) {
+      return i >= 7552 && i <= 7615;
+   }
+
+   public static boolean spr_u00A9__u2526_/* $VF was: spr©┦ */(int i) {
+      return i >= 2304 && i <= 2431;
+   }
+
+   public static boolean spr_u25CD__u251E_/* $VF was: spr◍┞ */(int i) {
+      return i >= 6912 && i <= 7039;
+   }
+
+   public static boolean spr_u322B__u20E1__u2526_/* $VF was: spr㈫⃡┦ */(int i) {
+      return i >= 43520 && i <= 43583;
+   }
+
+   public static boolean spr_u2582__u2526_/* $VF was: spr▂┦ */(int i) {
+      return i >= 55216 && i <= 55295;
+   }
+
+   public static boolean spr_u21A1__u2526_/* $VF was: spr↡┦ */(int i) {
+      return i >= 64285 && i <= 64335;
+   }
+
+   public static boolean spr_u257D__u251E_/* $VF was: spr╽┞ */(int i) {
+      return i >= 8528 && i <= 8591;
+   }
+
+   public static boolean spr_u2042__u2526_/* $VF was: spr⁂┦ */(int i) {
+      return i >= 127744 && i <= 128511;
+   }
+
+   public static boolean spr_u2530__u251E_/* $VF was: spr┰┞ */(int i) {
+      return i >= 65280 && i <= 65519;
+   }
+
+   public static boolean spr_u2153__u251E_/* $VF was: spr⅓┞ */(int i) {
+      return i >= 6144 && i <= 6319;
+   }
+
+   public static boolean spr_u253F__u2526_/* $VF was: spr┿┦ */(int i) {
+      return i >= 11904 && i <= 12031;
+   }
+
+   public static boolean spr_u2018__u2526_/* $VF was: spr‘┦ */(int i) {
+      return i >= 10224 && i <= 10239;
+   }
+
+   public static boolean spr_u2591__u251E_/* $VF was: spr░┞ */(int i) {
+      return i >= 8704 && i <= 8959;
+   }
+
+   public static boolean spr_u2501__u2526_/* $VF was: spr━┦ */(int i) {
+      return i >= 11520 && i <= 11567;
+   }
+
+   public static boolean spr_u257F__u251E_/* $VF was: spr╿┞ */(int i) {
+      return i >= 9984 && i <= 10175;
+   }
+
+   public static boolean spr_u2532__u2526_/* $VF was: spr┲┦ */(int i) {
+      return i >= 11648 && i <= 11743;
+   }
+
+   public static boolean spr_u257A__u251E_/* $VF was: spr╺┞ */(int i) {
+      return i >= 5024 && i <= 5119;
+   }
+
+   public static boolean spr_u2591__u2526_/* $VF was: spr░┦ */(int i) {
+      return i >= 7248 && i <= 7295;
+   }
+
+   public static boolean spr_u253E__u2526_/* $VF was: spr┾┦ */(int i) {
+      return i >= 43584 && i <= 43631;
+   }
+
+   public static boolean spr_u222E__u2526_/* $VF was: spr∮┦ */(int i) {
+      return i >= 12736 && i <= 12783;
+   }
+
+   public static boolean spr_u2579__u251E_/* $VF was: spr╹┞ */(int i) {
+      return i >= 2816 && i <= 2943;
+   }
+
+   public static boolean spr_u2536__u251E_/* $VF was: spr┶┞ */(int i) {
+      return i >= 8304 && i <= 8351;
+   }
+
+   public static boolean spr_u2555__u251E_/* $VF was: spr╕┞ */(int i) {
+      return i >= 5952 && i <= 5983;
+   }
+
+   public static boolean spr_u2533__u251E_/* $VF was: spr┳┞ */(int i) {
+      return i >= 8192 && i <= 8303;
+   }
+
+   public static boolean spr_u25A0__u251E_/* $VF was: spr■┞ */(int i) {
+      return i >= 7104 && i <= 7167;
+   }
+
+   public static boolean spr_u2588__u251E_/* $VF was: spr█┞ */(int i) {
+      return i >= 12448 && i <= 12543;
+   }
+
+   public static boolean spr_u2595__u2526_/* $VF was: spr▕┦ */(int i) {
+      return i >= 44032 && i <= 55215;
+   }
+
+   public static boolean spr_u2511__u2526_/* $VF was: spr┑┦ */(int i) {
+      return i >= 43136 && i <= 43231;
+   }
+
+   public static boolean spr_u322D__u20DF__u251E_/* $VF was: spr㈭⃟┞ */(int i) {
+      return i >= 10240 && i <= 10495;
+   }
+
+   public static boolean spr_u250A__u2526_/* $VF was: spr┊┦ */(int i) {
+      return i >= 57344 && i <= 63743;
+   }
+
+   public static boolean spr_u2155__u251E_/* $VF was: spr⅕┞ */(int i) {
+      return i >= 56320 && i <= 57343;
+   }
+
+   public static boolean spr_u251D__u2526_/* $VF was: spr┝┦ */(int i) {
+      return i >= 6480 && i <= 6527;
+   }
+
+   public static boolean spr_u3180__u251E_/* $VF was: sprㆀ┞ */(int i) {
+      return i >= 55296 && i <= 56191;
+   }
+
+   public static boolean spr_u258F__u2526_/* $VF was: spr▏┦ */(int i) {
+      return i >= 65056 && i <= 65071;
+   }
+
+   public static boolean spr_u253A__u2526_/* $VF was: spr┺┦ */(int i) {
+      return i >= 9632 && i <= 9727;
+   }
+
+   public static boolean spr_u232C__u2526_/* $VF was: spr⌬┦ */(int i) {
+      return i >= 2688 && i <= 2815;
+   }
+
+   public static boolean spr_u322F__u20E0__u251E_/* $VF was: spr㈯⃠┞ */(int i) {
+      return i >= 43264 && i <= 43391;
+   }
+
+   public static boolean spr_u254B__u2526_/* $VF was: spr╋┦ */(int i) {
+      return i >= 128592 && i <= 128639;
+   }
+
+   public static boolean spr_u2590__u2526_/* $VF was: spr▐┦ */(int i) {
+      return i >= 127136 && i <= 127231;
+   }
+
+   public static boolean spr_u2030__u2526_/* $VF was: spr‰┦ */(int i) {
+      return i >= 127232 && i <= 127487;
+   }
+
+   public static boolean spr_u250F__u2526_/* $VF was: spr┏┦ */(int i) {
+      return i >= 43072 && i <= 43135;
+   }
+
+   public static boolean spr_u2584__u2526_/* $VF was: spr▄┦ */(int i) {
+      return i >= 1424 && i <= 1535;
+   }
+
+   public static boolean spr_u21AE__u2526_/* $VF was: spr↮┦ */(int i) {
+      return i >= 42128 && i <= 42191;
+   }
+
+   public static boolean spr_u2522__u2526_/* $VF was: spr┢┦ */(int i) {
+      return i >= 43968 && i <= 44031;
+   }
+
+   public static boolean spr_u2593__u251E_/* $VF was: spr▓┞ */(int i) {
+      return i >= 64336 && i <= 65023;
+   }
+
+   public static boolean spr_u00A7__u2526_/* $VF was: spr§┦ */(int i) {
+      return i >= 8400 && i <= 8447;
+   }
+
+   public static boolean spr_u232B__u2526_/* $VF was: spr⌫┦ */(int i) {
+      return i >= 64256 && i <= 64284;
+   }
+
+   public static boolean spr_u253B__u251E_/* $VF was: spr┻┞ */(int i) {
+      return i >= 5888 && i <= 5919;
+   }
+
+   public static boolean spr_u2588__u2526_/* $VF was: spr█┦ */(int i) {
+      return i >= 10752 && i <= 11007;
+   }
+
+   public static boolean spr_u254B__u251E_/* $VF was: spr╋┞ */(int i) {
+      return i >= 688 && i <= 767;
+   }
+
+   public static boolean spr_u257B__u2526_/* $VF was: spr╻┦ */(int i) {
+      return i >= 5120 && i <= 5759;
+   }
+
+   public static boolean spr_u25A5__u2526_/* $VF was: spr▥┦ */(int i) {
+      return i >= 65136 && i <= 65279;
+   }
+
+   public static boolean spr_u258F__u251E_/* $VF was: spr▏┞ */(int i) {
+      return i >= 5920 && i <= 5951;
+   }
+
+   public static boolean spr_u2157__u251E_/* $VF was: spr⅗┞ */(int i) {
+      return i >= 4096 && i <= 4255;
+   }
+
+   public static boolean spr_u2507__u2526_/* $VF was: spr┇┦ */(int i) {
+      return i >= 6784 && i <= 6895;
+   }
+
+   public static boolean spr_u253C__u251E_/* $VF was: spr┼┞ */(int i) {
+      return i >= 43392 && i <= 43487;
+   }
+
+   public static boolean spr_u25A7__u2526_/* $VF was: spr▧┦ */(int i) {
+      return i >= 12032 && i <= 12255;
+   }
+
+   public static boolean spr_u201D__u2526_/* $VF was: spr”┦ */(int i) {
+      return i >= 2560 && i <= 2687;
+   }
+
+   public static boolean spr_u25A6__u2526_/* $VF was: spr▦┦ */(int i) {
+      return i >= 2144 && i <= 2175;
+   }
+
+   public static boolean spr_u252A__u2526_/* $VF was: spr┪┦ */(int i) {
+      return i >= 12688 && i <= 12703;
+   }
+
+   public static boolean spr_u2528__u2526_/* $VF was: spr┨┦ */(int i) {
+      return i >= 6528 && i <= 6623;
+   }
+
+   public static boolean spr_u2339__u2526_/* $VF was: spr⌹┦ */(int i) {
+      return i >= 3712 && i <= 3839;
+   }
+
+   public static boolean spr_u2440__u2526_/* $VF was: spr⑀┦ */(int i) {
+      return i >= 1872 && i <= 1919;
+   }
+
+   public static boolean spr_u2578__u251E_/* $VF was: spr╸┞ */(int i) {
+      return i >= 9280 && i <= 9311;
+   }
+
+   public static boolean spr_u2109__u251E_/* $VF was: spr℉┞ */(int i) {
+      return i >= 8352 && i <= 8399;
+   }
 }
-

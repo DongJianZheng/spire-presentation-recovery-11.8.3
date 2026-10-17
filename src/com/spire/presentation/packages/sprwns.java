@@ -1,0 +1,33 @@
+package com.spire.presentation.packages;
+
+public class sprwns extends sprros {
+   @Override
+   public sprnhs spr_u25A5__u2530_/* $VF was: spr▥┰ */() {
+      return sprnhs.spr_u06E9__uFEFF__u2014_;
+   }
+
+   public sprwns(sprgms sprgms) {
+      super(sprgms);
+   }
+
+   @Override
+   public void spr_u2508__u2544_/* $VF was: spr┈╄ */(sprkfa sprkfa) {
+   }
+
+   @Override
+   public sprqms spr_u2527__u2557_/* $VF was: spr┧╗ */() {
+      sprqms a = new sprqms(this.spr_u2514__u2544_/* $VF was: spr└╄ */());
+      a.spr_u2543__u2547_/* $VF was: spr╃╇ */(10.0, 10.0, sprpis.spr_u2020_, false, false);
+      a.spr_u2242__u2512_/* $VF was: spr≂┒ */(0.0, 0.0);
+      a.spr_u2509__u250F_/* $VF was: spr┉┏ */(0.0, 10.0);
+      a.spr_u2509__u250F_/* $VF was: spr┉┏ */(10.0, 10.0);
+      a.spr_u2509__u250F_/* $VF was: spr┉┏ */(10.0, 0.0);
+      a.spr_u252B__u00AE_/* $VF was: spr┫® */();
+      a.spr_u2543__u2547_/* $VF was: spr╃╇ */(10.0, 10.0, sprpis.spr_u2026_, false, true);
+      a.spr_u2242__u2512_/* $VF was: spr≂┒ */(5.0, 0.0);
+      a.spr_u2509__u250F_/* $VF was: spr┉┏ */(5.0, 10.0);
+      a.spr_u2242__u2512_/* $VF was: spr≂┒ */(0.0, 5.0);
+      a.spr_u2509__u250F_/* $VF was: spr┉┏ */(10.0, 5.0);
+      return a;
+   }
+}

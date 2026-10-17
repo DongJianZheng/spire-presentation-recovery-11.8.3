@@ -1,43 +1,39 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprntd;
-import com.spire.presentation.packages.sprtie;
-import com.spire.presentation.packages.spruhe;
-import com.spire.presentation.packages.sprxue;
 import java.math.BigInteger;
 import java.security.cert.X509Certificate;
 import javax.security.auth.x500.X500Principal;
 
-public class sprzqd
-extends sprntd {
-    private static /* synthetic */ spruhe cfr_renamed_124(X500Principal arg0) {
-        if (arg0 == null) {
-            return null;
-        }
-        return spruhe.cfr_renamed_23(arg0.getEncoded());
-    }
+public class sprzqd extends sprntd {
+   public sprzqd(X500Principal x500principal, BigInteger biginteger) {
+      super(spr_u215C__u201C_/* $VF was: spr⅜“ */(x500principal), biginteger);
+   }
 
-    private static /* synthetic */ byte[] cfr_renamed_4044(X509Certificate arg0) {
-        byte[] byArray = arg0.getExtensionValue(sprtie.cfr_renamed_93.cfr_renamed_19());
-        if (byArray != null) {
-            return sprxue.cfr_renamed_23(sprxue.cfr_renamed_23(byArray).cfr_renamed_186()).cfr_renamed_186();
-        }
-        return null;
-    }
+   public sprzqd(X500Principal x500principal, BigInteger biginteger, byte[] abyte) {
+      super(spr_u215C__u201C_/* $VF was: spr⅜“ */(x500principal), biginteger, abyte);
+   }
 
-    public sprzqd(X500Principal arg0, BigInteger arg1) {
-        super(sprzqd.cfr_renamed_124(arg0), arg1);
-    }
+   public sprzqd(X509Certificate x509certificate) {
+      super(spr_u215C__u201C_/* $VF was: spr⅜“ */(x509certificate.getIssuerX500Principal()), x509certificate.getSerialNumber(), spr_u2530__u21A1_/* $VF was: spr┰↡ */(x509certificate));
+   }
 
-    public sprzqd(X500Principal arg0, BigInteger arg1, byte[] arg2) {
-        super(sprzqd.cfr_renamed_124(arg0), arg1, arg2);
-    }
+   private static spruhe spr_u215C__u201C_(X500Principal arg0) {
+      return arg0 == null ? null : spruhe.spr_u2531__u201C_(arg0.getEncoded());
+   }
 
-    public sprzqd(X509Certificate arg0) {
-        super(sprzqd.cfr_renamed_124(arg0.getIssuerX500Principal()), arg0.getSerialNumber(), sprzqd.cfr_renamed_4044(arg0));
-    }
+   private static byte[] spr_u2530__u21A1_(java.security.cert.X509Certificate arg0) {
+      com.spire.presentation.packages.sprtzd recoveredValue0 = com.spire.presentation.packages.sprtie.spr_u00AE_;
+      java.lang.String recoveredValue1 = ((com.spire.presentation.packages.sprtzd)(recoveredValue0)).spr_u2539__u2018_();
+      byte[] recoveredValue2 = ((java.security.cert.X509Certificate)(arg0)).getExtensionValue((java.lang.String)(recoveredValue1));
+      byte[] recoveredValue3 = recoveredValue2;
+      if (recoveredValue2 == null) {
+         return (byte[])(null);
+      } else {
+         com.spire.presentation.packages.sprxue recoveredValue4 = com.spire.presentation.packages.sprxue.spr_u2531__u201C_((java.lang.Object)(recoveredValue3));
+         byte[] recoveredValue5 = ((com.spire.presentation.packages.sprxue)(recoveredValue4)).spr_u222D__u21C6_();
+         com.spire.presentation.packages.sprxue recoveredValue6 = com.spire.presentation.packages.sprxue.spr_u2531__u201C_((java.lang.Object)(recoveredValue5));
+         byte[] recoveredValue7 = ((com.spire.presentation.packages.sprxue)(recoveredValue6)).spr_u222D__u21C6_();
+         return (byte[])(recoveredValue7);
+      }
+   }
 }
-

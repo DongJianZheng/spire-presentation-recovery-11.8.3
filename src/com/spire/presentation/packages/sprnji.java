@@ -1,42 +1,30 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sproze;
 import javax.crypto.spec.IvParameterSpec;
 
-public class sprnji
-extends IvParameterSpec {
-    private final int cfr_renamed_3;
-    private final byte[] cfr_renamed_4;
+public class sprnji extends IvParameterSpec {
+   private final int spr_u201D_;
+   private final byte[] spr_u2031_;
 
-    public int cfr_renamed_9214() {
-        return this.cfr_renamed_3;
-    }
+   public int spr_u3004__u233E_/* $VF was: spr〄⌾ */() {
+      return this.spr_u201D_;
+   }
 
-    public byte[] cfr_renamed_9215() {
-        return sproze.cfr_renamed_158(this.cfr_renamed_4);
-    }
+   public byte[] spr_u2523__u233E_/* $VF was: spr┣⌾ */() {
+      return sproze.spr_u2592__u201D_/* $VF was: spr▒” */(this.spr_u2031_);
+   }
 
-    public sprnji(byte[] arg0, int arg1) {
-        this(arg0, arg1, null);
-    }
+   public sprnji(byte[] abyte, int i) {
+      this(abyte, i, null);
+   }
 
-    public byte[] cfr_renamed_596() {
-        return this.getIV();
-    }
+   public byte[] spr_u2587__u2013_/* $VF was: spr▇– */() {
+      return this.getIV();
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprnji(byte[] byArray, int n, byte[] byArray2) {
-        void arg1;
-        void arg0;
-        sprnji sprnji2 = this;
-        super((byte[])arg0);
-        sprnji2.cfr_renamed_3 = arg1;
-        sprnji2.cfr_renamed_4 = sproze.cfr_renamed_158(byArray2);
-    }
+   public sprnji(byte[] abyte, int i, byte[] abyte1) {
+      super(abyte);
+      this.spr_u201D_ = i;
+      this.spr_u2031_ = sproze.spr_u2592__u201D_/* $VF was: spr▒” */(abyte1);
+   }
 }
-

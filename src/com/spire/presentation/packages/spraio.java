@@ -1,36 +1,28 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprcgo;
-import com.spire.presentation.packages.sprszca;
-import com.spire.presentation.packages.sprtea;
-
 @sprtea
-public class spraio
-extends sprcgo {
-    @Override
-    public int cfr_renamed_16232(int arg0) {
-        return 1;
-    }
+public class spraio extends sprcgo {
+   @Override
+   public int spr_u2505__u2515_/* $VF was: spr┅┕ */(int i) {
+      return 1;
+   }
 
-    @Override
-    public String cfr_renamed_14565(byte[] arg0) {
-        int n;
-        StringBuilder stringBuilder = new StringBuilder(arg0.length);
-        int n2 = n = 0;
-        while (n2 < arg0.length) {
-            int n3 = arg0[n] & 0xFF;
-            stringBuilder.append((char)(n3 + 61440));
-            n2 = ++n;
-        }
-        return stringBuilder.toString();
-    }
+   @Override
+   public String spr_u2532__u2518_/* $VF was: spr┲┘ */(byte[] abyte) {
+      StringBuilder stringbuilder = new StringBuilder(abyte.length);
 
-    @Override
-    public String cfr_renamed_16261(byte[] arg0) {
-        return sprszca.cfr_renamed_12817(1252).cfr_renamed_14565(arg0);
-    }
+      int i;
+      for (int j = i = 0; j < abyte.length; j = i) {
+         int k = abyte[i] & 255;
+         i++;
+         stringbuilder.append((char)(k + 61440));
+      }
+
+      return stringbuilder.toString();
+   }
+
+   @Override
+   public String spr_u2536__u2515_/* $VF was: spr┶┕ */(byte[] abyte) {
+      return sprszca.spr_u2545__u215C_/* $VF was: spr╅⅜ */(1252).spr_u2532__u2518_/* $VF was: spr┲┘ */(abyte);
+   }
 }
-

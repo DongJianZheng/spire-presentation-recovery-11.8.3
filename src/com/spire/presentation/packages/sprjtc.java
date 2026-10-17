@@ -1,81 +1,62 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.spracd;
-import com.spire.presentation.packages.sprghe;
-import com.spire.presentation.packages.sprgpx;
-import com.spire.presentation.packages.sprgue;
-import com.spire.presentation.packages.sprgwe;
-import com.spire.presentation.packages.spriad;
-import com.spire.presentation.packages.sprkfe;
-import com.spire.presentation.packages.sprobe;
-import com.spire.presentation.packages.sprrc;
-import com.spire.presentation.packages.sprtee;
-import com.spire.presentation.packages.sprtpe;
-import com.spire.presentation.packages.sprvae;
 import java.io.OutputStream;
 
 public class sprjtc {
-    private sprobe cfr_renamed_119;
-    private sprkfe cfr_renamed_91;
-    private sprkfe cfr_renamed_0;
-    private sprtee cfr_renamed_1;
-    private sprghe cfr_renamed_2;
-    private sprvae cfr_renamed_3;
-    private static final byte[] cfr_renamed_4;
+   private sprobe spr_u201C_;
+   private sprkfe spr_u2018_;
+   private sprkfe spr_u2020_;
+   private sprtee spr_u2026_;
+   private sprghe spr_u203C_;
+   private sprvae spr_u201D_;
+   private static final byte[] spr_u2031_;
 
-    static {
-        byte[] byArray = new byte[1];
-        byArray[0] = 0;
-        cfr_renamed_4 = byArray;
-    }
+   static {
+      byte[] abyte = new byte[1];
+      boolean flag = true;
+      abyte[0] = 0;
+      spr_u2031_ = abyte;
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprjtc(sprtee sprtee2, sprvae sprvae2, sprobe sprobe2, sprghe sprghe2, sprkfe sprkfe2, sprkfe sprkfe3) {
-        void arg4;
-        void arg3;
-        void arg2;
-        void arg1;
-        void arg0;
-        sprjtc sprjtc2 = this;
-        sprjtc sprjtc3 = this;
-        sprjtc sprjtc4 = this;
-        sprjtc4.cfr_renamed_1 = arg0;
-        sprjtc4.cfr_renamed_3 = arg1;
-        sprjtc3.cfr_renamed_119 = arg2;
-        sprjtc3.cfr_renamed_2 = arg3;
-        sprjtc2.cfr_renamed_91 = arg4;
-        sprjtc2.cfr_renamed_0 = sprkfe3;
-    }
+      public sprjtc(com.spire.presentation.packages.sprtee arg0, com.spire.presentation.packages.sprvae arg1, com.spire.presentation.packages.sprobe arg2, com.spire.presentation.packages.sprghe arg3, com.spire.presentation.packages.sprkfe arg4, com.spire.presentation.packages.sprkfe arg5) {
+      super();
+      this.spr_u2026_ = arg0;
+      this.spr_u201D_ = arg1;
+      this.spr_u201C_ = arg2;
+      this.spr_u203C_ = arg3;
+      this.spr_u2018_ = arg4;
+      this.spr_u2020_ = arg5;
+      return;
+   }
 
-    /*
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    public spracd cfr_renamed_2575(sprrc arg0) throws spriad {
-        try {
-            sprtpe sprtpe2 = this.cfr_renamed_2576();
-            OutputStream outputStream = arg0.cfr_renamed_470();
-            outputStream.write(sprtpe2.cfr_renamed_104("DER"));
-            outputStream.close();
-            return new spracd(new sprgue(sprtpe2, arg0.cfr_renamed_79()));
-        }
-        catch (Exception exception) {
-            throw new spriad(new StringBuilder().insert(0, sprgpx.cfr_renamed_9("\u0013\u0015\u0007\u0019\n\u001eF\u000f\t[\u0016\t\t\u0018\u0003\b\u0015[\u0015\u0012\u0001\u0015\u0007\u000f\u0013\t\u0003AF")).append(exception.getMessage()).toString(), exception);
-        }
-    }
 
-    private /* synthetic */ sprtpe cfr_renamed_2576() {
-        sprgwe sprgwe2 = new sprgwe(41, cfr_renamed_4);
-        sprjtc sprjtc2 = this;
-        sprjtc sprjtc3 = this;
-        sprjtc sprjtc4 = this;
-        return new sprtpe(sprgwe2, sprjtc2.cfr_renamed_1, sprjtc2.cfr_renamed_3, sprjtc3.cfr_renamed_119, sprjtc3.cfr_renamed_2, sprjtc4.cfr_renamed_91, sprjtc4.cfr_renamed_0);
-    }
+   public spracd spr_u2593__u2031_/* $VF was: spr▓‱ */(sprrc sprrc) throws spriad {
+      try {
+         sprtpe sprtpe = this.spr_u2030__u2022_/* $VF was: spr‰• */();
+         OutputStream outputstream = sprrc.spr_u233C_/* $VF was: spr⌼ */();
+         outputstream.write(sprtpe.spr_u2339__u201C_/* $VF was: spr⌹“ */("DER"));
+         outputstream.close();
+         return new spracd(new sprgue(sprtpe, sprrc.spr_u2046_/* $VF was: spr⁆ */()));
+      } catch (Exception exception) {
+         throw new spriad(
+            new StringBuilder()
+               .insert(
+                  0,
+                  sprgpx.spr_u2156__u201C_/* $VF was: spr⅖“ */(
+                     "\u0013\u0015\u0007\u0019\n\u001eF\u000f\t[\u0016\t\t\u0018\u0003\b\u0015[\u0015\u0012\u0001\u0015\u0007\u000f\u0013\t\u0003AF"
+                  )
+               )
+               .append(exception.getMessage())
+               .toString(),
+            exception
+         );
+      }
+   }
+
+   private com.spire.presentation.packages.sprtpe spr_u2030__u2022_() {
+      com.spire.presentation.packages.sprgwe recoveredValue2 = new com.spire.presentation.packages.sprgwe((int)(41), (byte[])((com.spire.presentation.packages.sprjtc.spr_u2031_)));
+      com.spire.presentation.packages.sprgwe recoveredValue3 = recoveredValue2;
+      com.spire.presentation.packages.sprtpe recoveredValue11 = new com.spire.presentation.packages.sprtpe((com.spire.presentation.packages.sprgwe)(recoveredValue3), (com.spire.presentation.packages.sprtee)((((com.spire.presentation.packages.sprjtc)(this)).spr_u2026_)), (com.spire.presentation.packages.sprvae)((((com.spire.presentation.packages.sprjtc)(this)).spr_u201D_)), (com.spire.presentation.packages.sprobe)((((com.spire.presentation.packages.sprjtc)(this)).spr_u201C_)), (com.spire.presentation.packages.sprghe)((((com.spire.presentation.packages.sprjtc)(this)).spr_u203C_)), (com.spire.presentation.packages.sprkfe)((((com.spire.presentation.packages.sprjtc)(this)).spr_u2018_)), (com.spire.presentation.packages.sprkfe)((((com.spire.presentation.packages.sprjtc)(this)).spr_u2020_)));
+      return (com.spire.presentation.packages.sprtpe)(recoveredValue11);
+   }
 }
-

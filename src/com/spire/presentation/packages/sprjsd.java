@@ -1,52 +1,58 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprsoe;
-import com.spire.presentation.packages.spruhe;
 import java.math.BigInteger;
 
 public class sprjsd {
-    private sprsoe cfr_renamed_4;
+   private sprsoe spr_u2031_;
 
-    public static String cfr_renamed_9(String s) {
-        int n = s.length();
-        int n2 = n - 1;
-        char[] cArray = new char[n];
-        int n3 = (3 ^ 5) << 4 ^ (3 ^ 5) << 1;
-        int cfr_ignored_0 = 5 << 4 ^ 1;
-        int n4 = n2;
-        int n5 = (3 ^ 5) << 4 ^ 4 << 1;
-        while (n4 >= 0) {
-            int n6 = n2--;
-            cArray[n6] = (char)(s.charAt(n6) ^ n5);
-            if (n2 < 0) break;
-            int n7 = n2--;
-            cArray[n7] = (char)(s.charAt(n7) ^ n3);
-            n4 = n2;
-        }
-        return new String(cArray);
-    }
+   public static String spr_u2156__u201C_/* $VF was: spr⅖“ */(String s) {
+      int k1 = (3 ^ 5) << 4 ^ 4 << 1;
+      int l1 = 5 << 4 ^ 1;
+      int i2 = (3 ^ 5) << 4 ^ (3 ^ 5) << 1;
+      int j2 = s.length();
+      char[] achar1 = new char[j2];
+      boolean flag = true;
+      int j;
+      int i1 = j = j2 - 1;
+      char[] achar = achar1;
+      int k = i2;
+      int l = i1;
+      int i = k1;
 
-    public spruhe cfr_renamed_102() {
-        return this.cfr_renamed_4.cfr_renamed_4391().cfr_renamed_102();
-    }
+      while (l >= 0) {
+         l1 = j;
+         int j1 = s.charAt(j);
+         j--;
+         achar[l1] = (char)(j1 ^ i);
+         if (j < 0) {
+            break;
+         }
 
-    public BigInteger cfr_renamed_114() {
-        return this.cfr_renamed_4.cfr_renamed_4391().cfr_renamed_114().cfr_renamed_97();
-    }
+         j1 = j--;
+         achar[j1] = (char)(s.charAt(j1) ^ k);
+         l = j;
+      }
 
-    public sprjsd(sprsoe sprsoe2) {
-        this.cfr_renamed_4 = sprsoe2;
-    }
+      return new String(achar);
+   }
 
-    public sprsoe cfr_renamed_568() {
-        return this.cfr_renamed_4;
-    }
+   public spruhe spr_u2022_/* $VF was: spr• */() {
+      return this.spr_u2031_.spr_u2553__u222B_/* $VF was: spr╓∫ */().spr_u2022_/* $VF was: spr• */();
+   }
 
-    public spruhe cfr_renamed_1485() {
-        return this.cfr_renamed_4.cfr_renamed_4391().cfr_renamed_1485();
-    }
+   public BigInteger spr_u00AC_/* $VF was: spr¬ */() {
+      return this.spr_u2031_.spr_u2553__u222B_/* $VF was: spr╓∫ */().spr_u00AC_/* $VF was: spr¬ */().spr_u2540_/* $VF was: spr╀ */();
+   }
+
+   public sprjsd(sprsoe sprsoe) {
+      this.spr_u2031_ = sprsoe;
+   }
+
+   public sprsoe spr_u2509__u201D_/* $VF was: spr┉” */() {
+      return this.spr_u2031_;
+   }
+
+   public spruhe spr_u2019__u203B_/* $VF was: spr’※ */() {
+      return this.spr_u2031_.spr_u2553__u222B_/* $VF was: spr╓∫ */().spr_u2019__u203B_/* $VF was: spr’※ */();
+   }
 }
-

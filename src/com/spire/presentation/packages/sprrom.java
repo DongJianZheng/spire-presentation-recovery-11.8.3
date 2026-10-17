@@ -1,88 +1,75 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprcen;
-import com.spire.presentation.packages.sprcno;
-import com.spire.presentation.packages.sprktm;
-import com.spire.presentation.packages.sprnvm;
-import com.spire.presentation.packages.sprqqe;
-import com.spire.presentation.packages.sprrvm;
-import com.spire.presentation.packages.sprszm;
-import com.spire.presentation.packages.sprxgf;
 import java.math.BigInteger;
 import java.util.Enumeration;
 
-public class sprrom
-extends sprqqe {
-    public sprktm cfr_renamed_91;
-    public sprktm cfr_renamed_0;
-    public sprktm cfr_renamed_1;
-    public sprktm cfr_renamed_2;
-    public sprktm cfr_renamed_3;
-    public sprktm cfr_renamed_4;
+public class sprrom extends sprqqe {
+   public sprktm spr_u2018_;
+   public sprktm spr_u2020_;
+   public sprktm spr_u2026_;
+   public sprktm spr_u203C_;
+   public sprktm spr_u201D_;
+   public sprktm spr_u2031_;
 
-    @Override
-    public sprxgf cfr_renamed_119() {
-        sprrvm sprrvm2;
-        sprrvm sprrvm3 = sprrvm2 = new sprrvm(6);
-        sprrom sprrom2 = this;
-        sprrvm sprrvm4 = sprrvm2;
-        sprrom sprrom3 = this;
-        sprrvm2.cfr_renamed_5004(sprrom3.cfr_renamed_2);
-        sprrvm4.cfr_renamed_5004(sprrom3.cfr_renamed_3);
-        sprrvm4.cfr_renamed_5004(this.cfr_renamed_91);
-        sprrvm2.cfr_renamed_5004(sprrom2.cfr_renamed_0);
-        sprrvm3.cfr_renamed_5004(sprrom2.cfr_renamed_4);
-        sprrvm3.cfr_renamed_5004(this.cfr_renamed_1);
-        return new sprcen(sprrvm2);
-    }
+   @Override
+   public sprxgf spr_u201C_/* $VF was: spr“ */() {
+      sprrvm sprrvm = new sprrvm(6);
+      sprrvm.spr_u2153__u2502_/* $VF was: spr⅓│ */(this.spr_u203C_);
+      sprrvm.spr_u2153__u2502_/* $VF was: spr⅓│ */(this.spr_u201D_);
+      sprrvm.spr_u2153__u2502_/* $VF was: spr⅓│ */(this.spr_u2018_);
+      sprrvm.spr_u2153__u2502_/* $VF was: spr⅓│ */(this.spr_u2020_);
+      sprrvm.spr_u2153__u2502_/* $VF was: spr⅓│ */(this.spr_u2031_);
+      sprrvm.spr_u2153__u2502_/* $VF was: spr⅓│ */(this.spr_u2026_);
+      return new sprcen(sprrvm);
+   }
 
-    public sprrom(sprszm sprszm2) {
-        Enumeration enumeration = sprszm2.cfr_renamed_329();
-        this.cfr_renamed_2 = (sprktm)enumeration.nextElement();
-        this.cfr_renamed_3 = (sprktm)enumeration.nextElement();
-        this.cfr_renamed_91 = (sprktm)enumeration.nextElement();
-        this.cfr_renamed_0 = (sprktm)enumeration.nextElement();
-        this.cfr_renamed_4 = (sprktm)enumeration.nextElement();
-        this.cfr_renamed_1 = (sprktm)enumeration.nextElement();
-    }
+   public sprrom(sprszm sprszm) {
+      Enumeration enumeration;
+      this.spr_u203C_ = (sprktm)(enumeration = sprszm.spr_u2532__u222B_/* $VF was: spr┲∫ */()).nextElement();
+      this.spr_u201D_ = (sprktm)enumeration.nextElement();
+      this.spr_u2018_ = (sprktm)enumeration.nextElement();
+      this.spr_u2020_ = (sprktm)enumeration.nextElement();
+      this.spr_u2031_ = (sprktm)enumeration.nextElement();
+      this.spr_u2026_ = (sprktm)enumeration.nextElement();
+   }
 
-    public BigInteger cfr_renamed_1155() {
-        return this.cfr_renamed_91.cfr_renamed_162();
-    }
+   public BigInteger spr_u2523__u2046_/* $VF was: spr┣⁆ */() {
+      return this.spr_u2018_.spr_u322C__u20DD__u21C6_/* $VF was: spr㈬⃝⇆ */();
+   }
 
-    public static sprrom cfr_renamed_5085(sprnvm arg0, boolean arg1) {
-        return sprrom.cfr_renamed_23(sprszm.cfr_renamed_5085(arg0, arg1));
-    }
+   public static sprrom spr_u250B__u222D_/* $VF was: spr┋∭ */(sprnvm sprnvm, boolean i) {
+      return spr_u2531__u201C_/* $VF was: spr┱“ */(sprszm.spr_u250B__u222D_/* $VF was: spr┋∭ */(sprnvm, (boolean)i));
+   }
 
-    public BigInteger cfr_renamed_1604() {
-        return this.cfr_renamed_0.cfr_renamed_162();
-    }
+   public BigInteger spr_u322C__u20DD_/* $VF was: spr㈬⃝ */() {
+      return this.spr_u2020_.spr_u322C__u20DD__u21C6_/* $VF was: spr㈬⃝⇆ */();
+   }
 
-    public BigInteger cfr_renamed_1778() {
-        return this.cfr_renamed_2.cfr_renamed_162();
-    }
+   public BigInteger spr_u2026__u00A9_/* $VF was: spr…© */() {
+      return this.spr_u203C_.spr_u322C__u20DD__u21C6_/* $VF was: spr㈬⃝⇆ */();
+   }
 
-    public sprrom(BigInteger arg0, BigInteger arg1, BigInteger arg2, BigInteger arg3, int arg4, BigInteger arg5) {
-        sprrom sprrom2 = this;
-        this.cfr_renamed_2 = new sprktm(arg0);
-        sprrom2.cfr_renamed_3 = new sprktm(arg1);
-        this.cfr_renamed_91 = new sprktm(arg2);
-        this.cfr_renamed_0 = new sprktm(arg3);
-        this.cfr_renamed_4 = new sprktm(arg4);
-        this.cfr_renamed_1 = new sprktm(arg5);
-    }
+   public sprrom(BigInteger biginteger, BigInteger biginteger1, BigInteger biginteger2, BigInteger biginteger3, int i, BigInteger biginteger4) {
+      this.spr_u203C_ = new sprktm(biginteger);
+      this.spr_u201D_ = new sprktm(biginteger1);
+      this.spr_u2018_ = new sprktm(biginteger2);
+      this.spr_u2020_ = new sprktm(biginteger3);
+      this.spr_u2031_ = new sprktm(i);
+      this.spr_u2026_ = new sprktm(biginteger4);
+   }
 
-    public static sprrom cfr_renamed_23(Object arg0) {
-        if (arg0 == null || arg0 instanceof sprrom) {
-            return (sprrom)arg0;
-        }
-        if (arg0 instanceof sprszm) {
-            return new sprrom((sprszm)arg0);
-        }
-        throw new IllegalArgumentException(new StringBuilder().insert(0, sprcno.cfr_renamed_9("w;H4R<Zuy\u001am\u0001\ra\u000fen4L4S0J0Lo\u001e")).append(arg0.getClass().getName()).toString());
-    }
+   public static sprrom spr_u2531__u201C_/* $VF was: spr┱“ */(Object object) {
+      if (object == null || object instanceof sprrom) {
+         return (sprrom)object;
+      } else if (object instanceof sprszm) {
+         return new sprrom((sprszm)object);
+      } else {
+         throw new IllegalArgumentException(
+            new StringBuilder()
+               .insert(0, sprcno.spr_u2156__u201C_/* $VF was: spr⅖“ */("w;H4R<Zuy\u001am\u0001\ra\u000fen4L4S0J0Lo\u001e"))
+               .append(object.getClass().getName())
+               .toString()
+         );
+      }
+   }
 }
-

@@ -1,77 +1,60 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
-
-import com.spire.presentation.packages.sprtea;
-import com.spire.presentation.packages.sprubs;
-import com.spire.presentation.packages.spruzo;
 
 @sprtea
 public final class sprcqo {
-    public static final int cfr_renamed_1 = 0;
-    public static final int cfr_renamed_2 = 1;
-    public static final int cfr_renamed_3 = 2;
-    public static final int cfr_renamed_4 = 3;
+   public static final int spr_u2026_ = 0;
+   public static final int spr_u203C_ = 1;
+   public static final int spr_u201D_ = 2;
+   public static final int spr_u2031_ = 3;
 
-    /*
-     * Enabled aggressive block sorting
-     */
-    public static String cfr_renamed_5544(int arg0) {
-        switch (arg0) {
-            case 0: {
-                return "Top";
-            }
-            case 1: {
-                return spruzo.cfr_renamed_9("qp\\aWg");
-            }
-            case 2: {
-                return "Bottom";
-            }
-        }
-        return sprubs.cfr_renamed_9("'B\u0019B\u001d[\u001c\f&I\nX3B\u0011D\u001d^\u001bB\u0015x\u000b\\\u0017\f\u0004M\u001eY\u0017\u0002");
-    }
+   public static String spr_u253E__u2019_/* $VF was: spr┾’ */(int i) {
+      switch (i) {
+         case 0:
 
-    public static int cfr_renamed_5644(String arg0) {
-        if ("Top".equals(arg0)) {
-            return 0;
-        }
-        if (spruzo.cfr_renamed_9("qp\\aWg").equals(arg0)) {
-            return 1;
-        }
-        if ("Bottom".equals(arg0)) {
-            return 2;
-        }
-        throw new IllegalArgumentException(sprubs.cfr_renamed_9("y\u001cG\u001cC\u0005BRx\u0017T\u0006m\u001cO\u001aC\u0000E\u001cK&U\u0002IRB\u0013A\u0017\u0002"));
-    }
+            return "Top";
+         case 1:
+            return spruzo.spr_u2156__u201C_/* $VF was: spr⅖“ */("qp\\aWg");
+         case 2:
+            return "Bottom";
+         default:
+            return sprubs.spr_u2156__u201C_/* $VF was: spr⅖“ */("'B\u0019B\u001d[\u001c\f&I\nX3B\u0011D\u001d^\u001bB\u0015x\u000b\\\u0017\f\u0004M\u001eY\u0017\u0002");
+      }
+   }
 
-    /*
-     * Enabled aggressive block sorting
-     */
-    public static String cfr_renamed_957(int arg0) {
-        switch (arg0) {
-            case 0: {
-                return "Top";
-            }
-            case 1: {
-                return spruzo.cfr_renamed_9("qp\\aWg");
-            }
-            case 2: {
-                return "Bottom";
-            }
-        }
-        return sprubs.cfr_renamed_9("'B\u0019B\u001d[\u001c\f&I\nX3B\u0011D\u001d^\u001bB\u0015x\u000b\\\u0017\f\u0004M\u001eY\u0017\u0002");
-    }
+   public static int spr_u322B__u20E1__u222F_/* $VF was: spr㈫⃡∯ */(String s) {
+      if ("Top".equals(s)) {
+         return 0;
+      } else if (spruzo.spr_u2156__u201C_/* $VF was: spr⅖“ */("qp\\aWg").equals(s)) {
+         return 1;
+      } else if ("Bottom".equals(s)) {
+         return 2;
+      } else {
+         throw new IllegalArgumentException(
+            sprubs.spr_u2156__u201C_/* $VF was: spr⅖“ */("y\u001cG\u001cC\u0005BRx\u0017T\u0006m\u001cO\u001aC\u0000E\u001cK&U\u0002IRB\u0013A\u0017\u0002")
+         );
+      }
+   }
 
-    private /* synthetic */ sprcqo() {
-    }
+   public static String spr_u2243_/* $VF was: spr≃ */(int i) {
+      switch (i) {
+         case 0:
 
-    public static int[] cfr_renamed_205() {
-        int[] nArray = new int[3];
-        nArray[0] = 0;
-        nArray[1] = 1;
-        nArray[2] = 2;
-        return nArray;
-    }
+            return "Top";
+         case 1:
+            return spruzo.spr_u2156__u201C_/* $VF was: spr⅖“ */("qp\\aWg");
+         case 2:
+            return "Bottom";
+         default:
+            return sprubs.spr_u2156__u201C_/* $VF was: spr⅖“ */("'B\u0019B\u001d[\u001c\f&I\nX3B\u0011D\u001d^\u001bB\u0015x\u000b\\\u0017\f\u0004M\u001eY\u0017\u0002");
+      }
+   }
+
+   public static int[] spr_u2551__u00AC_/* $VF was: spr║¬ */() {
+      int[] aint = new int[3];
+      boolean flag = true;
+      aint[0] = 0;
+      aint[1] = 1;
+      aint[2] = 2;
+      return aint;
+   }
 }
-

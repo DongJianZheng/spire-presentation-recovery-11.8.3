@@ -1,34 +1,41 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprktm;
-import com.spire.presentation.packages.sprxzg;
 import java.math.BigInteger;
 
-public class sprjbh
-extends sprxzg {
-    public static sprjbh cfr_renamed_23(Object arg0) {
-        if (arg0 instanceof sprjbh) {
-            return (sprjbh)arg0;
-        }
-        if (arg0 != null) {
-            return new sprjbh(sprktm.cfr_renamed_23(arg0));
-        }
-        return null;
-    }
+public class sprjbh extends sprxzg {
+   public static com.spire.presentation.packages.sprjbh spr_u2531__u201C_(java.lang.Object arg0) {
+      boolean recoveredValue0 = (arg0 instanceof com.spire.presentation.packages.sprjbh);
+      if ((recoveredValue0 ? 1 : 0) == 0) {
+         if (arg0 == null) {
+            return (com.spire.presentation.packages.sprjbh)(null);
+         } else {
+            com.spire.presentation.packages.sprjbh recoveredValue3 = new com.spire.presentation.packages.sprjbh((com.spire.presentation.packages.sprktm)((com.spire.presentation.packages.sprktm.spr_u2531__u201C_((java.lang.Object)(arg0)))));
+            return (com.spire.presentation.packages.sprjbh)(recoveredValue3);
+         }
+      } else {
+         com.spire.presentation.packages.sprjbh recoveredValue4 = (com.spire.presentation.packages.sprjbh)(arg0);
+         return (com.spire.presentation.packages.sprjbh)(recoveredValue4);
+      }
+   }
 
-    public sprjbh(BigInteger arg0) {
-        super(arg0);
-    }
+   
 
-    private /* synthetic */ sprjbh(sprktm arg0) {
-        this(arg0.cfr_renamed_97());
-    }
+   
 
-    public sprjbh(long arg0) {
-        super(arg0);
-    }
+
+   public sprjbh(java.math.BigInteger arg0) {
+      super((java.math.BigInteger)(arg0));
+      return;
+   }
+
+   private sprjbh(com.spire.presentation.packages.sprktm arg0) {
+      java.math.BigInteger recoveredValue0 = ((com.spire.presentation.packages.sprktm)(arg0)).spr_u2540_();
+      this((java.math.BigInteger)(recoveredValue0));
+      return;
+   }
+
+   public sprjbh(long arg0) {
+      super((long)(arg0));
+      return;
+   }
 }
-

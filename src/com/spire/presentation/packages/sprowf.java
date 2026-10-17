@@ -1,31 +1,24 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprgye;
-import com.spire.presentation.packages.sprii;
-import com.spire.presentation.packages.sprntf;
-import com.spire.presentation.packages.sprsil;
-import com.spire.presentation.packages.sprwzf;
-import com.spire.presentation.packages.spryvf;
 import java.security.SecureRandom;
 
-public class sprowf
-implements sprii {
-    private SecureRandom cfr_renamed_4;
+public class sprowf implements sprii {
+   private SecureRandom spr_u2031_;
 
-    @Override
-    public sprsil cfr_renamed_1223() {
-        byte[] byArray = new byte[1824];
-        short[] sArray = new short[1024];
-        sprntf.cfr_renamed_6420(this.cfr_renamed_4, byArray, sArray);
-        return new sprsil(new spryvf(byArray), new sprwzf(sArray));
-    }
+   @Override
+   public sprsil spr_u2503_/* $VF was: spr┃ */() {
+      byte[] ashort1 = new byte[1824];
+      boolean flag = true;
+      byte[] abyte = (byte[])ashort1;
+      short[] ashort1__short_array_737_10 = new short[1024];
+      flag = true;
+      short[] ashort = ashort1__short_array_737_10;
+      sprntf.spr_u250B__u224B_/* $VF was: spr┋≋ */(this.spr_u2031_, abyte, ashort);
+      return new sprsil(new spryvf(abyte), new sprwzf(ashort));
+   }
 
-    @Override
-    public void cfr_renamed_5536(sprgye arg0) {
-        this.cfr_renamed_4 = arg0.cfr_renamed_1295();
-    }
+   @Override
+   public void spr_u253A_/* $VF was: spr┺ */(sprgye sprgye) {
+      this.spr_u2031_ = sprgye.spr_u257D__u2046_/* $VF was: spr╽⁆ */();
+   }
 }
-

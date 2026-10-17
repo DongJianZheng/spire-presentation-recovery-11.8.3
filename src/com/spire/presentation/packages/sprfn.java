@@ -1,14 +1,7 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprjd;
+public interface sprfn extends sprjd {
+   int spr_u2528_/* $VF was: spr┨ */();
 
-public interface sprfn
-extends sprjd {
-    public int cfr_renamed_813();
-
-    public sprjd cfr_renamed_1545();
+   sprjd spr_u2515_/* $VF was: spr┕ */();
 }
-

@@ -1,17 +1,11 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.spriil;
-
 public interface sprxq {
-    public Object cfr_renamed_2110();
+   Object spr_u253E__u2013_/* $VF was: spr┾– */();
 
-    public int cfr_renamed_10429();
+   int spr_u233E__u2013_/* $VF was: spr⌾– */();
 
-    public spriil cfr_renamed_10343();
+   spriil spr_u233B__u2013_/* $VF was: spr⌻– */();
 
-    public String cfr_renamed_9171();
+   String spr_u2156__u2013_/* $VF was: spr⅖– */();
 }
-

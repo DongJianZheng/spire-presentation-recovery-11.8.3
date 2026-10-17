@@ -1,85 +1,36 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprae;
-import com.spire.presentation.packages.sprdg;
-import com.spire.presentation.packages.sprdh;
-import com.spire.presentation.packages.sprdn;
-import com.spire.presentation.packages.sprji;
-import com.spire.presentation.packages.sprm;
-import com.spire.presentation.packages.sprtk;
-import com.spire.presentation.packages.sprtzd;
-import com.spire.presentation.packages.spryk;
-
 public class spripd {
-    public static final sprtzd cfr_renamed_1226;
-    public static final sprtzd cfr_renamed_287;
-    public static final sprtzd cfr_renamed_724;
-    public static final sprtzd cfr_renamed_953;
-    public static final sprtzd cfr_renamed_133;
-    public static final sprtzd cfr_renamed_185;
-    public static final sprtzd spr\ufe34;
-    public static final sprtzd cfr_renamed_82;
-    public static final sprtzd cfr_renamed_126;
-    public static final sprtzd cfr_renamed_88;
-    public static final sprtzd cfr_renamed_31;
-    public static final sprtzd cfr_renamed_272;
-    public static final sprtzd cfr_renamed_145;
-    public static final sprtzd cfr_renamed_114;
-    public static final sprtzd cfr_renamed_96;
-    public static final sprtzd cfr_renamed_105;
-    public static final sprtzd cfr_renamed_137;
-    public static final sprtzd cfr_renamed_79;
-    public static final sprtzd cfr_renamed_107;
-    public static final sprtzd cfr_renamed_132;
-    public static final sprtzd cfr_renamed_102;
-    public static final sprtzd cfr_renamed_93;
-    public static final sprtzd cfr_renamed_86;
-    public static final sprtzd cfr_renamed_152;
-    public static final sprtzd cfr_renamed_112;
-    public static final sprtzd cfr_renamed_119;
-    public static final sprtzd cfr_renamed_91;
-    public static final sprtzd cfr_renamed_0;
-    public static final sprtzd cfr_renamed_1;
-    public static final sprtzd cfr_renamed_2;
-    public static final sprtzd cfr_renamed_3;
-    public static final sprtzd cfr_renamed_4;
-
-    static {
-        cfr_renamed_1 = sprdh.cfr_renamed_102;
-        cfr_renamed_145 = sprm.cfr_renamed_1262;
-        cfr_renamed_2 = sprm.cfr_renamed_1435;
-        cfr_renamed_1226 = new sprtzd("1.3.6.1.4.1.188.7.1.1.2");
-        cfr_renamed_96 = new sprtzd("1.2.840.113533.7.66.10");
-        spr\ufe34 = sprdg.cfr_renamed_287;
-        cfr_renamed_88 = sprdg.cfr_renamed_152;
-        cfr_renamed_105 = sprdg.cfr_renamed_102;
-        cfr_renamed_114 = sprae.cfr_renamed_3;
-        cfr_renamed_272 = sprae.cfr_renamed_1;
-        cfr_renamed_79 = sprae.cfr_renamed_2;
-        cfr_renamed_86 = sprdn.cfr_renamed_0;
-        cfr_renamed_107 = sprm.cfr_renamed_1472;
-        cfr_renamed_0 = sprdg.cfr_renamed_185;
-        cfr_renamed_152 = sprdg.cfr_renamed_3;
-        cfr_renamed_132 = sprdg.cfr_renamed_91;
-        cfr_renamed_82 = sprae.cfr_renamed_4;
-        cfr_renamed_31 = sprae.cfr_renamed_0;
-        cfr_renamed_287 = sprae.cfr_renamed_91;
-        cfr_renamed_119 = sprdn.cfr_renamed_1;
-        cfr_renamed_112 = sprtk.spr\ufe34;
-        cfr_renamed_137 = sprtk.cfr_renamed_105;
-        cfr_renamed_91 = sprdh.cfr_renamed_86;
-        cfr_renamed_724 = sprdg.spr\ufe34;
-        cfr_renamed_133 = sprdg.cfr_renamed_119;
-        cfr_renamed_4 = sprdg.cfr_renamed_112;
-        cfr_renamed_126 = sprdg.cfr_renamed_107;
-        cfr_renamed_953 = sprm.cfr_renamed_102;
-        cfr_renamed_93 = sprji.cfr_renamed_31;
-        cfr_renamed_3 = spryk.cfr_renamed_126;
-        cfr_renamed_102 = spryk.cfr_renamed_91;
-        cfr_renamed_185 = spryk.cfr_renamed_3;
-    }
+   public static final sprtzd spr_u233B_ = new sprtzd("1.3.6.1.4.1.188.7.1.1.2");
+   public static final sprtzd spr_u224C_ = sprae.spr_u2018_;
+   public static final sprtzd spr_u232D_ = sprdg.spr_uFE34_;
+   public static final sprtzd spr_u222E_ = sprm.spr_u2022_;
+   public static final sprtzd spr_u232C_ = sprdg.spr_u201C_;
+   public static final sprtzd spr_u224B_ = spryk.spr_u201D_;
+   public static final sprtzd spr_uFE34_ = sprdg.spr_u224C_;
+   public static final sprtzd spr_u2042_ = sprae.spr_u2031_;
+   public static final sprtzd spr_u2030_ = sprdg.spr_u2122_;
+   public static final sprtzd spr_uFE3C_ = sprdg.spr_u2019_;
+   public static final sprtzd spr_u2023_ = sprae.spr_u2020_;
+   public static final sprtzd spr_u2013_ = sprae.spr_u2026_;
+   public static final sprtzd spr_uFEFF__u2014_ = sprm.spr_u246B_;
+   public static final sprtzd spr_u00AC_ = sprae.spr_u201D_;
+   public static final sprtzd spr_uFE3B_ = new sprtzd("1.2.840.113533.7.66.10");
+   public static final sprtzd spr_u203B_ = sprdg.spr_u2022_;
+   public static final sprtzd spr_u00A7_ = sprtk.spr_u203B_;
+   public static final sprtzd spr_u2046_ = sprae.spr_u203C_;
+   public static final sprtzd spr_u2122_ = sprm.spr_u2444_;
+   public static final sprtzd spr_u2021_ = sprdg.spr_u2018_;
+   public static final sprtzd spr_u2022_ = spryk.spr_u2018_;
+   public static final sprtzd spr_u00AE_ = sprji.spr_u2023_;
+   public static final sprtzd spr_u00A9_ = sprdn.spr_u2020_;
+   public static final sprtzd spr_u2019_ = sprdg.spr_u201D_;
+   public static final sprtzd spr_u00B6_ = sprtk.spr_uFE34_;
+   public static final sprtzd spr_u201C_ = sprdn.spr_u2026_;
+   public static final sprtzd spr_u2018_ = sprdh.spr_u00A9_;
+   public static final sprtzd spr_u2020_ = sprdg.spr_u224B_;
+   public static final sprtzd spr_u2026_ = sprdh.spr_u2022_;
+   public static final sprtzd spr_u203C_ = sprm.spr_u2519_;
+   public static final sprtzd spr_u201D_ = spryk.spr_u2030_;
+   public static final sprtzd spr_u2031_ = sprdg.spr_u00B6_;
 }
-

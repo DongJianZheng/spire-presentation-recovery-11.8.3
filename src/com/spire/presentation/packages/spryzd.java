@@ -1,24 +1,16 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.spra;
-import com.spire.presentation.packages.sprcje;
-import com.spire.presentation.packages.sprvva;
+/** @deprecated */
+public class spryzd extends sprcje {
+   public static String spr_u2591__u21C7_/* $VF was: spr░⇇ */(spra spra) {
+      StringBuffer stringbuffer = new StringBuffer();
+      spr_u2544__u21C7_/* $VF was: spr╄⇇ */("", false, spra.spr_u201C_/* $VF was: spr“ */(), stringbuffer);
+      return stringbuffer.toString();
+   }
 
-public class spryzd
-extends sprcje {
-    public static String cfr_renamed_4562(spra arg0) {
-        StringBuffer stringBuffer = new StringBuffer();
-        spryzd.cfr_renamed_4563("", false, arg0.cfr_renamed_119(), stringBuffer);
-        return stringBuffer.toString();
-    }
-
-    public static String cfr_renamed_4564(sprvva arg0) {
-        StringBuffer stringBuffer = new StringBuffer();
-        spryzd.cfr_renamed_4563("", false, arg0, stringBuffer);
-        return stringBuffer.toString();
-    }
+   public static String spr_u257A__u21C7_/* $VF was: spr╺⇇ */(sprvva sprvva) {
+      StringBuffer stringbuffer = new StringBuffer();
+      spr_u2544__u21C7_/* $VF was: spr╄⇇ */("", false, sprvva, stringbuffer);
+      return stringbuffer.toString();
+   }
 }
-

@@ -1,25 +1,18 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprddm;
-import com.spire.presentation.packages.sprfkk;
-import com.spire.presentation.packages.sprhjg;
-import com.spire.presentation.packages.spropg;
-import com.spire.presentation.packages.sprpl;
-import com.spire.presentation.packages.sprvm;
+public class sprxpg extends spropg {
+      public com.spire.presentation.packages.sprvm spr_u253E__u232B_(com.spire.presentation.packages.sprddm arg0, com.spire.presentation.packages.sprddm arg1) throws com.spire.presentation.packages.sprhjg {
+      com.spire.presentation.packages.sprej recoveredValue0 = ((com.spire.presentation.packages.spropg)(this)).spr_u203C_;
+      com.spire.presentation.packages.sprpl recoveredValue1 = ((com.spire.presentation.packages.sprej)(recoveredValue0)).spr_u2013__u00AC_((com.spire.presentation.packages.sprddm)(arg1));
+      com.spire.presentation.packages.sprpl recoveredValue2 = recoveredValue1;
+      com.spire.presentation.packages.sprfkk recoveredValue4 = new com.spire.presentation.packages.sprfkk((com.spire.presentation.packages.sprgf)(recoveredValue2));
+      return (com.spire.presentation.packages.sprvm)(recoveredValue4);
+   }
 
-public class sprxpg
-extends spropg {
-    @Override
-    public sprvm cfr_renamed_7484(sprddm arg0, sprddm arg1) throws sprhjg {
-        sprpl sprpl2 = this.cfr_renamed_2.cfr_renamed_5279(arg1);
-        return new sprfkk(sprpl2);
-    }
 
-    public sprxpg(sprddm arg0, sprddm arg1) {
-        super(arg0, arg1);
-    }
+      public sprxpg(com.spire.presentation.packages.sprddm arg0, com.spire.presentation.packages.sprddm arg1) {
+      super((com.spire.presentation.packages.sprddm)(arg0), (com.spire.presentation.packages.sprddm)(arg1));
+      return;
+   }
+
 }
-

@@ -1,78 +1,70 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprddm;
-import com.spire.presentation.packages.sprepk;
-import com.spire.presentation.packages.sprhyf;
-import com.spire.presentation.packages.sprrif;
-import com.spire.presentation.packages.spryye;
-import java.io.IOException;
 import java.security.SecureRandom;
 
 public class spruwf {
-    public final sprepk cfr_renamed_2;
-    public boolean cfr_renamed_3;
-    public final SecureRandom cfr_renamed_4;
+   public final sprepk spr_u203C_;
+   public boolean spr_u201D_ = false;
+   public final SecureRandom spr_u2031_;
 
-    public static /* synthetic */ spryye cfr_renamed_5980(byte[] arg0) throws IOException {
-        return spruwf.cfr_renamed_5981(arg0);
-    }
+   public static String spr_u2156__u201C_/* $VF was: spr⅖“ */(String s) {
+      int j1 = 1 << 3 ^ 4;
+      int k1 = 4 << 4 ^ (3 ^ 5) << 1;
+      int l1 = 5 << 3 ^ 2 ^ 5;
+      int i2 = s.length();
+      char[] achar1 = new char[i2];
+      boolean flag = true;
+      int j;
+      int l = j = i2 - 1;
+      char[] achar = achar1;
+      int k = l1;
+      j1 = l;
+      int i = k1;
 
-    public static String cfr_renamed_9(String s) {
-        int n = s.length();
-        int n2 = n - 1;
-        char[] cArray = new char[n];
-        int n3 = 5 << 3 ^ (2 ^ 5);
-        int cfr_ignored_0 = 1 << 3 ^ 4;
-        int n4 = n2;
-        int n5 = 4 << 4 ^ (3 ^ 5) << 1;
-        while (n4 >= 0) {
-            int n6 = n2--;
-            cArray[n6] = (char)(s.charAt(n6) ^ n5);
-            if (n2 < 0) break;
-            int n7 = n2--;
-            cArray[n7] = (char)(s.charAt(n7) ^ n3);
-            n4 = n2;
-        }
-        return new String(cArray);
-    }
+      while (j1 >= 0) {
+         k1 = j;
+         int i1 = s.charAt(j);
+         j--;
+         achar[k1] = (char)(i1 ^ i);
+         if (j < 0) {
+            break;
+         }
 
-    public static /* synthetic */ byte[] cfr_renamed_5982(spryye arg0) {
-        return spruwf.cfr_renamed_5983(arg0);
-    }
+         i1 = j--;
+         achar[i1] = (char)(s.charAt(i1) ^ k);
+         j1 = j;
+      }
 
-    /*
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    private static /* synthetic */ byte[] cfr_renamed_5983(spryye arg0) {
-        try {
-            return sprrif.cfr_renamed_5658(arg0).cfr_renamed_91();
-        }
-        catch (IOException iOException) {
-            return null;
-        }
-    }
+      return new String(achar);
+   }
 
-    private static /* synthetic */ spryye cfr_renamed_5981(byte[] arg0) throws IOException {
-        return sprhyf.cfr_renamed_2615(arg0);
-    }
+   public spruwf(sprddm sprddm, byte[] abyte, byte[] abyte1, SecureRandom securerandom) {
+      this.spr_u203C_ = new sprepk(sprddm, abyte, abyte1);
+      this.spr_u2031_ = securerandom;
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public spruwf(sprddm sprddm2, byte[] byArray, byte[] byArray2, SecureRandom secureRandom) {
-        void arg2;
-        void arg1;
-        void arg0;
-        spruwf spruwf2 = this;
-        spruwf2.cfr_renamed_3 = false;
-        spruwf spruwf3 = this;
-        spruwf2.cfr_renamed_2 = new sprepk((sprddm)arg0, (byte[])arg1, (byte[])arg2);
-        spruwf2.cfr_renamed_4 = secureRandom;
-    }
+   public static com.spire.presentation.packages.spryye spr_u215B__u222E_(byte[] arg0) throws java.io.IOException {
+      com.spire.presentation.packages.spryye recoveredValue0 = com.spire.presentation.packages.spruwf.spr_u2157__u222F_((byte[])(arg0));
+      return recoveredValue0;
+   }
+
+   public static byte[] spr_u2581__u222F_(com.spire.presentation.packages.spryye arg0) {
+      byte[] recoveredValue0 = com.spire.presentation.packages.spruwf.spr_u2594__u2013_((com.spire.presentation.packages.spryye)(arg0));
+      return recoveredValue0;
+   }
+
+   private static com.spire.presentation.packages.spryye spr_u2157__u222F_(byte[] arg0) throws java.io.IOException {
+      com.spire.presentation.packages.spryye recoveredValue0 = com.spire.presentation.packages.sprhyf.spr_u222D__uFE34_((byte[])(arg0));
+      return recoveredValue0;
+   }
+
+   private static byte[] spr_u2594__u2013_(com.spire.presentation.packages.spryye arg0) {
+      try {
+         com.spire.presentation.packages.sprvhm recoveredValue0 = com.spire.presentation.packages.sprrif.spr_u2535__u222F_((com.spire.presentation.packages.spryye)(arg0));
+         byte[] recoveredValue1 = ((com.spire.presentation.packages.sprvhm)(recoveredValue0)).spr_u2018_();
+         return (byte[])(recoveredValue1);
+      } catch (java.io.IOException recoveredValue2) {
+         return (byte[])(null);
+      }
+   }
 }
-

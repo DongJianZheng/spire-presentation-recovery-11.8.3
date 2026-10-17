@@ -1,274 +1,293 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprlsa;
-import com.spire.presentation.packages.sprywj;
 import java.io.ByteArrayOutputStream;
 import java.io.IOException;
 import java.io.OutputStream;
 import java.util.Vector;
 
 public final class sprywa {
-    public static String cfr_renamed_425(String arg0) {
-        int n;
-        boolean bl = false;
-        char[] cArray = arg0.toCharArray();
-        int n2 = n = 0;
-        while (n2 != cArray.length) {
-            char c = cArray[n];
-            if ('A' <= c && 'Z' >= c) {
-                bl = true;
-                cArray[n] = (char)(c - 65 + 97);
+   public static String spr_u2578__u201D_/* $VF was: spr╸” */(String s) {
+      boolean flag = false;
+      char[] achar = s.toCharArray();
+
+      int i;
+      for (int j = i = 0; j != achar.length; j = ++i) {
+         char c0 = achar[i];
+         if ('A' <= c0 && 'Z' >= c0) {
+            flag = true;
+            achar[i] = (char)(c0 - 'A' + 97);
+         }
+      }
+
+      return flag ? new String(achar) : s;
+   }
+
+   public static String spr_u2156__u201C_/* $VF was: spr⅖“ */(String s) {
+      int j1 = (3 ^ 5) << 4 ^ 2 << 2 ^ 3;
+      int k1 = 2 << 3 ^ 2 ^ 5;
+      int l1 = 5 << 4 ^ 2 << 2 ^ 3;
+      int i2 = s.length();
+      char[] achar1 = new char[i2];
+      boolean flag = true;
+      int j;
+      int l = j = i2 - 1;
+      char[] achar = achar1;
+      int k = l1;
+      j1 = l;
+      int i = k1;
+
+      while (j1 >= 0) {
+         k1 = j;
+         int i1 = s.charAt(j);
+         j--;
+         achar[k1] = (char)(i1 ^ i);
+         if (j < 0) {
+            break;
+         }
+
+         i1 = j--;
+         achar[i1] = (char)(s.charAt(i1) ^ k);
+         j1 = j;
+      }
+
+      return new String(achar);
+   }
+
+   public static void spr_u222B__u201D_/* $VF was: spr∫” */(char[] achar, OutputStream outputstream) throws IOException {
+      char[] achar1 = achar;
+
+      int i;
+      for (int k = i = 0; k < achar1.length; k = ++i) {
+         char c0;
+         if ((c0 = achar1[i]) < 128) {
+            outputstream.write(c0);
+         } else if (c0 < 2048) {
+            outputstream.write(192 | c0 >> 6);
+            outputstream.write(128 | c0 & 63);
+         } else if (c0 >= '\ud800' && c0 <= '\udfff') {
+            if (i + 1 >= achar1.length) {
+               throw new IllegalStateException(sprlsa.spr_u2156__u201C_/* $VF was: spr⅖“ */("*,5#/+'b\u0016\u0016\u0005ortc!,&&2,+-6"));
             }
-            n2 = ++n;
-        }
-        if (bl) {
-            return new String(cArray);
-        }
-        return arg0;
-    }
 
-    public static String cfr_renamed_9(String s) {
-        int n = s.length();
-        int n2 = n - 1;
-        char[] cArray = new char[n];
-        int n3 = 5 << 4 ^ (2 << 2 ^ 3);
-        int cfr_ignored_0 = (3 ^ 5) << 4 ^ (2 << 2 ^ 3);
-        int n4 = n2;
-        int n5 = 2 << 3 ^ (2 ^ 5);
-        while (n4 >= 0) {
-            int n6 = n2--;
-            cArray[n6] = (char)(s.charAt(n6) ^ n5);
-            if (n2 < 0) break;
-            int n7 = n2--;
-            cArray[n7] = (char)(s.charAt(n7) ^ n3);
-            n4 = n2;
-        }
-        return new String(cArray);
-    }
-
-    public static void cfr_renamed_426(char[] arg0, OutputStream arg1) throws IOException {
-        int n;
-        char[] cArray = arg0;
-        int n2 = n = 0;
-        while (n2 < cArray.length) {
-            char c = cArray[n];
-            if (c < '\u0080') {
-                arg1.write(c);
-            } else if (c < '\u0800') {
-                OutputStream outputStream = arg1;
-                outputStream.write(0xC0 | c >> 6);
-                outputStream.write(0x80 | c & 0x3F);
-            } else if (c >= '\ud800' && c <= '\udfff') {
-                if (n + 1 >= cArray.length) {
-                    throw new IllegalStateException(sprlsa.cfr_renamed_9("*,5#/+'b\u0016\u0016\u0005ortc!,&&2,+-6"));
-                }
-                char c2 = c;
-                char c3 = c = cArray[++n];
-                if (c2 > '\udbff') {
-                    throw new IllegalStateException(sprywj.cfr_renamed_9("u\u0004j\u000bp\u0003xJI>ZG-\\<\ts\u000ey\u001as\u0003r\u001e"));
-                }
-                int n3 = ((c2 & 0x3FF) << 10 | c3 & 0x3FF) + 65536;
-                OutputStream outputStream = arg1;
-                OutputStream outputStream2 = arg1;
-                outputStream2.write(0xF0 | n3 >> 18);
-                outputStream2.write(0x80 | n3 >> 12 & 0x3F);
-                outputStream.write(0x80 | n3 >> 6 & 0x3F);
-                outputStream.write(0x80 | n3 & 0x3F);
-            } else {
-                OutputStream outputStream = arg1;
-                outputStream.write(0xE0 | c >> 12);
-                outputStream.write(0x80 | c >> 6 & 0x3F);
-                arg1.write(0x80 | c & 0x3F);
+            i++;
+            char c1 = c0;
+            char c2 = c0 = achar1[i];
+            if (c1 > '\udbff') {
+               throw new IllegalStateException(sprywj.spr_u2156__u201C_/* $VF was: spr⅖“ */("u\u0004j\u000bp\u0003xJI>ZG-\\<\ts\u000ey\u001as\u0003r\u001e"));
             }
-            n2 = ++n;
-        }
-    }
 
-    public static String cfr_renamed_427(byte[] arg0) {
-        int n = 0;
-        int n2 = 0;
-        int n3 = n;
-        while (n3 < arg0.length) {
-            ++n2;
-            if ((arg0[n] & 0xF0) == 240) {
-                n3 = n += 4;
-                ++n2;
-                continue;
-            }
-            if ((arg0[n] & 0xE0) == 224) {
-                n3 = n += 3;
-                continue;
-            }
-            if ((arg0[n] & 0xC0) == 192) {
-                n3 = n += 2;
-                continue;
-            }
-            n3 = ++n;
-        }
-        char[] cArray = new char[n2];
-        n = 0;
-        n2 = 0;
-        int n4 = n;
-        while (n4 < arg0.length) {
-            char c;
-            char[] cArray2;
-            if ((arg0[n] & 0xF0) == 240) {
-                cArray2 = cArray;
-                int n5 = ((arg0[n] & 3) << 18 | (arg0[n + 1] & 0x3F) << 12 | (arg0[n + 2] & 0x3F) << 6 | arg0[n + 3] & 0x3F) - 65536;
-                char c2 = (char)(0xD800 | n5 >> 10);
-                char c3 = (char)(0xDC00 | n5 & 0x3FF);
-                int n6 = n2++;
-                n += 4;
-                cArray[n6] = c2;
-                c = c3;
-            } else if ((arg0[n] & 0xE0) == 224) {
-                cArray2 = cArray;
-                int n7 = (arg0[n] & 0xF) << 12 | (arg0[n + 1] & 0x3F) << 6;
-                int n8 = arg0[n + 2] & 0x3F;
-                n += 3;
-                c = (char)(n7 | n8);
-            } else if ((arg0[n] & 0xD0) == 208) {
-                cArray2 = cArray;
-                int n9 = (arg0[n] & 0x1F) << 6;
-                int n10 = arg0[n + 1] & 0x3F;
-                n += 2;
-                c = (char)(n9 | n10);
-            } else if ((arg0[n] & 0xC0) == 192) {
-                cArray2 = cArray;
-                int n11 = (arg0[n] & 0x1F) << 6;
-                int n12 = arg0[n + 1] & 0x3F;
-                n += 2;
-                c = (char)(n11 | n12);
-            } else {
-                byte by = arg0[n];
-                c = (char)(by & 0xFF);
-                cArray2 = cArray;
-            }
-            cArray2[n2++] = c;
-            n4 = ++n;
-        }
-        return new String(cArray);
-    }
+            int j = ((c1 & 1023) << 10 | c2 & 1023) + 65536;
+            outputstream.write(240 | j >> 18);
+            outputstream.write(128 | j >> 12 & 63);
+            outputstream.write(128 | j >> 6 & 63);
+            outputstream.write(128 | j & 63);
+         } else {
+            outputstream.write(224 | c0 >> '\f');
+            outputstream.write(128 | c0 >> 6 & 63);
+            outputstream.write(128 | c0 & 63);
+         }
+      }
+   }
 
-    public static String cfr_renamed_116(String arg0) {
-        int n;
-        boolean bl = false;
-        char[] cArray = arg0.toCharArray();
-        int n2 = n = 0;
-        while (n2 != cArray.length) {
-            char c = cArray[n];
-            if ('a' <= c && 'z' >= c) {
-                bl = true;
-                cArray[n] = (char)(c - 97 + 65);
-            }
-            n2 = ++n;
-        }
-        if (bl) {
-            return new String(cArray);
-        }
-        return arg0;
-    }
+   public static String spr_u2102__u201D_/* $VF was: sprℂ” */(byte[] abyte) {
+      int i = 0;
+      int j = 0;
+      int k1 = i;
 
-    public static int cfr_renamed_428(String arg0, byte[] arg1, int arg2) {
-        int n;
-        int n2 = arg0.length();
-        int n3 = n = 0;
-        while (n3 < n2) {
-            char c = arg0.charAt(n);
-            int n4 = arg2 + n;
-            arg1[n4] = (byte)c;
-            n3 = ++n;
-        }
-        return n2;
-    }
+      while (k1 < abyte.length) {
+         j++;
+         if ((abyte[i] & 240) == 240) {
+            i += 4;
+            k1 = i;
+            j++;
+         } else if ((abyte[i] & 224) == 224) {
+            i += 3;
+            k1 = i;
+         } else if ((abyte[i] & 192) == 192) {
+            i += 2;
+            k1 = i;
+         } else {
+            k1 = ++i;
+         }
+      }
 
-    public static byte[] cfr_renamed_429(char[] arg0) {
-        int n;
-        byte[] byArray = new byte[arg0.length];
-        int n2 = n = 0;
-        while (n2 != byArray.length) {
-            int n3 = n++;
-            byArray[n3] = (byte)arg0[n3];
-            n2 = n;
-        }
-        return byArray;
-    }
+      char[] achar1 = new char[j];
+      int i2 = 1;
+      char[] achar = achar1;
+      i = 0;
+      j = 0;
 
-    public static String cfr_renamed_184(byte[] arg0) {
-        return new String(sprywa.cfr_renamed_430(arg0));
-    }
+      for (int l = i; l < abyte.length; l = i) {
+         char c0;
+         char[] achar2;
+         if ((abyte[i] & 240) == 240) {
+            achar2 = achar;
+            int k = ((abyte[i] & 3) << 18 | (abyte[i + 1] & 63) << 12 | (abyte[i + 2] & 63) << 6 | abyte[i + 3] & 63) - 65536;
+            char c1 = (char)(55296 | k >> 10);
+            char c2 = (char)(56320 | k & 1023);
+            i2 = j++;
+            i += 4;
+            achar[i2] = c1;
+            c0 = c2;
+         } else if ((abyte[i] & 224) == 224) {
+            achar2 = achar;
+            int l1 = (abyte[i] & 15) << 12 | (abyte[i + 1] & 63) << 6;
+            i2 = abyte[i + 2] & 63;
+            i += 3;
+            c0 = (char)(l1 | i2);
+         } else if ((abyte[i] & 208) == 208) {
+            achar2 = achar;
+            int i1 = (abyte[i] & 31) << 6;
+            i2 = abyte[i + 1] & 63;
+            i += 2;
+            c0 = (char)(i1 | i2);
+         } else if ((abyte[i] & 192) == 192) {
+            achar2 = achar;
+            int j1 = (abyte[i] & 31) << 6;
+            i2 = abyte[i + 1] & 63;
+            i += 2;
+            c0 = (char)(j1 | i2);
+         } else {
+            byte b0 = abyte[i];
+            i++;
+            c0 = (char)(b0 & 0xFF);
+            achar2 = achar;
+         }
 
-    public static char[] cfr_renamed_430(byte[] arg0) {
-        int n;
-        char[] cArray = new char[arg0.length];
-        int n2 = n = 0;
-        while (n2 != cArray.length) {
-            int n3 = n++;
-            cArray[n3] = (char)(arg0[n3] & 0xFF);
-            n2 = n;
-        }
-        return cArray;
-    }
+         achar2[j++] = c0;
+      }
 
-    public static byte[] cfr_renamed_431(String arg0) {
-        return sprywa.cfr_renamed_432(arg0.toCharArray());
-    }
+      return new String(achar);
+   }
 
-    public static byte[] cfr_renamed_433(String arg0) {
-        int n;
-        byte[] byArray = new byte[arg0.length()];
-        int n2 = n = 0;
-        while (n2 != byArray.length) {
-            char c = arg0.charAt(n);
-            byArray[n++] = (byte)c;
-            n2 = n;
-        }
-        return byArray;
-    }
+   public static String spr_u2543__u201D_/* $VF was: spr╃” */(String s) {
+      boolean flag = false;
+      char[] achar = s.toCharArray();
 
-    public static String[] cfr_renamed_434(String arg0, char arg1) {
-        int n;
-        Vector<String> vector = new Vector<String>();
-        boolean bl = true;
-        while (bl) {
-            int n2 = arg0.indexOf(arg1);
-            if (n2 > 0) {
-                String string = arg0;
-                String string2 = string.substring(0, n2);
-                vector.addElement(string2);
-                arg0 = string.substring(n2 + 1);
-                continue;
-            }
-            bl = false;
-            vector.addElement(arg0);
-        }
-        String[] stringArray = new String[vector.size()];
-        int n3 = n = 0;
-        while (n3 != stringArray.length) {
-            int n4 = n++;
-            stringArray[n4] = (String)vector.elementAt(n4);
-            n3 = n;
-        }
-        return stringArray;
-    }
+      int i;
+      for (int j = i = 0; j != achar.length; j = ++i) {
+         char c0 = achar[i];
+         if ('a' <= c0 && 'z' >= c0) {
+            flag = true;
+            achar[i] = (char)(c0 - 'a' + 65);
+         }
+      }
 
-    /*
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    public static byte[] cfr_renamed_432(char[] arg0) {
-        ByteArrayOutputStream byteArrayOutputStream = new ByteArrayOutputStream();
-        try {
-            sprywa.cfr_renamed_426(arg0, byteArrayOutputStream);
-            return byteArrayOutputStream.toByteArray();
-        }
-        catch (IOException iOException) {
-            throw new IllegalStateException(sprlsa.cfr_renamed_9("!\",--7b&, -''c170*,$b7-c :6&b\"01#:c"));
-        }
-    }
+      return flag ? new String(achar) : s;
+   }
+
+   public static int spr_u2500__u201D_/* $VF was: spr─” */(String s, byte[] abyte, int i) {
+      int j = s.length();
+
+      int k;
+      for (int l = k = 0; l < j; l = k) {
+         char c0 = s.charAt(k);
+         int i1 = i + k;
+         byte b0 = (byte)c0;
+         k++;
+         abyte[i1] = b0;
+      }
+
+      return j;
+   }
+
+   public static byte[] spr_u2521__u201D_/* $VF was: spr┡” */(char[] achar) {
+      byte[] abyte1 = new byte[achar.length];
+      byte b0 = 1;
+      byte[] abyte = abyte1;
+
+      int i;
+      for (int j = i = 0; j != abyte.length; j = i) {
+         int k = i;
+         b0 = (byte)achar[i];
+         i++;
+         abyte[k] = b0;
+      }
+
+      return abyte;
+   }
+
+   public static String spr_u25D1__u2019_/* $VF was: spr◑’ */(byte[] abyte) {
+      return new String(spr_u224B__u2021_/* $VF was: spr≋‡ */(abyte));
+   }
+
+   public static char[] spr_u224B__u2021_/* $VF was: spr≋‡ */(byte[] abyte) {
+      char[] achar1 = new char[abyte.length];
+      char c0 = '\u0001';
+      char[] achar = achar1;
+
+      int i;
+      for (int j = i = 0; j != achar.length; j = i) {
+         int k = i;
+         c0 = (char)(abyte[i] & 0xFF);
+         i++;
+         achar[k] = c0;
+      }
+
+      return achar;
+   }
+
+   public static byte[] spr_u2026__u2021_/* $VF was: spr…‡ */(String s) {
+      return spr_u25A8__u201D_/* $VF was: spr▨” */(s.toCharArray());
+   }
+
+   public static byte[] spr_u215D__u201D_/* $VF was: spr⅝” */(String s) {
+      byte[] abyte1 = new byte[s.length()];
+      byte b0 = 1;
+      byte[] abyte = abyte1;
+
+      int i;
+      for (int j = i = 0; j != abyte.length; j = i) {
+         char c0 = s.charAt(i);
+         int k = i;
+         b0 = (byte)c0;
+         i++;
+         abyte[k] = b0;
+      }
+
+      return abyte;
+   }
+
+   public static String[] spr_u224C__u201D_/* $VF was: spr≌” */(String s, char i) {
+      Vector vector = new Vector();
+      boolean flag = true;
+
+      while (flag) {
+         int j;
+         if ((j = s.indexOf(i)) > 0) {
+            String s1 = s.substring(0, j);
+            vector.addElement(s1);
+            s = s.substring(j + 1);
+         } else {
+            flag = false;
+            vector.addElement(s);
+         }
+      }
+
+      String[] astring1 = new String[vector.size()];
+      boolean flag1 = true;
+      String[] astring = astring1;
+
+      int k;
+      for (int l = k = 0; l != astring.length; l = k) {
+         int i1 = k;
+         String s2 = (String)vector.elementAt(k);
+         k++;
+         astring[i1] = s2;
+      }
+
+      return astring;
+   }
+
+   public static byte[] spr_u25A8__u201D_/* $VF was: spr▨” */(char[] achar) {
+      ByteArrayOutputStream bytearrayoutputstream = new ByteArrayOutputStream();
+
+      try {
+         spr_u222B__u201D_/* $VF was: spr∫” */(achar, bytearrayoutputstream);
+      } catch (IOException ioexception) {
+         throw new IllegalStateException(sprlsa.spr_u2156__u201C_/* $VF was: spr⅖“ */("!\",--7b&, -''c170*,$b7-c :6&b\"01#:c"));
+      }
+
+      return bytearrayoutputstream.toByteArray();
+   }
 }
-

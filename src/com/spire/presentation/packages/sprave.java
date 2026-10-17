@@ -1,23 +1,21 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprune;
 import java.math.BigInteger;
 
-public class sprave
-extends sprune {
-    public sprave(byte[] arg0) {
-        super(arg0);
-    }
+/** @deprecated */
+public class sprave extends sprune {
+   /** @deprecated */
+   public sprave(byte[] abyte) {
+      super(abyte);
+   }
 
-    public sprave(BigInteger arg0) {
-        super(arg0);
-    }
+   /** @deprecated */
+   public sprave(BigInteger biginteger) {
+      super(biginteger);
+   }
 
-    public sprave(int arg0) {
-        super(arg0);
-    }
+   /** @deprecated */
+   public sprave(int i) {
+      super(i);
+   }
 }
-

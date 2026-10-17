@@ -1,50 +1,29 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprtbz;
-import com.spire.presentation.packages.sprvpg;
-import com.spire.presentation.packages.spryio;
 import java.security.SecureRandom;
 
 public class sprvmg {
-    private final int cfr_renamed_152;
-    private final String cfr_renamed_112;
-    public static final sprvmg cfr_renamed_119 = new sprvmg(spryio.cfr_renamed_9("G\u001aO\u001aW\u001bJ\u0006NA"), 2, false);
-    public static final sprvmg cfr_renamed_91;
-    public static final sprvmg cfr_renamed_0;
-    private final boolean cfr_renamed_1;
-    public static final sprvmg cfr_renamed_2;
-    public static final sprvmg cfr_renamed_3;
-    public static final sprvmg cfr_renamed_4;
+      private sprvmg(String name, int strength, boolean variant) {
+      this.spr_u00B6_ = name;
+      this.spr_u2019_ = strength;
+      this.spr_u2026_ = variant;
+   }
 
-    static {
-        cfr_renamed_0 = new sprvmg(sprtbz.cfr_renamed_9("M$E$]%@8D\u007f\u0004,L>"), 2, true);
-        cfr_renamed_91 = new sprvmg(spryio.cfr_renamed_9("G\u001aO\u001aW\u001bJ\u0006N@"), 3, false);
-        cfr_renamed_2 = new sprvmg(sprtbz.cfr_renamed_9("M$E$]%@8D~\u0004,L>"), 3, true);
-        cfr_renamed_4 = new sprvmg(spryio.cfr_renamed_9("G\u001aO\u001aW\u001bJ\u0006NF"), 5, false);
-        cfr_renamed_3 = new sprvmg(sprtbz.cfr_renamed_9("M$E$]%@8Dx\u0004,L>"), 5, true);
-    }
+   private final int spr_u2019_;
+   private final String spr_u00B6_;
+   public static final sprvmg spr_u201C_ = new sprvmg(spryio.spr_u2156__u201C_/* $VF was: spr⅖“ */("G\u001aO\u001aW\u001bJ\u0006NA"), 2, false);
+   public static final sprvmg spr_u2018_ = new sprvmg(spryio.spr_u2156__u201C_/* $VF was: spr⅖“ */("G\u001aO\u001aW\u001bJ\u0006N@"), 3, false);
+   public static final sprvmg spr_u2020_ = new sprvmg(sprtbz.spr_u2156__u201C_/* $VF was: spr⅖“ */("M$E$]%@8D\u007f\u0004,L>"), 2, true);
+   private final boolean spr_u2026_;
+   public static final sprvmg spr_u203C_ = new sprvmg(sprtbz.spr_u2156__u201C_/* $VF was: spr⅖“ */("M$E$]%@8D~\u0004,L>"), 3, true);
+   public static final sprvmg spr_u201D_ = new sprvmg(sprtbz.spr_u2156__u201C_/* $VF was: spr⅖“ */("M$E$]%@8Dx\u0004,L>"), 5, true);
+   public static final sprvmg spr_u2031_ = new sprvmg(spryio.spr_u2156__u201C_/* $VF was: spr⅖“ */("G\u001aO\u001aW\u001bJ\u0006NF"), 5, false);
 
-    public String cfr_renamed_313() {
-        return this.cfr_renamed_112;
-    }
+   public String spr_u232D__uFEFF__u2014_/* $VF was: spr⌭﻿— */() {
+      return this.spr_u00B6_;
+   }
 
-    public sprvpg cfr_renamed_7120(SecureRandom arg0) {
-        return new sprvpg(this.cfr_renamed_152, arg0, this.cfr_renamed_1);
-    }
-
-    /*
-     * WARNING - void declaration
-     */
-    private /* synthetic */ sprvmg(String string, int n, boolean bl) {
-        void arg1;
-        void arg0;
-        sprvmg sprvmg2 = this;
-        this.cfr_renamed_112 = arg0;
-        sprvmg2.cfr_renamed_152 = arg1;
-        sprvmg2.cfr_renamed_1 = bl;
-    }
+   public sprvpg spr_u257A__u2247_/* $VF was: spr╺≇ */(SecureRandom securerandom) {
+      return new sprvpg(this.spr_u2019_, securerandom, this.spr_u2026_);
+   }
 }
-

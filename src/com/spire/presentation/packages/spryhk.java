@@ -1,62 +1,42 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprge;
-import com.spire.presentation.packages.sprgmh;
-import com.spire.presentation.packages.sprhjh;
-import com.spire.presentation.packages.sprjn;
-import com.spire.presentation.packages.sprjvj;
-import com.spire.presentation.packages.sprlrg;
-import com.spire.presentation.packages.sprnik;
-import com.spire.presentation.packages.sprowj;
-import com.spire.presentation.packages.sprrih;
-import com.spire.presentation.packages.sprsp;
-import com.spire.presentation.packages.sprywg;
 import java.io.IOException;
 import java.io.OutputStream;
 
-public class spryhk
-implements sprjn {
-    private final sprhjh cfr_renamed_4;
+public class spryhk implements sprjn {
+   private final sprhjh spr_u2031_;
 
-    public sprnik cfr_renamed_8258() {
-        return new sprnik(this.cfr_renamed_4.cfr_renamed_8295().cfr_renamed_8258());
-    }
+   public sprnik spr_u2506__u232E_/* $VF was: spr┆⌮ */() {
+      return new sprnik(this.spr_u2031_.spr_u222D__u232E_/* $VF was: spr∭⌮ */().spr_u2506__u232E_/* $VF was: spr┆⌮ */());
+   }
 
-    public boolean cfr_renamed_9571(sprsp arg0) throws Exception {
-        sprge sprge2 = arg0.cfr_renamed_576(this.cfr_renamed_4.cfr_renamed_79().cfr_renamed_8227());
-        OutputStream outputStream = sprge2.cfr_renamed_470();
-        spryhk spryhk2 = this;
-        outputStream.write(sprrih.cfr_renamed_8165(spryhk2.cfr_renamed_4.cfr_renamed_8295(), sprlrg.cfr_renamed_135.cfr_renamed_1451()));
-        outputStream.close();
-        return sprge2.cfr_renamed_1435(sprowj.cfr_renamed_9519(spryhk2.cfr_renamed_4.cfr_renamed_79()));
-    }
+   public boolean spr_u250A__u2440_/* $VF was: spr┊⑀ */(sprsp sprsp) throws Exception {
+      sprge sprge = sprsp.spr_u2534_/* $VF was: spr┴ */(this.spr_u2031_.spr_u2046_/* $VF was: spr⁆ */().spr_u2530__u232C_/* $VF was: spr┰⌬ */());
+      OutputStream outputstream = sprge.spr_u233C_/* $VF was: spr⌼ */();
+      outputstream.write(sprrih.spr_u2242__u2339_/* $VF was: spr≂⌹ */(this.spr_u2031_.spr_u222D__u232E_/* $VF was: spr∭⌮ */(), sprlrg.spr_u21C6_.spr_u2535__u2013_/* $VF was: spr┵– */()));
+      outputstream.close();
+      return sprge.spr_u2519_/* $VF was: spr┙ */(sprowj.spr_u2579__u2440_/* $VF was: spr╹⑀ */(this.spr_u2031_.spr_u2046_/* $VF was: spr⁆ */()));
+   }
 
-    public sprhjh cfr_renamed_568() {
-        return this.cfr_renamed_4;
-    }
+   public sprhjh spr_u2509__u201D_/* $VF was: spr┉” */() {
+      return this.spr_u2031_;
+   }
 
-    public sprjvj cfr_renamed_9572() {
-        sprywg sprywg2 = this.cfr_renamed_4.cfr_renamed_8295().cfr_renamed_8221();
-        if (sprywg2 != null) {
-            return new sprjvj(sprywg2);
-        }
-        return null;
-    }
+   public sprjvj spr_u2518__u2440_/* $VF was: spr┘⑀ */() {
+      sprywg sprywg;
+      return (sprywg = this.spr_u2031_.spr_u222D__u232E_/* $VF was: spr∭⌮ */().spr_u2538__u232C_/* $VF was: spr┸⌬ */()) != null ? new sprjvj(sprywg) : null;
+   }
 
-    public sprgmh cfr_renamed_102() {
-        return this.cfr_renamed_4.cfr_renamed_102();
-    }
+   public sprgmh spr_u2022_/* $VF was: spr• */() {
+      return this.spr_u2031_.spr_u2022_/* $VF was: spr• */();
+   }
 
-    @Override
-    public byte[] cfr_renamed_91() throws IOException {
-        return sprrih.cfr_renamed_8165(this.cfr_renamed_4, sprlrg.cfr_renamed_953.cfr_renamed_1451());
-    }
+   @Override
+   public byte[] spr_u2018_/* $VF was: spr‘ */() throws IOException {
+      return sprrih.spr_u2242__u2339_/* $VF was: spr≂⌹ */(this.spr_u2031_, sprlrg.spr_u222E_.spr_u2535__u2013_/* $VF was: spr┵– */());
+   }
 
-    public spryhk(sprhjh sprhjh2) {
-        this.cfr_renamed_4 = sprhjh2;
-    }
+   public spryhk(sprhjh sprhjh) {
+      this.spr_u2031_ = sprhjh;
+   }
 }
-

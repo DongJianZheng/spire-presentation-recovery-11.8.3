@@ -1,56 +1,55 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprpgd;
-import com.spire.presentation.packages.spryfd;
 import java.math.BigInteger;
 import java.security.SecureRandom;
 
 public class sprvnd {
-    private int cfr_renamed_2;
-    private SecureRandom cfr_renamed_3;
-    private int cfr_renamed_4;
+   private int spr_u203C_;
+   private SecureRandom spr_u201D_;
+   private int spr_u2031_;
 
-    /*
-     * WARNING - void declaration
-     */
-    public void cfr_renamed_2492(int n, int n2, SecureRandom secureRandom) {
-        void arg1;
-        void arg0;
-        sprvnd sprvnd2 = this;
-        this.cfr_renamed_2 = arg0;
-        sprvnd2.cfr_renamed_4 = arg1;
-        sprvnd2.cfr_renamed_3 = secureRandom;
-    }
+   public void spr_u2532__uFE3C_/* $VF was: spr┲︼ */(int i, int j, SecureRandom securerandom) {
+      this.spr_u203C_ = i;
+      this.spr_u2031_ = j;
+      this.spr_u201D_ = securerandom;
+   }
 
-    public static String cfr_renamed_9(String s) {
-        int n = s.length();
-        int n2 = n - 1;
-        char[] cArray = new char[n];
-        int n3 = (3 ^ 5) << 4 ^ 5 << 1;
-        int cfr_ignored_0 = (2 ^ 5) << 4 ^ 1;
-        int n4 = n2;
-        int n5 = (2 ^ 5) << 3 ^ 5;
-        while (n4 >= 0) {
-            int n6 = n2--;
-            cArray[n6] = (char)(s.charAt(n6) ^ n5);
-            if (n2 < 0) break;
-            int n7 = n2--;
-            cArray[n7] = (char)(s.charAt(n7) ^ n3);
-            n4 = n2;
-        }
-        return new String(cArray);
-    }
+   public static String spr_u2156__u201C_/* $VF was: spr⅖“ */(String s) {
+      int k1 = (2 ^ 5) << 3 ^ 5;
+      int l1 = (2 ^ 5) << 4 ^ 1;
+      int i2 = (3 ^ 5) << 4 ^ 5 << 1;
+      int j2 = s.length();
+      char[] achar1 = new char[j2];
+      boolean flag = true;
+      int j;
+      int i1 = j = j2 - 1;
+      char[] achar = achar1;
+      int k = i2;
+      int l = i1;
+      int i = k1;
 
-    public sprpgd cfr_renamed_2493() {
-        sprvnd sprvnd2 = this;
-        BigInteger[] bigIntegerArray = spryfd.cfr_renamed_3519(sprvnd2.cfr_renamed_2, sprvnd2.cfr_renamed_4, this.cfr_renamed_3);
-        BigInteger bigInteger = bigIntegerArray[0];
-        BigInteger bigInteger2 = bigIntegerArray[1];
-        BigInteger bigInteger3 = spryfd.cfr_renamed_3520(bigInteger, bigInteger2, this.cfr_renamed_3);
-        return new sprpgd(bigInteger, bigInteger3);
-    }
+      while (l >= 0) {
+         l1 = j;
+         int j1 = s.charAt(j);
+         j--;
+         achar[l1] = (char)(j1 ^ i);
+         if (j < 0) {
+            break;
+         }
+
+         j1 = j--;
+         achar[j1] = (char)(s.charAt(j1) ^ k);
+         l = j;
+      }
+
+      return new String(achar);
+   }
+
+   public sprpgd spr_u2580__uFE3B_/* $VF was: spr▀︻ */() {
+      BigInteger[] abiginteger = spryfd.spr_u250E__uFE3C_/* $VF was: spr┎︼ */(this.spr_u203C_, this.spr_u2031_, this.spr_u201D_);
+      BigInteger biginteger = abiginteger[0];
+      BigInteger biginteger1 = abiginteger[1];
+      BigInteger biginteger2 = spryfd.spr_u2023__uFE3C_/* $VF was: spr‣︼ */(biginteger, biginteger1, this.spr_u201D_);
+      return new sprpgd(biginteger, biginteger2);
+   }
 }
-

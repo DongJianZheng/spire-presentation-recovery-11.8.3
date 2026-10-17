@@ -1,16 +1,8 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
-
-import com.spire.presentation.packages.sprrv;
-import com.spire.presentation.packages.sprtea;
-import com.spire.presentation.packages.spruq;
 
 @sprtea
 public interface spreu {
-    public sprrv cfr_renamed_17074(sprrv var1);
+   sprrv spr_u00AE__u00A9_/* $VF was: spr®© */(sprrv sprrv);
 
-    public double cfr_renamed_17073(spruq var1);
+   double spr_u258C__u00AC_/* $VF was: spr▌¬ */(spruq spruq);
 }
-

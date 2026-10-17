@@ -1,66 +1,65 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
 import java.math.BigInteger;
 import java.security.spec.KeySpec;
 
-public class sprnjb
-implements KeySpec {
-    private BigInteger cfr_renamed_1;
-    private BigInteger cfr_renamed_2;
-    private BigInteger cfr_renamed_3;
-    private BigInteger cfr_renamed_4;
+public class sprnjb implements KeySpec {
+   private BigInteger spr_u2026_;
+   private BigInteger spr_u203C_;
+   private BigInteger spr_u201D_;
+   private BigInteger spr_u2031_;
 
-    public BigInteger cfr_renamed_1778() {
-        return this.cfr_renamed_4;
-    }
+   public BigInteger spr_u2026__u00A9_/* $VF was: spr…© */() {
+      return this.spr_u2031_;
+   }
 
-    public BigInteger cfr_renamed_1980() {
-        return this.cfr_renamed_1;
-    }
+   public BigInteger spr_u2546__uFEFF__u2014_/* $VF was: spr╆﻿— */() {
+      return this.spr_u2026_;
+   }
 
-    public static String cfr_renamed_9(String s) {
-        int n = s.length();
-        int n2 = n - 1;
-        char[] cArray = new char[n];
-        int n3 = (3 ^ 5) << 4;
-        int cfr_ignored_0 = (3 ^ 5) << 3 ^ 1;
-        int n4 = n2;
-        int n5 = 5 << 4 ^ (3 << 2 ^ 1);
-        while (n4 >= 0) {
-            int n6 = n2--;
-            cArray[n6] = (char)(s.charAt(n6) ^ n5);
-            if (n2 < 0) break;
-            int n7 = n2--;
-            cArray[n7] = (char)(s.charAt(n7) ^ n3);
-            n4 = n2;
-        }
-        return new String(cArray);
-    }
+   public static String spr_u2156__u201C_/* $VF was: spr⅖“ */(String s) {
+      int j1 = (3 ^ 5) << 3 ^ 1;
+      int k1 = 5 << 4 ^ 3 << 2 ^ 1;
+      int l1 = (3 ^ 5) << 4;
+      int i2 = s.length();
+      char[] achar1 = new char[i2];
+      boolean flag = true;
+      int j;
+      int l = j = i2 - 1;
+      char[] achar = achar1;
+      int k = l1;
+      j1 = l;
+      int i = k1;
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprnjb(BigInteger bigInteger, BigInteger bigInteger2, BigInteger bigInteger3, BigInteger bigInteger4) {
-        void arg2;
-        void arg1;
-        void arg0;
-        sprnjb sprnjb2 = this;
-        sprnjb sprnjb3 = this;
-        sprnjb3.cfr_renamed_1 = arg0;
-        sprnjb3.cfr_renamed_3 = arg1;
-        sprnjb2.cfr_renamed_2 = arg2;
-        sprnjb2.cfr_renamed_4 = bigInteger4;
-    }
+      while (j1 >= 0) {
+         k1 = j;
+         int i1 = s.charAt(j);
+         j--;
+         achar[k1] = (char)(i1 ^ i);
+         if (j < 0) {
+            break;
+         }
 
-    public BigInteger cfr_renamed_1155() {
-        return this.cfr_renamed_3;
-    }
+         i1 = j--;
+         achar[i1] = (char)(s.charAt(i1) ^ k);
+         j1 = j;
+      }
 
-    public BigInteger cfr_renamed_1604() {
-        return this.cfr_renamed_2;
-    }
+      return new String(achar);
+   }
+
+   public sprnjb(BigInteger biginteger, BigInteger biginteger1, BigInteger biginteger2, BigInteger biginteger3) {
+      this.spr_u2026_ = biginteger;
+      this.spr_u201D_ = biginteger1;
+      this.spr_u203C_ = biginteger2;
+      this.spr_u2031_ = biginteger3;
+   }
+
+   public BigInteger spr_u2523__u2046_/* $VF was: spr┣⁆ */() {
+      return this.spr_u201D_;
+   }
+
+   public BigInteger spr_u322C__u20DD_/* $VF was: spr㈬⃝ */() {
+      return this.spr_u203C_;
+   }
 }
-

@@ -1,49 +1,30 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprhhn;
-import com.spire.presentation.packages.sprjdp;
-import com.spire.presentation.packages.sprokp;
-import com.spire.presentation.packages.sprtea;
-import com.spire.presentation.packages.spruon;
-import com.spire.presentation.packages.sprwbp;
-
 @sprtea
-public class sprcon
-extends spruon {
-    private float cfr_renamed_3;
-    private float cfr_renamed_4;
+public class sprcon extends spruon {
+   private float spr_u201D_;
+   private float spr_u2031_;
 
-    public float cfr_renamed_14009() {
-        return this.cfr_renamed_4;
-    }
+   public float spr_u322D__u20DF__u2508_/* $VF was: spr㈭⃟┈ */() {
+      return this.spr_u2031_;
+   }
 
-    @Override
-    public void cfr_renamed_13980(sprhhn arg0) {
-        sprcon sprcon2 = this;
-        arg0.cfr_renamed_13998().cfr_renamed_13989(sprokp.cfr_renamed_14010(sprcon2.cfr_renamed_4, sprcon2.cfr_renamed_3));
-    }
+   @Override
+   public void spr_u215F__u2509_/* $VF was: spr⅟┉ */(sprhhn sprhhn) {
+      sprhhn.spr_u250E__u2509_/* $VF was: spr┎┉ */().spr_uFEFF__u2014__u2520_/* $VF was: spr﻿—┠ */(sprokp.spr_u2518__u2527_/* $VF was: spr┘┧ */(this.spr_u2031_, this.spr_u201D_));
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprcon(float f, float f2) {
-        void arg0;
-        sprcon sprcon2 = this;
-        sprcon2.cfr_renamed_4 = arg0;
-        sprcon2.cfr_renamed_3 = f2;
-    }
+   public sprcon(float f, float f1) {
+      this.spr_u2031_ = f;
+      this.spr_u201D_ = f1;
+   }
 
-    @Override
-    public sprwbp cfr_renamed_13866(sprwbp arg0) {
-        sprcon sprcon2 = this;
-        return sprjdp.cfr_renamed_14011(arg0, sprokp.cfr_renamed_14010(sprcon2.cfr_renamed_4, sprcon2.cfr_renamed_3));
-    }
+   @Override
+   public sprwbp spr_u2502__u00AC_/* $VF was: spr│¬ */(sprwbp sprwbp) {
+      return sprjdp.spr_u2533__u2527_/* $VF was: spr┳┧ */(sprwbp, sprokp.spr_u2518__u2527_/* $VF was: spr┘┧ */(this.spr_u2031_, this.spr_u201D_));
+   }
 
-    public float cfr_renamed_14012() {
-        return this.cfr_renamed_3;
-    }
+   public float spr_u25D1__u2508_/* $VF was: spr◑┈ */() {
+      return this.spr_u201D_;
+   }
 }
-

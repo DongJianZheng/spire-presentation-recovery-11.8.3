@@ -1,36 +1,30 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprcn;
-import com.spire.presentation.packages.sprlem;
 import java.util.Map;
 
 public interface sprmi {
-    public static final String cfr_renamed_91 = "acceptableEcCurves";
-    public static final String cfr_renamed_0 = "additionalEcParameters";
-    public static final String cfr_renamed_1 = "threadLocalEcImplicitlyCa";
-    public static final String cfr_renamed_2 = "ecImplicitlyCa";
-    public static final String cfr_renamed_3 = "threadLocalDhDefaultParams";
-    public static final String cfr_renamed_4 = "DhDefaultParams";
+   String spr_u2018_ = "acceptableEcCurves";
+   String spr_u2020_ = "additionalEcParameters";
+   String spr_u2026_ = "threadLocalEcImplicitlyCa";
+   String spr_u203C_ = "ecImplicitlyCa";
+   String spr_u201D_ = "threadLocalDhDefaultParams";
+   String spr_u2031_ = "DhDefaultParams";
 
-    public sprcn cfr_renamed_5722(sprlem var1);
+   sprcn spr_u00A9__u00AC_/* $VF was: spr©¬ */(sprlem sprlem);
 
-    public void cfr_renamed_1262(String var1, Object var2);
+   void spr_u246B_/* $VF was: spr⑫ */(String s, Object object);
 
-    public void cfr_renamed_5730(sprlem var1, sprcn var2);
+   void spr_u222E__u00AC_/* $VF was: spr∮¬ */(sprlem sprlem, sprcn sprcn);
 
-    public void cfr_renamed_5723(String var1, sprlem var2, String var3, Map<String, String> var4);
+   void spr_u2103__uFEFF__u2014_/* $VF was: spr℃﻿— */(String s, sprlem sprlem, String s1, Map<String, String> map);
 
-    public boolean cfr_renamed_127(String var1, String var2);
+   boolean spr_u233E_/* $VF was: spr⌾ */(String s, String s1);
 
-    public void cfr_renamed_5720(String var1, Map<String, String> var2);
+   void spr_u2503__u2013_/* $VF was: spr┃– */(String s, Map<String, String> map);
 
-    public void cfr_renamed_1260(String var1, String var2);
+   void spr_u232E_/* $VF was: spr⌮ */(String s, String s1);
 
-    public void cfr_renamed_5724(String var1, sprlem var2, String var3);
+   void spr_u25A1__u2013_/* $VF was: spr□– */(String s, sprlem sprlem, String s1);
 
-    public void cfr_renamed_5719(String var1, String var2, Map<String, String> var3);
+   void spr_u232C__u00AC_/* $VF was: spr⌬¬ */(String s, String s1, Map<String, String> map);
 }
-

@@ -1,69 +1,71 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.spraoe;
-import com.spire.presentation.packages.sprgle;
-import com.spire.presentation.packages.sprtzd;
-import com.spire.presentation.packages.sprvva;
-import com.spire.presentation.packages.sprywa;
 import java.io.IOException;
 
 public abstract class sprqje {
-    public sprvva cfr_renamed_4446(String arg0, int arg1) throws IOException {
-        int n;
-        arg0 = sprywa.cfr_renamed_425(arg0);
-        byte[] byArray = new byte[(arg0.length() - arg1) / 2];
-        int n2 = n = 0;
-        while (n2 != byArray.length) {
-            char c;
-            String string = arg0;
-            char c2 = string.charAt(n * 2 + arg1);
-            char c3 = string.charAt(n * 2 + arg1 + 1);
-            if (c2 < 'a') {
-                c = c3;
-                byArray[n] = (byte)(c2 - 48 << 4);
-            } else {
-                byArray[n] = (byte)(c2 - 97 + 10 << 4);
-                c = c3;
-            }
-            if (c < 'a') {
-                int n3 = n;
-                byArray[n3] = (byte)(byArray[n3] | (byte)(c3 - 48));
-            } else {
-                int n4 = n;
-                byArray[n4] = (byte)(byArray[n4] | (byte)(c3 - 97 + 10));
-            }
-            n2 = ++n;
-        }
-        sprgle sprgle2 = new sprgle(byArray);
-        return sprgle2.cfr_renamed_24();
-    }
+   public sprvva spr_u00AE__u21AE_/* $VF was: spr®↮ */(String s, int i) throws IOException {
+      String s1;
+      byte[] abyte1 = new byte[((s1 = sprywa.spr_u2578__u201D_/* $VF was: spr╸” */(s)).length() - i) / 2];
+      boolean flag = true;
+      byte[] abyte = abyte1;
 
-    public abstract sprvva cfr_renamed_4447(sprtzd var1, String var2);
+      int j;
+      for (int k = j = 0; k != abyte.length; k = ++j) {
+         char c0 = s1.charAt(j * 2 + i);
+         char c1 = s1.charAt(j * 2 + i + 1);
+         char c2;
+         if (c0 < 'a') {
+            c2 = c1;
+            abyte[j] = (byte)(c0 - '0' << 4);
+         } else {
+            abyte[j] = (byte)(c0 - 'a' + 10 << 4);
+            c2 = c1;
+         }
 
-    public static String cfr_renamed_9(String s) {
-        int n = s.length();
-        int n2 = n - 1;
-        char[] cArray = new char[n];
-        int n3 = 2 << 3 ^ 1;
-        int cfr_ignored_0 = 5 << 3 ^ 4;
-        int n4 = n2;
-        int n5 = 3 << 3 ^ 5;
-        while (n4 >= 0) {
-            int n6 = n2--;
-            cArray[n6] = (char)(s.charAt(n6) ^ n5);
-            if (n2 < 0) break;
-            int n7 = n2--;
-            cArray[n7] = (char)(s.charAt(n7) ^ n3);
-            n4 = n2;
-        }
-        return new String(cArray);
-    }
+         if (c2 < 'a') {
+            abyte[j] |= (byte)(c1 - '0');
+         } else {
+            abyte[j] |= (byte)(c1 - 'a' + 10);
+         }
+      }
 
-    public boolean cfr_renamed_4448(String arg0) {
-        return spraoe.cfr_renamed_4449(arg0);
-    }
+      return new sprgle(abyte).spr_u2500__uFEFF__u2014_/* $VF was: spr─﻿— */();
+   }
+
+   public abstract sprvva spr_u322B__u20E1__u21AE_/* $VF was: spr㈫⃡↮ */(sprtzd sprtzd, String s);
+
+   public static String spr_u2156__u201C_/* $VF was: spr⅖“ */(String s) {
+      int k1 = 3 << 3 ^ 5;
+      int l1 = 5 << 3 ^ 4;
+      int i2 = 2 << 3 ^ 1;
+      int j2 = s.length();
+      char[] achar1 = new char[j2];
+      boolean flag = true;
+      int j;
+      int i1 = j = j2 - 1;
+      char[] achar = achar1;
+      int k = i2;
+      int l = i1;
+      int i = k1;
+
+      while (l >= 0) {
+         l1 = j;
+         int j1 = s.charAt(j);
+         j--;
+         achar[l1] = (char)(j1 ^ i);
+         if (j < 0) {
+            break;
+         }
+
+         j1 = j--;
+         achar[j1] = (char)(s.charAt(j1) ^ k);
+         l = j;
+      }
+
+      return new String(achar);
+   }
+
+   public boolean spr_u2505__u21AE_/* $VF was: spr┅↮ */(String s) {
+      return spraoe.spr_u2518__u222B_/* $VF was: spr┘∫ */(s);
+   }
 }
-

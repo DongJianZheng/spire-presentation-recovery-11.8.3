@@ -1,119 +1,100 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprds;
-import com.spire.presentation.packages.spreen;
-import com.spire.presentation.packages.sprit;
-import com.spire.presentation.packages.sprkz;
-import com.spire.presentation.packages.sprlp;
-import com.spire.presentation.packages.sprny;
-import com.spire.presentation.packages.sprpln;
-import com.spire.presentation.packages.sprro;
-import com.spire.presentation.packages.sprru;
-import com.spire.presentation.packages.sprtea;
-import com.spire.presentation.packages.sprtv;
-import com.spire.presentation.packages.sprtz;
-import com.spire.presentation.packages.sprxqn;
-
 @sprtea
-public interface sprrw
-extends sprit {
-    public void cfr_renamed_12509(sprkz var1);
+public interface sprrw extends sprit {
+   void spr_u2022__u00AC_/* $VF was: spr•¬ */(sprkz sprkz);
 
-    public sprru cfr_renamed_12669();
+   sprru spr_u222F__u00AC_/* $VF was: spr∯¬ */();
 
-    public void cfr_renamed_12556(float var1, float var2);
+   void spr_u2327__u2013_/* $VF was: spr⌧– */(float f, float f1);
 
-    public void cfr_renamed_12535();
+   void spr_u25A2__u2013_/* $VF was: spr▢– */();
 
-    public void cfr_renamed_12568(sprny var1);
+   void spr_u251F__u2013_/* $VF was: spr┟– */(sprny sprny);
 
-    public void cfr_renamed_12652();
+   void spr_u2030__u2013_/* $VF was: spr‰– */();
 
-    public int cfr_renamed_1452();
+   int spr_u2525__uFEFF__u2014_/* $VF was: spr┥﻿— */();
 
-    public void cfr_renamed_12688();
+   void spr_u2243__u2013_/* $VF was: spr≃– */();
 
-    public int cfr_renamed_1942();
+   int spr_u222B__u00AC_/* $VF was: spr∫¬ */();
 
-    public void cfr_renamed_12667();
+   void spr_uFEFF__u2014__u00AC_/* $VF was: spr﻿—¬ */();
 
-    public void cfr_renamed_12508(spreen var1, sprds var2);
+   void spr_u00AC__u2013_/* $VF was: spr¬– */(spreen spreen, sprds sprds);
 
-    public void cfr_renamed_12607(float var1, float var2, float var3, float var4);
+   void spr_uFE3C__u00AC_/* $VF was: spr︼¬ */(float f, float f1, float f2, float f3);
 
-    public void cfr_renamed_12657(float var1, float var2);
+   void spr_u2020__u00AC_/* $VF was: spr†¬ */(float f, float f1);
 
-    public void cfr_renamed_12558(sprny var1);
+   void spr_u258D__u2013_/* $VF was: spr▍– */(sprny sprny);
 
-    public void cfr_renamed_11727(String var1);
+   void spr_u2042__u00AC_/* $VF was: spr⁂¬ */(String s);
 
-    public void cfr_renamed_12660();
+   void spr_u257F__u2013_/* $VF was: spr╿– */();
 
-    public sprtv cfr_renamed_12490();
+   sprtv spr_u2042__u2013_/* $VF was: spr⁂– */();
 
-    public void cfr_renamed_12547(sprny var1);
+   void spr_u2155__u2013_/* $VF was: spr⅕– */(sprny sprny);
 
-    public void cfr_renamed_12512(sprny var1);
+   void spr_u253D__u2013_/* $VF was: spr┽– */(sprny sprny);
 
-    public void cfr_renamed_12694();
+   void spr_u201D__u2013_/* $VF was: spr”– */();
 
-    public void cfr_renamed_12550(sprpln var1);
+   void spr_u2502__u2013_/* $VF was: spr│– */(sprpln sprpln);
 
-    public void cfr_renamed_12702();
+   void spr_u215B__uFEFF__u2014_/* $VF was: spr⅛﻿— */();
 
-    public void cfr_renamed_12699();
+   void spr_u2021__u00AC_/* $VF was: spr‡¬ */();
 
-    public void cfr_renamed_12698();
+   void spr_u2444__u2013_/* $VF was: spr⑄– */();
 
-    public void cfr_renamed_12693(float var1, float var2);
+   void spr_u222E__u2013_/* $VF was: spr∮– */(float f, float f1);
 
-    public void cfr_renamed_12680();
+   void spr_u254B__u2013_/* $VF was: spr╋– */();
 
-    public void cfr_renamed_12528();
+   void spr_u2109__u2013_/* $VF was: spr℉– */();
 
-    public void cfr_renamed_12666();
+   void spr_u253F__u2013_/* $VF was: spr┿– */();
 
-    public void cfr_renamed_12696();
+   void spr_u215E__u2013_/* $VF was: spr⅞– */();
 
-    public void cfr_renamed_12651(String var1, sprds var2);
+   void spr_u2120__uFEFF__u2014_/* $VF was: spr℠﻿— */(String s, sprds sprds);
 
-    public void cfr_renamed_12664();
+   void spr_u2243__u00AC_/* $VF was: spr≃¬ */();
 
-    public void cfr_renamed_12685(float var1, float var2, float var3, float var4, float var5, float var6);
+   void spr_u222C__u2013_/* $VF was: spr∬– */(float f, float f1, float f2, float f3, float f4, float f5);
 
-    public void cfr_renamed_12701();
+   void spr_u250E__u2013_/* $VF was: spr┎– */();
 
-    public int cfr_renamed_12589();
+   int spr_u215A__uFEFF__u2014_/* $VF was: spr⅚﻿— */();
 
-    public void cfr_renamed_12695();
+   void spr_u2534__u2013_/* $VF was: spr┴– */();
 
-    public void cfr_renamed_12679();
+   void spr_u2584__u2013_/* $VF was: spr▄– */();
 
-    public boolean cfr_renamed_12530();
+   boolean spr_u25A9__u2013_/* $VF was: spr▩– */();
 
-    public void cfr_renamed_12700();
+   void spr_u2122__u00AC_/* $VF was: spr™¬ */();
 
-    public sprro cfr_renamed_12520();
+   sprro spr_u224B__u00AC_/* $VF was: spr≋¬ */();
 
-    public void cfr_renamed_12522(sprxqn var1);
+   void spr_u2591__u2013_/* $VF was: spr░– */(sprxqn sprxqn);
 
-    public sprtz cfr_renamed_12484();
+   sprtz spr_u2554__u2013_/* $VF was: spr╔– */();
 
-    public void cfr_renamed_12681(sprlp var1);
+   void spr_uFE3C__u2013_/* $VF was: spr︼– */(sprlp sprlp);
 
-    public void cfr_renamed_12665();
+   void spr_u215D__u2013_/* $VF was: spr⅝– */();
 
-    public sprpln cfr_renamed_12551();
+   sprpln spr_u2120__u2013_/* $VF was: spr℠– */();
 
-    public void cfr_renamed_11631(spreen var1);
+   void spr_uFE34__u00AC_/* $VF was: spr︴¬ */(spreen spreen);
 
-    public void cfr_renamed_12662();
+   void spr_u2514__u2013_/* $VF was: spr└– */();
 
-    public void cfr_renamed_12592(float var1, float var2, float var3, float var4, float var5, float var6);
+   void spr_u2157__uFEFF__u2014_/* $VF was: spr⅗﻿— */(float f, float f1, float f2, float f3, float f4, float f5);
 
-    public void cfr_renamed_12703();
+   void spr_u2328__u00AC_/* $VF was: spr⌨¬ */();
 }
-

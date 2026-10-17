@@ -1,77 +1,62 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
+
 
 import com.spire.presentation.packages.spralz;
 import com.spire.presentation.packages.sprpwz;
 import java.math.BigInteger;
 
 public class sprzyh {
-    public final BigInteger cfr_renamed_119;
-    public final BigInteger cfr_renamed_91;
-    public final BigInteger cfr_renamed_0;
-    public final BigInteger cfr_renamed_1;
-    public final BigInteger cfr_renamed_2;
-    public final int cfr_renamed_3;
-    public final BigInteger cfr_renamed_4;
+   public final BigInteger spr_u201C_;
+   public final BigInteger spr_u2018_;
+   public final BigInteger spr_u2020_;
+   public final BigInteger spr_u2026_;
+   public final BigInteger spr_u203C_;
+   public final int spr_u201D_;
+   public final BigInteger spr_u2031_;
 
-    public BigInteger cfr_renamed_1946() {
-        return this.cfr_renamed_0;
-    }
+   public BigInteger spr_u25A1__u203C_/* $VF was: spr□‼ */() {
+      return this.spr_u2020_;
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprzyh(BigInteger[] bigIntegerArray, BigInteger[] bigIntegerArray2, BigInteger bigInteger, BigInteger bigInteger2, int n) {
-        void arg3;
-        void arg2;
-        void arg0;
-        void arg1;
-        sprzyh sprzyh2 = this;
-        sprzyh sprzyh3 = this;
-        void v2 = arg1;
-        sprzyh sprzyh4 = this;
-        void v4 = arg0;
-        sprzyh.cfr_renamed_8907((BigInteger[])v4, spralz.cfr_renamed_9("TL"));
-        sprzyh.cfr_renamed_8907((BigInteger[])arg1, sprpwz.cfr_renamed_9("+Q"));
-        sprzyh4.cfr_renamed_119 = v4[0];
-        sprzyh4.cfr_renamed_91 = arg0[1];
-        this.cfr_renamed_4 = v2[0];
-        sprzyh3.cfr_renamed_1 = v2[1];
-        sprzyh3.cfr_renamed_2 = arg2;
-        sprzyh2.cfr_renamed_0 = arg3;
-        sprzyh2.cfr_renamed_3 = n;
-    }
+   public sprzyh(BigInteger[] abiginteger, BigInteger[] abiginteger1, BigInteger biginteger, BigInteger biginteger1, int i) {
+      spr_u2505__u233B_/* $VF was: spr┅⌻ */(abiginteger, spralz.spr_u2156__u201C_/* $VF was: spr⅖“ */("TL"));
+      spr_u2505__u233B_/* $VF was: spr┅⌻ */(abiginteger1, sprpwz.spr_u2156__u201C_/* $VF was: spr⅖“ */("+Q"));
+      this.spr_u201C_ = abiginteger[0];
+      this.spr_u2018_ = abiginteger[1];
+      this.spr_u2031_ = abiginteger1[0];
+      this.spr_u2026_ = abiginteger1[1];
+      this.spr_u203C_ = biginteger;
+      this.spr_u2020_ = biginteger1;
+      this.spr_u201D_ = i;
+   }
 
-    public BigInteger cfr_renamed_8908() {
-        return this.cfr_renamed_91;
-    }
+   public BigInteger spr_u2591__u233B_/* $VF was: spr░⌻ */() {
+      return this.spr_u2018_;
+   }
 
-    public BigInteger cfr_renamed_8909() {
-        return this.cfr_renamed_1;
-    }
+   public BigInteger spr_uFE3B__u233C_/* $VF was: spr︻⌼ */() {
+      return this.spr_u2026_;
+   }
 
-    private static /* synthetic */ void cfr_renamed_8907(BigInteger[] arg0, String arg1) {
+   public BigInteger spr_u2120__u203C_/* $VF was: spr℠‼ */() {
+      return this.spr_u203C_;
+   }
+
+   public BigInteger spr_u252B__u233C_/* $VF was: spr┫⌼ */() {
+      return this.spr_u201C_;
+   }
+
+   public BigInteger spr_u250C__u233B_/* $VF was: spr┌⌻ */() {
+      return this.spr_u2031_;
+   }
+
+   public int spr_u25CF__u203B_/* $VF was: spr●※ */() {
+      return this.spr_u201D_;
+   }
+
+   private static /* synthetic */ void spr_u2505__u233B_(BigInteger[] arg0, String arg1) {
         if (arg0 == null || arg0.length != 2 || arg0[0] == null || arg0[1] == null) {
-            throw new IllegalArgumentException(new StringBuilder().insert(0, spralz.cfr_renamed_9("Z")).append(arg1).append(sprpwz.cfr_renamed_9("D}\u000e(\u0010)C>\f3\u00104\u0010)C2\u0005}\u0006%\u0002>\u00171\u001a}Q}K3\f3N3\u00161\u000ftC+\u00021\u00168\u0010")).toString());
+            throw new IllegalArgumentException(new StringBuilder().insert(0, spralz.spr_u2156__u201C_((String)"Z")).append(arg1).append(sprpwz.spr_u2156__u201C_((String)"D}\u000e(\u0010)C>\f3\u00104\u0010)C2\u0005}\u0006%\u0002>\u00171\u001a}Q}K3\f3N3\u00161\u000ftC+\u00021\u00168\u0010")).toString());
         }
     }
-
-    public BigInteger cfr_renamed_1944() {
-        return this.cfr_renamed_2;
-    }
-
-    public BigInteger cfr_renamed_8910() {
-        return this.cfr_renamed_119;
-    }
-
-    public BigInteger cfr_renamed_8911() {
-        return this.cfr_renamed_4;
-    }
-
-    public int cfr_renamed_1949() {
-        return this.cfr_renamed_3;
-    }
 }
-

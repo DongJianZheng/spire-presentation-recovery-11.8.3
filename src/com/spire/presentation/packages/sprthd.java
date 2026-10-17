@@ -1,24 +1,15 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprdnd;
-import com.spire.presentation.packages.sprmo;
-import com.spire.presentation.packages.sprzra;
+public class sprthd implements sprmo {
+   private byte[] spr_u2031_;
 
-public class sprthd
-implements sprmo {
-    private byte[] cfr_renamed_4;
+   @Override
+   public void spr_u252F__uFEFF__u2014_/* $VF was: spr┯﻿— */(byte[] abyte) {
+      this.spr_u2031_ = sprzra.spr_u2592__u201D_/* $VF was: spr▒” */(abyte);
+   }
 
-    @Override
-    public void cfr_renamed_148(byte[] arg0) {
-        this.cfr_renamed_4 = sprzra.cfr_renamed_158(arg0);
-    }
-
-    @Override
-    public void cfr_renamed_3237(byte[] arg0) {
-        sprdnd.cfr_renamed_3420(arg0, this.cfr_renamed_4);
-    }
+   @Override
+   public void spr_u2020__uFEFF__u2014_/* $VF was: spr†﻿— */(byte[] abyte) {
+      sprdnd.spr_u25A0__uFE3B_/* $VF was: spr■︻ */(abyte, this.spr_u2031_);
+   }
 }
-

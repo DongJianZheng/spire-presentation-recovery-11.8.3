@@ -1,46 +1,34 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sproze;
-
 public class sprsuk {
-    private int cfr_renamed_3;
-    private byte[] cfr_renamed_4;
+   private int spr_u201D_;
+   private byte[] spr_u2031_;
 
-    public int cfr_renamed_3374() {
-        return this.cfr_renamed_3;
-    }
+   public int spr_u322D__u20DF__uFE3B_/* $VF was: spr㈭⃟︻ */() {
+      return this.spr_u201D_;
+   }
 
-    public byte[] cfr_renamed_2113() {
-        return sproze.cfr_renamed_158(this.cfr_renamed_4);
-    }
+   public byte[] spr_u222E__u2031_/* $VF was: spr∮‱ */() {
+      return sproze.spr_u2592__u201D_/* $VF was: spr▒” */(this.spr_u2031_);
+   }
 
-    public boolean equals(Object arg0) {
-        if (!(arg0 instanceof sprsuk)) {
-            return false;
-        }
-        sprsuk sprsuk2 = (sprsuk)arg0;
-        if (sprsuk2.cfr_renamed_3 != this.cfr_renamed_3) {
-            return false;
-        }
-        return sproze.cfr_renamed_92(this.cfr_renamed_4, sprsuk2.cfr_renamed_4);
-    }
+   @Override
+   public boolean equals(Object object) {
+      if (!(object instanceof sprsuk)) {
+         return false;
+      }
 
-    public int hashCode() {
-        sprsuk sprsuk2 = this;
-        return sprsuk2.cfr_renamed_3 ^ sproze.cfr_renamed_95(sprsuk2.cfr_renamed_4);
-    }
+      sprsuk sprsuk;
+      return (sprsuk = (sprsuk)object).spr_u201D_ != this.spr_u201D_ ? false : sproze.spr_u2520__u201D_/* $VF was: spr┠” */(this.spr_u2031_, sprsuk.spr_u2031_);
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprsuk(byte[] byArray, int n) {
-        void arg0;
-        sprsuk sprsuk2 = this;
-        sprsuk2.cfr_renamed_4 = sproze.cfr_renamed_158((byte[])arg0);
-        sprsuk2.cfr_renamed_3 = n;
-    }
+   @Override
+   public int hashCode() {
+      return this.spr_u201D_ ^ sproze.spr_u06E9__u2021_/* $VF was: spr۩‡ */(this.spr_u2031_);
+   }
+
+   public sprsuk(byte[] abyte, int i) {
+      this.spr_u2031_ = sproze.spr_u2592__u201D_/* $VF was: spr▒” */(abyte);
+      this.spr_u201D_ = i;
+   }
 }
-

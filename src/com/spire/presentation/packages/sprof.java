@@ -1,17 +1,11 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprco;
-import com.spire.presentation.packages.sprlem;
 import java.util.Enumeration;
 
 public interface sprof {
-    public void cfr_renamed_9065(sprlem var1, sprco var2);
+   void spr_u215F__uFEFF__u2014_/* $VF was: spr⅟﻿— */(sprlem sprlem, sprco sprco);
 
-    public sprco cfr_renamed_9064(sprlem var1);
+   sprco spr_u25CD__u2013_/* $VF was: spr◍– */(sprlem sprlem);
 
-    public Enumeration cfr_renamed_2158();
+   Enumeration spr_u2109_/* $VF was: spr℉ */();
 }
-

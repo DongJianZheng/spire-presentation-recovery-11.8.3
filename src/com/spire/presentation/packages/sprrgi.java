@@ -1,44 +1,29 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprfmr;
-import com.spire.presentation.packages.sprtu;
 import java.security.spec.AlgorithmParameterSpec;
 
-public class sprrgi
-implements AlgorithmParameterSpec {
-    public static final String cfr_renamed_2 = "X448";
-    private final String cfr_renamed_3;
-    public static final String cfr_renamed_4 = "X25519";
+public class sprrgi implements AlgorithmParameterSpec {
+   public static final String spr_u203C_ = "X448";
+   private final String spr_u201D_;
+   public static final String spr_u2031_ = "X25519";
 
-    public String cfr_renamed_9198() {
-        return this.cfr_renamed_3;
-    }
+   public String spr_u00AE__u233E_/* $VF was: spr®⌾ */() {
+      return this.spr_u201D_;
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprrgi(String string) {
-        void arg0;
-        if (string.equalsIgnoreCase(cfr_renamed_4)) {
-            this.cfr_renamed_3 = cfr_renamed_4;
-            return;
-        }
-        if (arg0.equalsIgnoreCase(cfr_renamed_2)) {
-            this.cfr_renamed_3 = cfr_renamed_2;
-            return;
-        }
-        if (arg0.equals(sprtu.cfr_renamed_3.cfr_renamed_19())) {
-            this.cfr_renamed_3 = cfr_renamed_4;
-            return;
-        }
-        if (arg0.equals(sprtu.cfr_renamed_4.cfr_renamed_19())) {
-            this.cfr_renamed_3 = cfr_renamed_2;
-            return;
-        }
-        throw new IllegalArgumentException(new StringBuilder().insert(0, sprfmr.cfr_renamed_9("ZW]\\LVHWFCJ]\u000fZZKY\\\u000fWNTJ\u0003\u000f")).append((String)arg0).toString());
-    }
+   public sprrgi(String s) {
+      if (s.equalsIgnoreCase("X25519")) {
+         this.spr_u201D_ = "X25519";
+      } else if (s.equalsIgnoreCase("X448")) {
+         this.spr_u201D_ = "X448";
+      } else if (s.equals(sprtu.spr_u201D_.spr_u2539__u2018_/* $VF was: spr┹‘ */())) {
+         this.spr_u201D_ = "X25519";
+      } else if (s.equals(sprtu.spr_u2031_.spr_u2539__u2018_/* $VF was: spr┹‘ */())) {
+         this.spr_u201D_ = "X448";
+      } else {
+         throw new IllegalArgumentException(
+            new StringBuilder().insert(0, sprfmr.spr_u2156__u201C_/* $VF was: spr⅖“ */("ZW]\\LVHWFCJ]\u000fZZKY\\\u000fWNTJ\u0003\u000f")).append(s).toString()
+         );
+      }
+   }
 }
-

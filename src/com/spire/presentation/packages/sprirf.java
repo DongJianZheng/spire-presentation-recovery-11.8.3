@@ -1,76 +1,62 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.spretf;
-import com.spire.presentation.packages.sprgf;
-import com.spire.presentation.packages.sprlem;
-import com.spire.presentation.packages.sprljf;
-import com.spire.presentation.packages.sprluda;
-import com.spire.presentation.packages.sprvof;
-import com.spire.presentation.packages.sprxbaa;
-import com.spire.presentation.packages.sprxl;
-
 public final class sprirf {
-    private final int cfr_renamed_119;
-    private final int cfr_renamed_91;
-    private final int cfr_renamed_0;
-    private final int cfr_renamed_1;
-    private final sprlem cfr_renamed_2;
-    private final int cfr_renamed_3;
-    private final sprxl cfr_renamed_4;
+   private final int spr_u201C_;
+   private final int spr_u2018_;
+   private final int spr_u2020_;
+   private final int spr_u2026_;
+   private final sprlem spr_u203C_;
+   private final int spr_u201D_;
+   private final sprxl spr_u2031_;
 
-    public int cfr_renamed_1250() {
-        return this.cfr_renamed_91;
-    }
+   public int spr_u3027__u2042_/* $VF was: spr〧⁂ */() {
+      return this.spr_u2018_;
+   }
 
-    public sprlem cfr_renamed_3234() {
-        return this.cfr_renamed_2;
-    }
+   public sprlem spr_u2579__uFEFF__u2014_/* $VF was: spr╹﻿— */() {
+      return this.spr_u203C_;
+   }
 
-    public int cfr_renamed_5868() {
-        return this.cfr_renamed_1;
-    }
+   public int spr_u2026__u222F_/* $VF was: spr…∯ */() {
+      return this.spr_u2026_;
+   }
 
-    public int cfr_renamed_5786() {
-        return this.cfr_renamed_0;
-    }
+   public int spr_u251A__u222F_/* $VF was: spr┚∯ */() {
+      return this.spr_u2020_;
+   }
 
-    public int cfr_renamed_5732() {
-        return this.cfr_renamed_3;
-    }
+   public int spr_u3027__u222E_/* $VF was: spr〧∮ */() {
+      return this.spr_u201D_;
+   }
 
-    public int cfr_renamed_5869() {
-        return this.cfr_renamed_119;
-    }
+   public int spr_u21A1__u2242_/* $VF was: spr↡≂ */() {
+      return this.spr_u201C_;
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprirf(sprlem sprlem2) {
-        void arg0;
-        if (sprlem2 == null) {
-            throw new NullPointerException(sprluda.cfr_renamed_9("\u007f#n4O8l4x%+l6qe$g="));
-        }
-        sprirf sprirf2 = this;
-        sprirf sprirf3 = this;
-        sprirf3.cfr_renamed_2 = arg0;
-        sprgf sprgf2 = sprljf.cfr_renamed_5654((sprlem)arg0);
-        sprirf3.cfr_renamed_3 = sprvof.cfr_renamed_5657(sprgf2);
-        sprirf2.cfr_renamed_91 = 16;
-        this.cfr_renamed_119 = (int)Math.ceil((double)(8 * this.cfr_renamed_3) / (double)sprvof.cfr_renamed_1340(this.cfr_renamed_91));
-        sprirf2.cfr_renamed_1 = (int)Math.floor(sprvof.cfr_renamed_1340(sprirf2.cfr_renamed_119 * (this.cfr_renamed_91 - 1)) / sprvof.cfr_renamed_1340(this.cfr_renamed_91)) + 1;
-        sprirf2.cfr_renamed_0 = sprirf2.cfr_renamed_119 + this.cfr_renamed_1;
-        sprirf sprirf4 = this;
-        sprirf2.cfr_renamed_4 = spretf.cfr_renamed_5870(sprgf2.cfr_renamed_1315(), sprirf4.cfr_renamed_3, sprirf4.cfr_renamed_91, this.cfr_renamed_0);
-        if (sprirf2.cfr_renamed_4 == null) {
-            throw new IllegalArgumentException(new StringBuilder().insert(0, sprxbaa.cfr_renamed_9("\u0000 \r/\f5C'\n/\u0007a,\b'a\u0005.\u0011a\u0007(\u0004$\u00105C \u000f&\f3\n5\u000b,Ya")).append(sprgf2.cfr_renamed_1315()).toString());
-        }
-    }
+   public sprirf(sprlem sprlem) {
+      if (sprlem == null) {
+         throw new NullPointerException(sprluda.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u007f#n4O8l4x%+l6qe$g="));
+      }
 
-    public sprxl cfr_renamed_4721() {
-        return this.cfr_renamed_4;
-    }
+      this.spr_u203C_ = sprlem;
+      sprgf sprgf;
+      this.spr_u201D_ = sprvof.spr_u2122__u2242_/* $VF was: spr™≂ */(sprgf = sprljf.spr_u2121__u222F_/* $VF was: spr℡∯ */(sprlem));
+      this.spr_u2018_ = 16;
+      this.spr_u201C_ = (int)Math.ceil((double)(8 * this.spr_u201D_) / sprvof.spr_u2339__u2046_/* $VF was: spr⌹⁆ */(this.spr_u2018_));
+      this.spr_u2026_ = (int)Math.floor(sprvof.spr_u2339__u2046_/* $VF was: spr⌹⁆ */(this.spr_u201C_ * (this.spr_u2018_ - 1)) / sprvof.spr_u2339__u2046_/* $VF was: spr⌹⁆ */(this.spr_u2018_)) + 1;
+      this.spr_u2020_ = this.spr_u201C_ + this.spr_u2026_;
+      this.spr_u2031_ = spretf.spr_u232D__u222F_/* $VF was: spr⌭∯ */(sprgf.spr_u2589_/* $VF was: spr▉ */(), this.spr_u201D_, this.spr_u2018_, this.spr_u2020_);
+      if (this.spr_u2031_ == null) {
+         throw new IllegalArgumentException(
+            new StringBuilder()
+               .insert(0, sprxbaa.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u0000 \r/\f5C'\n/\u0007a,\b'a\u0005.\u0011a\u0007(\u0004$\u00105C \u000f&\f3\n5\u000b,Ya"))
+               .append(sprgf.spr_u2589_/* $VF was: spr▉ */())
+               .toString()
+         );
+      }
+   }
+
+   public sprxl spr_u232B__u2013_/* $VF was: spr⌫– */() {
+      return this.spr_u2031_;
+   }
 }
-

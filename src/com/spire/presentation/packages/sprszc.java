@@ -1,14 +1,10 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
 public class sprszc {
-    public static final short cfr_renamed_3 = 2;
-    public static final short cfr_renamed_4 = 1;
+   public static final short spr_u201D_ = 2;
+   public static final short spr_u2031_ = 1;
 
-    public static boolean cfr_renamed_2963(short arg0) {
-        return arg0 >= 1 && arg0 <= 2;
-    }
+   public static boolean spr_u2536__uFE34_/* $VF was: spr┶︴ */(short i) {
+      return i >= 1 && i <= 2;
+   }
 }
-

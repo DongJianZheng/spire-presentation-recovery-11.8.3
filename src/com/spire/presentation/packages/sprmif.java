@@ -1,21 +1,5 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprbgk;
-import com.spire.presentation.packages.sprbj;
-import com.spire.presentation.packages.sprcbf;
-import com.spire.presentation.packages.sprcoca;
-import com.spire.presentation.packages.sprdl;
-import com.spire.presentation.packages.sprgf;
-import com.spire.presentation.packages.sprhl;
-import com.spire.presentation.packages.sprkze;
-import com.spire.presentation.packages.sprnsf;
-import com.spire.presentation.packages.sprull;
-import com.spire.presentation.packages.spryjf;
-import com.spire.presentation.packages.spryye;
-import com.spire.presentation.packages.sprzye;
 import java.io.ByteArrayOutputStream;
 import java.security.InvalidAlgorithmParameterException;
 import java.security.InvalidKeyException;
@@ -26,107 +10,96 @@ import java.security.SecureRandom;
 import java.security.spec.AlgorithmParameterSpec;
 import javax.crypto.BadPaddingException;
 
-public class sprmif
-extends sprnsf
-implements sprdl,
-sprhl {
-    private ByteArrayOutputStream cfr_renamed_2;
-    private sprcbf cfr_renamed_3;
-    private sprgf cfr_renamed_4;
+public class sprmif extends sprnsf implements sprdl, sprhl {
+   private ByteArrayOutputStream spr_u203C_;
+   private sprcbf spr_u201D_;
+   private sprgf spr_u2031_;
 
-    @Override
-    public void cfr_renamed_1208(Key arg0, AlgorithmParameterSpec arg1) throws InvalidKeyException, InvalidAlgorithmParameterException {
-        spryye spryye2 = spryjf.cfr_renamed_1220((PrivateKey)arg0);
-        sprmif sprmif2 = this;
-        sprmif2.cfr_renamed_4.cfr_renamed_41();
-        sprmif2.cfr_renamed_3.cfr_renamed_5535(false, spryye2);
-    }
+   @Override
+   public void spr_u3004__u2020_/* $VF was: spr〄† */(Key key, AlgorithmParameterSpec algorithmparameterspec) throws InvalidKeyException, InvalidAlgorithmParameterException {
+      spryye spryye = spryjf.spr_u222B__u2046_/* $VF was: spr∫⁆ */((PrivateKey)key);
+      this.spr_u2031_.spr_u2504_/* $VF was: spr┄ */();
+      this.spr_u201D_.spr_u25A8__uFEFF__u2014_/* $VF was: spr▨﻿— */(false, spryye);
+   }
 
-    @Override
-    public String cfr_renamed_313() {
-        return sprcoca.cfr_renamed_9("9Y1V\u001d_\u0017_2O\u001eS\u0007[\u001fS7S\u0004R\u0011H");
-    }
+   @Override
+   public String spr_u232D__uFEFF__u2014_/* $VF was: spr⌭﻿— */() {
+      return sprcoca.spr_u2156__u201C_/* $VF was: spr⅖“ */("9Y1V\u001d_\u0017_2O\u001eS\u0007[\u001fS7S\u0004R\u0011H");
+   }
 
-    @Override
-    public void cfr_renamed_1210(Key arg0, AlgorithmParameterSpec arg1, SecureRandom arg2) throws InvalidKeyException, InvalidAlgorithmParameterException {
-        sprbj sprbj2 = spryjf.cfr_renamed_1216((PublicKey)arg0);
-        sprbj2 = new sprbgk(sprbj2, arg2);
-        sprmif sprmif2 = this;
-        sprmif2.cfr_renamed_4.cfr_renamed_41();
-        sprmif2.cfr_renamed_3.cfr_renamed_5535(true, sprbj2);
-    }
+   @Override
+   public void spr_u2328__u2046_/* $VF was: spr⌨⁆ */(Key key, AlgorithmParameterSpec algorithmparameterspec, SecureRandom securerandom) throws InvalidKeyException, InvalidAlgorithmParameterException {
+      spryye spryye = spryjf.spr_u215A__u2046_/* $VF was: spr⅚⁆ */((PublicKey)key);
+      sprbgk sprbgk = new sprbgk(spryye, securerandom);
+      this.spr_u2031_.spr_u2504_/* $VF was: spr┄ */();
+      this.spr_u201D_.spr_u25A8__uFEFF__u2014_/* $VF was: spr▨﻿— */(true, sprbgk);
+   }
 
-    @Override
-    public int cfr_renamed_1207(int arg0) {
-        return 0;
-    }
+   @Override
+   public int spr_u215F__u2046_/* $VF was: spr⅟⁆ */(int i) {
+      return 0;
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprmif(sprgf sprgf2, sprcbf sprcbf2) {
-        void arg0;
-        sprmif sprmif2 = this;
-        sprmif2.cfr_renamed_4 = arg0;
-        sprmif2.cfr_renamed_3 = sprcbf2;
-        sprmif sprmif3 = this;
-        sprmif2.cfr_renamed_2 = new ByteArrayOutputStream();
-    }
+   public sprmif(sprgf sprgf, sprcbf sprcbf) {
+      this.spr_u2031_ = sprgf;
+      this.spr_u201D_ = sprcbf;
+      this.spr_u203C_ = new ByteArrayOutputStream();
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    @Override
-    public byte[] cfr_renamed_1197(byte[] byArray, int n, int n2) {
-        void arg2;
-        void arg1;
-        void arg0;
-        this.cfr_renamed_2.write((byte[])arg0, (int)arg1, (int)arg2);
-        return new byte[0];
-    }
+   @Override
+   public byte[] spr_u2449_/* $VF was: spr⑉ */(byte[] abyte, int i, int j) {
+      this.spr_u203C_.write(abyte, i, j);
+      byte[] abyte1 = new byte[0];
+      boolean flag = true;
+      return abyte1;
+   }
 
-    @Override
-    public int cfr_renamed_1204(Key arg0) throws InvalidKeyException {
-        sprmif sprmif2;
-        sprkze sprkze2;
-        if (arg0 instanceof PublicKey) {
-            sprkze2 = (sprkze)spryjf.cfr_renamed_1216((PublicKey)arg0);
-            sprmif2 = this;
-        } else {
-            sprkze2 = (sprkze)spryjf.cfr_renamed_1220((PrivateKey)arg0);
-            sprmif2 = this;
-        }
-        return sprmif2.cfr_renamed_3.cfr_renamed_5628(sprkze2);
-    }
+   @Override
+   public int spr_u246B__u2046_/* $VF was: spr⑫⁆ */(Key key) throws InvalidKeyException {
+      sprkze sprkze;
+      sprmif sprmif;
+      if (key instanceof PublicKey) {
+         sprkze = (sprkze)spryjf.spr_u215A__u2046_/* $VF was: spr⅚⁆ */((PublicKey)key);
+         sprmif = this;
+      } else {
+         sprkze = (sprkze)spryjf.spr_u222B__u2046_/* $VF was: spr∫⁆ */((PrivateKey)key);
+         sprmif = this;
+      }
 
-    @Override
-    public int cfr_renamed_1209(int arg0) {
-        return 0;
-    }
+      return sprmif.spr_u201D_.spr_u2553__u222D_/* $VF was: spr╓∭ */(sprkze);
+   }
 
-    /*
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    @Override
-    public byte[] cfr_renamed_1199(byte[] byArray, int n, int n2) throws BadPaddingException {
-        sprmif sprmif2 = this;
-        this.cfr_renamed_1197(byArray, n, n2);
-        byte[] byArray2 = sprmif2.cfr_renamed_2.toByteArray();
-        sprmif2.cfr_renamed_2.reset();
-        if (sprmif2.cfr_renamed_3 == true) {
-            return this.cfr_renamed_3.cfr_renamed_136(byArray2);
-        }
-        if (this.cfr_renamed_3 != 2) {
-            throw new IllegalStateException(sprzye.cfr_renamed_9("=]#]'D&\u0013%\\,VhZ&\u0013,\\\u000eZ&R$"));
-        }
-        try {
-            return this.cfr_renamed_3.cfr_renamed_1214(byArray2);
-        }
-        catch (sprull sprull2) {
-            throw new BadPaddingException(sprull2.getMessage());
-        }
-    }
+   @Override
+   public int spr_u2583__u2046_/* $VF was: spr▃⁆ */(int i) {
+      return 0;
+   }
+
+   @Override
+   public byte[] spr_u2543__u2013_(byte[] arg0, int arg1, int arg2) throws javax.crypto.BadPaddingException {
+      byte[] recoveredValue0 = ((com.spire.presentation.packages.sprmif)(this)).spr_u2449_((byte[])(arg0), (int)(arg1), (int)(arg2));
+      java.io.ByteArrayOutputStream recoveredValue1 = ((com.spire.presentation.packages.sprmif)(this)).spr_u203C_;
+      byte[] recoveredValue2 = ((java.io.ByteArrayOutputStream)(recoveredValue1)).toByteArray();
+      byte[] recoveredValue3 = recoveredValue2;
+      java.io.ByteArrayOutputStream recoveredValue4 = ((com.spire.presentation.packages.sprmif)(this)).spr_u203C_;
+      ((java.io.ByteArrayOutputStream)(recoveredValue4)).reset();
+      int recoveredValue5 = ((com.spire.presentation.packages.sprxkf)(this)).spr_u201D_;
+      if (!(recoveredValue5 != 1)) {
+         com.spire.presentation.packages.sprcbf recoveredValue6 = ((com.spire.presentation.packages.sprmif)(this)).spr_u201D_;
+         byte[] recoveredValue7 = ((com.spire.presentation.packages.sprcbf)(recoveredValue6)).spr_u250B_((byte[])(recoveredValue3));
+         return (byte[])(recoveredValue7);
+      }
+      int recoveredValue8 = ((com.spire.presentation.packages.sprxkf)(this)).spr_u201D_;
+      if (!(recoveredValue8 != 2)) {
+         try {
+            com.spire.presentation.packages.sprcbf recoveredValue9 = ((com.spire.presentation.packages.sprmif)(this)).spr_u201D_;
+            byte[] recoveredValue10 = ((com.spire.presentation.packages.sprcbf)(recoveredValue9)).spr_u2509_((byte[])(recoveredValue3));
+            return (byte[])(recoveredValue10);
+         } catch (com.spire.presentation.packages.sprull recoveredValue11) {
+            javax.crypto.BadPaddingException recoveredValue14 = new javax.crypto.BadPaddingException((java.lang.String)((((com.spire.presentation.packages.sprull)(recoveredValue11)).getMessage())));
+            throw recoveredValue14;
+         }
+      }
+      java.lang.IllegalStateException recoveredValue18 = new java.lang.IllegalStateException((java.lang.String)((com.spire.presentation.packages.sprzye.spr_u2156__u201C_((java.lang.String)(("=]#]'D&\u0013%\\,VhZ&\u0013,\\\u000eZ&R$"))))));
+      throw recoveredValue18;
+   }
 }
-

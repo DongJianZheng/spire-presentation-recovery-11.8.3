@@ -1,46 +1,52 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprok;
-import com.spire.presentation.packages.spruhe;
 import java.security.cert.X509Certificate;
 
 public class sprlvd {
-    public static spruhe cfr_renamed_4319(sprok arg0, X509Certificate arg1) {
-        return spruhe.cfr_renamed_2150(arg0, arg1.getSubjectX500Principal().getEncoded());
-    }
+   public static spruhe spr_u232C__u21AE_/* $VF was: spr⌬↮ */(sprok sprok, X509Certificate x509certificate) {
+      return spruhe.spr_u257E__u21C7_/* $VF was: spr╾⇇ */(sprok, x509certificate.getSubjectX500Principal().getEncoded());
+   }
 
-    public static String cfr_renamed_9(String s) {
-        int n = s.length();
-        int n2 = n - 1;
-        char[] cArray = new char[n];
-        int n3 = (3 ^ 5) << 4 ^ (2 ^ 5) << 1;
-        int cfr_ignored_0 = (2 ^ 5) << 4 ^ 1;
-        int n4 = n2;
-        int n5 = 4 << 4 ^ 1;
-        while (n4 >= 0) {
-            int n6 = n2--;
-            cArray[n6] = (char)(s.charAt(n6) ^ n5);
-            if (n2 < 0) break;
-            int n7 = n2--;
-            cArray[n7] = (char)(s.charAt(n7) ^ n3);
-            n4 = n2;
-        }
-        return new String(cArray);
-    }
+   public static String spr_u2156__u201C_/* $VF was: spr⅖“ */(String s) {
+      int k1 = 4 << 4 ^ 1;
+      int l1 = (2 ^ 5) << 4 ^ 1;
+      int i2 = (3 ^ 5) << 4 ^ (2 ^ 5) << 1;
+      int j2 = s.length();
+      char[] achar1 = new char[j2];
+      boolean flag = true;
+      int j;
+      int i1 = j = j2 - 1;
+      char[] achar = achar1;
+      int k = i2;
+      int l = i1;
+      int i = k1;
 
-    public static spruhe cfr_renamed_4320(X509Certificate arg0) {
-        return spruhe.cfr_renamed_23(arg0.getIssuerX500Principal().getEncoded());
-    }
+      while (l >= 0) {
+         l1 = j;
+         int j1 = s.charAt(j);
+         j--;
+         achar[l1] = (char)(j1 ^ i);
+         if (j < 0) {
+            break;
+         }
 
-    public static spruhe cfr_renamed_4321(sprok arg0, X509Certificate arg1) {
-        return spruhe.cfr_renamed_2150(arg0, arg1.getIssuerX500Principal().getEncoded());
-    }
+         j1 = j--;
+         achar[j1] = (char)(s.charAt(j1) ^ k);
+         l = j;
+      }
 
-    public static spruhe cfr_renamed_4322(X509Certificate arg0) {
-        return spruhe.cfr_renamed_23(arg0.getSubjectX500Principal().getEncoded());
-    }
+      return new String(achar);
+   }
+
+   public static spruhe spr_u2030__u21C7_/* $VF was: spr‰⇇ */(X509Certificate x509certificate) {
+      return spruhe.spr_u2531__u201C_/* $VF was: spr┱“ */(x509certificate.getIssuerX500Principal().getEncoded());
+   }
+
+   public static spruhe spr_u201D__u21AE_/* $VF was: spr”↮ */(sprok sprok, X509Certificate x509certificate) {
+      return spruhe.spr_u257E__u21C7_/* $VF was: spr╾⇇ */(sprok, x509certificate.getIssuerX500Principal().getEncoded());
+   }
+
+   public static spruhe spr_u2516__u21AE_/* $VF was: spr┖↮ */(X509Certificate x509certificate) {
+      return spruhe.spr_u2531__u201C_/* $VF was: spr┱“ */(x509certificate.getSubjectX500Principal().getEncoded());
+   }
 }
-

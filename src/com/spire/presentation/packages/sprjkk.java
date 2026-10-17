@@ -1,16 +1,5 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprbmia;
-import com.spire.presentation.packages.sprfam;
-import com.spire.presentation.packages.sprnyl;
-import com.spire.presentation.packages.sprpdm;
-import com.spire.presentation.packages.sprthk;
-import com.spire.presentation.packages.sprtlk;
-import com.spire.presentation.packages.sprtpl;
-import com.spire.presentation.packages.sprzgia;
 import java.security.KeyStore;
 import java.security.KeyStoreException;
 import java.security.NoSuchAlgorithmException;
@@ -26,61 +15,78 @@ import javax.net.ssl.KeyManagerFactory;
 import javax.net.ssl.X509TrustManager;
 
 public class sprjkk {
-    public static X509TrustManager cfr_renamed_9715() {
-        return new sprtlk();
-    }
+   public static X509TrustManager spr_u252D__u2446_/* $VF was: spr┭⑆ */() {
+      return new sprtlk();
+   }
 
-    public static X509TrustManager[] cfr_renamed_9725(Set<TrustAnchor> arg0, CRL[] arg1) {
-        Iterator<TrustAnchor> iterator;
-        X509Certificate[] x509CertificateArray = new X509Certificate[arg0.size()];
-        int n = 0;
-        Iterator<TrustAnchor> iterator2 = iterator = arg0.iterator();
-        while (iterator2.hasNext()) {
-            TrustAnchor trustAnchor = iterator.next();
-            iterator2 = iterator;
-            x509CertificateArray[n++] = trustAnchor.getTrustedCert();
-        }
-        X509TrustManager[] x509TrustManagerArray = new X509TrustManager[1];
-        x509TrustManagerArray[0] = new sprthk(arg0, arg1, x509CertificateArray);
-        return x509TrustManagerArray;
-    }
+   public static X509TrustManager[] spr_uFE34__u2446_/* $VF was: spr︴⑆ */(Set<TrustAnchor> set, CRL[] acrl) {
+      X509Certificate[] ax509certificate1 = new X509Certificate[set.size()];
+      int j = 1;
+      X509Certificate[] ax509certificate = ax509certificate1;
+      int i = 0;
+      Iterator iterator;
+      Iterator iterator1 = iterator = set.iterator();
 
-    public static KeyManagerFactory cfr_renamed_9726(String arg0, String arg1, KeyStore arg2, char[] arg3) throws UnrecoverableKeyException, NoSuchAlgorithmException, KeyStoreException, NoSuchProviderException {
-        KeyManagerFactory keyManagerFactory = null;
-        (arg0 == null && arg1 == null ? (keyManagerFactory = KeyManagerFactory.getInstance(KeyManagerFactory.getDefaultAlgorithm())) : (arg1 == null ? (keyManagerFactory = KeyManagerFactory.getInstance(arg0)) : (keyManagerFactory = KeyManagerFactory.getInstance(arg0, arg1)))).init(arg2, arg3);
-        return keyManagerFactory;
-    }
+      while (iterator1.hasNext()) {
+         TrustAnchor trustanchor = (TrustAnchor)iterator.next();
+         iterator1 = iterator;
+         j = i;
+         X509Certificate x509certificate = trustanchor.getTrustedCert();
+         i++;
+         ax509certificate[j] = x509certificate;
+      }
 
-    /*
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    public static void cfr_renamed_9727(X509Certificate arg0) throws CertificateException {
-        try {
-            sprnyl sprnyl2;
-            sprtpl sprtpl2 = new sprtpl(arg0.getEncoded());
-            sprfam sprfam2 = sprfam.cfr_renamed_5322(sprtpl2.cfr_renamed_98());
-            if (sprfam2 != null) {
-                if (sprfam2.cfr_renamed_4249(4)) {
-                    throw new CertificateException(sprbmia.cfr_renamed_9("l\u000f^JR\u0019F\rBJJ\u001fT\u001e\u0007\u0004H\u001e\u0007\tH\u0004S\u000bN\u0004\u0007\u0001B\u0013d\u000fU\u001et\u0003@\u0004"));
-                }
-                if (!sprfam2.cfr_renamed_4249(128) && !sprfam2.cfr_renamed_4249(32)) {
-                    throw new CertificateException(sprzgia.cfr_renamed_9("\u0004E6\u0000:S.G*\u0000\"U<ToB*\u0000!O!Ec\u0000+I(I;A#s&G!A;U=EoO=\u0000$E6e!C&P'E=M*N;"));
-                }
+      X509TrustManager[] ax509trustmanager = new X509TrustManager[1];
+      boolean flag = true;
+      boolean flag1 = false;
+      ax509trustmanager[0] = new sprthk(set, acrl, ax509certificate);
+      return ax509trustmanager;
+   }
+
+   public static KeyManagerFactory spr_u250E__u2446_/* $VF was: spr┎⑆ */(String s, String s1, KeyStore keystore, char[] achar) throws UnrecoverableKeyException, NoSuchAlgorithmException, KeyStoreException, NoSuchProviderException {
+      KeyManagerFactory keymanagerfactory = null;
+      (s == null && s1 == null
+            ? (keymanagerfactory = KeyManagerFactory.getInstance(KeyManagerFactory.getDefaultAlgorithm()))
+            : (s1 == null ? (keymanagerfactory = KeyManagerFactory.getInstance(s)) : (keymanagerfactory = KeyManagerFactory.getInstance(s, s1))))
+         .init(keystore, achar);
+      return keymanagerfactory;
+   }
+
+   public static void spr_u250B__u2446_/* $VF was: spr┋⑆ */(X509Certificate x509certificate) throws CertificateException {
+      try {
+         sprtpl sprtpl;
+         sprfam sprfam;
+         if ((sprfam = com.spire.presentation.packages.sprfam.spr_u2122__u222C_/* $VF was: spr™∬ */((sprtpl = new sprtpl(x509certificate.getEncoded())).spr_u25A1__u201D_/* $VF was: spr□” */())) != null) {
+            if (sprfam.spr_u215A__u21AE_/* $VF was: spr⅚↮ */(4)) {
+               throw new CertificateException(
+                  sprbmia.spr_u2156__u201C_/* $VF was: spr⅖“ */(
+                     "l\u000f^JR\u0019F\rBJJ\u001fT\u001e\u0007\u0004H\u001e\u0007\tH\u0004S\u000bN\u0004\u0007\u0001B\u0013d\u000fU\u001et\u0003@\u0004"
+                  )
+               );
             }
-            if ((sprnyl2 = sprnyl.cfr_renamed_5322(sprtpl2.cfr_renamed_98())) == null) return;
-            if (sprnyl2.cfr_renamed_5276(sprpdm.cfr_renamed_1)) return;
-            if (sprnyl2.cfr_renamed_5276(sprpdm.cfr_renamed_114)) return;
-            if (sprnyl2.cfr_renamed_5276(sprpdm.cfr_renamed_105)) return;
-            throw new CertificateException(sprbmia.cfr_renamed_9("d\u000fU\u001eN\fN\tF\u001eBJB\u0012S\u000fI\u000eB\u000e\u0007\u0001B\u0013\u0007\u001fT\u000b@\u000f\u0007\u0007R\u0019SJN\u0004D\u0006R\u000eBJT\u000fU\u001cB\u0018f\u001fS\u0002\u000bJJ\u0019t-dJH\u0018\u0007\u0004T9`)"));
-        }
-        catch (CertificateException certificateException) {
-            throw certificateException;
-        }
-        catch (Exception exception) {
-            throw new CertificateException(exception.getMessage(), exception);
-        }
-    }
-}
 
+            if (!sprfam.spr_u215A__u21AE_/* $VF was: spr⅚↮ */(128) && !sprfam.spr_u215A__u21AE_/* $VF was: spr⅚↮ */(32)) {
+               throw new CertificateException(
+                  sprzgia.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u0004E6\u0000:S.G*\u0000\"U<ToB*\u0000!O!Ec\u0000+I(I;A#s&G!A;U=EoO=\u0000$E6e!C&P'E=M*N;")
+               );
+            }
+         }
+
+         sprnyl sprnyl;
+         if ((sprnyl = com.spire.presentation.packages.sprnyl.spr_u2122__u222C_/* $VF was: spr™∬ */(sprtpl.spr_u25A1__u201D_/* $VF was: spr□” */())) != null
+            && !sprnyl.spr_u251C__u2500_/* $VF was: spr├─ */(sprpdm.spr_u2026_)
+            && !sprnyl.spr_u251C__u2500_/* $VF was: spr├─ */(sprpdm.spr_u00AC_)
+            && !sprnyl.spr_u251C__u2500_/* $VF was: spr├─ */(sprpdm.spr_u203B_)) {
+            throw new CertificateException(
+               sprbmia.spr_u2156__u201C_/* $VF was: spr⅖“ */(
+                  "d\u000fU\u001eN\fN\tF\u001eBJB\u0012S\u000fI\u000eB\u000e\u0007\u0001B\u0013\u0007\u001fT\u000b@\u000f\u0007\u0007R\u0019SJN\u0004D\u0006R\u000eBJT\u000fU\u001cB\u0018f\u001fS\u0002\u000bJJ\u0019t-dJH\u0018\u0007\u0004T9`)"
+               )
+            );
+         }
+      } catch (CertificateException certificateexception) {
+         throw certificateexception;
+      } catch (Exception exception) {
+         throw new CertificateException(exception.getMessage(), exception);
+      }
+   }
+}

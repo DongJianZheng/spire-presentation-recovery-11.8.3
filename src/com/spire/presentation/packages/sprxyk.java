@@ -1,53 +1,47 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprcs;
-import com.spire.presentation.packages.sprdqd;
-import com.spire.presentation.packages.sprull;
 import java.security.SecureRandom;
 
-public class sprxyk
-implements sprcs {
-    @Override
-    public void cfr_renamed_3251(SecureRandom arg0) throws IllegalArgumentException {
-    }
+public class sprxyk implements sprcs {
+   @Override
+   public void spr_u2578_/* $VF was: spr╸ */(SecureRandom securerandom) throws IllegalArgumentException {
+   }
 
-    @Override
-    public String cfr_renamed_3389() {
-        return "PKCS7";
-    }
+   @Override
+   public String spr_u2544_/* $VF was: spr╄ */() {
+      return "PKCS7";
+   }
 
-    @Override
-    public int cfr_renamed_3236(byte[] arg0) throws sprull {
-        int n;
-        byte by = arg0[arg0.length - 1];
-        int n2 = by & 0xFF;
-        int n3 = arg0.length - n2;
-        int n4 = (n3 | n2 - 1) >> 31;
-        int n5 = n = 0;
-        while (n5 < arg0.length) {
-            int n6 = arg0[n] ^ by;
-            int n7 = ~(n - n3 >> 31);
-            n4 |= n6 & n7;
-            n5 = ++n;
-        }
-        if (n4 != 0) {
-            throw new sprull(sprdqd.cfr_renamed_9("blv-pa}ny-qb`\u007fg}fhv"));
-        }
-        return n2;
-    }
+   @Override
+   public int spr_u2581_/* $VF was: spr▁ */(byte[] abyte) throws sprull {
+      byte b0;
+      int i = (b0 = abyte[abyte.length - 1]) & 255;
+      int j;
+      int k = ((j = abyte.length - i) | i - 1) >> 31;
 
-    @Override
-    public int cfr_renamed_3210(byte[] arg0, int arg1) {
-        byte by = (byte)(arg0.length - arg1);
-        int n = arg1;
-        while (n < arg0.length) {
-            arg0[arg1++] = by;
-            n = arg1;
-        }
-        return by;
-    }
+      int l;
+      for (int i1 = l = 0; i1 < abyte.length; i1 = l) {
+         int j1 = abyte[l] ^ b0;
+         int k1 = ~(l - j >> 31);
+         l++;
+         k |= j1 & k1;
+      }
+
+      if (k != 0) {
+         throw new sprull(sprdqd.spr_u2156__u201C_/* $VF was: spr⅖“ */("blv-pa}ny-qb`\u007fg}fhv"));
+      } else {
+         return i;
+      }
+   }
+
+   @Override
+   public int spr_u253B__uFEFF__u2014_/* $VF was: spr┻﻿— */(byte[] abyte, int i) {
+      byte b0 = (byte)(abyte.length - i);
+
+      for (int j = i; j < abyte.length; j = i) {
+         abyte[i++] = b0;
+      }
+
+      return b0;
+   }
 }
-

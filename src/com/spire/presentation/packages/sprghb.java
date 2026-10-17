@@ -1,30 +1,5 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprba;
-import com.spire.presentation.packages.sprfbe;
-import com.spire.presentation.packages.sprfm;
-import com.spire.presentation.packages.sprfya;
-import com.spire.presentation.packages.sprgbe;
-import com.spire.presentation.packages.sprhn;
-import com.spire.presentation.packages.sprije;
-import com.spire.presentation.packages.spritd;
-import com.spire.presentation.packages.sprkee;
-import com.spire.presentation.packages.sprkvd;
-import com.spire.presentation.packages.sprlfe;
-import com.spire.presentation.packages.sprm;
-import com.spire.presentation.packages.sprmln;
-import com.spire.presentation.packages.sproa;
-import com.spire.presentation.packages.sprqlfa;
-import com.spire.presentation.packages.sprrwd;
-import com.spire.presentation.packages.sprrxa;
-import com.spire.presentation.packages.sprsya;
-import com.spire.presentation.packages.sprtzd;
-import com.spire.presentation.packages.sprvva;
-import com.spire.presentation.packages.sprzje;
-import java.security.Key;
 import java.security.Provider;
 import java.security.SecureRandom;
 import javax.crypto.Cipher;
@@ -34,115 +9,139 @@ import javax.crypto.spec.PBEKeySpec;
 import javax.crypto.spec.PBEParameterSpec;
 
 public class sprghb {
-    private sprhn cfr_renamed_0;
-    private sprtzd cfr_renamed_1;
-    private sprtzd cfr_renamed_2;
-    private SecureRandom cfr_renamed_3;
-    private sprba cfr_renamed_4;
+   private sprhn spr_u2020_ = new sprkvd();
+   private sprtzd spr_u2026_;
+   private sprtzd spr_u203C_;
+   private SecureRandom spr_u201D_;
+   private sprba spr_u2031_ = sprsya.spr_u201D_;
 
-    public static /* synthetic */ boolean cfr_renamed_1491(sprghb arg0, sprtzd arg1) {
-        return arg0.cfr_renamed_1492(arg1);
-    }
+   public sprghb(sprtzd sprtzd) {
+      if (this.spr_u203B__u203B_/* $VF was: spr※※ */(sprtzd)) {
+         this.spr_u203C_ = sprtzd;
+         this.spr_u2026_ = sprtzd;
+      } else {
+         this.spr_u203C_ = sprm.spr_u2524_;
+         this.spr_u2026_ = sprtzd;
+      }
+   }
 
-    private /* synthetic */ boolean cfr_renamed_1492(sprtzd arg0) {
-        return arg0.cfr_renamed_1493(sprm.cfr_renamed_580) || arg0.cfr_renamed_1493(sprfm.cfr_renamed_119) || arg0.cfr_renamed_1493(sprfm.cfr_renamed_0);
-    }
+   public sproa spr_u2513_/* $VF was: spr┓ */(char[] achar) throws sprfya {
+      if (this.spr_u201D_ == null) {
+         this.spr_u201D_ = new SecureRandom();
+      }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprghb(sprtzd sprtzd2) {
-        void arg0;
-        sprghb sprghb2 = this;
-        this.cfr_renamed_0 = new sprkvd();
-        this.cfr_renamed_4 = sprsya.cfr_renamed_3;
-        if (this.cfr_renamed_1492(sprtzd2)) {
-            sprghb sprghb3 = this;
-            sprghb3.cfr_renamed_2 = arg0;
-            sprghb3.cfr_renamed_1 = arg0;
-            return;
-        }
-        this.cfr_renamed_2 = sprm.cfr_renamed_1494;
-        this.cfr_renamed_1 = arg0;
-    }
+      byte[] abyte1 = new byte[20];
+      boolean flag = true;
+      byte[] abyte = abyte1;
+      this.spr_u201D_.nextBytes(abyte);
 
-    public sproa cfr_renamed_1480(char[] arg0) throws sprfya {
-        if (this.cfr_renamed_3 == null) {
-            sprghb sprghb2 = this;
-            sprghb2.cfr_renamed_3 = new SecureRandom();
-        }
-        byte[] byArray = new byte[20];
-        this.cfr_renamed_3.nextBytes(byArray);
-        try {
-            sprije sprije2;
-            Cipher cipher;
-            if (this.cfr_renamed_2.cfr_renamed_1493(sprm.cfr_renamed_580)) {
-                PBEKeySpec pBEKeySpec = new PBEKeySpec(arg0);
-                sprghb sprghb3 = this;
-                SecretKeyFactory secretKeyFactory = this.cfr_renamed_0.cfr_renamed_1495(sprghb3.cfr_renamed_2.cfr_renamed_19());
-                PBEParameterSpec pBEParameterSpec = new PBEParameterSpec(byArray, 1024);
-                SecretKey secretKey = secretKeyFactory.generateSecret(pBEKeySpec);
-                cipher = sprghb3.cfr_renamed_0.cfr_renamed_1496(this.cfr_renamed_2.cfr_renamed_19());
-                cipher.init(1, (Key)secretKey, pBEParameterSpec);
-                sprije2 = new sprije(this.cfr_renamed_2, new sprfbe(byArray, 1024));
-            } else if (this.cfr_renamed_2.equals(sprm.cfr_renamed_1494)) {
-                sprghb sprghb4 = this;
-                SecretKeyFactory secretKeyFactory = sprghb4.cfr_renamed_0.cfr_renamed_1495(sprm.cfr_renamed_1217.cfr_renamed_19());
-                SecretKey secretKey = secretKeyFactory.generateSecret(new PBEKeySpec(arg0, byArray, 1024, this.cfr_renamed_4.cfr_renamed_1497(new sprije(this.cfr_renamed_1))));
-                cipher = sprghb4.cfr_renamed_0.cfr_renamed_1496(this.cfr_renamed_1.cfr_renamed_19());
-                cipher.init(1, (Key)secretKey, this.cfr_renamed_3);
-                sprgbe sprgbe2 = new sprgbe(new sprzje(sprm.cfr_renamed_1217, new sprkee(byArray, 1024)), new sprlfe(this.cfr_renamed_1, sprvva.cfr_renamed_184(cipher.getParameters().getEncoded())));
-                sprije2 = new sprije(this.cfr_renamed_2, sprgbe2);
-            } else {
-                throw new sprfya(sprqlfa.cfr_renamed_9("AqFzWpSq]lQ{\u0014~Xx[m]k\\r"));
+      try {
+         Cipher cipher;
+         sprije sprije;
+         if (this.spr_u203C_.spr_uFE3B__u21C7_/* $VF was: spr︻⇇ */(sprm.spr_u2525_)) {
+            PBEKeySpec pbekeyspec = new PBEKeySpec(achar);
+            SecretKeyFactory secretkeyfactory = this.spr_u2020_.spr_u25CD__uFEFF__u2014_/* $VF was: spr◍﻿— */(this.spr_u203C_.spr_u2539__u2018_/* $VF was: spr┹‘ */());
+            PBEParameterSpec pbeparameterspec = new PBEParameterSpec(abyte, 1024);
+            SecretKey secretkey = secretkeyfactory.generateSecret(pbekeyspec);
+            (cipher = this.spr_u2020_.spr_u2121_/* $VF was: spr℡ */(this.spr_u203C_.spr_u2539__u2018_/* $VF was: spr┹‘ */())).init(1, secretkey, pbeparameterspec);
+            sprije = new sprije(this.spr_u203C_, new sprfbe(abyte, 1024));
+         } else {
+            if (!this.spr_u203C_.equals(sprm.spr_u2524_)) {
+               throw new sprfya(sprqlfa.spr_u2156__u201C_/* $VF was: spr⅖“ */("AqFzWpSq]lQ{\u0014~Xx[m]k\\r"));
             }
-            return new sprrxa(this, sprije2, cipher, arg0);
-        }
-        catch (Exception exception) {
-            throw new sprfya(new StringBuilder().insert(0, sprmln.cfr_renamed_9("w2c>n9\"(m|a.g=v9\"\u0013w(r)v\u0019l?p%r(m.8|")).append(exception.getMessage()).toString(), exception);
-        }
-    }
 
-    public static String cfr_renamed_9(String s) {
-        int n = s.length();
-        int n2 = n - 1;
-        char[] cArray = new char[n];
-        int n3 = (2 ^ 5) << 4 ^ 3;
-        int cfr_ignored_0 = 4 << 4 ^ (2 << 2 ^ 3);
-        int n4 = n2;
-        int n5 = 3;
-        while (n4 >= 0) {
-            int n6 = n2--;
-            cArray[n6] = (char)(s.charAt(n6) ^ n5);
-            if (n2 < 0) break;
-            int n7 = n2--;
-            cArray[n7] = (char)(s.charAt(n7) ^ n3);
-            n4 = n2;
-        }
-        return new String(cArray);
-    }
+            SecretKey secretkey1 = this.spr_u2020_
+               .spr_u25CD__uFEFF__u2014_/* $VF was: spr◍﻿— */(sprm.spr_u2510_.spr_u2539__u2018_/* $VF was: spr┹‘ */())
+               .generateSecret(new PBEKeySpec(achar, abyte, 1024, this.spr_u2031_.spr_u250E_/* $VF was: spr┎ */(new sprije(this.spr_u2026_))));
+            (cipher = this.spr_u2020_.spr_u2121_/* $VF was: spr℡ */(this.spr_u2026_.spr_u2539__u2018_/* $VF was: spr┹‘ */())).init(1, secretkey1, this.spr_u201D_);
+            sprgbe sprgbe = new sprgbe(
+               new sprzje(sprm.spr_u2510_, new sprkee(abyte, 1024)), new sprlfe(this.spr_u2026_, sprvva.spr_u25D1__u2019_/* $VF was: spr◑’ */(cipher.getParameters().getEncoded()))
+            );
+            sprije = new sprije(this.spr_u203C_, sprgbe);
+         }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprghb cfr_renamed_1498(Provider provider) {
-        void arg0;
-        this.cfr_renamed_0 = new spritd((Provider)arg0);
-        return this;
-    }
+         return new sprrxa(this, sprije, cipher, achar);
+      } catch (Exception exception) {
+         throw new sprfya(
+            new StringBuilder()
+               .insert(0, sprmln.spr_u2156__u201C_/* $VF was: spr⅖“ */("w2c>n9\"(m|a.g=v9\"\u0013w(r)v\u0019l?p%r(m.8|"))
+               .append(exception.getMessage())
+               .toString(),
+            exception
+         );
+      }
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprghb cfr_renamed_1499(String string) {
-        void arg0;
-        this.cfr_renamed_0 = new sprrwd((String)arg0);
-        return this;
-    }
+   public static String spr_u2156__u201C_/* $VF was: spr⅖“ */(String s) {
+      int i1 = 4 << 4 ^ 2 << 2 ^ 3;
+      int k1 = (2 ^ 5) << 4 ^ 3;
+      int l1 = s.length();
+      char[] achar1 = new char[l1];
+      boolean flag = true;
+      int i;
+      int k = i = l1 - 1;
+      char[] achar = achar1;
+      int j = k1;
+      i1 = k;
+      byte b0 = 3;
 
-    public sprghb cfr_renamed_1500(sprba arg0) {
-        this.cfr_renamed_4 = arg0;
-        return this;
-    }
+      while (i1 >= 0) {
+         int j1 = i;
+         int l = s.charAt(i);
+         i--;
+         achar[j1] = (char)(l ^ b0);
+         if (i < 0) {
+            break;
+         }
+
+         l = i--;
+         achar[l] = (char)(s.charAt(l) ^ j);
+         i1 = i;
+      }
+
+      return new String(achar);
+   }
+
+   public sprghb spr_u3180__u2042_/* $VF was: sprㆀ⁂ */(Provider provider) {
+      this.spr_u2020_ = new spritd(provider);
+      return this;
+   }
+
+   public sprghb spr_u253B__u2042_/* $VF was: spr┻⁂ */(String s) {
+      this.spr_u2020_ = new sprrwd(s);
+      return this;
+   }
+
+   public sprghb spr_u2586__u2042_/* $VF was: spr▆⁂ */(sprba sprba) {
+      this.spr_u2031_ = sprba;
+      return this;
+   }
+
+
+    public static boolean spr_u25CF__u2042_(com.spire.presentation.packages.sprghb arg0, com.spire.presentation.packages.sprtzd arg1) {
+      boolean recoveredValue0 = arg0.spr_u203B__u203B_((com.spire.presentation.packages.sprtzd)(arg1));
+      return recoveredValue0;
+   }
+
+   private boolean spr_u203B__u203B_(com.spire.presentation.packages.sprtzd arg0) {
+      com.spire.presentation.packages.sprtzd recoveredValue0 = com.spire.presentation.packages.sprm.spr_u2525_;
+      boolean recoveredValue1 = ((com.spire.presentation.packages.sprtzd)(arg0)).spr_uFE3B__u21C7_((com.spire.presentation.packages.sprtzd)(recoveredValue0));
+      if ((recoveredValue1 ? 1 : 0) != 0) {
+         return ((1 & 1) != 0);
+      } else {
+         com.spire.presentation.packages.sprtzd recoveredValue2 = com.spire.presentation.packages.sprfm.spr_u201C_;
+         boolean recoveredValue3 = ((com.spire.presentation.packages.sprtzd)(arg0)).spr_uFE3B__u21C7_((com.spire.presentation.packages.sprtzd)(recoveredValue2));
+         if ((recoveredValue3 ? 1 : 0) != 0) {
+            return ((1 & 1) != 0);
+         } else {
+            com.spire.presentation.packages.sprtzd recoveredValue4 = com.spire.presentation.packages.sprfm.spr_u2020_;
+            boolean recoveredValue5 = ((com.spire.presentation.packages.sprtzd)(arg0)).spr_uFE3B__u21C7_((com.spire.presentation.packages.sprtzd)(recoveredValue4));
+            if ((recoveredValue5 ? 1 : 0) == 0) {
+               return ((0 & 1) != 0);
+            } else {
+               return ((1 & 1) != 0);
+            }
+         }
+      }
+   }
 }
-

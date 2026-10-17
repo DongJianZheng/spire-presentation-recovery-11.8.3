@@ -1,30 +1,21 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
 import java.math.BigInteger;
 
 public class sprdcl {
-    private final BigInteger cfr_renamed_3;
-    private final String cfr_renamed_4;
+   private final BigInteger spr_u201D_;
+   private final String spr_u2031_;
 
-    public String cfr_renamed_3932() {
-        return this.cfr_renamed_4;
-    }
+   public String spr_u2042__u21A1_/* $VF was: spr⁂↡ */() {
+      return this.spr_u2031_;
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprdcl(String string, BigInteger bigInteger) {
-        void arg0;
-        sprdcl sprdcl2 = this;
-        sprdcl2.cfr_renamed_4 = arg0;
-        sprdcl2.cfr_renamed_3 = bigInteger;
-    }
+   public sprdcl(String s, BigInteger biginteger) {
+      this.spr_u2031_ = s;
+      this.spr_u201D_ = biginteger;
+   }
 
-    public BigInteger cfr_renamed_3931() {
-        return this.cfr_renamed_3;
-    }
+   public BigInteger spr_u2339__u06E9_/* $VF was: spr⌹۩ */() {
+      return this.spr_u201D_;
+   }
 }
-

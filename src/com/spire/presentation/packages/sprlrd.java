@@ -1,64 +1,44 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.spraa;
-import com.spire.presentation.packages.sprabz;
-import com.spire.presentation.packages.sprcyd;
-import com.spire.presentation.packages.sprdrd;
-import com.spire.presentation.packages.sprfse;
-import com.spire.presentation.packages.sprfya;
-import com.spire.presentation.packages.sprije;
-import com.spire.presentation.packages.sprkme;
-import com.spire.presentation.packages.sprpa;
-import com.spire.presentation.packages.sprwfq;
-import com.spire.presentation.packages.spryvd;
-import com.spire.presentation.packages.sprza;
-import com.spire.presentation.packages.sprzra;
 import java.math.BigInteger;
 
 public class sprlrd {
-    private sprza cfr_renamed_3;
-    private sprfse cfr_renamed_4;
+   private sprza spr_u201D_;
+   private sprfse spr_u2031_;
 
-    public BigInteger cfr_renamed_4419() {
-        return this.cfr_renamed_4.cfr_renamed_4420().cfr_renamed_97();
-    }
+   public BigInteger spr_u2242__u21C7_/* $VF was: spr≂⇇ */() {
+      return this.spr_u2031_.spr_u2103__u222B_/* $VF was: spr℃∫ */().spr_u2540_/* $VF was: spr╀ */();
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprlrd(sprza sprza2, sprfse sprfse2) {
-        void arg0;
-        sprlrd sprlrd2 = this;
-        sprlrd2.cfr_renamed_3 = arg0;
-        sprlrd2.cfr_renamed_4 = sprfse2;
-    }
+   public sprlrd(sprza sprza, sprfse sprfse) {
+      this.spr_u201D_ = sprza;
+      this.spr_u2031_ = sprfse;
+   }
 
-    /*
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    public boolean cfr_renamed_4421(sprcyd arg0, spraa arg1) throws spryvd {
-        sprpa sprpa2;
-        sprije sprije2 = this.cfr_renamed_3.cfr_renamed_1572(arg0.cfr_renamed_568().cfr_renamed_89());
-        if (sprije2 == null) {
-            throw new spryvd(sprwfq.cfr_renamed_9("L6A9@#\u000f1F9KwN;H8]>[?BwI8]wK>H2\\#\u000f1]8Bw\\>H9N#Z%J"));
-        }
-        try {
-            sprpa2 = arg1.cfr_renamed_578(sprije2);
-        }
-        catch (sprfya sprfya2) {
-            throw new spryvd(new StringBuilder().insert(0, sprabz.cfr_renamed_9("@sT\u007fYx\u0015iZ=VoP|Ax\u0015y\\zPnAxG'\u0015")).append(sprfya2.getMessage()).toString(), sprfya2);
-        }
-        sprdrd.cfr_renamed_4329(arg0.cfr_renamed_568(), sprpa2.cfr_renamed_470());
-        return sprzra.cfr_renamed_92(this.cfr_renamed_4.cfr_renamed_629().cfr_renamed_186(), sprpa2.cfr_renamed_580());
-    }
+   public boolean spr_u232E__u21AE_/* $VF was: spr⌮↮ */(sprcyd sprcyd, spraa spraa) throws spryvd {
+      sprije sprije;
+      if ((sprije = this.spr_u201D_.spr_u2516_/* $VF was: spr┖ */(sprcyd.spr_u2509__u201D_/* $VF was: spr┉” */().spr_u2518__u203B_/* $VF was: spr┘※ */())) == null) {
+         throw new spryvd(sprwfq.spr_u2156__u201C_/* $VF was: spr⅖“ */("L6A9@#\u000f1F9KwN;H8]>[?BwI8]wK>H2\\#\u000f1]8Bw\\>H9N#Z%J"));
+      }
 
-    public sprkme cfr_renamed_4422() {
-        return this.cfr_renamed_4.cfr_renamed_4422();
-    }
+      sprpa sprpa;
+      try {
+         sprpa = spraa.spr_u2446_/* $VF was: spr⑆ */(sprije);
+      } catch (sprfya sprfya) {
+         throw new spryvd(
+            new StringBuilder()
+               .insert(0, sprabz.spr_u2156__u201C_/* $VF was: spr⅖“ */("@sT\u007fYx\u0015iZ=VoP|Ax\u0015y\\zPnAxG'\u0015"))
+               .append(sprfya.getMessage())
+               .toString(),
+            sprfya
+         );
+      }
+
+      sprdrd.spr_u322C__u20DD__u21AE_/* $VF was: spr㈬⃝↮ */(sprcyd.spr_u2509__u201D_/* $VF was: spr┉” */(), sprpa.spr_u233C_/* $VF was: spr⌼ */());
+      return sprzra.spr_u2520__u201D_/* $VF was: spr┠” */(this.spr_u2031_.spr_u2122__u2021_/* $VF was: spr™‡ */().spr_u222D__u21C6_/* $VF was: spr∭⇆ */(), sprpa.spr_u2525_/* $VF was: spr┥ */());
+   }
+
+   public sprkme spr_u2021__u21AE_/* $VF was: spr‡↮ */() {
+      return this.spr_u2031_.spr_u2021__u21AE_/* $VF was: spr‡↮ */();
+   }
 }
-

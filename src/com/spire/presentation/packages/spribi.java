@@ -1,58 +1,39 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sproze;
-import com.spire.presentation.packages.sprpek;
 import java.security.spec.AlgorithmParameterSpec;
 
-public class spribi
-implements AlgorithmParameterSpec {
-    private final byte[] cfr_renamed_2;
-    private final boolean cfr_renamed_3;
-    private final sprpek cfr_renamed_4;
+public class spribi implements AlgorithmParameterSpec {
+   private final byte[] spr_u203C_;
+   private final boolean spr_u201D_;
+   private final sprpek spr_u2031_;
 
-    /*
-     * WARNING - void declaration
-     */
-    public spribi(int n, byte[] byArray, boolean bl) {
-        this(new sprpek((int)arg0), (byte[])arg1, (boolean)arg2);
-        void arg2;
-        void arg1;
-        void arg0;
-    }
+   public spribi(int i, byte[] abyte, boolean j) {
+      this(new sprpek(i), abyte, (boolean)j);
+   }
 
-    public boolean cfr_renamed_9208() {
-        return this.cfr_renamed_3;
-    }
+   public boolean spr_u258E__u233E_/* $VF was: spr▎⌾ */() {
+      return this.spr_u201D_;
+   }
 
-    public sprpek cfr_renamed_9209() {
-        return this.cfr_renamed_4;
-    }
+   public sprpek spr_u2556__u233E_/* $VF was: spr╖⌾ */() {
+      return this.spr_u2031_;
+   }
 
-    public byte[] cfr_renamed_3339() {
-        return sproze.cfr_renamed_158(this.cfr_renamed_2);
-    }
+   public byte[] spr_u252C__uFE34_/* $VF was: spr┬︴ */() {
+      return sproze.spr_u2592__u201D_/* $VF was: spr▒” */(this.spr_u203C_);
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public spribi(sprpek sprpek2, byte[] byArray, boolean bl) {
-        void arg1;
-        void arg0;
-        spribi spribi2 = this;
-        this.cfr_renamed_4 = arg0;
-        spribi2.cfr_renamed_2 = sproze.cfr_renamed_158((byte[])arg1);
-        spribi2.cfr_renamed_3 = bl;
-    }
+   public spribi(sprpek sprpek, byte[] abyte, boolean i) {
+      this.spr_u2031_ = sprpek;
+      this.spr_u203C_ = sproze.spr_u2592__u201D_/* $VF was: spr▒” */(abyte);
+      this.spr_u201D_ = (boolean)i;
+   }
 
-    public int cfr_renamed_9210() {
-        return this.cfr_renamed_4.cfr_renamed_9210();
-    }
+   public int spr_u00A7__u2013_/* $VF was: spr§– */() {
+      return this.spr_u2031_.spr_u00A7__u2013_/* $VF was: spr§– */();
+   }
 
-    public spribi(int arg0, byte[] arg1) {
-        this(arg0, arg1, false);
-    }
+   public spribi(int i, byte[] abyte) {
+      this(i, abyte, false);
+   }
 }
-

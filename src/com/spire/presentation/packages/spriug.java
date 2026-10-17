@@ -1,105 +1,70 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprbzg;
-import com.spire.presentation.packages.sprco;
-import com.spire.presentation.packages.sprlm;
-import com.spire.presentation.packages.sprnvm;
-import com.spire.presentation.packages.sprocaa;
-import com.spire.presentation.packages.sprqqe;
-import com.spire.presentation.packages.sprrzg;
-import com.spire.presentation.packages.sprxgf;
-import com.spire.presentation.packages.sprycn;
-import com.spire.presentation.packages.sprywg;
+public class spriug extends sprqqe implements sprlm {
+   public static final int spr_u2018_ = 2;
+   public static final int spr_u2020_ = 1;
+   public final sprco spr_u2026_;
+   public final int spr_u203C_;
+   public static final int spr_u201D_ = 0;
+   public static final int spr_u2031_ = 3;
 
-public class spriug
-extends sprqqe
-implements sprlm {
-    public static final int cfr_renamed_91 = 2;
-    public static final int cfr_renamed_0 = 1;
-    public final sprco cfr_renamed_1;
-    public final int cfr_renamed_2;
-    public static final int cfr_renamed_3 = 0;
-    public static final int cfr_renamed_4 = 3;
+   public static spriug spr_u2531__u201C_/* $VF was: spr┱“ */(Object object) {
+      if (object instanceof spriug) {
+         return (spriug)object;
+      } else {
+         return object != null ? new spriug(sprnvm.spr_u233E__u224B_/* $VF was: spr⌾≋ */(object, 128)) : null;
+      }
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    private /* synthetic */ spriug(int n, sprco sprco2) {
-        void arg0;
-        switch (n) {
-            case 0: {
-                void arg1;
-                while (false) {
-                }
-                spriug spriug2 = this;
-                this.cfr_renamed_1 = sprbzg.cfr_renamed_23(arg1);
-                break;
-            }
-            case 1: 
-            case 2: {
-                void arg1;
-                spriug spriug2 = this;
-                this.cfr_renamed_1 = sprrzg.cfr_renamed_23(arg1);
-                break;
-            }
-            case 3: {
-                void arg1;
-                spriug spriug2 = this;
-                this.cfr_renamed_1 = sprywg.cfr_renamed_23(arg1);
-                break;
-            }
-            default: {
-                throw new IllegalArgumentException(new StringBuilder().insert(0, sprocaa.cfr_renamed_9("nYqVk^c\u0017d_h^dR'Af[rR'")).append((int)arg0).toString());
-            }
-        }
-        spriug2.cfr_renamed_2 = arg0;
-    }
+   public static spriug spr_u2587__u232B_/* $VF was: spr▇⌫ */(sprrzg sprrzg) {
+      return new spriug(2, sprrzg);
+   }
 
-    private /* synthetic */ spriug(sprnvm arg0) {
-        this(arg0.cfr_renamed_312(), arg0.cfr_renamed_8225());
-    }
+   public int spr_u2530__u232C_/* $VF was: spr┰⌬ */() {
+      return this.spr_u203C_;
+   }
 
-    public static spriug cfr_renamed_23(Object arg0) {
-        if (arg0 instanceof spriug) {
-            return (spriug)arg0;
-        }
-        if (arg0 != null) {
-            return new spriug(sprnvm.cfr_renamed_6501(arg0, 128));
-        }
-        return null;
-    }
+   public static spriug spr_u21A1__u232C_/* $VF was: spr↡⌬ */(sprrzg sprrzg) {
+      return new spriug(1, sprrzg);
+   }
 
-    public static spriug cfr_renamed_8228(sprrzg arg0) {
-        return new spriug(2, arg0);
-    }
+   public sprco spr_u2587__u232C_/* $VF was: spr▇⌬ */() {
+      return this.spr_u2026_;
+   }
 
-    public int cfr_renamed_8227() {
-        return this.cfr_renamed_2;
-    }
+   public static spriug spr_u253E__u232C_/* $VF was: spr┾⌬ */(sprywg sprywg) {
+      return new spriug(3, sprywg);
+   }
 
-    public static spriug cfr_renamed_8229(sprrzg arg0) {
-        return new spriug(1, arg0);
-    }
+   public static spriug spr_u2594__u232C_/* $VF was: spr▔⌬ */(sprbzg sprbzg) {
+      return new spriug(0, sprbzg);
+   }
 
-    public sprco cfr_renamed_8218() {
-        return this.cfr_renamed_1;
-    }
+   @Override
+   public sprxgf spr_u201C_/* $VF was: spr“ */() {
+      return new sprycn(this.spr_u203C_, this.spr_u2026_);
+   }
 
-    public static spriug cfr_renamed_8230(sprywg arg0) {
-        return new spriug(3, arg0);
-    }
+   private spriug(int kind, sprco value) {
+      super();
+      switch (kind) {
+         case 0:
+            this.spr_u2026_ = sprbzg.spr_u2531__u201C_(value);
+            break;
+         case 1:
+         case 2:
+            this.spr_u2026_ = sprrzg.spr_u2531__u201C_(value);
+            break;
+         case 3:
+            this.spr_u2026_ = sprywg.spr_u2531__u201C_(value);
+            break;
+         default:
+            throw new IllegalArgumentException(sprocaa.spr_u2156__u201C_("nYqVk^c\u0017d_h^dR'Af[rR'") + kind);
+      }
+      this.spr_u203C_ = kind;
+   }
 
-    public static spriug cfr_renamed_8231(sprbzg arg0) {
-        return new spriug(0, arg0);
-    }
-
-    @Override
-    public sprxgf cfr_renamed_119() {
-        spriug spriug2 = this;
-        return new sprycn(spriug2.cfr_renamed_2, spriug2.cfr_renamed_1);
-    }
+   private spriug(sprnvm value) {
+      this(value.spr_u2502__uFEFF__u2014_(), (sprco)value.spr_u2525__u2502_());
+   }
 }
-

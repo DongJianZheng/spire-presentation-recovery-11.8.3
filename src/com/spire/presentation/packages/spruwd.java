@@ -1,42 +1,32 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprdce;
-import com.spire.presentation.packages.sprha;
-import com.spire.presentation.packages.sprmiaa;
-import com.spire.presentation.packages.sprmoe;
-import com.spire.presentation.packages.sprmra;
-import com.spire.presentation.packages.sprsxd;
-import com.spire.presentation.packages.sprzod;
 import java.io.IOException;
 import java.io.OutputStream;
 
 public class spruwd {
-    private sprsxd cfr_renamed_4;
+   private sprsxd spr_u2031_;
 
-    /*
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    public sprmoe cfr_renamed_4328(char[] arg0, sprdce arg1) throws sprzod {
-        sprha sprha2 = this.cfr_renamed_4.cfr_renamed_1480(arg0);
-        OutputStream outputStream = sprha2.cfr_renamed_470();
-        try {
-            OutputStream outputStream2 = outputStream;
-            outputStream2.write(arg1.cfr_renamed_104("DER"));
-            outputStream2.close();
-            return new sprmoe(sprha2.cfr_renamed_615(), new sprmra(sprha2.cfr_renamed_1472()));
-        }
-        catch (IOException iOException) {
-            throw new sprzod(new StringBuilder().insert(0, sprmiaa.cfr_renamed_9("snusfb\u007fyx6sxuyr\u007fxq6{wu6\u007fxfcb,6")).append(iOException.getMessage()).toString(), iOException);
-        }
-    }
+   public sprmoe spr_u2122__u21C7_/* $VF was: spr™⇇ */(char[] achar, sprdce sprdce) throws sprzod {
+      sprha sprha;
+      OutputStream outputstream = (sprha = this.spr_u2031_.spr_u2513_/* $VF was: spr┓ */(achar)).spr_u233C_/* $VF was: spr⌼ */();
 
-    public spruwd(sprsxd sprsxd2) {
-        this.cfr_renamed_4 = sprsxd2;
-    }
+      try {
+         outputstream.write(sprdce.spr_u2339__u201C_/* $VF was: spr⌹“ */("DER"));
+         outputstream.close();
+      } catch (IOException ioexception) {
+         throw new sprzod(
+            new StringBuilder()
+               .insert(0, sprmiaa.spr_u2156__u201C_/* $VF was: spr⅖“ */("snusfb\u007fyx6sxuyr\u007fxq6{wu6\u007fxfcb,6"))
+               .append(ioexception.getMessage())
+               .toString(),
+            ioexception
+         );
+      }
+
+      return new sprmoe(sprha.spr_u250C_/* $VF was: spr┌ */(), new sprmra(sprha.spr_u2444_/* $VF was: spr⑄ */()));
+   }
+
+   public spruwd(sprsxd sprsxd) {
+      this.spr_u2031_ = sprsxd;
+   }
 }
-

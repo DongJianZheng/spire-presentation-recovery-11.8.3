@@ -1,35 +1,23 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprdsp;
-import com.spire.presentation.packages.sprjqo;
-import com.spire.presentation.packages.sprtea;
-import com.spire.presentation.packages.spruyo;
-import com.spire.presentation.packages.sprwpo;
-import com.spire.presentation.packages.spryap;
-
 @sprtea
-public class sprtvo
-extends spryap {
-    @Override
-    public sprwpo[] cfr_renamed_18627() {
-        sprwpo[] sprwpoArray = new sprwpo[2];
-        sprtvo sprtvo2 = this;
-        sprwpoArray[0] = new spruyo(3, 1, sprtvo2.cfr_renamed_137, sprtvo2.cfr_renamed_2);
-        sprtvo sprtvo3 = this;
-        sprwpoArray[1] = new sprjqo(3, 10, sprtvo3.cfr_renamed_137, sprtvo3.cfr_renamed_2);
-        return sprwpoArray;
-    }
+public class sprtvo extends spryap {
+   @Override
+   public sprwpo[] spr_u2503__u251D_/* $VF was: spr┃┝ */() {
+      sprwpo[] asprwpo = new sprwpo[2];
+      boolean flag = true;
+      boolean flag1 = false;
+      asprwpo[0] = new spruyo(3, 1, this.spr_u00A7_, this.spr_u203C_);
+      asprwpo[1] = new sprjqo(3, 10, this.spr_u00A7_, this.spr_u203C_);
+      return asprwpo;
+   }
 
-    public sprtvo(sprdsp arg0, int arg1) {
-        super(arg0, arg1);
-    }
+   public sprtvo(sprdsp sprdsp, int i) {
+      super(sprdsp, i);
+   }
 
-    @Override
-    public boolean cfr_renamed_18404() {
-        return false;
-    }
+   @Override
+   public boolean spr_u2519__u251D_/* $VF was: spr┙┝ */() {
+      return false;
+   }
 }
-

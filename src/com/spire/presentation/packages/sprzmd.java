@@ -1,127 +1,127 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprqnd;
-import com.spire.presentation.packages.sprt;
-import com.spire.presentation.packages.sprtpa;
-import com.spire.presentation.packages.sprzyd;
 import java.math.BigInteger;
 
-public class sprzmd
-implements sprt {
-    private static final int cfr_renamed_112 = 160;
-    private sprqnd cfr_renamed_119;
-    private BigInteger cfr_renamed_91;
-    private BigInteger cfr_renamed_0;
-    private BigInteger cfr_renamed_1;
-    private int cfr_renamed_2;
-    private int cfr_renamed_3;
-    private BigInteger cfr_renamed_4;
+public class sprzmd implements sprt {
+   private static final int spr_u00B6_ = 160;
+   private sprqnd spr_u201C_;
+   private BigInteger spr_u2018_;
+   private BigInteger spr_u2020_;
+   private BigInteger spr_u2026_;
+   private int spr_u203C_;
+   private int spr_u201D_;
+   private BigInteger spr_u2031_;
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprzmd(BigInteger bigInteger, BigInteger bigInteger2, BigInteger bigInteger3, int n, int n2, BigInteger bigInteger4, sprqnd sprqnd2) {
-        void arg6;
-        void arg5;
-        void arg2;
-        void arg1;
-        void arg3;
-        void arg0;
-        void arg4;
-        if (n2 != 0) {
-            if (BigInteger.valueOf(2L ^ (long)(arg4 - true)).compareTo((BigInteger)arg0) == 1) {
-                throw new IllegalArgumentException(sprzyd.cfr_renamed_9("\u00101\u00027G5G/\u00065\u0012<G*\u0017<\u00040\u00010\u0002=Ky\u000e-G4\u0012*\u0013y\u00148\u00130\u0014?\u001eyU\u0007O5JhNy[dG)"));
-            }
-            if (arg4 < arg3) {
-                throw new IllegalArgumentException(sprtpa.cfr_renamed_9("\u0013\u0013\u0001\u0015D\u0017D\r\u0005\u0017\u0011\u001eD\b\u0014\u001e\u0007\u0012\u0002\u0012\u0001\u001fH[\r\u000fD\u0016\u0005\u0002D\u0015\u000b\u000fD\u0019\u0001[\b\u001e\u0017\bD\u000f\f\u001a\n[\t[\u0012\u001a\b\u000e\u0001"));
-            }
-        }
-        sprzmd sprzmd2 = this;
-        sprzmd sprzmd3 = this;
-        sprzmd sprzmd4 = this;
-        sprzmd4.cfr_renamed_1 = arg1;
-        sprzmd4.cfr_renamed_0 = arg0;
-        sprzmd3.cfr_renamed_4 = arg2;
-        sprzmd3.cfr_renamed_3 = arg3;
-        sprzmd2.cfr_renamed_2 = arg4;
-        sprzmd2.cfr_renamed_91 = arg5;
-        this.cfr_renamed_119 = arg6;
-    }
+   public sprzmd(BigInteger biginteger, BigInteger biginteger1, BigInteger biginteger2, int i, int j, BigInteger biginteger3, sprqnd sprqnd) {
+      if (j != 0) {
+         if (BigInteger.valueOf(2L ^ j - 1).compareTo(biginteger) == 1) {
+            throw new IllegalArgumentException(
+               sprzyd.spr_u2156__u201C_/* $VF was: spr⅖“ */(
+                  "\u00101\u00027G5G/\u00065\u0012<G*\u0017<\u00040\u00010\u0002=Ky\u000e-G4\u0012*\u0013y\u00148\u00130\u0014?\u001eyU\u0007O5JhNy[dG)"
+               )
+            );
+         }
 
-    public sprzmd(BigInteger arg0, BigInteger arg1, BigInteger arg2, BigInteger arg3, sprqnd arg4) {
-        this(arg0, arg1, arg2, 160, 0, arg3, arg4);
-    }
+         if (j < i) {
+            throw new IllegalArgumentException(
+               sprtpa.spr_u2156__u201C_/* $VF was: spr⅖“ */(
+                  "\u0013\u0013\u0001\u0015D\u0017D\r\u0005\u0017\u0011\u001eD\b\u0014\u001e\u0007\u0012\u0002\u0012\u0001\u001fH[\r\u000fD\u0016\u0005\u0002D\u0015\u000b\u000fD\u0019\u0001[\b\u001e\u0017\bD\u000f\f\u001a\n[\t[\u0012\u001a\b\u000e\u0001"
+               )
+            );
+         }
+      }
 
-    public int hashCode() {
-        return this.cfr_renamed_1155().hashCode() ^ this.cfr_renamed_1145().hashCode() ^ (this.cfr_renamed_1604() != null ? this.cfr_renamed_1604().hashCode() : 0);
-    }
+      this.spr_u2026_ = biginteger1;
+      this.spr_u2020_ = biginteger;
+      this.spr_u2031_ = biginteger2;
+      this.spr_u201D_ = i;
+      this.spr_u203C_ = j;
+      this.spr_u2018_ = biginteger3;
+      this.spr_u201C_ = sprqnd;
+   }
 
-    public int cfr_renamed_1186() {
-        return this.cfr_renamed_3;
-    }
+   public sprzmd(BigInteger biginteger, BigInteger biginteger1, BigInteger biginteger2, BigInteger biginteger3, sprqnd sprqnd) {
+      this(biginteger, biginteger1, biginteger2, 160, 0, biginteger3, sprqnd);
+   }
 
-    public BigInteger cfr_renamed_1155() {
-        return this.cfr_renamed_0;
-    }
+   @Override
+   public int hashCode() {
+      return this.spr_u2523__u2046_/* $VF was: spr┣⁆ */().hashCode()
+         ^ this.spr_u2584__u2020_/* $VF was: spr▄† */().hashCode()
+         ^ (this.spr_u322C__u20DD_/* $VF was: spr㈬⃝ */() != null ? this.spr_u322C__u20DD_/* $VF was: spr㈬⃝ */().hashCode() : 0);
+   }
 
-    public sprzmd(BigInteger arg0, BigInteger arg1, BigInteger arg2, int arg3) {
-        this(arg0, arg1, arg2, sprzmd.cfr_renamed_3376(arg3), arg3, null, null);
-    }
+   public int spr_u21AE__u2042_/* $VF was: spr↮⁂ */() {
+      return this.spr_u201D_;
+   }
 
-    public BigInteger cfr_renamed_1604() {
-        return this.cfr_renamed_4;
-    }
+   public BigInteger spr_u2523__u2046_/* $VF was: spr┣⁆ */() {
+      return this.spr_u2020_;
+   }
 
-    public BigInteger cfr_renamed_1145() {
-        return this.cfr_renamed_1;
-    }
+   public sprzmd(BigInteger biginteger, BigInteger biginteger1, BigInteger biginteger2, int i) {
+      this(biginteger, biginteger1, biginteger2, spr_u2544__uFE3C_/* $VF was: spr╄︼ */(i), i, null, null);
+   }
 
-    public sprzmd(BigInteger arg0, BigInteger arg1, BigInteger arg2, int arg3, int arg4) {
-        this(arg0, arg1, arg2, arg3, arg4, null, null);
-    }
+   public BigInteger spr_u322C__u20DD_/* $VF was: spr㈬⃝ */() {
+      return this.spr_u2031_;
+   }
 
-    public sprzmd(BigInteger arg0, BigInteger arg1, BigInteger arg2) {
-        this(arg0, arg1, arg2, 0);
-    }
+   public BigInteger spr_u2584__u2020_/* $VF was: spr▄† */() {
+      return this.spr_u2026_;
+   }
 
-    public int cfr_renamed_2331() {
-        return this.cfr_renamed_2;
-    }
+   public sprzmd(BigInteger biginteger, BigInteger biginteger1, BigInteger biginteger2, int i, int j) {
+      this(biginteger, biginteger1, biginteger2, i, j, null, null);
+   }
 
-    public sprqnd cfr_renamed_3371() {
-        return this.cfr_renamed_119;
-    }
+   public sprzmd(BigInteger biginteger, BigInteger biginteger1, BigInteger biginteger2) {
+      this(biginteger, biginteger1, biginteger2, 0);
+   }
 
-    public sprzmd(BigInteger arg0, BigInteger arg1) {
-        this(arg0, arg1, null, 0);
-    }
+   public int spr_u2535__uFE3C_/* $VF was: spr┵︼ */() {
+      return this.spr_u203C_;
+   }
 
-    public boolean equals(Object arg0) {
-        if (!(arg0 instanceof sprzmd)) {
+   public sprqnd spr_u232D__uFE3C_/* $VF was: spr⌭︼ */() {
+      return this.spr_u201C_;
+   }
+
+   public sprzmd(BigInteger biginteger, BigInteger biginteger1) {
+      this(biginteger, biginteger1, null, 0);
+   }
+
+   @Override
+   public boolean equals(Object object) {
+      if (!(object instanceof sprzmd)) {
+         return false;
+      }
+
+      sprzmd sprzmd = (sprzmd)object;
+      if (this.spr_u322C__u20DD_/* $VF was: spr㈬⃝ */() != null) {
+         if (!this.spr_u322C__u20DD_/* $VF was: spr㈬⃝ */().equals(sprzmd.spr_u322C__u20DD_/* $VF was: spr㈬⃝ */())) {
             return false;
-        }
-        sprzmd sprzmd2 = (sprzmd)arg0;
-        if (this.cfr_renamed_1604() != null ? !this.cfr_renamed_1604().equals(sprzmd2.cfr_renamed_1604()) : sprzmd2.cfr_renamed_1604() != null) {
-            return false;
-        }
-        return sprzmd2.cfr_renamed_1155().equals(this.cfr_renamed_0) && sprzmd2.cfr_renamed_1145().equals(this.cfr_renamed_1);
-    }
+         }
+      } else if (sprzmd.spr_u322C__u20DD_/* $VF was: spr㈬⃝ */() != null) {
+         return false;
+      }
 
-    public BigInteger cfr_renamed_2616() {
-        return this.cfr_renamed_91;
-    }
+      return sprzmd.spr_u2523__u2046_/* $VF was: spr┣⁆ */().equals(this.spr_u2020_) && sprzmd.spr_u2584__u2020_/* $VF was: spr▄† */().equals(this.spr_u2026_);
+   }
 
-    private static /* synthetic */ int cfr_renamed_3376(int arg0) {
-        if (arg0 == 0) {
-            return 160;
-        }
-        if (arg0 < 160) {
-            return arg0;
-        }
-        return 160;
-    }
+   public BigInteger spr_u215B__uFE3B_/* $VF was: spr⅛︻ */() {
+      return this.spr_u2018_;
+   }
+
+   private static int spr_u2544__uFE3C_(int arg0) {
+      if (arg0 != 0) {
+         if (arg0 >= 160) {
+            return (int)(160);
+         } else {
+            return (int)(arg0);
+         }
+      } else {
+         return (int)(160);
+      }
+   }
 }
-

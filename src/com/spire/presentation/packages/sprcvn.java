@@ -1,58 +1,50 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprcrn;
-import com.spire.presentation.packages.sprdsp;
-import com.spire.presentation.packages.sprebp;
-import com.spire.presentation.packages.sprkso;
-import com.spire.presentation.packages.sprmiaa;
-import com.spire.presentation.packages.sproxn;
-import com.spire.presentation.packages.sprsyo;
-import com.spire.presentation.packages.sprtea;
-import com.spire.presentation.packages.sprybo;
-import com.spire.presentation.packages.spryjn;
-
 @sprtea
-public class sprcvn
-extends sprybo {
-    private sproxn cfr_renamed_4;
+public class sprcvn extends sprybo {
+   private sproxn spr_u2031_;
 
-    public sprcvn(sproxn sproxn2) {
-        super(true);
-        this.cfr_renamed_4 = sproxn2;
-    }
+   public sprcvn(sproxn sproxn) {
+      super(true);
+      this.spr_u2031_ = sproxn;
+   }
 
-    @Override
-    public void cfr_renamed_14890(sprcrn arg0) {
-        int n;
-        spryjn spryjn2 = arg0.cfr_renamed_13380();
-        sprdsp sprdsp2 = this.cfr_renamed_4.cfr_renamed_13907();
-        spryjn2.cfr_renamed_14085(sprmiaa.cfr_renamed_9("m&k6tsq\u007fxtpu~wd"), sprebp.cfr_renamed_14063(sprdsp2.cfr_renamed_11861()));
-        int n2 = n = 0;
-        while (n2 < sprdsp2.cfr_renamed_11861()) {
-            sprdsp sprdsp3 = sprdsp2;
-            int n3 = sprdsp3.cfr_renamed_7861(n);
-            int[] nArray = (int[])sprdsp3.cfr_renamed_13485(n);
-            if (arg0.cfr_renamed_2820().cfr_renamed_14358()) {
-                int[] nArray2 = new int[nArray.length];
-                int n4 = 0;
-                int n5 = nArray2.length;
-                int n6 = n4;
-                while (n6 < n5) {
-                    int n7 = nArray[n4];
-                    if (sprkso.cfr_renamed_14891(n7, this.cfr_renamed_4.cfr_renamed_14856().cfr_renamed_13261().cfr_renamed_13460()) > 0) {
-                        nArray2[n4] = n7;
-                    }
-                    n6 = ++n4;
-                }
-                nArray = nArray2;
+   @Override
+   public void spr_u25A4__u2510_/* $VF was: spr▤┐ */(sprcrn sprcrn) {
+      spryjn spryjn = sprcrn.spr_u258E__u2507_/* $VF was: spr▎┇ */();
+      sprdsp sprdsp = this.spr_u2031_.spr_u2122__u250C_/* $VF was: spr™┌ */();
+      int k1 = 0;
+      spryjn.spr_u2538__u250A_/* $VF was: spr┸┊ */(
+         sprmiaa.spr_u2156__u201C_/* $VF was: spr⅖“ */("m&k6tsq\u007fxtpu~wd"), sprebp.spr_u2579__u2521_/* $VF was: spr╹┡ */(sprdsp.spr_u2593__u00AC_/* $VF was: spr▓¬ */())
+      );
+
+      for (int i = 0; k1 < sprdsp.spr_u2593__u00AC_/* $VF was: spr▓¬ */(); k1 = i) {
+         int j = sprdsp.spr_u2153__u2326_/* $VF was: spr⅓⌦ */(i);
+         int[] aint = (int[])sprdsp.spr_u253C__u250D_/* $VF was: spr┼┍ */(i);
+         if (sprcrn.spr_u2531__u00AC_/* $VF was: spr┱¬ */().spr_u232E__u250D_/* $VF was: spr⌮┍ */()) {
+            int[] aint2 = new int[aint.length];
+            boolean flag = true;
+            int[] aint1 = aint2;
+            int k = 0;
+            int l = aint1.length;
+
+            for (int j1 = k; j1 < l; j1 = ++k) {
+               int i1;
+               if (sprkso.spr_u252A__u251D_/* $VF was: spr┪┝ */(i1 = aint[k], this.spr_u2031_.spr_u21A1__u250D_/* $VF was: spr↡┍ */().spr_u251E__u2510_/* $VF was: spr┞┐ */().spr_u2543__u250E_/* $VF was: spr╃┎ */())
+                  > 0) {
+                  aint1[k] = i1;
+               }
             }
-            spryjn2.cfr_renamed_14059(sprsyo.cfr_renamed_9("\u0011<\u001d:\u0013{VvPy"), sprebp.cfr_renamed_14247(n3), sprcvn.cfr_renamed_14892(nArray));
-            n2 = ++n;
-        }
-        spryjn2.cfr_renamed_11735(sprmiaa.cfr_renamed_9("sxrtpu~wd"));
-    }
-}
 
+            aint = aint1;
+         }
+
+         String s1 = sprsyo.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u0011<\u001d:\u0013{VvPy");
+         String s = sprebp.spr_u2506__u2528_/* $VF was: spr┆┨ */(j);
+         i++;
+         spryjn.spr_u222B__u250A_/* $VF was: spr∫┊ */(s1, s, spr_u21AE__u2510_/* $VF was: spr↮┐ */(aint));
+      }
+
+      spryjn.spr_u25CD__u250A_/* $VF was: spr◍┊ */(sprmiaa.spr_u2156__u201C_/* $VF was: spr⅖“ */("sxrtpu~wd"));
+   }
+}

@@ -1,13 +1,7 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprcyd;
-
 public class sprvsd {
-    public static boolean cfr_renamed_4245(sprcyd arg0) {
-        return arg0.cfr_renamed_1485().equals(arg0.cfr_renamed_102());
-    }
+   public static boolean spr_u2555__u21A0_/* $VF was: spr╕↠ */(sprcyd sprcyd) {
+      return sprcyd.spr_u2019__u203B_/* $VF was: spr’※ */().equals(sprcyd.spr_u2022_/* $VF was: spr• */());
+   }
 }
-

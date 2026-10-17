@@ -1,29 +1,21 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprpnm;
-import com.spire.presentation.packages.sprug;
-import com.spire.presentation.packages.sprynl;
-
 public class sprnpl {
-    private sprpnm cfr_renamed_4;
+   private sprpnm spr_u2031_;
 
-    public sprug cfr_renamed_633() {
-        return sprynl.cfr_renamed_4.cfr_renamed_10674(this.cfr_renamed_4.cfr_renamed_633());
-    }
+   public sprug spr_u2121__u201D_/* $VF was: spr℡” */() {
+      return sprynl.spr_u2031_.spr_u2158__u244A_/* $VF was: spr⅘⑊ */(this.spr_u2031_.spr_u2121__u201D_/* $VF was: spr℡” */());
+   }
 
-    public sprug cfr_renamed_617() {
-        return sprynl.cfr_renamed_4.cfr_renamed_10675(this.cfr_renamed_4.cfr_renamed_617());
-    }
+   public sprug spr_u233B__u2021_/* $VF was: spr⌻‡ */() {
+      return sprynl.spr_u2031_.spr_u25A9__u246B_/* $VF was: spr▩⑫ */(this.spr_u2031_.spr_u233B__u2021_/* $VF was: spr⌻‡ */());
+   }
 
-    public sprnpl(sprpnm sprpnm2) {
-        this.cfr_renamed_4 = sprpnm2;
-    }
+   public sprnpl(sprpnm sprpnm) {
+      this.spr_u2031_ = sprpnm;
+   }
 
-    public sprpnm cfr_renamed_568() {
-        return this.cfr_renamed_4;
-    }
+   public sprpnm spr_u2509__u201D_/* $VF was: spr┉” */() {
+      return this.spr_u2031_;
+   }
 }
-

@@ -1,21 +1,16 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
 import java.io.IOException;
 
-public class spryad
-extends IOException {
-    private short cfr_renamed_3;
-    private static final long cfr_renamed_4 = 3584313123679111168L;
+public class spryad extends IOException {
+   private short spr_u201D_;
+   private static final long spr_u2031_ = 3584313123679111168L;
 
-    public spryad(short s) {
-        this.cfr_renamed_3 = s;
-    }
+   public spryad(short i) {
+      this.spr_u201D_ = (short)i;
+   }
 
-    public short cfr_renamed_2909() {
-        return this.cfr_renamed_3;
-    }
+   public short spr_u253D__u2023_/* $VF was: spr┽‣ */() {
+      return this.spr_u201D_;
+   }
 }
-

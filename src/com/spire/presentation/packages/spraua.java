@@ -1,18 +1,5 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.spra;
-import com.spire.presentation.packages.sprb;
-import com.spire.presentation.packages.sprfjb;
-import com.spire.presentation.packages.sprmee;
-import com.spire.presentation.packages.sprnzja;
-import com.spire.presentation.packages.sproee;
-import com.spire.presentation.packages.sprpse;
-import com.spire.presentation.packages.spruib;
-import com.spire.presentation.packages.spryee;
-import com.spire.presentation.packages.spryie;
 import java.io.IOException;
 import java.security.Principal;
 import java.security.cert.CertSelector;
@@ -21,151 +8,247 @@ import java.security.cert.X509Certificate;
 import java.util.ArrayList;
 import javax.security.auth.x500.X500Principal;
 
-public class spraua
-implements CertSelector,
-sprb {
-    public final spra cfr_renamed_4;
+/** @deprecated */
+public class spraua implements CertSelector, sprb {
+   public final spra spr_u2031_;
 
-    /*
-     * WARNING - void declaration
-     */
-    public spraua(sprfjb sprfjb2) {
-        void arg0;
-        spraua spraua2 = this;
-        spraua2.cfr_renamed_4 = new spryie(spryee.cfr_renamed_23(new sprpse(new sprmee((spruib)arg0))));
-    }
+   public spraua(sprfjb sprfjb) {
+      this.spr_u2031_ = new spryie(spryee.spr_u2531__u201C_/* $VF was: spr┱“ */(new sprpse(new sprmee(sprfjb))));
+   }
 
-    /*
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    private /* synthetic */ boolean cfr_renamed_402(X500Principal arg0, spryee arg1) {
-        int n;
-        sprmee[] sprmeeArray = arg1.cfr_renamed_289();
-        int n2 = n = 0;
-        while (n2 != sprmeeArray.length) {
-            sprmee sprmee2 = sprmeeArray[n];
-            if (sprmee2.cfr_renamed_312() == 4) {
-                try {
-                    if (new X500Principal(sprmee2.cfr_renamed_313().cfr_renamed_119().cfr_renamed_91()).equals(arg0)) {
-                        return true;
-                    }
-                }
-                catch (IOException iOException) {
-                    // empty catch block
-                }
+   @Override
+   public int hashCode() {
+      return this.spr_u2031_.hashCode();
+   }
+
+   @Override
+   public boolean spr_u2021_/* $VF was: spr‡ */(Object object) {
+      return !(object instanceof X509Certificate) ? false : this.match((Certificate)object);
+   }
+
+   @Override
+   public Object clone() {
+      return new spraua(sproee.spr_u2531__u201C_/* $VF was: spr┱“ */(this.spr_u2031_));
+   }
+
+   @Override
+   public boolean equals(Object object) {
+      if (object == this) {
+         return true;
+      }
+
+      if (!(object instanceof spraua)) {
+         return false;
+      }
+
+      spraua spraua = (spraua)object;
+      return this.spr_u2031_.equals(spraua.spr_u2031_);
+   }
+
+   public java.security.Principal[] spr_u2021__u201D_() {
+      java.lang.Object[] recoveredValue0 = this.spr_u2542__u2019_();
+      java.lang.Object[] recoveredValue1 = recoveredValue0;
+      java.util.ArrayList recoveredValue3 = new java.util.ArrayList();
+      java.util.ArrayList recoveredValue4 = recoveredValue3;
+      int recoveredValue5 = 0;
+      int recoveredValue6 = (int)(recoveredValue5);
+      int recoveredValue7 = (int)(0);
+      looprecoveredValue8: while (true) {
+         int recoveredValue9 = recoveredValue1.length;
+         if (recoveredValue7 == recoveredValue9) {
+            int recoveredValue10 = ((java.util.List)(recoveredValue4)).size();
+            java.security.Principal[] recoveredValue11 = new java.security.Principal[recoveredValue10];
+            java.lang.Object[] recoveredValue12 = ((java.util.List)(recoveredValue4)).toArray((java.lang.Object[])(recoveredValue11));
+            java.security.Principal[] recoveredValue13 = (java.security.Principal[])((java.lang.Object)(recoveredValue12));
+            java.security.Principal[] recoveredValue14 = (java.security.Principal[])((java.lang.Object)(recoveredValue13));
+            return (java.security.Principal[])(recoveredValue14);
+         } else {
+            java.lang.Object recoveredValue15 = recoveredValue1[recoveredValue6];
+            boolean recoveredValue16 = ((java.lang.Object)(recoveredValue15) instanceof java.security.Principal);
+            if ((recoveredValue16 ? 1 : 0) == 0) {
+               int recoveredValue17 = recoveredValue6 + (1);
+               int recoveredValue18 = (int)(recoveredValue17);
+               int recoveredValue19 = (int)(recoveredValue17);
+               recoveredValue6 = recoveredValue18;
+               recoveredValue7 = recoveredValue19;
+               continue looprecoveredValue8;
+            } else {
+               java.lang.Object recoveredValue20 = recoveredValue1[recoveredValue6];
+               boolean recoveredValue21 = ((java.util.List)(recoveredValue4)).add((java.lang.Object)(recoveredValue20));
+               int recoveredValue22 = recoveredValue6 + (1);
+               int recoveredValue23 = (int)(recoveredValue22);
+               int recoveredValue24 = (int)(recoveredValue22);
+               recoveredValue6 = recoveredValue23;
+               recoveredValue7 = recoveredValue24;
+               continue looprecoveredValue8;
             }
-            n2 = ++n;
-        }
-        return false;
-    }
+         }
+      }
+   }
 
-    public int hashCode() {
-        return this.cfr_renamed_4.hashCode();
-    }
+   @Override
+   public boolean match(Certificate certificate) {
+      if (!(certificate instanceof X509Certificate)) {
+         return false;
+      }
 
-    @Override
-    public boolean cfr_renamed_132(Object arg0) {
-        if (!(arg0 instanceof X509Certificate)) {
+      X509Certificate x509certificate = (X509Certificate)certificate;
+      if (this.spr_u2031_ instanceof spryie) {
+         spryie spryie;
+         if ((spryie = (spryie)this.spr_u2031_).spr_u2545__u21AE_/* $VF was: spr╅↮ */() != null) {
+            if (spryie.spr_u2545__u21AE_/* $VF was: spr╅↮ */().spr_u21A0__u21AE_/* $VF was: spr↠↮ */().spr_u2540_/* $VF was: spr╀ */().equals(x509certificate.getSerialNumber())
+               && this.spr_u258A__u201D_/* $VF was: spr▊” */(x509certificate.getIssuerX500Principal(), spryie.spr_u2545__u21AE_/* $VF was: spr╅↮ */().spr_u2022_/* $VF was: spr• */())) {
+               return true;
+            }
+
             return false;
-        }
-        return this.match((Certificate)arg0);
-    }
+         }
 
-    @Override
-    public Object clone() {
-        return new spraua(sproee.cfr_renamed_23(this.cfr_renamed_4));
-    }
-
-    public boolean equals(Object arg0) {
-        if (arg0 == this) {
+         spryee spryeex = spryie.spr_u2121__u21AE_/* $VF was: spr℡↮ */();
+         if (this.spr_u258A__u201D_/* $VF was: spr▊” */(x509certificate.getSubjectX500Principal(), spryeex)) {
             return true;
-        }
-        if (!(arg0 instanceof spraua)) {
-            return false;
-        }
-        spraua spraua2 = (spraua)arg0;
-        return this.cfr_renamed_4.equals(spraua2.cfr_renamed_4);
-    }
+         }
+      } else {
+         spryee spryee = (spryee)this.spr_u2031_;
+         if (this.spr_u258A__u201D_/* $VF was: spr▊” */(x509certificate.getSubjectX500Principal(), spryee)) {
+            return true;
+         }
+      }
 
-    /*
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    private /* synthetic */ Object[] cfr_renamed_289() {
-        int n;
-        spryee spryee2;
-        sprmee[] sprmeeArray = (this.cfr_renamed_4 instanceof spryie ? (spryee2 = ((spryie)this.cfr_renamed_4).cfr_renamed_403()) : (spryee2 = (spryee)this.cfr_renamed_4)).cfr_renamed_289();
-        ArrayList<X500Principal> arrayList = new ArrayList<X500Principal>(sprmeeArray.length);
-        int n2 = n = 0;
-        while (true) {
-            if (n2 == sprmeeArray.length) {
-                ArrayList<X500Principal> arrayList2 = arrayList;
-                return arrayList2.toArray(new Object[arrayList2.size()]);
-            }
-            if (sprmeeArray[n].cfr_renamed_312() == 4) {
-                try {
-                    arrayList.add(new X500Principal(sprmeeArray[n].cfr_renamed_313().cfr_renamed_119().cfr_renamed_91()));
-                }
-                catch (IOException iOException) {
-                    throw new RuntimeException(sprnzja.cfr_renamed_9("tXrUo\u0019pVdTs]6wwTs\u0019y[|\\uM"));
-                }
-            }
-            n2 = ++n;
-        }
-    }
+      return false;
+   }
 
-    public Principal[] cfr_renamed_271() {
-        int n;
-        Object[] objectArray = this.cfr_renamed_289();
-        ArrayList<Object> arrayList = new ArrayList<Object>();
-        int n2 = n = 0;
-        while (n2 != objectArray.length) {
-            if (objectArray[n] instanceof Principal) {
-                arrayList.add(objectArray[n]);
-            }
-            n2 = ++n;
-        }
-        ArrayList<Object> arrayList2 = arrayList;
-        return arrayList2.toArray(new Principal[arrayList2.size()]);
-    }
+   public spraua(sproee sproee) {
+      this.spr_u2031_ = sproee.spr_u2022_/* $VF was: spr• */();
+   }
 
-    @Override
-    public boolean match(Certificate arg0) {
-        if (!(arg0 instanceof X509Certificate)) {
-            return false;
-        }
-        X509Certificate x509Certificate = (X509Certificate)arg0;
-        if (this.cfr_renamed_4 instanceof spryie) {
-            spryie spryie2 = (spryie)this.cfr_renamed_4;
-            if (spryie2.cfr_renamed_404() != null) {
-                return spryie2.cfr_renamed_404().cfr_renamed_405().cfr_renamed_97().equals(x509Certificate.getSerialNumber()) && this.cfr_renamed_402(x509Certificate.getIssuerX500Principal(), spryie2.cfr_renamed_404().cfr_renamed_102());
-            }
-            spryee spryee2 = spryie2.cfr_renamed_403();
-            if (this.cfr_renamed_402(x509Certificate.getSubjectX500Principal(), spryee2)) {
-                return true;
-            }
-        } else {
-            spryee spryee3 = (spryee)this.cfr_renamed_4;
-            if (this.cfr_renamed_402(x509Certificate.getSubjectX500Principal(), spryee3)) {
-                return true;
-            }
-        }
-        return false;
-    }
+   public spraua(X500Principal x500principal) throws IOException {
+      this(new sprfjb(x500principal.getEncoded()));
+   }
 
-    public spraua(sproee sproee2) {
-        this.cfr_renamed_4 = sproee2.cfr_renamed_102();
-    }
+   private boolean spr_u258A__u201D_(X500Principal arg0, spryee arg1) {
+      sprmee[] var3 = arg1.spr_u2542__u2019_();
 
-    /*
-     * WARNING - void declaration
-     */
-    public spraua(X500Principal x500Principal) throws IOException {
-        this(new sprfjb(arg0.getEncoded()));
-        void arg0;
-    }
+      int var4;
+      for(int var10000 = var4 = 0; var10000 != var3.length; var10000 = var4) {
+         sprmee var5;
+         if ((var5 = var3[var4]).spr_u2502__uFEFF__u2014_() == 4) {
+            try {
+               if ((new X500Principal(var5.spr_u232D__uFEFF__u2014_().spr_u201C_().spr_u2018_())).equals(arg0)) {
+                  return true;
+               }
+            } catch (IOException var7) {
+            }
+         }
+
+         ++var4;
+      }
+
+      return false;
+   }
+
+   private java.lang.Object[] spr_u2542__u2019_() {
+      com.spire.presentation.packages.spra recoveredValue0 = ((com.spire.presentation.packages.spraua)(this)).spr_u2031_;
+      boolean recoveredValue1 = ((java.lang.Object)(recoveredValue0) instanceof com.spire.presentation.packages.spryie);
+      if ((recoveredValue1 ? 1 : 0) == 0) {
+         com.spire.presentation.packages.spra recoveredValue2 = ((com.spire.presentation.packages.spraua)(this)).spr_u2031_;
+         com.spire.presentation.packages.spryee recoveredValue3 = (com.spire.presentation.packages.spryee)((java.lang.Object)(recoveredValue2));
+         com.spire.presentation.packages.spryee recoveredValue4 = recoveredValue3;
+         com.spire.presentation.packages.sprmee[] recoveredValue5 = ((com.spire.presentation.packages.spryee)(recoveredValue3)).spr_u2542__u2019_();
+         com.spire.presentation.packages.sprmee[] recoveredValue6 = recoveredValue5;
+         java.util.ArrayList recoveredValue9 = new java.util.ArrayList((int)((recoveredValue6.length)));
+         java.util.ArrayList recoveredValue10 = recoveredValue9;
+         int recoveredValue11 = 0;
+         int recoveredValue12 = (int)(recoveredValue11);
+         int recoveredValue13 = (int)(0);
+         looprecoveredValue14: while (true) {
+            int recoveredValue15 = recoveredValue6.length;
+            if (recoveredValue13 == recoveredValue15) {
+               int recoveredValue16 = ((java.util.List)(recoveredValue10)).size();
+               java.lang.Object[] recoveredValue17 = new java.lang.Object[recoveredValue16];
+               java.lang.Object[] recoveredValue18 = ((java.util.List)(recoveredValue10)).toArray((java.lang.Object[])(recoveredValue17));
+               return (java.lang.Object[])(recoveredValue18);
+            } else {
+               com.spire.presentation.packages.sprmee recoveredValue19 = recoveredValue6[recoveredValue12];
+               int recoveredValue20 = ((com.spire.presentation.packages.sprmee)(recoveredValue19)).spr_u2502__uFEFF__u2014_();
+               if (recoveredValue20 != 4) {
+                  int recoveredValue21 = recoveredValue12 + (1);
+                  int recoveredValue22 = (int)(recoveredValue21);
+                  int recoveredValue23 = (int)(recoveredValue21);
+                  recoveredValue12 = recoveredValue22;
+                  recoveredValue13 = recoveredValue23;
+                  continue looprecoveredValue14;
+               } else {
+                  tryExitrecoveredValue24: {
+            try {
+                     javax.security.auth.x500.X500Principal recoveredValue30 = new javax.security.auth.x500.X500Principal((byte[])((((com.spire.presentation.packages.sprvva)((((com.spire.presentation.packages.spra)((((com.spire.presentation.packages.sprmee)((recoveredValue6[recoveredValue12]))).spr_u232D__uFEFF__u2014_()))).spr_u201C_()))).spr_u2018_())));
+                     boolean recoveredValue31 = ((java.util.List)(recoveredValue10)).add((java.lang.Object)(recoveredValue30));
+                     
+                     break tryExitrecoveredValue24;
+                  } catch (java.io.IOException recoveredValue33) {
+                     java.lang.RuntimeException recoveredValue37 = new java.lang.RuntimeException((java.lang.String)((com.spire.presentation.packages.sprnzja.spr_u2156__u201C_((java.lang.String)(("tXrUo\u0019pVdTs]6wwTs\u0019y[|\\uM"))))));
+                     throw recoveredValue37;
+                  }
+                  }
+                  int recoveredValue38 = recoveredValue12 + (1);
+                  int recoveredValue39 = (int)(recoveredValue38);
+                  int recoveredValue40 = (int)(recoveredValue38);
+                  recoveredValue12 = recoveredValue39;
+                  recoveredValue13 = recoveredValue40;
+                  continue looprecoveredValue14;
+               }
+            }
+         }
+      } else {
+         com.spire.presentation.packages.spra recoveredValue41 = ((com.spire.presentation.packages.spraua)(this)).spr_u2031_;
+         com.spire.presentation.packages.spryie recoveredValue42 = (com.spire.presentation.packages.spryie)((java.lang.Object)(recoveredValue41));
+         com.spire.presentation.packages.spryee recoveredValue43 = ((com.spire.presentation.packages.spryie)(recoveredValue42)).spr_u2121__u21AE_();
+         com.spire.presentation.packages.spryee recoveredValue44 = recoveredValue43;
+         com.spire.presentation.packages.sprmee[] recoveredValue45 = ((com.spire.presentation.packages.spryee)(recoveredValue43)).spr_u2542__u2019_();
+         com.spire.presentation.packages.sprmee[] recoveredValue46 = recoveredValue45;
+         java.util.ArrayList recoveredValue49 = new java.util.ArrayList((int)((recoveredValue46.length)));
+         java.util.ArrayList recoveredValue50 = recoveredValue49;
+         int recoveredValue51 = 0;
+         int recoveredValue52 = (int)(recoveredValue51);
+         int recoveredValue53 = (int)(0);
+         looprecoveredValue54: while (true) {
+            int recoveredValue55 = recoveredValue46.length;
+            if (recoveredValue53 == recoveredValue55) {
+               int recoveredValue56 = ((java.util.List)(recoveredValue50)).size();
+               java.lang.Object[] recoveredValue57 = new java.lang.Object[recoveredValue56];
+               java.lang.Object[] recoveredValue58 = ((java.util.List)(recoveredValue50)).toArray((java.lang.Object[])(recoveredValue57));
+               return (java.lang.Object[])(recoveredValue58);
+            } else {
+               com.spire.presentation.packages.sprmee recoveredValue59 = recoveredValue46[recoveredValue52];
+               int recoveredValue60 = ((com.spire.presentation.packages.sprmee)(recoveredValue59)).spr_u2502__uFEFF__u2014_();
+               if (recoveredValue60 != 4) {
+                  int recoveredValue61 = recoveredValue52 + (1);
+                  int recoveredValue62 = (int)(recoveredValue61);
+                  int recoveredValue63 = (int)(recoveredValue61);
+                  recoveredValue52 = recoveredValue62;
+                  recoveredValue53 = recoveredValue63;
+                  continue looprecoveredValue54;
+               } else {
+                  tryExitrecoveredValue64: {
+            try {
+                     javax.security.auth.x500.X500Principal recoveredValue70 = new javax.security.auth.x500.X500Principal((byte[])((((com.spire.presentation.packages.sprvva)((((com.spire.presentation.packages.spra)((((com.spire.presentation.packages.sprmee)((recoveredValue46[recoveredValue52]))).spr_u232D__uFEFF__u2014_()))).spr_u201C_()))).spr_u2018_())));
+                     boolean recoveredValue71 = ((java.util.List)(recoveredValue50)).add((java.lang.Object)(recoveredValue70));
+                     
+                     break tryExitrecoveredValue64;
+                  } catch (java.io.IOException recoveredValue73) {
+                     java.lang.RuntimeException recoveredValue77 = new java.lang.RuntimeException((java.lang.String)((com.spire.presentation.packages.sprnzja.spr_u2156__u201C_((java.lang.String)(("tXrUo\u0019pVdTs]6wwTs\u0019y[|\\uM"))))));
+                     throw recoveredValue77;
+                  }
+                  }
+                  int recoveredValue78 = recoveredValue52 + (1);
+                  int recoveredValue79 = (int)(recoveredValue78);
+                  int recoveredValue80 = (int)(recoveredValue78);
+                  recoveredValue52 = recoveredValue79;
+                  recoveredValue53 = recoveredValue80;
+                  continue looprecoveredValue54;
+               }
+            }
+         }
+      }
+   }
 }
-

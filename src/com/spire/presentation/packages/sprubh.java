@@ -1,69 +1,47 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprbgk;
-import com.spire.presentation.packages.sprcvg;
-import com.spire.presentation.packages.sprczg;
-import com.spire.presentation.packages.sprdwg;
-import com.spire.presentation.packages.sprli;
-import com.spire.presentation.packages.sprmah;
-import com.spire.presentation.packages.sprrwg;
-import com.spire.presentation.packages.sprsm;
-import com.spire.presentation.packages.sprtm;
-import com.spire.presentation.packages.sprtqg;
-import com.spire.presentation.packages.sprvm;
-import com.spire.presentation.packages.spryye;
 import java.security.SecureRandom;
 
-public class sprubh
-implements sprtm {
-    private sprrwg cfr_renamed_0;
-    private SecureRandom cfr_renamed_1;
-    private int cfr_renamed_2;
-    private sprcvg cfr_renamed_3;
-    private int cfr_renamed_4;
+public class sprubh implements sprtm {
+   private sprrwg spr_u2020_;
+   private SecureRandom spr_u2026_;
+   private int spr_u203C_;
+   private sprcvg spr_u201D_ = new sprcvg();
+   private int spr_u2031_;
 
-    @Override
-    public sprli cfr_renamed_7539(int arg0, sprmah arg1) throws sprtqg {
-        sprubh sprubh2 = this;
-        spryye spryye2 = sprubh2.cfr_renamed_0.cfr_renamed_7934(arg1);
-        sprubh sprubh3 = this;
-        sprsm sprsm2 = sprubh2.cfr_renamed_3.cfr_renamed_576(sprubh3.cfr_renamed_4);
-        sprvm sprvm2 = sprczg.cfr_renamed_8024(sprubh3.cfr_renamed_2, this.cfr_renamed_4, spryye2);
-        if (sprubh2.cfr_renamed_1 != null) {
-            sprvm2.cfr_renamed_5535(true, new sprbgk(spryye2, this.cfr_renamed_1));
-        } else {
-            sprvm2.cfr_renamed_5535(true, spryye2);
-        }
-        return new sprdwg(this, arg0, arg1, sprvm2, sprsm2);
-    }
+   @Override
+   public sprli spr_u25A0__u2013_/* $VF was: spr■– */(int i, sprmah sprmah) throws sprtqg {
+      spryye spryye = this.spr_u2020_.spr_u258F__u2326_/* $VF was: spr▏⌦ */(sprmah);
+      sprsm sprsm = this.spr_u201D_.spr_u2534_/* $VF was: spr┴ */(this.spr_u2031_);
+      sprvm sprvm = sprczg.spr_u2476__u232B_/* $VF was: spr⑶⌫ */(this.spr_u203C_, this.spr_u2031_, spryye);
+      if (this.spr_u2026_ != null) {
+         boolean flag = true;
+         sprvm.spr_u25A8__uFEFF__u2014_/* $VF was: spr▨﻿— */(true, new sprbgk(spryye, this.spr_u2026_));
+      } else {
+         sprvm.spr_u25A8__uFEFF__u2014_/* $VF was: spr▨﻿— */(true, spryye);
+      }
 
-    public static /* synthetic */ int cfr_renamed_8025(sprubh arg0) {
-        return arg0.cfr_renamed_2;
-    }
+      return new sprdwg(this, i, sprmah, sprvm, sprsm);
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprubh(int n, int n2) {
-        void arg0;
-        sprubh sprubh2 = this;
-        sprubh sprubh3 = this;
-        this.cfr_renamed_3 = new sprcvg();
-        sprubh3.cfr_renamed_0 = new sprrwg();
-        sprubh2.cfr_renamed_2 = arg0;
-        sprubh2.cfr_renamed_4 = n2;
-    }
+   public sprubh(int i, int j) {
+      this.spr_u2020_ = new sprrwg();
+      this.spr_u203C_ = i;
+      this.spr_u2031_ = j;
+   }
 
-    public static /* synthetic */ int cfr_renamed_8026(sprubh arg0) {
-        return arg0.cfr_renamed_4;
-    }
+   public sprubh spr_u2159__u2042_/* $VF was: spr⅙⁂ */(SecureRandom securerandom) {
+      this.spr_u2026_ = securerandom;
+      return this;
+   }
 
-    public sprubh cfr_renamed_1555(SecureRandom arg0) {
-        this.cfr_renamed_1 = arg0;
-        return this;
-    }
+   public static int spr_u215D__u2326_(com.spire.presentation.packages.sprubh arg0) {
+      int recoveredValue0 = arg0.spr_u203C_;
+      return recoveredValue0;
+   }
+
+   public static int spr_u2553__u2326_(com.spire.presentation.packages.sprubh arg0) {
+      int recoveredValue0 = arg0.spr_u2031_;
+      return recoveredValue0;
+   }
 }
-

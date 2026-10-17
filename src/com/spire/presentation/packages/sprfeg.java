@@ -1,79 +1,79 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprfdg;
-import com.spire.presentation.packages.sprkyf;
-import com.spire.presentation.packages.sprptf;
-import com.spire.presentation.packages.sprvtf;
-
 public class sprfeg {
-    public static void cfr_renamed_6052(sprptf arg0, byte[] arg1, int arg2, int arg3, byte[] arg4, sprkyf arg5, byte[] arg6, int arg7) {
-        int n;
-        sprkyf sprkyf2 = new sprkyf(arg5);
-        byte[] byArray = new byte[(arg3 + 1) * 32];
-        int[] nArray = new int[arg3 + 1];
-        int n2 = 0;
-        sprkyf sprkyf3 = sprkyf2;
-        sprkyf sprkyf4 = sprkyf3;
-        int n3 = (int)(sprkyf3.cfr_renamed_4 + (long)(1 << arg3));
-        while (sprkyf4.cfr_renamed_4 < (long)n3) {
-            int n4 = n2++;
-            sprfeg.cfr_renamed_6053(arg0, byArray, n4 * 32, arg6, arg7, arg4, sprkyf2);
-            nArray[n4] = 0;
-            int n5 = n2;
-            while (n5 > 1 && nArray[n2 - 1] == nArray[n2 - 2]) {
-                int n6 = 2 * (nArray[n2 - 1] + 7) * 32;
-                arg0.cfr_renamed_6054(byArray, (n2 - 2) * 32, byArray, (n2 - 2) * 32, arg6, arg7 + n6);
-                int n7 = n2 - 2;
-                nArray[n7] = nArray[n7] + 1;
-                n5 = --n2;
-            }
-            sprkyf sprkyf5 = sprkyf2;
-            sprkyf4 = sprkyf5;
-            ++sprkyf5.cfr_renamed_4;
-        }
-        int n8 = n = 0;
-        while (n8 < 32) {
-            int n9 = arg2 + n;
-            byte by = byArray[n];
-            arg1[n9] = by;
-            n8 = ++n;
-        }
-    }
+   public static void spr_u2540__u2243_/* $VF was: spr╀≃ */(sprptf sprptf, byte[] abyte, int i, int j, byte[] abyte1, sprkyf sprkyf, byte[] abyte2, int k) {
+      sprkyf sprkyfx = new sprkyf(sprkyf);
+      byte[] aint1 = new byte[(j + 1) * 32];
+      int l2 = 1;
+      byte[] abyte3 = (byte[])aint1;
+      int[] aint1__int_array_735_6 = new int[j + 1];
+      l2 = 1;
+      int[] aint = aint1__int_array_735_6;
+      int j1 = 0;
+      sprkyf sprkyfxx = sprkyfx;
 
-    public static void cfr_renamed_6055(sprptf arg0, byte[] arg1, int arg2, byte[] arg3, int arg4, byte[] arg5, int arg6) {
-        int n;
-        int n2 = 67;
-        int n3 = 0;
-        int n4 = n = 0;
-        while (n4 < 7) {
-            int n5 = n3 = 0;
-            while (n5 < n2 >>> 1) {
-                arg0.cfr_renamed_6054(arg3, arg4 + ++n3 * 32, arg3, arg4 + n3 * 2 * 32, arg5, arg6 + n * 2 * 32);
-                n5 = n3;
-            }
-            if ((n2 & 1) != 0) {
-                int n6 = n2;
-                System.arraycopy(arg3, arg4 + (n6 - 1) * 32, arg3, arg4 + (n2 >>> 1) * 32, 32);
-                n2 = (n6 >>> 1) + 1;
-            } else {
-                n2 >>>= 1;
-            }
-            n4 = ++n;
-        }
-        System.arraycopy(arg3, arg4, arg1, arg2, 32);
-    }
+      for (int l = (int)(sprkyfx.spr_u2031_ + (1 << j)); sprkyfxx.spr_u2031_ < l; sprkyfx.spr_u2031_++) {
+         int k2 = j1;
+         spr_u2585__u2242_/* $VF was: spr▅≂ */(sprptf, abyte3, j1 * 32, abyte2, k, abyte1, sprkyfx);
+         j1++;
+         aint[k2] = 0;
 
-    public static void cfr_renamed_6053(sprptf arg0, byte[] arg1, int arg2, byte[] arg3, int arg4, byte[] arg5, sprkyf arg6) {
-        byte[] byArray = new byte[32];
-        byte[] byArray2 = new byte[2144];
-        sprfdg sprfdg2 = new sprfdg();
-        sprptf sprptf2 = arg0;
-        sprvtf.cfr_renamed_6056(sprptf2, byArray, 0, arg5, arg6);
-        sprfdg2.cfr_renamed_6049(sprptf2, byArray2, 0, byArray, 0, arg3, arg4);
-        sprfeg.cfr_renamed_6055(arg0, arg1, arg2, byArray2, 0, arg3, arg4);
-    }
+         for (int l1 = j1; l1 > 1 && aint[j1 - 1] == aint[j1 - 2]; l1 = j1) {
+            int k1 = 2 * (aint[j1 - 1] + 7) * 32;
+            sprptf.spr_u2503__u2242_/* $VF was: spr┃≂ */(abyte3, (j1 - 2) * 32, abyte3, (j1 - 2) * 32, abyte2, k + k1);
+            l2 = j1 - 2;
+            int i3 = aint[j1 - 2] + 1;
+            j1--;
+            aint[l2] = i3;
+         }
+
+         sprkyfxx = sprkyfx;
+      }
+
+      int i1;
+      for (int i2 = i1 = 0; i2 < 32; i2 = i1) {
+         int j2 = i + i1;
+         byte b0 = abyte3[i1];
+         i1++;
+         abyte[j2] = b0;
+      }
+   }
+
+   public static void spr_u232C__u2243_/* $VF was: spr⌬≃ */(sprptf sprptf, byte[] abyte, int i, byte[] abyte1, int j, byte[] abyte2, int k) {
+      int l = 67;
+      int j1 = 0;
+
+      int i1;
+      for (int l1 = i1 = 0; l1 < 7; l1 = ++i1) {
+         for (int k1 = j1 = 0; k1 < l >>> 1; k1 = j1) {
+            int i2 = j + j1 * 32;
+            int j2 = j + j1 * 2 * 32;
+            int k2 = i1 * 2;
+            j1++;
+            sprptf.spr_u2503__u2242_/* $VF was: spr┃≂ */(abyte1, i2, abyte1, j2, abyte2, k + k2 * 32);
+         }
+
+         if ((l & 1) != 0) {
+            System.arraycopy(abyte1, j + (l - 1) * 32, abyte1, j + (l >>> 1) * 32, 32);
+            l = (l >>> 1) + 1;
+         } else {
+            l >>>= 1;
+         }
+      }
+
+      System.arraycopy(abyte1, j, abyte, i, 32);
+   }
+
+   public static void spr_u2585__u2242_/* $VF was: spr▅≂ */(sprptf sprptf, byte[] abyte, int i, byte[] abyte1, int j, byte[] abyte2, sprkyf sprkyf) {
+      byte[] abyte5 = new byte[32];
+      boolean flag = true;
+      byte[] abyte3 = abyte5;
+      abyte5 = new byte[2144];
+      flag = true;
+      byte[] abyte4 = abyte5;
+      sprfdg sprfdg = new sprfdg();
+      sprvtf.spr_uFE3C__u2243_/* $VF was: spr︼≃ */(sprptf, abyte3, 0, abyte2, sprkyf);
+      sprfdg.spr_u2580__u2242_/* $VF was: spr▀≂ */(sprptf, abyte4, 0, abyte3, 0, abyte1, j);
+      spr_u232C__u2243_/* $VF was: spr⌬≃ */(sprptf, abyte, i, abyte4, 0, abyte1, j);
+   }
 }
-

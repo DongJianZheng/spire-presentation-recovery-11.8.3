@@ -1,78 +1,83 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
 import java.math.BigInteger;
 
 public final class sprdra {
-    public static BigInteger[] cfr_renamed_1123(BigInteger[] arg0, int arg1, int arg2) {
-        BigInteger[] bigIntegerArray = new BigInteger[arg2 - arg1];
-        System.arraycopy(arg0, arg1, bigIntegerArray, 0, arg2 - arg1);
-        return bigIntegerArray;
-    }
+   public static BigInteger[] spr_u222C__u2046_/* $VF was: spr∬⁆ */(BigInteger[] abiginteger, int i, int j) {
+      BigInteger[] abiginteger2 = new BigInteger[j - i];
+      boolean flag = true;
+      BigInteger[] abiginteger1 = abiginteger2;
+      System.arraycopy(abiginteger, i, abiginteger1, 0, j - i);
+      return abiginteger1;
+   }
 
-    private /* synthetic */ sprdra() {
-    }
+   public static boolean spr_u00A7__u2042_/* $VF was: spr§⁂ */(BigInteger[] abiginteger, BigInteger[] abiginteger1) {
+      int i = 0;
+      if (abiginteger.length != abiginteger1.length) {
+         return false;
+      }
 
-    public static boolean cfr_renamed_1124(BigInteger[] arg0, BigInteger[] arg1) {
-        int n;
-        int n2 = 0;
-        if (arg0.length != arg1.length) {
-            return false;
-        }
-        int n3 = n = 0;
-        while (n3 < arg0.length) {
-            BigInteger bigInteger = arg0[n];
-            BigInteger bigInteger2 = arg1[n];
-            n2 |= bigInteger.compareTo(bigInteger2);
-            n3 = ++n;
-        }
-        return n2 == 0;
-    }
+      int j;
+      for (int k = j = 0; k < abiginteger.length; k = j) {
+         BigInteger biginteger = abiginteger[j];
+         BigInteger biginteger1 = abiginteger1[j];
+         j++;
+         i |= biginteger.compareTo(biginteger1);
+      }
 
-    public static int[] cfr_renamed_1125(BigInteger[] arg0) {
-        int n;
-        int[] nArray = new int[arg0.length];
-        int n2 = n = 0;
-        while (n2 < arg0.length) {
-            int n3 = n++;
-            nArray[n3] = arg0[n3].intValue();
-            n2 = n;
-        }
-        return nArray;
-    }
+      return i == 0;
+   }
 
-    public static byte[] cfr_renamed_1126(BigInteger arg0) {
-        byte[] byArray = arg0.toByteArray();
-        if (byArray.length == 1 || (arg0.bitLength() & 7) != 0) {
-            return byArray;
-        }
-        byte[] byArray2 = new byte[arg0.bitLength() >> 3];
-        System.arraycopy(byArray, 1, byArray2, 0, byArray2.length);
-        return byArray2;
-    }
+   public static int[] spr_u250D__u2046_/* $VF was: spr┍⁆ */(BigInteger[] abiginteger) {
+      int[] aint1 = new int[abiginteger.length];
+      int l = 1;
+      int[] aint = aint1;
 
-    public static void cfr_renamed_1127(BigInteger[] arg0, BigInteger arg1) {
-        int n;
-        int n2 = n = arg0.length - 1;
-        while (n2 >= 0) {
-            arg0[n--] = arg1;
-            n2 = n;
-        }
-    }
+      int i;
+      for (int j = i = 0; j < abiginteger.length; j = i) {
+         int k = i;
+         l = abiginteger[i].intValue();
+         i++;
+         aint[k] = l;
+      }
 
-    public static int[] cfr_renamed_1128(int arg0, BigInteger[] arg1) {
-        int n;
-        BigInteger bigInteger = BigInteger.valueOf(arg0);
-        int[] nArray = new int[arg1.length];
-        int n2 = n = 0;
-        while (n2 < arg1.length) {
-            int n3 = n++;
-            nArray[n3] = arg1[n3].mod(bigInteger).intValue();
-            n2 = n;
-        }
-        return nArray;
-    }
+      return aint;
+   }
+
+   public static byte[] spr_u2513__u2046_/* $VF was: spr┓⁆ */(BigInteger biginteger) {
+      byte[] abyte;
+      if ((abyte = biginteger.toByteArray()).length != 1 && (biginteger.bitLength() & 7) == 0) {
+         byte[] abyte2 = new byte[biginteger.bitLength() >> 3];
+         boolean flag = true;
+         byte[] abyte1 = abyte2;
+         System.arraycopy(abyte, 1, abyte1, 0, abyte1.length);
+         return abyte1;
+      } else {
+         return abyte;
+      }
+   }
+
+   public static void spr_u253B__u2046_/* $VF was: spr┻⁆ */(BigInteger[] abiginteger, BigInteger biginteger) {
+      int i;
+      for (int j = i = abiginteger.length - 1; j >= 0; j = i) {
+         abiginteger[i--] = biginteger;
+      }
+   }
+
+   public static int[] spr_uFE3B__u2042_/* $VF was: spr︻⁂ */(int i, BigInteger[] abiginteger) {
+      BigInteger biginteger = BigInteger.valueOf(i);
+      int[] aint1 = new int[abiginteger.length];
+      int i1 = 1;
+      int[] aint = aint1;
+
+      int j;
+      for (int k = j = 0; k < abiginteger.length; k = j) {
+         int l = j;
+         i1 = abiginteger[j].mod(biginteger).intValue();
+         j++;
+         aint[l] = i1;
+      }
+
+      return aint;
+   }
 }
-

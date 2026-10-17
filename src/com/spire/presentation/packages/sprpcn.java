@@ -1,68 +1,40 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprco;
-import com.spire.presentation.packages.sprden;
-import com.spire.presentation.packages.sprfdn;
-import com.spire.presentation.packages.sprhbn;
-import com.spire.presentation.packages.sprign;
-import com.spire.presentation.packages.sprno;
-import com.spire.presentation.packages.sprrym;
-import com.spire.presentation.packages.spruzy;
-import com.spire.presentation.packages.sprxgf;
-import com.spire.presentation.packages.sprxry;
 import java.io.IOException;
 
-public class sprpcn
-implements sprno {
-    private sprden cfr_renamed_4;
+public class sprpcn implements sprno {
+   private sprden spr_u2031_;
 
-    @Override
-    public sprco cfr_renamed_24() throws IOException {
-        return this.cfr_renamed_4.cfr_renamed_24();
-    }
+   @Override
+   public sprco spr_u2500__uFEFF__u2014_/* $VF was: spr─﻿— */() throws IOException {
+      return this.spr_u2031_.spr_u2500__uFEFF__u2014_/* $VF was: spr─﻿— */();
+   }
 
-    /*
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    public static sprrym cfr_renamed_11307(sprden arg0) throws IOException {
-        try {
-            return new sprrym(new sprfdn(arg0.cfr_renamed_4789()));
-        }
-        catch (IllegalArgumentException illegalArgumentException) {
-            throw new sprign(illegalArgumentException.getMessage(), illegalArgumentException);
-        }
-    }
+   public static sprrym spr_u2538__u2502_/* $VF was: spr┸│ */(sprden sprden) throws IOException {
+      try {
+         return new sprrym(new sprfdn(sprden.spr_u2581__u21C6_/* $VF was: spr▁⇆ */()));
+      } catch (IllegalArgumentException illegalargumentexception) {
+         throw new sprign(illegalargumentexception.getMessage(), illegalargumentexception);
+      }
+   }
 
-    @Override
-    public sprxgf cfr_renamed_2414() throws IOException {
-        return sprpcn.cfr_renamed_11307(this.cfr_renamed_4);
-    }
+   @Override
+   public sprxgf spr_u2510__uFEFF__u2014_/* $VF was: spr┐﻿— */() throws IOException {
+      return spr_u2538__u2502_/* $VF was: spr┸│ */(this.spr_u2031_);
+   }
 
-    public sprpcn(sprden sprden2) {
-        this.cfr_renamed_4 = sprden2;
-    }
+   public sprpcn(sprden sprden) {
+      this.spr_u2031_ = sprden;
+   }
 
-    /*
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    @Override
-    public sprxgf cfr_renamed_119() {
-        try {
-            return this.cfr_renamed_2414();
-        }
-        catch (IOException iOException) {
-            throw new sprhbn(sprxry.cfr_renamed_9("tz`vmq!`n4fqu4EQS4nvkqb`"), iOException);
-        }
-        catch (IllegalArgumentException illegalArgumentException) {
-            throw new sprhbn(spruzy.cfr_renamed_9("\u0010e\u0004i\tnE\u007f\n+\u0002n\u0011+!N7+\ni\u000fn\u0006\u007f"), illegalArgumentException);
-        }
-    }
+   @Override
+   public sprxgf spr_u201C_/* $VF was: spr“ */() {
+      try {
+         return this.spr_u2510__uFEFF__u2014_/* $VF was: spr┐﻿— */();
+      } catch (IOException ioexception) {
+         throw new sprhbn(sprxry.spr_u2156__u201C_/* $VF was: spr⅖“ */("tz`vmq!`n4fqu4EQS4nvkqb`"), ioexception);
+      } catch (IllegalArgumentException illegalargumentexception) {
+         throw new sprhbn(spruzy.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u0010e\u0004i\tnE\u007f\n+\u0002n\u0011+!N7+\ni\u000fn\u0006\u007f"), illegalargumentexception);
+      }
+   }
 }
-

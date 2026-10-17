@@ -1,46 +1,30 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprdjy;
-import com.spire.presentation.packages.sprebda;
-import com.spire.presentation.packages.sprkil;
-import com.spire.presentation.packages.sproze;
 import java.math.BigInteger;
 
 public class sprnbl {
-    private final BigInteger cfr_renamed_2;
-    private final BigInteger[] cfr_renamed_3;
-    private final String cfr_renamed_4;
+   private final BigInteger spr_u203C_;
+   private final BigInteger[] spr_u201D_;
+   private final String spr_u2031_;
 
-    public String cfr_renamed_3932() {
-        return this.cfr_renamed_4;
-    }
+   public String spr_u2042__u21A1_/* $VF was: spr⁂↡ */() {
+      return this.spr_u2031_;
+   }
 
-    public BigInteger cfr_renamed_1778() {
-        return this.cfr_renamed_2;
-    }
+   public BigInteger spr_u2026__u00A9_/* $VF was: spr…© */() {
+      return this.spr_u203C_;
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprnbl(String string, BigInteger bigInteger, BigInteger[] bigIntegerArray) {
-        void arg2;
-        void arg1;
-        void arg0;
-        sprnbl sprnbl2 = this;
-        sprkil.cfr_renamed_3930(arg0, sprebda.cfr_renamed_9("\u0000{\u0002n\u0019y\u0019j\u0011t\u0004S\u0014"));
-        sprkil.cfr_renamed_3930(arg1, "a");
-        sprkil.cfr_renamed_3930(arg2, sprdjy.cfr_renamed_9("6B2[1I9K8|/C2J\u001bC/to_"));
-        this.cfr_renamed_4 = arg0;
-        sprnbl2.cfr_renamed_2 = arg1;
-        sprnbl2.cfr_renamed_3 = sproze.cfr_renamed_550(bigIntegerArray, bigIntegerArray.length);
-    }
+   public sprnbl(String s, BigInteger biginteger, BigInteger[] abiginteger) {
+      sprkil.spr_u250C__u06E9_/* $VF was: spr┌۩ */(s, sprebda.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u0000{\u0002n\u0019y\u0019j\u0011t\u0004S\u0014"));
+      sprkil.spr_u250C__u06E9_/* $VF was: spr┌۩ */(biginteger, "a");
+      sprkil.spr_u250C__u06E9_/* $VF was: spr┌۩ */(abiginteger, sprdjy.spr_u2156__u201C_/* $VF was: spr⅖“ */("6B2[1I9K8|/C2J\u001bC/to_"));
+      this.spr_u2031_ = s;
+      this.spr_u203C_ = biginteger;
+      this.spr_u201D_ = sproze.spr_u222E__u2021_/* $VF was: spr∮‡ */(abiginteger, abiginteger.length);
+   }
 
-    public BigInteger[] cfr_renamed_3933() {
-        sprnbl sprnbl2 = this;
-        return sproze.cfr_renamed_550(sprnbl2.cfr_renamed_3, sprnbl2.cfr_renamed_3.length);
-    }
+   public BigInteger[] spr_u252E__u06E9_/* $VF was: spr┮۩ */() {
+      return sproze.spr_u222E__u2021_/* $VF was: spr∮‡ */(this.spr_u201D_, this.spr_u201D_.length);
+   }
 }
-

@@ -1,83 +1,78 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprde;
-import com.spire.presentation.packages.sprqbm;
-import com.spire.presentation.packages.sprqcm;
+public class sprnvg implements sprde {
+   public sprqbm[] spr_u2031_;
 
-public class sprnvg
-implements sprde {
-    public sprqbm[] cfr_renamed_4;
+   @Override
+   public int hashCode() {
+      int i = 0;
 
-    public int hashCode() {
-        int n;
-        int n2 = 0;
-        int n3 = n = 0;
-        while (n3 != this.cfr_renamed_4.length) {
-            sprqbm sprqbm2 = this.cfr_renamed_4[n];
-            n2 ^= sprqbm2.hashCode();
-            n3 = ++n;
-        }
-        return n2;
-    }
+      int j;
+      for (int k = j = 0; k != this.spr_u2031_.length; k = j) {
+         sprqbm sprqbm = this.spr_u2031_[j];
+         j++;
+         i ^= sprqbm.hashCode();
+      }
 
-    public static sprnvg cfr_renamed_7562(sprqbm[] arg0) {
-        if (arg0 == null) {
-            arg0 = new sprqbm[]{};
-        }
-        return new sprnvg(arg0);
-    }
+      return i;
+   }
 
-    public sprqbm[] cfr_renamed_7563() {
-        return this.cfr_renamed_4;
-    }
+   public static sprnvg spr_u2523__u232C_/* $VF was: spr┣⌬ */(sprqbm[] asprqbm) {
+      if (asprqbm == null) {
+         sprqbm[] asprqbm1 = new sprqbm[0];
+         boolean flag = true;
+         asprqbm = asprqbm1;
+      }
 
-    public sprqbm cfr_renamed_7564(int arg0) {
-        int n;
-        int n2 = n = 0;
-        while (n2 != this.cfr_renamed_4.length) {
-            if (this.cfr_renamed_4[n].cfr_renamed_324() == arg0) {
-                return this.cfr_renamed_4[n];
+      return new sprnvg(asprqbm);
+   }
+
+   public sprqbm[] spr_u2121__u232B_/* $VF was: spr℡⌫ */() {
+      return this.spr_u2031_;
+   }
+
+   public sprqbm spr_u2528__u232C_/* $VF was: spr┨⌬ */(int i) {
+      int j;
+      for (int k = j = 0; k != this.spr_u2031_.length; k = ++j) {
+         if (this.spr_u2031_[j].spr_u2583_/* $VF was: spr▃ */() == i) {
+            return this.spr_u2031_[j];
+         }
+      }
+
+      return null;
+   }
+
+   public sprqcm spr_u215E__u232B_/* $VF was: spr⅞⌫ */() {
+      sprqbm sprqbm;
+      return (sprqbm = this.spr_u2528__u232C_/* $VF was: spr┨⌬ */(1)) == null ? null : (sprqcm)sprqbm;
+   }
+
+   public sprnvg(sprqbm[] asprqbm) {
+      this.spr_u2031_ = asprqbm;
+   }
+
+   @Override
+   public boolean equals(Object object) {
+      if (object == this) {
+         return true;
+      }
+
+      if (object instanceof sprnvg) {
+         sprnvg sprnvg;
+         if ((sprnvg = (sprnvg)object).spr_u2031_.length != this.spr_u2031_.length) {
+            return false;
+         }
+
+         int i;
+         for (int j = i = 0; j != this.spr_u2031_.length; j = ++i) {
+            if (!sprnvg.spr_u2031_[i].equals(this.spr_u2031_[i])) {
+               return false;
             }
-            n2 = ++n;
-        }
-        return null;
-    }
+         }
 
-    public sprqcm cfr_renamed_7565() {
-        sprqbm sprqbm2 = this.cfr_renamed_7564(1);
-        if (sprqbm2 == null) {
-            return null;
-        }
-        return (sprqcm)sprqbm2;
-    }
-
-    public sprnvg(sprqbm[] sprqbmArray) {
-        this.cfr_renamed_4 = sprqbmArray;
-    }
-
-    public boolean equals(Object arg0) {
-        if (arg0 == this) {
-            return true;
-        }
-        if (arg0 instanceof sprnvg) {
-            int n;
-            sprnvg sprnvg2 = (sprnvg)arg0;
-            if (sprnvg2.cfr_renamed_4.length != this.cfr_renamed_4.length) {
-                return false;
-            }
-            int n2 = n = 0;
-            while (n2 != this.cfr_renamed_4.length) {
-                if (!sprnvg2.cfr_renamed_4[n].equals(this.cfr_renamed_4[n])) {
-                    return false;
-                }
-                n2 = ++n;
-            }
-            return true;
-        }
-        return false;
-    }
+         return true;
+      } else {
+         return false;
+      }
+   }
 }
-

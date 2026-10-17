@@ -1,7 +1,5 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
+
 
 import com.spire.presentation.packages.spra;
 import com.spire.presentation.packages.sprche;
@@ -15,20 +13,145 @@ import java.util.Hashtable;
 import java.util.Vector;
 
 public class sprvte {
-    private Hashtable cfr_renamed_4;
+   private Hashtable spr_u2031_ = new Hashtable();
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprvte(sprche sprche2) {
-        void arg0;
-        sprvte sprvte2 = this;
-        sprvte sprvte3 = this;
-        sprvte2.cfr_renamed_4 = new Hashtable();
-        sprvte2.cfr_renamed_4840(sprche2.cfr_renamed_204(), (sprche)arg0);
-    }
+   public sprvte(sprche sprche) {
+      this.spr_u2121__u21C6_/* $VF was: spr℡⇆ */(sprche.spr_u2509__u21C6_/* $VF was: spr┉⇆ */(), sprche);
+   }
 
-    private /* synthetic */ Hashtable cfr_renamed_4841(Hashtable arg0) {
+   public sprlre spr_u251F__u21C7_/* $VF was: spr┟⇇ */() {
+      sprlre sprlre = new sprlre();
+      Enumeration enumeration = this.spr_u2031_.elements();
+
+      while (enumeration.hasMoreElements()) {
+         Object object;
+         if ((object = enumeration.nextElement()) instanceof Vector) {
+            Enumeration enumeration1;
+            Enumeration enumeration2 = enumeration1 = ((Vector)object).elements();
+
+            while (enumeration2.hasMoreElements()) {
+               enumeration2 = enumeration1;
+               sprlre.spr_u2557__u222B_/* $VF was: spr╗∫ */(sprche.spr_u2531__u201C_/* $VF was: spr┱“ */(enumeration1.nextElement()));
+            }
+         } else {
+            sprlre.spr_u2557__u222B_/* $VF was: spr╗∫ */(sprche.spr_u2531__u201C_/* $VF was: spr┱“ */(object));
+         }
+      }
+
+      return sprlre;
+   }
+
+   public sprlre spr_u222F__u222B_/* $VF was: spr∯∫ */(sprtzd sprtzd) {
+      sprlre sprlre = new sprlre();
+      Object object;
+      Enumeration enumeration;
+      if ((object = this.spr_u2031_.get(sprtzd)) instanceof Vector) {
+         for (Enumeration enumeration1 = enumeration = ((Vector)object).elements(); enumeration1.hasMoreElements(); enumeration1 = enumeration) {
+            sprlre.spr_u2557__u222B_/* $VF was: spr╗∫ */((sprche)enumeration.nextElement());
+         }
+      } else if (object != null) {
+         sprlre.spr_u2557__u222B_/* $VF was: spr╗∫ */((sprche)object);
+      }
+
+      return sprlre;
+   }
+
+   public sprvte spr_u201D__u222B_/* $VF was: spr”∫ */(sprtzd sprtzd, spra spra) {
+      sprvte sprvte = new sprvte(this.spr_u2031_);
+      sprvte.spr_u2121__u21C6_/* $VF was: spr℡⇆ */(sprtzd, new sprche(sprtzd, new sprcwe(spra)));
+      return sprvte;
+   }
+
+   public sprvte(sprlre sprlre) {
+      super();
+      int j = 0;
+      this.spr_u2031_ = new Hashtable();
+
+      for (int i = 0; j != sprlre.spr_u2339_/* $VF was: spr⌹ */(); j = i) {
+         sprche sprche = com.spire.presentation.packages.sprche.spr_u2531__u201C_/* $VF was: spr┱“ */(sprlre.spr_u2534_/* $VF was: spr┴ */(i));
+         i++;
+         this.spr_u2121__u21C6_/* $VF was: spr℡⇆ */(sprche.spr_u2509__u21C6_/* $VF was: spr┉⇆ */(), sprche);
+      }
+   }
+
+   public sprche spr_u257A__u222B_/* $VF was: spr╺∫ */(sprtzd sprtzd) {
+      Object object;
+      return (object = this.spr_u2031_.get(sprtzd)) instanceof Vector ? (sprche)((Vector)object).elementAt(0) : (sprche)object;
+   }
+
+   public sprtre spr_u2509__u201D_/* $VF was: spr┉” */() {
+      return new sprtre(this.spr_u251F__u21C7_/* $VF was: spr┟⇇ */());
+   }
+
+   public int spr_u2339_/* $VF was: spr⌹ */() {
+      int i = 0;
+      Enumeration enumeration = this.spr_u2031_.elements();
+
+      while (enumeration.hasMoreElements()) {
+         Object object;
+         if ((object = enumeration.nextElement()) instanceof Vector) {
+            i += ((Vector)object).size();
+         } else {
+            i++;
+         }
+      }
+
+      return i;
+   }
+
+   public sprvte spr_u00AC__u222B_/* $VF was: spr¬∫ */(sprtzd sprtzd) {
+      sprvte sprvte = new sprvte(this.spr_u2031_);
+      sprvte.spr_u2031_.remove(sprtzd);
+      return sprvte;
+   }
+
+   public sprvte(sprtre sprtre) {
+      this(sprere.spr_u2531__u201C_/* $VF was: spr┱“ */(sprtre.spr_u201C_/* $VF was: spr“ */()));
+   }
+
+   public sprvte(Hashtable hashtable) {
+      this.spr_u2031_ = this.spr_u3027__u222B_/* $VF was: spr〧∫ */(hashtable);
+   }
+
+   public Hashtable spr_u2046__u222B_/* $VF was: spr⁆∫ */() {
+      return this.spr_u3027__u222B_/* $VF was: spr〧∫ */(this.spr_u2031_);
+   }
+
+   public sprvte(sprere sprere) {
+      super();
+      int j = 0;
+      this.spr_u2031_ = new Hashtable();
+
+      for (int i = 0; j != sprere.spr_u2339_/* $VF was: spr⌹ */(); j = i) {
+         sprche sprche = com.spire.presentation.packages.sprche.spr_u2531__u201C_/* $VF was: spr┱“ */(sprere.spr_u2026__u222B_/* $VF was: spr…∫ */(i));
+         i++;
+         this.spr_u2121__u21C6_/* $VF was: spr℡⇆ */(sprche.spr_u2509__u21C6_/* $VF was: spr┉⇆ */(), sprche);
+      }
+   }
+
+   private void spr_u2121__u21C6_(sprtzd arg0, sprche arg1) {
+      Object var3;
+      if ((var3 = this.spr_u2031_.get(arg0)) == null) {
+         this.spr_u2031_.put(arg0, arg1);
+      } else {
+         Vector var4;
+         sprvte var10000;
+         if (var3 instanceof sprche) {
+            var4 = new Vector();
+            var10000 = this;
+            var4.addElement(var3);
+            var4.addElement(arg1);
+         } else {
+            var4 = (Vector)var3;
+            var10000 = this;
+            var4.addElement(arg1);
+         }
+
+         var10000.spr_u2031_.put(arg0, var4);
+      }
+   }
+
+   private /* synthetic */ Hashtable spr_u3027__u222B_(Hashtable arg0) {
         Enumeration enumeration;
         Hashtable hashtable = new Hashtable();
         Enumeration enumeration2 = enumeration = arg0.keys();
@@ -41,150 +164,4 @@ public class sprvte {
         }
         return hashtable;
     }
-
-    public sprlre cfr_renamed_3968() {
-        sprlre sprlre2 = new sprlre();
-        Enumeration enumeration = this.cfr_renamed_4.elements();
-        while (enumeration.hasMoreElements()) {
-            Object v = enumeration.nextElement();
-            if (v instanceof Vector) {
-                Enumeration enumeration2 = ((Vector)v).elements();
-                while (enumeration2.hasMoreElements()) {
-                    Enumeration enumeration3;
-                    Enumeration enumeration4 = enumeration3;
-                    enumeration2 = enumeration4;
-                    sprlre2.cfr_renamed_49(sprche.cfr_renamed_23(enumeration4.nextElement()));
-                }
-                continue;
-            }
-            sprlre2.cfr_renamed_49(sprche.cfr_renamed_23(v));
-        }
-        return sprlre2;
-    }
-
-    public sprlre cfr_renamed_575(sprtzd arg0) {
-        sprlre sprlre2 = new sprlre();
-        Object v = this.cfr_renamed_4.get(arg0);
-        if (v instanceof Vector) {
-            Enumeration enumeration;
-            Enumeration enumeration2 = enumeration = ((Vector)v).elements();
-            while (enumeration2.hasMoreElements()) {
-                sprlre2.cfr_renamed_49((sprche)enumeration.nextElement());
-                enumeration2 = enumeration;
-            }
-        } else if (v != null) {
-            sprlre2.cfr_renamed_49((sprche)v);
-        }
-        return sprlre2;
-    }
-
-    public sprvte cfr_renamed_4842(sprtzd arg0, spra arg1) {
-        sprvte sprvte2 = new sprvte(this.cfr_renamed_4);
-        sprtzd sprtzd2 = arg0;
-        sprtzd sprtzd3 = arg0;
-        sprvte2.cfr_renamed_4840(sprtzd3, new sprche(sprtzd3, new sprcwe(arg1)));
-        return sprvte2;
-    }
-
-    /*
-     * WARNING - void declaration
-     */
-    public sprvte(sprlre sprlre2) {
-        void arg0;
-        int n;
-        sprvte sprvte2 = this;
-        sprvte2.cfr_renamed_4 = new Hashtable();
-        int n2 = n = 0;
-        while (n2 != arg0.cfr_renamed_84()) {
-            sprche sprche2 = sprche.cfr_renamed_23(arg0.cfr_renamed_576(n));
-            this.cfr_renamed_4840(sprche2.cfr_renamed_204(), sprche2);
-            n2 = ++n;
-        }
-    }
-
-    public sprche cfr_renamed_625(sprtzd arg0) {
-        Object v = this.cfr_renamed_4.get(arg0);
-        if (v instanceof Vector) {
-            return (sprche)((Vector)v).elementAt(0);
-        }
-        return (sprche)v;
-    }
-
-    public sprtre cfr_renamed_568() {
-        return new sprtre(this.cfr_renamed_3968());
-    }
-
-    public int cfr_renamed_84() {
-        int n = 0;
-        Enumeration enumeration = this.cfr_renamed_4.elements();
-        while (enumeration.hasMoreElements()) {
-            Object v = enumeration.nextElement();
-            if (v instanceof Vector) {
-                n += ((Vector)v).size();
-                continue;
-            }
-            ++n;
-        }
-        return n;
-    }
-
-    public sprvte cfr_renamed_4843(sprtzd arg0) {
-        sprvte sprvte2 = new sprvte(this.cfr_renamed_4);
-        sprvte2.cfr_renamed_4.remove(arg0);
-        return sprvte2;
-    }
-
-    public sprvte(sprtre arg0) {
-        this(sprere.cfr_renamed_23(arg0.cfr_renamed_119()));
-    }
-
-    public sprvte(Hashtable hashtable) {
-        sprvte sprvte2 = this;
-        this.cfr_renamed_4 = new Hashtable();
-        this.cfr_renamed_4 = this.cfr_renamed_4841(hashtable);
-    }
-
-    private /* synthetic */ void cfr_renamed_4840(sprtzd arg0, sprche arg1) {
-        sprvte sprvte2;
-        Vector<Object> vector;
-        Object v = this.cfr_renamed_4.get(arg0);
-        if (v == null) {
-            this.cfr_renamed_4.put(arg0, arg1);
-            return;
-        }
-        if (v instanceof sprche) {
-            vector = new Vector<Object>();
-            sprvte2 = this;
-            Vector<Object> vector2 = vector;
-            vector2.addElement(v);
-            vector2.addElement(arg1);
-        } else {
-            vector = (Vector<Object>)v;
-            sprvte2 = this;
-            vector.addElement(arg1);
-        }
-        sprvte2.cfr_renamed_4.put(arg0, vector);
-    }
-
-    public Hashtable cfr_renamed_4095() {
-        sprvte sprvte2 = this;
-        return sprvte2.cfr_renamed_4841(sprvte2.cfr_renamed_4);
-    }
-
-    /*
-     * WARNING - void declaration
-     */
-    public sprvte(sprere sprere2) {
-        void arg0;
-        int n;
-        sprvte sprvte2 = this;
-        sprvte2.cfr_renamed_4 = new Hashtable();
-        int n2 = n = 0;
-        while (n2 != arg0.cfr_renamed_84()) {
-            sprche sprche2 = sprche.cfr_renamed_23(arg0.cfr_renamed_85(n));
-            this.cfr_renamed_4840(sprche2.cfr_renamed_204(), sprche2);
-            n2 = ++n;
-        }
-    }
 }
-

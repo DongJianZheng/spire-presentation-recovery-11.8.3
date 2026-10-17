@@ -1,34 +1,29 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprpnl;
+public class spriql extends sprpnl {
+   public spriql(boolean i, int j, int k) {
+      super(5, (boolean)i, false, spr_u2046__u2476_/* $VF was: spr⁆⑶ */(j, k));
+   }
 
-public class spriql
-extends sprpnl {
-    public spriql(boolean arg0, int arg1, int arg2) {
-        super(5, arg0, false, spriql.cfr_renamed_11046(arg1, arg2));
-    }
+   public int spr_u2020__u2500_/* $VF was: spr†─ */() {
+      return this.spr_u203C_[1] & 0xFF;
+   }
 
-    private static /* synthetic */ byte[] cfr_renamed_11046(int arg0, int arg1) {
-        byte[] byArray;
-        byte[] byArray2 = byArray = new byte[2];
-        byArray2[0] = (byte)arg0;
-        byArray[1] = (byte)arg1;
-        return byArray2;
-    }
+   public int spr_u322F__u20E0__u224B_/* $VF was: spr㈯⃠≋ */() {
+      return this.spr_u203C_[0] & 0xFF;
+   }
 
-    public int cfr_renamed_11047() {
-        return this.cfr_renamed_2[1] & 0xFF;
-    }
+   public spriql(boolean i, boolean j, byte[] abyte) {
+      super(5, (boolean)i, (boolean)j, abyte);
+   }
 
-    public int cfr_renamed_6518() {
-        return this.cfr_renamed_2[0] & 0xFF;
-    }
-
-    public spriql(boolean arg0, boolean arg1, byte[] arg2) {
-        super(5, arg0, arg1, arg2);
-    }
+   private static byte[] spr_u2046__u2476_(int arg0, int arg1) {
+      byte[] recoveredValue0 = new byte[2];
+      byte[] recoveredValue1 = recoveredValue0;
+      byte recoveredValue2 = (byte)(arg0);
+      recoveredValue1[0] = recoveredValue2;
+      byte recoveredValue3 = (byte)(arg1);
+      recoveredValue1[1] = recoveredValue3;
+      return (byte[])(recoveredValue1);
+   }
 }
-

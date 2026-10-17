@@ -1,63 +1,63 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprbad;
-import com.spire.presentation.packages.sprtu;
 import java.security.spec.AlgorithmParameterSpec;
 
-public class sproai
-implements AlgorithmParameterSpec {
-    public static final String cfr_renamed_2 = "Ed448";
-    public static final String cfr_renamed_3 = "Ed25519";
-    private final String cfr_renamed_4;
+public class sproai implements AlgorithmParameterSpec {
+   public static final String spr_u203C_ = "Ed448";
+   public static final String spr_u201D_ = "Ed25519";
+   private final String spr_u2031_;
 
-    public static String cfr_renamed_9(String s) {
-        int n = s.length();
-        int n2 = n - 1;
-        char[] cArray = new char[n];
-        int n3 = (2 ^ 5) << 4 ^ 5 << 1;
-        int cfr_ignored_0 = (3 ^ 5) << 4 ^ (2 ^ 5);
-        int n4 = n2;
-        int n5 = 5 << 4 ^ (3 ^ 5) << 1;
-        while (n4 >= 0) {
-            int n6 = n2--;
-            cArray[n6] = (char)(s.charAt(n6) ^ n5);
-            if (n2 < 0) break;
-            int n7 = n2--;
-            cArray[n7] = (char)(s.charAt(n7) ^ n3);
-            n4 = n2;
-        }
-        return new String(cArray);
-    }
+   public static String spr_u2156__u201C_/* $VF was: spr⅖“ */(String s) {
+      int k1 = 5 << 4 ^ (3 ^ 5) << 1;
+      int l1 = (3 ^ 5) << 4 ^ 2 ^ 5;
+      int i2 = (2 ^ 5) << 4 ^ 5 << 1;
+      int j2 = s.length();
+      char[] achar1 = new char[j2];
+      boolean flag = true;
+      int j;
+      int i1 = j = j2 - 1;
+      char[] achar = achar1;
+      int k = i2;
+      int l = i1;
+      int i = k1;
 
-    public String cfr_renamed_9198() {
-        return this.cfr_renamed_4;
-    }
+      while (l >= 0) {
+         l1 = j;
+         int j1 = s.charAt(j);
+         j--;
+         achar[l1] = (char)(j1 ^ i);
+         if (j < 0) {
+            break;
+         }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sproai(String string) {
-        void arg0;
-        if (string.equalsIgnoreCase(cfr_renamed_3)) {
-            this.cfr_renamed_4 = cfr_renamed_3;
-            return;
-        }
-        if (arg0.equalsIgnoreCase(cfr_renamed_2)) {
-            this.cfr_renamed_4 = cfr_renamed_2;
-            return;
-        }
-        if (arg0.equals(sprtu.cfr_renamed_0.cfr_renamed_19())) {
-            this.cfr_renamed_4 = cfr_renamed_3;
-            return;
-        }
-        if (arg0.equals(sprtu.cfr_renamed_2.cfr_renamed_19())) {
-            this.cfr_renamed_4 = cfr_renamed_2;
-            return;
-        }
-        throw new IllegalArgumentException(new StringBuilder().insert(0, sprbad.cfr_renamed_9(")\u001e.\u0015?\u001f;\u001e5\n9\u0014|\u0013)\u0002*\u0015|\u001e=\u001d9J|")).append((String)arg0).toString());
-    }
+         j1 = j--;
+         achar[j1] = (char)(s.charAt(j1) ^ k);
+         l = j;
+      }
+
+      return new String(achar);
+   }
+
+   public String spr_u00AE__u233E_/* $VF was: spr®⌾ */() {
+      return this.spr_u2031_;
+   }
+
+   public sproai(String s) {
+      if (s.equalsIgnoreCase("Ed25519")) {
+         this.spr_u2031_ = "Ed25519";
+      } else if (s.equalsIgnoreCase("Ed448")) {
+         this.spr_u2031_ = "Ed448";
+      } else if (s.equals(sprtu.spr_u2020_.spr_u2539__u2018_/* $VF was: spr┹‘ */())) {
+         this.spr_u2031_ = "Ed25519";
+      } else if (s.equals(sprtu.spr_u203C_.spr_u2539__u2018_/* $VF was: spr┹‘ */())) {
+         this.spr_u2031_ = "Ed448";
+      } else {
+         throw new IllegalArgumentException(
+            new StringBuilder()
+               .insert(0, sprbad.spr_u2156__u201C_/* $VF was: spr⅖“ */(")\u001e.\u0015?\u001f;\u001e5\n9\u0014|\u0013)\u0002*\u0015|\u001e=\u001d9J|"))
+               .append(s)
+               .toString()
+         );
+      }
+   }
 }
-

@@ -1,44 +1,48 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprhgm;
-import com.spire.presentation.packages.spriol;
-import com.spire.presentation.packages.sprpsm;
-
 public class sprkpl {
-    private sprpsm cfr_renamed_4;
+   private sprpsm spr_u2031_;
 
-    public spriol cfr_renamed_4270() {
-        return new spriol(this.cfr_renamed_4.cfr_renamed_4281());
-    }
+   public spriol spr_u258E__u21A1_/* $VF was: spr▎↡ */() {
+      return new spriol(this.spr_u2031_.spr_u2592__u21C7_/* $VF was: spr▒⇇ */());
+   }
 
-    public static String cfr_renamed_9(String s) {
-        int n = s.length();
-        int n2 = n - 1;
-        char[] cArray = new char[n];
-        int n3 = 4 << 4;
-        int cfr_ignored_0 = 5 << 4 ^ (2 << 2 ^ 3);
-        int n4 = n2;
-        int n5 = 4 << 4 ^ 5 << 1;
-        while (n4 >= 0) {
-            int n6 = n2--;
-            cArray[n6] = (char)(s.charAt(n6) ^ n5);
-            if (n2 < 0) break;
-            int n7 = n2--;
-            cArray[n7] = (char)(s.charAt(n7) ^ n3);
-            n4 = n2;
-        }
-        return new String(cArray);
-    }
+   public static String spr_u2156__u201C_/* $VF was: spr⅖“ */(String s) {
+      int j1 = 5 << 4 ^ 2 << 2 ^ 3;
+      int k1 = 4 << 4 ^ 5 << 1;
+      int l1 = 4 << 4;
+      int i2 = s.length();
+      char[] achar1 = new char[i2];
+      boolean flag = true;
+      int j;
+      int l = j = i2 - 1;
+      char[] achar = achar1;
+      int k = l1;
+      j1 = l;
+      int i = k1;
 
-    public sprkpl(sprpsm sprpsm2) {
-        this.cfr_renamed_4 = sprpsm2;
-    }
+      while (j1 >= 0) {
+         k1 = j;
+         int i1 = s.charAt(j);
+         j--;
+         achar[k1] = (char)(i1 ^ i);
+         if (j < 0) {
+            break;
+         }
 
-    public sprhgm cfr_renamed_4282() {
-        return this.cfr_renamed_4.cfr_renamed_4282();
-    }
+         i1 = j--;
+         achar[i1] = (char)(s.charAt(i1) ^ k);
+         j1 = j;
+      }
+
+      return new String(achar);
+   }
+
+   public sprkpl(sprpsm sprpsm) {
+      this.spr_u2031_ = sprpsm;
+   }
+
+   public sprhgm spr_u2103__u21AE_/* $VF was: spr℃↮ */() {
+      return this.spr_u2031_.spr_u2103__u21AE_/* $VF was: spr℃↮ */();
+   }
 }
-

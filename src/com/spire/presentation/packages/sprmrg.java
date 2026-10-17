@@ -1,74 +1,64 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprcyg;
-import com.spire.presentation.packages.sprkhi;
-import com.spire.presentation.packages.sprlyg;
-import com.spire.presentation.packages.sprrul;
-import com.spire.presentation.packages.sprth;
-import com.spire.presentation.packages.sprtqg;
-import com.spire.presentation.packages.sprxil;
 import java.security.Provider;
 
 public class sprmrg {
-    private sprcyg cfr_renamed_4;
+   private sprcyg spr_u2031_ = new sprcyg(new sprrul());
 
-    public sprmrg() {
-        sprmrg sprmrg2 = this;
-        sprmrg2.cfr_renamed_4 = new sprcyg(new sprrul());
-    }
+   public sprmrg() {
+   }
 
-    public static /* synthetic */ sprcyg cfr_renamed_7985(sprmrg arg0) {
-        return arg0.cfr_renamed_4;
-    }
+   public sprmrg spr_u253B__u2042_/* $VF was: spr┻⁂ */(String s) {
+      this.spr_u2031_ = new sprcyg(new sprxil(s));
+      return this;
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprmrg cfr_renamed_1499(String string) {
-        void arg0;
-        this.cfr_renamed_4 = new sprcyg(new sprxil((String)arg0));
-        return this;
-    }
+   public sprth spr_u2535__u2013_/* $VF was: spr┵– */() throws sprtqg {
+      return new sprlyg(this);
+   }
 
-    public sprth cfr_renamed_1451() throws sprtqg {
-        return new sprlyg(this);
-    }
+   public sprmrg(sprcyg sprcyg) {
+      this.spr_u2031_ = sprcyg;
+   }
 
-    public sprmrg(sprcyg sprcyg2) {
-        sprmrg sprmrg2 = this;
-        this.cfr_renamed_4 = new sprcyg(new sprrul());
-        this.cfr_renamed_4 = sprcyg2;
-    }
+   public sprmrg spr_u3180__u2042_/* $VF was: sprㆀ⁂ */(Provider provider) {
+      this.spr_u2031_ = new sprcyg(new sprkhi(provider));
+      return this;
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprmrg cfr_renamed_1498(Provider provider) {
-        void arg0;
-        this.cfr_renamed_4 = new sprcyg(new sprkhi((Provider)arg0));
-        return this;
-    }
+   public static String spr_u2156__u201C_/* $VF was: spr⅖“ */(String s) {
+      int k1 = 4 << 4 ^ 4 << 1;
+      int l1 = (2 ^ 5) << 4 ^ 2 << 2 ^ 3;
+      int i2 = 1 << 3 ^ 2 ^ 5;
+      int j2 = s.length();
+      char[] achar1 = new char[j2];
+      boolean flag = true;
+      int j;
+      int i1 = j = j2 - 1;
+      char[] achar = achar1;
+      int k = i2;
+      int l = i1;
+      int i = k1;
 
-    public static String cfr_renamed_9(String s) {
-        int n = s.length();
-        int n2 = n - 1;
-        char[] cArray = new char[n];
-        int n3 = 1 << 3 ^ (2 ^ 5);
-        int cfr_ignored_0 = (2 ^ 5) << 4 ^ (2 << 2 ^ 3);
-        int n4 = n2;
-        int n5 = 4 << 4 ^ 4 << 1;
-        while (n4 >= 0) {
-            int n6 = n2--;
-            cArray[n6] = (char)(s.charAt(n6) ^ n5);
-            if (n2 < 0) break;
-            int n7 = n2--;
-            cArray[n7] = (char)(s.charAt(n7) ^ n3);
-            n4 = n2;
-        }
-        return new String(cArray);
-    }
+      while (l >= 0) {
+         l1 = j;
+         int j1 = s.charAt(j);
+         j--;
+         achar[l1] = (char)(j1 ^ i);
+         if (j < 0) {
+            break;
+         }
+
+         j1 = j--;
+         achar[j1] = (char)(s.charAt(j1) ^ k);
+         l = j;
+      }
+
+      return new String(achar);
+   }
+
+   public static com.spire.presentation.packages.sprcyg spr_u215C__u2326_(com.spire.presentation.packages.sprmrg arg0) {
+      com.spire.presentation.packages.sprcyg recoveredValue0 = arg0.spr_u2031_;
+      return recoveredValue0;
+   }
 }
-

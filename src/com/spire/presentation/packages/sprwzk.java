@@ -1,27 +1,18 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
 import java.io.IOException;
 
-public class sprwzk
-extends IOException {
-    private final Throwable cfr_renamed_3;
-    private static final long cfr_renamed_4 = 1L;
+public class sprwzk extends IOException {
+   private final Throwable spr_u201D_;
+   private static final long spr_u2031_ = 1L;
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprwzk(String string, Throwable throwable) {
-        super((String)arg0);
-        void arg0;
-        this.cfr_renamed_3 = throwable;
-    }
+   public sprwzk(String s, Throwable throwable) {
+      super(s);
+      this.spr_u201D_ = throwable;
+   }
 
-    @Override
-    public Throwable getCause() {
-        return this.cfr_renamed_3;
-    }
+   @Override
+   public Throwable getCause() {
+      return this.spr_u201D_;
+   }
 }
-

@@ -1,33 +1,23 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprooe;
-import com.spire.presentation.packages.sprzme;
+public class sprble extends sprooe {
+   public static final sprble spr_u201D_ = new sprble(1);
+   public static final sprble spr_u2031_ = new sprble(0);
 
-public class sprble
-extends sprooe {
-    public static final sprble cfr_renamed_3;
-    public static final sprble cfr_renamed_4;
+   public static sprble spr_u2449__u201D_/* $VF was: spr⑉” */(int i) {
+      if (i == 0) {
+         return spr_u2031_;
+      } else if (i == 1) {
+         return spr_u201D_;
+      } else {
+         throw new IllegalArgumentException(new StringBuilder().insert(0, sprzme.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u007fpapeid>|\u007ffko$*")).append(i).toString());
+      }
+   }
 
-    public static sprble cfr_renamed_279(int arg0) {
-        if (arg0 == 0) {
-            return cfr_renamed_4;
-        }
-        if (arg0 == 1) {
-            return cfr_renamed_3;
-        }
-        throw new IllegalArgumentException(new StringBuilder().insert(0, sprzme.cfr_renamed_9("\u007fpapeid>|\u007ffko$*")).append(arg0).toString());
-    }
 
-    static {
-        cfr_renamed_4 = new sprble(0);
-        cfr_renamed_3 = new sprble(1);
-    }
-
-    private /* synthetic */ sprble(int arg0) {
-        super(arg0);
-    }
+   private sprble(int arg0) {
+      long recoveredValue0 = (long)(arg0);
+      super((long)(recoveredValue0));
+      return;
+   }
 }
-

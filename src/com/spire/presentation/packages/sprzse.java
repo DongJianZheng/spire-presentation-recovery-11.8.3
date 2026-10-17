@@ -1,82 +1,85 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprkwe;
-import com.spire.presentation.packages.sprwf;
 import java.io.IOException;
 import java.io.InputStream;
 
-public class sprzse
-extends InputStream {
-    private InputStream cfr_renamed_2;
-    private final sprkwe cfr_renamed_3;
-    private boolean cfr_renamed_4;
+public class sprzse extends InputStream {
+   private InputStream spr_u203C_;
+   private final sprkwe spr_u201D_;
+   private boolean spr_u2031_ = true;
 
-    @Override
-    public int read(byte[] arg0, int arg1, int arg2) throws IOException {
-        if (this.cfr_renamed_2 == null) {
-            if (!this.cfr_renamed_4) {
-                return -1;
-            }
-            sprwf sprwf2 = (sprwf)this.cfr_renamed_3.cfr_renamed_24();
-            if (sprwf2 == null) {
-                return -1;
-            }
-            this.cfr_renamed_4 = false;
-            this.cfr_renamed_2 = sprwf2.cfr_renamed_698();
-        }
-        int n = 0;
-        while (true) {
-            int n2;
-            if ((n2 = this.cfr_renamed_2.read(arg0, arg1 + n, arg2 - n)) >= 0) {
-                if ((n += n2) != arg2) continue;
-                return n;
-            }
-            sprwf sprwf3 = (sprwf)this.cfr_renamed_3.cfr_renamed_24();
-            if (sprwf3 == null) {
-                this.cfr_renamed_2 = null;
-                if (n < 1) {
-                    return -1;
-                }
-                return n;
-            }
-            this.cfr_renamed_2 = sprwf3.cfr_renamed_698();
-        }
-    }
+   @Override
+   public int read(byte[] abyte, int i, int j) throws IOException {
+      if (this.spr_u203C_ == null) {
+         if (!this.spr_u2031_) {
+            return -1;
+         }
 
-    @Override
-    public int read() throws IOException {
-        if (this.cfr_renamed_2 == null) {
-            if (!this.cfr_renamed_4) {
-                return -1;
-            }
-            sprwf sprwf2 = (sprwf)this.cfr_renamed_3.cfr_renamed_24();
-            if (sprwf2 == null) {
-                return -1;
-            }
-            this.cfr_renamed_4 = false;
-            this.cfr_renamed_2 = sprwf2.cfr_renamed_698();
-        }
-        sprzse sprzse2 = this;
-        int n;
-        while ((n = sprzse2.cfr_renamed_2.read()) < 0) {
-            sprwf sprwf3 = (sprwf)this.cfr_renamed_3.cfr_renamed_24();
-            if (sprwf3 == null) {
-                this.cfr_renamed_2 = null;
-                return -1;
-            }
-            sprzse2 = this;
-            this.cfr_renamed_2 = sprwf3.cfr_renamed_698();
-        }
-        return n;
-    }
+         sprwf sprwfx;
+         if ((sprwfx = (sprwf)this.spr_u201D_.spr_u2500__uFEFF__u2014_/* $VF was: spr─﻿— */()) == null) {
+            return -1;
+         }
 
-    public sprzse(sprkwe sprkwe2) {
-        sprzse sprzse2 = this;
-        sprzse2.cfr_renamed_4 = true;
-        sprzse2.cfr_renamed_3 = sprkwe2;
-    }
+         this.spr_u2031_ = false;
+         this.spr_u203C_ = sprwfx.spr_u2578__uFEFF__u2014_/* $VF was: spr╸﻿— */();
+      }
+
+      int l = 0;
+
+      int k;
+      do {
+         while ((k = this.spr_u203C_.read(abyte, i + l, j - l)) < 0) {
+            sprwf sprwf;
+            if ((sprwf = (sprwf)this.spr_u201D_.spr_u2500__uFEFF__u2014_/* $VF was: spr─﻿— */()) == null) {
+               this.spr_u203C_ = null;
+               if (l < 1) {
+                  return -1;
+               }
+
+               return l;
+            }
+
+            this.spr_u203C_ = sprwf.spr_u2578__uFEFF__u2014_/* $VF was: spr╸﻿— */();
+         }
+      } while ((l += k) != j);
+
+      return l;
+   }
+
+   @Override
+   public int read() throws IOException {
+      if (this.spr_u203C_ == null) {
+         if (!this.spr_u2031_) {
+            return -1;
+         }
+
+         sprwf sprwfx;
+         if ((sprwfx = (sprwf)this.spr_u201D_.spr_u2500__uFEFF__u2014_/* $VF was: spr─﻿— */()) == null) {
+            return -1;
+         }
+
+         this.spr_u2031_ = false;
+         this.spr_u203C_ = sprwfx.spr_u2578__uFEFF__u2014_/* $VF was: spr╸﻿— */();
+      }
+
+      sprzse sprzse = this;
+
+      int i;
+      while ((i = sprzse.spr_u203C_.read()) < 0) {
+         sprwf sprwf;
+         if ((sprwf = (sprwf)this.spr_u201D_.spr_u2500__uFEFF__u2014_/* $VF was: spr─﻿— */()) == null) {
+            this.spr_u203C_ = null;
+            return -1;
+         }
+
+         sprzse = this;
+         this.spr_u203C_ = sprwf.spr_u2578__uFEFF__u2014_/* $VF was: spr╸﻿— */();
+      }
+
+      return i;
+   }
+
+   public sprzse(sprkwe sprkwe) {
+      this.spr_u201D_ = sprkwe;
+   }
 }
-

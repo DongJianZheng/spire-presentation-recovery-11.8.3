@@ -1,12 +1,5 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprnhl;
-import com.spire.presentation.packages.sprpgd;
-import com.spire.presentation.packages.sprvnd;
-import com.spire.presentation.packages.spryvd;
 import java.security.AlgorithmParameterGeneratorSpi;
 import java.security.AlgorithmParameters;
 import java.security.InvalidAlgorithmParameterException;
@@ -15,69 +8,49 @@ import java.security.spec.AlgorithmParameterSpec;
 import javax.crypto.spec.DHGenParameterSpec;
 import javax.crypto.spec.DHParameterSpec;
 
-public class sprjnc
-extends AlgorithmParameterGeneratorSpi {
-    public SecureRandom cfr_renamed_2;
-    public int cfr_renamed_3;
-    private int cfr_renamed_4;
+public class sprjnc extends AlgorithmParameterGeneratorSpi {
+   public SecureRandom spr_u203C_;
+   public int spr_u201D_ = 1024;
+   private int spr_u2031_ = 0;
 
-    @Override
-    public void engineInit(AlgorithmParameterSpec arg0, SecureRandom arg1) throws InvalidAlgorithmParameterException {
-        if (!(arg0 instanceof DHGenParameterSpec)) {
-            throw new InvalidAlgorithmParameterException(spryvd.cfr_renamed_9("\u0019I}q<s<l8u8s}f8o8s<u2s}s8p(h/d.!<!\u0019I\u001ad3Q<s<l8u8s\u000eq8b}g2s}h3h)h<m4r<u4n3"));
-        }
-        DHGenParameterSpec dHGenParameterSpec = (DHGenParameterSpec)arg0;
-        sprjnc sprjnc2 = this;
-        DHGenParameterSpec dHGenParameterSpec2 = dHGenParameterSpec;
-        this.cfr_renamed_3 = dHGenParameterSpec2.getPrimeSize();
-        sprjnc2.cfr_renamed_4 = dHGenParameterSpec2.getExponentSize();
-        sprjnc2.cfr_renamed_2 = arg1;
-    }
+   @Override
+   public void engineInit(AlgorithmParameterSpec algorithmparameterspec, SecureRandom securerandom) throws InvalidAlgorithmParameterException {
+      if (!(algorithmparameterspec instanceof DHGenParameterSpec)) {
+         throw new InvalidAlgorithmParameterException(
+            spryvd.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u0019I}q<s<l8u8s}f8o8s<u2s}s8p(h/d.!<!\u0019I\u001ad3Q<s<l8u8s\u000eq8b}g2s}h3h)h<m4r<u4n3")
+         );
+      }
 
-    /*
-     * WARNING - void declaration
-     */
-    @Override
-    public void engineInit(int n, SecureRandom secureRandom) {
-        void arg0;
-        sprjnc sprjnc2 = this;
-        sprjnc2.cfr_renamed_3 = arg0;
-        sprjnc2.cfr_renamed_2 = secureRandom;
-    }
+      DHGenParameterSpec dhgenparameterspec = (DHGenParameterSpec)algorithmparameterspec;
+      this.spr_u201D_ = dhgenparameterspec.getPrimeSize();
+      this.spr_u2031_ = dhgenparameterspec.getExponentSize();
+      this.spr_u203C_ = securerandom;
+   }
 
-    /*
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    @Override
-    public AlgorithmParameters engineGenerateParameters() {
-        sprvnd sprvnd2;
-        sprvnd sprvnd3 = new sprvnd();
-        if (this.cfr_renamed_2 != null) {
-            sprvnd sprvnd4 = sprvnd3;
-            sprvnd2 = sprvnd4;
-            sprvnd4.cfr_renamed_2492(this.cfr_renamed_3, 20, this.cfr_renamed_2);
-        } else {
-            sprvnd sprvnd5 = sprvnd3;
-            sprvnd2 = sprvnd5;
-            sprvnd5.cfr_renamed_2492(this.cfr_renamed_3, 20, new SecureRandom());
-        }
-        sprpgd sprpgd2 = sprvnd2.cfr_renamed_2493();
-        try {
-            AlgorithmParameters algorithmParameters = AlgorithmParameters.getInstance(sprnhl.cfr_renamed_9("]5_8u8t"), "BC");
-            algorithmParameters.init(new DHParameterSpec(sprpgd2.cfr_renamed_1155(), sprpgd2.cfr_renamed_1145(), this.cfr_renamed_4));
-            return algorithmParameters;
-        }
-        catch (Exception exception) {
-            throw new RuntimeException(exception.getMessage());
-        }
-    }
+   @Override
+   public void engineInit(int i, SecureRandom securerandom) {
+      this.spr_u201D_ = i;
+      this.spr_u203C_ = securerandom;
+   }
 
-    public sprjnc() {
-        sprjnc sprjnc2 = this;
-        sprjnc2.cfr_renamed_3 = 1024;
-        sprjnc2.cfr_renamed_4 = 0;
-    }
+   @Override
+   public AlgorithmParameters engineGenerateParameters() {
+      sprvnd sprvndx = new sprvnd();
+      sprvnd sprvndx__local39_14 = sprvndx;
+      if (this.spr_u203C_ != null) {
+         sprvndx__local39_14.spr_u2532__uFE3C_/* $VF was: spr┲︼ */(this.spr_u201D_, 20, this.spr_u203C_);
+      } else {
+         sprvndx__local39_14.spr_u2532__uFE3C_/* $VF was: spr┲︼ */(this.spr_u201D_, 20, new SecureRandom());
+      }
+
+      sprpgd sprpgd = sprvndx__local39_14.spr_u2580__uFE3B_/* $VF was: spr▀︻ */();
+
+      try {
+         AlgorithmParameters algorithmparameters = AlgorithmParameters.getInstance(sprnhl.spr_u2156__u201C_/* $VF was: spr⅖“ */("]5_8u8t"), "BC");
+         algorithmparameters.init(new DHParameterSpec(sprpgd.spr_u2523__u2046_/* $VF was: spr┣⁆ */(), sprpgd.spr_u2584__u2020_/* $VF was: spr▄† */(), this.spr_u2031_));
+         return algorithmparameters;
+      } catch (Exception exception) {
+         throw new RuntimeException(exception.getMessage());
+      }
+   }
 }
-

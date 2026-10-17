@@ -1,80 +1,61 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.spretc;
-import com.spire.presentation.packages.sprgrn;
-import com.spire.presentation.packages.sprovja;
-import com.spire.presentation.packages.sprtea;
-import com.spire.presentation.packages.sprvq;
-import com.spire.presentation.packages.sprwvn;
 import java.util.Iterator;
 
 @sprtea
-public abstract class sprkon
-implements sprvq {
-    private sprwvn cfr_renamed_3;
-    private sprvq cfr_renamed_4;
+public abstract class sprkon implements sprvq {
+   private sprwvn spr_u201D_ = new sprwvn();
+   private sprvq spr_u2031_;
 
-    public int cfr_renamed_13933(sprvq arg0) {
-        sprkon sprkon2 = this;
-        arg0.cfr_renamed_13934(sprkon2);
-        return sprovja.cfr_renamed_11658(sprkon2.cfr_renamed_3, arg0);
-    }
+   public int spr_u201C__u2509_/* $VF was: spr“┉ */(sprvq sprvq) {
+      sprvq.spr_u2103__u00AC_/* $VF was: spr℃¬ */(this);
+      return sprovja.spr_u2122__u2446__uFEFF__u2014_/* $VF was: spr™⑆﻿— */(this.spr_u201D_, sprvq);
+   }
 
-    public sprvq cfr_renamed_576(int arg0) {
-        return (sprvq)this.cfr_renamed_3.get(arg0);
-    }
+   public sprvq spr_u2534_/* $VF was: spr┴ */(int i) {
+      return (sprvq)this.spr_u201D_.get(i);
+   }
 
-    public int cfr_renamed_13935(sprvq arg0) {
-        return this.cfr_renamed_3.indexOf(arg0);
-    }
+   public int spr_u2155__u2508_/* $VF was: spr⅕┈ */(sprvq sprvq) {
+      return this.spr_u201D_.indexOf(sprvq);
+   }
 
-    @Override
-    public void cfr_renamed_13928(sprgrn arg0) {
-        Iterator iterator;
-        Iterator iterator2 = iterator = this.cfr_renamed_3.iterator();
-        while (iterator2.hasNext()) {
-            ((sprvq)iterator.next()).cfr_renamed_13928(arg0);
-            iterator2 = iterator;
-        }
-    }
+   @Override
+   public void spr_u2547__u00AC_/* $VF was: spr╇¬ */(sprgrn sprgrn) {
+      Iterator iterator;
+      for (Iterator iterator1 = iterator = this.spr_u201D_.iterator(); iterator1.hasNext(); iterator1 = iterator) {
+         ((sprvq)iterator.next()).spr_u2547__u00AC_/* $VF was: spr╇¬ */(sprgrn);
+      }
+   }
 
-    public void cfr_renamed_722() {
-        this.cfr_renamed_3.clear();
-    }
+   public void spr_u222D_/* $VF was: spr∭ */() {
+      this.spr_u201D_.clear();
+   }
 
-    @Override
-    public sprvq cfr_renamed_13936() {
-        return this.cfr_renamed_4;
-    }
+   @Override
+   public sprvq spr_u253F__u00AC_/* $VF was: spr┿¬ */() {
+      return this.spr_u2031_;
+   }
 
-    public void cfr_renamed_12148(int arg0) {
-        if (0 > arg0 || arg0 >= this.cfr_renamed_3.size()) {
-            throw new IllegalArgumentException(spretc.cfr_renamed_9("3x\u0011x\u000e|\u0017|\u00119\rx\u000e|Y9\nw\u0007|\u001b"));
-        }
-        this.cfr_renamed_3.remove(arg0);
-    }
+   public void spr_u233B__u00A9_/* $VF was: spr⌻© */(int i) {
+      if (0 <= i && i < this.spr_u201D_.size()) {
+         this.spr_u201D_.remove(i);
+      } else {
+         throw new IllegalArgumentException(spretc.spr_u2156__u201C_/* $VF was: spr⅖“ */("3x\u0011x\u000e|\u0017|\u00119\rx\u000e|Y9\nw\u0007|\u001b"));
+      }
+   }
 
-    public int cfr_renamed_11861() {
-        return this.cfr_renamed_3.size();
-    }
+   public int spr_u2593__u00AC_/* $VF was: spr▓¬ */() {
+      return this.spr_u201D_.size();
+   }
 
-    @Override
-    public void cfr_renamed_13934(sprvq arg0) {
-        this.cfr_renamed_4 = arg0;
-    }
+   @Override
+   public void spr_u2103__u00AC_/* $VF was: spr℃¬ */(sprvq sprvq) {
+      this.spr_u2031_ = sprvq;
+   }
 
-    public void cfr_renamed_13937(int arg0, sprvq arg1) {
-        sprkon sprkon2 = this;
-        arg1.cfr_renamed_13934(sprkon2);
-        sprkon2.cfr_renamed_3.add(arg0, arg1);
-    }
-
-    public sprkon() {
-        sprkon sprkon2 = this;
-        sprkon2.cfr_renamed_3 = new sprwvn();
-    }
+   public void spr_u2585__u2509_/* $VF was: spr▅┉ */(int i, sprvq sprvq) {
+      sprvq.spr_u2103__u00AC_/* $VF was: spr℃¬ */(this);
+      this.spr_u201D_.add(i, sprvq);
+   }
 }
-

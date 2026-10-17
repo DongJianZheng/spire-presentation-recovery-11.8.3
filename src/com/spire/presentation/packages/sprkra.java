@@ -1,97 +1,79 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.spra;
-import com.spire.presentation.packages.sprbcq;
-import com.spire.presentation.packages.spreen;
-import com.spire.presentation.packages.sprgle;
-import com.spire.presentation.packages.sprope;
-import com.spire.presentation.packages.sprpve;
-import com.spire.presentation.packages.sprrnr;
-import com.spire.presentation.packages.sprrqe;
-import com.spire.presentation.packages.sprvva;
 import java.io.ByteArrayOutputStream;
 import java.io.IOException;
 
-public abstract class sprkra
-implements spra {
-    public static boolean cfr_renamed_4659(Object arg0, int arg1) {
-        return arg0 instanceof byte[] && ((byte[])arg0)[0] == arg1;
-    }
+public abstract class sprkra implements spra {
+   public static boolean spr_u257C__u2019_/* $VF was: spr╼’ */(Object object, int i) {
+      return object instanceof byte[] && ((byte[])object)[0] == i;
+   }
 
-    public int hashCode() {
-        return this.cfr_renamed_119().hashCode();
-    }
+   @Override
+   public int hashCode() {
+      return this.spr_u201C_/* $VF was: spr“ */().hashCode();
+   }
 
-    public byte[] cfr_renamed_91() throws IOException {
-        ByteArrayOutputStream byteArrayOutputStream = new ByteArrayOutputStream();
-        new sprope(byteArrayOutputStream).cfr_renamed_2149(this);
-        return byteArrayOutputStream.toByteArray();
-    }
+   public byte[] spr_u2018_/* $VF was: spr‘ */() throws IOException {
+      ByteArrayOutputStream bytearrayoutputstream = new ByteArrayOutputStream();
+      new sprope(bytearrayoutputstream).spr_u2158__u21C6_/* $VF was: spr⅘⇆ */(this);
+      return bytearrayoutputstream.toByteArray();
+   }
 
-    @Override
-    public abstract sprvva cfr_renamed_119();
+   @Override
+   public abstract sprvva spr_u201C_/* $VF was: spr“ */();
 
-    public sprvva cfr_renamed_94() {
-        return this.cfr_renamed_119();
-    }
+   /** @deprecated */
+   public sprvva spr_u222E__u201C_/* $VF was: spr∮“ */() {
+      return this.spr_u201C_/* $VF was: spr“ */();
+   }
 
-    /*
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    public static sprkra cfr_renamed_184(byte[] arg0) throws Exception {
-        try {
-            sprgle sprgle2 = new sprgle(arg0);
-            return sprgle2.cfr_renamed_24();
-        }
-        catch (ClassCastException classCastException) {
-            throw new IOException(sprbcq.cfr_renamed_9("\u00141\u0019>\u0018$W\"\u00123\u00187\u00199\u00045W?\u0015:\u00123\u0003p\u001e>W2\u000e$\u0012p\u0016\"\u00051\u000e"));
-        }
-    }
+   public static sprkra spr_u25D1__u2019_/* $VF was: spr◑’ */(byte[] abyte) throws Exception {
+      try {
+         return new sprgle(abyte).spr_u2500__uFEFF__u2014_/* $VF was: spr─﻿— */();
+      } catch (ClassCastException classcastexception) {
+         throw new IOException(
+            sprbcq.spr_u2156__u201C_/* $VF was: spr⅖“ */(
+               "\u00141\u0019>\u0018$W\"\u00123\u00187\u00199\u00045W?\u0015:\u00123\u0003p\u001e>W2\u000e$\u0012p\u0016\"\u00051\u000e"
+            )
+         );
+      }
+   }
 
-    public byte[] cfr_renamed_104(String arg0) throws IOException {
-        if (arg0.equals("DER")) {
-            ByteArrayOutputStream byteArrayOutputStream = new ByteArrayOutputStream();
-            sprpve sprpve2 = new sprpve(byteArrayOutputStream);
-            sprpve2.cfr_renamed_2149(this);
-            return byteArrayOutputStream.toByteArray();
-        }
-        if (arg0.equals("DL")) {
-            ByteArrayOutputStream byteArrayOutputStream = new ByteArrayOutputStream();
-            sprrqe sprrqe2 = new sprrqe(byteArrayOutputStream);
-            sprrqe2.cfr_renamed_2149(this);
-            return byteArrayOutputStream.toByteArray();
-        }
-        return this.cfr_renamed_91();
-    }
+   public byte[] spr_u2339__u201C_/* $VF was: spr⌹“ */(String s) throws IOException {
+      if (s.equals("DER")) {
+         ByteArrayOutputStream bytearrayoutputstream1 = new ByteArrayOutputStream();
+         sprpve sprpve = new sprpve(bytearrayoutputstream1);
+         sprpve.spr_u2158__u21C6_/* $VF was: spr⅘⇆ */(this);
+         return bytearrayoutputstream1.toByteArray();
+      } else if (s.equals("DL")) {
+         ByteArrayOutputStream bytearrayoutputstream = new ByteArrayOutputStream();
+         sprrqe sprrqe = new sprrqe(bytearrayoutputstream);
+         sprrqe.spr_u2158__u21C6_/* $VF was: spr⅘⇆ */(this);
+         return bytearrayoutputstream.toByteArray();
+      } else {
+         return this.spr_u2018_/* $VF was: spr‘ */();
+      }
+   }
 
-    /*
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    public static sprkra cfr_renamed_4930(spreen arg0) throws Exception {
-        try {
-            return new sprgle(arg0.cfr_renamed_4931()).cfr_renamed_24();
-        }
-        catch (ClassCastException classCastException) {
-            throw new IOException(sprrnr.cfr_renamed_9("&O+@*Ze\\ M*I+G6KeA'D M1\u000e,@e]1\\ O("));
-        }
-    }
+   public static sprkra spr_u21C7__u201C_/* $VF was: spr⇇“ */(spreen spreen) throws Exception {
+      try {
+         return new sprgle(spreen.spr_u2541__u2502_/* $VF was: spr╁│ */()).spr_u2500__uFEFF__u2014_/* $VF was: spr─﻿— */();
+      } catch (ClassCastException classcastexception) {
+         throw new IOException(sprrnr.spr_u2156__u201C_/* $VF was: spr⅖“ */("&O+@*Ze\\ M*I+G6KeA'D M1\u000e,@e]1\\ O("));
+      }
+   }
 
-    public boolean equals(Object arg0) {
-        if (this == arg0) {
-            return true;
-        }
-        if (!(arg0 instanceof spra)) {
-            return false;
-        }
-        spra spra2 = (spra)arg0;
-        return this.cfr_renamed_119().equals(spra2.cfr_renamed_119());
-    }
+   @Override
+   public boolean equals(Object object) {
+      if (this == object) {
+         return true;
+      }
+
+      if (!(object instanceof spra)) {
+         return false;
+      }
+
+      spra spra = (spra)object;
+      return this.spr_u201C_/* $VF was: spr“ */().equals(spra.spr_u201C_/* $VF was: spr“ */());
+   }
 }
-

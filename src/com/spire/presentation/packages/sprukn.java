@@ -1,167 +1,149 @@
-/*
- * Decompiled with CFR 0.152.
- * 
- * Could not load the following classes:
- *  com.sun.jna.Pointer
- *  com.sun.jna.ptr.IntByReference
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprcln;
-import com.spire.presentation.packages.spreica;
-import com.spire.presentation.packages.sprfu;
-import com.spire.presentation.packages.sprkyja;
-import com.spire.presentation.packages.sprnjn;
-import com.spire.presentation.packages.sprquha;
-import com.spire.presentation.packages.sprskn;
-import com.spire.presentation.packages.sprsrn;
-import com.spire.presentation.packages.sprtea;
-import com.spire.presentation.packages.sprvin;
-import com.spire.presentation.packages.spryon;
 import com.sun.jna.Pointer;
 import com.sun.jna.ptr.IntByReference;
 
 @sprtea
-public class sprukn
-extends sprcln {
-    private sprukn cfr_renamed_2;
-    private sprsrn cfr_renamed_3;
-    private final int cfr_renamed_4 = 128;
+public class sprukn extends sprcln {
+   private sprukn spr_u203C_;
+   private sprsrn spr_u201D_;
+   private final int spr_u2031_ = 128;
 
-    @Override
-    public void cfr_renamed_11540(boolean arg0) {
-        super.cfr_renamed_11540(arg0);
-    }
+   @Override
+   public void spr_u257A__u2502_/* $VF was: spr╺│ */(boolean i) {
+      super.spr_u257A__u2502_/* $VF was: spr╺│ */((boolean)i);
+   }
 
-    public void cfr_renamed_12987() {
-        sprfu.cfr_renamed_4.hb_ot_font_set_funcs(this.cfr_renamed_12977());
-    }
+   public void spr_u2509__u2506_/* $VF was: spr┉┆ */() {
+      sprfu.spr_u2031_.hb_ot_font_set_funcs(this.spr_u2157__u00AC_/* $VF was: spr⅗¬ */());
+   }
 
-    public sprukn cfr_renamed_8155() {
-        return this.cfr_renamed_2;
-    }
+   public sprukn spr_u222F__u2026_/* $VF was: spr∯… */() {
+      return this.spr_u203C_;
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprukn(sprukn sprukn2) {
-        super(Pointer.NULL);
-        void arg0;
-        if (sprukn2 == null) {
-            throw new sprkyja("parent");
-        }
-        if (arg0.cfr_renamed_12977() == Pointer.NULL) {
-            throw new sprquha("Handle");
-        }
-        this.cfr_renamed_2 = arg0;
-        this.cfr_renamed_12973(sprfu.cfr_renamed_4.hb_font_create_sub_font(arg0.cfr_renamed_12977()));
-        sprukn sprukn3 = this;
-        this.cfr_renamed_3 = new sprsrn(this.cfr_renamed_12977());
-    }
+   public sprukn(sprukn sprukn) {
+      super(Pointer.NULL);
+      if (sprukn == null) {
+         throw new sprkyja("parent");
+      }
 
-    public boolean cfr_renamed_12988(int arg0, int arg1, int arg2, int[] arg3, int[] arg4) {
-        IntByReference intByReference = new IntByReference(arg3[0]);
-        IntByReference intByReference2 = new IntByReference(arg4[0]);
-        arg3[0] = intByReference.getValue();
-        arg4[0] = intByReference2.getValue();
-        return sprfu.cfr_renamed_4.hb_font_get_glyph_contour_point_for_origin(this.cfr_renamed_12977(), arg0, arg1, arg2, intByReference, intByReference2);
-    }
+      if (sprukn.spr_u2157__u00AC_/* $VF was: spr⅗¬ */() == Pointer.NULL) {
+         throw new sprquha("Handle");
+      }
 
-    public int cfr_renamed_12989(int arg0) {
-        return sprfu.cfr_renamed_4.hb_font_get_glyph_h_advance(this.cfr_renamed_12977(), arg0);
-    }
+      this.spr_u203C_ = sprukn;
+      this.spr_u2122__u2507_/* $VF was: spr™┇ */(sprfu.spr_u2031_.hb_font_create_sub_font(sprukn.spr_u2157__u00AC_/* $VF was: spr⅗¬ */()));
+      this.spr_u201D_ = new sprsrn(this.spr_u2157__u00AC_/* $VF was: spr⅗¬ */());
+   }
 
-    public void cfr_renamed_12990(sprnjn arg0, sprskn[] arg1) {
-        this.cfr_renamed_12991(arg0, arg1, null);
-    }
+   public boolean spr_u233A__u2507_/* $VF was: spr⌺┇ */(int i, int j, int k, int[] aint, int[] aint1) {
+      IntByReference intbyreference = new IntByReference(aint[0]);
+      IntByReference intbyreference1 = new IntByReference(aint1[0]);
+      boolean flag = sprfu.spr_u2031_.hb_font_get_glyph_contour_point_for_origin(this.spr_u2157__u00AC_/* $VF was: spr⅗¬ */(), i, j, k, intbyreference, intbyreference1);
+      aint[0] = intbyreference.getValue();
+      aint1[0] = intbyreference1.getValue();
+      return flag;
+   }
 
-    public boolean cfr_renamed_12992(int arg0, int[] arg1, int[] arg2) {
-        IntByReference intByReference = new IntByReference(arg1[0]);
-        IntByReference intByReference2 = new IntByReference(arg2[0]);
-        boolean bl = false;
-        bl = sprfu.cfr_renamed_4.hb_font_get_glyph_h_origin(this.cfr_renamed_12977(), arg0, intByReference, intByReference2);
-        arg1[0] = intByReference.getValue();
-        arg2[0] = intByReference2.getValue();
-        return bl;
-    }
+   public int spr_u224B__u2506_/* $VF was: spr≋┆ */(int i) {
+      return sprfu.spr_u2031_.hb_font_get_glyph_h_advance(this.spr_u2157__u00AC_/* $VF was: spr⅗¬ */(), i);
+   }
 
-    public void cfr_renamed_12993(int arg0, int arg1, int[] arg2, int[] arg3) {
-        IntByReference intByReference = new IntByReference(arg2[0]);
-        IntByReference intByReference2 = new IntByReference(arg3[0]);
-        sprfu.cfr_renamed_4.hb_font_get_glyph_advance_for_direction(this.cfr_renamed_12977(), arg0, arg1, intByReference, intByReference2);
-        arg2[0] = intByReference.getValue();
-        arg3[0] = intByReference2.getValue();
-    }
+   public void spr_u21C7__u2507_/* $VF was: spr⇇┇ */(sprnjn sprnjn, sprskn[] asprskn) {
+      this.spr_u2502__u2506_/* $VF was: spr│┆ */(sprnjn, asprskn, null);
+   }
 
-    public void cfr_renamed_12991(sprnjn arg0, sprskn[] arg1, String[] arg2) {
-        Pointer pointer;
-        if (arg0 == null) {
-            throw new sprkyja("buffer");
-        }
-        if (arg0.cfr_renamed_12994() == 0) {
-            throw new spreica("Buffer's Direction must be valid.");
-        }
-        if (arg0.cfr_renamed_696() != 1) {
-            throw new spreica("Buffer's ContentType must of type Unicode.");
-        }
-        Pointer pointer2 = arg1 == null || arg1.length == 0 ? Pointer.NULL : sprcln.cfr_renamed_12975(arg1);
-        Pointer pointer3 = arg2 == null || arg2.length == 0 ? Pointer.NULL : Pointer.NULL;
-        try {
-            sprfu.cfr_renamed_4.hb_shape_full(this.cfr_renamed_12977(), arg0.cfr_renamed_12977(), pointer2, arg1 == null ? 0 : arg1.length, Pointer.NULL);
-            pointer = pointer2;
-        }
-        catch (Exception exception) {
+   public boolean spr_u00A9__u2507_/* $VF was: spr©┇ */(int i, int[] aint, int[] aint1) {
+      IntByReference intbyreference = new IntByReference(aint[0]);
+      IntByReference intbyreference1 = new IntByReference(aint1[0]);
+      boolean flag = false;
+      boolean flag1 = sprfu.spr_u2031_.hb_font_get_glyph_h_origin(this.spr_u2157__u00AC_/* $VF was: spr⅗¬ */(), i, intbyreference, intbyreference1);
+      aint[0] = intbyreference.getValue();
+      aint1[0] = intbyreference1.getValue();
+      return flag1;
+   }
+
+   public void spr_u2109__u2506_/* $VF was: spr℉┆ */(int i, int j, int[] aint, int[] aint1) {
+      IntByReference intbyreference = new IntByReference(aint[0]);
+      IntByReference intbyreference1 = new IntByReference(aint1[0]);
+      sprfu.spr_u2031_.hb_font_get_glyph_advance_for_direction(this.spr_u2157__u00AC_/* $VF was: spr⅗¬ */(), i, j, intbyreference, intbyreference1);
+      aint[0] = intbyreference.getValue();
+      aint1[0] = intbyreference1.getValue();
+   }
+
+   public void spr_u2502__u2506_/* $VF was: spr│┆ */(sprnjn sprnjn, sprskn[] asprskn, String[] astring) {
+      if (sprnjn == null) {
+         throw new sprkyja("buffer");
+      }
+
+      if (sprnjn.spr_u3181__u2506_/* $VF was: sprㆁ┆ */() == 0) {
+         throw new spreica("Buffer's Direction must be valid.");
+      }
+
+      if (sprnjn.spr_u322C__u20DD__uFEFF__u2014_/* $VF was: spr㈬⃝﻿— */() != 1) {
+         throw new spreica("Buffer's ContentType must of type Unicode.");
+      }
+
+      Pointer pointer = asprskn != null && asprskn.length != 0 ? sprcln.spr_u06E9__u2507_/* $VF was: spr۩┇ */(asprskn) : Pointer.NULL;
+      Pointer pointer1 = astring != null && astring.length != 0 ? Pointer.NULL : Pointer.NULL;
+
+      Pointer pointer2;
+      label42: {
+         try {
+            sprfu.spr_u2031_
+               .hb_shape_full(this.spr_u2157__u00AC_/* $VF was: spr⅗¬ */(), sprnjn.spr_u2157__u00AC_/* $VF was: spr⅗¬ */(), pointer, asprskn == null ? 0 : asprskn.length, Pointer.NULL);
+         } catch (Exception exception) {
             System.out.println(exception.getMessage());
-            pointer = pointer2;
-        }
-        if (pointer != Pointer.NULL) {
-            // empty if block
-        }
-        if (pointer3 != Pointer.NULL) {
-            // empty if block
-        }
-    }
+            pointer2 = pointer;
+            break label42;
+         }
 
-    public sprsrn cfr_renamed_12995() {
-        return this.cfr_renamed_3;
-    }
+         pointer2 = pointer;
+      }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprukn(sprvin sprvin2) {
-        super(Pointer.NULL);
-        void arg0;
-        if (sprvin2 == null) {
-            throw new sprkyja("face");
-        }
-        this.cfr_renamed_12973(sprfu.cfr_renamed_4.hb_font_create(arg0.cfr_renamed_12977()));
-        sprukn sprukn2 = this;
-        this.cfr_renamed_3 = new sprsrn(this.cfr_renamed_12977());
-    }
+      if (pointer2 != Pointer.NULL) {
+      }
 
-    public boolean cfr_renamed_12996(int arg0, int[] arg1, int[] arg2) {
-        IntByReference intByReference = new IntByReference(arg1[0]);
-        IntByReference intByReference2 = new IntByReference(arg2[0]);
-        arg1[0] = intByReference.getValue();
-        arg2[0] = intByReference2.getValue();
-        return sprfu.cfr_renamed_4.hb_font_get_glyph_v_origin(this.cfr_renamed_12977(), arg0, intByReference, intByReference2);
-    }
+      if (pointer1 != Pointer.NULL) {
+      }
+   }
 
-    public void cfr_renamed_12997() {
-        sprukn sprukn2 = this;
-        sprukn2.cfr_renamed_12973(sprfu.cfr_renamed_4.hb_font_reference(sprukn2.cfr_renamed_12977()));
-    }
+   public sprsrn spr_u2154__u2506_/* $VF was: spr⅔┆ */() {
+      return this.spr_u201D_;
+   }
 
-    @Override
-    public void cfr_renamed_12974() {
-        if (this.cfr_renamed_12977() != Pointer.NULL) {
-            sprfu.cfr_renamed_4.hb_font_destroy(this.cfr_renamed_12977());
-        }
-    }
+   public sprukn(sprvin sprvin) {
+      super(Pointer.NULL);
+      if (sprvin == null) {
+         throw new sprkyja("face");
+      }
 
-    public boolean cfr_renamed_12998(spryon arg0) {
-        return sprfu.cfr_renamed_4.hb_font_get_h_extents(this.cfr_renamed_12977(), arg0);
-    }
+      this.spr_u2122__u2507_/* $VF was: spr™┇ */(sprfu.spr_u2031_.hb_font_create(sprvin.spr_u2157__u00AC_/* $VF was: spr⅗¬ */()));
+      this.spr_u201D_ = new sprsrn(this.spr_u2157__u00AC_/* $VF was: spr⅗¬ */());
+   }
+
+   public boolean spr_u3180__u2506_/* $VF was: sprㆀ┆ */(int i, int[] aint, int[] aint1) {
+      IntByReference intbyreference = new IntByReference(aint[0]);
+      IntByReference intbyreference1 = new IntByReference(aint1[0]);
+      boolean flag = sprfu.spr_u2031_.hb_font_get_glyph_v_origin(this.spr_u2157__u00AC_/* $VF was: spr⅗¬ */(), i, intbyreference, intbyreference1);
+      aint[0] = intbyreference.getValue();
+      aint1[0] = intbyreference1.getValue();
+      return flag;
+   }
+
+   public void spr_u215C__u2506_/* $VF was: spr⅜┆ */() {
+      this.spr_u2122__u2507_/* $VF was: spr™┇ */(sprfu.spr_u2031_.hb_font_reference(this.spr_u2157__u00AC_/* $VF was: spr⅗¬ */()));
+   }
+
+   @Override
+   public void spr_u00A7__u2506_/* $VF was: spr§┆ */() {
+      if (this.spr_u2157__u00AC_/* $VF was: spr⅗¬ */() != Pointer.NULL) {
+         sprfu.spr_u2031_.hb_font_destroy(this.spr_u2157__u00AC_/* $VF was: spr⅗¬ */());
+      }
+   }
+
+   public boolean spr_u203B__u2506_/* $VF was: spr※┆ */(spryon spryon) {
+      return sprfu.spr_u2031_.hb_font_get_h_extents(this.spr_u2157__u00AC_/* $VF was: spr⅗¬ */(), spryon);
+   }
 }
-

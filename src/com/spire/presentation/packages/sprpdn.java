@@ -1,40 +1,28 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprtea;
-import com.spire.presentation.packages.sprvzm;
-import com.spire.presentation.packages.spryzm;
-
 @sprtea
-public class sprpdn
-extends spryzm {
-    @sprtea
-    public static sprpdn cfr_renamed_11634(String arg0) {
-        return new sprpdn(arg0, 2);
-    }
+public class sprpdn extends spryzm {
+   @sprtea
+   private sprpdn(String name, int value) { super(name, value); }
 
-    @sprtea
-    public static sprpdn cfr_renamed_11739(String arg0, sprvzm arg1, int arg2) {
-        sprpdn sprpdn2;
-        sprpdn sprpdn3 = sprpdn2 = new sprpdn(arg0, 1);
-        sprpdn3.cfr_renamed_11621(arg2);
-        sprpdn3.cfr_renamed_11623(arg1);
-        return sprpdn3;
-    }
+   public static sprpdn spr_u215E__u2504_/* $VF was: spr⅞┄ */(String s) {
+      return new sprpdn(s, 2);
+   }
 
-    private /* synthetic */ sprpdn(String arg0, int arg1) {
-        super(arg0, arg1);
-    }
+   @sprtea
+   public static sprpdn spr_u2506__u2505_/* $VF was: spr┆┅ */(String s, sprvzm sprvzm, int i) {
+      sprpdn sprpdn = new sprpdn(s, 1);
+      sprpdn.spr_u232B__u2505_/* $VF was: spr⌫┅ */(i);
+      sprpdn.spr_u2593__u2505_/* $VF was: spr▓┅ */(sprvzm);
+      return sprpdn;
+   }
 
-    @sprtea
-    public static sprpdn cfr_renamed_11628(String arg0) {
-        return new sprpdn(arg0, 0);
-    }
+   @sprtea
+   public static sprpdn spr_u2121__u2504_/* $VF was: spr℡┄ */(String s) {
+      return new sprpdn(s, 0);
+   }
 
-    @sprtea
-    public sprpdn() {
-    }
+   @sprtea
+   public sprpdn() {
+   }
 }
-

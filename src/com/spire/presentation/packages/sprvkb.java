@@ -1,49 +1,42 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
 import java.io.OutputStream;
-import java.security.KeyStore;
+import java.security.KeyStore.LoadStoreParameter;
+import java.security.KeyStore.PasswordProtection;
+import java.security.KeyStore.ProtectionParameter;
 
-public class sprvkb
-implements KeyStore.LoadStoreParameter {
-    private OutputStream cfr_renamed_2;
-    private KeyStore.ProtectionParameter cfr_renamed_3;
-    private boolean cfr_renamed_4;
+/** @deprecated */
+public class sprvkb implements LoadStoreParameter {
+   private OutputStream spr_u203C_;
+   private ProtectionParameter spr_u201D_;
+   private boolean spr_u2031_;
 
-    public void cfr_renamed_2284(OutputStream arg0) {
-        this.cfr_renamed_2 = arg0;
-    }
+   public void spr_u2157__u2030_/* $VF was: spr⅗‰ */(OutputStream outputstream) {
+      this.spr_u203C_ = outputstream;
+   }
 
-    @Override
-    public KeyStore.ProtectionParameter getProtectionParameter() {
-        return this.cfr_renamed_3;
-    }
+   @Override
+   public ProtectionParameter getProtectionParameter() {
+      return this.spr_u201D_;
+   }
 
-    public void cfr_renamed_2285(KeyStore.ProtectionParameter arg0) {
-        this.cfr_renamed_3 = arg0;
-    }
+   public void spr_u2515__u2031_/* $VF was: spr┕‱ */(ProtectionParameter protectionparameter) {
+      this.spr_u201D_ = protectionparameter;
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public void cfr_renamed_2286(char[] cArray) {
-        void arg0;
-        sprvkb sprvkb2 = this;
-        sprvkb2.cfr_renamed_3 = new KeyStore.PasswordProtection((char[])arg0);
-    }
+   public void spr_u2503__u2030_/* $VF was: spr┃‰ */(char[] achar) {
+      this.spr_u201D_ = new PasswordProtection(achar);
+   }
 
-    public OutputStream cfr_renamed_470() {
-        return this.cfr_renamed_2;
-    }
+   public OutputStream spr_u233C_/* $VF was: spr⌼ */() {
+      return this.spr_u203C_;
+   }
 
-    public void cfr_renamed_2287(boolean arg0) {
-        this.cfr_renamed_4 = arg0;
-    }
+   public void spr_u25CD__u2030_/* $VF was: spr◍‰ */(boolean i) {
+      this.spr_u2031_ = (boolean)i;
+   }
 
-    public boolean cfr_renamed_2288() {
-        return this.cfr_renamed_4;
-    }
+   public boolean spr_u2447__u2031_/* $VF was: spr⑇‱ */() {
+      return this.spr_u2031_;
+   }
 }
-

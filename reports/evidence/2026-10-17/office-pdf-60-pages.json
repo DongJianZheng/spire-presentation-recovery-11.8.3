@@ -1,0 +1,942 @@
+{
+  "status": "PASS",
+  "renderer": "LibreOffice25.2.2.2 + PDFium4.30.0 RGBA96dpi",
+  "sourceRun": "full-flow-r3549+runtime-r3511",
+  "conversions": [
+    {
+      "format": "PPT",
+      "side": "source",
+      "exit": 0,
+      "timeout": false,
+      "pdfExists": true,
+      "seconds": 21.577
+    },
+    {
+      "format": "PPTX_2007",
+      "side": "source",
+      "exit": 0,
+      "timeout": false,
+      "pdfExists": true,
+      "seconds": 21.935
+    },
+    {
+      "format": "PPTX_2010",
+      "side": "source",
+      "exit": 0,
+      "timeout": false,
+      "pdfExists": true,
+      "seconds": 21.884
+    },
+    {
+      "format": "PPTX_2013",
+      "side": "source",
+      "exit": 0,
+      "timeout": false,
+      "pdfExists": true,
+      "seconds": 19.04
+    },
+    {
+      "format": "PPSX_2007",
+      "side": "source",
+      "exit": 0,
+      "timeout": false,
+      "pdfExists": true,
+      "seconds": 19.04
+    },
+    {
+      "format": "PPSX_2010",
+      "side": "source",
+      "exit": 0,
+      "timeout": false,
+      "pdfExists": true,
+      "seconds": 18.917
+    },
+    {
+      "format": "PPSX_2013",
+      "side": "source",
+      "exit": 0,
+      "timeout": false,
+      "pdfExists": true,
+      "seconds": 16.738
+    },
+    {
+      "format": "PPS",
+      "side": "source",
+      "exit": 0,
+      "timeout": false,
+      "pdfExists": true,
+      "seconds": 16.193
+    },
+    {
+      "format": "ODP",
+      "side": "source",
+      "exit": 0,
+      "timeout": false,
+      "pdfExists": true,
+      "seconds": 16.185
+    },
+    {
+      "format": "POTX",
+      "side": "source",
+      "exit": 0,
+      "timeout": false,
+      "pdfExists": true,
+      "seconds": 18.722
+    },
+    {
+      "format": "PPTX_2016",
+      "side": "source",
+      "exit": 0,
+      "timeout": false,
+      "pdfExists": true,
+      "seconds": 18.643
+    },
+    {
+      "format": "PPTX_2019",
+      "side": "source",
+      "exit": 0,
+      "timeout": false,
+      "pdfExists": true,
+      "seconds": 18.434
+    },
+    {
+      "format": "PPSX_2016",
+      "side": "source",
+      "exit": 0,
+      "timeout": false,
+      "pdfExists": true,
+      "seconds": 16.751
+    },
+    {
+      "format": "DPS",
+      "side": "source",
+      "exit": 0,
+      "timeout": false,
+      "pdfExists": true,
+      "seconds": 16.443
+    },
+    {
+      "format": "DPT",
+      "side": "source",
+      "exit": 0,
+      "timeout": false,
+      "pdfExists": true,
+      "seconds": 16.472
+    },
+    {
+      "format": "PPTM",
+      "side": "source",
+      "exit": 0,
+      "timeout": false,
+      "pdfExists": true,
+      "seconds": 16.174
+    },
+    {
+      "format": "PPSX_2019",
+      "side": "source",
+      "exit": 0,
+      "timeout": false,
+      "pdfExists": true,
+      "seconds": 16.097
+    },
+    {
+      "format": "ENUM_22",
+      "side": "source",
+      "exit": 0,
+      "timeout": false,
+      "pdfExists": true,
+      "seconds": 15.838
+    },
+    {
+      "format": "Markdown",
+      "side": "source",
+      "exit": 0,
+      "timeout": false,
+      "pdfExists": true,
+      "seconds": 12.078
+    }
+  ],
+  "rows": [
+    {
+      "format": "PPT",
+      "status": "PASS",
+      "pages": [
+        {
+          "page": 1,
+          "dimensionsEqual": true,
+          "size": [
+            960,
+            720
+          ],
+          "changedPixels": 0,
+          "originalArgbSha256": "ecf0ec6195fc56696e79fbd4d884f2f7fbed0c384f659d3fad85dadc66fdb36d",
+          "sourceArgbSha256": "ecf0ec6195fc56696e79fbd4d884f2f7fbed0c384f659d3fad85dadc66fdb36d"
+        },
+        {
+          "page": 2,
+          "dimensionsEqual": true,
+          "size": [
+            960,
+            720
+          ],
+          "changedPixels": 0,
+          "originalArgbSha256": "6940f3b4802b68700a12eca26f4e076755e11c002c1c61132876b51e533d12a4",
+          "sourceArgbSha256": "6940f3b4802b68700a12eca26f4e076755e11c002c1c61132876b51e533d12a4"
+        },
+        {
+          "page": 3,
+          "dimensionsEqual": true,
+          "size": [
+            960,
+            720
+          ],
+          "changedPixels": 0,
+          "originalArgbSha256": "2d77d8ebfe5a01df680bcaa380cdeccd8495c5ce80fd13bedbccf5612ebab6bb",
+          "sourceArgbSha256": "2d77d8ebfe5a01df680bcaa380cdeccd8495c5ce80fd13bedbccf5612ebab6bb"
+        }
+      ]
+    },
+    {
+      "format": "PPTX_2007",
+      "status": "PASS",
+      "pages": [
+        {
+          "page": 1,
+          "dimensionsEqual": true,
+          "size": [
+            960,
+            720
+          ],
+          "changedPixels": 0,
+          "originalArgbSha256": "801f4c605318d9b6cde78dd1b74c023fa6f2f5c704b8d2c49cf61aef614dc371",
+          "sourceArgbSha256": "801f4c605318d9b6cde78dd1b74c023fa6f2f5c704b8d2c49cf61aef614dc371"
+        },
+        {
+          "page": 2,
+          "dimensionsEqual": true,
+          "size": [
+            960,
+            720
+          ],
+          "changedPixels": 0,
+          "originalArgbSha256": "288fce5a9d064d89ade6c9e3a902d9dc8e062ca4be863257cd6fb577c10ae27e",
+          "sourceArgbSha256": "288fce5a9d064d89ade6c9e3a902d9dc8e062ca4be863257cd6fb577c10ae27e"
+        },
+        {
+          "page": 3,
+          "dimensionsEqual": true,
+          "size": [
+            960,
+            720
+          ],
+          "changedPixels": 0,
+          "originalArgbSha256": "54a0d320d75ee1596244c895d95446bf6398102ca508019a3ab78e27e6d524ac",
+          "sourceArgbSha256": "54a0d320d75ee1596244c895d95446bf6398102ca508019a3ab78e27e6d524ac"
+        }
+      ]
+    },
+    {
+      "format": "PPTX_2010",
+      "status": "PASS",
+      "pages": [
+        {
+          "page": 1,
+          "dimensionsEqual": true,
+          "size": [
+            960,
+            720
+          ],
+          "changedPixels": 0,
+          "originalArgbSha256": "801f4c605318d9b6cde78dd1b74c023fa6f2f5c704b8d2c49cf61aef614dc371",
+          "sourceArgbSha256": "801f4c605318d9b6cde78dd1b74c023fa6f2f5c704b8d2c49cf61aef614dc371"
+        },
+        {
+          "page": 2,
+          "dimensionsEqual": true,
+          "size": [
+            960,
+            720
+          ],
+          "changedPixels": 0,
+          "originalArgbSha256": "288fce5a9d064d89ade6c9e3a902d9dc8e062ca4be863257cd6fb577c10ae27e",
+          "sourceArgbSha256": "288fce5a9d064d89ade6c9e3a902d9dc8e062ca4be863257cd6fb577c10ae27e"
+        },
+        {
+          "page": 3,
+          "dimensionsEqual": true,
+          "size": [
+            960,
+            720
+          ],
+          "changedPixels": 0,
+          "originalArgbSha256": "54a0d320d75ee1596244c895d95446bf6398102ca508019a3ab78e27e6d524ac",
+          "sourceArgbSha256": "54a0d320d75ee1596244c895d95446bf6398102ca508019a3ab78e27e6d524ac"
+        }
+      ]
+    },
+    {
+      "format": "PPTX_2013",
+      "status": "PASS",
+      "pages": [
+        {
+          "page": 1,
+          "dimensionsEqual": true,
+          "size": [
+            960,
+            720
+          ],
+          "changedPixels": 0,
+          "originalArgbSha256": "801f4c605318d9b6cde78dd1b74c023fa6f2f5c704b8d2c49cf61aef614dc371",
+          "sourceArgbSha256": "801f4c605318d9b6cde78dd1b74c023fa6f2f5c704b8d2c49cf61aef614dc371"
+        },
+        {
+          "page": 2,
+          "dimensionsEqual": true,
+          "size": [
+            960,
+            720
+          ],
+          "changedPixels": 0,
+          "originalArgbSha256": "288fce5a9d064d89ade6c9e3a902d9dc8e062ca4be863257cd6fb577c10ae27e",
+          "sourceArgbSha256": "288fce5a9d064d89ade6c9e3a902d9dc8e062ca4be863257cd6fb577c10ae27e"
+        },
+        {
+          "page": 3,
+          "dimensionsEqual": true,
+          "size": [
+            960,
+            720
+          ],
+          "changedPixels": 0,
+          "originalArgbSha256": "54a0d320d75ee1596244c895d95446bf6398102ca508019a3ab78e27e6d524ac",
+          "sourceArgbSha256": "54a0d320d75ee1596244c895d95446bf6398102ca508019a3ab78e27e6d524ac"
+        }
+      ]
+    },
+    {
+      "format": "PPSX_2007",
+      "status": "PASS",
+      "pages": [
+        {
+          "page": 1,
+          "dimensionsEqual": true,
+          "size": [
+            960,
+            720
+          ],
+          "changedPixels": 0,
+          "originalArgbSha256": "801f4c605318d9b6cde78dd1b74c023fa6f2f5c704b8d2c49cf61aef614dc371",
+          "sourceArgbSha256": "801f4c605318d9b6cde78dd1b74c023fa6f2f5c704b8d2c49cf61aef614dc371"
+        },
+        {
+          "page": 2,
+          "dimensionsEqual": true,
+          "size": [
+            960,
+            720
+          ],
+          "changedPixels": 0,
+          "originalArgbSha256": "288fce5a9d064d89ade6c9e3a902d9dc8e062ca4be863257cd6fb577c10ae27e",
+          "sourceArgbSha256": "288fce5a9d064d89ade6c9e3a902d9dc8e062ca4be863257cd6fb577c10ae27e"
+        },
+        {
+          "page": 3,
+          "dimensionsEqual": true,
+          "size": [
+            960,
+            720
+          ],
+          "changedPixels": 0,
+          "originalArgbSha256": "54a0d320d75ee1596244c895d95446bf6398102ca508019a3ab78e27e6d524ac",
+          "sourceArgbSha256": "54a0d320d75ee1596244c895d95446bf6398102ca508019a3ab78e27e6d524ac"
+        }
+      ]
+    },
+    {
+      "format": "PPSX_2010",
+      "status": "PASS",
+      "pages": [
+        {
+          "page": 1,
+          "dimensionsEqual": true,
+          "size": [
+            960,
+            720
+          ],
+          "changedPixels": 0,
+          "originalArgbSha256": "801f4c605318d9b6cde78dd1b74c023fa6f2f5c704b8d2c49cf61aef614dc371",
+          "sourceArgbSha256": "801f4c605318d9b6cde78dd1b74c023fa6f2f5c704b8d2c49cf61aef614dc371"
+        },
+        {
+          "page": 2,
+          "dimensionsEqual": true,
+          "size": [
+            960,
+            720
+          ],
+          "changedPixels": 0,
+          "originalArgbSha256": "288fce5a9d064d89ade6c9e3a902d9dc8e062ca4be863257cd6fb577c10ae27e",
+          "sourceArgbSha256": "288fce5a9d064d89ade6c9e3a902d9dc8e062ca4be863257cd6fb577c10ae27e"
+        },
+        {
+          "page": 3,
+          "dimensionsEqual": true,
+          "size": [
+            960,
+            720
+          ],
+          "changedPixels": 0,
+          "originalArgbSha256": "54a0d320d75ee1596244c895d95446bf6398102ca508019a3ab78e27e6d524ac",
+          "sourceArgbSha256": "54a0d320d75ee1596244c895d95446bf6398102ca508019a3ab78e27e6d524ac"
+        }
+      ]
+    },
+    {
+      "format": "PPSX_2013",
+      "status": "PASS",
+      "pages": [
+        {
+          "page": 1,
+          "dimensionsEqual": true,
+          "size": [
+            960,
+            720
+          ],
+          "changedPixels": 0,
+          "originalArgbSha256": "801f4c605318d9b6cde78dd1b74c023fa6f2f5c704b8d2c49cf61aef614dc371",
+          "sourceArgbSha256": "801f4c605318d9b6cde78dd1b74c023fa6f2f5c704b8d2c49cf61aef614dc371"
+        },
+        {
+          "page": 2,
+          "dimensionsEqual": true,
+          "size": [
+            960,
+            720
+          ],
+          "changedPixels": 0,
+          "originalArgbSha256": "288fce5a9d064d89ade6c9e3a902d9dc8e062ca4be863257cd6fb577c10ae27e",
+          "sourceArgbSha256": "288fce5a9d064d89ade6c9e3a902d9dc8e062ca4be863257cd6fb577c10ae27e"
+        },
+        {
+          "page": 3,
+          "dimensionsEqual": true,
+          "size": [
+            960,
+            720
+          ],
+          "changedPixels": 0,
+          "originalArgbSha256": "54a0d320d75ee1596244c895d95446bf6398102ca508019a3ab78e27e6d524ac",
+          "sourceArgbSha256": "54a0d320d75ee1596244c895d95446bf6398102ca508019a3ab78e27e6d524ac"
+        }
+      ]
+    },
+    {
+      "format": "PPS",
+      "status": "PASS",
+      "pages": [
+        {
+          "page": 1,
+          "dimensionsEqual": true,
+          "size": [
+            960,
+            720
+          ],
+          "changedPixels": 0,
+          "originalArgbSha256": "ecf0ec6195fc56696e79fbd4d884f2f7fbed0c384f659d3fad85dadc66fdb36d",
+          "sourceArgbSha256": "ecf0ec6195fc56696e79fbd4d884f2f7fbed0c384f659d3fad85dadc66fdb36d"
+        },
+        {
+          "page": 2,
+          "dimensionsEqual": true,
+          "size": [
+            960,
+            720
+          ],
+          "changedPixels": 0,
+          "originalArgbSha256": "6940f3b4802b68700a12eca26f4e076755e11c002c1c61132876b51e533d12a4",
+          "sourceArgbSha256": "6940f3b4802b68700a12eca26f4e076755e11c002c1c61132876b51e533d12a4"
+        },
+        {
+          "page": 3,
+          "dimensionsEqual": true,
+          "size": [
+            960,
+            720
+          ],
+          "changedPixels": 0,
+          "originalArgbSha256": "2d77d8ebfe5a01df680bcaa380cdeccd8495c5ce80fd13bedbccf5612ebab6bb",
+          "sourceArgbSha256": "2d77d8ebfe5a01df680bcaa380cdeccd8495c5ce80fd13bedbccf5612ebab6bb"
+        }
+      ]
+    },
+    {
+      "format": "ODP",
+      "status": "PASS",
+      "pages": [
+        {
+          "page": 1,
+          "dimensionsEqual": true,
+          "size": [
+            960,
+            720
+          ],
+          "changedPixels": 0,
+          "originalArgbSha256": "859bfead1b6f3bb143f04d83a3af635092fb8b6be7b992952824c7fcd0d94dcf",
+          "sourceArgbSha256": "859bfead1b6f3bb143f04d83a3af635092fb8b6be7b992952824c7fcd0d94dcf"
+        },
+        {
+          "page": 2,
+          "dimensionsEqual": true,
+          "size": [
+            960,
+            720
+          ],
+          "changedPixels": 0,
+          "originalArgbSha256": "2c882503e5300382e75e5b80ed599b7e78467440537e8ba27b7a0b9c97efccca",
+          "sourceArgbSha256": "2c882503e5300382e75e5b80ed599b7e78467440537e8ba27b7a0b9c97efccca"
+        },
+        {
+          "page": 3,
+          "dimensionsEqual": true,
+          "size": [
+            960,
+            720
+          ],
+          "changedPixels": 0,
+          "originalArgbSha256": "2c882503e5300382e75e5b80ed599b7e78467440537e8ba27b7a0b9c97efccca",
+          "sourceArgbSha256": "2c882503e5300382e75e5b80ed599b7e78467440537e8ba27b7a0b9c97efccca"
+        }
+      ]
+    },
+    {
+      "format": "POTX",
+      "status": "PASS",
+      "pages": [
+        {
+          "page": 1,
+          "dimensionsEqual": true,
+          "size": [
+            960,
+            720
+          ],
+          "changedPixels": 0,
+          "originalArgbSha256": "801f4c605318d9b6cde78dd1b74c023fa6f2f5c704b8d2c49cf61aef614dc371",
+          "sourceArgbSha256": "801f4c605318d9b6cde78dd1b74c023fa6f2f5c704b8d2c49cf61aef614dc371"
+        },
+        {
+          "page": 2,
+          "dimensionsEqual": true,
+          "size": [
+            960,
+            720
+          ],
+          "changedPixels": 0,
+          "originalArgbSha256": "288fce5a9d064d89ade6c9e3a902d9dc8e062ca4be863257cd6fb577c10ae27e",
+          "sourceArgbSha256": "288fce5a9d064d89ade6c9e3a902d9dc8e062ca4be863257cd6fb577c10ae27e"
+        },
+        {
+          "page": 3,
+          "dimensionsEqual": true,
+          "size": [
+            960,
+            720
+          ],
+          "changedPixels": 0,
+          "originalArgbSha256": "54a0d320d75ee1596244c895d95446bf6398102ca508019a3ab78e27e6d524ac",
+          "sourceArgbSha256": "54a0d320d75ee1596244c895d95446bf6398102ca508019a3ab78e27e6d524ac"
+        }
+      ]
+    },
+    {
+      "format": "PPTX_2016",
+      "status": "PASS",
+      "pages": [
+        {
+          "page": 1,
+          "dimensionsEqual": true,
+          "size": [
+            960,
+            720
+          ],
+          "changedPixels": 0,
+          "originalArgbSha256": "801f4c605318d9b6cde78dd1b74c023fa6f2f5c704b8d2c49cf61aef614dc371",
+          "sourceArgbSha256": "801f4c605318d9b6cde78dd1b74c023fa6f2f5c704b8d2c49cf61aef614dc371"
+        },
+        {
+          "page": 2,
+          "dimensionsEqual": true,
+          "size": [
+            960,
+            720
+          ],
+          "changedPixels": 0,
+          "originalArgbSha256": "288fce5a9d064d89ade6c9e3a902d9dc8e062ca4be863257cd6fb577c10ae27e",
+          "sourceArgbSha256": "288fce5a9d064d89ade6c9e3a902d9dc8e062ca4be863257cd6fb577c10ae27e"
+        },
+        {
+          "page": 3,
+          "dimensionsEqual": true,
+          "size": [
+            960,
+            720
+          ],
+          "changedPixels": 0,
+          "originalArgbSha256": "54a0d320d75ee1596244c895d95446bf6398102ca508019a3ab78e27e6d524ac",
+          "sourceArgbSha256": "54a0d320d75ee1596244c895d95446bf6398102ca508019a3ab78e27e6d524ac"
+        }
+      ]
+    },
+    {
+      "format": "PPTX_2019",
+      "status": "PASS",
+      "pages": [
+        {
+          "page": 1,
+          "dimensionsEqual": true,
+          "size": [
+            960,
+            720
+          ],
+          "changedPixels": 0,
+          "originalArgbSha256": "801f4c605318d9b6cde78dd1b74c023fa6f2f5c704b8d2c49cf61aef614dc371",
+          "sourceArgbSha256": "801f4c605318d9b6cde78dd1b74c023fa6f2f5c704b8d2c49cf61aef614dc371"
+        },
+        {
+          "page": 2,
+          "dimensionsEqual": true,
+          "size": [
+            960,
+            720
+          ],
+          "changedPixels": 0,
+          "originalArgbSha256": "288fce5a9d064d89ade6c9e3a902d9dc8e062ca4be863257cd6fb577c10ae27e",
+          "sourceArgbSha256": "288fce5a9d064d89ade6c9e3a902d9dc8e062ca4be863257cd6fb577c10ae27e"
+        },
+        {
+          "page": 3,
+          "dimensionsEqual": true,
+          "size": [
+            960,
+            720
+          ],
+          "changedPixels": 0,
+          "originalArgbSha256": "54a0d320d75ee1596244c895d95446bf6398102ca508019a3ab78e27e6d524ac",
+          "sourceArgbSha256": "54a0d320d75ee1596244c895d95446bf6398102ca508019a3ab78e27e6d524ac"
+        }
+      ]
+    },
+    {
+      "format": "PPSX_2016",
+      "status": "PASS",
+      "pages": [
+        {
+          "page": 1,
+          "dimensionsEqual": true,
+          "size": [
+            960,
+            720
+          ],
+          "changedPixels": 0,
+          "originalArgbSha256": "801f4c605318d9b6cde78dd1b74c023fa6f2f5c704b8d2c49cf61aef614dc371",
+          "sourceArgbSha256": "801f4c605318d9b6cde78dd1b74c023fa6f2f5c704b8d2c49cf61aef614dc371"
+        },
+        {
+          "page": 2,
+          "dimensionsEqual": true,
+          "size": [
+            960,
+            720
+          ],
+          "changedPixels": 0,
+          "originalArgbSha256": "288fce5a9d064d89ade6c9e3a902d9dc8e062ca4be863257cd6fb577c10ae27e",
+          "sourceArgbSha256": "288fce5a9d064d89ade6c9e3a902d9dc8e062ca4be863257cd6fb577c10ae27e"
+        },
+        {
+          "page": 3,
+          "dimensionsEqual": true,
+          "size": [
+            960,
+            720
+          ],
+          "changedPixels": 0,
+          "originalArgbSha256": "54a0d320d75ee1596244c895d95446bf6398102ca508019a3ab78e27e6d524ac",
+          "sourceArgbSha256": "54a0d320d75ee1596244c895d95446bf6398102ca508019a3ab78e27e6d524ac"
+        }
+      ]
+    },
+    {
+      "format": "DPS",
+      "status": "PASS",
+      "pages": [
+        {
+          "page": 1,
+          "dimensionsEqual": true,
+          "size": [
+            960,
+            720
+          ],
+          "changedPixels": 0,
+          "originalArgbSha256": "ecf0ec6195fc56696e79fbd4d884f2f7fbed0c384f659d3fad85dadc66fdb36d",
+          "sourceArgbSha256": "ecf0ec6195fc56696e79fbd4d884f2f7fbed0c384f659d3fad85dadc66fdb36d"
+        },
+        {
+          "page": 2,
+          "dimensionsEqual": true,
+          "size": [
+            960,
+            720
+          ],
+          "changedPixels": 0,
+          "originalArgbSha256": "6940f3b4802b68700a12eca26f4e076755e11c002c1c61132876b51e533d12a4",
+          "sourceArgbSha256": "6940f3b4802b68700a12eca26f4e076755e11c002c1c61132876b51e533d12a4"
+        },
+        {
+          "page": 3,
+          "dimensionsEqual": true,
+          "size": [
+            960,
+            720
+          ],
+          "changedPixels": 0,
+          "originalArgbSha256": "2d77d8ebfe5a01df680bcaa380cdeccd8495c5ce80fd13bedbccf5612ebab6bb",
+          "sourceArgbSha256": "2d77d8ebfe5a01df680bcaa380cdeccd8495c5ce80fd13bedbccf5612ebab6bb"
+        }
+      ]
+    },
+    {
+      "format": "DPT",
+      "status": "PASS",
+      "pages": [
+        {
+          "page": 1,
+          "dimensionsEqual": true,
+          "size": [
+            960,
+            720
+          ],
+          "changedPixels": 0,
+          "originalArgbSha256": "ecf0ec6195fc56696e79fbd4d884f2f7fbed0c384f659d3fad85dadc66fdb36d",
+          "sourceArgbSha256": "ecf0ec6195fc56696e79fbd4d884f2f7fbed0c384f659d3fad85dadc66fdb36d"
+        },
+        {
+          "page": 2,
+          "dimensionsEqual": true,
+          "size": [
+            960,
+            720
+          ],
+          "changedPixels": 0,
+          "originalArgbSha256": "6940f3b4802b68700a12eca26f4e076755e11c002c1c61132876b51e533d12a4",
+          "sourceArgbSha256": "6940f3b4802b68700a12eca26f4e076755e11c002c1c61132876b51e533d12a4"
+        },
+        {
+          "page": 3,
+          "dimensionsEqual": true,
+          "size": [
+            960,
+            720
+          ],
+          "changedPixels": 0,
+          "originalArgbSha256": "2d77d8ebfe5a01df680bcaa380cdeccd8495c5ce80fd13bedbccf5612ebab6bb",
+          "sourceArgbSha256": "2d77d8ebfe5a01df680bcaa380cdeccd8495c5ce80fd13bedbccf5612ebab6bb"
+        }
+      ]
+    },
+    {
+      "format": "PPTM",
+      "status": "PASS",
+      "pages": [
+        {
+          "page": 1,
+          "dimensionsEqual": true,
+          "size": [
+            960,
+            720
+          ],
+          "changedPixels": 0,
+          "originalArgbSha256": "801f4c605318d9b6cde78dd1b74c023fa6f2f5c704b8d2c49cf61aef614dc371",
+          "sourceArgbSha256": "801f4c605318d9b6cde78dd1b74c023fa6f2f5c704b8d2c49cf61aef614dc371"
+        },
+        {
+          "page": 2,
+          "dimensionsEqual": true,
+          "size": [
+            960,
+            720
+          ],
+          "changedPixels": 0,
+          "originalArgbSha256": "288fce5a9d064d89ade6c9e3a902d9dc8e062ca4be863257cd6fb577c10ae27e",
+          "sourceArgbSha256": "288fce5a9d064d89ade6c9e3a902d9dc8e062ca4be863257cd6fb577c10ae27e"
+        },
+        {
+          "page": 3,
+          "dimensionsEqual": true,
+          "size": [
+            960,
+            720
+          ],
+          "changedPixels": 0,
+          "originalArgbSha256": "54a0d320d75ee1596244c895d95446bf6398102ca508019a3ab78e27e6d524ac",
+          "sourceArgbSha256": "54a0d320d75ee1596244c895d95446bf6398102ca508019a3ab78e27e6d524ac"
+        }
+      ]
+    },
+    {
+      "format": "PPSX_2019",
+      "status": "PASS",
+      "pages": [
+        {
+          "page": 1,
+          "dimensionsEqual": true,
+          "size": [
+            960,
+            720
+          ],
+          "changedPixels": 0,
+          "originalArgbSha256": "801f4c605318d9b6cde78dd1b74c023fa6f2f5c704b8d2c49cf61aef614dc371",
+          "sourceArgbSha256": "801f4c605318d9b6cde78dd1b74c023fa6f2f5c704b8d2c49cf61aef614dc371"
+        },
+        {
+          "page": 2,
+          "dimensionsEqual": true,
+          "size": [
+            960,
+            720
+          ],
+          "changedPixels": 0,
+          "originalArgbSha256": "288fce5a9d064d89ade6c9e3a902d9dc8e062ca4be863257cd6fb577c10ae27e",
+          "sourceArgbSha256": "288fce5a9d064d89ade6c9e3a902d9dc8e062ca4be863257cd6fb577c10ae27e"
+        },
+        {
+          "page": 3,
+          "dimensionsEqual": true,
+          "size": [
+            960,
+            720
+          ],
+          "changedPixels": 0,
+          "originalArgbSha256": "54a0d320d75ee1596244c895d95446bf6398102ca508019a3ab78e27e6d524ac",
+          "sourceArgbSha256": "54a0d320d75ee1596244c895d95446bf6398102ca508019a3ab78e27e6d524ac"
+        }
+      ]
+    },
+    {
+      "format": "PDF",
+      "status": "PASS",
+      "pages": [
+        {
+          "page": 1,
+          "dimensionsEqual": true,
+          "size": [
+            960,
+            720
+          ],
+          "changedPixels": 0,
+          "originalArgbSha256": "d4f54ac8d21cc47435ab0f52c3e80857d443d02c010580b3f14c1d5218bda06a",
+          "sourceArgbSha256": "d4f54ac8d21cc47435ab0f52c3e80857d443d02c010580b3f14c1d5218bda06a"
+        },
+        {
+          "page": 2,
+          "dimensionsEqual": true,
+          "size": [
+            960,
+            720
+          ],
+          "changedPixels": 0,
+          "originalArgbSha256": "1366a42d680336207e2e28e52fc481fc27c41d61a66e5fea663d5d8ca39b9a36",
+          "sourceArgbSha256": "1366a42d680336207e2e28e52fc481fc27c41d61a66e5fea663d5d8ca39b9a36"
+        },
+        {
+          "page": 3,
+          "dimensionsEqual": true,
+          "size": [
+            960,
+            720
+          ],
+          "changedPixels": 0,
+          "originalArgbSha256": "90e29feb34d71d1f91b7805875750424432f9e9d503046f64c0e2ac11c79ce1b",
+          "sourceArgbSha256": "90e29feb34d71d1f91b7805875750424432f9e9d503046f64c0e2ac11c79ce1b"
+        }
+      ]
+    },
+    {
+      "format": "ENUM_22",
+      "status": "PASS",
+      "pages": [
+        {
+          "page": 1,
+          "dimensionsEqual": true,
+          "size": [
+            960,
+            720
+          ],
+          "changedPixels": 0,
+          "originalArgbSha256": "801f4c605318d9b6cde78dd1b74c023fa6f2f5c704b8d2c49cf61aef614dc371",
+          "sourceArgbSha256": "801f4c605318d9b6cde78dd1b74c023fa6f2f5c704b8d2c49cf61aef614dc371"
+        },
+        {
+          "page": 2,
+          "dimensionsEqual": true,
+          "size": [
+            960,
+            720
+          ],
+          "changedPixels": 0,
+          "originalArgbSha256": "288fce5a9d064d89ade6c9e3a902d9dc8e062ca4be863257cd6fb577c10ae27e",
+          "sourceArgbSha256": "288fce5a9d064d89ade6c9e3a902d9dc8e062ca4be863257cd6fb577c10ae27e"
+        },
+        {
+          "page": 3,
+          "dimensionsEqual": true,
+          "size": [
+            960,
+            720
+          ],
+          "changedPixels": 0,
+          "originalArgbSha256": "54a0d320d75ee1596244c895d95446bf6398102ca508019a3ab78e27e6d524ac",
+          "sourceArgbSha256": "54a0d320d75ee1596244c895d95446bf6398102ca508019a3ab78e27e6d524ac"
+        }
+      ]
+    },
+    {
+      "format": "Markdown",
+      "status": "PASS",
+      "pages": [
+        {
+          "page": 1,
+          "dimensionsEqual": true,
+          "size": [
+            960,
+            720
+          ],
+          "changedPixels": 0,
+          "originalArgbSha256": "801f4c605318d9b6cde78dd1b74c023fa6f2f5c704b8d2c49cf61aef614dc371",
+          "sourceArgbSha256": "801f4c605318d9b6cde78dd1b74c023fa6f2f5c704b8d2c49cf61aef614dc371"
+        },
+        {
+          "page": 2,
+          "dimensionsEqual": true,
+          "size": [
+            960,
+            720
+          ],
+          "changedPixels": 0,
+          "originalArgbSha256": "288fce5a9d064d89ade6c9e3a902d9dc8e062ca4be863257cd6fb577c10ae27e",
+          "sourceArgbSha256": "288fce5a9d064d89ade6c9e3a902d9dc8e062ca4be863257cd6fb577c10ae27e"
+        },
+        {
+          "page": 3,
+          "dimensionsEqual": true,
+          "size": [
+            960,
+            720
+          ],
+          "changedPixels": 0,
+          "originalArgbSha256": "54a0d320d75ee1596244c895d95446bf6398102ca508019a3ab78e27e6d524ac",
+          "sourceArgbSha256": "54a0d320d75ee1596244c895d95446bf6398102ca508019a3ab78e27e6d524ac"
+        }
+      ]
+    }
+  ],
+  "scope": "20office/PDF/originalOOXMLfallback routes x3visible rich pages;independent opening and exact RGBA including alpha;no tolerance."
+}

@@ -1,11 +1,5 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprqt;
-
 public interface sprwp {
-    public sprqt cfr_renamed_12479();
+   sprqt spr_u2159__u00AC_/* $VF was: spr⅙¬ */();
 }
-

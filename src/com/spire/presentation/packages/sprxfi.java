@@ -1,62 +1,45 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sproze;
 import java.security.spec.KeySpec;
 
-public class sprxfi
-implements KeySpec {
-    private final int cfr_renamed_91;
-    private final char[] cfr_renamed_0;
-    private final byte[] cfr_renamed_1;
-    private final int cfr_renamed_2;
-    private final int cfr_renamed_3;
-    private final int cfr_renamed_4;
+public class sprxfi implements KeySpec {
+   private final int spr_u2018_;
+   private final char[] spr_u2020_;
+   private final byte[] spr_u2026_;
+   private final int spr_u203C_;
+   private final int spr_u201D_;
+   private final int spr_u2031_;
 
-    public char[] cfr_renamed_1601() {
-        return this.cfr_renamed_0;
-    }
+   public char[] spr_u2522_/* $VF was: spr┢ */() {
+      return this.spr_u2020_;
+   }
 
-    public byte[] cfr_renamed_1477() {
-        return sproze.cfr_renamed_158(this.cfr_renamed_1);
-    }
+   public byte[] spr_u2501__u2031_/* $VF was: spr━‱ */() {
+      return sproze.spr_u2592__u201D_/* $VF was: spr▒” */(this.spr_u2026_);
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprxfi(char[] cArray, byte[] byArray, int n, int n2, int n3, int n4) {
-        void arg4;
-        void arg3;
-        void arg2;
-        void arg1;
-        void arg0;
-        sprxfi sprxfi2 = this;
-        sprxfi sprxfi3 = this;
-        sprxfi sprxfi4 = this;
-        sprxfi4.cfr_renamed_0 = arg0;
-        sprxfi4.cfr_renamed_1 = sproze.cfr_renamed_158((byte[])arg1);
-        sprxfi3.cfr_renamed_91 = arg2;
-        sprxfi3.cfr_renamed_4 = arg3;
-        sprxfi2.cfr_renamed_3 = arg4;
-        sprxfi2.cfr_renamed_2 = n4;
-    }
+   public sprxfi(char[] achar, byte[] abyte, int i, int j, int k, int l) {
+      this.spr_u2020_ = achar;
+      this.spr_u2026_ = sproze.spr_u2592__u201D_/* $VF was: spr▒” */(abyte);
+      this.spr_u2018_ = i;
+      this.spr_u2031_ = j;
+      this.spr_u201D_ = k;
+      this.spr_u203C_ = l;
+   }
 
-    public int cfr_renamed_4600() {
-        return this.cfr_renamed_2;
-    }
+   public int spr_u2513__u21C7_/* $VF was: spr┓⇇ */() {
+      return this.spr_u203C_;
+   }
 
-    public int cfr_renamed_1195() {
-        return this.cfr_renamed_4;
-    }
+   public int spr_u257C_/* $VF was: spr╼ */() {
+      return this.spr_u2031_;
+   }
 
-    public int cfr_renamed_7384() {
-        return this.cfr_renamed_3;
-    }
+   public int spr_u252C__u233E_/* $VF was: spr┬⌾ */() {
+      return this.spr_u201D_;
+   }
 
-    public int cfr_renamed_7383() {
-        return this.cfr_renamed_91;
-    }
+   public int spr_u2591__u233C_/* $VF was: spr░⌼ */() {
+      return this.spr_u2018_;
+   }
 }
-

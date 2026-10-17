@@ -1,50 +1,36 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
-
-import com.spire.presentation.packages.sprtea;
 
 @sprtea
 public final class sprvso {
-    private short cfr_renamed_0;
-    public static sprvso cfr_renamed_1 = new sprvso(0, 0, 0, 0);
-    private short cfr_renamed_2;
-    private short cfr_renamed_3;
-    private short cfr_renamed_4;
+   private short spr_u2020_;
+   public static sprvso spr_u2026_ = new sprvso((short)0, (short)0, (short)0, (short)0);
+   private short spr_u203C_;
+   private short spr_u201D_;
+   private short spr_u2031_;
 
-    public short cfr_renamed_13487() {
-        return this.cfr_renamed_2;
-    }
+   public short spr_u2544__u251C_/* $VF was: spr╄├ */() {
+      return this.spr_u203C_;
+   }
 
-    public sprvso() {
-    }
+   public sprvso() {
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprvso(short s, short s2, short s3, short s4) {
-        void arg2;
-        void arg1;
-        void arg0;
-        sprvso sprvso2 = this;
-        sprvso sprvso3 = this;
-        sprvso3.cfr_renamed_3 = arg0;
-        sprvso3.cfr_renamed_4 = arg1;
-        sprvso2.cfr_renamed_2 = arg2;
-        sprvso2.cfr_renamed_0 = s4;
-    }
+   public sprvso(short i, short j, short k, short l) {
+      this.spr_u201D_ = (short)i;
+      this.spr_u2031_ = (short)j;
+      this.spr_u203C_ = (short)k;
+      this.spr_u2020_ = (short)l;
+   }
 
-    public short cfr_renamed_14887() {
-        return this.cfr_renamed_3;
-    }
+   public short spr_u2527__u2524_/* $VF was: spr┧┤ */() {
+      return this.spr_u201D_;
+   }
 
-    public short cfr_renamed_14888() {
-        return this.cfr_renamed_4;
-    }
+   public short spr_u250E__u2524_/* $VF was: spr┎┤ */() {
+      return this.spr_u2031_;
+   }
 
-    public short cfr_renamed_14889() {
-        return this.cfr_renamed_0;
-    }
+   public short spr_uFEFF__u2014__u2524_/* $VF was: spr﻿—┤ */() {
+      return this.spr_u2020_;
+   }
 }
-

@@ -1,59 +1,50 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprko;
-import com.spire.presentation.packages.sprzyfa;
+public class sprhnd implements sprko {
+   private sprko spr_u2031_;
 
-public class sprhnd
-implements sprko {
-    private sprko cfr_renamed_4;
+   @Override
+   public int spr_u2522__uFEFF__u2014_/* $VF was: spr┢﻿— */() {
+      return this.spr_u2031_.spr_u2522__uFEFF__u2014_/* $VF was: spr┢﻿— */();
+   }
 
-    @Override
-    public int cfr_renamed_1218() {
-        return this.cfr_renamed_4.cfr_renamed_1218();
-    }
+   @Override
+   public void spr_u2504_/* $VF was: spr┄ */() {
+      this.spr_u2031_.spr_u2504_/* $VF was: spr┄ */();
+   }
 
-    @Override
-    public void cfr_renamed_41() {
-        this.cfr_renamed_4.cfr_renamed_41();
-    }
+   @Override
+   public void spr_u244A_/* $VF was: spr⑊ */(byte i) {
+      this.spr_u2031_.spr_u244A_/* $VF was: spr⑊ */((byte)i);
+   }
 
-    @Override
-    public void cfr_renamed_1221(byte arg0) {
-        this.cfr_renamed_4.cfr_renamed_1221(arg0);
-    }
+   @Override
+   public String spr_u2589_/* $VF was: spr▉ */() {
+      return this.spr_u2031_.spr_u2589_/* $VF was: spr▉ */();
+   }
 
-    @Override
-    public String cfr_renamed_1315() {
-        return this.cfr_renamed_4.cfr_renamed_1315();
-    }
+   @Override
+   public int spr_u258D__uFEFF__u2014_/* $VF was: spr▍﻿— */() {
+      return this.spr_u2031_.spr_u258D__uFEFF__u2014_/* $VF was: spr▍﻿— */();
+   }
 
-    @Override
-    public int cfr_renamed_3248() {
-        return this.cfr_renamed_4.cfr_renamed_3248();
-    }
+   public sprhnd(sprko sprko) {
+      if (sprko == null) {
+         throw new IllegalArgumentException(
+            sprzyfa.spr_u2156__u201C_/* $VF was: spr⅖“ */("=\n,\u000e\u001b\u00028\u000e,\u001f\u007f\u0006*\u0018+K1\u0004+K=\u000e\u007f\u0005*\u00073")
+         );
+      }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprhnd(sprko sprko2) {
-        void arg0;
-        if (sprko2 == null) {
-            throw new IllegalArgumentException(sprzyfa.cfr_renamed_9("=\n,\u000e\u001b\u00028\u000e,\u001f\u007f\u0006*\u0018+K1\u0004+K=\u000e\u007f\u0005*\u00073"));
-        }
-        this.cfr_renamed_4 = arg0;
-    }
+      this.spr_u2031_ = sprko;
+   }
 
-    @Override
-    public int cfr_renamed_1219(byte[] arg0, int arg1) {
-        return this.cfr_renamed_4.cfr_renamed_1219(arg0, arg1);
-    }
+   @Override
+   public int spr_u257E_/* $VF was: spr╾ */(byte[] abyte, int i) {
+      return this.spr_u2031_.spr_u257E_/* $VF was: spr╾ */(abyte, i);
+   }
 
-    @Override
-    public void cfr_renamed_1197(byte[] arg0, int arg1, int arg2) {
-        this.cfr_renamed_4.cfr_renamed_1197(arg0, arg1, arg2);
-    }
+   @Override
+   public void spr_u2449_/* $VF was: spr⑉ */(byte[] abyte, int i, int j) {
+      this.spr_u2031_.spr_u2449_/* $VF was: spr⑉ */(abyte, i, j);
+   }
 }
-

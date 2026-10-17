@@ -1,30 +1,19 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprkza;
+public class sprqza extends sprkza {
+   private Throwable spr_u2031_;
 
-public class sprqza
-extends sprkza {
-    private Throwable cfr_renamed_4;
+   public sprqza(String s, Throwable throwable) {
+      super(s);
+      this.spr_u2031_ = throwable;
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprqza(String string, Throwable throwable) {
-        super((String)arg0);
-        void arg0;
-        this.cfr_renamed_4 = throwable;
-    }
+   @Override
+   public Throwable getCause() {
+      return this.spr_u2031_;
+   }
 
-    @Override
-    public Throwable getCause() {
-        return this.cfr_renamed_4;
-    }
-
-    public sprqza(String arg0) {
-        super(arg0);
-    }
+   public sprqza(String s) {
+      super(s);
+   }
 }
-

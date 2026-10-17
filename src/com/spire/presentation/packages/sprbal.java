@@ -1,47 +1,50 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprolj;
-import com.spire.presentation.packages.sprpxe;
-import com.spire.presentation.packages.sprruk;
-import com.spire.presentation.packages.sprtcea;
+public class sprbal extends sprruk {
+   @Override
+   public String spr_u2589_/* $VF was: spr▉ */() {
+      return sprolj.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u0014g-X?U~\u0004");
+   }
 
-public class sprbal
-extends sprruk {
-    @Override
-    public String cfr_renamed_1315() {
-        return sprolj.cfr_renamed_9("\u0014g-X?U~\u0004");
-    }
+   @Override
+   public int spr_u00AE__uFE3C_/* $VF was: spr®︼ */() {
+      return 24;
+   }
 
-    @Override
-    public int cfr_renamed_3540() {
-        return 24;
-    }
+   @Override
+   public void spr_u06E9__uFE3C_/* $VF was: spr۩︼ */(byte[] abyte, byte[] abyte1) {
+      if (abyte == null) {
+         throw new IllegalArgumentException(
+            new StringBuilder()
+               .insert(0, this.spr_u2589_/* $VF was: spr▉ */())
+               .append(sprtcea.spr_u2156__u201C_/* $VF was: spr⅖“ */("43{2g93#4$a'd8f#4%qz}9}#4 }#|wz\"x;4<q."))
+               .toString()
+         );
+      }
 
-    @Override
-    public void cfr_renamed_3471(byte[] arg0, byte[] arg1) {
-        if (arg0 == null) {
-            throw new IllegalArgumentException(new StringBuilder().insert(0, this.cfr_renamed_1315()).append(sprtcea.cfr_renamed_9("43{2g93#4$a'd8f#4%qz}9}#4 }#|wz\"x;4<q.")).toString());
-        }
-        if (arg0.length != 32) {
-            throw new IllegalArgumentException(new StringBuilder().insert(0, this.cfr_renamed_1315()).append(sprolj.cfr_renamed_9("\u0014>Q=A%F)GlUl\u0006y\u0002lV%@l_)M")).toString());
-        }
-        super.cfr_renamed_3471(arg0, arg1);
-        sprpxe.cfr_renamed_438(arg1, 8, this.cfr_renamed_2, 8, 2);
-        int[] nArray = new int[this.cfr_renamed_2.length];
-        sprbal.cfr_renamed_3498(20, this.cfr_renamed_2, nArray);
-        sprbal sprbal2 = this;
-        sprbal2.cfr_renamed_2[1] = nArray[0] - this.cfr_renamed_2[0];
-        sprbal2.cfr_renamed_2[2] = nArray[5] - this.cfr_renamed_2[5];
-        sprbal2.cfr_renamed_2[3] = nArray[10] - this.cfr_renamed_2[10];
-        sprbal2.cfr_renamed_2[4] = nArray[15] - this.cfr_renamed_2[15];
-        sprbal2.cfr_renamed_2[11] = nArray[6] - this.cfr_renamed_2[6];
-        sprbal2.cfr_renamed_2[12] = nArray[7] - this.cfr_renamed_2[7];
-        sprbal2.cfr_renamed_2[13] = nArray[8] - this.cfr_renamed_2[8];
-        sprbal2.cfr_renamed_2[14] = nArray[9] - this.cfr_renamed_2[9];
-        sprpxe.cfr_renamed_438(arg1, 16, this.cfr_renamed_2, 6, 2);
-    }
+      if (abyte.length != 32) {
+         throw new IllegalArgumentException(
+            new StringBuilder()
+               .insert(0, this.spr_u2589_/* $VF was: spr▉ */())
+               .append(sprolj.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u0014>Q=A%F)GlUl\u0006y\u0002lV%@l_)M"))
+               .toString()
+         );
+      }
+
+      super.spr_u06E9__uFE3C_/* $VF was: spr۩︼ */(abyte, abyte1);
+      sprpxe.spr_u322D__u20DF__u201D_/* $VF was: spr㈭⃟” */(abyte1, 8, this.spr_u203C_, 8, 2);
+      int[] aint1 = new int[this.spr_u203C_.length];
+      boolean flag = true;
+      int[] aint = aint1;
+      spr_u2109__uFE3C_/* $VF was: spr℉︼ */(20, this.spr_u203C_, aint);
+      this.spr_u203C_[1] = aint[0] - this.spr_u203C_[0];
+      this.spr_u203C_[2] = aint[5] - this.spr_u203C_[5];
+      this.spr_u203C_[3] = aint[10] - this.spr_u203C_[10];
+      this.spr_u203C_[4] = aint[15] - this.spr_u203C_[15];
+      this.spr_u203C_[11] = aint[6] - this.spr_u203C_[6];
+      this.spr_u203C_[12] = aint[7] - this.spr_u203C_[7];
+      this.spr_u203C_[13] = aint[8] - this.spr_u203C_[8];
+      this.spr_u203C_[14] = aint[9] - this.spr_u203C_[9];
+      sprpxe.spr_u322D__u20DF__u201D_/* $VF was: spr㈭⃟” */(abyte1, 16, this.spr_u203C_, 6, 2);
+   }
 }
-

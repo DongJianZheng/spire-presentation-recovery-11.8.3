@@ -1,88 +1,75 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprbne;
-import com.spire.presentation.packages.sprfma;
-import com.spire.presentation.packages.sprkra;
-import com.spire.presentation.packages.sprlre;
-import com.spire.presentation.packages.sprooe;
-import com.spire.presentation.packages.sprpse;
-import com.spire.presentation.packages.sprvva;
-import com.spire.presentation.packages.spryte;
 import java.math.BigInteger;
 import java.util.Enumeration;
 
-public class sprore
-extends sprkra {
-    public sprooe cfr_renamed_91;
-    public sprooe cfr_renamed_0;
-    public sprooe cfr_renamed_1;
-    public sprooe cfr_renamed_2;
-    public sprooe cfr_renamed_3;
-    public sprooe cfr_renamed_4;
+public class sprore extends sprkra {
+   public sprooe spr_u2018_;
+   public sprooe spr_u2020_;
+   public sprooe spr_u2026_;
+   public sprooe spr_u203C_;
+   public sprooe spr_u201D_;
+   public sprooe spr_u2031_;
 
-    public sprore(BigInteger arg0, BigInteger arg1, BigInteger arg2, BigInteger arg3, int arg4, BigInteger arg5) {
-        sprore sprore2 = this;
-        this.cfr_renamed_91 = new sprooe(arg0);
-        sprore2.cfr_renamed_1 = new sprooe(arg1);
-        this.cfr_renamed_4 = new sprooe(arg2);
-        this.cfr_renamed_3 = new sprooe(arg3);
-        this.cfr_renamed_2 = new sprooe(arg4);
-        this.cfr_renamed_0 = new sprooe(arg5);
-    }
+   public sprore(BigInteger biginteger, BigInteger biginteger1, BigInteger biginteger2, BigInteger biginteger3, int i, BigInteger biginteger4) {
+      this.spr_u2018_ = new sprooe(biginteger);
+      this.spr_u2026_ = new sprooe(biginteger1);
+      this.spr_u2031_ = new sprooe(biginteger2);
+      this.spr_u201D_ = new sprooe(biginteger3);
+      this.spr_u203C_ = new sprooe(i);
+      this.spr_u2020_ = new sprooe(biginteger4);
+   }
 
-    public BigInteger cfr_renamed_1604() {
-        return this.cfr_renamed_3.cfr_renamed_162();
-    }
+   public BigInteger spr_u322C__u20DD_/* $VF was: spr㈬⃝ */() {
+      return this.spr_u201D_.spr_u322C__u20DD__u21C6_/* $VF was: spr㈬⃝⇆ */();
+   }
 
-    public static sprore cfr_renamed_341(spryte arg0, boolean arg1) {
-        return sprore.cfr_renamed_23(sprbne.cfr_renamed_341(arg0, arg1));
-    }
+   public static sprore spr_u2516__u201C_/* $VF was: spr┖“ */(spryte spryte, boolean i) {
+      return spr_u2531__u201C_/* $VF was: spr┱“ */(sprbne.spr_u2516__u201C_/* $VF was: spr┖“ */(spryte, (boolean)i));
+   }
 
-    public BigInteger cfr_renamed_1778() {
-        return this.cfr_renamed_91.cfr_renamed_162();
-    }
+   public BigInteger spr_u2026__u00A9_/* $VF was: spr…© */() {
+      return this.spr_u2018_.spr_u322C__u20DD__u21C6_/* $VF was: spr㈬⃝⇆ */();
+   }
 
-    public static sprore cfr_renamed_23(Object arg0) {
-        if (arg0 == null || arg0 instanceof sprore) {
-            return (sprore)arg0;
-        }
-        if (arg0 instanceof sprbne) {
-            return new sprore((sprbne)arg0);
-        }
-        throw new IllegalArgumentException(new StringBuilder().insert(0, sprfma.cfr_renamed_9("t!K.Q&Yoz\u0000n\u001b\u000e{\f\u007fm.O.P*I*Ou\u001d")).append(arg0.getClass().getName()).toString());
-    }
+   public static sprore spr_u2531__u201C_/* $VF was: spr┱“ */(Object object) {
+      if (object == null || object instanceof sprore) {
+         return (sprore)object;
+      } else if (object instanceof sprbne) {
+         return new sprore((sprbne)object);
+      } else {
+         throw new IllegalArgumentException(
+            new StringBuilder()
+               .insert(0, sprfma.spr_u2156__u201C_/* $VF was: spr⅖“ */("t!K.Q&Yoz\u0000n\u001b\u000e{\f\u007fm.O.P*I*Ou\u001d"))
+               .append(object.getClass().getName())
+               .toString()
+         );
+      }
+   }
 
-    public BigInteger cfr_renamed_1155() {
-        return this.cfr_renamed_4.cfr_renamed_162();
-    }
+   public BigInteger spr_u2523__u2046_/* $VF was: spr┣⁆ */() {
+      return this.spr_u2031_.spr_u322C__u20DD__u21C6_/* $VF was: spr㈬⃝⇆ */();
+   }
 
-    public sprore(sprbne sprbne2) {
-        Enumeration enumeration = sprbne2.cfr_renamed_329();
-        this.cfr_renamed_91 = (sprooe)enumeration.nextElement();
-        this.cfr_renamed_1 = (sprooe)enumeration.nextElement();
-        this.cfr_renamed_4 = (sprooe)enumeration.nextElement();
-        this.cfr_renamed_3 = (sprooe)enumeration.nextElement();
-        this.cfr_renamed_2 = (sprooe)enumeration.nextElement();
-        this.cfr_renamed_0 = (sprooe)enumeration.nextElement();
-    }
+   public sprore(sprbne sprbne) {
+      Enumeration enumeration;
+      this.spr_u2018_ = (sprooe)(enumeration = sprbne.spr_u2532__u222B_/* $VF was: spr┲∫ */()).nextElement();
+      this.spr_u2026_ = (sprooe)enumeration.nextElement();
+      this.spr_u2031_ = (sprooe)enumeration.nextElement();
+      this.spr_u201D_ = (sprooe)enumeration.nextElement();
+      this.spr_u203C_ = (sprooe)enumeration.nextElement();
+      this.spr_u2020_ = (sprooe)enumeration.nextElement();
+   }
 
-    @Override
-    public sprvva cfr_renamed_119() {
-        sprlre sprlre2;
-        sprlre sprlre3 = sprlre2 = new sprlre();
-        sprore sprore2 = this;
-        sprlre sprlre4 = sprlre2;
-        sprore sprore3 = this;
-        sprlre2.cfr_renamed_49(sprore3.cfr_renamed_91);
-        sprlre4.cfr_renamed_49(sprore3.cfr_renamed_1);
-        sprlre4.cfr_renamed_49(this.cfr_renamed_4);
-        sprlre2.cfr_renamed_49(sprore2.cfr_renamed_3);
-        sprlre3.cfr_renamed_49(sprore2.cfr_renamed_2);
-        sprlre3.cfr_renamed_49(this.cfr_renamed_0);
-        return new sprpse(sprlre2);
-    }
+   @Override
+   public sprvva spr_u201C_/* $VF was: spr“ */() {
+      sprlre sprlre = new sprlre();
+      sprlre.spr_u2557__u222B_/* $VF was: spr╗∫ */(this.spr_u2018_);
+      sprlre.spr_u2557__u222B_/* $VF was: spr╗∫ */(this.spr_u2026_);
+      sprlre.spr_u2557__u222B_/* $VF was: spr╗∫ */(this.spr_u2031_);
+      sprlre.spr_u2557__u222B_/* $VF was: spr╗∫ */(this.spr_u201D_);
+      sprlre.spr_u2557__u222B_/* $VF was: spr╗∫ */(this.spr_u203C_);
+      sprlre.spr_u2557__u222B_/* $VF was: spr╗∫ */(this.spr_u2020_);
+      return new sprpse(sprlre);
+   }
 }
-

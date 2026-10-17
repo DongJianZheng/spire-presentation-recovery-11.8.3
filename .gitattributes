@@ -1,0 +1,6 @@
+# These canonical build inputs are checked by SHA-256. Preserve their exact bytes.
+src/** -text
+resources/** -text
+licenses/** -text
+tools/build-data/** -text
+tools/build-support/** -text

@@ -1,48 +1,42 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprcs;
-import com.spire.presentation.packages.sprfbp;
-import com.spire.presentation.packages.sprlik;
-import com.spire.presentation.packages.sprull;
-import com.spire.presentation.packages.sprybl;
 import java.security.SecureRandom;
 
-public class sprjuk
-implements sprcs {
-    public SecureRandom cfr_renamed_4;
+public class sprjuk implements sprcs {
+   public SecureRandom spr_u2031_;
 
-    @Override
-    public String cfr_renamed_3389() {
-        return sprfbp.cfr_renamed_9("TLR.-./)0-");
-    }
+   @Override
+   public String spr_u2544_/* $VF was: spr╄ */() {
+      return sprfbp.spr_u2156__u201C_/* $VF was: spr⅖“ */("TLR.-./)0-");
+   }
 
-    @Override
-    public void cfr_renamed_3251(SecureRandom arg0) throws IllegalArgumentException {
-        this.cfr_renamed_4 = sprybl.cfr_renamed_5688(arg0);
-    }
+   @Override
+   public void spr_u2578_/* $VF was: spr╸ */(SecureRandom securerandom) throws IllegalArgumentException {
+      this.spr_u2031_ = sprybl.spr_u2554__u244A_/* $VF was: spr╔⑊ */(securerandom);
+   }
 
-    @Override
-    public int cfr_renamed_3236(byte[] arg0) throws sprull {
-        int n = arg0[arg0.length - 1] & 0xFF;
-        if ((arg0.length - n | n - 1) >> 31 != 0) {
-            throw new sprull(sprlik.cfr_renamed_9("\n:\u001e{\u00187\u00158\u0011{\u00194\b)\u000f+\u000e>\u001e"));
-        }
-        return n;
-    }
+   @Override
+   public int spr_u2581_/* $VF was: spr▁ */(byte[] abyte) throws sprull {
+      int i = abyte[abyte.length - 1] & 255;
+      if ((abyte.length - i | i - 1) >> 31 != 0) {
+         throw new sprull(sprlik.spr_u2156__u201C_/* $VF was: spr⅖“ */("\n:\u001e{\u00187\u00158\u0011{\u00194\b)\u000f+\u000e>\u001e"));
+      } else {
+         return i;
+      }
+   }
 
-    @Override
-    public int cfr_renamed_3210(byte[] arg0, int arg1) {
-        byte by = (byte)(arg0.length - arg1);
-        int n = arg1;
-        while (n < arg0.length - 1) {
-            arg0[arg1++] = (byte)this.cfr_renamed_4.nextInt();
-            n = arg1;
-        }
-        arg0[arg1] = by;
-        return by;
-    }
+   @Override
+   public int spr_u253B__uFEFF__u2014_/* $VF was: spr┻﻿— */(byte[] abyte, int i) {
+      byte b0 = (byte)(abyte.length - i);
+
+      for (int j = i; j < abyte.length - 1; j = i) {
+         int k = i;
+         byte b1 = (byte)this.spr_u2031_.nextInt();
+         i++;
+         abyte[k] = b1;
+      }
+
+      abyte[i] = b0;
+      return b0;
+   }
 }
-

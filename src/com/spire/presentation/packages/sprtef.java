@@ -1,146 +1,124 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.spradf;
-import com.spire.presentation.packages.spraye;
-import com.spire.presentation.packages.spricf;
-import com.spire.presentation.packages.sprmef;
-import com.spire.presentation.packages.sprnhf;
-import com.spire.presentation.packages.sprwff;
 import java.security.SecureRandom;
 
 public final class sprtef {
-    /*
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    public static sprmef cfr_renamed_5487(spraye arg0, SecureRandom arg1) {
-        spraye spraye2;
-        spraye spraye3;
-        sprwff sprwff2;
-        boolean bl;
-        int n = arg0.cfr_renamed_883();
-        spraye spraye4 = null;
-        boolean bl2 = false;
-        do {
-            sprwff2 = new sprwff(n, arg1);
-            spraye3 = (spraye)arg0.cfr_renamed_5483(sprwff2);
-            spraye2 = spraye3.cfr_renamed_945();
-            try {
-                bl2 = true;
-                spraye4 = (spraye)spraye2.cfr_renamed_875();
-                bl = bl2;
-            }
-            catch (ArithmeticException arithmeticException) {
-                bl = bl2 = false;
-            }
-        } while (!bl);
-        spraye spraye5 = (spraye)spraye4.cfr_renamed_5486(spraye3);
-        spraye spraye6 = spraye5.cfr_renamed_946();
-        return new sprmef(spraye2, spraye6, sprwff2);
-    }
+   public static sprmef spr_uFE34__u222E_/* $VF was: spr︴∮ */(spraye spraye, SecureRandom securerandom) {
+      int i = spraye.spr_u21AE__u2046_/* $VF was: spr↮⁆ */();
+      spraye sprayex = null;
+      boolean flag = false;
 
-    /*
-     * WARNING - void declaration
-     */
-    public static spraye cfr_renamed_5488(sprnhf sprnhf2, spricf spricf2) {
-        int n;
-        int n2;
-        void arg1;
-        int n3;
-        sprnhf arg0;
-        int n4 = arg0.cfr_renamed_813();
-        int n5 = 1 << n4;
-        int n6 = spricf2.cfr_renamed_813();
-        int[][] nArray = new int[n6][n5];
-        int[][] nArray2 = new int[n6][n5];
-        int n7 = n3 = 0;
-        while (n7 < n5) {
-            int n8 = n3++;
-            nArray2[0][n8] = arg0.cfr_renamed_817(arg1.cfr_renamed_837(n8));
-            n7 = n3;
-        }
-        int n9 = n3 = 1;
-        while (n9 < n6) {
-            int n10 = n2 = 0;
-            while (n10 < n5) {
-                int n11 = n2;
-                int n12 = arg0.cfr_renamed_838(nArray2[n3 - 1][n11], n2);
-                nArray2[n3][n11] = n12;
-                n10 = ++n2;
-            }
-            n9 = ++n3;
-        }
-        int n13 = n3 = 0;
-        while (n13 < n6) {
-            int n14 = n2 = 0;
-            while (n14 < n5) {
-                int n15 = n = 0;
-                while (n15 <= n3) {
-                    int n16 = n2;
-                    int n17 = arg0.cfr_renamed_825(nArray[n3][n16], arg0.cfr_renamed_838(nArray2[n][n2], arg1.cfr_renamed_816(n6 + n - n3)));
-                    nArray[n3][n16] = n17;
-                    n15 = ++n;
-                }
-                n14 = ++n2;
-            }
-            n13 = ++n3;
-        }
-        int[][] nArray3 = new int[n6 * n4][n5 + 31 >>> 5];
-        int n18 = n2 = 0;
-        while (n18 < n5) {
-            int n19;
-            n = n2 >>> 5;
-            int n20 = 1 << (n2 & 0x1F);
-            int n21 = n19 = 0;
-            while (n21 < n6) {
-                int n22;
-                int n23 = nArray[n19][n2];
-                int n24 = n22 = 0;
-                while (n24 < n4) {
-                    if ((n23 >>> n22 & 1) != 0) {
-                        int n25 = (n19 + 1) * n4 - n22 - 1;
-                        int[] nArray4 = nArray3[n25];
-                        int n26 = n;
-                        nArray4[n26] = nArray4[n26] ^ n20;
-                    }
-                    n24 = ++n22;
-                }
-                n21 = ++n19;
-            }
-            n18 = ++n2;
-        }
-        return new spraye(n5, nArray3);
-    }
+      spraye sprayexx;
+      spraye sprayexxx;
+      sprwff sprwff;
+      boolean flag1;
+      do {
+         sprwff = new sprwff(i, securerandom);
+         sprayexxx = (sprayexx = (spraye)spraye.spr_u2578__u222D_/* $VF was: spr╸∭ */(sprwff)).spr_u2159__u2046_/* $VF was: spr⅙⁆ */();
 
-    private /* synthetic */ sprtef() {
-    }
+         try {
+            flag = true;
+            sprayex = (spraye)sprayexxx.spr_u2586__u2021_/* $VF was: spr▆‡ */();
+         } catch (ArithmeticException arithmeticexception) {
+            flag1 = flag = false;
+            continue;
+         }
 
-    public static spradf cfr_renamed_5489(spradf arg0, sprnhf arg1, spricf arg2, spricf[] arg3) {
-        int n = 1 << arg1.cfr_renamed_813();
-        spradf spradf2 = new spradf(n);
-        if (!arg0.cfr_renamed_805()) {
-            int n2;
-            spricf spricf2;
-            spricf spricf3 = new spricf(arg0.cfr_renamed_5490(arg1)).cfr_renamed_5476(arg2).cfr_renamed_831(1);
-            spricf3 = spricf3.cfr_renamed_5482(arg3);
-            spricf[] spricfArray = spricf3.cfr_renamed_5472(arg2);
-            spricf spricf4 = spricfArray[0].cfr_renamed_5473(spricfArray[0]);
-            spricf spricf5 = spricfArray[1].cfr_renamed_5473(spricfArray[1]).cfr_renamed_860(1);
-            spricf spricf6 = spricf2 = spricf4.cfr_renamed_5475(spricf5);
-            spricf spricf7 = spricf6.cfr_renamed_819(arg1.cfr_renamed_817(spricf6.cfr_renamed_853()));
-            int n3 = n2 = 0;
-            while (n3 < n) {
-                if (spricf7.cfr_renamed_837(n2) == 0) {
-                    spradf2.cfr_renamed_949(n2);
-                }
-                n3 = ++n2;
+         flag1 = flag;
+      } while (!flag1);
+
+      spraye sprayexxxx = ((spraye)sprayex.spr_u215D__u222D_/* $VF was: spr⅝∭ */(sprayexx)).spr_u257C__u2046_/* $VF was: spr╼⁆ */();
+      return new sprmef(sprayexxx, sprayexxxx, sprwff);
+   }
+
+   public static spraye spr_u258F__u222E_/* $VF was: spr▏∮ */(sprnhf sprnhf, spricf spricf) {
+      int i = sprnhf.spr_u2528_/* $VF was: spr┨ */();
+      int j = 1 << i;
+      int k;
+      int[][] aint = new int[k = spricf.spr_u2528_/* $VF was: spr┨ */()][j];
+      int[][] aint1 = new int[k][j];
+
+      int l;
+      for (int l5 = l = 0; l5 < j; l5 = l) {
+         int[] aint3 = aint1[0];
+         int i6 = l;
+         int j6 = sprnhf.spr_u232C__u2042_/* $VF was: spr⌬⁂ */(spricf.spr_u2589__u2021_/* $VF was: spr▉‡ */(l));
+         l++;
+         aint3[i6] = j6;
+      }
+
+      int i1;
+      for (int i3 = l = 1; i3 < k; i3 = ++l) {
+         for (int j3 = i1 = 0; j3 < j; j3 = i1) {
+            int[] aint4 = aint1[l];
+            int[] aint6 = aint1[l - 1];
+            int i5 = i1;
+            int j5 = sprnhf.spr_u253E__u2046_/* $VF was: spr┾⁆ */(aint6[i1], i1);
+            i1++;
+            aint4[i5] = j5;
+         }
+      }
+
+      for (int k3 = l = 0; k3 < k; k3 = ++l) {
+         int j1;
+         for (int l3 = i1 = 0; l3 < j; l3 = ++i1) {
+            for (int i4 = j1 = 0; i4 <= l; i4 = j1) {
+               int[] aint5 = aint[l];
+               int k5 = sprnhf.spr_u257D__u2020_/* $VF was: spr╽† */(
+                  aint[l][i1], sprnhf.spr_u253E__u2046_/* $VF was: spr┾⁆ */(aint1[j1][i1], spricf.spr_u2243__u2020_/* $VF was: spr≃† */(k + j1 - l))
+               );
+               j1++;
+               aint5[i1] = k5;
             }
-        }
-        return spradf2;
-    }
+         }
+      }
+
+      int[][] aint2 = new int[k * i][j + 31 >>> 5];
+
+      for (int j4 = i1 = 0; j4 < j; j4 = ++i1) {
+         int l2 = i1 >>> 5;
+         int k1 = 1 << (i1 & 31);
+
+         int l1;
+         for (int k4 = l1 = 0; k4 < k; k4 = ++l1) {
+            int i2 = aint[l1][i1];
+
+            int j2;
+            for (int l4 = j2 = 0; l4 < i; l4 = ++j2) {
+               if ((i2 >>> j2 & 1) != 0) {
+                  int k2 = (l1 + 1) * i - j2 - 1;
+                  aint2[k2][l2] = aint2[k2][l2] ^ k1;
+               }
+            }
+         }
+      }
+
+      return new spraye(j, aint2);
+   }
+
+   public static spradf spr_u253F__u222D_/* $VF was: spr┿∭ */(spradf spradf, sprnhf sprnhf, spricf spricf, spricf[] aspricf) {
+      int i = 1 << sprnhf.spr_u2528_/* $VF was: spr┨ */();
+      spradf spradfx = new spradf(i);
+      if (!spradf.spr_u21AE_/* $VF was: spr↮ */()) {
+         spricf[] aspricf1;
+         spricf spricfx = (aspricf1 = new spricf(spradf.spr_u252B__u222D_/* $VF was: spr┫∭ */(sprnhf))
+               .spr_u2594__u222D_/* $VF was: spr▔∭ */(spricf)
+               .spr_u2242__u2020_/* $VF was: spr≂† */(1)
+               .spr_u244A__u222E_/* $VF was: spr⑊∮ */(aspricf)
+               .spr_u2586__u222E_/* $VF was: spr▆∮ */(spricf))[0]
+            .spr_u25A9__u222D_/* $VF was: spr▩∭ */(aspricf1[0]);
+         spricf spricfxx = aspricf1[1].spr_u25A9__u222D_/* $VF was: spr▩∭ */(aspricf1[1]).spr_u2592__u2021_/* $VF was: spr▒‡ */(1);
+         spricf spricfxxx = spricfx.spr_u258D__u222D_/* $VF was: spr▍∭ */(spricfxx);
+         spricf spricfxxxx = spricfxxx.spr_u2588__u2020_/* $VF was: spr█† */(sprnhf.spr_u232C__u2042_/* $VF was: spr⌬⁂ */(spricfxxx.spr_u233C__u2020_/* $VF was: spr⌼† */()));
+
+         int j;
+         for (int k = j = 0; k < i; k = ++j) {
+            if (spricfxxxx.spr_u2589__u2021_/* $VF was: spr▉‡ */(j) == 0) {
+               spradfx.spr_u233A__u2046_/* $VF was: spr⌺⁆ */(j);
+            }
+         }
+      }
+
+      return spradfx;
+   }
 }
-

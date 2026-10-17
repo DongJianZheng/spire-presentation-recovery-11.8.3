@@ -1,46 +1,39 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprokm;
-import com.spire.presentation.packages.sprqqe;
-import com.spire.presentation.packages.sprszm;
-import com.spire.presentation.packages.sprxgf;
+public class sprgqm extends sprqqe {
+   private final sprszm spr_u2031_;
 
-public class sprgqm
-extends sprqqe {
-    private final sprszm cfr_renamed_4;
+   public static sprgqm spr_u2531__u201C_/* $VF was: spr┱“ */(Object object) {
+      if (object instanceof sprgqm) {
+         return (sprgqm)object;
+      } else {
+         return object != null ? new sprgqm(sprszm.spr_u2531__u201C_/* $VF was: spr┱“ */(object)) : null;
+      }
+   }
 
-    public static sprgqm cfr_renamed_23(Object arg0) {
-        if (arg0 instanceof sprgqm) {
-            return (sprgqm)arg0;
-        }
-        if (arg0 != null) {
-            return new sprgqm(sprszm.cfr_renamed_23(arg0));
-        }
-        return null;
-    }
+   public sprokm[] spr_u215B__u21C6_/* $VF was: spr⅛⇆ */() {
+      sprokm[] asprokm1 = new sprokm[this.spr_u2031_.spr_u2339_/* $VF was: spr⌹ */()];
+      boolean flag = true;
+      sprokm[] asprokm = asprokm1;
 
-    public sprokm[] cfr_renamed_4854() {
-        int n;
-        sprokm[] sprokmArray = new sprokm[this.cfr_renamed_4.cfr_renamed_84()];
-        int n2 = n = 0;
-        while (n2 != sprokmArray.length) {
-            int n3 = n++;
-            sprokmArray[n3] = sprokm.cfr_renamed_23(this.cfr_renamed_4.cfr_renamed_85(n3));
-            n2 = n;
-        }
-        return sprokmArray;
-    }
+      int i;
+      for (int j = i = 0; j != asprokm.length; j = i) {
+         int k = i;
+         sprokm sprokm = com.spire.presentation.packages.sprokm.spr_u2531__u201C_/* $VF was: spr┱“ */(this.spr_u2031_.spr_u2026__u222B_/* $VF was: spr…∫ */(i));
+         i++;
+         asprokm[k] = sprokm;
+      }
 
-    @Override
-    public sprxgf cfr_renamed_119() {
-        return this.cfr_renamed_4;
-    }
+      return asprokm;
+   }
 
-    private /* synthetic */ sprgqm(sprszm sprszm2) {
-        this.cfr_renamed_4 = sprszm2;
-    }
+   @Override
+   public sprxgf spr_u201C_/* $VF was: spr“ */() {
+      return this.spr_u2031_;
+   }
+
+   private sprgqm(com.spire.presentation.packages.sprszm arg0) {
+      super();
+      this.spr_u2031_ = arg0;
+   }
 }
-

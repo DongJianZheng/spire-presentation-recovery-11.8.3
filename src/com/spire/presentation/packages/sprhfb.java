@@ -1,40 +1,26 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprafb;
+public class sprhfb extends sprafb {
+   private short[][] spr_u203C_;
+   private short[][] spr_u201D_;
+   private short[] spr_u2031_;
 
-public class sprhfb
-extends sprafb {
-    private short[][] cfr_renamed_2;
-    private short[][] cfr_renamed_3;
-    private short[] cfr_renamed_4;
+   public sprhfb(int i, short[][] ashort, short[][] ashort1, short[] ashort2) {
+      super(false, i);
+      this.spr_u201D_ = ashort;
+      this.spr_u203C_ = ashort1;
+      this.spr_u2031_ = ashort2;
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprhfb(int n, short[][] sArray, short[][] sArray2, short[] sArray3) {
-        void arg2;
-        void arg1;
-        void arg0;
-        sprhfb sprhfb2 = this;
-        super(false, (int)arg0);
-        this.cfr_renamed_3 = arg1;
-        sprhfb2.cfr_renamed_2 = arg2;
-        sprhfb2.cfr_renamed_4 = sArray3;
-    }
+   public short[] spr_u233E__u2042_/* $VF was: spr⌾⁂ */() {
+      return this.spr_u2031_;
+   }
 
-    public short[] cfr_renamed_1133() {
-        return this.cfr_renamed_4;
-    }
+   public short[][] spr_u258E__u2046_/* $VF was: spr▎⁆ */() {
+      return this.spr_u203C_;
+   }
 
-    public short[][] cfr_renamed_1131() {
-        return this.cfr_renamed_2;
-    }
-
-    public short[][] cfr_renamed_1132() {
-        return this.cfr_renamed_3;
-    }
+   public short[][] spr_u257E__u2046_/* $VF was: spr╾⁆ */() {
+      return this.spr_u201D_;
+   }
 }
-

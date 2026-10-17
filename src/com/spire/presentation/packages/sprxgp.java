@@ -1,46 +1,29 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprbhja;
-import com.spire.presentation.packages.spreen;
-import com.spire.presentation.packages.spriep;
-import com.spire.presentation.packages.sprtea;
-import com.spire.presentation.packages.sprzdja;
-
 @sprtea
-public class sprxgp
-extends spriep {
-    private String cfr_renamed_4;
+public class sprxgp extends spriep {
+   private String spr_u2031_;
 
-    @Override
-    public int cfr_renamed_2773() {
-        if (!this.cfr_renamed_18488()) {
-            return 0;
-        }
-        return (int)new sprzdja(this.cfr_renamed_678()).cfr_renamed_806();
-    }
+   @Override
+   public int spr_u252F__u2013_/* $VF was: spr┯– */() {
+      return !this.spr_u2449__u251F_/* $VF was: spr⑉┟ */() ? 0 : (int)new sprzdja(this.spr_u2509__u2021_/* $VF was: spr┉‡ */()).spr_u2031__u2013_/* $VF was: spr‱– */();
+   }
 
-    @Override
-    public spreen cfr_renamed_15071() {
-        return sprbhja.cfr_renamed_11773(this.cfr_renamed_678());
-    }
+   @Override
+   public spreen spr_u21C7__u251F_/* $VF was: spr⇇┟ */() {
+      return sprbhja.spr_u203C__u2326__uFEFF__u2014_/* $VF was: spr‼⌦﻿— */(this.spr_u2509__u2021_/* $VF was: spr┉‡ */());
+   }
 
-    public sprxgp(String string) {
-        this.cfr_renamed_4 = string;
-    }
+   public sprxgp(String s) {
+      this.spr_u2031_ = s;
+   }
 
-    public String cfr_renamed_678() {
-        return this.cfr_renamed_4;
-    }
+   public String spr_u2509__u2021_/* $VF was: spr┉‡ */() {
+      return this.spr_u2031_;
+   }
 
-    @Override
-    public boolean cfr_renamed_18488() {
-        if (this.cfr_renamed_678() == null) {
-            return false;
-        }
-        return sprbhja.cfr_renamed_11642(this.cfr_renamed_678());
-    }
+   @Override
+   public boolean spr_u2449__u251F_/* $VF was: spr⑉┟ */() {
+      return this.spr_u2509__u2021_/* $VF was: spr┉‡ */() == null ? false : sprbhja.spr_u2547__u2516_/* $VF was: spr╇┖ */(this.spr_u2509__u2021_/* $VF was: spr┉‡ */());
+   }
 }
-

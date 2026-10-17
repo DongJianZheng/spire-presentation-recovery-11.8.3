@@ -1,42 +1,35 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprta;
-import com.spire.presentation.packages.sprvmd;
 import java.io.IOException;
 import java.io.OutputStream;
 
-public class sprexa
-extends OutputStream {
-    private sprta cfr_renamed_4;
+public class sprexa extends OutputStream {
+   private sprta spr_u2031_;
 
-    @Override
-    public void write(byte[] arg0) throws IOException {
-        this.cfr_renamed_4.cfr_renamed_1197(arg0, 0, arg0.length);
-    }
+   @Override
+   public void write(byte[] abyte) throws IOException {
+      this.spr_u2031_.spr_u2449_/* $VF was: spr⑉ */(abyte, 0, abyte.length);
+   }
 
-    public boolean cfr_renamed_1435(byte[] arg0) {
-        return this.cfr_renamed_4.cfr_renamed_1328(arg0);
-    }
+   public boolean spr_u2519_/* $VF was: spr┙ */(byte[] abyte) {
+      return this.spr_u2031_.spr_u2505_/* $VF was: spr┅ */(abyte);
+   }
 
-    public sprexa(sprta sprta2) {
-        this.cfr_renamed_4 = sprta2;
-    }
+   public sprexa(sprta sprta) {
+      this.spr_u2031_ = sprta;
+   }
 
-    @Override
-    public void write(int arg0) throws IOException {
-        this.cfr_renamed_4.cfr_renamed_1221((byte)arg0);
-    }
+   @Override
+   public void write(int i) throws IOException {
+      this.spr_u2031_.spr_u244A_/* $VF was: spr⑊ */((byte)i);
+   }
 
-    @Override
-    public void write(byte[] arg0, int arg1, int arg2) throws IOException {
-        this.cfr_renamed_4.cfr_renamed_1197(arg0, arg1, arg2);
-    }
+   @Override
+   public void write(byte[] abyte, int i, int j) throws IOException {
+      this.spr_u2031_.spr_u2449_/* $VF was: spr⑉ */(abyte, i, j);
+   }
 
-    public byte[] cfr_renamed_79() throws sprvmd {
-        return this.cfr_renamed_4.cfr_renamed_1329();
-    }
+   public byte[] spr_u2046_/* $VF was: spr⁆ */() throws sprvmd {
+      return this.spr_u2031_.spr_u2511_/* $VF was: spr┑ */();
+   }
 }
-

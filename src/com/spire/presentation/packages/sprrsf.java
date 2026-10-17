@@ -1,155 +1,146 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprlem;
-import com.spire.presentation.packages.sprlpf;
-import com.spire.presentation.packages.sprqsf;
-import com.spire.presentation.packages.sprrqf;
-import com.spire.presentation.packages.sprtsf;
-import com.spire.presentation.packages.spruaf;
-import com.spire.presentation.packages.sprvjf;
-import com.spire.presentation.packages.sprvof;
-import java.io.IOException;
-import java.io.ObjectInputStream;
-import java.io.ObjectOutputStream;
 import java.io.Serializable;
 import java.util.Iterator;
 import java.util.Map;
 import java.util.TreeMap;
 
-public final class sprrsf
-implements Serializable {
-    private static final long cfr_renamed_2 = -3464451825208522308L;
-    private final Map<Integer, sprqsf> cfr_renamed_3;
-    private transient long cfr_renamed_4;
+public final class sprrsf implements Serializable {
+   private static final long spr_u203C_ = -3464451825208522308L;
+   private final Map<Integer, sprqsf> spr_u201D_ ;
+   private transient long spr_u2031_;
 
-    public void cfr_renamed_5835(sprvjf arg0, long arg1, byte[] arg2, byte[] arg3) {
-        int n;
-        sprlpf sprlpf2 = arg0.cfr_renamed_5821();
-        int n2 = sprlpf2.cfr_renamed_1452();
-        long l = sprvof.cfr_renamed_5763(arg1, n2);
-        int n3 = sprvof.cfr_renamed_5760(arg1, n2);
-        sprrqf sprrqf2 = (sprrqf)((sprtsf)new sprtsf().cfr_renamed_5735(l)).cfr_renamed_5776(n3).cfr_renamed_1451();
-        if (n3 < (1 << n2) - 1) {
-            if (this.cfr_renamed_576(0) == null || n3 == 0) {
-                this.cfr_renamed_5824(0, new sprqsf(sprlpf2, arg2, arg3, sprrqf2));
-            }
-            this.cfr_renamed_5900(0, arg2, arg3, sprrqf2);
-        }
-        int n4 = n = 1;
-        while (n4 < arg0.cfr_renamed_1134()) {
-            n3 = sprvof.cfr_renamed_5760(l, n2);
-            l = sprvof.cfr_renamed_5763(l, n2);
-            sprrqf2 = (sprrqf)((sprtsf)((sprtsf)new sprtsf().cfr_renamed_5733(n)).cfr_renamed_5735(l)).cfr_renamed_5776(n3).cfr_renamed_1451();
-            if (this.cfr_renamed_3.get(n) == null || sprvof.cfr_renamed_5752(arg1, n2, n)) {
-                this.cfr_renamed_3.put(n, new sprqsf(sprlpf2, arg2, arg3, sprrqf2));
-            }
-            if (n3 < (1 << n2) - 1 && sprvof.cfr_renamed_5757(arg1, n2, n)) {
-                this.cfr_renamed_5900(n, arg2, arg3, sprrqf2);
-            }
-            n4 = ++n;
-        }
-    }
+   public void spr_u2514__u222F_/* $VF was: spr└∯ */(sprvjf sprvjf, long i, byte[] abyte, byte[] abyte1) {
+      sprlpf sprlpf;
+      int j = (sprlpf = sprvjf.spr_u2519__u222F_/* $VF was: spr┙∯ */()).spr_u2525__uFEFF__u2014_/* $VF was: spr┥﻿— */();
+      long k = sprvof.spr_u3004__u222E_/* $VF was: spr〄∮ */(i, j);
+      int l = sprvof.spr_u251D__u222F_/* $VF was: spr┝∯ */(i, j);
+      sprrqf sprrqf = (sprrqf)new sprtsf().spr_u251C__u222F_/* $VF was: spr├∯ */(k).spr_u2449__u222F_/* $VF was: spr⑉∯ */(l).spr_u2535__u2013_/* $VF was: spr┵– */();
+      if (l < (1 << j) - 1) {
+         if (this.spr_u2534_/* $VF was: spr┴ */(0) == null || l == 0) {
+            boolean flag = false;
+            this.spr_u2583__u222F_/* $VF was: spr▃∯ */(0, new sprqsf(sprlpf, abyte, abyte1, sprrqf));
+         }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprrsf(sprvjf sprvjf2, long l, byte[] byArray, byte[] byArray2) {
-        void arg1;
-        long l2;
-        void arg0;
-        sprrsf sprrsf2 = this;
-        sprrsf sprrsf3 = this;
-        sprrsf2.cfr_renamed_3 = new TreeMap<Integer, sprqsf>();
-        sprrsf2.cfr_renamed_4 = (1L << arg0.cfr_renamed_1452()) - 1L;
-        long l3 = l2 = 0L;
-        while (l3 < arg1) {
-            void arg3;
-            void arg2;
-            long l4 = l2;
-            this.cfr_renamed_5835((sprvjf)arg0, l4, (byte[])arg2, (byte[])arg3);
-            l3 = l4 + 1L;
-        }
-    }
+         this.spr_u2527__u222F_/* $VF was: spr┧∯ */(0, abyte, abyte1, sprrqf);
+      }
 
-    /*
-     * WARNING - void declaration
-     */
-    private /* synthetic */ void cfr_renamed_2291(ObjectOutputStream objectOutputStream) throws IOException {
-        void arg0;
-        void v0 = arg0;
-        v0.defaultWriteObject();
-        v0.writeLong(this.cfr_renamed_4);
-    }
+      int i1;
+      for (int j1 = i1 = 1; j1 < sprvjf.spr_u322E__u20DE__uFEFF__u2014_/* $VF was: spr㈮⃞﻿— */(); j1 = ++i1) {
+         l = sprvof.spr_u251D__u222F_/* $VF was: spr┝∯ */(k, j);
+         k = sprvof.spr_u3004__u222E_/* $VF was: spr〄∮ */(k, j);
+         sprrqf = (sprrqf)new sprtsf().spr_u2103__u222E_/* $VF was: spr℃∮ */(i1).spr_u251C__u222F_/* $VF was: spr├∯ */(k).spr_u2449__u222F_/* $VF was: spr⑉∯ */(l).spr_u2535__u2013_/* $VF was: spr┵– */();
+         if (this.spr_u201D_.get(i1) == null || sprvof.spr_u2243__u222F_/* $VF was: spr≃∯ */(i, j, i1)) {
+            this.spr_u201D_.put(i1, new sprqsf(sprlpf, abyte, abyte1, sprrqf));
+         }
 
-    public sprrsf(long l) {
-        sprrsf sprrsf2 = this;
-        sprrsf sprrsf3 = this;
-        sprrsf2.cfr_renamed_3 = new TreeMap<Integer, sprqsf>();
-        sprrsf2.cfr_renamed_4 = l;
-    }
+         if (l < (1 << j) - 1 && sprvof.spr_u258A__u222F_/* $VF was: spr▊∯ */(i, j, i1)) {
+            this.spr_u2527__u222F_/* $VF was: spr┧∯ */(i1, abyte, abyte1, sprrqf);
+         }
+      }
+   }
 
-    public long cfr_renamed_5797() {
-        return this.cfr_renamed_4;
-    }
+   
 
-    public void cfr_renamed_5824(int arg0, sprqsf arg1) {
-        this.cfr_renamed_3.put(spruaf.cfr_renamed_279(arg0), arg1);
-    }
+   
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprrsf(sprrsf sprrsf2, long l) {
-        void arg1;
-        Iterator<Integer> iterator;
-        sprrsf sprrsf3 = this;
-        sprrsf3.cfr_renamed_3 = new TreeMap<Integer, sprqsf>();
-        Iterator<Integer> iterator2 = iterator = sprrsf2.cfr_renamed_3.keySet().iterator();
-        while (iterator2.hasNext()) {
-            void arg0;
-            Integer n = iterator.next();
-            this.cfr_renamed_3.put(n, new sprqsf(arg0.cfr_renamed_3.get(n)));
-            iterator2 = iterator;
-        }
-        this.cfr_renamed_4 = arg1;
-    }
+   public long spr_u2109__u222E_/* $VF was: spr℉∮ */() {
+      return this.spr_u2031_;
+   }
 
-    private /* synthetic */ void cfr_renamed_2290(ObjectInputStream arg0) throws IOException, ClassNotFoundException {
-        ObjectInputStream objectInputStream = arg0;
-        objectInputStream.defaultReadObject();
-        if (objectInputStream.available() != 0) {
-            this.cfr_renamed_4 = arg0.readLong();
+   public void spr_u2583__u222F_/* $VF was: spr▃∯ */(int i, sprqsf sprqsf) {
+      this.spr_u201D_.put(spruaf.spr_u2449__u201D_/* $VF was: spr⑉” */(i), sprqsf);
+   }
+
+   
+
+   public sprqsf spr_u2527__u222F_/* $VF was: spr┧∯ */(int i, byte[] abyte, byte[] abyte1, sprrqf sprrqf) {
+      return this.spr_u201D_
+         .put(spruaf.spr_u2449__u201D_/* $VF was: spr⑉” */(i), this.spr_u201D_.get(spruaf.spr_u2449__u201D_/* $VF was: spr⑉” */(i)).spr_u2019__u222F_/* $VF was: spr’∯ */(abyte, abyte1, sprrqf));
+   }
+
+   public boolean spr_u250A__u2013_/* $VF was: spr┊– */() {
+      return this.spr_u201D_.isEmpty();
+   }
+
+   public sprrsf spr_u25CF__u222E_/* $VF was: spr●∮ */(sprlem sprlem) {
+      sprrsf sprrsf = new sprrsf(this.spr_u2031_);
+
+      Iterator iterator;
+      for (Iterator iterator1 = iterator = this.spr_u201D_.keySet().iterator(); iterator1.hasNext(); iterator1 = iterator) {
+         Integer integer = (Integer)iterator.next();
+         sprrsf.spr_u201D_.put(integer, this.spr_u201D_.get(integer).spr_u25CF__u222E_/* $VF was: spr●∮ */(sprlem));
+      }
+
+      return sprrsf;
+   }
+
+   public sprqsf spr_u2534_/* $VF was: spr┴ */(int i) {
+      return this.spr_u201D_.get(spruaf.spr_u2449__u201D_/* $VF was: spr⑉” */(i));
+   }
+
+
+   public sprrsf(com.spire.presentation.packages.sprvjf arg0, long arg1, byte[] arg2, byte[] arg3) {
+      super();
+      java.util.TreeMap recoveredValue1 = new java.util.TreeMap();
+      this.spr_u201D_ = (java.util.Map<java.lang.Integer, com.spire.presentation.packages.sprqsf>)(recoveredValue1);
+      int recoveredValue2 = ((com.spire.presentation.packages.sprvjf)(arg0)).spr_u2525__uFEFF__u2014_();
+      long recoveredValue3 = (1L << recoveredValue2);
+      long recoveredValue4 = (recoveredValue3 - 1L);
+      this.spr_u2031_ = recoveredValue4;
+      long recoveredValue5 = 0L;
+      long recoveredValue6 = (long)(recoveredValue5);
+      long recoveredValue7 = (long)(0L);
+      looprecoveredValue8: while (true) {
+         int recoveredValue9 = (recoveredValue7 > arg1 ? 1 : recoveredValue7 == arg1 ? 0 : -1);
+         if (recoveredValue9 >= 0) {
             return;
-        }
-        this.cfr_renamed_4 = 0L;
-    }
+         } else {
+            ((com.spire.presentation.packages.sprrsf)(this)).spr_u2514__u222F_((com.spire.presentation.packages.sprvjf)(arg0), (long)(recoveredValue6), (byte[])(arg2), (byte[])(arg3));
+            long recoveredValue10 = (recoveredValue6 + 1L);
+            long recoveredValue11 = recoveredValue10;
+            long recoveredValue12 = (long)(recoveredValue11);
+            long recoveredValue13 = (long)(recoveredValue10);
+            recoveredValue6 = recoveredValue12;
+            recoveredValue7 = recoveredValue13;
+            continue looprecoveredValue8;
+         }
+      }
+   }
 
-    public sprqsf cfr_renamed_5900(int arg0, byte[] arg1, byte[] arg2, sprrqf arg3) {
-        return this.cfr_renamed_3.put(spruaf.cfr_renamed_279(arg0), this.cfr_renamed_3.get(spruaf.cfr_renamed_279(arg0)).cfr_renamed_5798(arg1, arg2, arg3));
-    }
+   public sprrsf(long arg0) {
+      super();
+      java.util.TreeMap recoveredValue1 = new java.util.TreeMap();
+      this.spr_u201D_ = (java.util.Map<java.lang.Integer, com.spire.presentation.packages.sprqsf>)(recoveredValue1);
+      this.spr_u2031_ = arg0;
+      return;
+   }
 
-    public boolean cfr_renamed_29() {
-        return this.cfr_renamed_3.isEmpty();
-    }
-
-    public sprrsf cfr_renamed_5807(sprlem arg0) {
-        Iterator<Integer> iterator;
-        sprrsf sprrsf2 = new sprrsf(this.cfr_renamed_4);
-        Iterator<Integer> iterator2 = iterator = this.cfr_renamed_3.keySet().iterator();
-        while (iterator2.hasNext()) {
-            Integer n;
-            Integer n2 = n = iterator.next();
-            sprrsf2.cfr_renamed_3.put(n2, this.cfr_renamed_3.get(n2).cfr_renamed_5807(arg0));
-            iterator2 = iterator;
-        }
-        return sprrsf2;
-    }
-
-    public sprqsf cfr_renamed_576(int arg0) {
-        return this.cfr_renamed_3.get(spruaf.cfr_renamed_279(arg0));
-    }
+   public sprrsf(com.spire.presentation.packages.sprrsf arg0, long arg1) {
+      super();
+      java.util.TreeMap recoveredValue1 = new java.util.TreeMap();
+      this.spr_u201D_ = (java.util.Map<java.lang.Integer, com.spire.presentation.packages.sprqsf>)(recoveredValue1);
+      java.util.Map recoveredValue2 = ((com.spire.presentation.packages.sprrsf)(arg0)).spr_u201D_;
+      java.util.Set recoveredValue3 = ((java.util.Map)(recoveredValue2)).keySet();
+      java.util.Iterator recoveredValue4 = ((java.util.Set)(recoveredValue3)).iterator();
+      java.util.Iterator recoveredValue5 = recoveredValue4;
+      java.util.Iterator recoveredValue6 = (java.util.Iterator)(recoveredValue4);
+      looprecoveredValue7: while (true) {
+         boolean recoveredValue8 = ((java.util.Iterator)(recoveredValue6)).hasNext();
+         if ((recoveredValue8 ? 1 : 0) == 0) {
+            this.spr_u2031_ = arg1;
+            return;
+         } else {
+            java.lang.Object recoveredValue9 = ((java.util.Iterator)(recoveredValue5)).next();
+            java.lang.Integer recoveredValue10 = (java.lang.Integer)((java.lang.Object)(recoveredValue9));
+            java.lang.Integer recoveredValue11 = recoveredValue10;
+            java.util.Map recoveredValue12 = ((com.spire.presentation.packages.sprrsf)(this)).spr_u201D_;
+            com.spire.presentation.packages.sprqsf recoveredValue17 = new com.spire.presentation.packages.sprqsf((com.spire.presentation.packages.sprqsf)(((com.spire.presentation.packages.sprqsf)((java.lang.Object)((((java.util.Map)((((com.spire.presentation.packages.sprrsf)(arg0)).spr_u201D_))).get((java.lang.Object)(recoveredValue11))))))));
+            java.lang.Object recoveredValue18 = ((java.util.Map)(recoveredValue12)).put((java.lang.Object)(recoveredValue11), (java.lang.Object)(recoveredValue17));
+            java.util.Iterator recoveredValue19 = (java.util.Iterator)(recoveredValue5);
+            recoveredValue6 = recoveredValue19;
+            continue looprecoveredValue7;
+         }
+      }
+   }
 }
-

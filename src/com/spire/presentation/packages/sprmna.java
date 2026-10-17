@@ -1,56 +1,40 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprcae;
-import com.spire.presentation.packages.spreta;
-import com.spire.presentation.packages.sprlqd;
-import com.spire.presentation.packages.sprmwe;
-import com.spire.presentation.packages.sprnpe;
-import com.spire.presentation.packages.sprpa;
-import com.spire.presentation.packages.sprtre;
-import com.spire.presentation.packages.sprxte;
 import java.net.URI;
 
 public class sprmna {
-    public URI cfr_renamed_3;
-    public sprmwe cfr_renamed_4;
+   public URI spr_u201D_;
+   public sprmwe spr_u2031_;
 
-    public void cfr_renamed_689(URI arg0) {
-        this.cfr_renamed_3 = arg0;
-    }
+   public void spr_u00A9__u2021_/* $VF was: spr©‡ */(URI uri) {
+      this.spr_u201D_ = uri;
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    private /* synthetic */ void cfr_renamed_690(boolean bl, sprxte sprxte2, sprcae sprcae2, sprtre sprtre2) {
-        void arg3;
-        void arg2;
-        void arg1;
-        void arg0;
-        sprmna sprmna2 = this;
-        sprmna2.cfr_renamed_4 = new sprmwe(sprnpe.cfr_renamed_655((boolean)arg0), (sprxte)arg1, (sprcae)arg2, (sprtre)arg3);
-    }
+   public void spr_u258C__u201D_/* $VF was: spr▌” */(boolean i, String s, String s1, sprtre sprtre) {
+      sprxte sprxte = null;
+      if (s != null) {
+         sprxte = new sprxte(s);
+      }
 
-    public void cfr_renamed_691(boolean arg0, String arg1, String arg2, sprtre arg3) {
-        sprxte sprxte2 = null;
-        if (arg1 != null) {
-            sprxte2 = new sprxte(arg1);
-        }
-        sprcae sprcae2 = null;
-        if (arg2 != null) {
-            sprcae2 = new sprcae(arg2);
-        }
-        this.cfr_renamed_690(arg0, sprxte2, sprcae2, arg3);
-    }
+      sprcae sprcae = null;
+      if (s1 != null) {
+         sprcae = new sprcae(s1);
+      }
 
-    public void cfr_renamed_677(sprpa arg0) throws sprlqd {
-        new spreta(this.cfr_renamed_4).cfr_renamed_677(arg0);
-    }
+      this.spr_u25CF__u201D_/* $VF was: spr●” */((boolean)i, sprxte, sprcae, sprtre);
+   }
 
-    public void cfr_renamed_692(boolean arg0, String arg1, String arg2) {
-        this.cfr_renamed_691(arg0, arg1, arg2, null);
-    }
+   public void spr_u2328__u2021_/* $VF was: spr⌨‡ */(sprpa sprpa) throws sprlqd {
+      new spreta(this.spr_u2031_).spr_u2328__u2021_/* $VF was: spr⌨‡ */(sprpa);
+   }
+
+   public void spr_u2523__u201D_/* $VF was: spr┣” */(boolean i, String s, String s1) {
+      this.spr_u258C__u201D_/* $VF was: spr▌” */((boolean)i, s, s1, null);
+   }
+
+   private void spr_u25CF__u201D_(boolean arg0, com.spire.presentation.packages.sprxte arg1, com.spire.presentation.packages.sprcae arg2, com.spire.presentation.packages.sprtre arg3) {
+      com.spire.presentation.packages.sprmwe recoveredValue2 = new com.spire.presentation.packages.sprmwe((com.spire.presentation.packages.sprnpe)((com.spire.presentation.packages.sprnpe.spr_u25A0__u21C6_((boolean)(arg0)))), (com.spire.presentation.packages.sprxte)(arg1), (com.spire.presentation.packages.sprcae)(arg2), (com.spire.presentation.packages.sprtre)(arg3));
+      this.spr_u2031_ = recoveredValue2;
+      return;
+   }
 }
-

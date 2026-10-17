@@ -1,43 +1,47 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
 public abstract class sprlnh {
-    public static void cfr_renamed_8711(int[] arg0, int arg1, byte[] arg2) {
-        int n;
-        int[] nArray = new int[arg0.length * 2];
-        int n2 = arg0[arg0.length - 1] >> 31;
-        int n3 = arg0.length;
-        int n4 = nArray.length;
-        while (--n3 >= 0) {
-            n = arg0[n3];
-            int n5 = --n4;
-            nArray[n5] = n >>> 16 | n2 << 16;
-            nArray[--n4] = n2 = n;
-        }
-        n2 = 32 - arg1;
-        n3 = 0;
-        n4 = 0;
-        int n6 = n = 0;
-        while (n6 < nArray.length) {
-            int n7 = nArray[n];
-            int n8 = n3;
-            while (n8 < 16) {
-                int n9 = n7 >>> n3;
-                if ((n9 & 1) == n4) {
-                    n8 = ++n3;
-                    continue;
-                }
-                int n10 = (n9 | 1) << n2;
-                n4 = n10 >>> 31;
-                int n11 = n3;
-                arg2[(n << 4) + n11] = (byte)(n10 >> n2);
-                n8 = n11 + arg1;
-            }
-            n6 = ++n;
-            n3 -= 16;
-        }
-    }
-}
+   public static void spr_u25CD__u2339_/* $VF was: spr◍⌹ */(int[] aint, int i, byte[] abyte) {
+      int[] aint2 = new int[aint.length * 2];
+      int l2 = 1;
+      int[] aint1 = aint2;
+      int j = aint[aint.length - 1] >> 31;
+      int k = aint.length;
+      int l = aint1.length;
 
+      while (--k >= 0) {
+         l--;
+         int i1 = aint[k];
+         l2 = l;
+         int i3 = i1 >>> 16 | j << 16;
+         l--;
+         aint1[l2] = i3;
+         j = i1;
+         aint1[l] = i1;
+      }
+
+      j = 32 - i;
+      k = 0;
+      l = 0;
+
+      int i2;
+      for (int j2 = i2 = 0; j2 < aint1.length; k -= 16) {
+         int j1 = aint1[i2];
+         int k2 = k;
+
+         while (k2 < 16) {
+            int k1;
+            if (((k1 = j1 >>> k) & 1) == l) {
+               k2 = ++k;
+            } else {
+               int l1;
+               l = (l1 = (k1 | 1) << j) >>> 31;
+               abyte[(i2 << 4) + k] = (byte)(l1 >> j);
+               k2 = k += i;
+            }
+         }
+
+         j2 = ++i2;
+      }
+   }
+}

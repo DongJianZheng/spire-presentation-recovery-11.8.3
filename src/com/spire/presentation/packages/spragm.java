@@ -1,67 +1,39 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprar;
-import com.spire.presentation.packages.sprghm;
-import com.spire.presentation.packages.sprjah;
-import com.spire.presentation.packages.sprklk;
-import com.spire.presentation.packages.sprmam;
-import com.spire.presentation.packages.sprsdz;
 import java.io.IOException;
 import java.math.BigInteger;
 
-public class spragm
-extends sprklk
-implements sprar {
-    public sprghm cfr_renamed_4;
+public class spragm extends sprklk implements sprar {
+   public sprghm spr_u2031_;
 
-    /*
-     * WARNING - void declaration
-     */
-    public spragm(sprmam sprmam2) throws IOException {
-        void arg0;
-        spragm spragm2 = this;
-        spragm2.cfr_renamed_4 = new sprghm((sprmam)arg0);
-    }
+   public spragm(sprmam sprmam) throws IOException {
+      this.spr_u2031_ = new sprghm(sprmam);
+   }
 
-    public BigInteger cfr_renamed_1980() {
-        return this.cfr_renamed_4.cfr_renamed_97();
-    }
+   public BigInteger spr_u2546__uFEFF__u2014_/* $VF was: spr╆﻿— */() {
+      return this.spr_u2031_.spr_u2540_/* $VF was: spr╀ */();
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public spragm(BigInteger bigInteger) {
-        void arg0;
-        spragm spragm2 = this;
-        spragm2.cfr_renamed_4 = new sprghm((BigInteger)arg0);
-    }
+   public spragm(BigInteger biginteger) {
+      this.spr_u2031_ = new sprghm(biginteger);
+   }
 
-    @Override
-    public String cfr_renamed_7832() {
-        return sprsdz.cfr_renamed_9("W&W");
-    }
+   @Override
+   public String spr_u2440__u00AC_/* $VF was: spr⑀¬ */() {
+      return sprsdz.spr_u2156__u201C_/* $VF was: spr⅖“ */("W&W");
+   }
 
-    @Override
-    public void cfr_renamed_11038(sprjah arg0) throws IOException {
-        arg0.cfr_renamed_7759(this.cfr_renamed_4);
-    }
+   @Override
+   public void spr_u2504__u2013_/* $VF was: spr┄– */(sprjah sprjah) throws IOException {
+      sprjah.spr_u2154__u232B_/* $VF was: spr⅔⌫ */(this.spr_u2031_);
+   }
 
-    /*
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    @Override
-    public byte[] cfr_renamed_91() {
-        try {
-            return super.cfr_renamed_91();
-        }
-        catch (IOException iOException) {
-            return null;
-        }
-    }
+   @Override
+   public byte[] spr_u2018_/* $VF was: spr‘ */() {
+      try {
+         return super.spr_u2018_/* $VF was: spr‘ */();
+      } catch (IOException ioexception) {
+         return null;
+      }
+   }
 }
-

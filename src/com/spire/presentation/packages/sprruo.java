@@ -1,74 +1,59 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
-
-import com.spire.presentation.packages.spreen;
-import com.spire.presentation.packages.sprfgja;
-import com.spire.presentation.packages.sproup;
-import com.spire.presentation.packages.sprtea;
 
 @sprtea
 public class sprruo {
-    private sprfgja cfr_renamed_4;
+   private sprfgja spr_u2031_;
 
-    public void cfr_renamed_15098(byte[] arg0, int arg1, int arg2) {
-        this.cfr_renamed_4.cfr_renamed_15098(arg0, arg1, arg2);
-    }
+   public void spr_u2581__u2513_/* $VF was: spr▁┓ */(byte[] abyte, int i, int j) {
+      this.spr_u2031_.spr_u2581__u2513_/* $VF was: spr▁┓ */(abyte, i, j);
+   }
 
-    public void cfr_renamed_17446(int arg0) {
-        byte by = (byte)((arg0 & 0xFF0000) >> 16);
-        byte by2 = (byte)((arg0 & 0xFF00) >> 8);
-        byte by3 = (byte)(arg0 & 0xFF);
-        sprruo sprruo2 = this;
-        sprruo2.cfr_renamed_4.cfr_renamed_11594(by);
-        sprruo2.cfr_renamed_4.cfr_renamed_11594(by2);
-        sprruo2.cfr_renamed_4.cfr_renamed_11594(by3);
-    }
+   public void spr_u2527__u2517_/* $VF was: spr┧┗ */(int i) {
+      byte b0 = (byte)((i & 0xFF0000) >> 16);
+      byte b1 = (byte)((i & 0xFF00) >> 8);
+      byte b2 = (byte)(i & 0xFF);
+      this.spr_u2031_.spr_u00AE__u2503_/* $VF was: spr®┃ */(b0);
+      this.spr_u2031_.spr_u00AE__u2503_/* $VF was: spr®┃ */(b1);
+      this.spr_u2031_.spr_u00AE__u2503_/* $VF was: spr®┃ */(b2);
+   }
 
-    public spreen cfr_renamed_14060() {
-        return this.cfr_renamed_4.cfr_renamed_14060();
-    }
+   public spreen spr_u251A__u250B_/* $VF was: spr┚┋ */() {
+      return this.spr_u2031_.spr_u251A__u250B_/* $VF was: spr┚┋ */();
+   }
 
-    public void cfr_renamed_2947() {
-        this.cfr_renamed_4.cfr_renamed_2947();
-    }
+   public void spr_u222D__u00AE_/* $VF was: spr∭® */() {
+      this.spr_u2031_.spr_u222D__u00AE_/* $VF was: spr∭® */();
+   }
 
-    public void cfr_renamed_12761(int arg0) {
-        this.cfr_renamed_4.cfr_renamed_12761(sproup.cfr_renamed_17447(arg0));
-    }
+   public void spr_u2536__u2517_/* $VF was: spr┶┗ */(int i) {
+      this.spr_u2031_.spr_u2536__u2517_/* $VF was: spr┶┗ */(sproup.spr_u2501__u2523_/* $VF was: spr━┣ */(i));
+   }
 
-    public void cfr_renamed_17448(long arg0) {
-        this.cfr_renamed_4.cfr_renamed_17448(sproup.cfr_renamed_17449(arg0));
-    }
+   public void spr_u2580__u2517_/* $VF was: spr▀┗ */(long i) {
+      this.spr_u2031_.spr_u2580__u2517_/* $VF was: spr▀┗ */(sproup.spr_u250D__u252B_/* $VF was: spr┍┫ */(i));
+   }
 
-    public void cfr_renamed_15085(int arg0) {
-        this.cfr_renamed_4.cfr_renamed_15085(sproup.cfr_renamed_17450(arg0));
-    }
+   public void spr_u251B__u2517_/* $VF was: spr┛┗ */(int i) {
+      this.spr_u2031_.spr_u251B__u2517_/* $VF was: spr┛┗ */(sproup.spr_u2555__u252B_/* $VF was: spr╕┫ */(i));
+   }
 
-    public void cfr_renamed_14639(int arg0) {
-        this.cfr_renamed_4.cfr_renamed_12762(sproup.cfr_renamed_17451((short)arg0));
-    }
+   public void spr_u2501__u2517_/* $VF was: spr━┗ */(int i) {
+      this.spr_u2031_.spr_u252E__u252E_/* $VF was: spr┮┮ */(sproup.spr_u2122__u252B_/* $VF was: spr™┫ */((short)i));
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprruo(spreen spreen2) {
-        void arg0;
-        sprruo sprruo2 = this;
-        sprruo2.cfr_renamed_4 = new sprfgja((spreen)arg0);
-    }
+   public sprruo(spreen spreen) {
+      this.spr_u2031_ = new sprfgja(spreen);
+   }
 
-    public void cfr_renamed_15097(long arg0) {
-        this.cfr_renamed_4.cfr_renamed_12761((int)(sproup.cfr_renamed_17452(arg0) & 0xFFFFFFFFL));
-    }
+   public void spr_u2121__u251A_/* $VF was: spr℡┚ */(long i) {
+      this.spr_u2031_.spr_u2536__u2517_/* $VF was: spr┶┗ */((int)(sproup.spr_u222D__u252B_/* $VF was: spr∭┫ */(i) & 4294967295L));
+   }
 
-    public void cfr_renamed_11594(byte arg0) {
-        this.cfr_renamed_4.cfr_renamed_11594(arg0);
-    }
+   public void spr_u00AE__u2503_/* $VF was: spr®┃ */(byte i) {
+      this.spr_u2031_.spr_u00AE__u2503_/* $VF was: spr®┃ */((byte)i);
+   }
 
-    public void cfr_renamed_9854(byte[] arg0) {
-        this.cfr_renamed_4.cfr_renamed_15098(arg0, 0, arg0.length);
-    }
+   public void spr_u2551__u2444_/* $VF was: spr║⑄ */(byte[] abyte) {
+      this.spr_u2031_.spr_u2581__u2513_/* $VF was: spr▁┓ */(abyte, 0, abyte.length);
+   }
 }
-

@@ -1,91 +1,72 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprend;
-import com.spire.presentation.packages.sprgrc;
-import com.spire.presentation.packages.sprko;
-import com.spire.presentation.packages.sprlql;
-import com.spire.presentation.packages.sprrj;
+public class spragd implements sprko, sprrj {
+   private sprend spr_u2026_;
+   public static final int spr_u203C_ = 512;
+   public static final int spr_u201D_ = 256;
+   public static final int spr_u2031_ = 1024;
 
-public class spragd
-implements sprko,
-sprrj {
-    private sprend cfr_renamed_1;
-    public static final int cfr_renamed_2 = 512;
-    public static final int cfr_renamed_3 = 256;
-    public static final int cfr_renamed_4 = 1024;
+   @Override
+   public void spr_u2449_/* $VF was: spr⑉ */(byte[] abyte, int i, int j) {
+      this.spr_u2026_.spr_u2449_/* $VF was: spr⑉ */(abyte, i, j);
+   }
 
-    @Override
-    public void cfr_renamed_1197(byte[] arg0, int arg1, int arg2) {
-        this.cfr_renamed_1.cfr_renamed_1197(arg0, arg1, arg2);
-    }
+   public void spr_u2587__u06E9_/* $VF was: spr▇۩ */(sprgrc sprgrc) {
+      this.spr_u2026_.spr_u2587__u06E9_/* $VF was: spr▇۩ */(sprgrc);
+   }
 
-    public void cfr_renamed_3465(sprgrc arg0) {
-        this.cfr_renamed_1.cfr_renamed_3465(arg0);
-    }
+   @Override
+   public sprrj spr_u2030__uFEFF__u2014_/* $VF was: spr‰﻿— */() {
+      return new spragd(this);
+   }
 
-    @Override
-    public sprrj cfr_renamed_461() {
-        return new spragd(this);
-    }
+   @Override
+   public int spr_u257E_/* $VF was: spr╾ */(byte[] abyte, int i) {
+      return this.spr_u2026_.spr_u257E_/* $VF was: spr╾ */(abyte, i);
+   }
 
-    @Override
-    public int cfr_renamed_1219(byte[] arg0, int arg1) {
-        return this.cfr_renamed_1.cfr_renamed_1219(arg0, arg1);
-    }
+   public spragd(int i, int j) {
+      this.spr_u2026_ = new sprend(i, j);
+      this.spr_u2587__u06E9_/* $VF was: spr▇۩ */(null);
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public spragd(int n, int n2) {
-        void arg1;
-        void arg0;
-        spragd spragd2 = this;
-        spragd spragd3 = this;
-        spragd2.cfr_renamed_1 = new sprend((int)arg0, (int)arg1);
-        spragd2.cfr_renamed_3465(null);
-    }
+   @Override
+   public void spr_u244A_/* $VF was: spr⑊ */(byte i) {
+      this.spr_u2026_.spr_u244A_/* $VF was: spr⑊ */((byte)i);
+   }
 
-    @Override
-    public void cfr_renamed_1221(byte arg0) {
-        this.cfr_renamed_1.cfr_renamed_1221(arg0);
-    }
+   @Override
+   public int spr_u258D__uFEFF__u2014_/* $VF was: spr▍﻿— */() {
+      return this.spr_u2026_.spr_u257C_/* $VF was: spr╼ */();
+   }
 
-    @Override
-    public int cfr_renamed_3248() {
-        return this.cfr_renamed_1.cfr_renamed_1195();
-    }
+   @Override
+   public void spr_u2504_/* $VF was: spr┄ */() {
+      this.spr_u2026_.spr_u2504_/* $VF was: spr┄ */();
+   }
 
-    @Override
-    public void cfr_renamed_41() {
-        this.cfr_renamed_1.cfr_renamed_41();
-    }
+   @Override
+   public void spr_u2579_/* $VF was: spr╹ */(sprrj sprrj) {
+      spragd spragd = (spragd)sprrj;
+      this.spr_u2026_.spr_u2579_/* $VF was: spr╹ */(spragd.spr_u2026_);
+   }
 
-    @Override
-    public void cfr_renamed_462(sprrj arg0) {
-        spragd spragd2 = (spragd)arg0;
-        this.cfr_renamed_1.cfr_renamed_462(spragd2.cfr_renamed_1);
-    }
+   @Override
+   public String spr_u2589_/* $VF was: spr▉ */() {
+      return new StringBuilder()
+         .insert(0, sprlql.spr_u2156__u201C_/* $VF was: spr⅖“ */("4v\u0002t\t0"))
+         .append(this.spr_u2026_.spr_u257C_/* $VF was: spr╼ */() * 8)
+         .append("-")
+         .append(this.spr_u2026_.spr_u250F__u06E9_/* $VF was: spr┏۩ */() * 8)
+         .toString();
+   }
 
-    @Override
-    public String cfr_renamed_1315() {
-        return new StringBuilder().insert(0, sprlql.cfr_renamed_9("4v\u0002t\t0")).append(this.cfr_renamed_1.cfr_renamed_1195() * 8).append("-").append(this.cfr_renamed_1.cfr_renamed_3466() * 8).toString();
-    }
+   public spragd(spragd spragd) {
+      this.spr_u2026_ = new sprend(spragd.spr_u2026_);
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public spragd(spragd spragd2) {
-        void arg0;
-        spragd spragd3 = this;
-        spragd3.cfr_renamed_1 = new sprend(arg0.cfr_renamed_1);
-    }
-
-    @Override
-    public int cfr_renamed_1218() {
-        return this.cfr_renamed_1.cfr_renamed_3466();
-    }
+   @Override
+   public int spr_u2522__uFEFF__u2014_/* $VF was: spr┢﻿— */() {
+      return this.spr_u2026_.spr_u250F__u06E9_/* $VF was: spr┏۩ */();
+   }
 }
-

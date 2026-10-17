@@ -1,33 +1,25 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprgbd;
-import com.spire.presentation.packages.sprpxc;
-import com.spire.presentation.packages.sprtj;
-import com.spire.presentation.packages.sprzc;
 import java.security.SecureRandom;
 
 public interface sprsc {
-    public SecureRandom cfr_renamed_2794();
+   SecureRandom spr_u21C6__uFEFF__u2014_/* $VF was: spr⇆﻿— */();
 
-    public sprpxc cfr_renamed_2683();
+   sprpxc spr_u252D_/* $VF was: spr┭ */();
 
-    public boolean cfr_renamed_2770();
+   boolean spr_u250F__uFEFF__u2014_/* $VF was: spr┏﻿— */();
 
-    public sprzc cfr_renamed_3031();
+   sprzc spr_u252A__uFEFF__u2014_/* $VF was: spr┪﻿— */();
 
-    public void cfr_renamed_3032(Object var1);
+   void spr_u2544__uFEFF__u2014_/* $VF was: spr╄﻿— */(Object object);
 
-    public sprtj cfr_renamed_2866();
+   sprtj spr_u2580_/* $VF was: spr▀ */();
 
-    public sprpxc cfr_renamed_2824();
+   sprpxc spr_u2593_/* $VF was: spr▓ */();
 
-    public Object cfr_renamed_3033();
+   Object spr_u2547_/* $VF was: spr╇ */();
 
-    public byte[] cfr_renamed_3034(String var1, byte[] var2, int var3);
+   byte[] spr_u258F_/* $VF was: spr▏ */(String s, byte[] abyte, int i);
 
-    public sprgbd cfr_renamed_2666();
+   sprgbd spr_u21C7__uFEFF__u2014_/* $VF was: spr⇇﻿— */();
 }
-

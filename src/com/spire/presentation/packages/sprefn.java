@@ -1,25 +1,15 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprcfn;
-import com.spire.presentation.packages.sprop;
-import com.spire.presentation.packages.sprtea;
-
 @sprtea
-public class sprefn
-extends sprcfn
-implements sprop {
-    private int[] cfr_renamed_4;
+public class sprefn extends sprcfn implements sprop {
+   private int[] spr_u2031_;
 
-    public sprefn(int[] nArray) {
-        this.cfr_renamed_4 = nArray;
-    }
+   public sprefn(int[] aint) {
+      this.spr_u2031_ = aint;
+   }
 
-    @Override
-    public int[] cfr_renamed_12639() {
-        return this.cfr_renamed_4;
-    }
+   @Override
+   public int[] spr_u2018__u2013_/* $VF was: spr‘– */() {
+      return this.spr_u2031_;
+   }
 }
-

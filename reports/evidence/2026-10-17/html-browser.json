@@ -1,0 +1,23 @@
+{
+  "status": "PASS",
+  "sourceRun": "full-flow-r3616+runtime-r3615",
+  "viewport": [
+    1000,
+    800
+  ],
+  "fullPage": [
+    1000,
+    2188
+  ],
+  "dpr": 1,
+  "svgPages": 3,
+  "browser": "HeadlessChrome155.0.0.0 macOS",
+  "config": "output/playwright/spire-html-r3135/software-renderer.config.json",
+  "fonts": "document.fonts.ready awaited",
+  "htmlBytesIdentical": true,
+  "htmlSha256": "7d2c69c90fc6279196b884b0b9d68d92da01b51549f361373e2082627630cd3c",
+  "changedPixels": 0,
+  "originalArgbSha256": "f6e99404f71f7a11a510092d6c965c78ffe98c717c46ff7de9332856e11bd3e7",
+  "sourceArgbSha256": "f6e99404f71f7a11a510092d6c965c78ffe98c717c46ff7de9332856e11bd3e7",
+  "scope": "Fresh source3richpages screenshot vs immutable originaloutput,exactallRGBAchannels,no tolerance;allknownHTMLfill/image/chart discrepancies resolved"
+}

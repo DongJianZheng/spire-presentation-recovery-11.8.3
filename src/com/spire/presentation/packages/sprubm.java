@@ -1,22 +1,14 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprco;
-import com.spire.presentation.packages.spregm;
-import com.spire.presentation.packages.sprxgf;
+/** @deprecated */
+public class sprubm extends spregm {
+   public static String spr_u2580__u2500_/* $VF was: spr▀─ */(sprco sprco) {
+      return spr_u233E__u2501_/* $VF was: spr⌾━ */(sprco.spr_u201C_/* $VF was: spr“ */());
+   }
 
-public class sprubm
-extends spregm {
-    public static String cfr_renamed_11181(sprco arg0) {
-        return sprubm.cfr_renamed_11182(arg0.cfr_renamed_119());
-    }
-
-    public static String cfr_renamed_11182(sprxgf arg0) {
-        StringBuffer stringBuffer = new StringBuffer();
-        sprubm.cfr_renamed_11183("", false, arg0, stringBuffer);
-        return stringBuffer.toString();
-    }
+   public static String spr_u233E__u2501_/* $VF was: spr⌾━ */(sprxgf sprxgf) {
+      StringBuffer stringbuffer = new StringBuffer();
+      spr_u257C__u2501_/* $VF was: spr╼━ */("", false, sprxgf, stringbuffer);
+      return stringbuffer.toString();
+   }
 }
-

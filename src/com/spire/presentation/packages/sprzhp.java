@@ -1,48 +1,37 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
-
-import com.spire.presentation.packages.sprocp;
-import com.spire.presentation.packages.sprtea;
-import com.spire.presentation.packages.sprujo;
-import com.spire.presentation.packages.sprzfp;
 
 @sprtea
 public abstract class sprzhp {
-    /*
-     * Enabled aggressive block sorting
-     */
-    public static sprzhp cfr_renamed_18689(sprujo arg0, long arg1) {
-        sprujo sprujo2 = arg0;
-        sprujo2.cfr_renamed_14060().cfr_renamed_11547(arg1, 0);
-        switch (sprujo2.cfr_renamed_13218()) {
-            default: {
-                throw new UnsupportedOperationException();
-            }
-            case 1: {
-                return sprzfp.cfr_renamed_18882(arg0);
-            }
-            case 2: 
-        }
-        return sprocp.cfr_renamed_18882(arg0);
-    }
+   public static sprzhp spr_u2554__u2525_/* $VF was: spr╔┥ */(sprujo sprujo, long i) {
+      sprujo.spr_u251A__u250B_/* $VF was: spr┚┋ */().spr_u2509__u2502_/* $VF was: spr┉│ */(i, 0);
+      switch (sprujo.spr_u201C__u2514_/* $VF was: spr“└ */()) {
+         case 1:
 
-    public static sprzhp[] cfr_renamed_18922(long arg0, int[] arg1, sprujo arg2) {
-        int n;
-        sprzhp[] sprzhpArray = new sprzhp[arg1.length];
-        int n2 = n = 0;
-        while (n2 < sprzhpArray.length) {
-            int n3 = n;
-            sprzhp sprzhp2 = sprzhp.cfr_renamed_18689(arg2, arg0 + (long)(arg1[n] & 0xFFFF));
-            sprzhpArray[n3] = sprzhp2;
-            n2 = ++n;
-        }
-        return sprzhpArray;
-    }
+            return sprzfp.spr_u250D__u2525_/* $VF was: spr┍┥ */(sprujo);
+         case 2:
+            return sprocp.spr_u250D__u2525_/* $VF was: spr┍┥ */(sprujo);
+         default:
+            throw new UnsupportedOperationException();
+      }
+   }
 
-    public abstract int cfr_renamed_18872(int var1);
+   public static sprzhp[] spr_u2545__u2525_/* $VF was: spr╅┥ */(long i, int[] aint, sprujo sprujo) {
+      sprzhp[] asprzhp1 = new sprzhp[aint.length];
+      boolean flag = true;
+      sprzhp[] asprzhp = asprzhp1;
 
-    public abstract Iterable cfr_renamed_18766();
+      int j;
+      for (int k = j = 0; k < asprzhp.length; k = j) {
+         int l = j;
+         sprzhp sprzhp = spr_u2554__u2525_/* $VF was: spr╔┥ */(sprujo, i + (aint[j] & 65535));
+         j++;
+         asprzhp[l] = sprzhp;
+      }
+
+      return asprzhp;
+   }
+
+   public abstract int spr_u2520__u2525_/* $VF was: spr┠┥ */(int i);
+
+   public abstract Iterable spr_u2546__u2525_/* $VF was: spr╆┥ */();
 }
-

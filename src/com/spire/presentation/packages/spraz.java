@@ -1,10 +1,6 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
 public interface spraz {
-    public static final byte cfr_renamed_3 = 64;
-    public static final byte cfr_renamed_4 = -128;
+   byte spr_u201D_ = 64;
+   byte spr_u2031_ = -128;
 }
-

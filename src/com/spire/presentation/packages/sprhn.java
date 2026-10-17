@@ -1,6 +1,3 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
 import java.security.AlgorithmParameterGenerator;
@@ -21,28 +18,27 @@ import javax.crypto.NoSuchPaddingException;
 import javax.crypto.SecretKeyFactory;
 
 public interface sprhn {
-    public Signature cfr_renamed_1539(String var1) throws NoSuchAlgorithmException, NoSuchProviderException;
+   Signature spr_u2588__uFEFF__u2014_/* $VF was: spr█﻿— */(String s) throws NoSuchAlgorithmException, NoSuchProviderException;
 
-    public AlgorithmParameterGenerator cfr_renamed_107(String var1) throws NoSuchAlgorithmException, NoSuchProviderException;
+   AlgorithmParameterGenerator spr_u2122_/* $VF was: spr™ */(String s) throws NoSuchAlgorithmException, NoSuchProviderException;
 
-    public AlgorithmParameters cfr_renamed_1540(String var1) throws NoSuchAlgorithmException, NoSuchProviderException;
+   AlgorithmParameters spr_u258F__uFEFF__u2014_/* $VF was: spr▏﻿— */(String s) throws NoSuchAlgorithmException, NoSuchProviderException;
 
-    public KeyGenerator cfr_renamed_2380(String var1) throws NoSuchAlgorithmException, NoSuchProviderException;
+   KeyGenerator spr_u3181__uFEFF__u2014_/* $VF was: sprㆁ﻿— */(String s) throws NoSuchAlgorithmException, NoSuchProviderException;
 
-    public SecretKeyFactory cfr_renamed_1495(String var1) throws NoSuchAlgorithmException, NoSuchProviderException;
+   SecretKeyFactory spr_u25CD__uFEFF__u2014_/* $VF was: spr◍﻿— */(String s) throws NoSuchAlgorithmException, NoSuchProviderException;
 
-    public MessageDigest cfr_renamed_1553(String var1) throws NoSuchAlgorithmException, NoSuchProviderException;
+   MessageDigest spr_u250B__uFEFF__u2014_/* $VF was: spr┋﻿— */(String s) throws NoSuchAlgorithmException, NoSuchProviderException;
 
-    public KeyPairGenerator cfr_renamed_2381(String var1) throws NoSuchAlgorithmException, NoSuchProviderException;
+   KeyPairGenerator spr_u2501__uFEFF__u2014_/* $VF was: spr━﻿— */(String s) throws NoSuchAlgorithmException, NoSuchProviderException;
 
-    public Mac cfr_renamed_1508(String var1) throws NoSuchAlgorithmException, NoSuchProviderException;
+   Mac spr_u2516__uFEFF__u2014_/* $VF was: spr┖﻿— */(String s) throws NoSuchAlgorithmException, NoSuchProviderException;
 
-    public KeyFactory cfr_renamed_1511(String var1) throws NoSuchAlgorithmException, NoSuchProviderException;
+   KeyFactory spr_u2158_/* $VF was: spr⅘ */(String s) throws NoSuchAlgorithmException, NoSuchProviderException;
 
-    public KeyAgreement cfr_renamed_2382(String var1) throws NoSuchAlgorithmException, NoSuchProviderException;
+   KeyAgreement spr_uFEFF__u2014__uFEFF__u2014_/* $VF was: spr﻿—﻿— */(String s) throws NoSuchAlgorithmException, NoSuchProviderException;
 
-    public Cipher cfr_renamed_1496(String var1) throws NoSuchAlgorithmException, NoSuchPaddingException, NoSuchProviderException;
+   Cipher spr_u2121_/* $VF was: spr℡ */(String s) throws NoSuchAlgorithmException, NoSuchPaddingException, NoSuchProviderException;
 
-    public CertificateFactory cfr_renamed_1550(String var1) throws NoSuchAlgorithmException, NoSuchProviderException, CertificateException;
+   CertificateFactory spr_u2587_/* $VF was: spr▇ */(String s) throws NoSuchAlgorithmException, NoSuchProviderException, CertificateException;
 }
-

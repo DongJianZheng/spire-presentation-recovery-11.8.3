@@ -1,34 +1,25 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
 import java.io.IOException;
 
-public class spragg
-extends IOException {
-    public Exception cfr_renamed_4;
+public class spragg extends IOException {
+   public Exception spr_u2031_;
 
-    /*
-     * WARNING - void declaration
-     */
-    public spragg(String string, Exception exception) {
-        super((String)arg0);
-        void arg0;
-        this.cfr_renamed_4 = exception;
-    }
+   public spragg(String s, Exception exception) {
+      super(s);
+      this.spr_u2031_ = exception;
+   }
 
-    @Override
-    public Throwable getCause() {
-        return this.cfr_renamed_4;
-    }
+   @Override
+   public Throwable getCause() {
+      return this.spr_u2031_;
+   }
 
-    public Exception cfr_renamed_584() {
-        return this.cfr_renamed_4;
-    }
+   public Exception spr_u251F__u201D_/* $VF was: spr┟” */() {
+      return this.spr_u2031_;
+   }
 
-    public spragg(String arg0) {
-        super(arg0);
-    }
+   public spragg(String s) {
+      super(s);
+   }
 }
-

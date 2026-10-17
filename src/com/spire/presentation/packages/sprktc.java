@@ -1,13 +1,5 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprdyg;
-import com.spire.presentation.packages.sprmcd;
-import com.spire.presentation.packages.sprqbd;
-import com.spire.presentation.packages.sprqc;
-import com.spire.presentation.packages.sprtks;
 import java.io.UnsupportedEncodingException;
 import java.nio.charset.Charset;
 import java.text.DateFormat;
@@ -19,257 +11,226 @@ import java.util.ResourceBundle;
 import java.util.TimeZone;
 
 public class sprktc {
-    public static final String cfr_renamed_112 = "ISO-8859-1";
-    public ClassLoader cfr_renamed_119;
-    public sprqc cfr_renamed_91;
-    public String cfr_renamed_0;
-    public final String cfr_renamed_1;
-    public sprmcd cfr_renamed_2;
-    public final String cfr_renamed_3;
-    public sprmcd cfr_renamed_4;
+   public static final String spr_u00B6_ = "ISO-8859-1";
+   public ClassLoader spr_u201C_;
+   public sprqc spr_u2018_;
+   public String spr_u2020_ = "ISO-8859-1";
+   public final String spr_u2026_;
+   public sprmcd spr_u203C_ = null;
+   public final String spr_u201D_;
+   public sprmcd spr_u2031_;
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprktc(String string, String string2, String string3) throws NullPointerException, UnsupportedEncodingException {
-        void arg2;
-        void arg0;
-        void arg1;
-        sprktc sprktc2 = this;
-        sprktc sprktc3 = this;
-        sprktc3.cfr_renamed_0 = cfr_renamed_112;
-        sprktc3.cfr_renamed_2 = null;
-        sprktc2.cfr_renamed_91 = null;
-        sprktc2.cfr_renamed_119 = null;
-        if (string == null || arg1 == null) {
-            throw new NullPointerException();
-        }
-        sprktc sprktc4 = this;
-        sprktc4.cfr_renamed_1 = arg1;
-        sprktc4.cfr_renamed_3 = arg0;
-        sprktc sprktc5 = this;
-        this.cfr_renamed_4 = new sprmcd(this);
-        if (!Charset.isSupported((String)arg2)) {
-            throw new UnsupportedEncodingException(new StringBuilder().insert(0, sprdyg.cfr_renamed_9("d\u001aURU\u001cS\u001dT\u001b^\u0015\u0010P")).append((String)arg2).append(sprtks.cfr_renamed_9("05{f2{}a2fgebz`awq<")).toString());
-        }
-        this.cfr_renamed_0 = arg2;
-    }
+   public sprktc(String s, String s1, String s2) throws NullPointerException, UnsupportedEncodingException {
+      this.spr_u2018_ = null;
+      this.spr_u201C_ = null;
+      if (s != null && s1 != null) {
+         this.spr_u2026_ = s1;
+         this.spr_u201D_ = s;
+         this.spr_u2031_ = new sprmcd(this);
+         if (!Charset.isSupported(s2)) {
+            throw new UnsupportedEncodingException(
+               new StringBuilder()
+                  .insert(0, sprdyg.spr_u2156__u201C_/* $VF was: spr⅖“ */("d\u001aURU\u001cS\u001dT\u001b^\u0015\u0010P"))
+                  .append(s2)
+                  .append(sprtks.spr_u2156__u201C_/* $VF was: spr⅖“ */("05{f2{}a2fgebz`awq<"))
+                  .toString()
+            );
+         }
 
-    public void cfr_renamed_291(Object[] arg0) {
-        if (arg0 != null) {
-            this.cfr_renamed_2 = new sprmcd(this, arg0);
-            this.cfr_renamed_2.cfr_renamed_2529(this.cfr_renamed_91);
-            return;
-        }
-        this.cfr_renamed_2 = null;
-    }
+         this.spr_u2020_ = s2;
+      } else {
+         throw new NullPointerException();
+      }
+   }
 
-    public sprqc cfr_renamed_2530() {
-        return this.cfr_renamed_91;
-    }
+   public void spr_u21A1__u2022_/* $VF was: spr↡• */(Object[] aobject) {
+      if (aobject != null) {
+         this.spr_u203C_ = new sprmcd(this, aobject);
+         this.spr_u203C_.spr_u25A8__u2031_/* $VF was: spr▨‱ */(this.spr_u2018_);
+      } else {
+         this.spr_u203C_ = null;
+      }
+   }
 
-    public String cfr_renamed_2531(String arg0, Locale arg1) {
-        if (this.cfr_renamed_2 != null) {
-            int n;
-            StringBuffer stringBuffer = new StringBuffer(arg0);
-            Object[] objectArray = this.cfr_renamed_2.cfr_renamed_2532(arg1);
-            int n2 = n = 0;
-            while (n2 < objectArray.length) {
-                stringBuffer.append(objectArray[n++]);
-                n2 = n;
+   public sprqc spr_u2523__u2022_/* $VF was: spr┣• */() {
+      return this.spr_u2018_;
+   }
+
+   public String spr_u2591__u2031_/* $VF was: spr░‱ */(String s, Locale locale) {
+      if (this.spr_u203C_ != null) {
+         StringBuffer stringbuffer = new StringBuffer(s);
+         Object[] aobject = this.spr_u203C_.spr_u2592__u2031_/* $VF was: spr▒‱ */(locale);
+
+         int i;
+         for (int j = i = 0; j < aobject.length; j = i) {
+            stringbuffer.append(aobject[i++]);
+         }
+
+         s = stringbuffer.toString();
+      }
+
+      return s;
+   }
+
+   public void spr_u2584__u2031_/* $VF was: spr▄‱ */(ClassLoader classloader) {
+      this.spr_u201C_ = classloader;
+   }
+
+   public ClassLoader spr_u2557__u2022_/* $VF was: spr╗• */() {
+      return this.spr_u201C_;
+   }
+
+   public Object[] spr_u2538__u2022_/* $VF was: spr┸• */() {
+      return this.spr_u2031_.spr_u2538__u2022_/* $VF was: spr┸• */();
+   }
+
+   public sprktc(String s, String s1) throws NullPointerException {
+      this.spr_u2018_ = null;
+      this.spr_u201C_ = null;
+      if (s != null && s1 != null) {
+         this.spr_u2026_ = s1;
+         this.spr_u201D_ = s;
+         this.spr_u2031_ = new sprmcd(this);
+      } else {
+         throw new NullPointerException();
+      }
+   }
+
+   public String spr_u25A5__u2031_/* $VF was: spr▥‱ */() {
+      return this.spr_u201D_;
+   }
+
+   public void spr_u257A__u2022_/* $VF was: spr╺• */(Object object) {
+      Object[] aobject = new Object[1];
+      boolean flag = true;
+      aobject[0] = object;
+      this.spr_u21A1__u2022_/* $VF was: spr↡• */(aobject);
+   }
+
+   public sprktc(String s, String s1, String s2, Object[] aobject) throws NullPointerException, UnsupportedEncodingException {
+      this.spr_u2018_ = null;
+      this.spr_u201C_ = null;
+      if (s != null && s1 != null && aobject != null) {
+         this.spr_u2026_ = s1;
+         this.spr_u201D_ = s;
+         this.spr_u2031_ = new sprmcd(this, aobject);
+         if (!Charset.isSupported(s2)) {
+            throw new UnsupportedEncodingException(
+               new StringBuilder()
+                  .insert(0, sprdyg.spr_u2156__u201C_/* $VF was: spr⅖“ */("d\u001aURU\u001cS\u001dT\u001b^\u0015\u0010P"))
+                  .append(s2)
+                  .append(sprtks.spr_u2156__u201C_/* $VF was: spr⅖“ */("05{f2{}a2fgebz`awq<"))
+                  .toString()
+            );
+         }
+
+         this.spr_u2020_ = s2;
+      } else {
+         throw new NullPointerException();
+      }
+   }
+
+   public sprktc(String s, String s1, Object[] aobject) throws NullPointerException {
+      this.spr_u2018_ = null;
+      this.spr_u201C_ = null;
+      if (s != null && s1 != null && aobject != null) {
+         this.spr_u2026_ = s1;
+         this.spr_u201D_ = s;
+         this.spr_u2031_ = new sprmcd(this, aobject);
+      } else {
+         throw new NullPointerException();
+      }
+   }
+
+   public String spr_u2159__u2031_/* $VF was: spr⅙‱ */(String s, Locale locale, TimeZone timezone) throws sprqbd {
+      String s1 = this.spr_u2026_;
+      if (s != null) {
+         s1 = new StringBuilder().insert(0, s1).append(".").append(s).toString();
+      }
+
+      try {
+         String s2 = (this.spr_u201C_ == null ? ResourceBundle.getBundle(this.spr_u201D_, locale) : ResourceBundle.getBundle(this.spr_u201D_, locale, this.spr_u201C_)).getString(s1);
+         if (!this.spr_u2020_.equals("ISO-8859-1")) {
+            s2 = new String(s2.getBytes("ISO-8859-1"), this.spr_u2020_);
+         }
+
+         if (!this.spr_u2031_.spr_u250A__u2013_/* $VF was: spr┊– */()) {
+            s2 = this.spr_u25A1__u2022_/* $VF was: spr□• */(s2, this.spr_u2031_.spr_u2592__u2031_/* $VF was: spr▒‱ */(locale), locale, timezone);
+         }
+
+         return this.spr_u2591__u2031_/* $VF was: spr░‱ */(s2, locale);
+      } catch (MissingResourceException missingresourceexception) {
+         throw new sprqbd(
+            new StringBuilder()
+               .insert(0, sprdyg.spr_u2156__u201C_/* $VF was: spr⅖“ */("1Q\u001c\u0017\u0006\u0010\u0014Y\u001cTRU\u001cD\u0000IR"))
+               .append(s1)
+               .append(sprtks.spr_u2156__u201C_/* $VF was: spr⅖“ */("5{{2gwf}``vw5t|~p2"))
+               .append(this.spr_u201D_)
+               .append(".")
+               .toString(),
+            this.spr_u201D_,
+            s1,
+            locale,
+            this.spr_u201C_ != null ? this.spr_u201C_ : this.spr_u2557__u2022_/* $VF was: spr╗• */()
+         );
+      } catch (UnsupportedEncodingException unsupportedencodingexception) {
+         throw new RuntimeException(unsupportedencodingexception);
+      }
+   }
+
+   public String spr_u25A1__u2022_/* $VF was: spr□• */(String s, Object[] aobject, Locale locale, TimeZone timezone) {
+      MessageFormat messageformat = new MessageFormat(" ");
+      messageformat.setLocale(locale);
+      messageformat.applyPattern(s);
+      if (!timezone.equals(TimeZone.getDefault())) {
+         Format[] aformat = messageformat.getFormats();
+
+         int i;
+         for (int j = i = 0; j < aformat.length; j = ++i) {
+            if (aformat[i] instanceof DateFormat) {
+               DateFormat dateformat = (DateFormat)aformat[i];
+               dateformat.setTimeZone(timezone);
+               messageformat.setFormat(i, dateformat);
             }
-            arg0 = stringBuffer.toString();
-        }
-        return arg0;
-    }
+         }
+      }
 
-    public void cfr_renamed_2533(ClassLoader arg0) {
-        this.cfr_renamed_119 = arg0;
-    }
+      return messageformat.format(aobject);
+   }
 
-    public ClassLoader cfr_renamed_2523() {
-        return this.cfr_renamed_119;
-    }
+   public String spr_u2539__u2018_/* $VF was: spr┹‘ */() {
+      return this.spr_u2026_;
+   }
 
-    public Object[] cfr_renamed_2534() {
-        return this.cfr_renamed_4.cfr_renamed_2534();
-    }
+   public Object[] spr_u25D0__u2022_/* $VF was: spr◐• */() {
+      return this.spr_u203C_ == null ? null : this.spr_u203C_.spr_u2538__u2022_/* $VF was: spr┸• */();
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprktc(String string, String string2) throws NullPointerException {
-        void arg0;
-        void arg1;
-        sprktc sprktc2 = this;
-        sprktc sprktc3 = this;
-        sprktc3.cfr_renamed_0 = cfr_renamed_112;
-        sprktc3.cfr_renamed_2 = null;
-        sprktc2.cfr_renamed_91 = null;
-        sprktc2.cfr_renamed_119 = null;
-        if (string == null || arg1 == null) {
-            throw new NullPointerException();
-        }
-        sprktc sprktc4 = this;
-        sprktc4.cfr_renamed_1 = arg1;
-        sprktc4.cfr_renamed_3 = arg0;
-        sprktc sprktc5 = this;
-        this.cfr_renamed_4 = new sprmcd(this);
-    }
+   @Override
+   public String toString() {
+      StringBuffer stringbuffer = new StringBuffer();
+      stringbuffer.append(sprdyg.spr_u2156__u201C_/* $VF was: spr⅖“ */(" U\u0001_\u0007B\u0011UH\u0010P")).append(this.spr_u201D_);
+      stringbuffer.append(sprtks.spr_u2156__u201C_/* $VF was: spr⅖“ */("05[q(50")).append(this.spr_u2026_).append(sprdyg.spr_u2156__u201C_/* $VF was: spr⅖“ */("P"));
+      stringbuffer.append(sprtks.spr_u2156__u201C_/* $VF was: spr⅖“ */("5Sgu`\u007fp|aa/2"))
+         .append(this.spr_u2031_.spr_u2538__u2022_/* $VF was: spr┸• */().length)
+         .append(sprdyg.spr_u2156__u201C_/* $VF was: spr⅖“ */("R^\u001dB\u001fQ\u001e"));
+      if (this.spr_u203C_ != null && this.spr_u203C_.spr_u2538__u2022_/* $VF was: spr┸• */().length > 0) {
+         stringbuffer.append(sprtks.spr_u2156__u201C_/* $VF was: spr⅖“ */("92"))
+            .append(this.spr_u203C_.spr_u2538__u2022_/* $VF was: spr┸• */().length)
+            .append(sprdyg.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u0010\u0017H\u0006B\u0013"));
+      }
 
-    public String cfr_renamed_2524() {
-        return this.cfr_renamed_3;
-    }
+      stringbuffer.append(sprtks.spr_u2156__u201C_/* $VF was: spr⅖“ */("2P|v}q{{u/2")).append(this.spr_u2020_);
+      stringbuffer.append(sprdyg.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u00101\\\u0013C\u0001|\u001dQ\u0016U\u0000\nR")).append(this.spr_u201C_);
+      return stringbuffer.toString();
+   }
 
-    public void cfr_renamed_2535(Object arg0) {
-        Object[] objectArray = new Object[1];
-        objectArray[0] = arg0;
-        this.cfr_renamed_291(objectArray);
-    }
+   public void spr_u25A8__u2031_/* $VF was: spr▨‱ */(sprqc sprqc) {
+      this.spr_u2031_.spr_u25A8__u2031_/* $VF was: spr▨‱ */(sprqc);
+      if (this.spr_u203C_ != null) {
+         this.spr_u203C_.spr_u25A8__u2031_/* $VF was: spr▨‱ */(sprqc);
+      }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprktc(String string, String string2, String string3, Object[] objectArray) throws NullPointerException, UnsupportedEncodingException {
-        void arg2;
-        void arg0;
-        void arg3;
-        void arg1;
-        sprktc sprktc2 = this;
-        sprktc sprktc3 = this;
-        sprktc3.cfr_renamed_0 = cfr_renamed_112;
-        sprktc3.cfr_renamed_2 = null;
-        sprktc2.cfr_renamed_91 = null;
-        sprktc2.cfr_renamed_119 = null;
-        if (string == null || arg1 == null || arg3 == null) {
-            throw new NullPointerException();
-        }
-        sprktc sprktc4 = this;
-        sprktc4.cfr_renamed_1 = arg1;
-        sprktc4.cfr_renamed_3 = arg0;
-        sprktc sprktc5 = this;
-        this.cfr_renamed_4 = new sprmcd(this, (Object[])arg3);
-        if (!Charset.isSupported((String)arg2)) {
-            throw new UnsupportedEncodingException(new StringBuilder().insert(0, sprdyg.cfr_renamed_9("d\u001aURU\u001cS\u001dT\u001b^\u0015\u0010P")).append((String)arg2).append(sprtks.cfr_renamed_9("05{f2{}a2fgebz`awq<")).toString());
-        }
-        this.cfr_renamed_0 = arg2;
-    }
-
-    /*
-     * WARNING - void declaration
-     */
-    public sprktc(String string, String string2, Object[] objectArray) throws NullPointerException {
-        void arg0;
-        void arg2;
-        void arg1;
-        sprktc sprktc2 = this;
-        sprktc sprktc3 = this;
-        sprktc3.cfr_renamed_0 = cfr_renamed_112;
-        sprktc3.cfr_renamed_2 = null;
-        sprktc2.cfr_renamed_91 = null;
-        sprktc2.cfr_renamed_119 = null;
-        if (string == null || arg1 == null || arg2 == null) {
-            throw new NullPointerException();
-        }
-        sprktc sprktc4 = this;
-        sprktc4.cfr_renamed_1 = arg1;
-        sprktc4.cfr_renamed_3 = arg0;
-        sprktc sprktc5 = this;
-        this.cfr_renamed_4 = new sprmcd(this, (Object[])arg2);
-    }
-
-    /*
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    public String cfr_renamed_2521(String arg0, Locale arg1, TimeZone arg2) throws sprqbd {
-        String string = this.cfr_renamed_1;
-        if (arg0 != null) {
-            string = new StringBuilder().insert(0, string).append(".").append(arg0).toString();
-        }
-        try {
-            ResourceBundle resourceBundle;
-            ResourceBundle resourceBundle2;
-            String string2 = (this.cfr_renamed_119 == null ? (resourceBundle2 = ResourceBundle.getBundle(this.cfr_renamed_3, arg1)) : (resourceBundle = ResourceBundle.getBundle(this.cfr_renamed_3, arg1, this.cfr_renamed_119))).getString(string);
-            if (!this.cfr_renamed_0.equals(cfr_renamed_112)) {
-                string2 = new String(string2.getBytes(cfr_renamed_112), this.cfr_renamed_0);
-            }
-            if (this.cfr_renamed_4.cfr_renamed_29()) return this.cfr_renamed_2531(string2, arg1);
-            sprktc sprktc2 = this;
-            string2 = sprktc2.cfr_renamed_2536(string2, sprktc2.cfr_renamed_4.cfr_renamed_2532(arg1), arg1, arg2);
-            return this.cfr_renamed_2531(string2, arg1);
-        }
-        catch (MissingResourceException missingResourceException) {
-            ClassLoader classLoader;
-            String string3 = new StringBuilder().insert(0, sprdyg.cfr_renamed_9("1Q\u001c\u0017\u0006\u0010\u0014Y\u001cTRU\u001cD\u0000IR")).append(string).append(sprtks.cfr_renamed_9("5{{2gwf}``vw5t|~p2")).append(this.cfr_renamed_3).append(".").toString();
-            sprktc sprktc3 = this;
-            if (this.cfr_renamed_119 != null) {
-                classLoader = sprktc3.cfr_renamed_119;
-                throw new sprqbd(string3, this.cfr_renamed_3, string, arg1, classLoader);
-            }
-            classLoader = sprktc3.cfr_renamed_2523();
-            throw new sprqbd(string3, this.cfr_renamed_3, string, arg1, classLoader);
-        }
-        catch (UnsupportedEncodingException unsupportedEncodingException) {
-            throw new RuntimeException(unsupportedEncodingException);
-        }
-    }
-
-    public String cfr_renamed_2536(String arg0, Object[] arg1, Locale arg2, TimeZone arg3) {
-        MessageFormat messageFormat;
-        MessageFormat messageFormat2 = messageFormat = new MessageFormat(" ");
-        messageFormat2.setLocale(arg2);
-        messageFormat2.applyPattern(arg0);
-        if (!arg3.equals(TimeZone.getDefault())) {
-            int n;
-            Format[] formatArray = messageFormat.getFormats();
-            int n2 = n = 0;
-            while (n2 < formatArray.length) {
-                if (formatArray[n] instanceof DateFormat) {
-                    DateFormat dateFormat = (DateFormat)formatArray[n];
-                    dateFormat.setTimeZone(arg3);
-                    messageFormat.setFormat(n, dateFormat);
-                }
-                n2 = ++n;
-            }
-        }
-        return messageFormat.format(arg1);
-    }
-
-    public String cfr_renamed_19() {
-        return this.cfr_renamed_1;
-    }
-
-    public Object[] cfr_renamed_2537() {
-        if (this.cfr_renamed_2 == null) {
-            return null;
-        }
-        return this.cfr_renamed_2.cfr_renamed_2534();
-    }
-
-    public String toString() {
-        StringBuffer stringBuffer;
-        StringBuffer stringBuffer2 = stringBuffer = new StringBuffer();
-        stringBuffer.append(sprdyg.cfr_renamed_9(" U\u0001_\u0007B\u0011UH\u0010P")).append(this.cfr_renamed_3);
-        stringBuffer2.append(sprtks.cfr_renamed_9("05[q(50")).append(this.cfr_renamed_1).append(sprdyg.cfr_renamed_9("P"));
-        stringBuffer2.append(sprtks.cfr_renamed_9("5Sgu`\u007fp|aa/2")).append(this.cfr_renamed_4.cfr_renamed_2534().length).append(sprdyg.cfr_renamed_9("R^\u001dB\u001fQ\u001e"));
-        if (this.cfr_renamed_2 != null && this.cfr_renamed_2.cfr_renamed_2534().length > 0) {
-            stringBuffer.append(sprtks.cfr_renamed_9("92")).append(this.cfr_renamed_2.cfr_renamed_2534().length).append(sprdyg.cfr_renamed_9("\u0010\u0017H\u0006B\u0013"));
-        }
-        StringBuffer stringBuffer3 = stringBuffer;
-        stringBuffer3.append(sprtks.cfr_renamed_9("2P|v}q{{u/2")).append(this.cfr_renamed_0);
-        stringBuffer.append(sprdyg.cfr_renamed_9("\u00101\\\u0013C\u0001|\u001dQ\u0016U\u0000\nR")).append(this.cfr_renamed_119);
-        return stringBuffer3.toString();
-    }
-
-    public void cfr_renamed_2529(sprqc arg0) {
-        sprktc sprktc2 = this;
-        sprktc2.cfr_renamed_4.cfr_renamed_2529(arg0);
-        if (sprktc2.cfr_renamed_2 != null) {
-            this.cfr_renamed_2.cfr_renamed_2529(arg0);
-        }
-        this.cfr_renamed_91 = arg0;
-    }
+      this.spr_u2018_ = sprqc;
+   }
 }
-

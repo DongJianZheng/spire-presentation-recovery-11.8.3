@@ -1,343 +1,313 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprpxe;
-import com.spire.presentation.packages.spruw;
+public class sprcgk implements spruw {
+   private byte spr_u203C_;
+   private byte[] spr_u201D_;
+   private byte spr_u2031_ = 0;
 
-public class sprcgk
-implements spruw {
-    private byte cfr_renamed_2;
-    private byte[] cfr_renamed_3;
-    private byte cfr_renamed_4;
+   @Override
+   public void spr_u2120_/* $VF was: spr℠ */(byte[] abyte) {
+      this.spr_u250C__uFEFF__u2014_/* $VF was: spr┌﻿— */(abyte, 0, abyte.length);
+   }
 
-    @Override
-    public void cfr_renamed_1354(byte[] arg0) {
-        this.cfr_renamed_3240(arg0, 0, arg0.length);
-    }
+   public sprcgk() {
+      byte[] abyte = new byte[256];
+      boolean flag = true;
+      abyte[0] = -69;
+      abyte[1] = 44;
+      abyte[2] = 98;
+      abyte[3] = 127;
+      abyte[4] = -75;
+      abyte[5] = -86;
+      abyte[6] = -44;
+      abyte[7] = 13;
+      abyte[8] = -127;
+      abyte[9] = -2;
+      abyte[10] = -78;
+      abyte[11] = -126;
+      abyte[12] = -53;
+      abyte[13] = -96;
+      abyte[14] = -95;
+      abyte[15] = 8;
+      abyte[16] = 24;
+      abyte[17] = 113;
+      abyte[18] = 86;
+      abyte[19] = -24;
+      abyte[20] = 73;
+      abyte[21] = 2;
+      abyte[22] = 16;
+      abyte[23] = -60;
+      abyte[24] = -34;
+      abyte[25] = 53;
+      abyte[26] = -91;
+      abyte[27] = -20;
+      abyte[28] = -128;
+      abyte[29] = 18;
+      abyte[30] = -72;
+      abyte[31] = 105;
+      abyte[32] = -38;
+      abyte[33] = 47;
+      abyte[34] = 117;
+      abyte[35] = -52;
+      abyte[36] = -94;
+      abyte[37] = 9;
+      abyte[38] = 54;
+      abyte[39] = 3;
+      abyte[40] = 97;
+      abyte[41] = 45;
+      abyte[42] = -3;
+      abyte[43] = -32;
+      abyte[44] = -35;
+      abyte[45] = 5;
+      abyte[46] = 67;
+      abyte[47] = -112;
+      abyte[48] = -83;
+      abyte[49] = -56;
+      abyte[50] = -31;
+      abyte[51] = -81;
+      abyte[52] = 87;
+      abyte[53] = -101;
+      abyte[54] = 76;
+      abyte[55] = -40;
+      abyte[56] = 81;
+      abyte[57] = -82;
+      abyte[58] = 80;
+      abyte[59] = -123;
+      abyte[60] = 60;
+      abyte[61] = 10;
+      abyte[62] = -28;
+      abyte[63] = -13;
+      abyte[64] = -100;
+      abyte[65] = 38;
+      abyte[66] = 35;
+      abyte[67] = 83;
+      abyte[68] = -55;
+      abyte[69] = -125;
+      abyte[70] = -105;
+      abyte[71] = 70;
+      abyte[72] = -79;
+      abyte[73] = -103;
+      abyte[74] = 100;
+      abyte[75] = 49;
+      abyte[76] = 119;
+      abyte[77] = -43;
+      abyte[78] = 29;
+      abyte[79] = -42;
+      abyte[80] = 120;
+      abyte[81] = -67;
+      abyte[82] = 94;
+      abyte[83] = -80;
+      abyte[84] = -118;
+      abyte[85] = 34;
+      abyte[86] = 56;
+      abyte[87] = -8;
+      abyte[88] = 104;
+      abyte[89] = 43;
+      abyte[90] = 42;
+      abyte[91] = -59;
+      abyte[92] = -45;
+      abyte[93] = -9;
+      abyte[94] = -68;
+      abyte[95] = 111;
+      abyte[96] = -33;
+      abyte[97] = 4;
+      abyte[98] = -27;
+      abyte[99] = -107;
+      abyte[100] = 62;
+      abyte[101] = 37;
+      abyte[102] = -122;
+      abyte[103] = -90;
+      abyte[104] = 11;
+      abyte[105] = -113;
+      abyte[106] = -15;
+      abyte[107] = 36;
+      abyte[108] = 14;
+      abyte[109] = -41;
+      abyte[110] = 64;
+      abyte[111] = -77;
+      abyte[112] = -49;
+      abyte[113] = 126;
+      abyte[114] = 6;
+      abyte[115] = 21;
+      abyte[116] = -102;
+      abyte[117] = 77;
+      abyte[118] = 28;
+      abyte[119] = -93;
+      abyte[120] = -37;
+      abyte[121] = 50;
+      abyte[122] = -110;
+      abyte[123] = 88;
+      abyte[124] = 17;
+      abyte[125] = 39;
+      abyte[126] = -12;
+      abyte[127] = 89;
+      abyte[128] = -48;
+      abyte[129] = 78;
+      abyte[130] = 106;
+      abyte[131] = 23;
+      abyte[132] = 91;
+      abyte[133] = -84;
+      abyte[134] = -1;
+      abyte[135] = 7;
+      abyte[136] = -64;
+      abyte[137] = 101;
+      abyte[138] = 121;
+      abyte[139] = -4;
+      abyte[140] = -57;
+      abyte[141] = -51;
+      abyte[142] = 118;
+      abyte[143] = 66;
+      abyte[144] = 93;
+      abyte[145] = -25;
+      abyte[146] = 58;
+      abyte[147] = 52;
+      abyte[148] = 122;
+      abyte[149] = 48;
+      abyte[150] = 40;
+      abyte[151] = 15;
+      abyte[152] = 115;
+      abyte[153] = 1;
+      abyte[154] = -7;
+      abyte[155] = -47;
+      abyte[156] = -46;
+      abyte[157] = 25;
+      abyte[158] = -23;
+      abyte[159] = -111;
+      abyte[160] = -71;
+      abyte[161] = 90;
+      abyte[162] = -19;
+      abyte[163] = 65;
+      abyte[164] = 109;
+      abyte[165] = -76;
+      abyte[166] = -61;
+      abyte[167] = -98;
+      abyte[168] = -65;
+      abyte[169] = 99;
+      abyte[170] = -6;
+      abyte[171] = 31;
+      abyte[172] = 51;
+      abyte[173] = 96;
+      abyte[174] = 71;
+      abyte[175] = -119;
+      abyte[176] = -16;
+      abyte[177] = -106;
+      abyte[178] = 26;
+      abyte[179] = 95;
+      abyte[180] = -109;
+      abyte[181] = 61;
+      abyte[182] = 55;
+      abyte[183] = 75;
+      abyte[184] = -39;
+      abyte[185] = -88;
+      abyte[186] = -63;
+      abyte[187] = 27;
+      abyte[188] = -10;
+      abyte[189] = 57;
+      abyte[190] = -117;
+      abyte[191] = -73;
+      abyte[192] = 12;
+      abyte[193] = 32;
+      abyte[194] = -50;
+      abyte[195] = -120;
+      abyte[196] = 110;
+      abyte[197] = -74;
+      abyte[198] = 116;
+      abyte[199] = -114;
+      abyte[200] = -115;
+      abyte[201] = 22;
+      abyte[202] = 41;
+      abyte[203] = -14;
+      abyte[204] = -121;
+      abyte[205] = -11;
+      abyte[206] = -21;
+      abyte[207] = 112;
+      abyte[208] = -29;
+      abyte[209] = -5;
+      abyte[210] = 85;
+      abyte[211] = -97;
+      abyte[212] = -58;
+      abyte[213] = 68;
+      abyte[214] = 74;
+      abyte[215] = 69;
+      abyte[216] = 125;
+      abyte[217] = -30;
+      abyte[218] = 107;
+      abyte[219] = 92;
+      abyte[220] = 108;
+      abyte[221] = 102;
+      abyte[222] = -87;
+      abyte[223] = -116;
+      abyte[224] = -18;
+      abyte[225] = -124;
+      abyte[226] = 19;
+      abyte[227] = -89;
+      abyte[228] = 30;
+      abyte[229] = -99;
+      abyte[230] = -36;
+      abyte[231] = 103;
+      abyte[232] = 72;
+      abyte[233] = -70;
+      abyte[234] = 46;
+      abyte[235] = -26;
+      abyte[236] = -92;
+      abyte[237] = -85;
+      abyte[238] = 124;
+      abyte[239] = -108;
+      abyte[240] = 0;
+      abyte[241] = 33;
+      abyte[242] = -17;
+      abyte[243] = -22;
+      abyte[244] = -66;
+      abyte[245] = -54;
+      abyte[246] = 114;
+      abyte[247] = 79;
+      abyte[248] = 82;
+      abyte[249] = -104;
+      abyte[250] = 63;
+      abyte[251] = -62;
+      abyte[252] = 20;
+      abyte[253] = 123;
+      abyte[254] = 59;
+      abyte[255] = 84;
+      this.spr_u201D_ = abyte;
+      this.spr_u203C_ = -66;
+   }
 
-    public sprcgk() {
-        sprcgk sprcgk2 = this;
-        sprcgk2.cfr_renamed_4 = 0;
-        byte[] byArray = new byte[256];
-        byArray[0] = -69;
-        byArray[1] = 44;
-        byArray[2] = 98;
-        byArray[3] = 127;
-        byArray[4] = -75;
-        byArray[5] = -86;
-        byArray[6] = -44;
-        byArray[7] = 13;
-        byArray[8] = -127;
-        byArray[9] = -2;
-        byArray[10] = -78;
-        byArray[11] = -126;
-        byArray[12] = -53;
-        byArray[13] = -96;
-        byArray[14] = -95;
-        byArray[15] = 8;
-        byArray[16] = 24;
-        byArray[17] = 113;
-        byArray[18] = 86;
-        byArray[19] = -24;
-        byArray[20] = 73;
-        byArray[21] = 2;
-        byArray[22] = 16;
-        byArray[23] = -60;
-        byArray[24] = -34;
-        byArray[25] = 53;
-        byArray[26] = -91;
-        byArray[27] = -20;
-        byArray[28] = -128;
-        byArray[29] = 18;
-        byArray[30] = -72;
-        byArray[31] = 105;
-        byArray[32] = -38;
-        byArray[33] = 47;
-        byArray[34] = 117;
-        byArray[35] = -52;
-        byArray[36] = -94;
-        byArray[37] = 9;
-        byArray[38] = 54;
-        byArray[39] = 3;
-        byArray[40] = 97;
-        byArray[41] = 45;
-        byArray[42] = -3;
-        byArray[43] = -32;
-        byArray[44] = -35;
-        byArray[45] = 5;
-        byArray[46] = 67;
-        byArray[47] = -112;
-        byArray[48] = -83;
-        byArray[49] = -56;
-        byArray[50] = -31;
-        byArray[51] = -81;
-        byArray[52] = 87;
-        byArray[53] = -101;
-        byArray[54] = 76;
-        byArray[55] = -40;
-        byArray[56] = 81;
-        byArray[57] = -82;
-        byArray[58] = 80;
-        byArray[59] = -123;
-        byArray[60] = 60;
-        byArray[61] = 10;
-        byArray[62] = -28;
-        byArray[63] = -13;
-        byArray[64] = -100;
-        byArray[65] = 38;
-        byArray[66] = 35;
-        byArray[67] = 83;
-        byArray[68] = -55;
-        byArray[69] = -125;
-        byArray[70] = -105;
-        byArray[71] = 70;
-        byArray[72] = -79;
-        byArray[73] = -103;
-        byArray[74] = 100;
-        byArray[75] = 49;
-        byArray[76] = 119;
-        byArray[77] = -43;
-        byArray[78] = 29;
-        byArray[79] = -42;
-        byArray[80] = 120;
-        byArray[81] = -67;
-        byArray[82] = 94;
-        byArray[83] = -80;
-        byArray[84] = -118;
-        byArray[85] = 34;
-        byArray[86] = 56;
-        byArray[87] = -8;
-        byArray[88] = 104;
-        byArray[89] = 43;
-        byArray[90] = 42;
-        byArray[91] = -59;
-        byArray[92] = -45;
-        byArray[93] = -9;
-        byArray[94] = -68;
-        byArray[95] = 111;
-        byArray[96] = -33;
-        byArray[97] = 4;
-        byArray[98] = -27;
-        byArray[99] = -107;
-        byArray[100] = 62;
-        byArray[101] = 37;
-        byArray[102] = -122;
-        byArray[103] = -90;
-        byArray[104] = 11;
-        byArray[105] = -113;
-        byArray[106] = -15;
-        byArray[107] = 36;
-        byArray[108] = 14;
-        byArray[109] = -41;
-        byArray[110] = 64;
-        byArray[111] = -77;
-        byArray[112] = -49;
-        byArray[113] = 126;
-        byArray[114] = 6;
-        byArray[115] = 21;
-        byArray[116] = -102;
-        byArray[117] = 77;
-        byArray[118] = 28;
-        byArray[119] = -93;
-        byArray[120] = -37;
-        byArray[121] = 50;
-        byArray[122] = -110;
-        byArray[123] = 88;
-        byArray[124] = 17;
-        byArray[125] = 39;
-        byArray[126] = -12;
-        byArray[127] = 89;
-        byArray[128] = -48;
-        byArray[129] = 78;
-        byArray[130] = 106;
-        byArray[131] = 23;
-        byArray[132] = 91;
-        byArray[133] = -84;
-        byArray[134] = -1;
-        byArray[135] = 7;
-        byArray[136] = -64;
-        byArray[137] = 101;
-        byArray[138] = 121;
-        byArray[139] = -4;
-        byArray[140] = -57;
-        byArray[141] = -51;
-        byArray[142] = 118;
-        byArray[143] = 66;
-        byArray[144] = 93;
-        byArray[145] = -25;
-        byArray[146] = 58;
-        byArray[147] = 52;
-        byArray[148] = 122;
-        byArray[149] = 48;
-        byArray[150] = 40;
-        byArray[151] = 15;
-        byArray[152] = 115;
-        byArray[153] = 1;
-        byArray[154] = -7;
-        byArray[155] = -47;
-        byArray[156] = -46;
-        byArray[157] = 25;
-        byArray[158] = -23;
-        byArray[159] = -111;
-        byArray[160] = -71;
-        byArray[161] = 90;
-        byArray[162] = -19;
-        byArray[163] = 65;
-        byArray[164] = 109;
-        byArray[165] = -76;
-        byArray[166] = -61;
-        byArray[167] = -98;
-        byArray[168] = -65;
-        byArray[169] = 99;
-        byArray[170] = -6;
-        byArray[171] = 31;
-        byArray[172] = 51;
-        byArray[173] = 96;
-        byArray[174] = 71;
-        byArray[175] = -119;
-        byArray[176] = -16;
-        byArray[177] = -106;
-        byArray[178] = 26;
-        byArray[179] = 95;
-        byArray[180] = -109;
-        byArray[181] = 61;
-        byArray[182] = 55;
-        byArray[183] = 75;
-        byArray[184] = -39;
-        byArray[185] = -88;
-        byArray[186] = -63;
-        byArray[187] = 27;
-        byArray[188] = -10;
-        byArray[189] = 57;
-        byArray[190] = -117;
-        byArray[191] = -73;
-        byArray[192] = 12;
-        byArray[193] = 32;
-        byArray[194] = -50;
-        byArray[195] = -120;
-        byArray[196] = 110;
-        byArray[197] = -74;
-        byArray[198] = 116;
-        byArray[199] = -114;
-        byArray[200] = -115;
-        byArray[201] = 22;
-        byArray[202] = 41;
-        byArray[203] = -14;
-        byArray[204] = -121;
-        byArray[205] = -11;
-        byArray[206] = -21;
-        byArray[207] = 112;
-        byArray[208] = -29;
-        byArray[209] = -5;
-        byArray[210] = 85;
-        byArray[211] = -97;
-        byArray[212] = -58;
-        byArray[213] = 68;
-        byArray[214] = 74;
-        byArray[215] = 69;
-        byArray[216] = 125;
-        byArray[217] = -30;
-        byArray[218] = 107;
-        byArray[219] = 92;
-        byArray[220] = 108;
-        byArray[221] = 102;
-        byArray[222] = -87;
-        byArray[223] = -116;
-        byArray[224] = -18;
-        byArray[225] = -124;
-        byArray[226] = 19;
-        byArray[227] = -89;
-        byArray[228] = 30;
-        byArray[229] = -99;
-        byArray[230] = -36;
-        byArray[231] = 103;
-        byArray[232] = 72;
-        byArray[233] = -70;
-        byArray[234] = 46;
-        byArray[235] = -26;
-        byArray[236] = -92;
-        byArray[237] = -85;
-        byArray[238] = 124;
-        byArray[239] = -108;
-        byArray[240] = 0;
-        byArray[241] = 33;
-        byArray[242] = -17;
-        byArray[243] = -22;
-        byArray[244] = -66;
-        byArray[245] = -54;
-        byArray[246] = 114;
-        byArray[247] = 79;
-        byArray[248] = 82;
-        byArray[249] = -104;
-        byArray[250] = 63;
-        byArray[251] = -62;
-        byArray[252] = 20;
-        byArray[253] = 123;
-        byArray[254] = 59;
-        byArray[255] = 84;
-        sprcgk2.cfr_renamed_3 = byArray;
-        this.cfr_renamed_2 = (byte)-66;
-    }
+   @Override
+   public void spr_u251B__uFEFF__u2014_/* $VF was: spr┛﻿— */(byte[] abyte) {
+      int i;
+      for (int j = i = 0; j < abyte.length; j = i) {
+         this.spr_u203C_ = this.spr_u201D_[this.spr_u203C_ + this.spr_u201D_[this.spr_u2031_ & 0xFF] + abyte[i] & 0xFF];
+         byte b0 = this.spr_u201D_[this.spr_u2031_ & 0xFF];
+         this.spr_u201D_[this.spr_u2031_ & 0xFF] = this.spr_u201D_[this.spr_u203C_ & 0xFF];
+         this.spr_u201D_[this.spr_u203C_ & 0xFF] = b0;
+         int k = this.spr_u2031_ + 1;
+         i++;
+         this.spr_u2031_ = (byte)(k & 0xFF);
+      }
+   }
 
-    @Override
-    public void cfr_renamed_1353(byte[] arg0) {
-        int n;
-        int n2 = n = 0;
-        while (n2 < arg0.length) {
-            sprcgk sprcgk2 = this;
-            sprcgk sprcgk3 = this;
-            sprcgk sprcgk4 = this;
-            sprcgk2.cfr_renamed_2 = sprcgk2.cfr_renamed_3[sprcgk3.cfr_renamed_2 + sprcgk4.cfr_renamed_3[sprcgk4.cfr_renamed_4 & 0xFF] + arg0[n] & 0xFF];
-            byte by = sprcgk3.cfr_renamed_3[this.cfr_renamed_4 & 0xFF];
-            sprcgk sprcgk5 = this;
-            sprcgk2.cfr_renamed_3[this.cfr_renamed_4 & 0xFF] = sprcgk5.cfr_renamed_3[sprcgk5.cfr_renamed_2 & 0xFF];
-            sprcgk2.cfr_renamed_3[this.cfr_renamed_2 & 0xFF] = by;
-            sprcgk2.cfr_renamed_4 = (byte)(sprcgk2.cfr_renamed_4 + 1 & 0xFF);
-            n2 = ++n;
-        }
-    }
+   @Override
+   public void spr_u2580__uFEFF__u2014_/* $VF was: spr▀﻿— */(long i) {
+      this.spr_u251B__uFEFF__u2014_/* $VF was: spr┛﻿— */(sprpxe.spr_u201C__u2021_/* $VF was: spr“‡ */(i));
+   }
 
-    @Override
-    public void cfr_renamed_3290(long arg0) {
-        this.cfr_renamed_1353(sprpxe.cfr_renamed_451(arg0));
-    }
+   @Override
+   public void spr_u250C__uFEFF__u2014_/* $VF was: spr┌﻿— */(byte[] abyte, int i, int j) {
+      synchronized (this.spr_u201D_) {
+         int k = i + j;
 
-    /*
-     * WARNING - Removed try catching itself - possible behaviour change.
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    @Override
-    public void cfr_renamed_3240(byte[] arg0, int arg1, int arg2) {
-        byte[] byArray = this.cfr_renamed_3;
-        synchronized (this.cfr_renamed_3) {
-            int n;
-            int n2 = arg1 + arg2;
-            int n3 = n = arg1;
-            while (true) {
-                if (n3 == n2) {
-                    // ** MonitorExit[var4_4] (shouldn't be in output)
-                    return;
-                }
-                sprcgk sprcgk2 = this;
-                sprcgk sprcgk3 = this;
-                sprcgk sprcgk4 = this;
-                this.cfr_renamed_2 = sprcgk3.cfr_renamed_3[sprcgk3.cfr_renamed_2 + sprcgk4.cfr_renamed_3[sprcgk4.cfr_renamed_4 & 0xFF] & 0xFF];
-                sprcgk sprcgk5 = this;
-                sprcgk sprcgk6 = this;
-                arg0[n] = sprcgk5.cfr_renamed_3[sprcgk5.cfr_renamed_3[sprcgk6.cfr_renamed_3[sprcgk6.cfr_renamed_2 & 0xFF] & 0xFF] + 1 & 0xFF];
-                sprcgk sprcgk7 = this;
-                byte by = this.cfr_renamed_3[sprcgk7.cfr_renamed_4 & 0xFF];
-                sprcgk sprcgk8 = this;
-                sprcgk2.cfr_renamed_3[this.cfr_renamed_4 & 0xFF] = sprcgk8.cfr_renamed_3[sprcgk8.cfr_renamed_2 & 0xFF];
-                sprcgk7.cfr_renamed_3[this.cfr_renamed_2 & 0xFF] = by;
-                sprcgk2.cfr_renamed_4 = (byte)(sprcgk2.cfr_renamed_4 + 1 & 0xFF);
-                n3 = ++n;
-            }
-        }
-    }
+         int l;
+         for (int i1 = l = i; i1 != k; i1 = l) {
+            this.spr_u203C_ = this.spr_u201D_[this.spr_u203C_ + this.spr_u201D_[this.spr_u2031_ & 0xFF] & 0xFF];
+            abyte[l] = this.spr_u201D_[this.spr_u201D_[this.spr_u201D_[this.spr_u203C_ & 0xFF] & 0xFF] + 1 & 0xFF];
+            byte b0 = this.spr_u201D_[this.spr_u2031_ & 0xFF];
+            this.spr_u201D_[this.spr_u2031_ & 0xFF] = this.spr_u201D_[this.spr_u203C_ & 0xFF];
+            this.spr_u201D_[this.spr_u203C_ & 0xFF] = b0;
+            int j1 = this.spr_u2031_ + 1;
+            l++;
+            this.spr_u2031_ = (byte)(j1 & 0xFF);
+         }
+      }
+   }
 }
-

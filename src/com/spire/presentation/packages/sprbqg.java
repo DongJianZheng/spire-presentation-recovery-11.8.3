@@ -1,65 +1,50 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sproze;
 import java.io.IOException;
 import java.io.OutputStream;
 
-public class sprbqg
-extends OutputStream {
-    private final byte[] cfr_renamed_2;
-    private final OutputStream cfr_renamed_3;
-    public int cfr_renamed_4;
+public class sprbqg extends OutputStream {
+   private final byte[] spr_u203C_;
+   private final OutputStream spr_u201D_;
+   public int spr_u2031_ = 0;
 
-    @Override
-    public void write(byte[] arg0, int arg1, int arg2) throws IOException {
-        int n;
-        if (arg2 >= this.cfr_renamed_2.length) {
-            sprbqg sprbqg2 = this;
-            sprbqg2.cfr_renamed_3.write(this.cfr_renamed_2, 0, this.cfr_renamed_4);
-            this.cfr_renamed_4 = sprbqg2.cfr_renamed_2.length;
-            System.arraycopy(arg0, arg1 + arg2 - this.cfr_renamed_2.length, this.cfr_renamed_2, 0, this.cfr_renamed_2.length);
-            this.cfr_renamed_3.write(arg0, arg1, arg2 - this.cfr_renamed_2.length);
-            return;
-        }
-        int n2 = n = 0;
-        while (n2 != arg2) {
-            int n3 = arg1 + n;
-            this.write(arg0[n3]);
-            n2 = ++n;
-        }
-    }
+   @Override
+   public void write(byte[] abyte, int i, int j) throws IOException {
+      if (j >= this.spr_u203C_.length) {
+         this.spr_u201D_.write(this.spr_u203C_, 0, this.spr_u2031_);
+         this.spr_u2031_ = this.spr_u203C_.length;
+         System.arraycopy(abyte, i + j - this.spr_u203C_.length, this.spr_u203C_, 0, this.spr_u203C_.length);
+         this.spr_u201D_.write(abyte, i, j - this.spr_u203C_.length);
+      } else {
+         int k;
+         for (int l = k = 0; l != j; l = k) {
+            int i1 = i + k;
+            k++;
+            this.write(abyte[i1]);
+         }
+      }
+   }
 
-    public byte[] cfr_renamed_1472() {
-        return sproze.cfr_renamed_158(this.cfr_renamed_2);
-    }
+   public byte[] spr_u2444_/* $VF was: spr⑄ */() {
+      return sproze.spr_u2592__u201D_/* $VF was: spr▒” */(this.spr_u203C_);
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprbqg(OutputStream outputStream, int n) {
-        void arg0;
-        sprbqg sprbqg2 = this;
-        this.cfr_renamed_4 = 0;
-        sprbqg2.cfr_renamed_3 = arg0;
-        sprbqg2.cfr_renamed_2 = new byte[n];
-    }
+   public sprbqg(OutputStream outputstream, int i) {
+      this.spr_u201D_ = outputstream;
+      byte[] abyte = new byte[i];
+      boolean flag = true;
+      this.spr_u203C_ = abyte;
+   }
 
-    @Override
-    public void write(int arg0) throws IOException {
-        sprbqg sprbqg2 = this;
-        if (sprbqg2.cfr_renamed_4 == sprbqg2.cfr_renamed_2.length) {
-            sprbqg sprbqg3 = this;
-            byte by = sprbqg3.cfr_renamed_2[0];
-            System.arraycopy(sprbqg3.cfr_renamed_2, 1, this.cfr_renamed_2, 0, this.cfr_renamed_2.length - 1);
-            sprbqg sprbqg4 = this;
-            sprbqg4.cfr_renamed_2[sprbqg4.cfr_renamed_2.length - 1] = (byte)arg0;
-            this.cfr_renamed_3.write(by);
-            return;
-        }
-        this.cfr_renamed_2[this.cfr_renamed_4++] = (byte)arg0;
-    }
+   @Override
+   public void write(int i) throws IOException {
+      if (this.spr_u2031_ == this.spr_u203C_.length) {
+         byte b0 = this.spr_u203C_[0];
+         System.arraycopy(this.spr_u203C_, 1, this.spr_u203C_, 0, this.spr_u203C_.length - 1);
+         this.spr_u203C_[this.spr_u203C_.length - 1] = (byte)i;
+         this.spr_u201D_.write(b0);
+      } else {
+         this.spr_u203C_[this.spr_u2031_++] = (byte)i;
+      }
+   }
 }
-

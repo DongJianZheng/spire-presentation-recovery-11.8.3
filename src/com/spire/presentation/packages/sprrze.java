@@ -1,58 +1,60 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprahf;
-import com.spire.presentation.packages.sprbff;
-import com.spire.presentation.packages.sprlj;
-import com.spire.presentation.packages.sproim;
-import com.spire.presentation.packages.sprqim;
-import com.spire.presentation.packages.spruef;
-import com.spire.presentation.packages.sprycf;
 import java.util.ArrayList;
 import java.util.List;
 
 public class sprrze {
-    private final sprlj cfr_renamed_4;
+   private final sprlj spr_u2031_;
 
-    public sprycf cfr_renamed_5335(sprbff arg0) throws sprahf, spruef {
-        return new sprycf(new sproim((sprqim)((Object)null), null, arg0.cfr_renamed_568()), this.cfr_renamed_4);
-    }
+   public sprycf spr_u250B__u222C_/* $VF was: spr┋∬ */(sprbff sprbff) throws sprahf, spruef {
+      return new sprycf(new sproim(null, null, sprbff.spr_u2509__u201D_/* $VF was: spr┉” */()), this.spr_u2031_);
+   }
 
-    public static String cfr_renamed_9(String s) {
-        int n = s.length();
-        int n2 = n - 1;
-        char[] cArray = new char[n];
-        int n3 = (3 ^ 5) << 3 ^ (3 ^ 5);
-        int cfr_ignored_0 = (2 ^ 5) << 4 ^ 3 << 1;
-        int n4 = n2;
-        int n5 = 5 << 3 ^ (2 ^ 5);
-        while (n4 >= 0) {
-            int n6 = n2--;
-            cArray[n6] = (char)(s.charAt(n6) ^ n5);
-            if (n2 < 0) break;
-            int n7 = n2--;
-            cArray[n7] = (char)(s.charAt(n7) ^ n3);
-            n4 = n2;
-        }
-        return new String(cArray);
-    }
+   public static String spr_u2156__u201C_/* $VF was: spr⅖“ */(String s) {
+      int k1 = 5 << 3 ^ 2 ^ 5;
+      int l1 = (2 ^ 5) << 4 ^ 3 << 1;
+      int i2 = (3 ^ 5) << 3 ^ 3 ^ 5;
+      int j2 = s.length();
+      char[] achar1 = new char[j2];
+      boolean flag = true;
+      int j;
+      int i1 = j = j2 - 1;
+      char[] achar = achar1;
+      int k = i2;
+      int l = i1;
+      int i = k1;
 
-    public sprrze(sprlj sprlj2) {
-        this.cfr_renamed_4 = sprlj2;
-    }
+      while (l >= 0) {
+         l1 = j;
+         int j1 = s.charAt(j);
+         j--;
+         achar[l1] = (char)(j1 ^ i);
+         if (j < 0) {
+            break;
+         }
 
-    public List<sprycf> cfr_renamed_5336(List<sprbff> arg0) throws sprahf, spruef {
-        int n;
-        ArrayList<sprycf> arrayList = new ArrayList<sprycf>(arg0.size());
-        int n2 = n = 0;
-        while (n2 != arg0.size()) {
-            sproim sproim2 = new sproim((sprqim)((Object)null), null, arg0.get(n).cfr_renamed_568());
-            arrayList.add(new sprycf(sproim2, this.cfr_renamed_4));
-            n2 = ++n;
-        }
-        return arrayList;
-    }
+         j1 = j--;
+         achar[j1] = (char)(s.charAt(j1) ^ k);
+         l = j;
+      }
+
+      return new String(achar);
+   }
+
+   public sprrze(sprlj sprlj) {
+      this.spr_u2031_ = sprlj;
+   }
+
+   public List<sprycf> spr_u251C__u222C_/* $VF was: spr├∬ */(List<sprbff> list) throws sprahf, spruef {
+      ArrayList arraylist = new ArrayList(list.size());
+
+      int i;
+      for (int j = i = 0; j != list.size(); j = i) {
+         sproim sproim = new sproim(null, null, ((sprbff)list.get(i)).spr_u2509__u201D_/* $VF was: spr┉” */());
+         i++;
+         arraylist.add(new sprycf(sproim, this.spr_u2031_));
+      }
+
+      return arraylist;
+   }
 }
-

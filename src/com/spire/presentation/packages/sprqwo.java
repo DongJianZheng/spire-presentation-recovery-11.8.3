@@ -1,97 +1,74 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
-
-import com.spire.presentation.packages.sprdrja;
-import com.spire.presentation.packages.sprfqja;
-import com.spire.presentation.packages.sprgeja;
-import com.spire.presentation.packages.sprhbja;
-import com.spire.presentation.packages.sprlsn;
-import com.spire.presentation.packages.sprtea;
-import com.spire.presentation.packages.sprujo;
-import com.spire.presentation.packages.sprxln;
 
 @sprtea
 public class sprqwo {
-    /*
-     * WARNING - Removed try catching itself - possible behaviour change.
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    public static sprhbja cfr_renamed_16509(sprujo arg0) {
-        sprujo sprujo2 = arg0;
-        long l = sprujo2.cfr_renamed_13220();
-        long l2 = sprujo2.cfr_renamed_13220();
-        long l3 = sprujo2.cfr_renamed_13220();
-        sprujo2.cfr_renamed_13220();
-        sprqwo.cfr_renamed_17670(arg0);
-        sprdrja sprdrja2 = new sprdrja();
-        try {
-            int n;
-            int n2 = n = 0;
-            while ((long)n2 < (l3 & 0xFFFFFFFFL)) {
-                sprdrja2.cfr_renamed_13650(sprqwo.cfr_renamed_17670(arg0));
-                n2 = ++n;
-            }
-            sprhbja sprhbja2 = new sprhbja(sprdrja2);
-            return sprhbja2;
-        }
-        finally {
-            if (sprdrja2 != null) {
-                sprdrja2.dispose();
-            }
-        }
-    }
+   public static sprhbja spr_u251C__u2517_/* $VF was: spr├┗ */(sprujo sprujo) {
+      long i = sprujo.spr_u00AC__u2518_/* $VF was: spr¬┘ */();
+      long j = sprujo.spr_u00AC__u2518_/* $VF was: spr¬┘ */();
+      long k = sprujo.spr_u00AC__u2518_/* $VF was: spr¬┘ */();
+      sprujo.spr_u00AC__u2518_/* $VF was: spr¬┘ */();
+      spr_u251A__u2517_/* $VF was: spr┚┗ */(sprujo);
+      sprdrja sprdrja = new sprdrja();
 
-    /*
-     * WARNING - Removed try catching itself - possible behaviour change.
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    public static sprxln cfr_renamed_16444(sprhbja arg0) {
-        int n;
-        sprgeja[] sprgejaArray;
-        sprxln sprxln2;
-        block6: {
-            sprgeja[] sprgejaArray2;
-            block5: {
-                sprxln2 = new sprxln();
-                sprfqja sprfqja2 = new sprfqja();
-                try {
-                    sprgejaArray2 = arg0.cfr_renamed_17671(sprfqja2);
-                    if (sprfqja2 == null) break block5;
-                    sprgejaArray = sprgejaArray2;
-                    sprfqja2.dispose();
-                    break block6;
-                }
-                catch (Throwable throwable) {
-                    if (sprfqja2 != null) {
-                        sprfqja2.dispose();
-                    }
-                    throw throwable;
-                }
+      try {
+         int l;
+         for (int i1 = l = 0; i1 < (k & 4294967295L); i1 = l) {
+            l++;
+            sprdrja.spr_u2023__u250A_/* $VF was: spr‣┊ */(spr_u251A__u2517_/* $VF was: spr┚┗ */(sprujo));
+         }
+
+         return new sprhbja(sprdrja);
+      } finally {
+         if (sprdrja != null) {
+            sprdrja.dispose();
+         }
+      }
+   }
+
+   // $VF: Could not verify finally blocks. A semaphore variable has been added to preserve control flow.
+   // Please report this to the Vineflower issue tracker, at https://github.com/Vineflower/vineflower/issues with a copy of the class file (if you have the rights to distribute it!)
+   public static sprxln spr_u257E__u251A_/* $VF was: spr╾┚ */(sprhbja sprhbja) {
+      sprxln sprxln = new sprxln();
+      sprfqja sprfqja = new sprfqja();
+      boolean flag = false /* VF: Semaphore variable */;
+
+      sprgeja[] asprgeja;
+      try {
+         flag = true;
+         asprgeja = sprhbja.spr_u2547__u232D__uFEFF__u2014_/* $VF was: spr╇⌭﻿— */(sprfqja);
+         flag = false;
+      } finally {
+         if (flag) {
+            if (sprfqja != null) {
+               sprfqja.dispose();
             }
-            sprgejaArray = sprgejaArray2;
-        }
-        sprgeja[] sprgejaArray3 = sprgejaArray;
-        int n2 = sprgejaArray3.length;
-        int n3 = n = 0;
-        while (n3 < n2) {
-            sprgeja sprgeja2 = sprgejaArray3[n];
-            sprxln2.cfr_renamed_12507(sprlsn.cfr_renamed_13253(sprgeja2));
-            n3 = ++n;
-        }
-        return sprxln2;
-    }
+         }
+      }
 
-    public static sprgeja cfr_renamed_17670(sprujo arg0) {
-        return sprgeja.cfr_renamed_14827(arg0.cfr_renamed_12261(), arg0.cfr_renamed_12261(), arg0.cfr_renamed_12261(), arg0.cfr_renamed_12261());
-    }
+      sprgeja[] asprgeja2;
+      if (sprfqja != null) {
+         asprgeja2 = asprgeja;
+         sprfqja.dispose();
+      } else {
+         asprgeja2 = asprgeja;
+      }
 
-    private /* synthetic */ sprqwo() {
-    }
+      sprgeja[] asprgeja1 = asprgeja2;
+      int i = asprgeja1.length;
+
+      int j;
+      for (int k = j = 0; k < i; k = j) {
+         sprgeja sprgeja = asprgeja1[j];
+         j++;
+         sprxln.spr_u3181__u2509_/* $VF was: sprㆁ┉ */(sprlsn.spr_u21A1__u250A_/* $VF was: spr↡┊ */(sprgeja));
+      }
+
+      return sprxln;
+   }
+
+   public static sprgeja spr_u251A__u2517_/* $VF was: spr┚┗ */(sprujo sprujo) {
+      return sprgeja.spr_u2530__u2153_/* $VF was: spr┰⅓ */(
+         sprujo.spr_u232C__u2503_/* $VF was: spr⌬┃ */(), sprujo.spr_u232C__u2503_/* $VF was: spr⌬┃ */(), sprujo.spr_u232C__u2503_/* $VF was: spr⌬┃ */(), sprujo.spr_u232C__u2503_/* $VF was: spr⌬┃ */()
+      );
+   }
 }
-

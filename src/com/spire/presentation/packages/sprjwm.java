@@ -1,115 +1,84 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.spray;
-import com.spire.presentation.packages.spreen;
-import com.spire.presentation.packages.sprjxm;
-import com.spire.presentation.packages.sprmvo;
-import com.spire.presentation.packages.sprpdja;
-import com.spire.presentation.packages.sprphja;
-import com.spire.presentation.packages.sprson;
-import com.spire.presentation.packages.sprsuja;
-import com.spire.presentation.packages.sprtea;
-import com.spire.presentation.packages.sprvyo;
-
 @sprtea
-public class sprjwm
-extends sprjxm {
-    private sprson cfr_renamed_4;
+public class sprjwm extends sprjxm {
+   private sprson spr_u2031_;
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprjwm(sprson sprson2) {
-        void arg0;
-        if (sprson2 == null) {
-            throw new NullPointerException("image");
-        }
-        this.cfr_renamed_4 = arg0;
-    }
+   public sprjwm(sprson sprson) {
+      if (sprson == null) {
+         throw new NullPointerException("image");
+      }
 
-    public sprjwm(sprvyo arg0) {
-        this(arg0, null, false);
-    }
+      this.spr_u2031_ = sprson;
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprjwm(spreen spreen2) throws Exception {
-        sprson sprson2;
-        void arg0;
-        if (spreen2 == null) {
-            throw new NullPointerException("stream");
-        }
-        void v0 = arg0;
-        sprvyo sprvyo2 = sprjwm.cfr_renamed_12640((spreen)v0);
-        void v1 = arg0;
-        sprvyo2.cfr_renamed_12641((spreen)v1, 7);
-        byte[] byArray = new byte[(int)(v1.cfr_renamed_806() & 0xFFFFFFFFL)];
-        v0.cfr_renamed_11556(byArray, 0, byArray.length);
-        this.cfr_renamed_4 = sprson2 = new sprson(new sprsuja(0.0f, 0.0f), new sprphja(sprvyo2.cfr_renamed_1942(), sprvyo2.cfr_renamed_1452()), byArray);
-    }
+   public sprjwm(sprvyo sprvyo) {
+      this(sprvyo, null, false);
+   }
 
-    /*
-     * WARNING - Removed try catching itself - possible behaviour change.
-     * WARNING - void declaration
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    public sprjwm(sprvyo sprvyo2, spray spray2, boolean bl) {
-        super((sprvyo)arg0, (spray)arg1, (boolean)arg2);
-        byte[] byArray;
-        Object object;
-        void arg2;
-        void arg1;
-        void arg0;
-        if (bl || arg0.cfr_renamed_12642() == 6) {
-            object = new sprpdja();
-            try {
-                arg0.cfr_renamed_12641((spreen)object, 6);
-                byArray = ((sprpdja)object).cfr_renamed_4529();
+   public sprjwm(spreen spreen) throws Exception {
+      if (spreen == null) {
+         throw new NullPointerException("stream");
+      }
+
+      sprvyo sprvyo;
+      (sprvyo = spr_u258B__u2506_/* $VF was: spr▋┆ */(spreen)).spr_u2550__u251A_/* $VF was: spr═┚ */(spreen, 7);
+      byte[] abyte1 = new byte[(int)(spreen.spr_u2031__u2013_/* $VF was: spr‱– */() & 4294967295L)];
+      boolean flag = true;
+      byte[] abyte = abyte1;
+      spreen.spr_u2586__u00AC_/* $VF was: spr▆¬ */(abyte, 0, abyte.length);
+      sprson sprson = new sprson(new sprsuja(0.0F, 0.0F), new sprphja(sprvyo.spr_u222B__u00AC_/* $VF was: spr∫¬ */(), sprvyo.spr_u2525__uFEFF__u2014_/* $VF was: spr┥﻿— */()), abyte);
+      this.spr_u2031_ = sprson;
+   }
+
+   public sprjwm(sprvyo sprvyo, spray spray, boolean i) {
+      super(sprvyo, spray, (boolean)i);
+      byte[] abyte;
+      if (i || sprvyo.spr_u2328__u2509_/* $VF was: spr⌨┉ */() == 6) {
+         sprpdja sprpdja = new sprpdja();
+
+         try {
+            sprvyo.spr_u2550__u251A_/* $VF was: spr═┚ */(sprpdja, 6);
+            abyte = sprpdja.spr_u2584__u222B_/* $VF was: spr▄∫ */();
+         } finally {
+            if (sprpdja != null) {
+               sprpdja.spr_u222C__uFEFF__u2014_/* $VF was: spr∬﻿— */();
             }
-            finally {
-                if (object != null) {
-                    ((spreen)object).cfr_renamed_2637();
-                }
-            }
-        }
-        if (arg0.cfr_renamed_12642() == 5) {
-            object = new sprpdja();
-            try {
-                arg0.cfr_renamed_12641((spreen)object, 5);
-                byArray = ((sprpdja)object).cfr_renamed_4529();
-            }
-            finally {
-                if (object != null) {
-                    ((spreen)object).cfr_renamed_2637();
-                }
-            }
-        }
-        object = new sprpdja();
-        try {
-            arg0.cfr_renamed_12641((spreen)object, 6);
-            byArray = ((sprpdja)object).cfr_renamed_4529();
-        }
-        finally {
-            if (object != null) {
-                ((spreen)object).cfr_renamed_2637();
-            }
-        }
-        this.cfr_renamed_4 = object = new sprson(new sprsuja(0.0f, 0.0f), new sprphja(this.cfr_renamed_1942(), this.cfr_renamed_1452()), byArray);
-    }
+         }
+      } else if (sprvyo.spr_u2328__u2509_/* $VF was: spr⌨┉ */() == 5) {
+         sprpdja sprpdjaxx = new sprpdja();
 
-    @Override
-    public Object cfr_renamed_12496() {
-        return this.cfr_renamed_4;
-    }
+         try {
+            sprvyo.spr_u2550__u251A_/* $VF was: spr═┚ */(sprpdjaxx, 5);
+            abyte = sprpdjaxx.spr_u2584__u222B_/* $VF was: spr▄∫ */();
+         } finally {
+            if (sprpdjaxx != null) {
+               sprpdjaxx.spr_u222C__uFEFF__u2014_/* $VF was: spr∬﻿— */();
+            }
+         }
+      } else {
+         sprpdja sprpdjax = new sprpdja();
 
-    public static sprvyo cfr_renamed_12640(spreen arg0) throws Exception {
-        return new sprvyo(sprmvo.cfr_renamed_12452(arg0));
-    }
+         try {
+            sprvyo.spr_u2550__u251A_/* $VF was: spr═┚ */(sprpdjax, 6);
+            abyte = sprpdjax.spr_u2584__u222B_/* $VF was: spr▄∫ */();
+         } finally {
+            if (sprpdjax != null) {
+               sprpdjax.spr_u222C__uFEFF__u2014_/* $VF was: spr∬﻿— */();
+            }
+         }
+      }
+
+      sprson sprson = new sprson(new sprsuja(0.0F, 0.0F), new sprphja(this.spr_u222B__u00AC_/* $VF was: spr∫¬ */(), this.spr_u2525__uFEFF__u2014_/* $VF was: spr┥﻿— */()), abyte);
+      this.spr_u2031_ = sprson;
+   }
+
+   @Override
+   public Object spr_u21A0__u00AC_/* $VF was: spr↠¬ */() {
+      return this.spr_u2031_;
+   }
+
+   public static sprvyo spr_u258B__u2506_/* $VF was: spr▋┆ */(spreen spreen) throws Exception {
+      return new sprvyo(sprmvo.spr_u25A2__u2516_/* $VF was: spr▢┖ */(spreen));
+   }
 }
-

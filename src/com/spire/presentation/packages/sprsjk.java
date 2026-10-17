@@ -1,39 +1,24 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprcih;
-import com.spire.presentation.packages.sprjfh;
-import com.spire.presentation.packages.sprlfh;
-import com.spire.presentation.packages.sprxp;
-
 public class sprsjk {
-    private final sprxp cfr_renamed_3;
-    private final byte[] cfr_renamed_4;
+   private final sprxp spr_u201D_;
+   private final byte[] spr_u2031_;
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprsjk(sprxp sprxp2, byte[] byArray) {
-        void arg0;
-        sprsjk sprsjk2 = this;
-        sprsjk2.cfr_renamed_3 = arg0;
-        sprsjk2.cfr_renamed_4 = byArray;
-    }
+   public sprsjk(sprxp sprxp, byte[] abyte) {
+      this.spr_u201D_ = sprxp;
+      this.spr_u2031_ = abyte;
+   }
 
-    /*
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    public sprlfh cfr_renamed_2588(byte[] arg0) {
-        try {
-            return sprlfh.cfr_renamed_8274(sprcih.cfr_renamed_7843().cfr_renamed_9599(new sprjfh(this.cfr_renamed_4)).cfr_renamed_9600(this.cfr_renamed_3.cfr_renamed_9524(arg0)).cfr_renamed_9601());
-        }
-        catch (Exception exception) {
-            throw new RuntimeException(exception.getMessage(), exception);
-        }
-    }
+   public sprlfh spr_u2542__u2013_/* $VF was: spr╂– */(byte[] abyte) {
+      try {
+         return sprlfh.spr_u25A8__u232D_/* $VF was: spr▨⌭ */(
+            sprcih.spr_u244A__u232C_/* $VF was: spr⑊⌬ */()
+               .spr_u253B__u232D_/* $VF was: spr┻⌭ */(new sprjfh(this.spr_u2031_))
+               .spr_u2514__u232E_/* $VF was: spr└⌮ */(this.spr_u201D_.spr_u2589__u2013_/* $VF was: spr▉– */(abyte))
+               .spr_u232C__u232D_/* $VF was: spr⌬⌭ */()
+         );
+      } catch (Exception exception) {
+         throw new RuntimeException(exception.getMessage(), exception);
+      }
+   }
 }
-

@@ -1,18 +1,5 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprcgb;
-import com.spire.presentation.packages.sprdce;
-import com.spire.presentation.packages.sprj;
-import com.spire.presentation.packages.sprmke;
-import com.spire.presentation.packages.sprose;
-import com.spire.presentation.packages.sprr;
-import com.spire.presentation.packages.sprtzd;
-import com.spire.presentation.packages.sprwc;
-import com.spire.presentation.packages.sprydb;
-import com.spire.presentation.packages.sprykaa;
 import java.io.IOException;
 import java.security.AccessController;
 import java.security.PrivateKey;
@@ -21,122 +8,198 @@ import java.security.PublicKey;
 import java.util.HashMap;
 import java.util.Map;
 
-public class sprlgb
-extends Provider
-implements sprr {
-    private static final Map cfr_renamed_86;
-    private static final String[] cfr_renamed_152;
-    private static String cfr_renamed_112;
-    public static String cfr_renamed_119;
-    public static final sprwc cfr_renamed_91;
-    private static final String cfr_renamed_0 = "org.bouncycastle.pqc.jcajce.provider.";
+public class sprlgb extends Provider implements sprr {
+   private static final Map spr_u00A9_ = new HashMap();
+   private static final String[] spr_u2019_;
+   private static String spr_u00B6_ = "BouncyCastle Post-Quantum Security Provider v1.50";
+   public static String spr_u201C_ = "BCPQC";
+   public static final sprwc spr_u2018_ = null;
+   private static final String spr_u2020_ = "org.bouncycastle.pqc.jcajce.provider.";
 
-    public static PrivateKey cfr_renamed_1253(sprmke arg0) throws IOException {
-        sprj sprj2 = (sprj)cfr_renamed_86.get(arg0.cfr_renamed_1254().cfr_renamed_593());
-        if (sprj2 == null) {
-            return null;
-        }
-        return sprj2.cfr_renamed_1228(arg0);
-    }
+   public static PrivateKey spr_u2018__u2046_/* $VF was: spr‘⁆ */(sprmke sprmke) throws IOException {
+      sprj sprj;
+      return (sprj = (sprj)spr_u00A9_.get(sprmke.spr_u25D1__u21C7_/* $VF was: spr◑⇇ */().spr_u250F_/* $VF was: spr┏ */())) == null ? null : sprj.spr_u2328_/* $VF was: spr⌨ */(sprmke);
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    @Override
-    public boolean cfr_renamed_127(String string, String string2) {
-        void arg1;
-        void arg0;
-        return this.containsKey((String)arg0 + "." + (String)arg1) || this.containsKey(new StringBuilder().insert(0, sprose.cfr_renamed_9("H!ncH!`,zc")).append((String)arg0).append(".").append((String)arg1).toString());
-    }
+   @Override
+   public boolean spr_u233E_/* $VF was: spr⌾ */(String s, String s1) {
+      return this.containsKey(s + "." + s1)
+         || this.containsKey(new StringBuilder().insert(0, sprose.spr_u2156__u201C_/* $VF was: spr⅖“ */("H!ncH!`,zc")).append(s).append(".").append(s1).toString());
+   }
 
-    public static PublicKey cfr_renamed_1255(sprdce arg0) throws IOException {
-        sprj sprj2 = (sprj)cfr_renamed_86.get(arg0.cfr_renamed_593().cfr_renamed_593());
-        if (sprj2 == null) {
-            return null;
-        }
-        return sprj2.cfr_renamed_1226(arg0);
-    }
+   public static PublicKey spr_u322E__u20DE__u2046_/* $VF was: spr㈮⃞⁆ */(sprdce sprdce) throws IOException {
+      sprj sprj;
+      return (sprj = (sprj)spr_u00A9_.get(sprdce.spr_u250F_/* $VF was: spr┏ */().spr_u250F_/* $VF was: spr┏ */())) == null ? null : sprj.spr_u233B_/* $VF was: spr⌻ */(sprdce);
+   }
 
-    public static /* synthetic */ void cfr_renamed_1256(sprlgb arg0) {
-        arg0.cfr_renamed_1257();
-    }
+   static {
+      String[] astring = new String[2];
+      boolean flag = true;
+      astring[0] = sprykaa.spr_u2156__u201C_/* $VF was: spr⅖“ */("D\u0018\u007f\u0017t\u0016a");
+      astring[1] = sprose.spr_u2156__u201C_/* $VF was: spr⅖“ */("D.L!`(j(");
+      spr_u2019_ = astring;
+   }
 
-    static {
-        cfr_renamed_112 = "BouncyCastle Post-Quantum Security Provider v1.50";
-        cfr_renamed_119 = "BCPQC";
-        cfr_renamed_91 = null;
-        cfr_renamed_86 = new HashMap();
-        String[] stringArray = new String[2];
-        stringArray[0] = sprykaa.cfr_renamed_9("D\u0018\u007f\u0017t\u0016a");
-        stringArray[1] = sprose.cfr_renamed_9("D.L!`(j(");
-        cfr_renamed_152 = stringArray;
-    }
+   @Override
+   public void spr_u232E_/* $VF was: spr⌮ */(String s, String s1) {
+      if (this.containsKey(s)) {
+         throw new IllegalStateException(
+            new StringBuilder()
+               .insert(0, sprykaa.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u001dc\tz\u0010u\u0018b\u001c6\td\u0016`\u0010r\u001cdY}\u001coY>"))
+               .append(s)
+               .append(sprose.spr_u2156__u201C_/* $VF was: spr⅖“ */("d)+f8g)"))
+               .toString()
+         );
+      }
 
-    private /* synthetic */ void cfr_renamed_1257() {
-        this.cfr_renamed_1258(cfr_renamed_0, cfr_renamed_152);
-    }
+      this.put(s, s1);
+   }
 
-    /*
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    private /* synthetic */ void cfr_renamed_1258(String arg0, String[] arg1) {
-        int n;
-        int n2 = n = 0;
-        while (n2 != arg1.length) {
-            Class<?> clazz = null;
-            try {
-                ClassLoader classLoader = this.getClass().getClassLoader();
-                clazz = classLoader != null ? classLoader.loadClass(arg0 + arg1[n] + sprykaa.cfr_renamed_9("24w\tf\u0010x\u001ee")) : Class.forName(new StringBuilder().insert(0, arg0).append(arg1[n]).append(sprose.cfr_renamed_9("iD,y=`#n>")).toString());
+   @Override
+   public void spr_u2501_/* $VF was: spr━ */(sprtzd sprtzd, sprj sprj) {
+      spr_u00A9_.put(sprtzd, sprj);
+   }
+
+   @Override
+   public void spr_u246B_/* $VF was: spr⑫ */(String s, Object object) {
+      synchronized (spr_u2018_) {
+         ;
+      }
+   }
+
+   public sprlgb() {
+      super(spr_u201C_, 1.5, spr_u00B6_);
+      AccessController.doPrivileged(new sprcgb(this));
+   }
+
+   public static void spr_u233C__u2046_(com.spire.presentation.packages.sprlgb arg0) {
+      arg0.spr_u2527__u2046_();
+      return;
+   }
+
+   private void spr_u2527__u2046_() {
+      java.lang.String recoveredValue0 = "org.bouncycastle.pqc.jcajce.provider.";
+      java.lang.String[] recoveredValue1 = com.spire.presentation.packages.sprlgb.spr_u2019_;
+      this.spr_u3020__u2046_((java.lang.String)(recoveredValue0), (java.lang.String[])(recoveredValue1));
+      return;
+   }
+
+   private void spr_u3020__u2046_(java.lang.String arg0, java.lang.String[] arg1) {
+      int recoveredValue0 = 0;
+      int recoveredValue1 = (int)(recoveredValue0);
+      int recoveredValue2 = (int)(0);
+      looprecoveredValue3: while (true) {
+         int recoveredValue4 = arg1.length;
+         if (recoveredValue2 == recoveredValue4) {
+            return;
+         } else {
+            java.lang.Object recoveredValue5 = null;
+            java.lang.Class recoveredValue6 = (java.lang.Class)((java.lang.Class)(recoveredValue5));
+            java.lang.Class recoveredValue39;
+            java.lang.ClassLoader recoveredValue40;
+            java.lang.Class recoveredValue41;
+            java.lang.Object recoveredValue42;
+            tryExitrecoveredValue7: {
+      tryExitrecoveredValue8: {
+      try {
+               java.lang.Class recoveredValue9 = ((java.lang.Object)(this)).getClass();
+               java.lang.ClassLoader recoveredValue10 = ((java.lang.Class)(recoveredValue9)).getClassLoader();
+               java.lang.ClassLoader recoveredValue11 = recoveredValue10;
+               if (recoveredValue10 == null) {
+                  java.lang.StringBuilder recoveredValue13 = new java.lang.StringBuilder();
+                  java.lang.StringBuilder recoveredValue14 = ((java.lang.StringBuilder)(recoveredValue13)).insert((int)(0), (java.lang.String)(arg0));
+                  java.lang.String recoveredValue15 = arg1[recoveredValue1];
+                  java.lang.StringBuilder recoveredValue16 = ((java.lang.StringBuilder)(recoveredValue14)).append((java.lang.String)(recoveredValue15));
+                  java.lang.String recoveredValue17 = "iD,y=`#n>";
+                  java.lang.String recoveredValue18 = com.spire.presentation.packages.sprose.spr_u2156__u201C_((java.lang.String)(recoveredValue17));
+                  java.lang.StringBuilder recoveredValue19 = ((java.lang.StringBuilder)(recoveredValue16)).append((java.lang.String)(recoveredValue18));
+                  java.lang.String recoveredValue20 = ((java.lang.StringBuilder)(recoveredValue19)).toString();
+                  java.lang.Class recoveredValue21 = java.lang.Class.forName((java.lang.String)(recoveredValue20));
+                  java.lang.Class recoveredValue22 = recoveredValue21;
+                  recoveredValue6 = (java.lang.Class)(recoveredValue22);
+                  recoveredValue39 = (java.lang.Class)(recoveredValue22);
+      recoveredValue40 = (java.lang.ClassLoader)(recoveredValue11);
+                  break tryExitrecoveredValue7;
+               } else {
+                  java.lang.StringBuilder recoveredValue25 = new java.lang.StringBuilder();
+                  java.lang.StringBuilder recoveredValue26 = ((java.lang.StringBuilder)(recoveredValue25)).append((java.lang.String)(arg0));
+                  java.lang.String recoveredValue27 = arg1[recoveredValue1];
+                  java.lang.StringBuilder recoveredValue28 = ((java.lang.StringBuilder)(recoveredValue26)).append((java.lang.String)(recoveredValue27));
+                  java.lang.String recoveredValue29 = "24w\tf\u0010x\u001ee";
+                  java.lang.String recoveredValue30 = com.spire.presentation.packages.sprykaa.spr_u2156__u201C_((java.lang.String)(recoveredValue29));
+                  java.lang.StringBuilder recoveredValue31 = ((java.lang.StringBuilder)(recoveredValue28)).append((java.lang.String)(recoveredValue30));
+                  java.lang.String recoveredValue32 = ((java.lang.StringBuilder)(recoveredValue31)).toString();
+                  java.lang.Class recoveredValue33 = ((java.lang.ClassLoader)(recoveredValue11)).loadClass((java.lang.String)(recoveredValue32));
+                  java.lang.Class recoveredValue34 = recoveredValue33;
+                  recoveredValue6 = (java.lang.Class)(recoveredValue34);
+                  recoveredValue41 = (java.lang.Class)(recoveredValue34);
+      recoveredValue42 = (java.lang.Object)(recoveredValue11);
+                  break tryExitrecoveredValue8;
+               }
+            } catch (java.lang.ClassNotFoundException recoveredValue36) {
+               java.lang.Class recoveredValue37 = recoveredValue6;
+               recoveredValue41 = (java.lang.Class)(recoveredValue37);
+      recoveredValue42 = (java.lang.Object)(recoveredValue36);
+               break tryExitrecoveredValue8;
             }
-            catch (ClassNotFoundException classNotFoundException) {
-                // empty catch block
             }
-            if (clazz != null) {
-                try {
-                    ((sprydb)clazz.newInstance()).cfr_renamed_1259(this);
-                }
-                catch (Exception exception) {
-                    throw new InternalError(new StringBuilder().insert(0, sprykaa.cfr_renamed_9("\u001aw\u0017x\u0016bYu\u000bs\u0018b\u001c6\u0010x\nb\u0018x\u001asYy\u001f6")).append(arg0).append(arg1[n]).append(sprose.cfr_renamed_9("-\u0000h=y$g*zm3m")).append(exception).toString());
-                }
+            joinrecoveredValue43: {
+      if (recoveredValue41 == null) {
+               
+               break joinrecoveredValue43;
+            } else {
+               tryExitrecoveredValue45: {
+         try {
+                  java.lang.Object recoveredValue46 = ((java.lang.Class)(recoveredValue41)).newInstance();
+                  com.spire.presentation.packages.sprydb recoveredValue47 = (com.spire.presentation.packages.sprydb)((java.lang.Object)(recoveredValue46));
+                  ((com.spire.presentation.packages.sprydb)(recoveredValue47)).spr_u2157__u2020_((com.spire.presentation.packages.sprr)(this));
+                  
+                  break tryExitrecoveredValue45;
+               } catch (java.lang.Exception recoveredValue49) {
+                  java.lang.InternalError recoveredValue64 = new java.lang.InternalError((java.lang.String)((((java.lang.StringBuilder)((((java.lang.StringBuilder)((((java.lang.StringBuilder)((((java.lang.StringBuilder)((((java.lang.StringBuilder)((((java.lang.StringBuilder)((new java.lang.StringBuilder()))).insert((int)(0), (java.lang.String)((com.spire.presentation.packages.sprykaa.spr_u2156__u201C_((java.lang.String)(("\u001aw\u0017x\u0016bYu\u000bs\u0018b\u001c6\u0010x\nb\u0018x\u001asYy\u001f6"))))))))).append((java.lang.String)(arg0))))).append((java.lang.String)((arg1[recoveredValue1])))))).append((java.lang.String)((com.spire.presentation.packages.sprose.spr_u2156__u201C_((java.lang.String)(("-\u0000h=y$g*zm3m"))))))))).append((java.lang.Object)(recoveredValue49))))).toString())));
+                  throw recoveredValue64;
+               }
+               }
+               
+               break joinrecoveredValue43;
             }
-            n2 = ++n;
-        }
-        return;
-    }
-
-    @Override
-    public void cfr_renamed_1260(String arg0, String arg1) {
-        if (this.containsKey(arg0)) {
-            throw new IllegalStateException(new StringBuilder().insert(0, sprykaa.cfr_renamed_9("\u001dc\tz\u0010u\u0018b\u001c6\td\u0016`\u0010r\u001cdY}\u001coY>")).append(arg0).append(sprose.cfr_renamed_9("d)+f8g)")).toString());
-        }
-        this.put(arg0, arg1);
-    }
-
-    @Override
-    public void cfr_renamed_1261(sprtzd arg0, sprj arg1) {
-        cfr_renamed_86.put(arg0, arg1);
-    }
-
-    /*
-     * WARNING - Removed try catching itself - possible behaviour change.
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     * Converted monitor instructions to comments
-     * Lifted jumps to return sites
-     */
-    @Override
-    public void cfr_renamed_1262(String arg0, Object arg1) {
-        sprwc sprwc2 = cfr_renamed_91;
-        // MONITORENTER : sprwc2
-        // MONITOREXIT : sprwc2
-    }
-
-    public sprlgb() {
-        super(cfr_renamed_119, 1.5, cfr_renamed_112);
-        AccessController.doPrivileged(new sprcgb(this));
-    }
+            }
+            int recoveredValue66 = recoveredValue1 + (1);
+            int recoveredValue67 = (int)(recoveredValue66);
+            int recoveredValue68 = (int)(recoveredValue66);
+            recoveredValue1 = recoveredValue67;
+            recoveredValue2 = recoveredValue68;
+            continue looprecoveredValue3;
+      
+            }
+            joinrecoveredValue69: {
+      if (recoveredValue39 == null) {
+               
+               break joinrecoveredValue69;
+            } else {
+               tryExitrecoveredValue71: {
+         try {
+                  java.lang.Object recoveredValue72 = ((java.lang.Class)(recoveredValue39)).newInstance();
+                  com.spire.presentation.packages.sprydb recoveredValue73 = (com.spire.presentation.packages.sprydb)((java.lang.Object)(recoveredValue72));
+                  ((com.spire.presentation.packages.sprydb)(recoveredValue73)).spr_u2157__u2020_((com.spire.presentation.packages.sprr)(this));
+                  
+                  break tryExitrecoveredValue71;
+               } catch (java.lang.Exception recoveredValue75) {
+                  java.lang.InternalError recoveredValue90 = new java.lang.InternalError((java.lang.String)((((java.lang.StringBuilder)((((java.lang.StringBuilder)((((java.lang.StringBuilder)((((java.lang.StringBuilder)((((java.lang.StringBuilder)((((java.lang.StringBuilder)((new java.lang.StringBuilder()))).insert((int)(0), (java.lang.String)((com.spire.presentation.packages.sprykaa.spr_u2156__u201C_((java.lang.String)(("\u001aw\u0017x\u0016bYu\u000bs\u0018b\u001c6\u0010x\nb\u0018x\u001asYy\u001f6"))))))))).append((java.lang.String)(arg0))))).append((java.lang.String)((arg1[recoveredValue1])))))).append((java.lang.String)((com.spire.presentation.packages.sprose.spr_u2156__u201C_((java.lang.String)(("-\u0000h=y$g*zm3m"))))))))).append((java.lang.Object)(recoveredValue75))))).toString())));
+                  throw recoveredValue90;
+               }
+               }
+               
+               break joinrecoveredValue69;
+            }
+            }
+            int recoveredValue92 = recoveredValue1 + (1);
+            int recoveredValue93 = (int)(recoveredValue92);
+            int recoveredValue94 = (int)(recoveredValue92);
+            recoveredValue1 = recoveredValue93;
+            recoveredValue2 = recoveredValue94;
+            continue looprecoveredValue3;
+         }
+      }
+   }
 }
-

@@ -1,42 +1,40 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprjd;
 import java.math.BigInteger;
 
-public class sprbdh
-implements sprjd {
-    public final BigInteger cfr_renamed_4;
+public class sprbdh implements sprjd {
+   public final BigInteger spr_u2031_;
 
-    public int hashCode() {
-        return this.cfr_renamed_4.hashCode();
-    }
+   @Override
+   public int hashCode() {
+      return this.spr_u2031_.hashCode();
+   }
 
-    public boolean equals(Object arg0) {
-        if (this == arg0) {
-            return true;
-        }
-        if (!(arg0 instanceof sprbdh)) {
-            return false;
-        }
-        sprbdh sprbdh2 = (sprbdh)arg0;
-        return this.cfr_renamed_4.equals(sprbdh2.cfr_renamed_4);
-    }
+   @Override
+   public boolean equals(Object object) {
+      if (this == object) {
+         return true;
+      }
 
-    @Override
-    public BigInteger cfr_renamed_1762() {
-        return this.cfr_renamed_4;
-    }
+      if (!(object instanceof sprbdh)) {
+         return false;
+      }
 
-    public sprbdh(BigInteger bigInteger) {
-        this.cfr_renamed_4 = bigInteger;
-    }
+      sprbdh sprbdh = (sprbdh)object;
+      return this.spr_u2031_.equals(sprbdh.spr_u2031_);
+   }
 
-    @Override
-    public int cfr_renamed_1763() {
-        return 1;
-    }
+   @Override
+   public BigInteger spr_u2518_/* $VF was: spr┘ */() {
+      return this.spr_u2031_;
+   }
+
+   public sprbdh(BigInteger biginteger) {
+      this.spr_u2031_ = biginteger;
+   }
+
+   @Override
+   public int spr_u2526_/* $VF was: spr┦ */() {
+      return 1;
+   }
 }
-

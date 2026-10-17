@@ -1,104 +1,74 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprco;
-import com.spire.presentation.packages.sprfvg;
-import com.spire.presentation.packages.sprldn;
-import com.spire.presentation.packages.sproug;
-import com.spire.presentation.packages.sprpfn;
-import com.spire.presentation.packages.sprqqe;
-import com.spire.presentation.packages.sprszm;
-import com.spire.presentation.packages.sprtea;
-import com.spire.presentation.packages.sprxgf;
 import java.util.Iterator;
 
 @sprtea
-public class sprdco
-extends sprqqe {
-    private sprpfn cfr_renamed_3;
-    private sproug cfr_renamed_4;
+public class sprdco extends sprqqe {
+   private sprpfn spr_u201D_;
+   private sproug spr_u2031_;
 
-    public sprdco cfr_renamed_15430(sprpfn arg0) {
-        this.cfr_renamed_3 = arg0;
-        return this;
-    }
+   public sprdco spr_u21C7__u250E_/* $VF was: spr⇇┎ */(sprpfn sprpfn) {
+      this.spr_u201D_ = sprpfn;
+      return this;
+   }
 
-    public sprpfn cfr_renamed_324() {
-        return this.cfr_renamed_3;
-    }
+   public sprpfn spr_u2583_/* $VF was: spr▃ */() {
+      return this.spr_u201D_;
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprdco cfr_renamed_15431(byte[] byArray) {
-        void arg0;
-        this.cfr_renamed_4 = new sprfvg((byte[])arg0);
-        return this;
-    }
+   public sprdco spr_u25A5__u232D_/* $VF was: spr▥⌭ */(byte[] abyte) {
+      this.spr_u2031_ = new sprfvg(abyte);
+      return this;
+   }
 
-    public sprdco(sprszm sprszm2) {
-        Iterator<sprco> iterator = sprszm2.iterator();
-        iterator.hasNext();
-        Iterator<sprco> iterator2 = iterator;
-        this.cfr_renamed_3 = sprpfn.cfr_renamed_23(iterator2.next());
-        iterator2.hasNext();
-        this.cfr_renamed_4 = sproug.cfr_renamed_23(iterator.next());
-    }
+   public sprdco(sprszm sprszm) {
+      Iterator iterator;
+      (iterator = sprszm.iterator()).hasNext();
+      this.spr_u201D_ = sprpfn.spr_u2531__u201C_/* $VF was: spr┱“ */(iterator.next());
+      iterator.hasNext();
+      this.spr_u2031_ = sproug.spr_u2531__u201C_/* $VF was: spr┱“ */(iterator.next());
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprdco(sprpfn sprpfn2, sproug sproug2) {
-        void arg0;
-        sprdco sprdco2 = this;
-        sprdco2.cfr_renamed_3 = arg0;
-        sprdco2.cfr_renamed_4 = sproug2;
-    }
+   public sprdco(sprpfn sprpfn, sproug sproug) {
+      this.spr_u201D_ = sprpfn;
+      this.spr_u2031_ = sproug;
+   }
 
-    public sproug cfr_renamed_97() {
-        return this.cfr_renamed_4;
-    }
+   public sproug spr_u2540_/* $VF was: spr╀ */() {
+      return this.spr_u2031_;
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprdco cfr_renamed_4325(String string) {
-        void arg0;
-        this.cfr_renamed_3 = new sprldn((String)arg0);
-        return this;
-    }
+   public sprdco spr_u2587__u21AE_/* $VF was: spr▇↮ */(String s) {
+      this.spr_u201D_ = new sprldn(s);
+      return this;
+   }
 
-    public boolean cfr_renamed_15388(sprqqe arg0) {
-        return false;
-    }
+   public boolean spr_u215D__u250E_/* $VF was: spr⅝┎ */(sprqqe sprqqe) {
+      return false;
+   }
 
-    public static sprdco cfr_renamed_23(Object arg0) {
-        if (arg0 instanceof sprdco) {
-            return (sprdco)arg0;
-        }
-        if (arg0 != null) {
-            return new sprdco(sprszm.cfr_renamed_23(arg0));
-        }
-        return null;
-    }
+   public static sprdco spr_u2531__u201C_/* $VF was: spr┱“ */(Object object) {
+      if (object instanceof sprdco) {
+         return (sprdco)object;
+      } else {
+         return object != null ? new sprdco(sprszm.spr_u2531__u201C_/* $VF was: spr┱“ */(object)) : null;
+      }
+   }
 
-    public int cfr_renamed_15383() {
-        return 0;
-    }
+   public int spr_u2592__u2511_/* $VF was: spr▒┑ */() {
+      return 0;
+   }
 
-    @Override
-    public sprxgf cfr_renamed_119() {
-        return null;
-    }
+   @Override
+   public sprxgf spr_u201C_/* $VF was: spr“ */() {
+      return null;
+   }
 
-    public sprdco cfr_renamed_15432(sproug arg0) {
-        this.cfr_renamed_4 = arg0;
-        return this;
-    }
+   public sprdco spr_u3028__u232D_/* $VF was: spr〨⌭ */(sproug sproug) {
+      this.spr_u2031_ = sproug;
+      return this;
+   }
 
-    public sprdco() {
-    }
+   public sprdco() {
+   }
 }
-

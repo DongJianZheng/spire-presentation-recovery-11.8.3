@@ -1,103 +1,86 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprdz;
-import com.spire.presentation.packages.sprktk;
-import com.spire.presentation.packages.sproyh;
-import com.spire.presentation.packages.sprraia;
-import com.spire.presentation.packages.sprriia;
-import com.spire.presentation.packages.sprtea;
-import com.spire.presentation.packages.sprusca;
-import com.spire.presentation.packages.sprvrx;
+import java.util.Iterator;
 
 @sprtea
 public final class sprszn {
-    private static sprdz cfr_renamed_152;
-    private int cfr_renamed_112;
-    private static final sprusca cfr_renamed_119;
-    @sprtea
-    public static sprszn cfr_renamed_91;
-    @sprtea
-    public static sprszn cfr_renamed_0;
-    @sprtea
-    public int cfr_renamed_1;
-    @sprtea
-    public static sprszn cfr_renamed_2;
-    private static int cfr_renamed_3;
-    private String cfr_renamed_4;
+   private static sprdz spr_u2019_ = new sprvrx();
+   private int spr_u00B6_;
+   private static final sprusca spr_u201C_;
+   @sprtea
+   private sprszn(String name, int value) {
+      this.spr_u2031_ = name;
+      this.spr_u201D_++;
+      this.spr_u2026_ = this.spr_u201D_;
+      this.spr_u00B6_ = value;
+   }
 
-    @sprtea
-    public static sprdz cfr_renamed_15473() {
-        return cfr_renamed_152;
-    }
+   public static sprszn spr_u2018_ = new sprszn(sprktk.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u0002F6O5@$"), 2);
+   @sprtea
+   public static sprszn spr_u2020_ = new sprszn(sproyh.spr_u2156__u201C_/* $VF was: spr⅖“ */("D\u001ff\u001fw\u000e"), 1);
+   @sprtea
+   public int spr_u2026_;
+   @sprtea
+   public static sprszn spr_u203C_ = new sprszn(sprktk.spr_u2156__u201C_/* $VF was: spr⅖“ */("g9Q5@$"), 0);
+   private static int spr_u201D_ = 0;
+   private String spr_u2031_;
 
-    static {
-        cfr_renamed_2 = new sprszn(sprktk.cfr_renamed_9("g9Q5@$"), 0);
-        cfr_renamed_0 = new sprszn(sproyh.cfr_renamed_9("D\u001ff\u001fw\u000e"), 1);
-        cfr_renamed_91 = new sprszn(sprktk.cfr_renamed_9("\u0002F6O5@$"), 2);
-        cfr_renamed_152 = new sprvrx();
-        cfr_renamed_3 = 0;
-        cfr_renamed_152.cfr_renamed_12808(cfr_renamed_2);
-        cfr_renamed_152.cfr_renamed_12808(cfr_renamed_0);
-        cfr_renamed_152.cfr_renamed_12808(cfr_renamed_91);
-        String[] stringArray = new String[4];
-        stringArray[0] = "";
-        stringArray[1] = sproyh.cfr_renamed_9("R\u0013d\u001fu\u000e");
-        stringArray[2] = sprktk.cfr_renamed_9("q5S5B$");
-        stringArray[3] = sproyh.cfr_renamed_9("(s\u001cz\u001fu\u000e");
-        cfr_renamed_119 = new sprusca(stringArray);
-    }
+   @sprtea
+   public static sprdz spr_u2588__u250E_/* $VF was: spr█┎ */() {
+      return spr_u2019_;
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    private /* synthetic */ sprszn(String string, int n) {
-        void arg0;
-        sprszn sprszn2 = this;
-        sprszn2.cfr_renamed_4 = arg0;
-        sprszn2.cfr_renamed_112 = cfr_renamed_3++;
-        sprszn2.cfr_renamed_1 = n;
-    }
+   static {
+      spr_u2019_.spr_u3028__u00AC_/* $VF was: spr〨¬ */(spr_u203C_);
+      spr_u2019_.spr_u3028__u00AC_/* $VF was: spr〨¬ */(spr_u2020_);
+      spr_u2019_.spr_u3028__u00AC_/* $VF was: spr〨¬ */(spr_u2018_);
+      String[] astring = new String[4];
+      boolean flag = true;
+      astring[0] = "";
+      astring[1] = sproyh.spr_u2156__u201C_/* $VF was: spr⅖“ */("R\u0013d\u001fu\u000e");
+      astring[2] = sprktk.spr_u2156__u201C_/* $VF was: spr⅖“ */("q5S5B$");
+      astring[3] = sproyh.spr_u2156__u201C_/* $VF was: spr⅖“ */("(s\u001cz\u001fu\u000e");
+      spr_u201C_ = new sprusca(astring);
+   }
 
-    @sprtea
-    public static sprszn cfr_renamed_15474(String arg0) {
-        for (sprszn sprszn2 : cfr_renamed_152) {
-            if (!sprraia.cfr_renamed_11730(sprszn2.cfr_renamed_4, arg0)) continue;
-            return sprszn2;
-        }
-        throw new IllegalArgumentException(arg0);
-    }
+   @sprtea
+   public static sprszn spr_u215A__u2511_/* $VF was: spr⅚┑ */(String s) {
+      Iterator iterator = spr_u2019_.iterator();
 
-    /*
-     * Enabled aggressive block sorting
-     */
-    @sprtea
-    public static sprszn cfr_renamed_141(String arg0) {
-        arg0 = sprriia.cfr_renamed_15321(arg0, null) ? "" : sprraia.cfr_renamed_12806(arg0);
-        switch (cfr_renamed_119.cfr_renamed_12854(arg0)) {
-            case 0: 
-            case 1: {
-                return cfr_renamed_2;
-            }
-            case 2: {
-                return cfr_renamed_0;
-            }
-            case 3: {
-                return cfr_renamed_91;
-            }
-        }
-        throw new IllegalArgumentException(new StringBuilder().insert(0, sprktk.cfr_renamed_9("\u4f6e\u7f3e\u6e33\u5388\u7efb\u5266\u76a7\u65e9\u5f2c\uff4a")).append(arg0).toString());
-    }
+      while (iterator.hasNext()) {
+         sprszn sprszn;
+         if (sprraia.spr_u25A5__u21C6__uFEFF__u2014_/* $VF was: spr▥⇆﻿— */((sprszn = (sprszn)iterator.next()).spr_u2031_, s)) {
+            return sprszn;
+         }
+      }
 
-    @sprtea
-    public int cfr_renamed_15472() {
-        return this.cfr_renamed_112;
-    }
+      throw new IllegalArgumentException(s);
+   }
 
-    public String toString() {
-        return this.cfr_renamed_4;
-    }
+   @sprtea
+   public static sprszn spr_u2544__u201C_/* $VF was: spr╄“ */(String s) {
+      s = sprriia.spr_u250F__u2242__uFEFF__u2014_/* $VF was: spr┏≂﻿— */(s, null) ? "" : sprraia.spr_u2542__u222B__uFEFF__u2014_/* $VF was: spr╂∫﻿— */(s);
+      switch (spr_u201C_.spr_u2327__u2157_/* $VF was: spr⌧⅗ */(s)) {
+         case 0:
+         case 1:
+
+            return spr_u203C_;
+         case 2:
+            return spr_u2020_;
+         case 3:
+            return spr_u2018_;
+         default:
+            throw new IllegalArgumentException(new StringBuilder().insert(0, sprktk.spr_u2156__u201C_/* $VF was: spr⅖“ */("佮缾渳厈绻剦皧早弬ｊ")).append(s).toString());
+      }
+   }
+
+   @sprtea
+   public int spr_u244A__u250E_/* $VF was: spr⑊┎ */() {
+      return this.spr_u00B6_;
+   }
+
+   @Override
+   public String toString() {
+      return this.spr_u2031_;
+   }
 }
-

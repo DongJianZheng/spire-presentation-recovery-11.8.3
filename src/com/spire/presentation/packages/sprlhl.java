@@ -1,29 +1,30 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprdgl;
-import com.spire.presentation.packages.sprdjy;
-import com.spire.presentation.packages.sprxq;
-import com.spire.presentation.packages.sprxxd;
 import java.util.Set;
 import java.util.logging.Level;
 
-public class sprlhl
-extends sprdgl {
-    public sprlhl(Set<String> arg0) {
-        super(arg0);
-    }
+public class sprlhl extends sprdgl {
+   public sprlhl(Set<String> set) {
+      super(set);
+   }
 
-    @Override
-    public void cfr_renamed_10580(sprxq arg0) {
-        if (this.cfr_renamed_10586(arg0.cfr_renamed_9171())) {
-            return;
-        }
-        if (cfr_renamed_3.isLoggable(Level.INFO)) {
-            cfr_renamed_3.info(new StringBuilder().insert(0, sprdjy.cfr_renamed_9(".I/Z4O8\f")).append(arg0.cfr_renamed_9171()).append(sprxxd.cfr_renamed_9("J\u0015\u000f\u0001\u000f\u0015\u000f\t\t\u0002\u000eG1")).append(arg0.cfr_renamed_9171()).append(sprdjy.cfr_renamed_9("q\f")).append(arg0.cfr_renamed_10429()).append(sprxxd.cfr_renamed_9("KJ")).append((Object)arg0.cfr_renamed_10343()).toString());
-        }
-    }
+   @Override
+   public void spr_u258C__u2013_/* $VF was: spr▌– */(sprxq sprxq) {
+      if (!this.spr_u253E__u246B_/* $VF was: spr┾⑫ */(sprxq.spr_u2156__u2013_/* $VF was: spr⅖– */())) {
+         if (spr_u201D_.isLoggable(Level.INFO)) {
+            spr_u201D_.info(
+               new StringBuilder()
+                  .insert(0, sprdjy.spr_u2156__u201C_/* $VF was: spr⅖“ */(".I/Z4O8\f"))
+                  .append(sprxq.spr_u2156__u2013_/* $VF was: spr⅖– */())
+                  .append(sprxxd.spr_u2156__u201C_/* $VF was: spr⅖“ */("J\u0015\u000f\u0001\u000f\u0015\u000f\t\t\u0002\u000eG1"))
+                  .append(sprxq.spr_u2156__u2013_/* $VF was: spr⅖– */())
+                  .append(sprdjy.spr_u2156__u201C_/* $VF was: spr⅖“ */("q\f"))
+                  .append(sprxq.spr_u233E__u2013_/* $VF was: spr⌾– */())
+                  .append(sprxxd.spr_u2156__u201C_/* $VF was: spr⅖“ */("KJ"))
+                  .append(sprxq.spr_u233B__u2013_/* $VF was: spr⌻– */())
+                  .toString()
+            );
+         }
+      }
+   }
 }
-

@@ -1,92 +1,67 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprate;
 import java.io.IOException;
 import java.io.InputStream;
 import java.io.OutputStream;
 
-public class sprpue
-extends sprate {
-    private int cfr_renamed_2;
-    private boolean cfr_renamed_3;
-    private boolean cfr_renamed_4;
+public class sprpue extends sprate {
+   private int spr_u203C_;
+   private boolean spr_u201D_;
+   public boolean spr_u2031_ = false;
 
-    private /* synthetic */ void cfr_renamed_4911(int arg0) throws IOException {
-        sprpue sprpue2 = this;
-        sprpue2.cfr_renamed_4.write(arg0);
-        sprpue2.cfr_renamed_4.write(128);
-    }
+   public void spr_u2031__u222B_/* $VF was: spr‱∫ */(InputStream inputstream) throws IOException {
+      InputStream inputstream1 = inputstream;
 
-    public void cfr_renamed_4912(InputStream arg0) throws IOException {
-        int n;
-        InputStream inputStream = arg0;
-        while ((n = inputStream.read()) >= 0) {
-            inputStream = arg0;
-            this.cfr_renamed_4.write(n);
-        }
-    }
+      int i;
+      while ((i = inputstream1.read()) >= 0) {
+         inputstream1 = inputstream;
+         super.spr_u2031_.write(i);
+      }
+   }
 
-    @Override
-    public OutputStream cfr_renamed_4134() {
-        return this.cfr_renamed_4;
-    }
+   @Override
+   public OutputStream spr_u2578__u21C6_/* $VF was: spr╸⇆ */() {
+      return super.spr_u2031_;
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprpue(OutputStream outputStream) {
-        super((OutputStream)arg0);
-        void arg0;
-        this.cfr_renamed_4 = false;
-    }
+   public sprpue(OutputStream outputstream) {
+      super(outputstream);
+   }
 
-    public void cfr_renamed_4905(int arg0) throws IOException {
-        if (this.cfr_renamed_4) {
-            sprpue sprpue2 = this;
-            int n = sprpue2.cfr_renamed_2 | 0x80;
-            if (sprpue2.cfr_renamed_3) {
-                sprpue sprpue3 = this;
-                sprpue3.cfr_renamed_4911(n | 0x20);
-                sprpue3.cfr_renamed_4911(arg0);
-                return;
-            }
-            if ((arg0 & 0x20) != 0) {
-                this.cfr_renamed_4911(n | 0x20);
-                return;
-            }
-            this.cfr_renamed_4911(n);
-            return;
-        }
-        this.cfr_renamed_4911(arg0);
-    }
+   public void spr_u2550__u222B_/* $VF was: spr═∫ */(int i) throws IOException {
+      if (this.spr_u2031_) {
+         int j = this.spr_u203C_ | 128;
+         if (this.spr_u201D_) {
+            this.spr_u25D0__u222B_/* $VF was: spr◐∫ */(j | 32);
+            this.spr_u25D0__u222B_/* $VF was: spr◐∫ */(i);
+         } else if ((i & 32) != 0) {
+            this.spr_u25D0__u222B_/* $VF was: spr◐∫ */(j | 32);
+         } else {
+            this.spr_u25D0__u222B_/* $VF was: spr◐∫ */(j);
+         }
+      } else {
+         this.spr_u25D0__u222B_/* $VF was: spr◐∫ */(i);
+      }
+   }
 
-    public void cfr_renamed_4906() throws IOException {
-        sprpue sprpue2 = this;
-        sprpue2.cfr_renamed_4.write(0);
-        sprpue2.cfr_renamed_4.write(0);
-        if (sprpue2.cfr_renamed_4 && this.cfr_renamed_3) {
-            sprpue sprpue3 = this;
-            sprpue3.cfr_renamed_4.write(0);
-            sprpue3.cfr_renamed_4.write(0);
-        }
-    }
+   public void spr_u25A8__u222B_/* $VF was: spr▨∫ */() throws IOException {
+      super.spr_u2031_.write(0);
+      super.spr_u2031_.write(0);
+      if (this.spr_u2031_ && this.spr_u201D_) {
+         super.spr_u2031_.write(0);
+         super.spr_u2031_.write(0);
+      }
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprpue(OutputStream outputStream, int n, boolean bl) {
-        void arg2;
-        void arg0;
-        sprpue sprpue2 = this;
-        sprpue sprpue3 = this;
-        super((OutputStream)arg0);
-        sprpue3.cfr_renamed_4 = false;
-        sprpue3.cfr_renamed_4 = true;
-        sprpue2.cfr_renamed_3 = arg2;
-        sprpue2.cfr_renamed_2 = n;
-    }
+   public sprpue(OutputStream outputstream, int i, boolean j) {
+      super(outputstream);
+      this.spr_u2031_ = true;
+      this.spr_u201D_ = (boolean)j;
+      this.spr_u203C_ = i;
+   }
+
+   private void spr_u25D0__u222B_(int arg0) throws IOException {
+      super.spr_u2031_.write(arg0);
+      super.spr_u2031_.write(128);
+   }
 }
-

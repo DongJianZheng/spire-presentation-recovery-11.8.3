@@ -1,35 +1,35 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprrdm;
-import com.spire.presentation.packages.sprszm;
-import com.spire.presentation.packages.sprybn;
-
 public class sprcrm {
-    public static sprybn[] cfr_renamed_11358(sprybn[] arg0) {
-        sprybn[] sprybnArray = new sprybn[arg0.length];
-        System.arraycopy(arg0, 0, sprybnArray, 0, arg0.length);
-        return sprybnArray;
-    }
+   public static sprybn[] spr_u00A9__u2501_/* $VF was: spr©━ */(sprybn[] asprybn) {
+      sprybn[] asprybn2 = new sprybn[asprybn.length];
+      boolean flag = true;
+      sprybn[] asprybn1 = asprybn2;
+      System.arraycopy(asprybn, 0, asprybn1, 0, asprybn.length);
+      return asprybn1;
+   }
 
-    public static sprrdm[] cfr_renamed_11359(sprrdm[] arg0) {
-        sprrdm[] sprrdmArray = new sprrdm[arg0.length];
-        System.arraycopy(arg0, 0, sprrdmArray, 0, arg0.length);
-        return sprrdmArray;
-    }
+   public static sprrdm[] spr_u2019__u2501_/* $VF was: spr’━ */(sprrdm[] asprrdm) {
+      sprrdm[] asprrdm2 = new sprrdm[asprrdm.length];
+      boolean flag = true;
+      sprrdm[] asprrdm1 = asprrdm2;
+      System.arraycopy(asprrdm, 0, asprrdm1, 0, asprrdm.length);
+      return asprrdm1;
+   }
 
-    public static sprybn[] cfr_renamed_11360(sprszm arg0) {
-        int n;
-        sprybn[] sprybnArray = new sprybn[arg0.cfr_renamed_84()];
-        int n2 = n = 0;
-        while (n2 != arg0.cfr_renamed_84()) {
-            int n3 = n++;
-            sprybnArray[n3] = sprybn.cfr_renamed_23(arg0.cfr_renamed_85(n3));
-            n2 = n;
-        }
-        return sprybnArray;
-    }
+   public static sprybn[] spr_u2515__u2500_/* $VF was: spr┕─ */(sprszm sprszm) {
+      sprybn[] asprybn1 = new sprybn[sprszm.spr_u2339_/* $VF was: spr⌹ */()];
+      boolean flag = true;
+      sprybn[] asprybn = asprybn1;
+
+      int i;
+      for (int j = i = 0; j != sprszm.spr_u2339_/* $VF was: spr⌹ */(); j = i) {
+         int k = i;
+         sprybn sprybn = com.spire.presentation.packages.sprybn.spr_u2531__u201C_/* $VF was: spr┱“ */(sprszm.spr_u2026__u222B_/* $VF was: spr…∫ */(i));
+         i++;
+         asprybn[k] = sprybn;
+      }
+
+      return asprybn;
+   }
 }
-

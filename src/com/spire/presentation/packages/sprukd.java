@@ -1,43 +1,32 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprccb;
-import com.spire.presentation.packages.sprcfd;
-import com.spire.presentation.packages.spreld;
-import com.spire.presentation.packages.sprotb;
-import com.spire.presentation.packages.sprpcd;
-import com.spire.presentation.packages.sprshd;
-import com.spire.presentation.packages.sprwnd;
-import com.spire.presentation.packages.spry;
 import java.math.BigInteger;
 import java.security.SecureRandom;
 
-public class sprukd
-implements spry {
-    private spreld cfr_renamed_4;
+public class sprukd implements spry {
+   private spreld spr_u2031_;
 
-    @Override
-    public void cfr_renamed_1222(sprccb arg0) {
-        this.cfr_renamed_4 = (spreld)arg0;
-    }
+   @Override
+   public void spr_u250D_/* $VF was: spr┍ */(sprccb sprccb) {
+      this.spr_u2031_ = (spreld)sprccb;
+   }
 
-    @Override
-    public sprwnd cfr_renamed_1223() {
-        BigInteger bigInteger;
-        sprukd sprukd2 = this;
-        sprcfd sprcfd2 = sprukd2.cfr_renamed_4.cfr_renamed_284();
-        SecureRandom secureRandom = sprukd2.cfr_renamed_4.cfr_renamed_1295();
-        sprcfd sprcfd3 = sprcfd2;
-        BigInteger bigInteger2 = sprcfd3.cfr_renamed_1604();
-        BigInteger bigInteger3 = sprcfd3.cfr_renamed_1155();
-        BigInteger bigInteger4 = sprcfd3.cfr_renamed_1778();
-        int n = 64;
-        while ((bigInteger = new BigInteger(256, secureRandom)).signum() < 1 || bigInteger.compareTo(bigInteger2) >= 0 || sprotb.cfr_renamed_1794(bigInteger) < n) {
-        }
-        BigInteger bigInteger5 = bigInteger4.modPow(bigInteger, bigInteger3);
-        return new sprwnd(new sprpcd(bigInteger5, sprcfd2), new sprshd(bigInteger, sprcfd2));
-    }
+   @Override
+   public sprwnd spr_u2503_/* $VF was: spr┃ */() {
+      sprcfd sprcfd = this.spr_u2031_.spr_u25D1_/* $VF was: spr◑ */();
+      SecureRandom securerandom = this.spr_u2031_.spr_u257D__u2046_/* $VF was: spr╽⁆ */();
+      BigInteger biginteger1 = sprcfd.spr_u322C__u20DD_/* $VF was: spr㈬⃝ */();
+      BigInteger biginteger = sprcfd.spr_u2523__u2046_/* $VF was: spr┣⁆ */();
+      BigInteger biginteger2 = sprcfd.spr_u2026__u00A9_/* $VF was: spr…© */();
+      byte b0 = 64;
+
+      BigInteger biginteger3;
+      do {
+         while ((biginteger3 = new BigInteger(256, securerandom)).signum() < 1) {
+         }
+      } while (biginteger3.compareTo(biginteger1) >= 0 || sprotb.spr_u2592__u203B_/* $VF was: spr▒※ */(biginteger3) < b0);
+
+      BigInteger biginteger4 = biginteger2.modPow(biginteger3, biginteger);
+      return new sprwnd(new sprpcd(biginteger4, sprcfd), new sprshd(biginteger3, sprcfd));
+   }
 }
-

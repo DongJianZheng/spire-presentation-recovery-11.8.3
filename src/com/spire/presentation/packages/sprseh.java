@@ -1,34 +1,41 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprktm;
-import com.spire.presentation.packages.sprxzg;
 import java.math.BigInteger;
 
-public class sprseh
-extends sprxzg {
-    public sprseh(long arg0) {
-        super(arg0);
-    }
+public class sprseh extends sprxzg {
+   
 
-    private /* synthetic */ sprseh(sprktm arg0) {
-        this(arg0.cfr_renamed_97());
-    }
+   
 
-    public sprseh(BigInteger arg0) {
-        super(arg0);
-    }
+   public static com.spire.presentation.packages.sprseh spr_u2531__u201C_(java.lang.Object arg0) {
+      boolean recoveredValue0 = (arg0 instanceof com.spire.presentation.packages.sprseh);
+      if ((recoveredValue0 ? 1 : 0) == 0) {
+         if (arg0 == null) {
+            return (com.spire.presentation.packages.sprseh)(null);
+         } else {
+            com.spire.presentation.packages.sprseh recoveredValue3 = new com.spire.presentation.packages.sprseh((com.spire.presentation.packages.sprktm)((com.spire.presentation.packages.sprktm.spr_u2531__u201C_((java.lang.Object)(arg0)))));
+            return (com.spire.presentation.packages.sprseh)(recoveredValue3);
+         }
+      } else {
+         com.spire.presentation.packages.sprseh recoveredValue4 = (com.spire.presentation.packages.sprseh)(arg0);
+         return (com.spire.presentation.packages.sprseh)(recoveredValue4);
+      }
+   }
 
-    public static sprseh cfr_renamed_23(Object arg0) {
-        if (arg0 instanceof sprseh) {
-            return (sprseh)arg0;
-        }
-        if (arg0 != null) {
-            return new sprseh(sprktm.cfr_renamed_23(arg0));
-        }
-        return null;
-    }
+
+   public sprseh(long arg0) {
+      super((long)(arg0));
+      return;
+   }
+
+   private sprseh(com.spire.presentation.packages.sprktm arg0) {
+      java.math.BigInteger recoveredValue0 = ((com.spire.presentation.packages.sprktm)(arg0)).spr_u2540_();
+      this((java.math.BigInteger)(recoveredValue0));
+      return;
+   }
+
+   public sprseh(java.math.BigInteger arg0) {
+      super((java.math.BigInteger)(arg0));
+      return;
+   }
 }
-

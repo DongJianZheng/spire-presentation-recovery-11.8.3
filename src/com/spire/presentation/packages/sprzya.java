@@ -1,86 +1,77 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprama;
-import com.spire.presentation.packages.sprhgb;
-import com.spire.presentation.packages.sprnbb;
 import java.io.IOException;
 import java.io.InputStream;
 import java.io.OutputStream;
 
-public class sprzya
-extends sprhgb {
-    private sprnbb cfr_renamed_3;
-    public sprama cfr_renamed_4;
+public class sprzya extends sprhgb {
+   private sprnbb spr_u201D_;
+   public sprama spr_u2031_;
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprzya(InputStream inputStream, sprnbb sprnbb2) throws IOException {
-        void arg1;
-        void arg0;
-        sprzya sprzya2 = this;
-        super(false);
-        sprzya2.cfr_renamed_4 = sprama.cfr_renamed_777((InputStream)arg0, arg1.cfr_renamed_112, arg1.cfr_renamed_107);
-        sprzya2.cfr_renamed_3 = sprnbb2;
-    }
+   public sprzya(InputStream inputstream, sprnbb sprnbb) throws IOException {
+      super(false);
+      this.spr_u2031_ = sprama.spr_u2550__u2020_/* $VF was: spr═† */(inputstream, sprnbb.spr_u00B6_, sprnbb.spr_u2122_);
+      this.spr_u201D_ = sprnbb;
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprzya(sprama sprama2, sprnbb sprnbb2) {
-        void arg0;
-        sprzya sprzya2 = this;
-        super(false);
-        sprzya2.cfr_renamed_4 = arg0;
-        sprzya2.cfr_renamed_3 = sprnbb2;
-    }
+   public sprzya(sprama sprama, sprnbb sprnbb) {
+      super(false);
+      this.spr_u2031_ = sprama;
+      this.spr_u201D_ = sprnbb;
+   }
 
-    public byte[] cfr_renamed_91() {
-        sprzya sprzya2 = this;
-        return sprzya2.cfr_renamed_4.cfr_renamed_783(sprzya2.cfr_renamed_3.cfr_renamed_107);
-    }
+   public byte[] spr_u2018_/* $VF was: spr‘ */() {
+      return this.spr_u2031_.spr_u2533__u2020_/* $VF was: spr┳† */(this.spr_u201D_.spr_u2122_);
+   }
 
-    public boolean equals(Object arg0) {
-        if (this == arg0) {
-            return true;
-        }
-        if (arg0 == null) {
+   @Override
+   public boolean equals(Object object) {
+      if (this == object) {
+         return true;
+      }
+
+      if (object == null) {
+         return false;
+      }
+
+      if (this.getClass() != object.getClass()) {
+         return false;
+      }
+
+      sprzya sprzya = (sprzya)object;
+      if (this.spr_u2031_ == null) {
+         if (sprzya.spr_u2031_ != null) {
             return false;
-        }
-        if (this.getClass() != arg0.getClass()) {
+         }
+      } else if (!this.spr_u2031_.equals(sprzya.spr_u2031_)) {
+         return false;
+      }
+
+      if (this.spr_u201D_ == null) {
+         if (sprzya.spr_u201D_ != null) {
             return false;
-        }
-        sprzya sprzya2 = (sprzya)arg0;
-        if (this.cfr_renamed_4 == null ? sprzya2.cfr_renamed_4 != null : !this.cfr_renamed_4.equals(sprzya2.cfr_renamed_4)) {
-            return false;
-        }
-        return !(this.cfr_renamed_3 == null ? sprzya2.cfr_renamed_3 != null : !this.cfr_renamed_3.equals(sprzya2.cfr_renamed_3));
-    }
+         }
+      } else if (!this.spr_u201D_.equals(sprzya.spr_u201D_)) {
+         return false;
+      }
 
-    public void cfr_renamed_1309(OutputStream arg0) throws IOException {
-        arg0.write(this.cfr_renamed_91());
-    }
+      return true;
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprzya(byte[] byArray, sprnbb sprnbb2) {
-        void arg1;
-        void arg0;
-        sprzya sprzya2 = this;
-        super(false);
-        sprzya2.cfr_renamed_4 = sprama.cfr_renamed_768((byte[])arg0, arg1.cfr_renamed_112, arg1.cfr_renamed_107);
-        sprzya2.cfr_renamed_3 = sprnbb2;
-    }
+   public void spr_u215C__u2020_/* $VF was: spr⅜† */(OutputStream outputstream) throws IOException {
+      outputstream.write(this.spr_u2018_/* $VF was: spr‘ */());
+   }
 
-    public int hashCode() {
-        int n = 1;
-        n = 31 * n + (this.cfr_renamed_4 == null ? 0 : this.cfr_renamed_4.hashCode());
-        n = 31 * n + (this.cfr_renamed_3 == null ? 0 : this.cfr_renamed_3.hashCode());
-        return n;
-    }
+   public sprzya(byte[] abyte, sprnbb sprnbb) {
+      super(false);
+      this.spr_u2031_ = sprama.spr_u257C__u2021_/* $VF was: spr╼‡ */(abyte, sprnbb.spr_u00B6_, sprnbb.spr_u2122_);
+      this.spr_u201D_ = sprnbb;
+   }
+
+   @Override
+   public int hashCode() {
+      int i = 1;
+      i = 31 * i + (this.spr_u2031_ == null ? 0 : this.spr_u2031_.hashCode());
+      return 31 * i + (this.spr_u201D_ == null ? 0 : this.spr_u201D_.hashCode());
+   }
 }
-

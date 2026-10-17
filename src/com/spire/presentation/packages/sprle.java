@@ -1,15 +1,5 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprije;
-import com.spire.presentation.packages.sprixd;
-import com.spire.presentation.packages.sprlh;
-import com.spire.presentation.packages.sprlqd;
-
-public interface sprle
-extends sprlh {
-    public sprixd cfr_renamed_3244(sprije var1, sprije var2, byte[] var3) throws sprlqd;
+public interface sprle extends sprlh {
+   sprixd spr_u2584_/* $VF was: spr▄ */(sprije sprije, sprije sprije2, byte[] abyte) throws sprlqd;
 }
-

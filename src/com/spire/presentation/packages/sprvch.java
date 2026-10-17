@@ -1,33 +1,19 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprbvg;
-import com.spire.presentation.packages.sprdfh;
-import com.spire.presentation.packages.sprgmh;
-import com.spire.presentation.packages.sprkjh;
-import com.spire.presentation.packages.sprszm;
-import com.spire.presentation.packages.sprvwg;
+public class sprvch extends sprkjh {
+   public sprvch(sprbvg sprbvg, sprgmh sprgmh, sprdfh sprdfh, sprvwg sprvwg) {
+      super(sprbvg, sprgmh, sprdfh, sprvwg);
+   }
 
-public class sprvch
-extends sprkjh {
-    public sprvch(sprbvg arg0, sprgmh arg1, sprdfh arg2, sprvwg arg3) {
-        super(arg0, arg1, arg2, arg3);
-    }
+   public static sprvch spr_u2531__u201C_/* $VF was: spr┱“ */(Object object) {
+      if (object instanceof sprvch) {
+         return (sprvch)object;
+      } else {
+         return object != null ? new sprvch(sprszm.spr_u2531__u201C_/* $VF was: spr┱“ */(object)) : null;
+      }
+   }
 
-    public static sprvch cfr_renamed_23(Object arg0) {
-        if (arg0 instanceof sprvch) {
-            return (sprvch)arg0;
-        }
-        if (arg0 != null) {
-            return new sprvch(sprszm.cfr_renamed_23(arg0));
-        }
-        return null;
-    }
-
-    public sprvch(sprszm arg0) {
-        super(arg0);
-    }
+   public sprvch(sprszm sprszm) {
+      super(sprszm);
+   }
 }
-

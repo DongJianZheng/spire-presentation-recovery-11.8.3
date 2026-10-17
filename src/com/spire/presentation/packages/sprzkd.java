@@ -1,40 +1,26 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprpgd;
-import com.spire.presentation.packages.sprpld;
 import java.math.BigInteger;
 
-public class sprzkd
-extends sprpld {
-    private BigInteger cfr_renamed_4;
+public class sprzkd extends sprpld {
+   private BigInteger spr_u2031_;
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprzkd(BigInteger bigInteger, sprpgd sprpgd2) {
-        super(false, (sprpgd)arg1);
-        void arg1;
-        this.cfr_renamed_4 = bigInteger;
-    }
+   public sprzkd(BigInteger biginteger, sprpgd sprpgd) {
+      super(false, sprpgd);
+      this.spr_u2031_ = biginteger;
+   }
 
-    public BigInteger spr\u3181() {
-        return this.cfr_renamed_4;
-    }
+   public BigInteger spr_u3181_() {
+      return this.spr_u2031_;
+   }
 
-    @Override
-    public boolean equals(Object arg0) {
-        if (!(arg0 instanceof sprzkd)) {
-            return false;
-        }
-        return ((sprzkd)arg0).spr\u3181().equals(this.cfr_renamed_4) && super.equals(arg0);
-    }
+   @Override
+   public boolean equals(Object object) {
+      return !(object instanceof sprzkd) ? false : ((sprzkd)object).spr_u3181_().equals(this.spr_u2031_) && super.equals(object);
+   }
 
-    @Override
-    public int hashCode() {
-        return this.cfr_renamed_4.hashCode() ^ super.hashCode();
-    }
+   @Override
+   public int hashCode() {
+      return this.spr_u2031_.hashCode() ^ super.hashCode();
+   }
 }
-

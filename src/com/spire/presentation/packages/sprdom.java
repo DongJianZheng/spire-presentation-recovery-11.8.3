@@ -1,15 +1,11 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprrqm;
-
 public class sprdom {
-    public static sprrqm[] cfr_renamed_11225(sprrqm[] arg0) {
-        sprrqm[] sprrqmArray = new sprrqm[arg0.length];
-        System.arraycopy(arg0, 0, sprrqmArray, 0, arg0.length);
-        return sprrqmArray;
-    }
+   public static sprrqm[] spr_u2022__u2501_/* $VF was: spr•━ */(sprrqm[] asprrqm) {
+      sprrqm[] asprrqm2 = new sprrqm[asprrqm.length];
+      boolean flag = true;
+      sprrqm[] asprrqm1 = asprrqm2;
+      System.arraycopy(asprrqm, 0, asprrqm1, 0, asprrqm.length);
+      return asprrqm1;
+   }
 }
-

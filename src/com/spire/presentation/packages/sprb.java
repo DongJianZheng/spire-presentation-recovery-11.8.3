@@ -1,12 +1,7 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-public interface sprb
-extends Cloneable {
-    public boolean cfr_renamed_132(Object var1);
+public interface sprb extends Cloneable {
+   boolean spr_u2021_/* $VF was: spr‡ */(Object object);
 
-    public Object clone();
+   Object clone();
 }
-

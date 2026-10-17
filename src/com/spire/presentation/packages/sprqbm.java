@@ -1,82 +1,71 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sproze;
 import java.io.IOException;
 import java.io.OutputStream;
 
 public class sprqbm {
-    public byte[] cfr_renamed_2;
-    public int cfr_renamed_3;
-    private boolean cfr_renamed_4;
+   public byte[] spr_u203C_;
+   public int spr_u201D_;
+   private boolean spr_u2031_;
 
-    public byte[] cfr_renamed_2609() {
-        return this.cfr_renamed_2;
-    }
+   public byte[] spr_u2534__u00AE_/* $VF was: spr┴® */() {
+      return this.spr_u203C_;
+   }
 
-    public int cfr_renamed_324() {
-        return this.cfr_renamed_3;
-    }
+   public int spr_u2583_/* $VF was: spr▃ */() {
+      return this.spr_u201D_;
+   }
 
-    public int hashCode() {
-        sprqbm sprqbm2 = this;
-        return sprqbm2.cfr_renamed_3 ^ sproze.cfr_renamed_95(sprqbm2.cfr_renamed_2);
-    }
+   @Override
+   public int hashCode() {
+      return this.spr_u201D_ ^ sproze.spr_u06E9__u2021_/* $VF was: spr۩‡ */(this.spr_u203C_);
+   }
 
-    public boolean equals(Object arg0) {
-        if (arg0 == this) {
-            return true;
-        }
-        if (!(arg0 instanceof sprqbm)) {
-            return false;
-        }
-        sprqbm sprqbm2 = (sprqbm)arg0;
-        return this.cfr_renamed_3 == sprqbm2.cfr_renamed_3 && sproze.cfr_renamed_92(this.cfr_renamed_2, sprqbm2.cfr_renamed_2);
-    }
+   @Override
+   public boolean equals(Object object) {
+      if (object == this) {
+         return true;
+      }
 
-    public sprqbm(int arg0, byte[] arg1) {
-        this(arg0, false, arg1);
-    }
+      if (!(object instanceof sprqbm)) {
+         return false;
+      }
 
-    public void cfr_renamed_2623(OutputStream arg0) throws IOException {
-        OutputStream outputStream;
-        int n = this.cfr_renamed_2.length + 1;
-        if (n < 192 && !this.cfr_renamed_4) {
-            OutputStream outputStream2 = arg0;
-            outputStream = outputStream2;
-            outputStream2.write((byte)n);
-        } else if (n <= 8383 && !this.cfr_renamed_4) {
-            OutputStream outputStream3 = arg0;
-            outputStream = outputStream3;
-            outputStream3.write((byte)(((n -= 192) >> 8 & 0xFF) + 192));
-            outputStream3.write((byte)n);
-        } else {
-            outputStream = arg0;
-            OutputStream outputStream4 = arg0;
-            int n2 = n;
-            OutputStream outputStream5 = arg0;
-            outputStream5.write(255);
-            outputStream5.write((byte)(n >> 24));
-            arg0.write((byte)(n2 >> 16));
-            outputStream4.write((byte)(n2 >> 8));
-            outputStream4.write((byte)n);
-        }
-        outputStream.write(this.cfr_renamed_3);
-        arg0.write(this.cfr_renamed_2);
-    }
+      sprqbm sprqbm = (sprqbm)object;
+      return this.spr_u201D_ == sprqbm.spr_u201D_ && sproze.spr_u2520__u201D_/* $VF was: spr┠” */(this.spr_u203C_, sprqbm.spr_u203C_);
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprqbm(int n, boolean bl, byte[] byArray) {
-        void arg1;
-        void arg0;
-        sprqbm sprqbm2 = this;
-        this.cfr_renamed_3 = arg0;
-        sprqbm2.cfr_renamed_4 = arg1;
-        sprqbm2.cfr_renamed_2 = byArray;
-    }
+   public sprqbm(int i, byte[] abyte) {
+      this(i, false, abyte);
+   }
+
+   public void spr_u251C__u2023_/* $VF was: spr├‣ */(OutputStream outputstream) throws IOException {
+      int i;
+      OutputStream outputstream1;
+      if ((i = this.spr_u203C_.length + 1) < 192 && !this.spr_u2031_) {
+         outputstream1 = outputstream;
+         outputstream.write((byte)i);
+      } else if (i <= 8383 && !this.spr_u2031_) {
+         i -= 192;
+         outputstream1 = outputstream;
+         outputstream.write((byte)((i >> 8 & 0xFF) + 192));
+         outputstream.write((byte)i);
+      } else {
+         outputstream1 = outputstream;
+         outputstream.write(255);
+         outputstream.write((byte)(i >> 24));
+         outputstream.write((byte)(i >> 16));
+         outputstream.write((byte)(i >> 8));
+         outputstream.write((byte)i);
+      }
+
+      outputstream1.write(this.spr_u201D_);
+      outputstream.write(this.spr_u203C_);
+   }
+
+   public sprqbm(int i, boolean j, byte[] abyte) {
+      this.spr_u201D_ = i;
+      this.spr_u2031_ = (boolean)j;
+      this.spr_u203C_ = abyte;
+   }
 }
-

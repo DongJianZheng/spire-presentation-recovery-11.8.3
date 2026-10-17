@@ -1,45 +1,38 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprcs;
-import com.spire.presentation.packages.sprnjb;
-import com.spire.presentation.packages.sprull;
 import java.security.SecureRandom;
 
-public class sprmwk
-implements sprcs {
-    @Override
-    public void cfr_renamed_3251(SecureRandom arg0) throws IllegalArgumentException {
-    }
+public class sprmwk implements sprcs {
+   @Override
+   public void spr_u2578_/* $VF was: spr╸ */(SecureRandom securerandom) throws IllegalArgumentException {
+   }
 
-    @Override
-    public int cfr_renamed_3236(byte[] arg0) throws sprull {
-        int n = 0;
-        int n2 = -1;
-        int n3 = arg0.length;
-        while (--n3 >= 0) {
-            int n4 = (arg0[n3] & 0xFF ^ 0) - 1 >> 31;
-            n -= (n2 &= n4);
-        }
-        return n;
-    }
+   @Override
+   public int spr_u2581_/* $VF was: spr▁ */(byte[] abyte) throws sprull {
+      int i = 0;
+      int j = -1;
 
-    @Override
-    public String cfr_renamed_3389() {
-        return sprnjb.cfr_renamed_9(":8\u00122\"$\u00148");
-    }
+      for (int k = abyte.length; --k >= 0; i -= j) {
+         int l = (abyte[k] & 255 ^ 0) - 1 >> 31;
+         j &= l;
+      }
 
-    @Override
-    public int cfr_renamed_3210(byte[] arg0, int arg1) {
-        int n = arg0.length - arg1;
-        int n2 = arg1;
-        while (n2 < arg0.length) {
-            arg0[arg1++] = 0;
-            n2 = arg1;
-        }
-        return n;
-    }
+      return i;
+   }
+
+   @Override
+   public String spr_u2544_/* $VF was: spr╄ */() {
+      return sprnjb.spr_u2156__u201C_/* $VF was: spr⅖“ */(":8\u00122\"$\u00148");
+   }
+
+   @Override
+   public int spr_u253B__uFEFF__u2014_/* $VF was: spr┻﻿— */(byte[] abyte, int i) {
+      int j = abyte.length - i;
+
+      for (int k = i; k < abyte.length; k = i) {
+         abyte[i++] = 0;
+      }
+
+      return j;
+   }
 }
-

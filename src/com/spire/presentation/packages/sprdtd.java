@@ -1,54 +1,58 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprdsd;
-import com.spire.presentation.packages.sprqsd;
-
 public class sprdtd {
-    private boolean cfr_renamed_2;
-    private boolean cfr_renamed_3;
-    private boolean cfr_renamed_4;
+   private boolean spr_u203C_;
+   private boolean spr_u201D_;
+   private boolean spr_u2031_;
 
-    public sprdsd cfr_renamed_4251(int arg0) {
-        sprdtd sprdtd2 = this;
-        return new sprdsd(arg0, sprdtd2.cfr_renamed_4, sprdtd2.cfr_renamed_3, this.cfr_renamed_2);
-    }
+   public sprdsd spr_u2586__u21A1_/* $VF was: spr▆↡ */(int i) {
+      return new sprdsd(i, this.spr_u2031_, this.spr_u201D_, this.spr_u203C_);
+   }
 
-    public void cfr_renamed_4252(boolean arg0) {
-        this.cfr_renamed_4 = arg0;
-    }
+   public void spr_u253A__u21A1_/* $VF was: spr┺↡ */(boolean i) {
+      this.spr_u2031_ = (boolean)i;
+   }
 
-    public void cfr_renamed_4253(boolean arg0) {
-        this.cfr_renamed_3 = arg0;
-    }
+   public void spr_u252B__u21A1_/* $VF was: spr┫↡ */(boolean i) {
+      this.spr_u201D_ = (boolean)i;
+   }
 
-    public void cfr_renamed_4254(boolean arg0) {
-        this.cfr_renamed_2 = arg0;
-    }
+   public void spr_u2588__u21A1_/* $VF was: spr█↡ */(boolean i) {
+      this.spr_u203C_ = (boolean)i;
+   }
 
-    public sprdsd cfr_renamed_4255(sprqsd arg0) {
-        return this.cfr_renamed_4251(arg0.cfr_renamed_4256());
-    }
+   public sprdsd spr_u2159__u21A1_/* $VF was: spr⅙↡ */(sprqsd sprqsd) {
+      return this.spr_u2586__u21A1_/* $VF was: spr▆↡ */(sprqsd.spr_u2026__u21A0_/* $VF was: spr…↠ */());
+   }
 
-    public static String cfr_renamed_9(String s) {
-        int n = s.length();
-        int n2 = n - 1;
-        char[] cArray = new char[n];
-        int n3 = 1 << 3;
-        int cfr_ignored_0 = (2 ^ 5) << 4 ^ (3 ^ 5) << 1;
-        int n4 = n2;
-        int n5 = 5 << 3 ^ 3;
-        while (n4 >= 0) {
-            int n6 = n2--;
-            cArray[n6] = (char)(s.charAt(n6) ^ n5);
-            if (n2 < 0) break;
-            int n7 = n2--;
-            cArray[n7] = (char)(s.charAt(n7) ^ n3);
-            n4 = n2;
-        }
-        return new String(cArray);
-    }
+   public static String spr_u2156__u201C_/* $VF was: spr⅖“ */(String s) {
+      int j1 = (2 ^ 5) << 4 ^ (3 ^ 5) << 1;
+      int k1 = 5 << 3 ^ 3;
+      int l1 = 1 << 3;
+      int i2 = s.length();
+      char[] achar1 = new char[i2];
+      boolean flag = true;
+      int j;
+      int l = j = i2 - 1;
+      char[] achar = achar1;
+      int k = l1;
+      j1 = l;
+      int i = k1;
+
+      while (j1 >= 0) {
+         k1 = j;
+         int i1 = s.charAt(j);
+         j--;
+         achar[k1] = (char)(i1 ^ i);
+         if (j < 0) {
+            break;
+         }
+
+         i1 = j--;
+         achar[i1] = (char)(s.charAt(i1) ^ k);
+         j1 = j;
+      }
+
+      return new String(achar);
+   }
 }
-

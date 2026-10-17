@@ -1,36 +1,19 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprbyg;
-import com.spire.presentation.packages.sprjem;
-import com.spire.presentation.packages.sprpik;
-import com.spire.presentation.packages.sprth;
-import com.spire.presentation.packages.sprtqg;
-import com.spire.presentation.packages.sprvh;
+public abstract class sprxug implements sprvh {
+   private sprth spr_u201D_;
+   private char[] spr_u2031_;
 
-public abstract class sprxug
-implements sprvh {
-    private sprth cfr_renamed_3;
-    private char[] cfr_renamed_4;
+   public sprxug(char[] achar, sprth sprth) {
+      this.spr_u2031_ = achar;
+      this.spr_u201D_ = sprth;
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprxug(char[] cArray, sprth sprth2) {
-        void arg0;
-        sprxug sprxug2 = this;
-        sprxug2.cfr_renamed_4 = arg0;
-        sprxug2.cfr_renamed_3 = sprth2;
-    }
+   public abstract byte[] spr_u2022__u232B_/* $VF was: spr•⌫ */(int i, byte[] abyte, byte[] abyte1) throws sprtqg;
 
-    public abstract byte[] cfr_renamed_7820(int var1, byte[] var2, byte[] var3) throws sprtqg;
+   public byte[] spr_u201D__u232B_/* $VF was: spr”⌫ */(int i, sprpik sprpik) throws sprtqg {
+      return sprbyg.spr_u253D__u232B_/* $VF was: spr┽⌫ */(this.spr_u201D_, i, sprpik, this.spr_u2031_);
+   }
 
-    public byte[] cfr_renamed_7761(int arg0, sprpik arg1) throws sprtqg {
-        return sprbyg.cfr_renamed_7888(this.cfr_renamed_3, arg0, arg1, this.cfr_renamed_4);
-    }
-
-    public abstract byte[] cfr_renamed_7824(sprjem var1, byte[] var2) throws sprtqg;
+   public abstract byte[] spr_u2525__u232B_/* $VF was: spr┥⌫ */(sprjem sprjem, byte[] abyte) throws sprtqg;
 }
-

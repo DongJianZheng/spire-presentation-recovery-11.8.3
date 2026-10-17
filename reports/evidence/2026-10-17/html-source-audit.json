@@ -1,0 +1,248 @@
+{
+  "privateReceiverProofs": [],
+  "privateReceiverProofCount": 0,
+  "cyclicNormalJoinProofs": [],
+  "cyclicNormalJoinProofCount": 0,
+  "cyclicNormalJoinPlannerSha256": "ce7232c6ad23ed6e8481447ddb900b670de80fb8311821c0a3771edd1e1dfccb",
+  "pureIincAllocationProofs": [],
+  "pureIincAllocationProofCount": 0,
+  "pureIincPlannerSha256": "c80f96c5e78f8bd067dc77bce34ad5d9b170ad85f6d482b481d55899afda7e38",
+  "parentStopProofs": [],
+  "parentStopProofCount": 0,
+  "parentStopPlannerSha256": "ad9cc9991de25f7f5ae1f370e2659470577106c457cc024e2697405569ff2980",
+  "acyclicJoinProofs": [],
+  "acyclicJoinCount": 0,
+  "nullThrowSites": [],
+  "nullThrowSiteCount": 0,
+  "nullBranchDecisions": [],
+  "nullBranchDecisionCount": 0,
+  "disjointCoverageRegions": [],
+  "coverageRegionCount": 0,
+  "regionsWithThrowingHoles": 0,
+  "throwingHoleScopeInstances": 0,
+  "supersededRecords": [],
+  "supersededRecordCount": 0,
+  "ignoredLiteralBackedges": [],
+  "ignoredLiteralBackedgeCount": 0,
+  "literalBranchDecisions": [],
+  "literalBranchDecisionCount": 0,
+  "uniqueLiteralBranchSites": 0,
+  "literalPlannerSha256": "950d34e1f0e405c0586c64b40046ead142b5097274117da8dad8924af79aa08e",
+  "prunedLoopPhis": [],
+  "prunedLoopPhiHeaderCount": 0,
+  "loopLivenessSha256": "82f2dc3093f7339604829ae50006b30363f82f42b8a64700b742af011d377cfd",
+  "terminalJoins": [],
+  "terminalJoinCount": 0,
+  "terminalJoinPlannerSha256": "188ea3f0db8777bc6b9378e7fe9b67d709b3901bf4a67583909434a166374ae1",
+  "structuredLoopExits": [],
+  "structuredLoopExitCount": 0,
+  "loopPlannerSha256": "b94824a94934db6f0621e1cac45cc6d44ada7b256d73463c77358b3ad5515fcc",
+  "generatorSha256": "368d3be623da7d36e3cde017a493861a3e6204586341a76af380e2ce97fe25b4",
+  "distributedAllocationSites": [],
+  "distributedAllocationSiteCount": 0,
+  "status": "PASS",
+  "members": 7,
+  "monitors": 0,
+  "nestedMonitors": 0,
+  "ordinaryRegions": 0,
+  "transparentMonitorReleases": 0,
+  "throwingInstructionsChecked": 563,
+  "sourcePresenceAndRegenerationMatch": true,
+  "orderedHandlersMatchOriginal": true,
+  "sourceRun": "/Users/lifengyuan/Documents/ai/spire-pptx/recovery-work/runs/full-flow-r3616",
+  "scope": "Original source/bytecode composition checks; full library runtime and output acceptance pending",
+  "methods": [
+    {
+      "revision": 3612,
+      "owner": "com/spire/presentation/packages/sprjwaa",
+      "name": "spr\u251d\u322e\u20de",
+      "descriptor": "(Lcom/spire/presentation/packages/sprybba;Ljava/lang/String;Ljava/lang/String;)V",
+      "source": "/Users/lifengyuan/Documents/ai/spire-pptx/recovery-work/candidates/candidate-r3612-html-fill-two-image-geometries/source-overlay/com/spire/presentation/packages/sprjwaa.java",
+      "sourceSha256": "7b16d5a82ba0a302b49045e72db514869f2590b11a7dff0fdc4759340d328f75",
+      "originalCodeSha256": "79a950074346cec54771830e7aa439499accaf896d6084efcc33edc9e9067866",
+      "monitors": 0,
+      "nestedMonitors": 0,
+      "ordinaryRegions": 0,
+      "transparentMonitorReleases": 0,
+      "throwingInstructionsChecked": 35
+    },
+    {
+      "revision": 3612,
+      "owner": "com/spire/presentation/packages/sprjwaa",
+      "name": "spr\u250d\u3181",
+      "descriptor": "(Ljava/lang/String;Lcom/spire/presentation/packages/spruzaa;FFLcom/spire/presentation/packages/sprclja;)V",
+      "source": "/Users/lifengyuan/Documents/ai/spire-pptx/recovery-work/candidates/candidate-r3612-html-fill-two-image-geometries/source-overlay/com/spire/presentation/packages/sprjwaa.java",
+      "sourceSha256": "7b16d5a82ba0a302b49045e72db514869f2590b11a7dff0fdc4759340d328f75",
+      "originalCodeSha256": "3201b27bbfb54ab38e5f6b8b61627a5e431f0b6c7d86c62159b611de119ee387",
+      "monitors": 0,
+      "nestedMonitors": 0,
+      "ordinaryRegions": 0,
+      "transparentMonitorReleases": 0,
+      "throwingInstructionsChecked": 40
+    },
+    {
+      "revision": 3612,
+      "owner": "com/spire/presentation/packages/sprjwaa",
+      "name": "spr\u2543\u322e\u20de",
+      "descriptor": "(Lcom/spire/presentation/packages/sprybba;)Ljava/lang/String;",
+      "source": "/Users/lifengyuan/Documents/ai/spire-pptx/recovery-work/candidates/candidate-r3612-html-fill-two-image-geometries/source-overlay/com/spire/presentation/packages/sprjwaa.java",
+      "sourceSha256": "7b16d5a82ba0a302b49045e72db514869f2590b11a7dff0fdc4759340d328f75",
+      "originalCodeSha256": "27260ec71f8da43420f6cdb751b46248f0ad92d084885eed92d16446ed6fbc1c",
+      "monitors": 0,
+      "nestedMonitors": 0,
+      "ordinaryRegions": 0,
+      "transparentMonitorReleases": 0,
+      "throwingInstructionsChecked": 68
+    },
+    {
+      "revision": 3612,
+      "owner": "com/spire/presentation/packages/sprjwaa",
+      "name": "spr\u25a4\u3181",
+      "descriptor": "(Lcom/spire/presentation/packages/sprybba;)Ljava/lang/String;",
+      "source": "/Users/lifengyuan/Documents/ai/spire-pptx/recovery-work/candidates/candidate-r3612-html-fill-two-image-geometries/source-overlay/com/spire/presentation/packages/sprjwaa.java",
+      "sourceSha256": "7b16d5a82ba0a302b49045e72db514869f2590b11a7dff0fdc4759340d328f75",
+      "originalCodeSha256": "63297c29a9c0cafc05947fb2fa75935f3c553a496896092abe7d33e7f804be3d",
+      "monitors": 0,
+      "nestedMonitors": 0,
+      "ordinaryRegions": 0,
+      "transparentMonitorReleases": 0,
+      "throwingInstructionsChecked": 75
+    },
+    {
+      "revision": 3612,
+      "owner": "com/spire/presentation/packages/sprjwaa",
+      "name": "spr\u253c\u3181",
+      "descriptor": "(Lcom/spire/presentation/packages/sprybba;)Ljava/lang/String;",
+      "source": "/Users/lifengyuan/Documents/ai/spire-pptx/recovery-work/candidates/candidate-r3612-html-fill-two-image-geometries/source-overlay/com/spire/presentation/packages/sprjwaa.java",
+      "sourceSha256": "7b16d5a82ba0a302b49045e72db514869f2590b11a7dff0fdc4759340d328f75",
+      "originalCodeSha256": "5a92a7335f2a3efcca7035c5104370dcc35d3c6a41acf2a1d577861d39c211c7",
+      "monitors": 0,
+      "nestedMonitors": 0,
+      "ordinaryRegions": 0,
+      "transparentMonitorReleases": 0,
+      "throwingInstructionsChecked": 214
+    },
+    {
+      "revision": 3612,
+      "owner": "com/spire/presentation/packages/sprjwaa",
+      "name": "spr\u2122\u322e\u20de",
+      "descriptor": "(Lcom/spire/presentation/packages/sprybba;)Ljava/lang/String;",
+      "source": "/Users/lifengyuan/Documents/ai/spire-pptx/recovery-work/candidates/candidate-r3612-html-fill-two-image-geometries/source-overlay/com/spire/presentation/packages/sprjwaa.java",
+      "sourceSha256": "7b16d5a82ba0a302b49045e72db514869f2590b11a7dff0fdc4759340d328f75",
+      "originalCodeSha256": "b0a09021f3c8a925128923da8b56ac7dd078ac27c4181fec0df4dcb9f96e99d5",
+      "monitors": 0,
+      "nestedMonitors": 0,
+      "ordinaryRegions": 0,
+      "transparentMonitorReleases": 0,
+      "throwingInstructionsChecked": 130
+    },
+    {
+      "revision": 3612,
+      "owner": "com/spire/presentation/packages/sprjwaa",
+      "name": "spr\ufe3c\u322e\u20de",
+      "descriptor": "(FFFFF)F",
+      "source": "/Users/lifengyuan/Documents/ai/spire-pptx/recovery-work/candidates/candidate-r3612-html-fill-two-image-geometries/source-overlay/com/spire/presentation/packages/sprjwaa.java",
+      "sourceSha256": "7b16d5a82ba0a302b49045e72db514869f2590b11a7dff0fdc4759340d328f75",
+      "originalCodeSha256": "ab6e804d213a9e34d3c06b8252e2b8bf1816026e7503331cfc0e4082bebceccd",
+      "monitors": 0,
+      "nestedMonitors": 0,
+      "ordinaryRegions": 0,
+      "transparentMonitorReleases": 0,
+      "throwingInstructionsChecked": 1
+    }
+  ],
+  "independentJoinGraphProofs": [
+    {
+      "owner": "com/spire/presentation/packages/sprjwaa",
+      "name": "spr\u251d\u322e\u20de",
+      "descriptor": "(Lcom/spire/presentation/packages/sprybba;Ljava/lang/String;Ljava/lang/String;)V",
+      "plans": 0,
+      "sharedBeforeParent": 0,
+      "sameTargetShadows": 0,
+      "certifiedIgnoredBackedges": {},
+      "backedges": [
+        [
+          173,
+          106
+        ]
+      ]
+    },
+    {
+      "owner": "com/spire/presentation/packages/sprjwaa",
+      "name": "spr\u250d\u3181",
+      "descriptor": "(Ljava/lang/String;Lcom/spire/presentation/packages/spruzaa;FFLcom/spire/presentation/packages/sprclja;)V",
+      "plans": 0,
+      "sharedBeforeParent": 0,
+      "sameTargetShadows": 0,
+      "certifiedIgnoredBackedges": {},
+      "backedges": []
+    },
+    {
+      "owner": "com/spire/presentation/packages/sprjwaa",
+      "name": "spr\u2543\u322e\u20de",
+      "descriptor": "(Lcom/spire/presentation/packages/sprybba;)Ljava/lang/String;",
+      "plans": 0,
+      "sharedBeforeParent": 0,
+      "sameTargetShadows": 0,
+      "certifiedIgnoredBackedges": {},
+      "backedges": []
+    },
+    {
+      "owner": "com/spire/presentation/packages/sprjwaa",
+      "name": "spr\u25a4\u3181",
+      "descriptor": "(Lcom/spire/presentation/packages/sprybba;)Ljava/lang/String;",
+      "plans": 0,
+      "sharedBeforeParent": 0,
+      "sameTargetShadows": 0,
+      "certifiedIgnoredBackedges": {},
+      "backedges": []
+    },
+    {
+      "owner": "com/spire/presentation/packages/sprjwaa",
+      "name": "spr\u253c\u3181",
+      "descriptor": "(Lcom/spire/presentation/packages/sprybba;)Ljava/lang/String;",
+      "plans": 0,
+      "sharedBeforeParent": 0,
+      "sameTargetShadows": 0,
+      "certifiedIgnoredBackedges": {},
+      "backedges": [
+        [
+          143,
+          103
+        ],
+        [
+          392,
+          335
+        ],
+        [
+          907,
+          854
+        ],
+        [
+          1199,
+          1143
+        ]
+      ]
+    },
+    {
+      "owner": "com/spire/presentation/packages/sprjwaa",
+      "name": "spr\u2122\u322e\u20de",
+      "descriptor": "(Lcom/spire/presentation/packages/sprybba;)Ljava/lang/String;",
+      "plans": 0,
+      "sharedBeforeParent": 0,
+      "sameTargetShadows": 0,
+      "certifiedIgnoredBackedges": {},
+      "backedges": []
+    },
+    {
+      "owner": "com/spire/presentation/packages/sprjwaa",
+      "name": "spr\ufe3c\u322e\u20de",
+      "descriptor": "(FFFFF)F",
+      "plans": 0,
+      "sharedBeforeParent": 0,
+      "sameTargetShadows": 0,
+      "certifiedIgnoredBackedges": {},
+      "backedges": []
+    }
+  ]
+}

@@ -1,13 +1,9 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
 public interface sprzj {
-    public int cfr_renamed_1134();
+   int spr_u322E__u20DE__uFEFF__u2014_/* $VF was: spr㈮⃞﻿— */();
 
-    public String cfr_renamed_3234();
+   String spr_u2579__uFEFF__u2014_/* $VF was: spr╹﻿— */();
 
-    public int cfr_renamed_1452();
+   int spr_u2525__uFEFF__u2014_/* $VF was: spr┥﻿— */();
 }
-

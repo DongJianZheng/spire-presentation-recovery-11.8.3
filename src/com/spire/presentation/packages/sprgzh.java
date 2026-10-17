@@ -1,28 +1,17 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprhy;
 import java.io.IOException;
 
-public class sprgzh
-extends IOException
-implements sprhy {
-    private Throwable cfr_renamed_4;
+public class sprgzh extends IOException implements sprhy {
+   private Throwable spr_u2031_;
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprgzh(String string, Throwable throwable) {
-        super((String)arg0);
-        void arg0;
-        this.cfr_renamed_4 = throwable;
-    }
+   public sprgzh(String s, Throwable throwable) {
+      super(s);
+      this.spr_u2031_ = throwable;
+   }
 
-    @Override
-    public Throwable getCause() {
-        return this.cfr_renamed_4;
-    }
+   @Override
+   public Throwable getCause() {
+      return this.spr_u2031_;
+   }
 }
-

@@ -1,114 +1,73 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprbbm;
-import com.spire.presentation.packages.sprigm;
-import com.spire.presentation.packages.sprixh;
-import com.spire.presentation.packages.sprlcm;
-import com.spire.presentation.packages.sprnbm;
-import com.spire.presentation.packages.sprsem;
-import com.spire.presentation.packages.sprszm;
-
 public class sprerh {
-    public sprbbm cfr_renamed_4;
+   public sprbbm spr_u2031_ = new sprbbm();
 
-    public String toString() {
-        return this.cfr_renamed_4.toString();
-    }
+   @Override
+   public String toString() {
+      return this.spr_u2031_.toString();
+   }
 
-    /*
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    public void cfr_renamed_5067(sprszm arg0) throws sprixh {
-        try {
-            this.cfr_renamed_4.cfr_renamed_7265(sprnbm.cfr_renamed_23(arg0));
-            return;
-        }
-        catch (sprlcm sprlcm2) {
-            throw new sprixh(sprlcm2.getMessage(), sprlcm2);
-        }
-    }
+   public void spr_u257D__u2327_/* $VF was: spr╽⌧ */(sprszm sprszm) throws sprixh {
+      try {
+         this.spr_u2031_.spr_u2550__u2327_/* $VF was: spr═⌧ */(sprnbm.spr_u2531__u201C_/* $VF was: spr┱“ */(sprszm));
+      } catch (sprlcm sprlcm) {
+         throw new sprixh(sprlcm.getMessage(), sprlcm);
+      }
+   }
 
-    /*
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    public void cfr_renamed_5066(sprszm arg0) throws sprixh {
-        try {
-            this.cfr_renamed_4.cfr_renamed_7266(sprnbm.cfr_renamed_23(arg0));
-            return;
-        }
-        catch (sprlcm sprlcm2) {
-            throw new sprixh(sprlcm2.getMessage(), sprlcm2);
-        }
-    }
+   public void spr_u222E__u2327_/* $VF was: spr∮⌧ */(sprszm sprszm) throws sprixh {
+      try {
+         this.spr_u2031_.spr_u2242__u2326_/* $VF was: spr≂⌦ */(sprnbm.spr_u2531__u201C_/* $VF was: spr┱“ */(sprszm));
+      } catch (sprlcm sprlcm) {
+         throw new sprixh(sprlcm.getMessage(), sprlcm);
+      }
+   }
 
-    /*
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    public void cfr_renamed_5068(sprigm arg0) throws sprixh {
-        try {
-            this.cfr_renamed_4.cfr_renamed_5068(arg0);
-            return;
-        }
-        catch (sprlcm sprlcm2) {
-            throw new sprixh(sprlcm2.getMessage(), sprlcm2);
-        }
-    }
+   public void spr_u25A7__u2013_/* $VF was: spr▧– */(sprigm sprigm) throws sprixh {
+      try {
+         this.spr_u2031_.spr_u25A7__u2013_/* $VF was: spr▧– */(sprigm);
+      } catch (sprlcm sprlcm) {
+         throw new sprixh(sprlcm.getMessage(), sprlcm);
+      }
+   }
 
-    public int hashCode() {
-        return this.cfr_renamed_4.hashCode();
-    }
+   @Override
+   public int hashCode() {
+      return this.spr_u2031_.hashCode();
+   }
 
-    public void cfr_renamed_5070(sprsem[] arg0) {
-        this.cfr_renamed_4.cfr_renamed_5070(arg0);
-    }
+   public void spr_u2583__u2013_/* $VF was: spr▃– */(sprsem[] asprsem) {
+      this.spr_u2031_.spr_u2583__u2013_/* $VF was: spr▃– */(asprsem);
+   }
 
-    public void cfr_renamed_7264(sprsem arg0) {
-        this.cfr_renamed_4.cfr_renamed_7264(arg0);
-    }
+   public void spr_u232B__u00AC_/* $VF was: spr⌫¬ */(sprsem sprsem) {
+      this.spr_u2031_.spr_u232B__u00AC_/* $VF was: spr⌫¬ */(sprsem);
+   }
 
-    public void cfr_renamed_5071(sprsem arg0) {
-        this.cfr_renamed_4.cfr_renamed_5071(arg0);
-    }
+   public void spr_u252E__u2013_/* $VF was: spr┮– */(sprsem sprsem) {
+      this.spr_u2031_.spr_u252E__u2013_/* $VF was: spr┮– */(sprsem);
+   }
 
-    public void cfr_renamed_2238(int arg0) {
-        this.cfr_renamed_4.cfr_renamed_2238(arg0);
-    }
+   public void spr_u222B__u2013_/* $VF was: spr∫– */(int i) {
+      this.spr_u2031_.spr_u222B__u2013_/* $VF was: spr∫– */(i);
+   }
 
-    public sprerh() {
-        sprerh sprerh2 = this;
-        sprerh2.cfr_renamed_4 = new sprbbm();
-    }
+   public void spr_u25A5__u2013_/* $VF was: spr▥– */(sprigm sprigm) throws sprixh {
+      try {
+         this.spr_u2031_.spr_u25A5__u2013_/* $VF was: spr▥– */(sprigm);
+      } catch (sprlcm sprlcm) {
+         throw new sprixh(sprlcm.getMessage(), sprlcm);
+      }
+   }
 
-    /*
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    public void cfr_renamed_5069(sprigm arg0) throws sprixh {
-        try {
-            this.cfr_renamed_4.cfr_renamed_5069(arg0);
-            return;
-        }
-        catch (sprlcm sprlcm2) {
-            throw new sprixh(sprlcm2.getMessage(), sprlcm2);
-        }
-    }
+   @Override
+   public boolean equals(Object object) {
+      if (!(object instanceof sprerh)) {
+         return false;
+      }
 
-    public boolean equals(Object arg0) {
-        if (!(arg0 instanceof sprerh)) {
-            return false;
-        }
-        sprerh sprerh2 = (sprerh)arg0;
-        return this.cfr_renamed_4.equals(sprerh2.cfr_renamed_4);
-    }
+      sprerh sprerh = (sprerh)object;
+      return this.spr_u2031_.equals(sprerh.spr_u2031_);
+   }
 }
-

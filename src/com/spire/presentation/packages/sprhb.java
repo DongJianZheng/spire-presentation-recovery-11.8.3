@@ -1,14 +1,7 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprbb;
+public interface sprhb extends sprbb {
+   sprbb spr_u2515_/* $VF was: spr┕ */();
 
-public interface sprhb
-extends sprbb {
-    public sprbb cfr_renamed_1545();
-
-    public int cfr_renamed_813();
+   int spr_u2528_/* $VF was: spr┨ */();
 }
-

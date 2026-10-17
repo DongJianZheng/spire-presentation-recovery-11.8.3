@@ -1,57 +1,40 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprgz;
-import com.spire.presentation.packages.sprku;
-import com.spire.presentation.packages.sprlem;
-import com.spire.presentation.packages.sprlyl;
-import com.spire.presentation.packages.sproze;
-import com.spire.presentation.packages.sprsv;
 import java.io.ByteArrayInputStream;
 import java.io.IOException;
 import java.io.InputStream;
 import java.io.OutputStream;
 
-public class spraql
-implements sprsv,
-sprku {
-    private final byte[] cfr_renamed_3;
-    private final sprlem cfr_renamed_4;
+public class spraql implements sprsv, sprku {
+   private final byte[] spr_u201D_;
+   private final sprlem spr_u2031_;
 
-    @Override
-    public InputStream cfr_renamed_2920() {
-        return new ByteArrayInputStream(this.cfr_renamed_3);
-    }
+   @Override
+   public InputStream spr_u2530__uFEFF__u2014_/* $VF was: spr┰﻿— */() {
+      return new ByteArrayInputStream(this.spr_u201D_);
+   }
 
-    @Override
-    public void cfr_renamed_624(OutputStream arg0) throws IOException, sprlyl {
-        arg0.write(this.cfr_renamed_3);
-    }
+   @Override
+   public void spr_u21AE__uFEFF__u2014_/* $VF was: spr↮﻿— */(OutputStream outputstream) throws IOException, sprlyl {
+      outputstream.write(this.spr_u201D_);
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public spraql(sprlem sprlem2, byte[] byArray) {
-        void arg0;
-        spraql spraql2 = this;
-        spraql2.cfr_renamed_4 = arg0;
-        spraql2.cfr_renamed_3 = byArray;
-    }
+   public spraql(sprlem sprlem, byte[] abyte) {
+      this.spr_u2031_ = sprlem;
+      this.spr_u201D_ = abyte;
+   }
 
-    @Override
-    public sprlem cfr_renamed_696() {
-        return this.cfr_renamed_4;
-    }
+   @Override
+   public sprlem spr_u322C__u20DD__uFEFF__u2014_/* $VF was: spr㈬⃝﻿— */() {
+      return this.spr_u2031_;
+   }
 
-    @Override
-    public Object cfr_renamed_480() {
-        return sproze.cfr_renamed_158(this.cfr_renamed_3);
-    }
+   @Override
+   public Object spr_uFE34__uFEFF__u2014_/* $VF was: spr︴﻿— */() {
+      return sproze.spr_u2592__u201D_/* $VF was: spr▒” */(this.spr_u201D_);
+   }
 
-    public spraql(byte[] arg0) {
-        this(sprgz.cfr_renamed_3, arg0);
-    }
+   public spraql(byte[] abyte) {
+      this(sprgz.spr_u201D_, abyte);
+   }
 }
-

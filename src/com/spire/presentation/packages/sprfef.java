@@ -1,40 +1,33 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
 public class sprfef {
-    public int cfr_renamed_2;
-    public int cfr_renamed_3;
-    public int cfr_renamed_4;
+   public int spr_u203C_;
+   public int spr_u201D_;
+   public int spr_u2031_;
 
-    public static sprfef cfr_renamed_712(int arg0, int arg1) {
-        int n = 0;
-        int n2 = 1;
-        int n3 = 1;
-        int n4 = 0;
-        int n5 = arg1;
-        while (n5 != 0) {
-            int n6 = arg0 / arg1;
-            int n7 = arg0;
-            arg0 = arg1;
-            arg1 = n7 % arg1;
-            n7 = n;
-            n = n2 - n6 * n;
-            n2 = n7;
-            n7 = n3;
-            n3 = n4 - n6 * n3;
-            n4 = n7;
-            n5 = arg1;
-        }
-        sprfef sprfef2 = new sprfef();
-        sprfef2.cfr_renamed_3 = n2;
-        sprfef2.cfr_renamed_4 = n4;
-        sprfef2.cfr_renamed_2 = arg0;
-        return sprfef2;
-    }
+   public static sprfef spr_u222E__u2020_/* $VF was: spr∮† */(int i, int j) {
+      int k = 0;
+      int l = 1;
+      int i1 = 1;
+      int j1 = 0;
 
-    private /* synthetic */ sprfef() {
-    }
+      for (int i2 = j; i2 != 0; i2 = j) {
+         int k1 = i / j;
+         int l1 = i;
+         i = j;
+         j = l1 % j;
+         l1 = k;
+         k = l - k1 * k;
+         l = l1;
+         l1 = i1;
+         i1 = j1 - k1 * i1;
+         j1 = l1;
+      }
+
+      sprfef sprfef = new sprfef();
+      sprfef.spr_u201D_ = l;
+      sprfef.spr_u2031_ = j1;
+      sprfef.spr_u203C_ = i;
+      return sprfef;
+   }
 }
-

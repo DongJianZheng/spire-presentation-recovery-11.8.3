@@ -1,27 +1,14 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprjgg;
-import com.spire.presentation.packages.sprlpg;
-import com.spire.presentation.packages.sproze;
+public class sprwig extends sprlpg {
+   public byte[] spr_u2031_;
 
-public class sprwig
-extends sprlpg {
-    public byte[] cfr_renamed_4;
+   public byte[] spr_u2018_/* $VF was: spr‘ */() {
+      return sproze.spr_u2592__u201D_/* $VF was: spr▒” */(this.spr_u2031_);
+   }
 
-    public byte[] cfr_renamed_91() {
-        return sproze.cfr_renamed_158(this.cfr_renamed_4);
-    }
-
-    /*
-     * WARNING - void declaration
-     */
-    public sprwig(sprjgg sprjgg2, byte[] byArray) {
-        super(false, (sprjgg)arg0);
-        void arg0;
-        this.cfr_renamed_4 = sproze.cfr_renamed_158(byArray);
-    }
+   public sprwig(sprjgg sprjgg, byte[] abyte) {
+      super(false, sprjgg);
+      this.spr_u2031_ = sproze.spr_u2592__u201D_/* $VF was: spr▒” */(abyte);
+   }
 }
-

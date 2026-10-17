@@ -1,29 +1,11 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.spriqy;
-import com.spire.presentation.packages.sprlem;
-import com.spire.presentation.packages.sprraja;
-
 public interface sprex {
-    public static final sprlem cfr_renamed_119;
-    public static final sprlem cfr_renamed_91;
-    public static final sprlem cfr_renamed_0;
-    public static final sprlem cfr_renamed_1;
-    public static final sprlem cfr_renamed_2;
-    public static final sprlem cfr_renamed_3;
-    public static final sprlem cfr_renamed_4;
-
-    static {
-        cfr_renamed_91 = new sprlem(sprraja.cfr_renamed_9("`\u0000b\u0000b\u0018\u007f\u0016"));
-        cfr_renamed_4 = new sprlem(spriqy.cfr_renamed_9("\u001cG\u001eG\u001e_\u0003Q\u0003["));
-        cfr_renamed_0 = new sprlem(sprraja.cfr_renamed_9("`\u0000b\u0000b\u0018\u007f\u0016\u007f\u001f"));
-        cfr_renamed_119 = new sprlem(spriqy.cfr_renamed_9("\u001cG\u001eG\u001e_\u0003Q\u0003]"));
-        cfr_renamed_2 = new sprlem(sprraja.cfr_renamed_9("`\u0000b\u0000b\u0018\u007f\u0016\u007f\u001c\u007f\u001f"));
-        cfr_renamed_3 = new sprlem(spriqy.cfr_renamed_9("\u001cG\u001eG\u001e_\u0003Q\u0003]\u0003X"));
-        cfr_renamed_1 = new sprlem(sprraja.cfr_renamed_9("`\u0000b\u0000b\u0018\u007f\u0016\u007f\u001f\u007f\u001f"));
-    }
+   sprlem spr_u201C_ = new sprlem(spriqy.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u001cG\u001eG\u001e_\u0003Q\u0003]"));
+   sprlem spr_u2018_ = new sprlem(sprraja.spr_u2156__u201C_/* $VF was: spr⅖“ */("`\u0000b\u0000b\u0018\u007f\u0016"));
+   sprlem spr_u2020_ = new sprlem(sprraja.spr_u2156__u201C_/* $VF was: spr⅖“ */("`\u0000b\u0000b\u0018\u007f\u0016\u007f\u001f"));
+   sprlem spr_u2026_ = new sprlem(sprraja.spr_u2156__u201C_/* $VF was: spr⅖“ */("`\u0000b\u0000b\u0018\u007f\u0016\u007f\u001f\u007f\u001f"));
+   sprlem spr_u203C_ = new sprlem(sprraja.spr_u2156__u201C_/* $VF was: spr⅖“ */("`\u0000b\u0000b\u0018\u007f\u0016\u007f\u001c\u007f\u001f"));
+   sprlem spr_u201D_ = new sprlem(spriqy.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u001cG\u001eG\u001e_\u0003Q\u0003]\u0003X"));
+   sprlem spr_u2031_ = new sprlem(spriqy.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u001cG\u001eG\u001e_\u0003Q\u0003["));
 }
-

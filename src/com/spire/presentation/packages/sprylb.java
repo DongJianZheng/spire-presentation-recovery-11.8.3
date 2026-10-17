@@ -1,29 +1,16 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprije;
 import javax.crypto.spec.PBEKeySpec;
 
-public class sprylb
-extends PBEKeySpec {
-    private sprije cfr_renamed_4;
+public class sprylb extends PBEKeySpec {
+   private sprije spr_u2031_;
 
-    public sprije cfr_renamed_2386() {
-        return this.cfr_renamed_4;
-    }
+   public sprije spr_u2243__u2022_/* $VF was: spr≃• */() {
+      return this.spr_u2031_;
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprylb(char[] cArray, byte[] byArray, int n, int n2, sprije sprije2) {
-        super((char[])arg0, (byte[])arg1, (int)arg2, (int)arg3);
-        void arg3;
-        void arg2;
-        void arg1;
-        void arg0;
-        this.cfr_renamed_4 = sprije2;
-    }
+   public sprylb(char[] achar, byte[] abyte, int i, int j, sprije sprije) {
+      super(achar, abyte, i, j);
+      this.spr_u2031_ = sprije;
+   }
 }
-

@@ -1,27 +1,16 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprccb;
-import com.spire.presentation.packages.sprfcb;
 import java.security.SecureRandom;
 
-public class spreza
-extends sprccb {
-    private sprfcb cfr_renamed_4;
+public class spreza extends sprccb {
+   private sprfcb spr_u2031_;
 
-    /*
-     * WARNING - void declaration
-     */
-    public spreza(SecureRandom secureRandom, sprfcb sprfcb2) {
-        super((SecureRandom)arg0, 128);
-        void arg0;
-        this.cfr_renamed_4 = sprfcb2;
-    }
+   public spreza(SecureRandom securerandom, sprfcb sprfcb) {
+      super(securerandom, 128);
+      this.spr_u2031_ = sprfcb;
+   }
 
-    public sprfcb cfr_renamed_284() {
-        return this.cfr_renamed_4;
-    }
+   public sprfcb spr_u25D1_/* $VF was: spr◑ */() {
+      return this.spr_u2031_;
+   }
 }
-

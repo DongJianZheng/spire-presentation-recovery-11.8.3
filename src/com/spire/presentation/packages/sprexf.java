@@ -1,77 +1,93 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprhfd;
-import com.spire.presentation.packages.sprjcg;
-import com.spire.presentation.packages.sprweg;
-
 public class sprexf {
-    private final sprjcg[] cfr_renamed_2;
-    private final byte[] cfr_renamed_3;
-    private final sprweg[] cfr_renamed_4;
+   private final sprjcg[] spr_u203C_;
+   private final byte[] spr_u201D_;
+   private final sprweg[] spr_u2031_;
 
-    public byte[] cfr_renamed_3353() {
-        return this.cfr_renamed_3;
-    }
+   public byte[] spr_u2557__uFE3C_/* $VF was: spr╗︼ */() {
+      return this.spr_u201D_;
+   }
 
-    public sprexf(int arg0, int arg1, int arg2, int arg3, int arg4, int arg5, byte[] arg6) {
-        int n;
-        byte[][] byArrayArray;
-        byte[] byArray;
-        int n2;
-        this.cfr_renamed_3 = new byte[arg0];
-        System.arraycopy(arg6, 0, this.cfr_renamed_3, 0, arg0);
-        this.cfr_renamed_4 = new sprweg[arg1];
-        int n3 = arg0;
-        int n4 = n2 = 0;
-        while (n4 != arg1) {
-            byArray = new byte[arg0];
-            int n5 = n3;
-            System.arraycopy(arg6, n5, byArray, 0, arg0);
-            n3 = n5 + arg0;
-            byArrayArray = new byte[arg2][];
-            int n6 = n = 0;
-            while (n6 != arg2) {
-                int n7 = n3;
-                byArrayArray[n] = new byte[arg0];
-                System.arraycopy(arg6, n7, byArrayArray[n], 0, arg0);
-                n3 = n7 + arg0;
-                n6 = ++n;
-            }
-            this.cfr_renamed_4[n2++] = new sprweg(byArray, byArrayArray);
-            n4 = n2;
-        }
-        this.cfr_renamed_2 = new sprjcg[arg3];
-        int n8 = n2 = 0;
-        while (n8 != arg3) {
-            byArray = new byte[arg5 * arg0];
-            System.arraycopy(arg6, n3, byArray, 0, byArray.length);
-            n3 += byArray.length;
-            byArrayArray = new byte[arg4][];
-            int n9 = n = 0;
-            while (n9 != arg4) {
-                int n10 = n3;
-                byArrayArray[n] = new byte[arg0];
-                System.arraycopy(arg6, n10, byArrayArray[n], 0, arg0);
-                n3 = n10 + arg0;
-                n9 = ++n;
-            }
-            this.cfr_renamed_2[n2++] = new sprjcg(byArray, byArrayArray);
-            n8 = n2;
-        }
-        if (n3 != arg6.length) {
-            throw new IllegalArgumentException(sprhfd.cfr_renamed_9("_\u0001K\u0006M\u001cY\u001aIH[\u001aC\u0006KH@\rB\u000fX\u0000"));
-        }
-    }
+   public sprexf(int i, int j, int k, int l, int i1, int j1, byte[] abyte) {
+      byte[] abyte9 = new byte[i];
+      boolean flag3 = true;
+      this.spr_u201D_ = abyte9;
+      System.arraycopy(abyte, 0, this.spr_u201D_, 0, i);
+      sprweg[] asprweg1 = new sprweg[j];
+      boolean flag2 = true;
+      this.spr_u2031_ = asprweg1;
+      int k1 = i;
 
-    public sprjcg[] cfr_renamed_5997() {
-        return this.cfr_renamed_2;
-    }
+      int l1;
+      for (int l3 = l1 = 0; l3 != j; l3 = l1) {
+         byte[] abyte5 = new byte[i];
+         boolean flag1 = true;
+         byte[] abyte1 = abyte5;
+         System.arraycopy(abyte, k1, abyte1, 0, i);
+         k1 += i;
+         byte[][] abyte6 = new byte[k][];
+         flag1 = true;
+         byte[][] abyte2 = abyte6;
 
-    public sprweg[] cfr_renamed_5996() {
-        return this.cfr_renamed_4;
-    }
+         int i2;
+         for (int k2 = i2 = 0; k2 != k; k2 = i2) {
+            abyte9 = new byte[i];
+            flag3 = true;
+            abyte2[i2] = abyte9;
+            System.arraycopy(abyte, k1, abyte2[i2], 0, i);
+            i2++;
+            k1 += i;
+         }
+
+         sprweg[] asprweg = this.spr_u2031_;
+         int j3 = l1;
+         sprweg sprweg = new sprweg(abyte1, abyte2);
+         l1++;
+         asprweg[j3] = sprweg;
+      }
+
+      sprjcg[] asprjcg1 = new sprjcg[l];
+      flag2 = true;
+      this.spr_u203C_ = asprjcg1;
+
+      for (int l2 = l1 = 0; l2 != l; l2 = l1) {
+         byte[] abyte7 = new byte[j1 * i];
+         boolean flag = true;
+         byte[] abyte3 = abyte7;
+         System.arraycopy(abyte, k1, abyte3, 0, abyte3.length);
+         k1 += abyte3.length;
+         byte[][] abyte8 = new byte[i1][];
+         flag = true;
+         byte[][] abyte4 = abyte8;
+
+         int j2;
+         for (int i3 = j2 = 0; i3 != i1; i3 = j2) {
+            abyte9 = new byte[i];
+            flag3 = true;
+            abyte4[j2] = abyte9;
+            System.arraycopy(abyte, k1, abyte4[j2], 0, i);
+            j2++;
+            k1 += i;
+         }
+
+         sprjcg[] asprjcg = this.spr_u203C_;
+         int k3 = l1;
+         sprjcg sprjcg = new sprjcg(abyte3, abyte4);
+         l1++;
+         asprjcg[k3] = sprjcg;
+      }
+
+      if (k1 != abyte.length) {
+         throw new IllegalArgumentException(sprhfd.spr_u2156__u201C_/* $VF was: spr⅖“ */("_\u0001K\u0006M\u001cY\u001aIH[\u001aC\u0006KH@\rB\u000fX\u0000"));
+      }
+   }
+
+   public sprjcg[] spr_u2449__u2242_/* $VF was: spr⑉≂ */() {
+      return this.spr_u203C_;
+   }
+
+   public sprweg[] spr_u233C__u2243_/* $VF was: spr⌼≃ */() {
+      return this.spr_u2031_;
+   }
 }
-

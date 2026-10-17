@@ -1,95 +1,55 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprfxd;
-import com.spire.presentation.packages.sprged;
-import com.spire.presentation.packages.sprkra;
-import com.spire.presentation.packages.sprtie;
-import com.spire.presentation.packages.sprtzd;
-import com.spire.presentation.packages.sprvva;
+public class sprqie extends sprkra {
+   public static final sprqie spr_uFE3C_ = new sprqie(sprqie.spr_u00AC_.spr_uFE34__u21AE_/* $VF was: spr︴↮ */(sprfxd.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u0006-")));
+   public static final sprqie spr_u2023_ = new sprqie(sprqie.spr_u00AC_.spr_uFE34__u21AE_/* $VF was: spr︴↮ */("1"));
+   public static final sprqie spr_u2013_ = new sprqie(sprqie.spr_u00AC_.spr_uFE34__u21AE_/* $VF was: spr︴↮ */(sprfxd.spr_u2156__u201C_/* $VF was: spr⅖“ */(",")));
+   public static final sprqie spr_uFEFF__u2014_ = new sprqie(sprqie.spr_u00AC_.spr_uFE34__u21AE_/* $VF was: spr︴↮ */(sprged.spr_u2156__u201C_/* $VF was: spr⅖“ */("7\"")));
+   private static final sprtzd spr_u00AC_ = new sprtzd(sprfxd.spr_u2156__u201C_/* $VF was: spr⅖“ */("(\u0019*\u0019/\u0019(\u0019,\u0019,\u0019.\u0019*"));
+   private sprtzd spr_uFE3B_;
+   public static final sprqie spr_u203B_ = new sprqie(spr_u00AC_.spr_uFE34__u21AE_/* $VF was: spr︴↮ */(sprged.spr_u2156__u201C_/* $VF was: spr⅖“ */(")")));
+   public static final sprqie spr_u00A7_ = new sprqie(spr_u00AC_.spr_uFE34__u21AE_/* $VF was: spr︴↮ */(sprged.spr_u2156__u201C_/* $VF was: spr⅖“ */("7.")));
+   public static final sprqie spr_u2046_ = new sprqie(spr_u00AC_.spr_uFE34__u21AE_/* $VF was: spr︴↮ */(sprfxd.spr_u2156__u201C_/* $VF was: spr⅖“ */(" ")));
+   public static final sprqie spr_u2122_ = new sprqie(spr_u00AC_.spr_uFE34__u21AE_/* $VF was: spr︴↮ */(sprged.spr_u2156__u201C_/* $VF was: spr⅖“ */("#")));
+   public static final sprqie spr_u2021_ = new sprqie(spr_u00AC_.spr_uFE34__u21AE_/* $VF was: spr︴↮ */(sprged.spr_u2156__u201C_/* $VF was: spr⅖“ */("-")));
+   public static final sprqie spr_u2022_ = new sprqie(spr_u00AC_.spr_uFE34__u21AE_/* $VF was: spr︴↮ */(sprfxd.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u0006(")));
+   public static final sprqie spr_u00AE_ = new sprqie(spr_u00AC_.spr_uFE34__u21AE_/* $VF was: spr︴↮ */(sprged.spr_u2156__u201C_/* $VF was: spr⅖“ */("7+")));
+   public static final sprqie spr_u00A9_ = new sprqie(spr_u00AC_.spr_uFE34__u21AE_/* $VF was: spr︴↮ */(sprfxd.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u0006/")));
+   public static final sprqie spr_u2019_ = new sprqie(spr_u00AC_.spr_uFE34__u21AE_/* $VF was: spr︴↮ */(sprged.spr_u2156__u201C_/* $VF was: spr⅖“ */("7)")));
+   public static final sprqie spr_u00B6_ = new sprqie(sprtie.spr_uFEFF__u2014_.spr_uFE34__u21AE_/* $VF was: spr︴↮ */("0"));
+   public static final sprqie spr_u201C_ = new sprqie(spr_u00AC_.spr_uFE34__u21AE_/* $VF was: spr︴↮ */(sprged.spr_u2156__u201C_/* $VF was: spr⅖“ */("7,")));
+   public static final sprqie spr_u2018_ = new sprqie(spr_u00AC_.spr_uFE34__u21AE_/* $VF was: spr︴↮ */(sprfxd.spr_u2156__u201C_/* $VF was: spr⅖“ */("*")));
+   public static final sprqie spr_u2020_ = new sprqie(spr_u00AC_.spr_uFE34__u21AE_/* $VF was: spr︴↮ */(sprged.spr_u2156__u201C_/* $VF was: spr⅖“ */("/")));
+   public static final sprqie spr_u2026_ = new sprqie(
+      new sprtzd(sprfxd.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u00067\u00047\u00017\u00067\u00037\u00067\u0004(\u00067\u0005)\u0019+\u0019+"))
+   );
+   public static final sprqie spr_u203C_ = new sprqie(spr_u00AC_.spr_uFE34__u21AE_/* $VF was: spr︴↮ */("13"));
+   public static final sprqie spr_u201D_ = new sprqie(spr_u00AC_.spr_uFE34__u21AE_/* $VF was: spr︴↮ */(sprfxd.spr_u2156__u201C_/* $VF was: spr⅖“ */(".")));
+   public static final sprqie spr_u2031_ = new sprqie(spr_u00AC_.spr_uFE34__u21AE_/* $VF was: spr︴↮ */(sprfxd.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u0006!")));
 
-public class sprqie
-extends sprkra {
-    public static final sprqie cfr_renamed_88;
-    public static final sprqie cfr_renamed_31;
-    public static final sprqie cfr_renamed_272;
-    public static final sprqie cfr_renamed_145;
-    private static final sprtzd cfr_renamed_114;
-    private sprtzd cfr_renamed_96;
-    public static final sprqie cfr_renamed_105;
-    public static final sprqie cfr_renamed_137;
-    public static final sprqie cfr_renamed_79;
-    public static final sprqie cfr_renamed_107;
-    public static final sprqie cfr_renamed_132;
-    public static final sprqie cfr_renamed_102;
-    public static final sprqie cfr_renamed_93;
-    public static final sprqie cfr_renamed_86;
-    public static final sprqie cfr_renamed_152;
-    public static final sprqie cfr_renamed_112;
-    public static final sprqie cfr_renamed_119;
-    public static final sprqie cfr_renamed_91;
-    public static final sprqie cfr_renamed_0;
-    public static final sprqie cfr_renamed_1;
-    public static final sprqie cfr_renamed_2;
-    public static final sprqie cfr_renamed_3;
-    public static final sprqie cfr_renamed_4;
+   private sprqie(sprtzd value) {
+      this.spr_uFE3B_ = value;
+   }
 
-    public static sprqie cfr_renamed_23(Object arg0) {
-        if (arg0 instanceof sprqie) {
-            return (sprqie)arg0;
-        }
-        if (arg0 != null) {
-            return new sprqie(sprtzd.cfr_renamed_23(arg0));
-        }
-        return null;
-    }
+   public static sprqie spr_u2531__u201C_/* $VF was: spr┱“ */(Object object) {
+      if (object instanceof sprqie) {
+         return (sprqie)object;
+      } else {
+         return object != null ? new sprqie(sprtzd.spr_u2531__u201C_/* $VF was: spr┱“ */(object)) : null;
+      }
+   }
 
-    private /* synthetic */ sprqie(sprtzd sprtzd2) {
-        this.cfr_renamed_96 = sprtzd2;
-    }
+   /** @deprecated */
+   public sprqie(String s) {
+      this(new sprtzd(s));
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprqie(String string) {
-        this(new sprtzd((String)arg0));
-        void arg0;
-    }
+   public String spr_u2539__u2018_/* $VF was: spr┹‘ */() {
+      return this.spr_uFE3B_.spr_u2539__u2018_/* $VF was: spr┹‘ */();
+   }
 
-    static {
-        cfr_renamed_114 = new sprtzd(sprfxd.cfr_renamed_9("(\u0019*\u0019/\u0019(\u0019,\u0019,\u0019.\u0019*"));
-        cfr_renamed_112 = new sprqie(sprtie.cfr_renamed_145.cfr_renamed_1436("0"));
-        cfr_renamed_31 = new sprqie(cfr_renamed_114.cfr_renamed_1436("1"));
-        cfr_renamed_105 = new sprqie(cfr_renamed_114.cfr_renamed_1436(sprged.cfr_renamed_9(")")));
-        cfr_renamed_91 = new sprqie(cfr_renamed_114.cfr_renamed_1436(sprfxd.cfr_renamed_9("*")));
-        cfr_renamed_0 = new sprqie(cfr_renamed_114.cfr_renamed_1436(sprged.cfr_renamed_9("/")));
-        cfr_renamed_272 = new sprqie(cfr_renamed_114.cfr_renamed_1436(sprfxd.cfr_renamed_9(",")));
-        cfr_renamed_132 = new sprqie(cfr_renamed_114.cfr_renamed_1436(sprged.cfr_renamed_9("-")));
-        cfr_renamed_3 = new sprqie(cfr_renamed_114.cfr_renamed_1436(sprfxd.cfr_renamed_9(".")));
-        cfr_renamed_107 = new sprqie(cfr_renamed_114.cfr_renamed_1436(sprged.cfr_renamed_9("#")));
-        cfr_renamed_79 = new sprqie(cfr_renamed_114.cfr_renamed_1436(sprfxd.cfr_renamed_9(" ")));
-        cfr_renamed_93 = new sprqie(cfr_renamed_114.cfr_renamed_1436(sprged.cfr_renamed_9("7+")));
-        cfr_renamed_102 = new sprqie(cfr_renamed_114.cfr_renamed_1436(sprfxd.cfr_renamed_9("\u0006(")));
-        cfr_renamed_152 = new sprqie(cfr_renamed_114.cfr_renamed_1436(sprged.cfr_renamed_9("7)")));
-        cfr_renamed_2 = new sprqie(cfr_renamed_114.cfr_renamed_1436("13"));
-        cfr_renamed_88 = new sprqie(cfr_renamed_114.cfr_renamed_1436(sprfxd.cfr_renamed_9("\u0006-")));
-        cfr_renamed_137 = new sprqie(cfr_renamed_114.cfr_renamed_1436(sprged.cfr_renamed_9("7.")));
-        cfr_renamed_86 = new sprqie(cfr_renamed_114.cfr_renamed_1436(sprfxd.cfr_renamed_9("\u0006/")));
-        cfr_renamed_119 = new sprqie(cfr_renamed_114.cfr_renamed_1436(sprged.cfr_renamed_9("7,")));
-        cfr_renamed_4 = new sprqie(cfr_renamed_114.cfr_renamed_1436(sprfxd.cfr_renamed_9("\u0006!")));
-        cfr_renamed_145 = new sprqie(cfr_renamed_114.cfr_renamed_1436(sprged.cfr_renamed_9("7\"")));
-        cfr_renamed_1 = new sprqie(new sprtzd(sprfxd.cfr_renamed_9("\u00067\u00047\u00017\u00067\u00037\u00067\u0004(\u00067\u0005)\u0019+\u0019+")));
-    }
-
-    public String cfr_renamed_19() {
-        return this.cfr_renamed_96.cfr_renamed_19();
-    }
-
-    @Override
-    public sprvva cfr_renamed_119() {
-        return this.cfr_renamed_96;
-    }
+   @Override
+   public sprvva spr_u201C_/* $VF was: spr“ */() {
+      return this.spr_uFE3B_;
+   }
 }
-

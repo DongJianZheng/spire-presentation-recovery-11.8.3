@@ -1,63 +1,49 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
-
-import com.spire.presentation.packages.sprslo;
-import com.spire.presentation.packages.sprtea;
 
 @sprtea
 public class sprxmo {
-    public static final char cfr_renamed_951 = '/';
-    @sprtea
-    public static final String cfr_renamed_84 = "Sign_";
-    public static final String cfr_renamed_723 = "Signs";
-    public static final String cfr_renamed_1226 = "BaseLoc";
-    public static final String cfr_renamed_287 = ".";
-    @sprtea
-    public static final String cfr_renamed_724 = "Page_";
-    public static final String cfr_renamed_953 = "Doc_";
-    public static final String cfr_renamed_133 = "ofd";
-    public static final String cfr_renamed_185 = "DocumentRes.xml";
-    public static final String spr\ufe34 = "Document.xml";
-    public static String cfr_renamed_82;
-    public static final String cfr_renamed_126 = "Pages";
-    public static final String cfr_renamed_88 = "ofd:";
-    public static final char cfr_renamed_31 = ':';
-    public static final String cfr_renamed_272 = "http://www.ofdspec.org";
-    public static final String cfr_renamed_145 = "Attachments.xml";
-    public static final String cfr_renamed_114 = "OFD.xml";
-    @sprtea
-    public static final String cfr_renamed_96 = "PageRes.xml";
-    public static final String cfr_renamed_105 = "PublicRes.xml";
-    public static final String cfr_renamed_137 = "png";
-    @sprtea
-    public static final String cfr_renamed_79 = "Signature.xml";
-    @sprtea
-    public static final String cfr_renamed_107 = "Annotation.xml";
-    public static final String cfr_renamed_132 = "http://www.ofdspec.org/2016";
-    public static final String cfr_renamed_102 = "Annotations.xml";
-    @sprtea
-    public static final String cfr_renamed_93 = "Content.xml";
-    @sprtea
-    public static final String cfr_renamed_86 = "Seal.esl";
-    public static final String cfr_renamed_152 = "Res";
-    public static String cfr_renamed_112;
-    @sprtea
-    public static final String cfr_renamed_119 = "SignedValue.dat";
-    public static final String cfr_renamed_91 = "";
-    public static sprslo cfr_renamed_0;
-    public static final String cfr_renamed_1 = "OFD.xml";
-    @sprtea
-    public static final String cfr_renamed_2 = "Signatures.xml";
-    public static sprslo cfr_renamed_3;
-    public static final String cfr_renamed_4 = ".ttf";
-
-    static {
-        cfr_renamed_0 = new sprslo(cfr_renamed_133, cfr_renamed_132);
-        cfr_renamed_3 = new sprslo(cfr_renamed_91, cfr_renamed_132);
-        cfr_renamed_112 = "yyyy-MM-dd";
-        cfr_renamed_82 = "yyyy-MM-dd'T'hh:mm:ss";
-    }
+   public static final char spr_u232B_ = '/';
+   @sprtea
+   public static final String spr_u2339_ = "Sign_";
+   public static final String spr_u21A0_ = "Signs";
+   public static final String spr_u233B_ = "BaseLoc";
+   public static final String spr_u224C_ = ".";
+   @sprtea
+   public static final String spr_u232D_ = "Page_";
+   public static final String spr_u222E_ = "Doc_";
+   public static final String spr_u232C_ = "ofd";
+   public static final String spr_u224B_ = "DocumentRes.xml";
+   public static final String spr_uFE34_ = "Document.xml";
+   public static String spr_u2042_ = "yyyy-MM-dd'T'hh:mm:ss";
+   public static final String spr_u2030_ = "Pages";
+   public static final String spr_uFE3C_ = "ofd:";
+   public static final char spr_u2023_ = ':';
+   public static final String spr_u2013_ = "http://www.ofdspec.org";
+   public static final String spr_uFEFF__u2014_ = "Attachments.xml";
+   public static final String spr_u00AC_ = "OFD.xml";
+   @sprtea
+   public static final String spr_uFE3B_ = "PageRes.xml";
+   public static final String spr_u203B_ = "PublicRes.xml";
+   public static final String spr_u00A7_ = "png";
+   @sprtea
+   public static final String spr_u2046_ = "Signature.xml";
+   @sprtea
+   public static final String spr_u2122_ = "Annotation.xml";
+   public static final String spr_u2021_ = "http://www.ofdspec.org/2016";
+   public static final String spr_u2022_ = "Annotations.xml";
+   @sprtea
+   public static final String spr_u00AE_ = "Content.xml";
+   @sprtea
+   public static final String spr_u00A9_ = "Seal.esl";
+   public static final String spr_u2019_ = "Res";
+   public static String spr_u00B6_ = "yyyy-MM-dd";
+   @sprtea
+   public static final String spr_u201C_ = "SignedValue.dat";
+   public static final String spr_u2018_ = "";
+   public static sprslo spr_u2020_ = new sprslo("ofd", "http://www.ofdspec.org/2016");
+   public static final String spr_u2026_ = "OFD.xml";
+   @sprtea
+   public static final String spr_u203C_ = "Signatures.xml";
+   public static sprslo spr_u201D_ = new sprslo("", "http://www.ofdspec.org/2016");
+   public static final String spr_u2031_ = ".ttf";
 }
-

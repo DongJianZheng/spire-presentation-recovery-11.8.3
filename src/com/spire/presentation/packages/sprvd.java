@@ -1,31 +1,25 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprtqg;
-import com.spire.presentation.packages.sprvl;
 import java.security.SecureRandom;
 
 public interface sprvd {
-    public boolean cfr_renamed_7862();
+   boolean spr_u252C__u2013_/* $VF was: spr┬– */();
 
-    public sprvl cfr_renamed_2588(byte[] var1) throws sprtqg;
+   sprvl spr_u2542__u2013_/* $VF was: spr╂– */(byte[] abyte) throws sprtqg;
 
-    public sprvd cfr_renamed_7904();
+   sprvd spr_u244A__u2013_/* $VF was: spr⑊– */();
 
-    public sprvd cfr_renamed_7905(int var1, int var2);
+   sprvd spr_u21C6__u00AC_/* $VF was: spr⇆¬ */(int i, int j);
 
-    public sprvd cfr_renamed_7906(boolean var1);
+   sprvd spr_u2154__u2013_/* $VF was: spr⅔– */(boolean flag);
 
-    public int cfr_renamed_7855();
+   int spr_u2247__u2013_/* $VF was: spr≇– */();
 
-    public int cfr_renamed_593();
+   int spr_u250F_/* $VF was: spr┏ */();
 
-    public SecureRandom cfr_renamed_2794();
+   SecureRandom spr_u21C6__uFEFF__u2014_/* $VF was: spr⇆﻿— */();
 
-    public int cfr_renamed_7864();
+   int spr_u233E__u00AC_/* $VF was: spr⌾¬ */();
 
-    public sprvd cfr_renamed_7907();
+   sprvd spr_u2447__u00AC_/* $VF was: spr⑇¬ */();
 }
-

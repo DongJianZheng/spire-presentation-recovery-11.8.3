@@ -1,23 +1,18 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprrxh;
 import java.security.spec.DSAParameterSpec;
 import java.util.Map;
 import java.util.Set;
 import javax.crypto.spec.DHParameterSpec;
 
 public interface sprqw {
-    public DHParameterSpec cfr_renamed_1454(int var1);
+   DHParameterSpec spr_u222F__uFEFF__u2014_/* $VF was: spr∯﻿— */(int i);
 
-    public Map cfr_renamed_9167();
+   Map spr_u257C__u2013_/* $VF was: spr╼– */();
 
-    public sprrxh cfr_renamed_2312();
+   sprrxh spr_u2515__uFEFF__u2014_/* $VF was: spr┕﻿— */();
 
-    public Set cfr_renamed_9166();
+   Set spr_u2446__u00AC_/* $VF was: spr⑆¬ */();
 
-    public DSAParameterSpec cfr_renamed_9164(int var1);
+   DSAParameterSpec spr_u21A1__u2013_/* $VF was: spr↡– */(int i);
 }
-

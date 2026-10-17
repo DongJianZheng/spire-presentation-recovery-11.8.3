@@ -1,103 +1,91 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.spraa;
-import com.spire.presentation.packages.sprcyd;
-import com.spire.presentation.packages.sprdrd;
-import com.spire.presentation.packages.sprfse;
-import com.spire.presentation.packages.sprfya;
-import com.spire.presentation.packages.sprggb;
-import com.spire.presentation.packages.sprije;
-import com.spire.presentation.packages.sprlre;
-import com.spire.presentation.packages.sprolj;
-import com.spire.presentation.packages.sprpa;
-import com.spire.presentation.packages.sprpse;
-import com.spire.presentation.packages.sprrod;
-import com.spire.presentation.packages.sprsne;
-import com.spire.presentation.packages.sprtci;
-import com.spire.presentation.packages.spryvd;
-import com.spire.presentation.packages.sprza;
 import java.math.BigInteger;
 import java.util.ArrayList;
 import java.util.List;
 
 public class sprpsd {
-    private sprza cfr_renamed_2;
-    private List cfr_renamed_3;
-    private List cfr_renamed_4;
+   private sprza spr_u203C_;
+   private List spr_u201D_;
+   private List spr_u2031_ = new ArrayList();
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprpsd cfr_renamed_4423(sprcyd sprcyd2, BigInteger bigInteger) {
-        void arg1;
-        sprpsd sprpsd2 = this;
-        this.cfr_renamed_4.add(sprcyd2);
-        sprpsd2.cfr_renamed_3.add(arg1);
-        return sprpsd2;
-    }
+   public sprpsd spr_u2122__u21AE_/* $VF was: spr™↮ */(sprcyd sprcyd, BigInteger biginteger) {
+      this.spr_u2031_.add(sprcyd);
+      this.spr_u201D_.add(biginteger);
+      return this;
+   }
 
-    /*
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    public sprrod cfr_renamed_4424(spraa arg0) throws spryvd {
-        int n;
-        sprlre sprlre2 = new sprlre();
-        int n2 = n = 0;
-        while (n2 != this.cfr_renamed_4.size()) {
-            sprpa sprpa2;
-            sprcyd sprcyd2 = (sprcyd)this.cfr_renamed_4.get(n);
-            BigInteger bigInteger = (BigInteger)this.cfr_renamed_3.get(n);
-            sprije sprije2 = this.cfr_renamed_2.cfr_renamed_1572(sprcyd2.cfr_renamed_568().cfr_renamed_89());
-            if (sprije2 == null) {
-                throw new spryvd(sprtci.cfr_renamed_9("Y?T0U*\u001a8S0^~[2]1H7N6W~\\1H~^7];I*\u001a8H1W~I7]0[*O,_"));
-            }
-            try {
-                sprpa2 = arg0.cfr_renamed_578(sprije2);
-            }
-            catch (sprfya sprfya2) {
-                throw new spryvd(new StringBuilder().insert(0, sprolj.cfr_renamed_9("A\"U.X)\u00148[lW>Q-@)\u0014(]+Q?@v\u0014")).append(sprfya2.getMessage()).toString(), sprfya2);
-            }
-            sprdrd.cfr_renamed_4329(sprcyd2.cfr_renamed_568(), sprpa2.cfr_renamed_470());
-            sprlre2.cfr_renamed_49(new sprfse(sprpa2.cfr_renamed_580(), bigInteger));
-            n2 = ++n;
-        }
-        return new sprrod(sprsne.cfr_renamed_23(new sprpse(sprlre2)), this.cfr_renamed_2);
-    }
+   public sprrod spr_u2449__u21AE_/* $VF was: spr⑉↮ */(spraa spraa) throws spryvd {
+      sprlre sprlre = new sprlre();
 
-    public static String cfr_renamed_9(String s) {
-        int n = s.length();
-        int n2 = n - 1;
-        char[] cArray = new char[n];
-        int n3 = 5 << 4 ^ 4 << 1;
-        int cfr_ignored_0 = (3 ^ 5) << 4 ^ 1 << 1;
-        int n4 = n2;
-        int n5 = (3 ^ 5) << 3 ^ 2;
-        while (n4 >= 0) {
-            int n6 = n2--;
-            cArray[n6] = (char)(s.charAt(n6) ^ n5);
-            if (n2 < 0) break;
-            int n7 = n2--;
-            cArray[n7] = (char)(s.charAt(n7) ^ n3);
-            n4 = n2;
-        }
-        return new String(cArray);
-    }
+      int i;
+      for (int j = i = 0; j != this.spr_u2031_.size(); j = i) {
+         sprcyd sprcyd = (sprcyd)this.spr_u2031_.get(i);
+         BigInteger biginteger = (BigInteger)this.spr_u201D_.get(i);
+         sprije sprije;
+         if ((sprije = this.spr_u203C_.spr_u2516_/* $VF was: spr┖ */(sprcyd.spr_u2509__u201D_/* $VF was: spr┉” */().spr_u2518__u203B_/* $VF was: spr┘※ */())) == null) {
+            throw new spryvd(sprtci.spr_u2156__u201C_/* $VF was: spr⅖“ */("Y?T0U*\u001a8S0^~[2]1H7N6W~\\1H~^7];I*\u001a8H1W~I7]0[*O,_"));
+         }
 
-    public sprpsd() {
-        this(new sprggb());
-    }
+         sprpa sprpa;
+         try {
+            sprpa = spraa.spr_u2446_/* $VF was: spr⑆ */(sprije);
+         } catch (sprfya sprfya) {
+            throw new spryvd(
+               new StringBuilder()
+                  .insert(0, sprolj.spr_u2156__u201C_/* $VF was: spr⅖“ */("A\"U.X)\u00148[lW>Q-@)\u0014(]+Q?@v\u0014"))
+                  .append(sprfya.getMessage())
+                  .toString(),
+               sprfya
+            );
+         }
 
-    public sprpsd(sprza sprza2) {
-        sprpsd sprpsd2 = this;
-        sprpsd sprpsd3 = this;
-        sprpsd2.cfr_renamed_4 = new ArrayList();
-        sprpsd2.cfr_renamed_3 = new ArrayList();
-        sprpsd2.cfr_renamed_2 = sprza2;
-    }
+         sprdrd.spr_u322C__u20DD__u21AE_/* $VF was: spr㈬⃝↮ */(sprcyd.spr_u2509__u201D_/* $VF was: spr┉” */(), sprpa.spr_u233C_/* $VF was: spr⌼ */());
+         byte[] abyte = sprpa.spr_u2525_/* $VF was: spr┥ */();
+         i++;
+         sprlre.spr_u2557__u222B_/* $VF was: spr╗∫ */(new sprfse(abyte, biginteger));
+      }
+
+      return new sprrod(sprsne.spr_u2531__u201C_/* $VF was: spr┱“ */(new sprpse(sprlre)), this.spr_u203C_);
+   }
+
+   public static String spr_u2156__u201C_/* $VF was: spr⅖“ */(String s) {
+      int j1 = (3 ^ 5) << 4 ^ 1 << 1;
+      int k1 = (3 ^ 5) << 3 ^ 2;
+      int l1 = 5 << 4 ^ 4 << 1;
+      int i2 = s.length();
+      char[] achar1 = new char[i2];
+      boolean flag = true;
+      int j;
+      int l = j = i2 - 1;
+      char[] achar = achar1;
+      int k = l1;
+      j1 = l;
+      int i = k1;
+
+      while (j1 >= 0) {
+         k1 = j;
+         int i1 = s.charAt(j);
+         j--;
+         achar[k1] = (char)(i1 ^ i);
+         if (j < 0) {
+            break;
+         }
+
+         i1 = j--;
+         achar[i1] = (char)(s.charAt(i1) ^ k);
+         j1 = j;
+      }
+
+      return new String(achar);
+   }
+
+   public sprpsd() {
+      this(new sprggb());
+   }
+
+   public sprpsd(sprza sprza) {
+      this.spr_u201D_ = new ArrayList();
+      this.spr_u203C_ = sprza;
+   }
 }
-

@@ -1,28 +1,22 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprktc;
 import java.io.UnsupportedEncodingException;
 import java.util.Locale;
 
-public class sprsxc
-extends sprktc {
-    public sprsxc(String arg0, String arg1, String arg2, Object[] arg3) throws NullPointerException, UnsupportedEncodingException {
-        super(arg0, arg1, arg2, arg3);
-    }
+public class sprsxc extends sprktc {
+   public sprsxc(String s, String s1, String s2, Object[] aobject) throws NullPointerException, UnsupportedEncodingException {
+      super(s, s1, s2, aobject);
+   }
 
-    public String cfr_renamed_2538(Locale arg0) {
-        return this.cfr_renamed_2521(null, arg0, null);
-    }
+   public String spr_u2121__u2031_/* $VF was: spr℡‱ */(Locale locale) {
+      return this.spr_u2159__u2031_/* $VF was: spr⅙‱ */(null, locale, null);
+   }
 
-    public sprsxc(String arg0, String arg1) {
-        super(arg0, arg1);
-    }
+   public sprsxc(String s, String s1) {
+      super(s, s1);
+   }
 
-    public sprsxc(String arg0, String arg1, String arg2) throws NullPointerException, UnsupportedEncodingException {
-        super(arg0, arg1, arg2);
-    }
+   public sprsxc(String s, String s1, String s2) throws NullPointerException, UnsupportedEncodingException {
+      super(s, s1, s2);
+   }
 }
-

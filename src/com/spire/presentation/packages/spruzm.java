@@ -1,81 +1,69 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprcen;
-import com.spire.presentation.packages.sprddm;
-import com.spire.presentation.packages.sprfvg;
-import com.spire.presentation.packages.sproug;
-import com.spire.presentation.packages.sproze;
-import com.spire.presentation.packages.sprqqe;
-import com.spire.presentation.packages.sprrvm;
-import com.spire.presentation.packages.sprszm;
-import com.spire.presentation.packages.sprwpm;
-import com.spire.presentation.packages.sprxgf;
+public class spruzm extends sprqqe {
+   private final sproug spr_u203C_;
+   private final sprddm spr_u201D_;
+   private final sprwpm spr_u2031_;
 
-public class spruzm
-extends sprqqe {
-    private final sproug cfr_renamed_2;
-    private final sprddm cfr_renamed_3;
-    private final sprwpm cfr_renamed_4;
+   public static com.spire.presentation.packages.spruzm spr_u2531__u201C_(java.lang.Object arg0) {
+      boolean recoveredValue0 = (arg0 instanceof com.spire.presentation.packages.spruzm);
+      if ((recoveredValue0 ? 1 : 0) == 0) {
+         if (arg0 == null) {
+            return (com.spire.presentation.packages.spruzm)(null);
+         } else {
+            com.spire.presentation.packages.spruzm recoveredValue3 = new com.spire.presentation.packages.spruzm((com.spire.presentation.packages.sprszm)((com.spire.presentation.packages.sprszm.spr_u2531__u201C_((java.lang.Object)(arg0)))));
+            return (com.spire.presentation.packages.spruzm)(recoveredValue3);
+         }
+      } else {
+         com.spire.presentation.packages.spruzm recoveredValue4 = (com.spire.presentation.packages.spruzm)(arg0);
+         return (com.spire.presentation.packages.spruzm)(recoveredValue4);
+      }
+   }
 
-    public static spruzm cfr_renamed_23(Object arg0) {
-        if (arg0 instanceof spruzm) {
-            return (spruzm)arg0;
-        }
-        if (arg0 != null) {
-            return new spruzm(sprszm.cfr_renamed_23(arg0));
-        }
-        return null;
-    }
+   public sprwpm spr_u2021__u2503_/* $VF was: spr‡┃ */() {
+      return this.spr_u2031_;
+   }
 
-    public sprwpm cfr_renamed_9304() {
-        return this.cfr_renamed_4;
-    }
+   
 
-    /*
-     * WARNING - void declaration
-     */
-    private /* synthetic */ spruzm(sprszm sprszm2) {
-        void arg0;
-        spruzm spruzm2 = this;
-        void v1 = arg0;
-        this.cfr_renamed_3 = sprddm.cfr_renamed_23(v1.cfr_renamed_85(0));
-        spruzm2.cfr_renamed_4 = sprwpm.cfr_renamed_23(v1.cfr_renamed_85(1));
-        spruzm2.cfr_renamed_2 = sproug.cfr_renamed_23(sprszm2.cfr_renamed_85(2));
-    }
+   @Override
+   public sprxgf spr_u201C_/* $VF was: spr“ */() {
+      sprrvm sprrvm = new sprrvm(3);
+      sprrvm.spr_u2153__u2502_/* $VF was: spr⅓│ */(this.spr_u201D_);
+      sprrvm.spr_u2153__u2502_/* $VF was: spr⅓│ */(this.spr_u2031_);
+      sprrvm.spr_u2153__u2502_/* $VF was: spr⅓│ */(this.spr_u203C_);
+      return new sprcen(sprrvm);
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public spruzm(sprddm sprddm2, sprwpm sprwpm2, byte[] byArray) {
-        void arg2;
-        void arg0;
-        spruzm spruzm2 = this;
-        spruzm2.cfr_renamed_3 = arg0;
-        spruzm2.cfr_renamed_4 = sprwpm2;
-        spruzm spruzm3 = this;
-        spruzm2.cfr_renamed_2 = new sprfvg(sproze.cfr_renamed_158((byte[])arg2));
-    }
+   public sprddm spr_u2500__u21A0_/* $VF was: spr─↠ */() {
+      return this.spr_u201D_;
+   }
 
-    @Override
-    public sprxgf cfr_renamed_119() {
-        sprrvm sprrvm2;
-        sprrvm sprrvm3 = sprrvm2 = new sprrvm(3);
-        spruzm spruzm2 = this;
-        sprrvm2.cfr_renamed_5004(spruzm2.cfr_renamed_3);
-        sprrvm3.cfr_renamed_5004(spruzm2.cfr_renamed_4);
-        sprrvm3.cfr_renamed_5004(this.cfr_renamed_2);
-        return new sprcen(sprrvm2);
-    }
+   public byte[] spr_u2444_/* $VF was: spr⑄ */() {
+      return sproze.spr_u2592__u201D_/* $VF was: spr▒” */(this.spr_u203C_.spr_u222D__u21C6_/* $VF was: spr∭⇆ */());
+   }
 
-    public sprddm cfr_renamed_4202() {
-        return this.cfr_renamed_3;
-    }
 
-    public byte[] cfr_renamed_1472() {
-        return sproze.cfr_renamed_158(this.cfr_renamed_2.cfr_renamed_186());
-    }
+   private spruzm(com.spire.presentation.packages.sprszm arg0) {
+      super();
+      com.spire.presentation.packages.sprco recoveredValue0 = ((com.spire.presentation.packages.sprszm)(arg0)).spr_u2026__u222B_((int)(0));
+      com.spire.presentation.packages.sprddm recoveredValue1 = com.spire.presentation.packages.sprddm.spr_u2531__u201C_((java.lang.Object)(recoveredValue0));
+      this.spr_u201D_ = recoveredValue1;
+      com.spire.presentation.packages.sprco recoveredValue2 = ((com.spire.presentation.packages.sprszm)(arg0)).spr_u2026__u222B_((int)(1));
+      com.spire.presentation.packages.sprwpm recoveredValue3 = com.spire.presentation.packages.sprwpm.spr_u2531__u201C_((java.lang.Object)(recoveredValue2));
+      this.spr_u2031_ = recoveredValue3;
+      com.spire.presentation.packages.sprco recoveredValue4 = ((com.spire.presentation.packages.sprszm)(arg0)).spr_u2026__u222B_((int)(2));
+      com.spire.presentation.packages.sproug recoveredValue5 = com.spire.presentation.packages.sproug.spr_u2531__u201C_((java.lang.Object)(recoveredValue4));
+      this.spr_u203C_ = recoveredValue5;
+      return;
+   }
+
+   public spruzm(com.spire.presentation.packages.sprddm arg0, com.spire.presentation.packages.sprwpm arg1, byte[] arg2) {
+      super();
+      this.spr_u201D_ = arg0;
+      this.spr_u2031_ = arg1;
+      com.spire.presentation.packages.sprfvg recoveredValue2 = new com.spire.presentation.packages.sprfvg((byte[])((com.spire.presentation.packages.sproze.spr_u2592__u201D_((byte[])(arg2)))));
+      this.spr_u203C_ = recoveredValue2;
+      return;
+   }
 }
-

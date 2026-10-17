@@ -1,17 +1,13 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
 import java.math.BigInteger;
 
 public class sprmoh {
-    public final BigInteger cfr_renamed_3;
-    public final BigInteger cfr_renamed_4;
+   public final BigInteger spr_u201D_;
+   public final BigInteger spr_u2031_;
 
-    public sprmoh(BigInteger bigInteger, BigInteger bigInteger2) {
-        this.cfr_renamed_3 = bigInteger;
-        this.cfr_renamed_4 = bigInteger2;
-    }
+   public sprmoh(BigInteger biginteger, BigInteger biginteger1) {
+      this.spr_u201D_ = biginteger;
+      this.spr_u2031_ = biginteger1;
+   }
 }
-

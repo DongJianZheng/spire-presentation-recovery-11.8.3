@@ -1,23 +1,14 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprlb;
-import com.spire.presentation.packages.sprrlb;
-import com.spire.presentation.packages.sprwtb;
+public class sprilb implements sprlb {
+   public final sprwtb spr_u2031_;
 
-public class sprilb
-implements sprlb {
-    public final sprwtb cfr_renamed_4;
+   public sprilb(sprwtb sprwtb) {
+      this.spr_u2031_ = sprwtb;
+   }
 
-    public sprilb(sprwtb sprwtb2) {
-        this.cfr_renamed_4 = sprwtb2;
-    }
-
-    @Override
-    public sprrlb cfr_renamed_1797(sprrlb arg0) {
-        return arg0.cfr_renamed_1869(this.cfr_renamed_4);
-    }
+   @Override
+   public sprrlb spr_u233E__uFEFF__u2014_/* $VF was: spr⌾﻿— */(sprrlb sprrlb) {
+      return sprrlb.spr_u2541__u203C_/* $VF was: spr╁‼ */(this.spr_u2031_);
+   }
 }
-

@@ -1,84 +1,43 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprak;
-import com.spire.presentation.packages.sprbr;
-import com.spire.presentation.packages.sprdl;
-import com.spire.presentation.packages.sprfz;
-import com.spire.presentation.packages.sprgp;
-import com.spire.presentation.packages.sprnpl;
-import com.spire.presentation.packages.sprpnm;
-import com.spire.presentation.packages.sprsx;
-import com.spire.presentation.packages.sprwr;
 import java.util.ArrayList;
 import java.util.List;
 
 public class spruol {
-    public static final String cfr_renamed_126;
-    public static final String cfr_renamed_88;
-    public static final String cfr_renamed_31;
-    public static final String cfr_renamed_272;
-    public static final String cfr_renamed_145;
-    public static final String cfr_renamed_114;
-    public static final String cfr_renamed_96;
-    public static final String cfr_renamed_105;
-    public static final String cfr_renamed_137;
-    public static final String cfr_renamed_79;
-    public static final String cfr_renamed_107 = "1.3.6.1.4.1.188.7.1.1.2";
-    public static final String cfr_renamed_132 = "1.2.840.113533.7.66.10";
-    public final List cfr_renamed_102;
-    public sprak cfr_renamed_93;
-    public static final String cfr_renamed_86;
-    public static final String cfr_renamed_152;
-    public static final String cfr_renamed_112;
-    public static final String cfr_renamed_119;
-    public static final String cfr_renamed_91;
-    public static final String cfr_renamed_0;
-    public static final String cfr_renamed_1;
-    public static final String cfr_renamed_2;
-    public static final String cfr_renamed_3;
-    public sprpnm cfr_renamed_4;
+   public static final String spr_u2030_ = sprsx.spr_u201D_.spr_u2539__u2018_/* $VF was: spr┹‘ */();
+   public static final String spr_uFE3C_ = sprgp.spr_u201D_.spr_u2539__u2018_/* $VF was: spr┹‘ */();
+   public static final String spr_u2023_ = sprwr.spr_u224C_.spr_u2539__u2018_/* $VF was: spr┹‘ */();
+   public static final String spr_u2013_ = sprsx.spr_u2031_.spr_u2539__u2018_/* $VF was: spr┹‘ */();
+   public static final String spr_uFEFF__u2014_ = sprwr.spr_u2503_.spr_u2539__u2018_/* $VF was: spr┹‘ */();
+   public static final String spr_u00AC_ = sprsx.spr_u203C_.spr_u2539__u2018_/* $VF was: spr┹‘ */();
+   public static final String spr_uFE3B_ = sprsx.spr_u2026_.spr_u2539__u2018_/* $VF was: spr┹‘ */();
+   public static final String spr_u203B_ = sprwr.spr_u250B_.spr_u2539__u2018_/* $VF was: spr┹‘ */();
+   public static final String spr_u00A7_ = sprwr.spr_uFE3C_.spr_u2539__u2018_/* $VF was: spr┹‘ */();
+   public static final String spr_u2046_ = sprdl.spr_u252F_.spr_u2539__u2018_/* $VF was: spr┹‘ */();
+   public static final String spr_u2122_ = "1.3.6.1.4.1.188.7.1.1.2";
+   public static final String spr_u2021_ = "1.2.840.113533.7.66.10";
+   public final List spr_u2022_ = new ArrayList();
+   public sprak spr_u00AE_ = null;
+   public static final String spr_u00A9_ = sprbr.spr_u222F_.spr_u2539__u2018_/* $VF was: spr┹‘ */();
+   public static final String spr_u2019_ = sprwr.spr_u201D_.spr_u2539__u2018_/* $VF was: spr┹‘ */();
+   public static final String spr_u00B6_ = sprgp.spr_u2031_.spr_u2539__u2018_/* $VF was: spr┹‘ */();
+   public static final String spr_u201C_ = sprsx.spr_u2020_.spr_u2539__u2018_/* $VF was: spr┹‘ */();
+   public static final String spr_u2018_ = sprdl.spr_u251F_.spr_u2539__u2018_/* $VF was: spr┹‘ */();
+   public static final String spr_u2020_ = sprwr.spr_u232D_.spr_u2539__u2018_/* $VF was: spr┹‘ */();
+   public static final String spr_u2026_ = sprsx.spr_u2018_.spr_u2539__u2018_/* $VF was: spr┹‘ */();
+   public static final String spr_u203C_ = sprdl.spr_u2019_.spr_u2539__u2018_/* $VF was: spr┹‘ */();
+   public static final String spr_u201D_ = sprbr.spr_uFE3B_.spr_u2539__u2018_/* $VF was: spr┹‘ */();
+   public sprpnm spr_u2031_;
 
-    static {
-        cfr_renamed_79 = sprdl.cfr_renamed_2797.cfr_renamed_19();
-        cfr_renamed_91 = sprdl.cfr_renamed_1479.cfr_renamed_19();
-        cfr_renamed_137 = sprwr.cfr_renamed_88.cfr_renamed_19();
-        cfr_renamed_145 = sprwr.cfr_renamed_1223.cfr_renamed_19();
-        cfr_renamed_0 = sprwr.cfr_renamed_724.cfr_renamed_19();
-        cfr_renamed_114 = sprsx.cfr_renamed_2.cfr_renamed_19();
-        cfr_renamed_96 = sprsx.cfr_renamed_1.cfr_renamed_19();
-        cfr_renamed_272 = sprsx.cfr_renamed_4.cfr_renamed_19();
-        cfr_renamed_112 = sprgp.cfr_renamed_4.cfr_renamed_19();
-        cfr_renamed_2 = sprdl.cfr_renamed_152.cfr_renamed_19();
-        cfr_renamed_105 = sprwr.cfr_renamed_136.cfr_renamed_19();
-        cfr_renamed_31 = sprwr.cfr_renamed_287.cfr_renamed_19();
-        cfr_renamed_152 = sprwr.cfr_renamed_3.cfr_renamed_19();
-        cfr_renamed_1 = sprsx.cfr_renamed_91.cfr_renamed_19();
-        cfr_renamed_119 = sprsx.cfr_renamed_0.cfr_renamed_19();
-        cfr_renamed_126 = sprsx.cfr_renamed_3.cfr_renamed_19();
-        cfr_renamed_88 = sprgp.cfr_renamed_3.cfr_renamed_19();
-        cfr_renamed_86 = sprbr.cfr_renamed_725.cfr_renamed_19();
-        cfr_renamed_3 = sprbr.cfr_renamed_96.cfr_renamed_19();
-    }
+   public void spr_u215F__u2339_/* $VF was: spr⅟⌹ */(sprak sprak) {
+      this.spr_u00AE_ = sprak;
+   }
 
-    public spruol() {
-        spruol spruol2 = this;
-        this.cfr_renamed_102 = new ArrayList();
-        this.cfr_renamed_93 = null;
-    }
+   public void spr_u257C__u233A_/* $VF was: spr╼⌺ */(sprfz sprfz) {
+      this.spr_u2022_.add(sprfz);
+   }
 
-    public void cfr_renamed_10802(sprak arg0) {
-        this.cfr_renamed_93 = arg0;
-    }
-
-    public void cfr_renamed_10803(sprfz arg0) {
-        this.cfr_renamed_102.add(arg0);
-    }
-
-    public void cfr_renamed_10804(sprnpl arg0) {
-        this.cfr_renamed_4 = arg0.cfr_renamed_568();
-    }
+   public void spr_u00A7__u233B_/* $VF was: spr§⌻ */(sprnpl sprnpl) {
+      this.spr_u2031_ = sprnpl.spr_u2509__u201D_/* $VF was: spr┉” */();
+   }
 }
-

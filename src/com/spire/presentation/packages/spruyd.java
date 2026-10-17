@@ -1,35 +1,22 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
 import java.io.IOException;
 
-public class spruyd
-extends IOException {
-    private final Throwable cfr_renamed_4;
+public class spruyd extends IOException {
+   private final Throwable spr_u2031_;
 
-    /*
-     * WARNING - void declaration
-     */
-    public spruyd(String string, Throwable throwable) {
-        super((String)arg0);
-        void arg0;
-        this.cfr_renamed_4 = throwable;
-    }
+   public spruyd(String s, Throwable throwable) {
+      super(s);
+      this.spr_u2031_ = throwable;
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public spruyd(String string) {
-        super((String)arg0);
-        void arg0;
-        this.cfr_renamed_4 = null;
-    }
+   public spruyd(String s) {
+      super(s);
+      this.spr_u2031_ = null;
+   }
 
-    @Override
-    public Throwable getCause() {
-        return this.cfr_renamed_4;
-    }
+   @Override
+   public Throwable getCause() {
+      return this.spr_u2031_;
+   }
 }
-

@@ -1,68 +1,45 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprbwe;
-import com.spire.presentation.packages.spreoe;
-import com.spire.presentation.packages.sprerd;
-import com.spire.presentation.packages.sprfa;
-import com.spire.presentation.packages.sprhvd;
-import com.spire.presentation.packages.sprlqd;
-import com.spire.presentation.packages.sprnte;
-import com.spire.presentation.packages.sprpjc;
-import com.spire.presentation.packages.sprtoba;
-import com.spire.presentation.packages.sprua;
 import java.io.ByteArrayInputStream;
 import java.io.IOException;
 
 public class sprayd {
-    private sprbwe cfr_renamed_3;
-    private sprnte cfr_renamed_4;
+   private sprbwe spr_u201D_;
+   private sprnte spr_u2031_;
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprayd(sprnte sprnte2) {
-        void arg0;
-        sprayd sprayd2 = this;
-        sprayd2.cfr_renamed_4 = arg0;
-        sprayd2.cfr_renamed_3 = sprbwe.cfr_renamed_23(sprnte2.cfr_renamed_480());
-    }
+   public sprayd(sprnte sprnte) {
+      this.spr_u2031_ = sprnte;
+      this.spr_u201D_ = sprbwe.spr_u2531__u201C_/* $VF was: spr┱“ */(sprnte.spr_uFE34__uFEFF__u2014_/* $VF was: spr︴﻿— */());
+   }
 
-    public sprnte cfr_renamed_568() {
-        return this.cfr_renamed_4;
-    }
+   public sprnte spr_u2509__u201D_/* $VF was: spr┉” */() {
+      return this.spr_u2031_;
+   }
 
-    /*
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    public sprhvd cfr_renamed_4179(sprua arg0) throws sprlqd {
-        try {
-            spreoe spreoe2 = this.cfr_renamed_3.cfr_renamed_4172();
-            sprfa sprfa2 = arg0.cfr_renamed_578(spreoe2.cfr_renamed_4173());
-            ByteArrayInputStream byteArrayInputStream = new ByteArrayInputStream(spreoe2.cfr_renamed_4178().cfr_renamed_186());
-            return new sprhvd(spreoe2.cfr_renamed_696(), sprfa2.cfr_renamed_1447(byteArrayInputStream));
-        }
-        catch (Exception exception) {
-            throw new sprlqd(new StringBuilder().insert(0, sprtoba.cfr_renamed_9("!a5m8jt{;/7}1n jt| }1n95t")).append(exception.getMessage()).toString(), exception);
-        }
-    }
+   public sprhvd spr_u2444__u21A0_/* $VF was: spr⑄↠ */(sprua sprua) throws sprlqd {
+      try {
+         spreoe spreoe = this.spr_u201D_.spr_u233E__u222B_/* $VF was: spr⌾∫ */();
+         sprfa sprfa = sprua.spr_u2446_/* $VF was: spr⑆ */(spreoe.spr_u252A__u21A1_/* $VF was: spr┪↡ */());
+         ByteArrayInputStream bytearrayinputstream = new ByteArrayInputStream(spreoe.spr_u2586__u222B_/* $VF was: spr▆∫ */().spr_u222D__u21C6_/* $VF was: spr∭⇆ */());
+         return new sprhvd(spreoe.spr_u322C__u20DD__uFEFF__u2014_/* $VF was: spr㈬⃝﻿— */(), sprfa.spr_u2508_/* $VF was: spr┈ */(bytearrayinputstream));
+      } catch (Exception exception) {
+         throw new sprlqd(
+            new StringBuilder().insert(0, sprtoba.spr_u2156__u201C_/* $VF was: spr⅖“ */("!a5m8jt{;/7}1n jt| }1n95t")).append(exception.getMessage()).toString(), exception
+         );
+      }
+   }
 
-    /*
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    public byte[] cfr_renamed_1450(sprua arg0) throws sprlqd {
-        try {
-            return sprerd.cfr_renamed_4002(this.cfr_renamed_4179(arg0).cfr_renamed_4004());
-        }
-        catch (IOException iOException) {
-            throw new sprlqd(new StringBuilder().insert(0, sprpjc.cfr_renamed_9("\rK\u0019G\u0014@XQ\u0017\u0005\bD\nV\u001d\u0005\u0011K\f@\nK\u0019IXV\fW\u001dD\u0015\u001fX")).append(iOException.getMessage()).toString(), iOException);
-        }
-    }
+   public byte[] spr_u2528__u21A1_/* $VF was: spr┨↡ */(sprua sprua) throws sprlqd {
+      try {
+         return sprerd.spr_u2550__u21A1_/* $VF was: spr═↡ */(this.spr_u2444__u21A0_/* $VF was: spr⑄↠ */(sprua).spr_u232D__u21A0_/* $VF was: spr⌭↠ */());
+      } catch (IOException ioexception) {
+         throw new sprlqd(
+            new StringBuilder()
+               .insert(0, sprpjc.spr_u2156__u201C_/* $VF was: spr⅖“ */("\rK\u0019G\u0014@XQ\u0017\u0005\bD\nV\u001d\u0005\u0011K\f@\nK\u0019IXV\fW\u001dD\u0015\u001fX"))
+               .append(ioexception.getMessage())
+               .toString(),
+            ioexception
+         );
+      }
+   }
 }
-

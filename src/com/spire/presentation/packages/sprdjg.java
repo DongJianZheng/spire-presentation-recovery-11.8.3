@@ -1,29 +1,19 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprddm;
-import com.spire.presentation.packages.sprej;
-import com.spire.presentation.packages.sprkqg;
-import com.spire.presentation.packages.sprpd;
-import com.spire.presentation.packages.spryj;
+public class sprdjg implements spryj {
+   private sprej spr_u2031_;
 
-public class sprdjg
-implements spryj {
-    private sprej cfr_renamed_4;
+   public sprdjg(sprej sprej) {
+      this.spr_u2031_ = sprej;
+   }
 
-    public sprdjg(sprej sprej2) {
-        this.cfr_renamed_4 = sprej2;
-    }
+   @Override
+   public sprpd spr_u2013__u00AC_/* $VF was: spr–¬ */(sprddm sprddm) {
+      return new sprkqg(this, sprddm);
+   }
 
-    public static /* synthetic */ sprej cfr_renamed_7422(sprdjg arg0) {
-        return arg0.cfr_renamed_4;
-    }
 
-    @Override
-    public sprpd cfr_renamed_5279(sprddm arg0) {
-        return new sprkqg(this, arg0);
+    public static  sprej spr_u2031__u2327_(sprdjg arg0) {
+        return arg0.spr_u2031_;
     }
 }
-

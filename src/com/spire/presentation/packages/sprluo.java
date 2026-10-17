@@ -1,41 +1,37 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprcop;
-import com.spire.presentation.packages.sprfzo;
-import com.spire.presentation.packages.sprivo;
-import com.spire.presentation.packages.sprtea;
 import java.util.Iterator;
 
 @sprtea
 public class sprluo {
-    public static boolean cfr_renamed_17069(int arg0, sprfzo arg1) {
-        return arg1.cfr_renamed_17085(arg0);
-    }
+   public static boolean spr_u2103__u2515_/* $VF was: spr℃┕ */(int i, sprfzo sprfzo) {
+      return sprfzo.spr_u232D__u2524_/* $VF was: spr⌭┤ */(i);
+   }
 
-    public static boolean cfr_renamed_17086(String arg0, sprfzo arg1) {
-        Iterator iterator = new sprcop(arg0).iterator();
-        while (iterator.hasNext()) {
-            if (!sprluo.cfr_renamed_17068((Integer)iterator.next(), arg1)) continue;
-            return true;
-        }
-        return false;
-    }
+   public static boolean spr_u00A9__u2516_/* $VF was: spr©┖ */(String s, sprfzo sprfzo) {
+      Iterator iterator = new sprcop(s).iterator();
 
-    public static boolean cfr_renamed_17068(int arg0, sprfzo arg1) {
-        if (arg1 == null) {
-            return false;
-        }
-        sprivo sprivo2 = arg1.cfr_renamed_13027().cfr_renamed_576(arg0);
-        if (sprivo2 == null) {
+      while (iterator.hasNext()) {
+         if (spr_u2155__u2519_/* $VF was: spr⅕┙ */((Integer)iterator.next(), sprfzo)) {
             return true;
-        }
-        if (arg1.cfr_renamed_13027().cfr_renamed_15092() == null) {
-            return false;
-        }
-        return sprivo2.cfr_renamed_13076() == arg1.cfr_renamed_13027().cfr_renamed_15092().cfr_renamed_13076();
-    }
+         }
+      }
+
+      return false;
+   }
+
+   public static boolean spr_u2155__u2519_/* $VF was: spr⅕┙ */(int i, sprfzo sprfzo) {
+      if (sprfzo == null) {
+         return false;
+      } else {
+         sprivo sprivo;
+         if ((sprivo = sprfzo.spr_u2440__u2506_/* $VF was: spr⑀┆ */().spr_u2534_/* $VF was: spr┴ */(i)) == null) {
+            return true;
+         } else {
+            return sprfzo.spr_u2440__u2506_/* $VF was: spr⑀┆ */().spr_u25D0__u251C_/* $VF was: spr◐├ */() == null
+               ? false
+               : sprivo.spr_u2520__u2507_/* $VF was: spr┠┇ */() == sprfzo.spr_u2440__u2506_/* $VF was: spr⑀┆ */().spr_u25D0__u251C_/* $VF was: spr◐├ */().spr_u2520__u2507_/* $VF was: spr┠┇ */();
+         }
+      }
+   }
 }
-

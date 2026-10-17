@@ -1,15 +1,5 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprd;
-import com.spire.presentation.packages.sprerz;
-import com.spire.presentation.packages.spriwa;
-import com.spire.presentation.packages.sprksa;
-import com.spire.presentation.packages.sprlyja;
-import com.spire.presentation.packages.sproqa;
-import com.spire.presentation.packages.sprwua;
 import java.io.IOException;
 import java.io.InputStream;
 import java.security.SecureRandom;
@@ -17,95 +7,109 @@ import java.util.ArrayList;
 import java.util.Collections;
 
 public class sprhpa {
-    private static volatile boolean cfr_renamed_3;
-    private static volatile boolean cfr_renamed_4;
+   private static volatile boolean spr_u201D_;
+   private static volatile boolean spr_u2031_;
 
-    public static byte[] cfr_renamed_704(InputStream arg0, int arg1) throws IOException {
-        byte[] byArray = new byte[arg1];
-        if (arg0.read(byArray) != byArray.length) {
-            throw new IOException(sprerz.cfr_renamed_9("&}\u001c2\r|\u0007g\u000fzHp\u0011f\raHf\u00072\u001aw\tvF"));
-        }
-        return byArray;
-    }
+   public static byte[] spr_u201D__u2020_/* $VF was: spr”† */(InputStream inputstream, int i) throws IOException {
+      byte[] abyte1 = new byte[i];
+      boolean flag = true;
+      byte[] abyte = abyte1;
+      if (inputstream.read(abyte) != abyte.length) {
+         throw new IOException(sprerz.spr_u2156__u201C_/* $VF was: spr⅖“ */("&}\u001c2\r|\u0007g\u000fzHp\u0011f\raHf\u00072\u001aw\tvF"));
+      } else {
+         return abyte;
+      }
+   }
 
-    public static int cfr_renamed_705(int arg0, int arg1, int arg2) {
-        int n;
-        int n2 = 1;
-        int n3 = n = 0;
-        while (n3 < arg1) {
-            n2 = n2 * arg0 % arg2;
-            n3 = ++n;
-        }
-        return n2;
-    }
+   public static int spr_u25A1__u2020_/* $VF was: spr□† */(int i, int j, int k) {
+      int l = 1;
 
-    public static int[] cfr_renamed_706(int arg0, int arg1, int arg2, SecureRandom arg3) {
-        int n;
-        int n2;
-        Integer n3 = spriwa.cfr_renamed_279(1);
-        Integer n4 = spriwa.cfr_renamed_279(-1);
-        Integer n5 = spriwa.cfr_renamed_279(0);
-        ArrayList<Integer> arrayList = new ArrayList<Integer>();
-        int n6 = n2 = 0;
-        while (n6 < arg1) {
-            arrayList.add(n3);
-            n6 = ++n2;
-        }
-        int n7 = n2 = 0;
-        while (n7 < arg2) {
-            arrayList.add(n4);
-            n7 = ++n2;
-        }
-        ArrayList<Integer> arrayList2 = arrayList;
-        while (arrayList2.size() < arg0) {
-            ArrayList<Integer> arrayList3 = arrayList;
-            arrayList2 = arrayList3;
-            arrayList3.add(n5);
-        }
-        Collections.shuffle(arrayList, arg3);
-        int[] nArray = new int[arg0];
-        int n8 = n = 0;
-        while (n8 < arg0) {
-            int n9 = n++;
-            nArray[n9] = (Integer)arrayList.get(n9);
-            n8 = n;
-        }
-        return nArray;
-    }
+      int i1;
+      for (int j1 = i1 = 0; j1 < j; j1 = i1) {
+         j1 = l * i;
+         i1++;
+         l = j1 % k;
+      }
 
-    public static sprd cfr_renamed_707(int arg0, int arg1, int arg2, boolean arg3, SecureRandom arg4) {
-        if (arg3) {
-            return sproqa.cfr_renamed_708(arg0, arg1, arg2, arg4);
-        }
-        return sprwua.cfr_renamed_708(arg0, arg1, arg2, arg4);
-    }
+      return l;
+   }
 
-    public static boolean cfr_renamed_709() {
-        if (!cfr_renamed_4) {
-            String string = System.getProperty(sprlyja.cfr_renamed_9(",]mO1M+"));
-            String string2 = System.getProperty(sprerz.cfr_renamed_9("\u001bg\u0006<\t`\u000bzFv\tf\t<\u0005}\fw\u0004"));
-            cfr_renamed_3 = sprlyja.cfr_renamed_9("\"C'\u0018w").equals(string) || sprerz.cfr_renamed_9("jP$7$\\").equals(string) || sprlyja.cfr_renamed_9("3^ \u0018w").equals(string) || sprerz.cfr_renamed_9("$\\").equals(string2);
-            cfr_renamed_4 = true;
-        }
-        return cfr_renamed_3;
-    }
+   public static int[] spr_u2530__u2021_/* $VF was: spr┰‡ */(int i, int j, int k, SecureRandom securerandom) {
+      Integer integer = spriwa.spr_u2449__u201D_/* $VF was: spr⑉” */(1);
+      Integer integer1 = spriwa.spr_u2449__u201D_/* $VF was: spr⑉” */(-1);
+      Integer integer2 = spriwa.spr_u2449__u201D_/* $VF was: spr⑉” */(0);
+      ArrayList arraylist = new ArrayList();
 
-    public static long cfr_renamed_710(long arg0, int arg1, long arg2) {
-        int n;
-        long l = 1L;
-        int n2 = n = 0;
-        while (n2 < arg1) {
-            l = l * arg0 % arg2;
-            n2 = ++n;
-        }
-        return l;
-    }
+      int l;
+      for (int l1 = l = 0; l1 < j; l1 = l) {
+         l++;
+         arraylist.add(integer);
+      }
 
-    public static int cfr_renamed_711(int arg0, int arg1) {
-        if ((arg0 %= arg1) < 0) {
-            arg0 += arg1;
-        }
-        return sprksa.cfr_renamed_712((int)arg0, (int)arg1).cfr_renamed_4;
-    }
+      for (int j1 = l = 0; j1 < k; j1 = l) {
+         l++;
+         arraylist.add(integer1);
+      }
+
+      ArrayList arraylist1 = arraylist;
+
+      while (arraylist1.size() < i) {
+         arraylist1 = arraylist;
+         arraylist.add(integer2);
+      }
+
+      Collections.shuffle(arraylist, securerandom);
+      int[] aint1 = new int[i];
+      int j2 = 1;
+      int[] aint = aint1;
+
+      int i1;
+      for (int k1 = i1 = 0; k1 < i; k1 = i1) {
+         int i2 = i1;
+         j2 = (Integer)arraylist.get(i1);
+         i1++;
+         aint[i2] = j2;
+      }
+
+      return aint;
+   }
+
+   public static sprd spr_u233A__u2020_/* $VF was: spr⌺† */(int i, int j, int k, boolean l, SecureRandom securerandom) {
+      return l ? sproqa.spr_u2440__u2020_/* $VF was: spr⑀† */(i, j, k, securerandom) : sprwua.spr_u2440__u2020_/* $VF was: spr⑀† */(i, j, k, securerandom);
+   }
+
+   public static boolean spr_u250C__u2020_/* $VF was: spr┌† */() {
+      if (!spr_u2031_) {
+         String s = System.getProperty(sprlyja.spr_u2156__u201C_/* $VF was: spr⅖“ */(",]mO1M+"));
+         String s1 = System.getProperty(sprerz.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u001bg\u0006<\t`\u000bzFv\tf\t<\u0005}\fw\u0004"));
+         spr_u201D_ = sprlyja.spr_u2156__u201C_/* $VF was: spr⅖“ */("\"C'\u0018w").equals(s)
+            || sprerz.spr_u2156__u201C_/* $VF was: spr⅖“ */("jP$7$\\").equals(s)
+            || sprlyja.spr_u2156__u201C_/* $VF was: spr⅖“ */("3^ \u0018w").equals(s)
+            || sprerz.spr_u2156__u201C_/* $VF was: spr⅖“ */("$\\").equals(s1);
+         spr_u2031_ = true;
+      }
+
+      return spr_u201D_;
+   }
+
+   public static long spr_u3027__u201D_/* $VF was: spr〧” */(long i, int j, long k) {
+      long l = 1L;
+
+      int i1;
+      for (int k1 = i1 = 0; k1 < j; k1 = i1) {
+         long j1 = l * i;
+         i1++;
+         l = j1 % k;
+      }
+
+      return l;
+   }
+
+   public static int spr_u2030__u201D_/* $VF was: spr‰” */(int i, int j) {
+      if ((i = i % j) < 0) {
+         i += j;
+      }
+
+      return sprksa.spr_u222E__u2020_/* $VF was: spr∮† */(i, j).spr_u2031_;
+   }
 }
-

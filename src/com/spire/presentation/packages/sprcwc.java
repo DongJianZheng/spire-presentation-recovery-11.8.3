@@ -1,30 +1,21 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
 import java.io.IOException;
 
-public class sprcwc
-extends IOException {
-    private Throwable cfr_renamed_4;
+public class sprcwc extends IOException {
+   private Throwable spr_u2031_;
 
-    public sprcwc(String arg0) {
-        super(arg0);
-    }
+   public sprcwc(String s) {
+      super(s);
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprcwc(String string, Throwable throwable) {
-        super((String)arg0);
-        void arg0;
-        this.cfr_renamed_4 = throwable;
-    }
+   public sprcwc(String s, Throwable throwable) {
+      super(s);
+      this.spr_u2031_ = throwable;
+   }
 
-    @Override
-    public Throwable getCause() {
-        return this.cfr_renamed_4;
-    }
+   @Override
+   public Throwable getCause() {
+      return this.spr_u2031_;
+   }
 }
-

@@ -1,107 +1,100 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprntc;
-import com.spire.presentation.packages.sprnuia;
-import com.spire.presentation.packages.sprqtha;
-import com.spire.presentation.packages.spryad;
-import com.spire.presentation.packages.sprzsc;
 import java.io.IOException;
 import java.io.InputStream;
 import java.io.OutputStream;
 
 public class sprevc {
-    public Object cfr_renamed_3;
-    public short cfr_renamed_4;
+   public Object spr_u201D_;
+   public short spr_u2031_;
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprevc(short s, Object object) {
-        void arg0;
-        void arg1;
-        if (!sprevc.cfr_renamed_3074(s, arg1)) {
-            throw new IllegalArgumentException(sprqtha.cfr_renamed_9(" &b%r1t  tn'':h '5itn:t f:d1';ats<btd;u&b7sts-w1"));
-        }
-        this.cfr_renamed_4 = arg0;
-        this.cfr_renamed_3 = arg1;
-    }
+   public sprevc(short i, Object object) {
+      if (!spr_u2509__uFE3B_/* $VF was: spr┉︻ */((short)i, object)) {
+         throw new IllegalArgumentException(sprqtha.spr_u2156__u201C_/* $VF was: spr⅖“ */(" &b%r1t  tn'':h '5itn:t f:d1';ats<btd;u&b7sts-w1"));
+      }
 
-    public short cfr_renamed_3258() {
-        return this.cfr_renamed_4;
-    }
+      this.spr_u2031_ = (short)i;
+      this.spr_u201D_ = object;
+   }
 
-    /*
-     * Enabled aggressive block sorting
-     */
-    public static boolean cfr_renamed_3074(short arg0, Object arg1) {
-        switch (arg0) {
-            case 1: {
-                return arg1 instanceof sprntc;
-            }
-        }
-        throw new IllegalArgumentException(sprnuia.cfr_renamed_9("0DcVcBdcnGr\u00107^d\u0017vY7ByDbGgXeCrS7Av[bR"));
-    }
+   public short spr_u233B__uFE3B_/* $VF was: spr⌻︻ */() {
+      return this.spr_u2031_;
+   }
 
-    public static String cfr_renamed_9(String s) {
-        int n = s.length();
-        int n2 = n - 1;
-        char[] cArray = new char[n];
-        int n3 = 1 << 3;
-        int cfr_ignored_0 = 5 << 4 ^ (3 ^ 5) << 1;
-        int n4 = n2;
-        int n5 = (3 ^ 5) << 4 ^ 5 << 1;
-        while (n4 >= 0) {
-            int n6 = n2--;
-            cArray[n6] = (char)(s.charAt(n6) ^ n5);
-            if (n2 < 0) break;
-            int n7 = n2--;
-            cArray[n7] = (char)(s.charAt(n7) ^ n3);
-            n4 = n2;
-        }
-        return new String(cArray);
-    }
+   public static boolean spr_u2509__uFE3B_/* $VF was: spr┉︻ */(short i, Object object) {
+      switch (i) {
+         case 1:
 
-    public sprntc cfr_renamed_3259() {
-        if (!sprevc.cfr_renamed_3074((short)1, this.cfr_renamed_3)) {
-            throw new IllegalStateException(sprqtha.cfr_renamed_9("su1v!b'ss'=tti;stf:'\u001bD\u0007W\u0007s5s!t\u0006b%r1t "));
-        }
-        return (sprntc)this.cfr_renamed_3;
-    }
+            return object instanceof sprntc;
+         default:
+            throw new IllegalArgumentException(sprnuia.spr_u2156__u201C_/* $VF was: spr⅖“ */("0DcVcBdcnGr\u00107^d\u0017vY7ByDbGgXeCrS7Av[bR"));
+      }
+   }
 
-    /*
-     * Enabled aggressive block sorting
-     */
-    public void cfr_renamed_2623(OutputStream arg0) throws IOException {
-        sprevc sprevc2 = this;
-        sprzsc.cfr_renamed_2676(sprevc2.cfr_renamed_4, arg0);
-        switch (sprevc2.cfr_renamed_4) {
-            case 1: {
-                ((sprntc)this.cfr_renamed_3).cfr_renamed_2623(arg0);
-                return;
-            }
-        }
-        throw new spryad(80);
-    }
+   public static String spr_u2156__u201C_/* $VF was: spr⅖“ */(String s) {
+      int j1 = 5 << 4 ^ (3 ^ 5) << 1;
+      int k1 = (3 ^ 5) << 4 ^ 5 << 1;
+      int l1 = 1 << 3;
+      int i2 = s.length();
+      char[] achar1 = new char[i2];
+      boolean flag = true;
+      int j;
+      int l = j = i2 - 1;
+      char[] achar = achar1;
+      int k = l1;
+      j1 = l;
+      int i = k1;
 
-    /*
-     * Enabled aggressive block sorting
-     */
-    public static sprevc cfr_renamed_2661(InputStream arg0) throws IOException {
-        short s = sprzsc.cfr_renamed_2630(arg0);
-        switch (s) {
-            case 1: {
-                sprntc sprntc2 = sprntc.cfr_renamed_2661(arg0);
-                return new sprevc(s, sprntc2);
-            }
-        }
-        throw new spryad(50);
-    }
+      while (j1 >= 0) {
+         k1 = j;
+         int i1 = s.charAt(j);
+         j--;
+         achar[k1] = (char)(i1 ^ i);
+         if (j < 0) {
+            break;
+         }
 
-    public Object cfr_renamed_3260() {
-        return this.cfr_renamed_3;
-    }
+         i1 = j--;
+         achar[i1] = (char)(s.charAt(i1) ^ k);
+         j1 = j;
+      }
+
+      return new String(achar);
+   }
+
+   public sprntc spr_u2103__uFE34_/* $VF was: spr℃︴ */() {
+      if (!spr_u2509__uFE3B_/* $VF was: spr┉︻ */((short)1, this.spr_u201D_)) {
+         throw new IllegalStateException(sprqtha.spr_u2156__u201C_/* $VF was: spr⅖“ */("su1v!b'ss'=tti;stf:'\u001bD\u0007W\u0007s5s!t\u0006b%r1t "));
+      } else {
+         return (sprntc)this.spr_u201D_;
+      }
+   }
+
+   public void spr_u251C__u2023_/* $VF was: spr├‣ */(OutputStream outputstream) throws IOException {
+      sprzsc.spr_u2159__u2023_/* $VF was: spr⅙‣ */(this.spr_u2031_, outputstream);
+      switch (this.spr_u2031_) {
+         case 1:
+
+            ((sprntc)this.spr_u201D_).spr_u251C__u2023_/* $VF was: spr├‣ */(outputstream);
+            return;
+         default:
+            throw new spryad((short)80);
+      }
+   }
+
+   public static sprevc spr_u2592__uFE34_/* $VF was: spr▒︴ */(InputStream inputstream) throws IOException {
+      short short1;
+      switch (short1 = sprzsc.spr_u2327__u2023_/* $VF was: spr⌧‣ */(inputstream)) {
+         case 1:
+
+            sprntc sprntc = com.spire.presentation.packages.sprntc.spr_u2592__uFE34_/* $VF was: spr▒︴ */(inputstream);
+            return new sprevc(short1, sprntc);
+         default:
+            throw new spryad((short)50);
+      }
+   }
+
+   public Object spr_u2030__uFE3B_/* $VF was: spr‰︻ */() {
+      return this.spr_u201D_;
+   }
 }
-

@@ -1,76 +1,66 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprabi;
-import com.spire.presentation.packages.sprdz;
-import com.spire.presentation.packages.sprnco;
-import com.spire.presentation.packages.sprrzn;
-import com.spire.presentation.packages.sprtea;
-import com.spire.presentation.packages.sprtkc;
-import com.spire.presentation.packages.sprvrx;
-import com.spire.presentation.packages.sprweo;
 import java.util.Iterator;
 
 @sprtea
-public class sprifo
-extends sprrzn {
-    @sprtea
-    public sprifo cfr_renamed_15830(sprweo arg0) {
-        sprifo sprifo2 = this;
-        sprifo2.cfr_renamed_15271(arg0);
-        return sprifo2;
-    }
+public class sprifo extends sprrzn {
+   @sprtea
+   public sprifo spr_u251F__u250F_/* $VF was: spr┟┏ */(sprweo sprweo) {
+      this.spr_u224B__u250E_/* $VF was: spr≋┎ */(sprweo);
+      return this;
+   }
 
-    @sprtea
-    public String cfr_renamed_15831(String arg0) {
-        sprdz sprdz2 = this.cfr_renamed_15832();
-        String string = null;
-        for (sprweo sprweo2 : sprdz2) {
-            if (!arg0.equals(sprweo2.cfr_renamed_15833())) continue;
-            string = sprweo2.cfr_renamed_97();
-            return string;
-        }
-        return string;
-    }
+   @sprtea
+   public String spr_u2476__u2512_/* $VF was: spr⑶┒ */(String s) {
+      sprdz sprdz = this.spr_u3181__u2512_/* $VF was: sprㆁ┒ */();
+      Object object = null;
 
-    @sprtea
-    public sprifo cfr_renamed_15834(String arg0, String arg1) {
-        sprweo sprweo2 = new sprweo(arg0, arg1);
-        return this.cfr_renamed_15830(sprweo2);
-    }
+      for (Object __recoveredObject18 : sprdz) { sprweo sprweo = (sprweo)__recoveredObject18;
+         if (s.equals(sprweo.spr_u21AE__u2512_/* $VF was: spr↮┒ */())) {
+            return sprweo.spr_u2540_/* $VF was: spr╀ */();
+         }
+      }
 
-    @Override
-    @sprtea
-    public String cfr_renamed_15478() {
-        return sprtkc.cfr_renamed_9("T=_ax.H/T6\u007f:O:H");
-    }
+      return (String)object;
+   }
 
-    @sprtea
-    public sprifo(sprnco arg0) {
-        super(arg0);
-    }
+   @sprtea
+   public sprifo spr_u2528__u2512_/* $VF was: spr┨┒ */(String s, String s1) {
+      sprweo sprweo = new sprweo(s, s1);
+      return this.spr_u251F__u250F_/* $VF was: spr┟┏ */(sprweo);
+   }
 
-    @sprtea
-    public sprifo() {
-        super(sprabi.cfr_renamed_9(">W\u000eV\u0012O9C\tC\u000e"));
-    }
+   @sprtea
+   @Override
+   public String spr_u2476__u250E_/* $VF was: spr⑶┎ */() {
+      return sprtkc.spr_u2156__u201C_/* $VF was: spr⅖“ */("T=_ax.H/T6\u007f:O:H");
+   }
 
-    @sprtea
-    public sprdz cfr_renamed_15832() {
-        Iterator iterator;
-        sprdz sprdz2 = this.cfr_renamed_15477(sprtkc.cfr_renamed_9("\u0018N(O4V\u001fZ/Z"));
-        sprvrx<sprweo> sprvrx2 = new sprvrx<sprweo>(sprdz2.size());
-        sprweo sprweo2 = null;
-        Iterator iterator2 = iterator = sprdz2.iterator();
-        while (iterator2.hasNext()) {
-            sprnco sprnco2 = (sprnco)iterator.next();
-            sprweo2 = new sprweo(sprnco2);
-            iterator2 = iterator;
-            sprvrx2.cfr_renamed_12808(sprweo2);
-        }
-        return sprvrx2;
-    }
+   @sprtea
+   public sprifo(sprnco sprnco) {
+      super(sprnco);
+   }
+
+   @sprtea
+   public sprifo() {
+      super(sprabi.spr_u2156__u201C_/* $VF was: spr⅖“ */(">W\u000eV\u0012O9C\tC\u000e"));
+   }
+
+   @sprtea
+   public sprdz spr_u3181__u2512_/* $VF was: sprㆁ┒ */() {
+      sprdz sprdz = this.spr_u21A1__u250E_/* $VF was: spr↡┎ */(sprtkc.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u0018N(O4V\u001fZ/Z"));
+      sprvrx sprvrx = new sprvrx(sprdz.size());
+      Object object = null;
+      Iterator iterator;
+      Iterator iterator1 = iterator = sprdz.iterator();
+
+      while (iterator1.hasNext()) {
+         sprnco sprnco = (sprnco)iterator.next();
+         object = new sprweo(sprnco);
+         iterator1 = iterator;
+         sprvrx.spr_u3028__u00AC_/* $VF was: spr〨¬ */(object);
+      }
+
+      return sprvrx;
+   }
 }
-

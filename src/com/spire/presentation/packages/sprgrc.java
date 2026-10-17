@@ -1,63 +1,59 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
+
 
 import com.spire.presentation.packages.spriwa;
 import com.spire.presentation.packages.sprmad;
 import com.spire.presentation.packages.sprt;
 import java.util.Hashtable;
 
-public class sprgrc
-implements sprt {
-    public static final int cfr_renamed_152 = 63;
-    public static final int cfr_renamed_112 = 20;
-    public static final int cfr_renamed_119 = 12;
-    public static final int cfr_renamed_91 = 16;
-    private Hashtable cfr_renamed_0;
-    public static final int cfr_renamed_1 = 8;
-    public static final int cfr_renamed_2 = 4;
-    public static final int cfr_renamed_3 = 48;
-    public static final int cfr_renamed_4 = 0;
+public class sprgrc implements sprt {
+   public static final int spr_u2019_ = 63;
+   public static final int spr_u00B6_ = 20;
+   public static final int spr_u201C_ = 12;
+   public static final int spr_u2018_ = 16;
+   private Hashtable spr_u2020_;
+   public static final int spr_u2026_ = 8;
+   public static final int spr_u203C_ = 4;
+   public static final int spr_u201D_ = 48;
+   public static final int spr_u2031_ = 0;
 
-    private /* synthetic */ sprgrc(Hashtable hashtable) {
-        this.cfr_renamed_0 = hashtable;
-    }
+   private sprgrc(Hashtable table) {
+      this.spr_u2020_ = table;
+   }
 
-    public sprgrc() {
-        this(new Hashtable());
-    }
+   public sprgrc(Hashtable table, sprmad ignored) {
+      this(table);
+   }
 
-    public byte[] cfr_renamed_1157() {
-        return (byte[])this.cfr_renamed_0.get(spriwa.cfr_renamed_279(12));
-    }
+   public sprgrc() {
+      this(new Hashtable());
+   }
 
-    public Hashtable cfr_renamed_284() {
-        return this.cfr_renamed_0;
-    }
+   public byte[] spr_u2157_/* $VF was: spr⅗ */() {
+      return (byte[])this.spr_u2020_.get(spriwa.spr_u2449__u201D_/* $VF was: spr⑉” */(12));
+   }
 
-    public byte[] cfr_renamed_1521() {
-        return (byte[])this.cfr_renamed_0.get(spriwa.cfr_renamed_279(0));
-    }
+   public Hashtable spr_u25D1_/* $VF was: spr◑ */() {
+      return this.spr_u2020_;
+   }
 
-    public static /* synthetic */ Hashtable cfr_renamed_3340(sprgrc arg0) {
-        return arg0.cfr_renamed_0;
-    }
+   public byte[] spr_u2447_/* $VF was: spr⑇ */() {
+      return (byte[])this.spr_u2020_.get(spriwa.spr_u2449__u201D_/* $VF was: spr⑉” */(0));
+   }
 
-    public /* synthetic */ sprgrc(Hashtable arg0, sprmad arg1) {
-        this(arg0);
-    }
+   public byte[] spr_u2589__u201C_/* $VF was: spr▉“ */() {
+      return (byte[])this.spr_u2020_.get(spriwa.spr_u2449__u201D_/* $VF was: spr⑉” */(16));
+   }
 
-    public byte[] cfr_renamed_327() {
-        return (byte[])this.cfr_renamed_0.get(spriwa.cfr_renamed_279(16));
-    }
+   public byte[] spr_u2587__u2013_/* $VF was: spr▇– */() {
+      return (byte[])this.spr_u2020_.get(spriwa.spr_u2449__u201D_/* $VF was: spr⑉” */(20));
+   }
 
-    public byte[] cfr_renamed_596() {
-        return (byte[])this.cfr_renamed_0.get(spriwa.cfr_renamed_279(20));
-    }
+   public byte[] spr_u257C__u2031_/* $VF was: spr╼‱ */() {
+      return (byte[])this.spr_u2020_.get(spriwa.spr_u2449__u201D_/* $VF was: spr⑉” */(8));
+   }
 
-    public byte[] cfr_renamed_2384() {
-        return (byte[])this.cfr_renamed_0.get(spriwa.cfr_renamed_279(8));
+   public static /* synthetic */ Hashtable spr_u2532__uFE3B_(sprgrc arg0) {
+        return arg0.spr_u2020_;
     }
 }
-

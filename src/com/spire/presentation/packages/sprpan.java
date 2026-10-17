@@ -1,107 +1,99 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprco;
-import com.spire.presentation.packages.sprkoe;
-import com.spire.presentation.packages.sprlbn;
-import com.spire.presentation.packages.sprlzm;
-import com.spire.presentation.packages.sprmah;
-import com.spire.presentation.packages.sprml;
-import com.spire.presentation.packages.sprnvm;
-import com.spire.presentation.packages.sproen;
-import com.spire.presentation.packages.sproze;
-import com.spire.presentation.packages.sprqbn;
-import com.spire.presentation.packages.sprxgf;
-import com.spire.presentation.packages.sprzpf;
 import java.io.IOException;
 
-public abstract class sprpan
-extends sprxgf
-implements sprml {
-    public final byte[] cfr_renamed_3;
-    public static final sprqbn cfr_renamed_4 = new sprlbn(sprpan.class, 26);
+public abstract class sprpan extends sprxgf implements sprml {
+   public final byte[] spr_u201D_;
+   public static final sprqbn spr_u2031_ = new sprlbn(sprpan.class, 26);
 
-    @Override
-    public final int hashCode() {
-        return sproze.cfr_renamed_95(this.cfr_renamed_3);
-    }
+   @Override
+   public final int hashCode() {
+      return sproze.spr_u06E9__u2021_/* $VF was: spr۩‡ */(this.spr_u201D_);
+   }
 
-    @Override
-    public final void cfr_renamed_11218(sproen arg0, boolean arg1) throws IOException {
-        arg0.cfr_renamed_11219(arg1, 26, this.cfr_renamed_3);
-    }
+   @Override
+   public final void spr_u25A2__u222D_/* $VF was: spr▢∭ */(sproen sproen, boolean i) throws IOException {
+      sproen.spr_u2510__u2502_/* $VF was: spr┐│ */((boolean)i, 26, this.spr_u201D_);
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprpan(byte[] byArray, boolean bl) {
-        void arg0;
-        this.cfr_renamed_3 = (byte[])(bl ? sproze.cfr_renamed_158((byte[])arg0) : arg0);
-    }
+   public sprpan(byte[] abyte, boolean i) {
+      this.spr_u201D_ = i ? sproze.spr_u2592__u201D_/* $VF was: spr▒” */(abyte) : abyte;
+   }
 
-    @Override
-    public final boolean cfr_renamed_11277() {
-        return false;
-    }
+   @Override
+   public final boolean spr_u25CD__u222D_/* $VF was: spr◍∭ */() {
+      return false;
+   }
 
-    @Override
-    public final boolean cfr_renamed_11432(sprxgf arg0) {
-        if (!(arg0 instanceof sprpan)) {
-            return false;
-        }
-        sprpan sprpan2 = (sprpan)arg0;
-        return sproze.cfr_renamed_92(this.cfr_renamed_3, sprpan2.cfr_renamed_3);
-    }
+   @Override
+   public final boolean spr_u2528__u222D_/* $VF was: spr┨∭ */(sprxgf sprxgf) {
+      if (!(sprxgf instanceof sprpan)) {
+         return false;
+      }
 
-    public sprpan(String string) {
-        this.cfr_renamed_3 = sprkoe.cfr_renamed_433(string);
-    }
+      sprpan sprpan = (sprpan)sprxgf;
+      return sproze.spr_u2520__u201D_/* $VF was: spr┠” */(this.spr_u201D_, sprpan.spr_u201D_);
+   }
 
-    public static sprpan cfr_renamed_11295(byte[] arg0) {
-        return new sprlzm(arg0, false);
-    }
+   public sprpan(String s) {
+      this.spr_u201D_ = sprkoe.spr_u215D__u201D_/* $VF was: spr⅝” */(s);
+   }
 
-    public String toString() {
-        return this.cfr_renamed_314();
-    }
+   public static sprpan spr_u2557__u222D_/* $VF was: spr╗∭ */(byte[] abyte) {
+      return new sprlzm(abyte, false);
+   }
 
-    public static sprpan cfr_renamed_23(Object arg0) {
-        sprxgf sprxgf2;
-        if (arg0 == null || arg0 instanceof sprpan) {
-            return (sprpan)arg0;
-        }
-        if (arg0 instanceof sprco && (sprxgf2 = ((sprco)arg0).cfr_renamed_119()) instanceof sprpan) {
-            return (sprpan)sprxgf2;
-        }
-        if (arg0 instanceof byte[]) {
+   @Override
+   public String toString() {
+      return this.spr_u2327_/* $VF was: spr⌧ */();
+   }
+
+   public static sprpan spr_u2531__u201C_/* $VF was: spr┱“ */(Object object) {
+      if (object != null && !(object instanceof sprpan)) {
+         sprxgf sprxgf;
+         if (object instanceof sprco && (sprxgf = ((sprco)object).spr_u201C_/* $VF was: spr“ */()) instanceof sprpan) {
+            return (sprpan)sprxgf;
+         }
+
+         if (object instanceof byte[]) {
             try {
-                return (sprpan)cfr_renamed_4.cfr_renamed_184((byte[])arg0);
+               return (sprpan)spr_u2031_.spr_u25D1__u2019_/* $VF was: spr◑’ */((byte[])object);
+            } catch (Exception exception) {
+               throw new IllegalArgumentException(
+                  new StringBuilder()
+                     .insert(0, sprmah.spr_u2156__u201C_/* $VF was: spr⅖“ */("4+2*5,?\"q #7>7q,?e6 %\f?6%$?&4\u007fq"))
+                     .append(exception.toString())
+                     .toString()
+               );
             }
-            catch (Exception exception) {
-                throw new IllegalArgumentException(new StringBuilder().insert(0, sprmah.cfr_renamed_9("4+2*5,?\"q #7>7q,?e6 %\f?6%$?&4\u007fq")).append(exception.toString()).toString());
-            }
-        }
-        throw new IllegalArgumentException(new StringBuilder().insert(0, sprzpf.cfr_renamed_9("0w5~>z5;6y3~:oyr7;>~-R7h-z7x<!y")).append(arg0.getClass().getName()).toString());
-    }
+         } else {
+            throw new IllegalArgumentException(
+               new StringBuilder()
+                  .insert(0, sprzpf.spr_u2156__u201C_/* $VF was: spr⅖“ */("0w5~>z5;6y3~:oyr7;>~-R7h-z7x<!y"))
+                  .append(object.getClass().getName())
+                  .toString()
+            );
+         }
+      } else {
+         return (sprpan)object;
+      }
+   }
 
-    @Override
-    public final String cfr_renamed_314() {
-        return sprkoe.cfr_renamed_184(this.cfr_renamed_3);
-    }
+   @Override
+   public final String spr_u2327_/* $VF was: spr⌧ */() {
+      return sprkoe.spr_u25D1__u2019_/* $VF was: spr◑’ */(this.spr_u201D_);
+   }
 
-    public static sprpan cfr_renamed_5085(sprnvm arg0, boolean arg1) {
-        return (sprpan)cfr_renamed_4.cfr_renamed_11433(arg0, arg1);
-    }
+   public static sprpan spr_u250B__u222D_/* $VF was: spr┋∭ */(sprnvm sprnvm, boolean i) {
+      return (sprpan)spr_u2031_.spr_u253E__u2502_/* $VF was: spr┾│ */(sprnvm, (boolean)i);
+   }
 
-    public final byte[] cfr_renamed_186() {
-        return sproze.cfr_renamed_158(this.cfr_renamed_3);
-    }
+   public final byte[] spr_u222D__u21C6_/* $VF was: spr∭⇆ */() {
+      return sproze.spr_u2592__u201D_/* $VF was: spr▒” */(this.spr_u201D_);
+   }
 
-    @Override
-    public final int cfr_renamed_11213(boolean arg0) {
-        return sproen.cfr_renamed_11214(arg0, this.cfr_renamed_3.length);
-    }
+   @Override
+   public final int spr_u2578__u222E_/* $VF was: spr╸∮ */(boolean i) {
+      return sproen.spr_u25A4__u2502_/* $VF was: spr▤│ */((boolean)i, this.spr_u201D_.length);
+   }
 }
-

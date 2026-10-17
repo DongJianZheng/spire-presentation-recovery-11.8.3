@@ -1,126 +1,131 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprlem;
-import com.spire.presentation.packages.sprmsh;
-import com.spire.presentation.packages.sprnnaa;
-import com.spire.presentation.packages.sprszm;
-import com.spire.presentation.packages.sprwlb;
-import com.spire.presentation.packages.sprxgf;
-import com.spire.presentation.packages.sprxum;
-import com.spire.presentation.packages.spryxh;
 import java.io.IOException;
 import java.security.AlgorithmParametersSpi;
 import java.security.spec.AlgorithmParameterSpec;
 import java.security.spec.InvalidParameterSpecException;
 
-public class sprnrj
-extends AlgorithmParametersSpi {
-    public spryxh cfr_renamed_4;
+public class sprnrj extends AlgorithmParametersSpi {
+   public spryxh spr_u2031_;
 
-    @Override
-    public String engineToString() {
-        return sprwlb.cfr_renamed_9("\u000es\u001ahz\bx\fil(N(Q,H,N:");
-    }
+   @Override
+   public String engineToString() {
+      return sprwlb.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u000es\u001ahz\bx\fil(N(Q,H,N:");
+   }
 
-    public static String cfr_renamed_9(String s) {
-        int n = s.length();
-        int n2 = n - 1;
-        char[] cArray = new char[n];
-        int n3 = 5 << 3 ^ 2;
-        int cfr_ignored_0 = 1 << 3 ^ 1;
-        int n4 = n2;
-        int n5 = (2 ^ 5) << 4 ^ 1 << 1;
-        while (n4 >= 0) {
-            int n6 = n2--;
-            cArray[n6] = (char)(s.charAt(n6) ^ n5);
-            if (n2 < 0) break;
-            int n7 = n2--;
-            cArray[n7] = (char)(s.charAt(n7) ^ n3);
-            n4 = n2;
-        }
-        return new String(cArray);
-    }
+   public static String spr_u2156__u201C_/* $VF was: spr⅖“ */(String s) {
+      int k1 = (2 ^ 5) << 4 ^ 1 << 1;
+      int l1 = 1 << 3 ^ 1;
+      int i2 = 5 << 3 ^ 2;
+      int j2 = s.length();
+      char[] achar1 = new char[j2];
+      boolean flag = true;
+      int j;
+      int i1 = j = j2 - 1;
+      char[] achar = achar1;
+      int k = i2;
+      int l = i1;
+      int i = k1;
 
-    @Override
-    public void engineInit(AlgorithmParameterSpec arg0) throws InvalidParameterSpecException {
-        if (!(arg0 instanceof spryxh)) {
-            throw new InvalidParameterSpecException(sprnnaa.cfr_renamed_9("hd|\u007f\u001c\u001f\u001e\u001b\u007fJ]JBN[N]x_NL\u000b]N^^FYJO\u000f_@\u000bFEF_FJCB\\N\u000fJ\u000fl`x{\u0018\u001b\u001a\u001f\u000bNGHD]B[CB\u000b_J]JBN[N]X\u000fDMAJH["));
-        }
-        this.cfr_renamed_4 = (spryxh)arg0;
-    }
+      while (l >= 0) {
+         l1 = j;
+         int j1 = s.charAt(j);
+         j--;
+         achar[l1] = (char)(j1 ^ i);
+         if (j < 0) {
+            break;
+         }
 
-    public boolean cfr_renamed_2396(String arg0) {
-        return arg0 == null || arg0.equals("ASN.1");
-    }
+         j1 = j--;
+         achar[j1] = (char)(s.charAt(j1) ^ k);
+         l = j;
+      }
 
-    @Override
-    public void engineInit(byte[] arg0, String arg1) throws IOException {
-        if (this.cfr_renamed_2396(arg1) || arg1.equalsIgnoreCase(sprwlb.cfr_renamed_9("\u0011\u0012|\fp"))) {
-            this.engineInit(arg0);
-            return;
-        }
-        throw new IOException(new StringBuilder().insert(0, sprnnaa.cfr_renamed_9("zEDE@\\A\u000b_J]JBN[N]\u000bID]FN_\u000f")).append(arg1).toString());
-    }
+      return new String(achar);
+   }
 
-    /*
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    @Override
-    public byte[] engineGetEncoded() {
-        sprxum sprxum2 = new sprxum(new sprlem(this.cfr_renamed_4.cfr_renamed_2109()), new sprlem(this.cfr_renamed_4.cfr_renamed_2108()), new sprlem(this.cfr_renamed_4.cfr_renamed_2101()));
-        try {
-            return sprxum2.cfr_renamed_104("DER");
-        }
-        catch (IOException iOException) {
-            throw new RuntimeException(sprwlb.cfr_renamed_9("\fN;S;\u001c,R*S-U'[i{\u0006o\u001d\u000f}\ryl(N(Q,H,N:"));
-        }
-    }
+   @Override
+   public void engineInit(AlgorithmParameterSpec algorithmparameterspec) throws InvalidParameterSpecException {
+      if (!(algorithmparameterspec instanceof spryxh)) {
+         throw new InvalidParameterSpecException(
+            sprnnaa.spr_u2156__u201C_/* $VF was: spr⅖“ */(
+               "hd|\u007f\u001c\u001f\u001e\u001b\u007fJ]JBN[N]x_NL\u000b]N^^FYJO\u000f_@\u000bFEF_FJCB\\N\u000fJ\u000fl`x{\u0018\u001b\u001a\u001f\u000bNGHD]B[CB\u000b_J]JBN[N]X\u000fDMAJH["
+            )
+         );
+      }
 
-    public AlgorithmParameterSpec cfr_renamed_2397(Class arg0) throws InvalidParameterSpecException {
-        if (arg0 == sprmsh.class || arg0 == AlgorithmParameterSpec.class) {
-            return this.cfr_renamed_4;
-        }
-        throw new InvalidParameterSpecException(sprnnaa.cfr_renamed_9("^A@ADXE\u000f[NYNFJ_JY\u000fX_NL\u000b_J\\XJO\u000f_@\u000bhd|\u007f\u001c\u001f\u001e\u001b\u000f[NYNFJ_JY\\\u000b@IENL_\u0001"));
-    }
+      this.spr_u2031_ = (spryxh)algorithmparameterspec;
+   }
 
-    public AlgorithmParameterSpec engineGetParameterSpec(Class arg0) throws InvalidParameterSpecException {
-        if (arg0 == null) {
-            throw new NullPointerException(sprwlb.cfr_renamed_9("(N.I$Y'HiH&\u001c.Y=l(N(Q,H,N\u001aL,_iQ<O=\u001c'S=\u001c+YiR<P%"));
-        }
-        return this.cfr_renamed_2397(arg0);
-    }
+   public boolean spr_u2520__u2031_/* $VF was: spr┠‱ */(String s) {
+      return s == null || s.equals("ASN.1");
+   }
 
-    @Override
-    public byte[] engineGetEncoded(String arg0) {
-        if (this.cfr_renamed_2396(arg0) || arg0.equalsIgnoreCase(sprnnaa.cfr_renamed_9("w\u0005\u001a\u001b\u0016"))) {
-            return this.engineGetEncoded();
-        }
-        return null;
-    }
+   @Override
+   public void engineInit(byte[] abyte, String s) throws IOException {
+      if (!this.spr_u2520__u2031_/* $VF was: spr┠‱ */(s) && !s.equalsIgnoreCase(sprwlb.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u0011\u0012|\fp"))) {
+         throw new IOException(
+            new StringBuilder().insert(0, sprnnaa.spr_u2156__u201C_/* $VF was: spr⅖“ */("zEDE@\\A\u000b_J]JBN[N]\u000bID]FN_\u000f")).append(s).toString()
+         );
+      }
 
-    /*
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    @Override
-    public void engineInit(byte[] arg0) throws IOException {
-        try {
-            sprszm sprszm2 = (sprszm)sprxgf.cfr_renamed_184(arg0);
-            this.cfr_renamed_4 = spryxh.cfr_renamed_9051(sprxum.cfr_renamed_23(sprszm2));
-            return;
-        }
-        catch (ClassCastException classCastException) {
-            throw new IOException(sprwlb.cfr_renamed_9("r&Hi]iJ(P Xi{\u0006o\u001d\u000f}\ry\u001c\u0019];]$Y=Y;\u001c,R*S-U'[g"));
-        }
-        catch (ArrayIndexOutOfBoundsException arrayIndexOutOfBoundsException) {
-            throw new IOException(sprnnaa.cfr_renamed_9("e@_\u000fJ\u000f]NGFO\u000fl`x{\u0018\u001b\u001a\u001f\u000b\u007fJ]JBN[N]\u000bJELDKBAL\u0001"));
-        }
-    }
+      this.engineInit(abyte);
+   }
+
+   @Override
+   public byte[] engineGetEncoded() {
+      sprxum sprxum = new sprxum(
+         new sprlem(this.spr_u2031_.spr_u3180__uFEFF__u2014_/* $VF was: sprㆀ﻿— */()),
+         new sprlem(this.spr_u2031_.spr_u2539_/* $VF was: spr┹ */()),
+         new sprlem(this.spr_u2031_.spr_u2543__uFEFF__u2014_/* $VF was: spr╃﻿— */())
+      );
+
+      try {
+         return sprxum.spr_u2339__u201C_/* $VF was: spr⌹“ */("DER");
+      } catch (IOException ioexception) {
+         throw new RuntimeException(sprwlb.spr_u2156__u201C_/* $VF was: spr⅖“ */("\fN;S;\u001c,R*S-U'[i{\u0006o\u001d\u000f}\ryl(N(Q,H,N:"));
+      }
+   }
+
+   public AlgorithmParameterSpec spr_u2556__u2022_/* $VF was: spr╖• */(Class oclass) throws InvalidParameterSpecException {
+      if (oclass != sprmsh.class && oclass != AlgorithmParameterSpec.class) {
+         throw new InvalidParameterSpecException(
+            sprnnaa.spr_u2156__u201C_/* $VF was: spr⅖“ */(
+               "^A@ADXE\u000f[NYNFJ_JY\u000fX_NL\u000b_J\\XJO\u000f_@\u000bhd|\u007f\u001c\u001f\u001e\u001b\u000f[NYNFJ_JY\\\u000b@IENL_\u0001"
+            )
+         );
+      } else {
+         return this.spr_u2031_;
+      }
+   }
+
+   @Override
+   public AlgorithmParameterSpec engineGetParameterSpec(Class oclass) throws InvalidParameterSpecException {
+      if (oclass == null) {
+         throw new NullPointerException(sprwlb.spr_u2156__u201C_/* $VF was: spr⅖“ */("(N.I$Y'HiH&\u001c.Y=l(N(Q,H,N\u001aL,_iQ<O=\u001c'S=\u001c+YiR<P%"));
+      } else {
+         return this.spr_u2556__u2022_/* $VF was: spr╖• */(oclass);
+      }
+   }
+
+   @Override
+   public byte[] engineGetEncoded(String s) {
+      return !this.spr_u2520__u2031_/* $VF was: spr┠‱ */(s) && !s.equalsIgnoreCase(sprnnaa.spr_u2156__u201C_/* $VF was: spr⅖“ */("w\u0005\u001a\u001b\u0016"))
+         ? null
+         : this.engineGetEncoded();
+   }
+
+   @Override
+   public void engineInit(byte[] abyte) throws IOException {
+      try {
+         sprszm sprszm = (sprszm)sprxgf.spr_u25D1__u2019_/* $VF was: spr◑’ */(abyte);
+         this.spr_u2031_ = spryxh.spr_u257F__u233B_/* $VF was: spr╿⌻ */(sprxum.spr_u2531__u201C_/* $VF was: spr┱“ */(sprszm));
+      } catch (ClassCastException classcastexception) {
+         throw new IOException(sprwlb.spr_u2156__u201C_/* $VF was: spr⅖“ */("r&Hi]iJ(P Xi{\u0006o\u001d\u000f}\ry\u001c\u0019];]$Y=Y;\u001c,R*S-U'[g"));
+      } catch (ArrayIndexOutOfBoundsException arrayindexoutofboundsexception) {
+         throw new IOException(
+            sprnnaa.spr_u2156__u201C_/* $VF was: spr⅖“ */("e@_\u000fJ\u000f]NGFO\u000fl`x{\u0018\u001b\u001a\u001f\u000b\u007fJ]JBN[N]\u000bJELDKBAL\u0001")
+         );
+      }
+   }
 }
-

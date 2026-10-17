@@ -1,26 +1,15 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprco;
-import com.spire.presentation.packages.sprfnm;
-import com.spire.presentation.packages.sprfvg;
-import com.spire.presentation.packages.sprnvm;
-import com.spire.presentation.packages.sprszm;
-import com.spire.presentation.packages.sprycn;
-
 public class sprjlm {
-    public static sprnvm cfr_renamed_11235(int arg0, byte[] arg1) {
-        return new sprycn(false, 64, arg0, (sprco)new sprfvg(arg1));
-    }
+   public static sprnvm spr_u2501__u2501_/* $VF was: spr━━ */(int i, byte[] abyte) {
+      return new sprycn(false, 64, i, new sprfvg(abyte));
+   }
 
-    public static sprnvm cfr_renamed_11236(int arg0, sprszm arg1) {
-        return new sprycn(false, 64, arg0, (sprco)arg1);
-    }
+   public static sprnvm spr_u2581__u2500_/* $VF was: spr▁─ */(int i, sprszm sprszm) {
+      return new sprycn(false, 64, i, sprszm);
+   }
 
-    public static sprnvm cfr_renamed_11237(int arg0, sprfnm arg1) {
-        return new sprycn(false, 64, arg0, (sprco)arg1);
-    }
+   public static sprnvm spr_u2581__u2501_/* $VF was: spr▁━ */(int i, sprfnm sprfnm) {
+      return new sprycn(false, 64, i, sprfnm);
+   }
 }
-

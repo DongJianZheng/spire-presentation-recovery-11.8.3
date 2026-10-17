@@ -1,120 +1,103 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprpib;
-import com.spire.presentation.packages.sprrlb;
 import java.math.BigInteger;
 import java.security.spec.AlgorithmParameterSpec;
 
-public class sprlpb
-implements AlgorithmParameterSpec {
-    private BigInteger cfr_renamed_0;
-    private BigInteger cfr_renamed_1;
-    private byte[] cfr_renamed_2;
-    private sprpib cfr_renamed_3;
-    private sprrlb cfr_renamed_4;
+public class sprlpb implements AlgorithmParameterSpec {
+   private BigInteger spr_u2020_;
+   private BigInteger spr_u2026_;
+   private byte[] spr_u203C_;
+   private sprpib spr_u201D_;
+   private sprrlb spr_u2031_;
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprlpb(sprpib sprpib2, sprrlb sprrlb2, BigInteger bigInteger, BigInteger bigInteger2, byte[] byArray) {
-        void arg3;
-        void arg2;
-        void arg1;
-        void arg0;
-        sprlpb sprlpb2 = this;
-        sprlpb sprlpb3 = this;
-        this.cfr_renamed_3 = arg0;
-        sprlpb3.cfr_renamed_4 = arg1.cfr_renamed_1775();
-        sprlpb3.cfr_renamed_1 = arg2;
-        sprlpb2.cfr_renamed_0 = arg3;
-        sprlpb2.cfr_renamed_2 = byArray;
-    }
+   public sprlpb(sprpib sprpib, sprrlb sprrlb, BigInteger biginteger, BigInteger biginteger1, byte[] abyte) {
+      this.spr_u201D_ = sprpib;
+      this.spr_u2031_ = sprrlb.spr_u253D__u203C_/* $VF was: spr┽‼ */();
+      this.spr_u2026_ = biginteger;
+      this.spr_u2020_ = biginteger1;
+      this.spr_u203C_ = abyte;
+   }
 
-    public byte[] cfr_renamed_2113() {
-        return this.cfr_renamed_2;
-    }
+   public byte[] spr_u222E__u2031_/* $VF was: spr∮‱ */() {
+      return this.spr_u203C_;
+   }
 
-    public sprrlb cfr_renamed_1145() {
-        return this.cfr_renamed_4;
-    }
+   public sprrlb spr_u2584__u2020_/* $VF was: spr▄† */() {
+      return this.spr_u2031_;
+   }
 
-    public sprpib cfr_renamed_1769() {
-        return this.cfr_renamed_3;
-    }
+   public sprpib spr_u00AC__u203C_/* $VF was: spr¬‼ */() {
+      return this.spr_u201D_;
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprlpb(sprpib sprpib2, sprrlb sprrlb2, BigInteger bigInteger, BigInteger bigInteger2) {
-        void arg3;
-        void arg2;
-        void arg1;
-        void arg0;
-        sprlpb sprlpb2 = this;
-        sprlpb sprlpb3 = this;
-        this.cfr_renamed_3 = arg0;
-        sprlpb3.cfr_renamed_4 = arg1.cfr_renamed_1775();
-        sprlpb3.cfr_renamed_1 = arg2;
-        sprlpb2.cfr_renamed_0 = arg3;
-        sprlpb2.cfr_renamed_2 = null;
-    }
+   public sprlpb(sprpib sprpib, sprrlb sprrlb, BigInteger biginteger, BigInteger biginteger1) {
+      this.spr_u201D_ = sprpib;
+      this.spr_u2031_ = sprrlb.spr_u253D__u203C_/* $VF was: spr┽‼ */();
+      this.spr_u2026_ = biginteger;
+      this.spr_u2020_ = biginteger1;
+      this.spr_u203C_ = null;
+   }
 
-    public static String cfr_renamed_9(String s) {
-        int n = s.length();
-        int n2 = n - 1;
-        char[] cArray = new char[n];
-        int n3 = (2 ^ 5) << 4 ^ 5 << 1;
-        int cfr_ignored_0 = 4 << 4;
-        int n4 = n2;
-        int n5 = (2 ^ 5) << 4 ^ 5 << 1;
-        while (n4 >= 0) {
-            int n6 = n2--;
-            cArray[n6] = (char)(s.charAt(n6) ^ n5);
-            if (n2 < 0) break;
-            int n7 = n2--;
-            cArray[n7] = (char)(s.charAt(n7) ^ n3);
-            n4 = n2;
-        }
-        return new String(cArray);
-    }
+   public static String spr_u2156__u201C_/* $VF was: spr⅖“ */(String s) {
+      int j1 = 4 << 4;
+      int k1 = (2 ^ 5) << 4 ^ 5 << 1;
+      int l1 = (2 ^ 5) << 4 ^ 5 << 1;
+      int i2 = s.length();
+      char[] achar1 = new char[i2];
+      boolean flag = true;
+      int j;
+      int l = j = i2 - 1;
+      char[] achar = achar1;
+      int k = l1;
+      j1 = l;
+      int i = k1;
 
-    public BigInteger cfr_renamed_1146() {
-        return this.cfr_renamed_1;
-    }
+      while (j1 >= 0) {
+         k1 = j;
+         int i1 = s.charAt(j);
+         j--;
+         achar[k1] = (char)(i1 ^ i);
+         if (j < 0) {
+            break;
+         }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprlpb(sprpib sprpib2, sprrlb sprrlb2, BigInteger bigInteger) {
-        void arg2;
-        void arg1;
-        void arg0;
-        sprlpb sprlpb2 = this;
-        sprlpb sprlpb3 = this;
-        this.cfr_renamed_3 = arg0;
-        sprlpb3.cfr_renamed_4 = arg1.cfr_renamed_1775();
-        sprlpb3.cfr_renamed_1 = arg2;
-        sprlpb2.cfr_renamed_0 = BigInteger.valueOf(1L);
-        sprlpb2.cfr_renamed_2 = null;
-    }
+         i1 = j--;
+         achar[i1] = (char)(s.charAt(i1) ^ k);
+         j1 = j;
+      }
 
-    public boolean equals(Object arg0) {
-        if (!(arg0 instanceof sprlpb)) {
-            return false;
-        }
-        sprlpb sprlpb2 = (sprlpb)arg0;
-        return this.cfr_renamed_1769().cfr_renamed_1931(sprlpb2.cfr_renamed_1769()) && this.cfr_renamed_1145().cfr_renamed_1962(sprlpb2.cfr_renamed_1145());
-    }
+      return new String(achar);
+   }
 
-    public BigInteger cfr_renamed_1153() {
-        return this.cfr_renamed_0;
-    }
+   public BigInteger spr_u2444__u00AC_/* $VF was: spr⑄¬ */() {
+      return this.spr_u2026_;
+   }
 
-    public int hashCode() {
-        return this.cfr_renamed_1769().hashCode() ^ this.cfr_renamed_1145().hashCode();
-    }
+   public sprlpb(sprpib sprpib, sprrlb sprrlb, BigInteger biginteger) {
+      this.spr_u201D_ = sprpib;
+      this.spr_u2031_ = sprrlb.spr_u253D__u203C_/* $VF was: spr┽‼ */();
+      this.spr_u2026_ = biginteger;
+      this.spr_u2020_ = BigInteger.valueOf(1L);
+      this.spr_u203C_ = null;
+   }
+
+   @Override
+   public boolean equals(Object object) {
+      if (!(object instanceof sprlpb)) {
+         return false;
+      }
+
+      sprlpb sprlpb = (sprlpb)object;
+      return this.spr_u00AC__u203C_/* $VF was: spr¬‼ */().spr_u3181__u203C_/* $VF was: sprㆁ‼ */(sprlpb.spr_u00AC__u203C_/* $VF was: spr¬‼ */())
+         && this.spr_u2584__u2020_/* $VF was: spr▄† */().spr_u322C__u20DD__u203C_/* $VF was: spr㈬⃝‼ */(sprlpb.spr_u2584__u2020_/* $VF was: spr▄† */());
+   }
+
+   public BigInteger spr_u2507__u2046_/* $VF was: spr┇⁆ */() {
+      return this.spr_u2020_;
+   }
+
+   @Override
+   public int hashCode() {
+      return this.spr_u00AC__u203C_/* $VF was: spr¬‼ */().hashCode() ^ this.spr_u2584__u2020_/* $VF was: spr▄† */().hashCode();
+   }
 }
-

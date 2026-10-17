@@ -1,46 +1,50 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
 public abstract class sprzjh {
-    public static long cfr_renamed_8608(long arg0, long arg1, int arg2) {
-        return (arg0 & arg1) << arg2 | arg0 >>> arg2 & arg1;
-    }
+   public static long spr_u25A5__u233A_/* $VF was: spr▥⌺ */(long i, long j, int k) {
+      return (i & j) << k | i >>> k & j;
+   }
 
-    public static int cfr_renamed_6263(int arg0, int arg1, int arg2) {
-        return (arg0 & arg1) << arg2 | arg0 >>> arg2 & arg1;
-    }
+   public static int spr_u25D1__u2339_/* $VF was: spr◑⌹ */(int i, int j, int k) {
+      return (i & j) << k | i >>> k & j;
+   }
 
-    public static int cfr_renamed_8598(int arg0, int arg1, int arg2) {
-        int n = arg0;
-        int n2 = (n ^ n >>> arg2) & arg1;
-        return n2 ^ n2 << arg2 ^ arg0;
-    }
+   public static int spr_u224C__u233A_/* $VF was: spr≌⌺ */(int i, int j, int k) {
+      return (i ^ i >>> k) & j ^ ((i ^ i >>> k) & j) << k ^ i;
+   }
 
-    public static long cfr_renamed_8593(long arg0, long arg1, int arg2) {
-        long l = arg0;
-        long l2 = (l ^ l >>> arg2) & arg1;
-        return l2 ^ l2 << arg2 ^ arg0;
-    }
+   public static long spr_u25CF__u2339_/* $VF was: spr●⌹ */(long i, long j, int k) {
+      return (i ^ i >>> k) & j ^ ((i ^ i >>> k) & j) << k ^ i;
+   }
 
-    public static String cfr_renamed_9(String s) {
-        int n = s.length();
-        int n2 = n - 1;
-        char[] cArray = new char[n];
-        int n3 = 5 << 4 ^ 5 << 1;
-        int cfr_ignored_0 = 5 << 4 ^ (3 ^ 5) << 1;
-        int n4 = n2;
-        int n5 = 4 << 3 ^ (2 ^ 5);
-        while (n4 >= 0) {
-            int n6 = n2--;
-            cArray[n6] = (char)(s.charAt(n6) ^ n5);
-            if (n2 < 0) break;
-            int n7 = n2--;
-            cArray[n7] = (char)(s.charAt(n7) ^ n3);
-            n4 = n2;
-        }
-        return new String(cArray);
-    }
+   public static String spr_u2156__u201C_/* $VF was: spr⅖“ */(String s) {
+      int j1 = 5 << 4 ^ (3 ^ 5) << 1;
+      int k1 = 4 << 3 ^ 2 ^ 5;
+      int l1 = 5 << 4 ^ 5 << 1;
+      int i2 = s.length();
+      char[] achar1 = new char[i2];
+      boolean flag = true;
+      int j;
+      int l = j = i2 - 1;
+      char[] achar = achar1;
+      int k = l1;
+      j1 = l;
+      int i = k1;
+
+      while (j1 >= 0) {
+         k1 = j;
+         int i1 = s.charAt(j);
+         j--;
+         achar[k1] = (char)(i1 ^ i);
+         if (j < 0) {
+            break;
+         }
+
+         i1 = j--;
+         achar[i1] = (char)(s.charAt(i1) ^ k);
+         j1 = j;
+      }
+
+      return new String(achar);
+   }
 }
-

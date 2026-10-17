@@ -1,38 +1,29 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprfan;
-import com.spire.presentation.packages.sproen;
 import java.io.IOException;
 
-public class sprpen
-extends sprfan {
-    private static final byte[] cfr_renamed_3;
-    public static final sprpen cfr_renamed_4;
+public class sprpen extends sprfan {
+   private static final byte[] spr_u201D_;
+   public static final sprpen spr_u2031_ = new sprpen();
 
-    @Override
-    public void cfr_renamed_11218(sproen arg0, boolean arg1) throws IOException {
-        arg0.cfr_renamed_11219(arg1, 5, cfr_renamed_3);
-    }
+   @Override
+   public void spr_u25A2__u222D_/* $VF was: spr▢∭ */(sproen sproen, boolean i) throws IOException {
+      sproen.spr_u2510__u2502_/* $VF was: spr┐│ */((boolean)i, 5, spr_u201D_);
+   }
 
-    @Override
-    public int cfr_renamed_11213(boolean arg0) {
-        return sproen.cfr_renamed_11214(arg0, 0);
-    }
+   @Override
+   public int spr_u2578__u222E_/* $VF was: spr╸∮ */(boolean i) {
+      return sproen.spr_u25A4__u2502_/* $VF was: spr▤│ */((boolean)i, 0);
+   }
 
-    static {
-        cfr_renamed_4 = new sprpen();
-        cfr_renamed_3 = new byte[0];
-    }
+   static {
+      byte[] abyte = new byte[0];
+      boolean flag = true;
+      spr_u201D_ = abyte;
+   }
 
-    private /* synthetic */ sprpen() {
-    }
-
-    @Override
-    public boolean cfr_renamed_11277() {
-        return false;
-    }
+   @Override
+   public boolean spr_u25CD__u222D_/* $VF was: spr◍∭ */() {
+      return false;
+   }
 }
-

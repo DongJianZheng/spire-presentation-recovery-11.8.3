@@ -1,32 +1,27 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
+
 
 import com.spire.presentation.packages.sprhhd;
 import com.spire.presentation.packages.sprije;
 import com.spire.presentation.packages.sprun;
 import com.spire.presentation.packages.sprwl;
+public class sprhmd implements sprun {
+   private final long spr_u2031_;
 
-public class sprhmd
-implements sprun {
-    private final long cfr_renamed_4;
+   public sprhmd(long i) {
+      this.spr_u2031_ = i;
+   }
 
-    public sprhmd(long l) {
-        this.cfr_renamed_4 = l;
-    }
+   @Override
+   public sprwl spr_u2446_/* $VF was: spr⑆ */(sprije sprije) {
+      return new sprhhd(this, sprije);
+   }
 
-    public static /* synthetic */ long cfr_renamed_4037(sprhmd arg0) {
-        return arg0.cfr_renamed_4;
-    }
+   public sprhmd() {
+      this.spr_u2031_ = -1L;
+   }
 
-    @Override
-    public sprwl cfr_renamed_578(sprije arg0) {
-        return new sprhhd(this, arg0);
-    }
-
-    public sprhmd() {
-        this.cfr_renamed_4 = -1L;
+   public static /* synthetic */ long spr_u322E__u20DE__u21A1_(sprhmd arg0) {
+        return arg0.spr_u2031_;
     }
 }
-

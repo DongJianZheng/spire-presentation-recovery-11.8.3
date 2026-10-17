@@ -1,43 +1,24 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprfhh;
-import com.spire.presentation.packages.sprich;
-import com.spire.presentation.packages.sprin;
-import com.spire.presentation.packages.sprlch;
-import com.spire.presentation.packages.sprlj;
-import com.spire.presentation.packages.sprtih;
-import com.spire.presentation.packages.sprze;
 import java.io.IOException;
 import java.io.InputStream;
 
-public class sprzlh
-implements sprin {
-    private final String cfr_renamed_3;
-    private final sprlj cfr_renamed_4;
+public class sprzlh implements sprin {
+   private final String spr_u201D_;
+   private final sprlj spr_u2031_;
 
-    @Override
-    public sprze cfr_renamed_8499(InputStream arg0) throws IOException {
-        sprzlh sprzlh2 = this;
-        return new sprlch(new sprtih(sprzlh2.cfr_renamed_3, sprzlh2.cfr_renamed_4), sprich.cfr_renamed_8491(arg0));
-    }
+   @Override
+   public sprze spr_u2159__u2013_/* $VF was: spr⅙– */(InputStream inputstream) throws IOException {
+      return new sprlch(new sprtih(this.spr_u201D_, this.spr_u2031_), sprich.spr_u222F__u233A_/* $VF was: spr∯⌺ */(inputstream));
+   }
 
-    @Override
-    public sprze cfr_renamed_8500(sprfhh arg0, InputStream arg1) throws IOException {
-        sprzlh sprzlh2 = this;
-        return new sprlch(new sprtih(sprzlh2.cfr_renamed_3, sprzlh2.cfr_renamed_4), arg0, sprich.cfr_renamed_8491(arg1));
-    }
+   @Override
+   public sprze spr_u2512__u2013_/* $VF was: spr┒– */(sprfhh sprfhh, InputStream inputstream) throws IOException {
+      return new sprlch(new sprtih(this.spr_u201D_, this.spr_u2031_), sprfhh, sprich.spr_u222F__u233A_/* $VF was: spr∯⌺ */(inputstream));
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprzlh(String string, sprlj sprlj2) {
-        void arg0;
-        sprzlh sprzlh2 = this;
-        sprzlh2.cfr_renamed_3 = arg0;
-        sprzlh2.cfr_renamed_4 = sprlj2;
-    }
+   public sprzlh(String s, sprlj sprlj) {
+      this.spr_u201D_ = s;
+      this.spr_u2031_ = sprlj;
+   }
 }
-

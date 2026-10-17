@@ -1,93 +1,74 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprekd;
-import com.spire.presentation.packages.sprrj;
-import com.spire.presentation.packages.sprtsa;
+public class sprvhd extends sprekd {
+   private static final int spr_u2031_ = 64;
 
-public class sprvhd
-extends sprekd {
-    private static final int cfr_renamed_4 = 64;
+   @Override
+   public sprrj spr_u2030__uFEFF__u2014_/* $VF was: spr‰﻿— */() {
+      return new sprvhd(this);
+   }
 
-    @Override
-    public sprrj cfr_renamed_461() {
-        return new sprvhd(this);
-    }
+   @Override
+   public String spr_u2589_/* $VF was: spr▉ */() {
+      return "SHA-512";
+   }
 
-    @Override
-    public String cfr_renamed_1315() {
-        return "SHA-512";
-    }
+   public sprvhd(byte[] abyte) {
+      this.spr_u258C__u06E9_/* $VF was: spr▌۩ */(abyte);
+   }
 
-    public sprvhd(byte[] byArray) {
-        sprvhd sprvhd2 = this;
-        sprvhd2.cfr_renamed_3797(byArray);
-    }
+   public sprvhd(sprvhd sprvhd) {
+      super(sprvhd);
+   }
 
-    public sprvhd(sprvhd arg0) {
-        super(arg0);
-    }
+   @Override
+   public byte[] spr_u322D__u20DF__uFEFF__u2014_/* $VF was: spr㈭⃟﻿— */() {
+      byte[] abyte1 = new byte[this.spr_u2502__u06E9_/* $VF was: spr│۩ */()];
+      boolean flag = true;
+      byte[] abyte = abyte1;
+      super.spr_u2153__u06E9_/* $VF was: spr⅓۩ */(abyte1);
+      return abyte;
+   }
 
-    @Override
-    public byte[] cfr_renamed_2426() {
-        sprvhd sprvhd2 = this;
-        byte[] byArray = new byte[sprvhd2.cfr_renamed_3792()];
-        super.cfr_renamed_3793(byArray);
-        return byArray;
-    }
+   @Override
+   public void spr_u2579_/* $VF was: spr╹ */(sprrj sprrj) {
+      sprvhd sprvhd = (sprvhd)sprrj;
+      this.spr_u2512__u06E9_/* $VF was: spr┒۩ */(sprvhd);
+   }
 
-    @Override
-    public void cfr_renamed_462(sprrj arg0) {
-        sprvhd sprvhd2 = (sprvhd)arg0;
-        this.cfr_renamed_3796(sprvhd2);
-    }
+   public sprvhd() {
+   }
 
-    public sprvhd() {
-    }
+   @Override
+   public int spr_u257E_/* $VF was: spr╾ */(byte[] abyte, int i) {
+      this.spr_u2547__uFE34_/* $VF was: spr╇︴ */();
+      sprtsa.spr_u232B__u201D_/* $VF was: spr⌫” */(this.spr_u2122_, abyte, i);
+      sprtsa.spr_u232B__u201D_/* $VF was: spr⌫” */(this.spr_u00AE_, abyte, i + 8);
+      sprtsa.spr_u232B__u201D_/* $VF was: spr⌫” */(this.spr_u203C_, abyte, i + 16);
+      sprtsa.spr_u232B__u201D_/* $VF was: spr⌫” */(this.spr_u2021_, abyte, i + 24);
+      sprtsa.spr_u232B__u201D_/* $VF was: spr⌫” */(this.spr_u00B6_, abyte, i + 32);
+      sprtsa.spr_u232B__u201D_/* $VF was: spr⌫” */(this.spr_u201C_, abyte, i + 40);
+      sprtsa.spr_u232B__u201D_/* $VF was: spr⌫” */(this.spr_u00A7_, abyte, i + 48);
+      sprtsa.spr_u232B__u201D_/* $VF was: spr⌫” */(this.spr_u2046_, abyte, i + 56);
+      this.spr_u2504_/* $VF was: spr┄ */();
+      return 64;
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    @Override
-    public int cfr_renamed_1219(byte[] byArray, int n) {
-        void arg1;
-        void arg0;
-        sprvhd sprvhd2 = this;
-        sprvhd2.cfr_renamed_3120();
-        sprtsa.cfr_renamed_450(sprvhd2.cfr_renamed_107, (byte[])arg0, (int)arg1);
-        sprtsa.cfr_renamed_450(sprvhd2.cfr_renamed_93, (byte[])arg0, (int)(arg1 + 8));
-        sprtsa.cfr_renamed_450(sprvhd2.cfr_renamed_2, (byte[])arg0, (int)(arg1 + 16));
-        sprtsa.cfr_renamed_450(sprvhd2.cfr_renamed_132, (byte[])arg0, (int)(arg1 + 24));
-        sprtsa.cfr_renamed_450(sprvhd2.cfr_renamed_112, (byte[])arg0, (int)(arg1 + 32));
-        sprtsa.cfr_renamed_450(sprvhd2.cfr_renamed_119, (byte[])arg0, (int)(arg1 + 40));
-        sprtsa.cfr_renamed_450(sprvhd2.cfr_renamed_137, (byte[])arg0, (int)(arg1 + 48));
-        sprtsa.cfr_renamed_450(sprvhd2.cfr_renamed_79, (byte[])arg0, (int)(arg1 + 56));
-        sprvhd2.cfr_renamed_41();
-        return 64;
-    }
+   @Override
+   public void spr_u2504_/* $VF was: spr┄ */() {
+      super.spr_u2504_/* $VF was: spr┄ */();
+      this.spr_u2122_ = 7640891576956012808L;
+      this.spr_u00AE_ = -4942790177534073029L;
+      this.spr_u203C_ = 4354685564936845355L;
+      this.spr_u2021_ = -6534734903238641935L;
+      this.spr_u00B6_ = 5840696475078001361L;
+      this.spr_u201C_ = -7276294671716946913L;
+      this.spr_u00A7_ = 2270897969802886507L;
+      this.spr_u2046_ = 6620516959819538809L;
+   }
 
-    @Override
-    public void cfr_renamed_41() {
-        sprvhd sprvhd2 = this;
-        sprvhd sprvhd3 = this;
-        sprvhd sprvhd4 = this;
-        sprvhd sprvhd5 = this;
-        super.cfr_renamed_41();
-        sprvhd5.cfr_renamed_107 = 7640891576956012808L;
-        sprvhd5.cfr_renamed_93 = -4942790177534073029L;
-        sprvhd4.cfr_renamed_2 = 4354685564936845355L;
-        sprvhd4.cfr_renamed_132 = -6534734903238641935L;
-        sprvhd3.cfr_renamed_112 = 5840696475078001361L;
-        sprvhd3.cfr_renamed_119 = -7276294671716946913L;
-        sprvhd2.cfr_renamed_137 = 2270897969802886507L;
-        sprvhd2.cfr_renamed_79 = 6620516959819538809L;
-    }
-
-    @Override
-    public int cfr_renamed_1218() {
-        return 64;
-    }
+   @Override
+   public int spr_u2522__uFEFF__u2014_/* $VF was: spr┢﻿— */() {
+      return 64;
+   }
 }
-

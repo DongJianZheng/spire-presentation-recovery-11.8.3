@@ -1,16 +1,5 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprhgb;
-import com.spire.presentation.packages.sprimd;
-import com.spire.presentation.packages.sprkb;
-import com.spire.presentation.packages.sprpgd;
-import com.spire.presentation.packages.sprqje;
-import com.spire.presentation.packages.sprrhf;
-import com.spire.presentation.packages.sprsb;
-import com.spire.presentation.packages.sprzkd;
 import java.security.InvalidKeyException;
 import java.security.PrivateKey;
 import java.security.PublicKey;
@@ -18,28 +7,31 @@ import javax.crypto.interfaces.DHPrivateKey;
 import javax.crypto.interfaces.DHPublicKey;
 
 public class sprzqc {
-    public static sprhgb cfr_renamed_1216(PublicKey arg0) throws InvalidKeyException {
-        if (arg0 instanceof sprsb) {
-            sprsb sprsb2 = (sprsb)arg0;
-            return new sprzkd(sprsb2.getY(), new sprpgd(sprsb2.cfr_renamed_284().cfr_renamed_1155(), sprsb2.cfr_renamed_284().cfr_renamed_1145()));
-        }
-        if (arg0 instanceof DHPublicKey) {
-            DHPublicKey dHPublicKey = (DHPublicKey)arg0;
-            return new sprzkd(dHPublicKey.getY(), new sprpgd(dHPublicKey.getParams().getP(), dHPublicKey.getParams().getG()));
-        }
-        throw new InvalidKeyException(sprrhf.cfr_renamed_9("05=s't:06:'=5-s$&6?=0t81*t5;!t\u00168s\u00132928}"));
-    }
+   public static sprhgb spr_u215A__u2046_/* $VF was: spr⅚⁆ */(PublicKey publickey) throws InvalidKeyException {
+      if (publickey instanceof sprsb) {
+         sprsb sprsb = (sprsb)publickey;
+         return new sprzkd(
+            sprsb.getY(), new sprpgd(sprsb.spr_u25D1_/* $VF was: spr◑ */().spr_u2523__u2046_/* $VF was: spr┣⁆ */(), sprsb.spr_u25D1_/* $VF was: spr◑ */().spr_u2584__u2020_/* $VF was: spr▄† */())
+         );
+      } else if (publickey instanceof DHPublicKey) {
+         DHPublicKey dhpublickey = (DHPublicKey)publickey;
+         return new sprzkd(dhpublickey.getY(), new sprpgd(dhpublickey.getParams().getP(), dhpublickey.getParams().getG()));
+      } else {
+         throw new InvalidKeyException(sprrhf.spr_u2156__u201C_/* $VF was: spr⅖“ */("05=s't:06:'=5-s$&6?=0t81*t5;!t\u00168s\u00132928}"));
+      }
+   }
 
-    public static sprhgb cfr_renamed_1220(PrivateKey arg0) throws InvalidKeyException {
-        if (arg0 instanceof sprkb) {
-            sprkb sprkb2 = (sprkb)arg0;
-            return new sprimd(sprkb2.getX(), new sprpgd(sprkb2.cfr_renamed_284().cfr_renamed_1155(), sprkb2.cfr_renamed_284().cfr_renamed_1145()));
-        }
-        if (arg0 instanceof DHPrivateKey) {
-            DHPrivateKey dHPrivateKey = (DHPrivateKey)arg0;
-            return new sprimd(dHPrivateKey.getX(), new sprpgd(dHPrivateKey.getParams().getP(), dHPrivateKey.getParams().getG()));
-        }
-        throw new InvalidKeyException(sprqje.cfr_renamed_9("r|\u007f:e=xytsetwd1mctg|ex1vtd1{~o1X}=V|||}3"));
-    }
+   public static sprhgb spr_u222B__u2046_/* $VF was: spr∫⁆ */(PrivateKey privatekey) throws InvalidKeyException {
+      if (privatekey instanceof sprkb) {
+         sprkb sprkb = (sprkb)privatekey;
+         return new sprimd(
+            sprkb.getX(), new sprpgd(sprkb.spr_u25D1_/* $VF was: spr◑ */().spr_u2523__u2046_/* $VF was: spr┣⁆ */(), sprkb.spr_u25D1_/* $VF was: spr◑ */().spr_u2584__u2020_/* $VF was: spr▄† */())
+         );
+      } else if (privatekey instanceof DHPrivateKey) {
+         DHPrivateKey dhprivatekey = (DHPrivateKey)privatekey;
+         return new sprimd(dhprivatekey.getX(), new sprpgd(dhprivatekey.getParams().getP(), dhprivatekey.getParams().getG()));
+      } else {
+         throw new InvalidKeyException(sprqje.spr_u2156__u201C_/* $VF was: spr⅖“ */("r|\u007f:e=xytsetwd1mctg|ex1vtd1{~o1X}=V|||}3"));
+      }
+   }
 }
-

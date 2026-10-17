@@ -1,32 +1,20 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprhfg;
-import com.spire.presentation.packages.sprkeg;
-import com.spire.presentation.packages.sprki;
-import com.spire.presentation.packages.sprkjf;
-import com.spire.presentation.packages.sprxk;
-import com.spire.presentation.packages.spryye;
 import java.security.SecureRandom;
 
-public class sprsmg
-implements sprxk {
-    private final SecureRandom cfr_renamed_4;
+public class sprsmg implements sprxk {
+   private final SecureRandom spr_u2031_;
 
-    @Override
-    public sprki cfr_renamed_5686(spryye arg0) {
-        sprhfg sprhfg2;
-        sprkeg sprkeg2 = (sprkeg)arg0;
-        sprhfg sprhfg3 = sprhfg2 = sprkeg2.cfr_renamed_284().cfr_renamed_143();
-        sprhfg3.cfr_renamed_3251(this.cfr_renamed_4);
-        byte[][] byArray = sprhfg3.cfr_renamed_7017(sprkeg2.cfr_renamed_91());
-        return new sprkjf(byArray[0], byArray[1]);
-    }
+   @Override
+   public sprki spr_u2247__u00AC_/* $VF was: spr≇¬ */(spryye spryye) {
+      sprkeg sprkeg;
+      sprhfg sprhfg = (sprkeg = (sprkeg)spryye).spr_u25D1_/* $VF was: spr◑ */().spr_u2541__u201C_/* $VF was: spr╁“ */();
+      sprhfg.spr_u2578_/* $VF was: spr╸ */(this.spr_u2031_);
+      byte[][] abyte = sprhfg.spr_u2580__u2247_/* $VF was: spr▀≇ */(sprkeg.spr_u2018_/* $VF was: spr‘ */());
+      return new sprkjf(abyte[0], abyte[1]);
+   }
 
-    public sprsmg(SecureRandom secureRandom) {
-        this.cfr_renamed_4 = secureRandom;
-    }
+   public sprsmg(SecureRandom securerandom) {
+      this.spr_u2031_ = securerandom;
+   }
 }
-

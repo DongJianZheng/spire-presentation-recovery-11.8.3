@@ -1,83 +1,43 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprco;
-import com.spire.presentation.packages.sprcom;
-import com.spire.presentation.packages.sprddm;
-import com.spire.presentation.packages.sprvhm;
-
 public class sprjij {
-    /*
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    public static byte[] cfr_renamed_5679(sprddm arg0, sprco arg1) {
-        try {
-            return sprjij.cfr_renamed_5675(new sprvhm(arg0, arg1));
-        }
-        catch (Exception exception) {
-            return null;
-        }
-    }
+   public static byte[] spr_u2046__u2242_/* $VF was: spr⁆≂ */(sprddm sprddm, sprco sprco) {
+      try {
+         return spr_u2504__u222F_/* $VF was: spr┄∯ */(new sprvhm(sprddm, sprco));
+      } catch (Exception exception) {
+         return null;
+      }
+   }
 
-    /*
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    public static byte[] cfr_renamed_5675(sprvhm arg0) {
-        try {
-            return arg0.cfr_renamed_104("DER");
-        }
-        catch (Exception exception) {
-            return null;
-        }
-    }
+   public static byte[] spr_u2504__u222F_/* $VF was: spr┄∯ */(sprvhm sprvhm) {
+      try {
+         return sprvhm.spr_u2339__u201C_/* $VF was: spr⌹“ */("DER");
+      } catch (Exception exception) {
+         return null;
+      }
+   }
 
-    /*
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    public static byte[] cfr_renamed_5674(sprcom arg0) {
-        try {
-            return arg0.cfr_renamed_104("DER");
-        }
-        catch (Exception exception) {
-            return null;
-        }
-    }
+   public static byte[] spr_u2030__u222F_/* $VF was: spr‰∯ */(sprcom sprcom) {
+      try {
+         return sprcom.spr_u2339__u201C_/* $VF was: spr⌹“ */("DER");
+      } catch (Exception exception) {
+         return null;
+      }
+   }
 
-    /*
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    public static byte[] cfr_renamed_5677(sprddm arg0, byte[] arg1) {
-        try {
-            return sprjij.cfr_renamed_5675(new sprvhm(arg0, arg1));
-        }
-        catch (Exception exception) {
-            return null;
-        }
-    }
+   public static byte[] spr_u2505__u222F_/* $VF was: spr┅∯ */(sprddm sprddm, byte[] abyte) {
+      try {
+         return spr_u2504__u222F_/* $VF was: spr┄∯ */(new sprvhm(sprddm, abyte));
+      } catch (Exception exception) {
+         return null;
+      }
+   }
 
-    /*
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    public static byte[] cfr_renamed_5678(sprddm arg0, sprco arg1) {
-        try {
-            sprcom sprcom2 = new sprcom(arg0, arg1.cfr_renamed_119());
-            return sprjij.cfr_renamed_5674(sprcom2);
-        }
-        catch (Exception exception) {
-            return null;
-        }
-    }
+   public static byte[] spr_u322E__u20DE__u222E_/* $VF was: spr㈮⃞∮ */(sprddm sprddm, sprco sprco) {
+      try {
+         return spr_u2030__u222F_/* $VF was: spr‰∯ */(new sprcom(sprddm, sprco.spr_u201C_/* $VF was: spr“ */()));
+      } catch (Exception exception) {
+         return null;
+      }
+   }
 }
-

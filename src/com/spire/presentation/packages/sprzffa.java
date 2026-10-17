@@ -1,0 +1,75 @@
+package com.spire.presentation.packages;
+
+public class sprzffa {
+   public static byte[] spr_u2031_;
+
+   static {
+      byte[] abyte = new byte[64];
+      boolean flag = true;
+      abyte[0] = 8;
+      abyte[1] = 6;
+      abyte[2] = 5;
+      abyte[3] = 8;
+      abyte[4] = 12;
+      abyte[5] = 20;
+      abyte[6] = 26;
+      abyte[7] = 31;
+      abyte[8] = 6;
+      abyte[9] = 6;
+      abyte[10] = 7;
+      abyte[11] = 10;
+      abyte[12] = 13;
+      abyte[13] = 29;
+      abyte[14] = 30;
+      abyte[15] = 28;
+      abyte[16] = 7;
+      abyte[17] = 7;
+      abyte[18] = 8;
+      abyte[19] = 12;
+      abyte[20] = 20;
+      abyte[21] = 29;
+      abyte[22] = 35;
+      abyte[23] = 28;
+      abyte[24] = 7;
+      abyte[25] = 9;
+      abyte[26] = 11;
+      abyte[27] = 15;
+      abyte[28] = 26;
+      abyte[29] = 44;
+      abyte[30] = 40;
+      abyte[31] = 31;
+      abyte[32] = 9;
+      abyte[33] = 11;
+      abyte[34] = 19;
+      abyte[35] = 28;
+      abyte[36] = 34;
+      abyte[37] = 55;
+      abyte[38] = 52;
+      abyte[39] = 39;
+      abyte[40] = 12;
+      abyte[41] = 18;
+      abyte[42] = 28;
+      abyte[43] = 32;
+      abyte[44] = 41;
+      abyte[45] = 52;
+      abyte[46] = 57;
+      abyte[47] = 46;
+      abyte[48] = 25;
+      abyte[49] = 32;
+      abyte[50] = 39;
+      abyte[51] = 44;
+      abyte[52] = 52;
+      abyte[53] = 61;
+      abyte[54] = 60;
+      abyte[55] = 51;
+      abyte[56] = 36;
+      abyte[57] = 46;
+      abyte[58] = 48;
+      abyte[59] = 49;
+      abyte[60] = 56;
+      abyte[61] = 50;
+      abyte[62] = 52;
+      abyte[63] = 50;
+      spr_u2031_ = abyte;
+   }
+}

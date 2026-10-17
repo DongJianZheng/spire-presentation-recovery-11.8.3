@@ -1,11 +1,5 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprrxh;
-
 public interface sprzg {
-    public sprrxh cfr_renamed_284();
+   sprrxh spr_u25D1_/* $VF was: spr◑ */();
 }
-

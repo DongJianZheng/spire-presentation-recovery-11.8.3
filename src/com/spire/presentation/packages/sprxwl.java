@@ -1,51 +1,42 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprhx;
-import com.spire.presentation.packages.sprlem;
 import java.util.HashSet;
 import java.util.Set;
 
-public class sprxwl
-implements sprhx {
-    private boolean cfr_renamed_1;
-    private int cfr_renamed_2;
-    private Set cfr_renamed_3;
-    private Set cfr_renamed_4;
+public class sprxwl implements sprhx {
+   private boolean spr_u2026_;
+   private int spr_u203C_;
+   private Set spr_u201D_;
+   private Set spr_u2031_ = new HashSet();
 
-    public boolean cfr_renamed_4248() {
-        return this.cfr_renamed_1;
-    }
+   public boolean spr_u2102__u21A1_/* $VF was: sprℂ↡ */() {
+      return this.spr_u2026_;
+   }
 
-    public Set cfr_renamed_4262() {
-        HashSet hashSet = new HashSet(this.cfr_renamed_3);
-        hashSet.removeAll(this.cfr_renamed_4);
-        return hashSet;
-    }
+   public Set spr_u2526__u21A0_/* $VF was: spr┦↠ */() {
+      HashSet hashset = new HashSet(this.spr_u201D_);
+      hashset.removeAll(this.spr_u2031_);
+      return hashset;
+   }
 
-    public void cfr_renamed_10894(sprlem arg0) {
-        this.cfr_renamed_4.add(arg0);
-    }
+   public void spr_u21C6__u2500_/* $VF was: spr⇆─ */(sprlem sprlem) {
+      this.spr_u2031_.add(sprlem);
+   }
 
-    @Override
-    public sprhx cfr_renamed_461() {
-        return null;
-    }
+   @Override
+   public sprhx spr_u2030__uFEFF__u2014_/* $VF was: spr‰﻿— */() {
+      return null;
+   }
 
-    @Override
-    public void cfr_renamed_5183(sprhx arg0) {
-    }
+   @Override
+   public void spr_u224C__u00AC_/* $VF was: spr≌¬ */(sprhx sprhx) {
+   }
 
-    public void cfr_renamed_4264(boolean arg0) {
-        this.cfr_renamed_1 = arg0;
-    }
+   public void spr_u2542__u21A0_/* $VF was: spr╂↠ */(boolean i) {
+      this.spr_u2026_ = (boolean)i;
+   }
 
-    public sprxwl(Set set) {
-        sprxwl sprxwl2 = this;
-        this.cfr_renamed_4 = new HashSet();
-        this.cfr_renamed_3 = set;
-    }
+   public sprxwl(Set set) {
+      this.spr_u201D_ = set;
+   }
 }
-

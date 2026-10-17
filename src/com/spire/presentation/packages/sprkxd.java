@@ -1,47 +1,40 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprdce;
-import com.spire.presentation.packages.sprmee;
-import com.spire.presentation.packages.spruhe;
-import com.spire.presentation.packages.sprwpd;
 import java.math.BigInteger;
 import java.security.PublicKey;
 import javax.security.auth.x500.X500Principal;
 
-public class sprkxd
-extends sprwpd {
-    public sprkxd cfr_renamed_4346(X500Principal arg0) {
-        if (arg0 != null) {
-            this.cfr_renamed_4347(new sprmee(spruhe.cfr_renamed_23(arg0.getEncoded())));
-        }
-        return this;
-    }
+public class sprkxd extends sprwpd {
+   public sprkxd spr_u25A9__u21AE_/* $VF was: spr▩↮ */(X500Principal x500principal) {
+      if (x500principal != null) {
+         this.spr_u3004__u21A0_/* $VF was: spr〄↠ */(new sprmee(spruhe.spr_u2531__u201C_/* $VF was: spr┱“ */(x500principal.getEncoded())));
+      }
 
-    public sprkxd cfr_renamed_4348(X500Principal arg0) {
-        if (arg0 != null) {
-            this.cfr_renamed_4216(spruhe.cfr_renamed_23(arg0.getEncoded()));
-        }
-        return this;
-    }
+      return this;
+   }
 
-    public sprkxd cfr_renamed_4349(X500Principal arg0) {
-        if (arg0 != null) {
-            this.cfr_renamed_4217(spruhe.cfr_renamed_23(arg0.getEncoded()));
-        }
-        return this;
-    }
+   public sprkxd spr_u2019__u21AE_/* $VF was: spr’↮ */(X500Principal x500principal) {
+      if (x500principal != null) {
+         this.spr_u25A2__u21AE_/* $VF was: spr▢↮ */(spruhe.spr_u2531__u201C_/* $VF was: spr┱“ */(x500principal.getEncoded()));
+      }
 
-    public sprkxd(BigInteger arg0) {
-        super(arg0);
-    }
+      return this;
+   }
 
-    public sprkxd cfr_renamed_21(PublicKey arg0) {
-        sprkxd sprkxd2 = this;
-        sprkxd2.cfr_renamed_4350(sprdce.cfr_renamed_23(arg0.getEncoded()));
-        return sprkxd2;
-    }
+   public sprkxd spr_u2013__u21AE_/* $VF was: spr–↮ */(X500Principal x500principal) {
+      if (x500principal != null) {
+         this.spr_u250F__u21AE_/* $VF was: spr┏↮ */(spruhe.spr_u2531__u201C_/* $VF was: spr┱“ */(x500principal.getEncoded()));
+      }
+
+      return this;
+   }
+
+   public sprkxd(BigInteger biginteger) {
+      super(biginteger);
+   }
+
+   public sprkxd spr_u201C__u201C_/* $VF was: spr““ */(PublicKey publickey) {
+      this.spr_u222E__u21AE_/* $VF was: spr∮↮ */(sprdce.spr_u2531__u201C_/* $VF was: spr┱“ */(publickey.getEncoded()));
+      return this;
+   }
 }
-

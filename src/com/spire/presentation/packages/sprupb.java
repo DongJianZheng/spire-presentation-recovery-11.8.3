@@ -1,126 +1,104 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.spreqc;
-import com.spire.presentation.packages.sprijc;
-import com.spire.presentation.packages.sprlpb;
-import com.spire.presentation.packages.sprnwj;
-import com.spire.presentation.packages.sprwc;
-import com.spire.presentation.packages.sprxpo;
 import java.security.Permission;
 import java.security.spec.ECParameterSpec;
 import javax.crypto.spec.DHParameterSpec;
 
-public class sprupb
-implements sprwc {
-    private volatile Object cfr_renamed_112;
-    private static Permission cfr_renamed_119;
-    private volatile sprlpb cfr_renamed_91;
-    private ThreadLocal cfr_renamed_0;
-    private static Permission cfr_renamed_1;
-    private ThreadLocal cfr_renamed_2;
-    private static Permission cfr_renamed_3;
-    private static Permission cfr_renamed_4;
+public class sprupb implements sprwc {
+   private volatile Object spr_u00B6_;
+   private static Permission spr_u201C_ = new spreqc("BC", "ecImplicitlyCa");
+   private volatile sprlpb spr_u2018_;
+   private ThreadLocal spr_u2020_ = new ThreadLocal();
+   private static Permission spr_u2026_ = new spreqc("BC", "threadLocalDhDefaultParams");
+   private ThreadLocal spr_u203C_ = new ThreadLocal();
+   private static Permission spr_u201D_ = new spreqc("BC", "threadLocalEcImplicitlyCa");
+   private static Permission spr_u2031_ = new spreqc("BC", "DhDefaultParams");
 
-    static {
-        cfr_renamed_3 = new spreqc("BC", "threadLocalEcImplicitlyCa");
-        cfr_renamed_119 = new spreqc("BC", "ecImplicitlyCa");
-        cfr_renamed_1 = new spreqc("BC", "threadLocalDhDefaultParams");
-        cfr_renamed_4 = new spreqc("BC", "DhDefaultParams");
-    }
+   @Override
+   public DHParameterSpec spr_u222F__uFEFF__u2014_/* $VF was: spr∯﻿— */(int i) {
+      Object object;
+      if ((object = this.spr_u203C_.get()) == null) {
+         object = this.spr_u00B6_;
+      }
 
-    public sprupb() {
-        sprupb sprupb2 = this;
-        this.cfr_renamed_0 = new ThreadLocal();
-        sprupb2.cfr_renamed_2 = new ThreadLocal();
-    }
+      if (object instanceof DHParameterSpec) {
+         DHParameterSpec dhparameterspec;
+         if ((dhparameterspec = (DHParameterSpec)object).getP().bitLength() == i) {
+            return dhparameterspec;
+         }
+      } else if (object instanceof DHParameterSpec[]) {
+         DHParameterSpec[] adhparameterspec = (DHParameterSpec[])object;
 
-    @Override
-    public DHParameterSpec cfr_renamed_1454(int arg0) {
-        Object object = this.cfr_renamed_2.get();
-        if (object == null) {
-            object = this.cfr_renamed_112;
-        }
-        if (object instanceof DHParameterSpec) {
-            DHParameterSpec dHParameterSpec = (DHParameterSpec)object;
-            if (dHParameterSpec.getP().bitLength() == arg0) {
-                return dHParameterSpec;
+         int j;
+         for (int k = j = 0; k != adhparameterspec.length; k = ++j) {
+            if (adhparameterspec[j].getP().bitLength() == i) {
+               return adhparameterspec[j];
             }
-        } else if (object instanceof DHParameterSpec[]) {
-            int n;
-            DHParameterSpec[] dHParameterSpecArray = (DHParameterSpec[])object;
-            int n2 = n = 0;
-            while (n2 != dHParameterSpecArray.length) {
-                if (dHParameterSpecArray[n].getP().bitLength() == arg0) {
-                    return dHParameterSpecArray[n];
-                }
-                n2 = ++n;
-            }
-        }
-        return null;
-    }
+         }
+      }
 
-    @Override
-    public sprlpb cfr_renamed_2312() {
-        sprlpb sprlpb2 = (sprlpb)this.cfr_renamed_0.get();
-        if (sprlpb2 != null) {
-            return sprlpb2;
-        }
-        return this.cfr_renamed_91;
-    }
+      return null;
+   }
 
-    public void cfr_renamed_1262(String arg0, Object arg1) {
-        SecurityManager securityManager = System.getSecurityManager();
-        if (arg0.equals("threadLocalEcImplicitlyCa")) {
-            sprlpb sprlpb2;
-            if (securityManager != null) {
-                securityManager.checkPermission(cfr_renamed_3);
-            }
-            if ((arg1 instanceof sprlpb || arg1 == null ? (sprlpb2 = (sprlpb)arg1) : (sprlpb2 = sprijc.cfr_renamed_2328((ECParameterSpec)arg1, false))) == null) {
-                this.cfr_renamed_0.remove();
-                return;
-            }
-            this.cfr_renamed_0.set(sprlpb2);
-            return;
-        }
-        if (arg0.equals("ecImplicitlyCa")) {
-            if (securityManager != null) {
-                securityManager.checkPermission(cfr_renamed_119);
-            }
-            if (arg1 instanceof sprlpb || arg1 == null) {
-                this.cfr_renamed_91 = (sprlpb)arg1;
-                return;
-            }
-            this.cfr_renamed_91 = sprijc.cfr_renamed_2328((ECParameterSpec)arg1, false);
-            return;
-        }
-        if (arg0.equals("threadLocalDhDefaultParams")) {
-            if (securityManager != null) {
-                securityManager.checkPermission(cfr_renamed_1);
-            }
-            if (!(arg1 instanceof DHParameterSpec) && !(arg1 instanceof DHParameterSpec[]) && arg1 != null) {
-                throw new IllegalArgumentException(sprxpo.cfr_renamed_9("9$#k6k!*;\"3k\u0013\u0003\u0007*%*:.#.%\u0018'.4"));
-            }
-            Object object = arg1;
-            if (object == null) {
-                this.cfr_renamed_2.remove();
-                return;
-            }
-            this.cfr_renamed_2.set(object);
-            return;
-        }
-        if (arg0.equals("DhDefaultParams")) {
-            if (securityManager != null) {
-                securityManager.checkPermission(cfr_renamed_4);
-            }
-            if (arg1 instanceof DHParameterSpec || arg1 instanceof DHParameterSpec[] || arg1 == null) {
-                this.cfr_renamed_112 = arg1;
-                return;
-            }
-            throw new IllegalArgumentException(sprnwj.cfr_renamed_9("#|93,3;r!z)3\t[\u001dr?r v9v?@=v.3\"amW\u0005C,a,~(g(a\u001ec(p\u0016N"));
-        }
-    }
+   @Override
+   public sprlpb spr_u2515__uFEFF__u2014_/* $VF was: spr┕﻿— */() {
+      sprlpb sprlpb;
+      return (sprlpb = (sprlpb)this.spr_u2020_.get()) != null ? sprlpb : this.spr_u2018_;
+   }
+
+   public void spr_u246B_/* $VF was: spr⑫ */(String s, Object object) {
+      SecurityManager securitymanager = System.getSecurityManager();
+      if (s.equals("threadLocalEcImplicitlyCa")) {
+         if (securitymanager != null) {
+            securitymanager.checkPermission(spr_u201D_);
+         }
+
+         sprlpb sprlpb;
+         if ((
+               !(object instanceof sprlpb) && object != null
+                  ? (sprlpb = sprijc.spr_u252B__u2022_/* $VF was: spr┫• */((ECParameterSpec)object, false))
+                  : (sprlpb = (sprlpb)object)
+            )
+            == null) {
+            this.spr_u2020_.remove();
+         } else {
+            this.spr_u2020_.set(sprlpb);
+         }
+      } else if (s.equals("ecImplicitlyCa")) {
+         if (securitymanager != null) {
+            securitymanager.checkPermission(spr_u201C_);
+         }
+
+         if (!(object instanceof sprlpb) && object != null) {
+            this.spr_u2018_ = sprijc.spr_u252B__u2022_/* $VF was: spr┫• */((ECParameterSpec)object, false);
+         } else {
+            this.spr_u2018_ = (sprlpb)object;
+         }
+      } else if (s.equals("threadLocalDhDefaultParams")) {
+         if (securitymanager != null) {
+            securitymanager.checkPermission(spr_u2026_);
+         }
+
+         if (!(object instanceof DHParameterSpec) && !(object instanceof DHParameterSpec[]) && object != null) {
+            throw new IllegalArgumentException(sprxpo.spr_u2156__u201C_/* $VF was: spr⅖“ */("9$#k6k!*;\"3k\u0013\u0003\u0007*%*:.#.%\u0018'.4"));
+         }
+
+         Object object1 = object;
+         if (object == null) {
+            this.spr_u203C_.remove();
+         } else {
+            this.spr_u203C_.set(object1);
+         }
+      } else if (s.equals("DhDefaultParams")) {
+         if (securitymanager != null) {
+            securitymanager.checkPermission(spr_u2031_);
+         }
+
+         if (!(object instanceof DHParameterSpec) && !(object instanceof DHParameterSpec[]) && object != null) {
+            throw new IllegalArgumentException(sprnwj.spr_u2156__u201C_/* $VF was: spr⅖“ */("#|93,3;r!z)3\t[\u001dr?r v9v?@=v.3\"amW\u0005C,a,~(g(a\u001ec(p\u0016N"));
+         }
+
+         this.spr_u00B6_ = object;
+      }
+   }
 }
-

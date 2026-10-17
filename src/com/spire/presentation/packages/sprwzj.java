@@ -1,83 +1,79 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprgak;
 import java.security.PublicKey;
 import java.security.cert.CertPath;
 import java.security.cert.X509Certificate;
 import java.util.Date;
 
 public class sprwzj {
-    private final int cfr_renamed_91;
-    private final Date cfr_renamed_0;
-    private final X509Certificate cfr_renamed_1;
-    private final PublicKey cfr_renamed_2;
-    private final CertPath cfr_renamed_3;
-    private final sprgak cfr_renamed_4;
+   private final int spr_u2018_;
+   private final Date spr_u2020_;
+   private final X509Certificate spr_u2026_;
+   private final PublicKey spr_u203C_;
+   private final CertPath spr_u201D_;
+   private final sprgak spr_u2031_;
 
-    public X509Certificate cfr_renamed_9113() {
-        return this.cfr_renamed_1;
-    }
+   public X509Certificate spr_u2120__u2440_/* $VF was: spr℠⑀ */() {
+      return this.spr_u2026_;
+   }
 
-    public sprgak cfr_renamed_9115() {
-        return this.cfr_renamed_4;
-    }
+   public sprgak spr_u2019__u2444_/* $VF was: spr’⑄ */() {
+      return this.spr_u2031_;
+   }
 
-    public PublicKey cfr_renamed_9116() {
-        return this.cfr_renamed_2;
-    }
+   public PublicKey spr_u2013__u2444_/* $VF was: spr–⑄ */() {
+      return this.spr_u203C_;
+   }
 
-    public Date cfr_renamed_9110() {
-        return new Date(this.cfr_renamed_0.getTime());
-    }
+   public Date spr_u232D__u2444_/* $VF was: spr⌭⑄ */() {
+      return new Date(this.spr_u2020_.getTime());
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprwzj(sprgak sprgak2, Date date, CertPath certPath, int n, X509Certificate x509Certificate, PublicKey publicKey) {
-        void arg4;
-        void arg3;
-        void arg2;
-        void arg1;
-        void arg0;
-        sprwzj sprwzj2 = this;
-        sprwzj sprwzj3 = this;
-        sprwzj sprwzj4 = this;
-        sprwzj4.cfr_renamed_4 = arg0;
-        sprwzj4.cfr_renamed_0 = arg1;
-        sprwzj3.cfr_renamed_3 = arg2;
-        sprwzj3.cfr_renamed_91 = arg3;
-        sprwzj2.cfr_renamed_1 = arg4;
-        sprwzj2.cfr_renamed_2 = publicKey;
-    }
+   public sprwzj(sprgak sprgak, Date date, CertPath certpath, int i, X509Certificate x509certificate, PublicKey publickey) {
+      this.spr_u2031_ = sprgak;
+      this.spr_u2020_ = date;
+      this.spr_u201D_ = certpath;
+      this.spr_u2018_ = i;
+      this.spr_u2026_ = x509certificate;
+      this.spr_u203C_ = publickey;
+   }
 
-    public int cfr_renamed_320() {
-        return this.cfr_renamed_91;
-    }
+   public int spr_u250D__uFEFF__u2014_/* $VF was: spr┍﻿— */() {
+      return this.spr_u2018_;
+   }
 
-    public static String cfr_renamed_9(String s) {
-        int n = s.length();
-        int n2 = n - 1;
-        char[] cArray = new char[n];
-        int n3 = (3 ^ 5) << 4 ^ (2 ^ 5) << 1;
-        int cfr_ignored_0 = 2 << 3 ^ 4;
-        int n4 = n2;
-        int n5 = (2 ^ 5) << 4 ^ 2 << 1;
-        while (n4 >= 0) {
-            int n6 = n2--;
-            cArray[n6] = (char)(s.charAt(n6) ^ n5);
-            if (n2 < 0) break;
-            int n7 = n2--;
-            cArray[n7] = (char)(s.charAt(n7) ^ n3);
-            n4 = n2;
-        }
-        return new String(cArray);
-    }
+   public static String spr_u2156__u201C_/* $VF was: spr⅖“ */(String s) {
+      int k1 = (2 ^ 5) << 4 ^ 2 << 1;
+      int l1 = 2 << 3 ^ 4;
+      int i2 = (3 ^ 5) << 4 ^ (2 ^ 5) << 1;
+      int j2 = s.length();
+      char[] achar1 = new char[j2];
+      boolean flag = true;
+      int j;
+      int i1 = j = j2 - 1;
+      char[] achar = achar1;
+      int k = i2;
+      int l = i1;
+      int i = k1;
 
-    public CertPath cfr_renamed_315() {
-        return this.cfr_renamed_3;
-    }
+      while (l >= 0) {
+         l1 = j;
+         int j1 = s.charAt(j);
+         j--;
+         achar[l1] = (char)(j1 ^ i);
+         if (j < 0) {
+            break;
+         }
+
+         j1 = j--;
+         achar[j1] = (char)(s.charAt(j1) ^ k);
+         l = j;
+      }
+
+      return new String(achar);
+   }
+
+   public CertPath spr_u3027__u2019_/* $VF was: spr〧’ */() {
+      return this.spr_u201D_;
+   }
 }
-

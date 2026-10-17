@@ -1,67 +1,39 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprar;
-import com.spire.presentation.packages.sprfjo;
-import com.spire.presentation.packages.sprghm;
-import com.spire.presentation.packages.sprjah;
-import com.spire.presentation.packages.sprklk;
-import com.spire.presentation.packages.sprmam;
 import java.io.IOException;
 import java.math.BigInteger;
 
-public class sproyl
-extends sprklk
-implements sprar {
-    public sprghm cfr_renamed_4;
+public class sproyl extends sprklk implements sprar {
+   public sprghm spr_u2031_;
 
-    @Override
-    public void cfr_renamed_11038(sprjah arg0) throws IOException {
-        arg0.cfr_renamed_7759(this.cfr_renamed_4);
-    }
+   @Override
+   public void spr_u2504__u2013_/* $VF was: spr┄– */(sprjah sprjah) throws IOException {
+      sprjah.spr_u2154__u232B_/* $VF was: spr⅔⌫ */(this.spr_u2031_);
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sproyl(sprmam sprmam2) throws IOException {
-        void arg0;
-        sproyl sproyl2 = this;
-        sproyl2.cfr_renamed_4 = new sprghm((sprmam)arg0);
-    }
+   public sproyl(sprmam sprmam) throws IOException {
+      this.spr_u2031_ = new sprghm(sprmam);
+   }
 
-    public BigInteger cfr_renamed_1980() {
-        return this.cfr_renamed_4.cfr_renamed_97();
-    }
+   public BigInteger spr_u2546__uFEFF__u2014_/* $VF was: spr╆﻿— */() {
+      return this.spr_u2031_.spr_u2540_/* $VF was: spr╀ */();
+   }
 
-    /*
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    @Override
-    public byte[] cfr_renamed_91() {
-        try {
-            return super.cfr_renamed_91();
-        }
-        catch (IOException iOException) {
-            return null;
-        }
-    }
+   @Override
+   public byte[] spr_u2018_/* $VF was: spr‘ */() {
+      try {
+         return super.spr_u2018_/* $VF was: spr‘ */();
+      } catch (IOException ioexception) {
+         return null;
+      }
+   }
 
-    @Override
-    public String cfr_renamed_7832() {
-        return sprfjo.cfr_renamed_9("~r~");
-    }
+   @Override
+   public String spr_u2440__u00AC_/* $VF was: spr⑀¬ */() {
+      return sprfjo.spr_u2156__u201C_/* $VF was: spr⅖“ */("~r~");
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sproyl(BigInteger bigInteger) {
-        void arg0;
-        sproyl sproyl2 = this;
-        sproyl2.cfr_renamed_4 = new sprghm((BigInteger)arg0);
-    }
+   public sproyl(BigInteger biginteger) {
+      this.spr_u2031_ = new sprghm(biginteger);
+   }
 }
-

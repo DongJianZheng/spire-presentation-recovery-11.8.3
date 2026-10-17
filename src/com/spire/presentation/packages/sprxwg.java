@@ -1,82 +1,80 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.spragg;
-import com.spire.presentation.packages.sprhjg;
-import com.spire.presentation.packages.sprirg;
-import com.spire.presentation.packages.sprmsba;
-import com.spire.presentation.packages.sprnj;
-import com.spire.presentation.packages.sproe;
-import com.spire.presentation.packages.sprog;
-import com.spire.presentation.packages.sprqnl;
 import java.io.IOException;
 
 public class sprxwg {
-    private final String cfr_renamed_1;
-    private final byte[] cfr_renamed_2;
-    private final sprnj cfr_renamed_3;
-    private final byte[] cfr_renamed_4;
+   private final String spr_u2026_;
+   private final byte[] spr_u203C_;
+   private final sprnj spr_u201D_;
+   private final byte[] spr_u2031_;
 
-    public String cfr_renamed_7499() {
-        return this.cfr_renamed_1;
-    }
+   public String spr_u252E__u232B_/* $VF was: spr┮⌫ */() {
+      return this.spr_u2026_;
+   }
 
-    /*
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    public sprirg cfr_renamed_7500(sprog arg0) throws IOException {
-        try {
-            sproe sproe2 = arg0.cfr_renamed_1600(this.cfr_renamed_1);
-            sprxwg sprxwg2 = this;
-            return this.cfr_renamed_3.cfr_renamed_1596(sproe2.cfr_renamed_123(sprxwg2.cfr_renamed_4, sprxwg2.cfr_renamed_2));
-        }
-        catch (IOException iOException) {
-            throw iOException;
-        }
-        catch (sprhjg sprhjg2) {
-            throw new spragg(new StringBuilder().insert(0, sprmsba.cfr_renamed_9("M\b@\u0007A\u001d\u000e\n\\\fO\u001dKIK\u0011Z\u001bO\nZ\u0000A\u0007\u000e\u0006^\f\\\bZ\u0006\\S\u000e")).append(sprhjg2.getMessage()).toString(), sprhjg2);
-        }
-        catch (Exception exception) {
-            throw new spragg(new StringBuilder().insert(0, sprqnl.cfr_renamed_9("-A+\\8M!V&\u00198K'Z-J;P&^hR-@hI)P:\u0003h")).append(exception.getMessage()).toString(), exception);
-        }
-    }
+   public sprirg spr_u2440__u2326_/* $VF was: spr⑀⌦ */(sprog sprog) throws IOException {
+      try {
+         sproe sproe = sprog.spr_u251A_/* $VF was: spr┚ */(this.spr_u2026_);
+         return this.spr_u201D_.spr_u2529_/* $VF was: spr┩ */(sproe.spr_u2521_/* $VF was: spr┡ */(this.spr_u2031_, this.spr_u203C_));
+      } catch (IOException ioexception) {
+         throw ioexception;
+      } catch (sprhjg sprhjg) {
+         throw new spragg(
+            new StringBuilder()
+               .insert(
+                  0,
+                  sprmsba.spr_u2156__u201C_/* $VF was: spr⅖“ */("M\b@\u0007A\u001d\u000e\n\\\fO\u001dKIK\u0011Z\u001bO\nZ\u0000A\u0007\u000e\u0006^\f\\\bZ\u0006\\S\u000e")
+               )
+               .append(sprhjg.getMessage())
+               .toString(),
+            sprhjg
+         );
+      } catch (Exception exception) {
+         throw new spragg(
+            new StringBuilder()
+               .insert(0, sprqnl.spr_u2156__u201C_/* $VF was: spr⅖“ */("-A+\\8M!V&\u00198K'Z-J;P&^hR-@hI)P:\u0003h"))
+               .append(exception.getMessage())
+               .toString(),
+            exception
+         );
+      }
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprxwg(String string, byte[] byArray, byte[] byArray2, sprnj sprnj2) {
-        void arg2;
-        void arg1;
-        void arg0;
-        sprxwg sprxwg2 = this;
-        sprxwg sprxwg3 = this;
-        sprxwg3.cfr_renamed_1 = arg0;
-        sprxwg3.cfr_renamed_2 = arg1;
-        sprxwg2.cfr_renamed_4 = arg2;
-        sprxwg2.cfr_renamed_3 = sprnj2;
-    }
+   public sprxwg(String s, byte[] abyte, byte[] abyte1, sprnj sprnj) {
+      this.spr_u2026_ = s;
+      this.spr_u203C_ = abyte;
+      this.spr_u2031_ = abyte1;
+      this.spr_u201D_ = sprnj;
+   }
 
-    public static String cfr_renamed_9(String s) {
-        int n = s.length();
-        int n2 = n - 1;
-        char[] cArray = new char[n];
-        int n3 = 3 << 3 ^ (3 ^ 5);
-        int cfr_ignored_0 = 2 << 3 ^ 2;
-        int n4 = n2;
-        int n5 = 3 << 3;
-        while (n4 >= 0) {
-            int n6 = n2--;
-            cArray[n6] = (char)(s.charAt(n6) ^ n5);
-            if (n2 < 0) break;
-            int n7 = n2--;
-            cArray[n7] = (char)(s.charAt(n7) ^ n3);
-            n4 = n2;
-        }
-        return new String(cArray);
-    }
+   public static String spr_u2156__u201C_/* $VF was: spr⅖“ */(String s) {
+      int j1 = 2 << 3 ^ 2;
+      int k1 = 3 << 3;
+      int l1 = 3 << 3 ^ 3 ^ 5;
+      int i2 = s.length();
+      char[] achar1 = new char[i2];
+      boolean flag = true;
+      int j;
+      int l = j = i2 - 1;
+      char[] achar = achar1;
+      int k = l1;
+      j1 = l;
+      int i = k1;
+
+      while (j1 >= 0) {
+         k1 = j;
+         int i1 = s.charAt(j);
+         j--;
+         achar[k1] = (char)(i1 ^ i);
+         if (j < 0) {
+            break;
+         }
+
+         i1 = j--;
+         achar[i1] = (char)(s.charAt(i1) ^ k);
+         j1 = j;
+      }
+
+      return new String(achar);
+   }
 }
-

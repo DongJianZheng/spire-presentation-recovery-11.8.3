@@ -1,0 +1,32 @@
+{
+  "status": "PASS",
+  "sourceRun": "canonical3624JAR-source3616",
+  "renderer": "MuPDF1.26.4 RGB96DPI",
+  "rows": [
+    {
+      "page": 0,
+      "width": 960,
+      "height": 720,
+      "changedPixels": 0,
+      "originalRgbSha256": "54e0435b09ce011d36cf6e59b8b57e1d93a15eb0b89f72a3f4c134ec696a320b",
+      "sourceRgbSha256": "54e0435b09ce011d36cf6e59b8b57e1d93a15eb0b89f72a3f4c134ec696a320b"
+    },
+    {
+      "page": 1,
+      "width": 960,
+      "height": 720,
+      "changedPixels": 0,
+      "originalRgbSha256": "9533c16b59e79d3dabab6a95a6ee393d13d1c7abc09056706174e29a70d82d13",
+      "sourceRgbSha256": "9533c16b59e79d3dabab6a95a6ee393d13d1c7abc09056706174e29a70d82d13"
+    },
+    {
+      "page": 2,
+      "width": 960,
+      "height": 720,
+      "changedPixels": 0,
+      "originalRgbSha256": "bc8d715d6c2829c168e6c452401c5251ebc86c672e604443f8f872ecda4cac01",
+      "sourceRgbSha256": "bc8d715d6c2829c168e6c452401c5251ebc86c672e604443f8f872ecda4cac01"
+    }
+  ],
+  "scope": "3visible rich pages;all XPS pages independently opened/rendered,exactRGB96dpi;finitefixture"
+}

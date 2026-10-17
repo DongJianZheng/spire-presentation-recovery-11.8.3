@@ -1,14 +1,7 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprgye;
-import com.spire.presentation.packages.sprsil;
-
 public interface sprii {
-    public sprsil cfr_renamed_1223();
+   sprsil spr_u2503_/* $VF was: spr┃ */();
 
-    public void cfr_renamed_5536(sprgye var1);
+   void spr_u253A_/* $VF was: spr┺ */(sprgye sprgye);
 }
-

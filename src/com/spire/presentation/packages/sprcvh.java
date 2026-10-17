@@ -1,48 +1,36 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprfo;
-import com.spire.presentation.packages.sproze;
+public class sprcvh implements sprfo {
+   private final byte[] spr_u201D_;
+   private final int spr_u2031_;
 
-public class sprcvh
-implements sprfo {
-    private final byte[] cfr_renamed_3;
-    private final int cfr_renamed_4;
+   public sprcvh(int i, byte[] abyte) {
+      this.spr_u2031_ = i;
+      this.spr_u201D_ = sproze.spr_u2592__u201D_/* $VF was: spr▒” */(abyte);
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprcvh(int n, byte[] byArray) {
-        void arg0;
-        sprcvh sprcvh2 = this;
-        sprcvh2.cfr_renamed_4 = arg0;
-        sprcvh2.cfr_renamed_3 = sproze.cfr_renamed_158(byArray);
-    }
+   @Override
+   public long spr_u2031__u2013_/* $VF was: spr‱– */() {
+      return this.spr_u201D_.length;
+   }
 
-    @Override
-    public long cfr_renamed_806() {
-        return this.cfr_renamed_3.length;
-    }
+   @Override
+   public byte spr_u2583_/* $VF was: spr▃ */() {
+      return 8;
+   }
 
-    @Override
-    public byte cfr_renamed_324() {
-        return 8;
-    }
+   @Override
+   public sprfo spr_u2242__u2013_/* $VF was: spr≂– */() {
+      return this;
+   }
 
-    @Override
-    public sprfo cfr_renamed_9004() {
-        return this;
-    }
+   @Override
+   public Object spr_u2540_/* $VF was: spr╀ */() {
+      return this.spr_u201D_;
+   }
 
-    public Object cfr_renamed_97() {
-        return this.cfr_renamed_3;
-    }
-
-    @Override
-    public int cfr_renamed_8159() {
-        return this.cfr_renamed_4;
-    }
+   @Override
+   public int spr_u232E__u00AC_/* $VF was: spr⌮¬ */() {
+      return this.spr_u2031_;
+   }
 }
-

@@ -1,16 +1,11 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
 import java.security.Key;
 import java.security.PrivateKey;
 import java.security.PublicKey;
 
-public interface sprob
-extends Key {
-    public PublicKey cfr_renamed_1224();
+public interface sprob extends Key {
+   PublicKey spr_u2155_/* $VF was: spr⅕ */();
 
-    public PrivateKey cfr_renamed_1225();
+   PrivateKey spr_u252B_/* $VF was: spr┫ */();
 }
-

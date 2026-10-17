@@ -1,67 +1,58 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.spreyl;
-import com.spire.presentation.packages.sprhx;
-import com.spire.presentation.packages.sprjol;
-import com.spire.presentation.packages.sprnbm;
-import com.spire.presentation.packages.sprpaia;
-import com.spire.presentation.packages.sprpxl;
-import com.spire.presentation.packages.sprrcba;
-import com.spire.presentation.packages.sprtpl;
-import com.spire.presentation.packages.sprtr;
-import com.spire.presentation.packages.sprug;
-import com.spire.presentation.packages.sprxwl;
 import java.util.Collection;
 import java.util.Iterator;
 
-public class sprorl
-implements sprtr {
-    private sprnbm cfr_renamed_3;
-    private sprug cfr_renamed_4;
+public class sprorl implements sprtr {
+   private sprnbm spr_u201D_;
+   private sprug spr_u2031_;
 
-    public static /* synthetic */ sprnbm cfr_renamed_10895(sprorl arg0) {
-        return arg0.cfr_renamed_3;
-    }
+   @Override
+   public sprhx spr_u2030__uFEFF__u2014_/* $VF was: spr‰﻿— */() {
+      return new sprorl(this.spr_u201D_, this.spr_u2031_);
+   }
 
-    @Override
-    public sprhx cfr_renamed_461() {
-        sprorl sprorl2 = this;
-        return new sprorl(sprorl2.cfr_renamed_3, sprorl2.cfr_renamed_4);
-    }
+   public sprorl(sprnbm sprnbm, sprug sprug) {
+      this.spr_u201D_ = sprnbm;
+      this.spr_u2031_ = sprug;
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprorl(sprnbm sprnbm2, sprug sprug2) {
-        void arg0;
-        sprorl sprorl2 = this;
-        sprorl2.cfr_renamed_3 = arg0;
-        sprorl2.cfr_renamed_4 = sprug2;
-    }
+   @Override
+   public void spr_u224C__u00AC_/* $VF was: spr≌¬ */(sprhx sprhx) {
+      sprorl sprorlx;
+      sprorl sprorlx__local23_14 = sprorlx = (sprorl)sprhx;
+      this.spr_u201D_ = sprorlx__local23_14.spr_u201D_;
+      this.spr_u2031_ = sprorlx__local23_14.spr_u2031_;
+   }
 
-    @Override
-    public void cfr_renamed_5183(sprhx arg0) {
-        sprorl sprorl2 = (sprorl)arg0;
-        sprorl sprorl3 = this;
-        sprorl3.cfr_renamed_3 = sprorl2.cfr_renamed_3;
-        sprorl3.cfr_renamed_4 = sprorl2.cfr_renamed_4;
-    }
+   @Override
+   public void spr_u2527__u2013_/* $VF was: spr┧– */(sprxwl sprxwl, sprtpl sprtpl) throws spreyl {
+      Collection collection;
+      if ((collection = this.spr_u2031_.spr_u2159_/* $VF was: spr⅙ */(new sprjol(this))).isEmpty()) {
+         throw new spreyl(
+            new StringBuilder()
+               .insert(0, sprpaia.spr_u2156__u201C_/* $VF was: spr⅖“ */("9.6\\\u001c\u0013\b\\"))
+               .append(this.spr_u201D_)
+               .append(sprrcba.spr_u2156__u201C_/* $VF was: spr⅖“ */("&ai{&iizhk"))
+               .toString()
+         );
+      }
 
-    @Override
-    public void cfr_renamed_10893(sprxwl arg0, sprtpl arg1) throws spreyl {
-        Collection collection = this.cfr_renamed_4.cfr_renamed_3216(new sprjol(this));
-        if (collection.isEmpty()) {
-            throw new spreyl(new StringBuilder().insert(0, sprpaia.cfr_renamed_9("9.6\\\u001c\u0013\b\\")).append(this.cfr_renamed_3).append(sprrcba.cfr_renamed_9("&ai{&iizhk")).toString());
-        }
-        Iterator iterator = collection.iterator();
-        while (iterator.hasNext()) {
-            if (((sprpxl)iterator.next()).cfr_renamed_4235(arg1.cfr_renamed_114()) == null) continue;
-            throw new spreyl(sprpaia.cfr_renamed_9("?\u001f\u000e\u000e\u0015\u001c\u0015\u0019\u001d\u000e\u0019Z\u000e\u001f\n\u0015\u0017\u001f\u0018"));
-        }
-        this.cfr_renamed_3 = arg1.cfr_renamed_1485();
-    }
+      Iterator iterator = collection.iterator();
+
+      while (iterator.hasNext()) {
+         if (((sprpxl)iterator.next()).spr_u215B__u21AE_/* $VF was: spr⅛↮ */(sprtpl.spr_u00AC_/* $VF was: spr¬ */()) != null) {
+            throw new spreyl(
+               sprpaia.spr_u2156__u201C_/* $VF was: spr⅖“ */("?\u001f\u000e\u000e\u0015\u001c\u0015\u0019\u001d\u000e\u0019Z\u000e\u001f\n\u0015\u0017\u001f\u0018")
+            );
+         }
+      }
+
+      this.spr_u201D_ = sprtpl.spr_u2019__u203B_/* $VF was: spr’※ */();
+   }
+
+   public static com.spire.presentation.packages.sprnbm spr_u215D__u246B_(com.spire.presentation.packages.sprorl arg0) {
+      com.spire.presentation.packages.sprnbm recoveredValue0 = arg0.spr_u201D_;
+      return recoveredValue0;
+   }
 }
-

@@ -1,20 +1,16 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprjah;
 import java.io.IOException;
 
+/** @deprecated */
 public abstract class sprogm {
-    public sprjah cfr_renamed_4;
+   public sprjah spr_u2031_;
 
-    public abstract sprjah cfr_renamed_11081() throws IOException;
+   public abstract sprjah spr_u2535__u2476_/* $VF was: spr┵⑶ */() throws IOException;
 
-    public sprogm(sprjah sprjah2) {
-        this.cfr_renamed_4 = sprjah2;
-    }
+   public sprogm(sprjah sprjah) {
+      this.spr_u2031_ = sprjah;
+   }
 
-    public abstract void cfr_renamed_2637() throws IOException;
+   public abstract void spr_u222C__uFEFF__u2014_/* $VF was: spr∬﻿— */() throws IOException;
 }
-

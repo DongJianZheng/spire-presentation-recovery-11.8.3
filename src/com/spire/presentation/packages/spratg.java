@@ -1,123 +1,85 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.spraxg;
-import com.spire.presentation.packages.sprbg;
-import com.spire.presentation.packages.sprcvg;
-import com.spire.presentation.packages.sprczg;
-import com.spire.presentation.packages.sprgbo;
-import com.spire.presentation.packages.sprirk;
-import com.spire.presentation.packages.sprivk;
-import com.spire.presentation.packages.sprjem;
-import com.spire.presentation.packages.sprjzk;
-import com.spire.presentation.packages.sprlxg;
-import com.spire.presentation.packages.sprmr;
-import com.spire.presentation.packages.sproam;
-import com.spire.presentation.packages.sprohl;
-import com.spire.presentation.packages.sprojm;
-import com.spire.presentation.packages.sprrxg;
-import com.spire.presentation.packages.sprtpk;
-import com.spire.presentation.packages.sprtqg;
-import com.spire.presentation.packages.sprtxk;
-import com.spire.presentation.packages.sprull;
-import com.spire.presentation.packages.sprvoy;
-import com.spire.presentation.packages.sprxug;
-import com.spire.presentation.packages.sprycm;
-import com.spire.presentation.packages.sprzu;
+public class spratg extends sprxug {
+   @Override
+   public sprbg spr_u233C__u00AC_/* $VF was: spr⌼¬ */(boolean i, int j, byte[] abyte) throws sprtqg {
+      sprmr sprmr = sprczg.spr_u233A__u2326_/* $VF was: spr⌺⌦ */(j);
+      return sprrxg.spr_u253A__u232B_/* $VF was: spr┺⌫ */((boolean)i, sprmr, abyte);
+   }
 
-public class spratg
-extends sprxug {
-    @Override
-    public sprbg cfr_renamed_7568(boolean arg0, int arg1, byte[] arg2) throws sprtqg {
-        sprmr sprmr2 = sprczg.cfr_renamed_8002(arg1);
-        return sprrxg.cfr_renamed_8001(arg0, sprmr2, arg2);
-    }
+   @Override
+   public byte[] spr_u2525__u232B_/* $VF was: spr┥⌫ */(sprjem sprjem, byte[] abyte) throws sprtqg {
+      if (sprjem.spr_u201D_/* $VF was: spr” */() < 5) {
+         throw new sprtqg(sprgbo.spr_u2156__u201C_/* $VF was: spr⅖“ */("jO|Wr$IeZo\\p\u0019IlWm$[a\u0019r\\vJmVj\u00191\u0019kK$UeMaK*"));
+      }
 
-    /*
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    @Override
-    public byte[] cfr_renamed_7824(sprjem arg0, byte[] arg1) throws sprtqg {
-        sprjzk sprjzk2;
-        if (arg0.cfr_renamed_3() < 5) {
-            throw new sprtqg(sprgbo.cfr_renamed_9("jO|Wr$IeZo\\p\u0019IlWm$[a\u0019r\\vJmVj\u00191\u0019kK$UeMaK*"));
-        }
-        sprjem sprjem2 = arg0;
-        byte[] byArray = sprjem2.cfr_renamed_7954();
-        byte[] byArray2 = new byte[sprycm.cfr_renamed_7909(sprjem2.cfr_renamed_7757())];
-        sprjzk sprjzk3 = sprjzk2 = new sprjzk(new sprohl());
-        sprjzk sprjzk4 = sprjzk2;
-        sprjzk3.cfr_renamed_5671(new sprivk(arg1, null, byArray));
-        sprjzk3.cfr_renamed_2341(byArray2, 0, byArray2.length);
-        sprtpk sprtpk2 = new sprtpk(byArray2);
-        sprjem sprjem3 = arg0;
-        sprjem sprjem4 = arg0;
-        sprzu sprzu2 = sprlxg.cfr_renamed_7911(sprjem3.cfr_renamed_7757(), sprjem4.cfr_renamed_7855());
-        int n = 128;
-        byte[] byArray3 = sprjem3.cfr_renamed_8027();
-        byte[] byArray4 = sprjem4.cfr_renamed_8028();
-        byte[] byArray5 = sprjem3.cfr_renamed_7821();
-        sprtxk sprtxk2 = new sprtxk(sprtpk2, n, byArray4, arg0.cfr_renamed_7954());
-        sprzu2.cfr_renamed_5535(false, sprtxk2);
-        byte[] byArray6 = new byte[sprzu2.cfr_renamed_1202(byArray5.length + byArray3.length)];
-        int n2 = sprzu2.cfr_renamed_505(byArray5, 0, byArray5.length, byArray6, 0);
-        n2 += sprzu2.cfr_renamed_505(byArray3, 0, byArray3.length, byArray6, n2);
-        try {
-            sprzu2.cfr_renamed_1219(byArray6, n2);
-            return byArray6;
-        }
-        catch (sprull sprull2) {
-            throw new sprtqg(sprvoy.cfr_renamed_9("\u0018\">?-.453z/?>5+?/33=})8).324}33<2"), sprull2);
-        }
-    }
+      byte[] abyte1 = sprjem.spr_u2533__u2476_/* $VF was: spr┳⑶ */();
+      byte[] abyte7 = new byte[sprycm.spr_u232D__u2476_/* $VF was: spr⌭⑶ */(sprjem.spr_u2502__u2500_/* $VF was: spr│─ */())];
+      boolean flag = true;
+      byte[] abyte2 = abyte7;
+      sprjzk sprjzk = new sprjzk(new sprohl());
+      sprjzk.spr_u2590__u2013_/* $VF was: spr▐– */(new sprivk(abyte, null, abyte1));
+      sprjzk.spr_u2507__uFEFF__u2014_/* $VF was: spr┇﻿— */(abyte2, 0, abyte2.length);
+      sprtpk sprtpk = new sprtpk(abyte2);
+      sprzu sprzu = sprlxg.spr_u2529__u2326_/* $VF was: spr┩⌦ */(sprjem.spr_u2502__u2500_/* $VF was: spr│─ */(), sprjem.spr_u2247__u2013_/* $VF was: spr≇– */());
+      short short1 = 128;
+      byte[] abyte3 = sprjem.spr_u2504__u2500_/* $VF was: spr┄─ */();
+      byte[] abyte4 = sprjem.spr_u21AE__u2476_/* $VF was: spr↮⑶ */();
+      byte[] abyte5 = sprjem.spr_u25A6__u2476_/* $VF was: spr▦⑶ */();
+      sprtxk sprtxk = new sprtxk(sprtpk, short1, abyte4, sprjem.spr_u2533__u2476_/* $VF was: spr┳⑶ */());
+      sprzu.spr_u25A8__uFEFF__u2014_/* $VF was: spr▨﻿— */(false, sprtxk);
+      abyte7 = new byte[sprzu.spr_u2584__uFEFF__u2014_/* $VF was: spr▄﻿— */(abyte5.length + abyte3.length)];
+      flag = true;
+      byte[] abyte6 = abyte7;
+      int i;
+      i = (i = sprzu.spr_u257E__uFEFF__u2014_/* $VF was: spr╾﻿— */(abyte5, 0, abyte5.length, abyte6, 0)) + sprzu.spr_u257E__uFEFF__u2014_/* $VF was: spr╾﻿— */(abyte3, 0, abyte3.length, abyte6, i);
 
-    @Override
-    public sprbg cfr_renamed_7567(sprojm arg0, spraxg arg1) throws sprtqg {
-        return sprlxg.cfr_renamed_7953(arg0, arg1);
-    }
+      try {
+         sprzu.spr_u257E_/* $VF was: spr╾ */(abyte6, i);
+         return abyte6;
+      } catch (sprull sprull) {
+         throw new sprtqg(sprvoy.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u0018\">?-.453z/?>5+?/33=})8).324}33<2"), sprull);
+      }
+   }
 
-    @Override
-    public sprbg cfr_renamed_7570(sproam arg0, spraxg arg1) throws sprtqg {
-        return sprlxg.cfr_renamed_7956(arg0, arg1);
-    }
+   @Override
+   public sprbg spr_u2579__u2013_/* $VF was: spr╹– */(sprojm sprojm, spraxg spraxg) throws sprtqg {
+      return sprlxg.spr_u2031__u232B_/* $VF was: spr‱⌫ */(sprojm, spraxg);
+   }
 
-    public spratg(char[] arg0, sprcvg arg1) {
-        super(arg0, arg1);
-    }
+   @Override
+   public sprbg spr_u2593__u2013_/* $VF was: spr▓– */(sproam sproam, spraxg spraxg) throws sprtqg {
+      return sprlxg.spr_u2018__u232B_/* $VF was: spr‘⌫ */(sproam, spraxg);
+   }
 
-    /*
-     * WARNING - Removed back jump from a try to a catch block - possible behaviour change.
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    @Override
-    public byte[] cfr_renamed_7820(int arg0, byte[] arg1, byte[] arg2) throws sprtqg {
-        try {
-            if (arg2 != null && arg2.length > 0) {
-                int n;
-                sprmr sprmr2;
-                sprmr sprmr3 = sprmr2 = sprczg.cfr_renamed_8002(arg0);
-                sprirk sprirk2 = sprrxg.cfr_renamed_7999(false, sprmr3, arg1, new byte[sprmr3.cfr_renamed_1195()]);
-                byte[] byArray = new byte[arg2.length];
-                int n2 = n = sprirk2.cfr_renamed_505(arg2, 0, arg2.length, byArray, 0);
-                n = n2 + sprirk2.cfr_renamed_1219(byArray, n2);
-                return byArray;
-            }
-        }
-        catch (Exception exception) {
-            throw new sprtqg(sprgbo.cfr_renamed_9("AAg\\tMmVj\u0019v\\gVr\\vPj^$JaJwPkW$Pj_k"), exception);
-        }
-        {
-            byte[] byArray = new byte[arg1.length + 1];
-            byArray[0] = (byte)arg0;
-            System.arraycopy(arg1, 0, byArray, 1, arg1.length);
-            return byArray;
-        }
-    }
+   public spratg(char[] achar, sprcvg sprcvg) {
+      super(achar, sprcvg);
+   }
+
+   @Override
+   public byte[] spr_u2022__u232B_/* $VF was: spr•⌫ */(int i, byte[] abyte, byte[] abyte1) throws sprtqg {
+      try {
+         if (abyte1 != null && abyte1.length > 0) {
+            sprmr sprmr = sprczg.spr_u233A__u2326_/* $VF was: spr⌺⌦ */(i);
+            byte[] abyte6 = new byte[sprmr.spr_u257C_/* $VF was: spr╼ */()];
+            boolean flag2 = true;
+            sprirk sprirk = sprrxg.spr_u222F__u232B_/* $VF was: spr∯⌫ */(false, sprmr, abyte, abyte6);
+            byte[] abyte4 = new byte[abyte1.length];
+            boolean flag = true;
+            byte[] abyte3 = abyte4;
+            int j = sprirk.spr_u257E__uFEFF__u2014_/* $VF was: spr╾﻿— */(abyte1, 0, abyte1.length, abyte3, 0);
+            j += sprirk.spr_u257E_/* $VF was: spr╾ */(abyte3, j);
+            return abyte3;
+         } else {
+            byte[] abyte5 = new byte[abyte.length + 1];
+            boolean flag1 = true;
+            byte[] abyte2 = abyte5;
+            abyte2[0] = (byte)i;
+            System.arraycopy(abyte, 0, abyte2, 1, abyte.length);
+            return abyte2;
+         }
+      } catch (Exception exception) {
+         throw new sprtqg(sprgbo.spr_u2156__u201C_/* $VF was: spr⅖“ */("AAg\\tMmVj\u0019v\\gVr\\vPj^$JaJwPkW$Pj_k"), exception);
+      }
+   }
 }
-

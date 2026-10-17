@@ -1,33 +1,25 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprktm;
-import com.spire.presentation.packages.spryky;
+public class sprvmm extends sprktm {
+   public static final sprvmm spr_u201D_ = new sprvmm(1);
+   public static final sprvmm spr_u2031_ = new sprvmm(0);
 
-public class sprvmm
-extends sprktm {
-    public static final sprvmm cfr_renamed_3;
-    public static final sprvmm cfr_renamed_4;
+   public static sprvmm spr_u2449__u201D_/* $VF was: spr⑉” */(int i) {
+      if (i == 0) {
+         return spr_u2031_;
+      } else if (i == 1) {
+         return spr_u201D_;
+      } else {
+         throw new IllegalArgumentException(
+            new StringBuilder().insert(0, spryky.spr_u2156__u201C_/* $VF was: spr⅖“ */("'\u00139\u0013=\n<]$\u001c>\b7Gr")).append(i).toString()
+         );
+      }
+   }
 
-    public static sprvmm cfr_renamed_279(int arg0) {
-        if (arg0 == 0) {
-            return cfr_renamed_4;
-        }
-        if (arg0 == 1) {
-            return cfr_renamed_3;
-        }
-        throw new IllegalArgumentException(new StringBuilder().insert(0, spryky.cfr_renamed_9("'\u00139\u0013=\n<]$\u001c>\b7Gr")).append(arg0).toString());
-    }
 
-    private /* synthetic */ sprvmm(int arg0) {
-        super(arg0);
-    }
-
-    static {
-        cfr_renamed_4 = new sprvmm(0);
-        cfr_renamed_3 = new sprvmm(1);
-    }
+   private sprvmm(int arg0) {
+      long recoveredValue0 = (long)(arg0);
+      super((long)(recoveredValue0));
+      return;
+   }
 }
-

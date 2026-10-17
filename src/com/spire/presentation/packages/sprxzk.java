@@ -1,28 +1,21 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprot;
-import com.spire.presentation.packages.sprxqk;
+public class sprxzk implements sprot {
+   private final long[] spr_u2031_;
 
-public class sprxzk
-implements sprot {
-    private final long[] cfr_renamed_4 = new long[4];
+   public sprxzk() {
+      long[] along = new long[4];
+      boolean flag = true;
+      this.spr_u2031_ = along;
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    @Override
-    public void cfr_renamed_10019(long[] lArray) {
-        void arg0;
-        void v0 = arg0;
-        sprxqk.cfr_renamed_7200((long[])v0, this.cfr_renamed_4, (long[])v0);
-    }
+   @Override
+   public void spr_u00B6__u00AC_/* $VF was: spr¶¬ */(long[] along) {
+      sprxqk.spr_u25A5__u2327_/* $VF was: spr▥⌧ */(along, this.spr_u2031_, along);
+   }
 
-    @Override
-    public void cfr_renamed_10014(long[] arg0) {
-        sprxqk.cfr_renamed_7203(arg0, this.cfr_renamed_4);
-    }
+   @Override
+   public void spr_u2157__u2013_/* $VF was: spr⅗– */(long[] along) {
+      sprxqk.spr_u2046__u2326_/* $VF was: spr⁆⌦ */(along, this.spr_u2031_);
+   }
 }
-

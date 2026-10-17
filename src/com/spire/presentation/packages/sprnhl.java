@@ -1,84 +1,87 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprfxd;
-import com.spire.presentation.packages.sprkil;
-import com.spire.presentation.packages.sprxnc;
 import java.math.BigInteger;
 
 public class sprnhl {
-    private final BigInteger cfr_renamed_2;
-    private final BigInteger cfr_renamed_3;
-    private final BigInteger cfr_renamed_4;
+   private final BigInteger spr_u203C_;
+   private final BigInteger spr_u201D_;
+   private final BigInteger spr_u2031_;
 
-    public static String cfr_renamed_9(String s) {
-        int n = s.length();
-        int n2 = n - 1;
-        char[] cArray = new char[n];
-        int n3 = 5 << 4 ^ (2 << 2 ^ 1);
-        int cfr_ignored_0 = 5 << 4 ^ (3 << 2 ^ 1);
-        int n4 = n2;
-        int n5 = 3 << 3;
-        while (n4 >= 0) {
-            int n6 = n2--;
-            cArray[n6] = (char)(s.charAt(n6) ^ n5);
-            if (n2 < 0) break;
-            int n7 = n2--;
-            cArray[n7] = (char)(s.charAt(n7) ^ n3);
-            n4 = n2;
-        }
-        return new String(cArray);
-    }
+   public static String spr_u2156__u201C_/* $VF was: spr⅖“ */(String s) {
+      int k1 = 3 << 3;
+      int l1 = 5 << 4 ^ 3 << 2 ^ 1;
+      int i2 = 5 << 4 ^ 2 << 2 ^ 1;
+      int j2 = s.length();
+      char[] achar1 = new char[j2];
+      boolean flag = true;
+      int j;
+      int i1 = j = j2 - 1;
+      char[] achar = achar1;
+      int k = i2;
+      int l = i1;
+      int i = k1;
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprnhl(BigInteger bigInteger, BigInteger bigInteger2, BigInteger bigInteger3, boolean bl) {
-        void arg2;
-        void arg1;
-        void arg0;
-        sprkil.cfr_renamed_3930(bigInteger, "p");
-        sprkil.cfr_renamed_3930(bigInteger2, sprfxd.cfr_renamed_9("h"));
-        sprkil.cfr_renamed_3930(bigInteger3, "g");
-        if (!bl) {
-            if (!arg0.subtract(sprkil.cfr_renamed_3).mod((BigInteger)arg1).equals(sprkil.cfr_renamed_4)) {
-                throw new IllegalArgumentException(sprxnc.cfr_renamed_9("1\u000ep\u0003,V2WaA$\u0003$U$M-ZaG(U(P(A-FaA8\u00030"));
-            }
-            if (arg2.compareTo(BigInteger.valueOf(2L)) == -1 || arg2.compareTo(arg0.subtract(sprkil.cfr_renamed_3)) == 1) {
-                throw new IllegalArgumentException(sprfxd.cfr_renamed_9("~\u0017tBjC9U|\u0017pY9l+\u001b9G4\u0006D"));
-            }
-            if (!arg2.modPow((BigInteger)arg1, (BigInteger)arg0).equals(sprkil.cfr_renamed_3)) {
-                throw new IllegalArgumentException(sprxnc.cfr_renamed_9("D\u001fRaN.GaSaN4P5\u0003$R4B-\u0003p"));
-            }
-            if (!arg0.isProbablePrime(20)) {
-                throw new IllegalArgumentException(sprfxd.cfr_renamed_9("i\u0017tBjC9U|\u0017iEpZ|"));
-            }
-            if (!arg1.isProbablePrime(20)) {
-                throw new IllegalArgumentException(sprxnc.cfr_renamed_9("0\u0003,V2WaA$\u00031Q(N$"));
-            }
-        }
-        sprnhl sprnhl2 = this;
-        sprnhl2.cfr_renamed_2 = arg0;
-        sprnhl2.cfr_renamed_4 = arg1;
-        this.cfr_renamed_3 = arg2;
-    }
+      while (l >= 0) {
+         l1 = j;
+         int j1 = s.charAt(j);
+         j--;
+         achar[l1] = (char)(j1 ^ i);
+         if (j < 0) {
+            break;
+         }
 
-    public BigInteger cfr_renamed_1155() {
-        return this.cfr_renamed_2;
-    }
+         j1 = j--;
+         achar[j1] = (char)(s.charAt(j1) ^ k);
+         l = j;
+      }
 
-    public sprnhl(BigInteger arg0, BigInteger arg1, BigInteger arg2) {
-        this(arg0, arg1, arg2, false);
-    }
+      return new String(achar);
+   }
 
-    public BigInteger cfr_renamed_1145() {
-        return this.cfr_renamed_3;
-    }
+   public sprnhl(BigInteger biginteger, BigInteger biginteger1, BigInteger biginteger2, boolean i) {
+      sprkil.spr_u250C__u06E9_/* $VF was: spr┌۩ */(biginteger, "p");
+      sprkil.spr_u250C__u06E9_/* $VF was: spr┌۩ */(biginteger1, sprfxd.spr_u2156__u201C_/* $VF was: spr⅖“ */("h"));
+      sprkil.spr_u250C__u06E9_/* $VF was: spr┌۩ */(biginteger2, "g");
+      if (!i) {
+         if (!biginteger.subtract(sprkil.spr_u201D_).mod(biginteger1).equals(sprkil.spr_u2031_)) {
+            throw new IllegalArgumentException(sprxnc.spr_u2156__u201C_/* $VF was: spr⅖“ */("1\u000ep\u0003,V2WaA$\u0003$U$M-ZaG(U(P(A-FaA8\u00030"));
+         }
 
-    public BigInteger cfr_renamed_1604() {
-        return this.cfr_renamed_4;
-    }
+         if (biginteger2.compareTo(BigInteger.valueOf(2L)) == -1 || biginteger2.compareTo(biginteger.subtract(sprkil.spr_u201D_)) == 1) {
+            throw new IllegalArgumentException(sprfxd.spr_u2156__u201C_/* $VF was: spr⅖“ */("~\u0017tBjC9U|\u0017pY9l+\u001b9G4\u0006D"));
+         }
+
+         if (!biginteger2.modPow(biginteger1, biginteger).equals(sprkil.spr_u201D_)) {
+            throw new IllegalArgumentException(sprxnc.spr_u2156__u201C_/* $VF was: spr⅖“ */("D\u001fRaN.GaSaN4P5\u0003$R4B-\u0003p"));
+         }
+
+         if (!biginteger.isProbablePrime(20)) {
+            throw new IllegalArgumentException(sprfxd.spr_u2156__u201C_/* $VF was: spr⅖“ */("i\u0017tBjC9U|\u0017iEpZ|"));
+         }
+
+         if (!biginteger1.isProbablePrime(20)) {
+            throw new IllegalArgumentException(sprxnc.spr_u2156__u201C_/* $VF was: spr⅖“ */("0\u0003,V2WaA$\u00031Q(N$"));
+         }
+      }
+
+      this.spr_u203C_ = biginteger;
+      this.spr_u2031_ = biginteger1;
+      this.spr_u201D_ = biginteger2;
+   }
+
+   public BigInteger spr_u2523__u2046_/* $VF was: spr┣⁆ */() {
+      return this.spr_u203C_;
+   }
+
+   public sprnhl(BigInteger biginteger, BigInteger biginteger1, BigInteger biginteger2) {
+      this(biginteger, biginteger1, biginteger2, false);
+   }
+
+   public BigInteger spr_u2584__u2020_/* $VF was: spr▄† */() {
+      return this.spr_u201D_;
+   }
+
+   public BigInteger spr_u322C__u20DD_/* $VF was: spr㈬⃝ */() {
+      return this.spr_u2031_;
+   }
 }
-

@@ -1,55 +1,37 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprpdja;
-import com.spire.presentation.packages.sprtea;
-import com.spire.presentation.packages.sprvoo;
-import com.spire.presentation.packages.sprvqo;
-import com.spire.presentation.packages.sprybo;
-
 @sprtea
-public class sprmpo
-extends sprvoo {
-    @Override
-    @sprtea
-    public String cfr_renamed_16895() {
-        return "ttf";
-    }
+public class sprmpo extends sprvoo {
+   @sprtea
+   @Override
+   public String spr_u2031__u2516_/* $VF was: spr‱┖ */() {
+      return "ttf";
+   }
 
-    @Override
-    @sprtea
-    public String cfr_renamed_16894() {
-        return sprybo.cfr_renamed_9(")t(c)\u007f-c");
-    }
+   @sprtea
+   @Override
+   public String spr_u21C6__u2519_/* $VF was: spr⇆┙ */() {
+      return sprybo.spr_u2156__u201C_/* $VF was: spr⅖“ */(")t(c)\u007f-c");
+   }
 
-    /*
-     * WARNING - Removed try catching itself - possible behaviour change.
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    @Override
-    @sprtea
-    public byte[] cfr_renamed_16892(sprvqo arg0) {
-        sprpdja sprpdja2 = new sprpdja();
-        try {
-            arg0.cfr_renamed_13227(sprpdja2);
-            byte[] byArray = sprpdja2.cfr_renamed_4529();
-            return byArray;
-        }
-        finally {
-            if (sprpdja2 != null) {
-                sprpdja2.cfr_renamed_2637();
-            }
-        }
-    }
+   @sprtea
+   @Override
+   public byte[] spr_u21A1__u2519_/* $VF was: spr↡┙ */(sprvqo sprvqo) {
+      sprpdja sprpdja = new sprpdja();
 
-    @Override
-    @sprtea
-    public String cfr_renamed_16896() {
-        return "ttf";
-    }
+      try {
+         sprvqo.spr_u2512__u250A_/* $VF was: spr┒┊ */(sprpdja);
+         return sprpdja.spr_u2584__u222B_/* $VF was: spr▄∫ */();
+      } finally {
+         if (sprpdja != null) {
+            sprpdja.spr_u222C__uFEFF__u2014_/* $VF was: spr∬﻿— */();
+         }
+      }
+   }
+
+   @sprtea
+   @Override
+   public String spr_u25CD__u2515_/* $VF was: spr◍┕ */() {
+      return "ttf";
+   }
 }
-

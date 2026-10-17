@@ -1,88 +1,70 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprdcz;
-import com.spire.presentation.packages.sprilaa;
-import com.spire.presentation.packages.sprkoe;
-import com.spire.presentation.packages.sprmm;
-import com.spire.presentation.packages.sprom;
+public class sprwle implements sprmm {
+   private String spr_u2026_;
+   private Throwable spr_u203C_;
+   private boolean spr_u201D_;
+   private static final String spr_u2031_ = sprkoe.spr_u2508__u222D_/* $VF was: spr┈∭ */();
 
-public class sprwle
-implements sprmm {
-    private String cfr_renamed_1;
-    private Throwable cfr_renamed_2;
-    private boolean cfr_renamed_3;
-    private static final String cfr_renamed_4 = sprkoe.cfr_renamed_5114();
+   @Override
+   public String toString() {
+      return this.spr_u2026_;
+   }
 
-    @Override
-    public String toString() {
-        return this.cfr_renamed_1;
-    }
+   @Override
+   public boolean spr_u2545__uFEFF__u2014_/* $VF was: spr╅﻿— */() {
+      return this.spr_u201D_;
+   }
 
-    @Override
-    public boolean cfr_renamed_3228() {
-        return this.cfr_renamed_3;
-    }
+   public static sprmm spr_u25A1__u222C_/* $VF was: spr□∬ */(sprom sprom, String s) {
+      boolean flag = true;
+      return new sprwle(true, sprom.spr_u232D__uFEFF__u2014_/* $VF was: spr⌭﻿— */() + ": " + s);
+   }
 
-    public static sprmm cfr_renamed_5115(sprom arg0, String arg1) {
-        return new sprwle(true, arg0.cfr_renamed_313() + ": " + arg1);
-    }
+   public static sprmm spr_u2531__u222C_/* $VF was: spr┱∬ */(sprom sprom, String s) {
+      boolean flag = false;
+      return new sprwle(false, sprom.spr_u232D__uFEFF__u2014_/* $VF was: spr⌭﻿— */() + ": " + s);
+   }
 
-    public static sprmm cfr_renamed_5116(sprom arg0, String arg1) {
-        return new sprwle(false, arg0.cfr_renamed_313() + ": " + arg1);
-    }
+   public sprwle(boolean i, String s) {
+      this.spr_u201D_ = (boolean)i;
+      this.spr_u2026_ = s;
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprwle(boolean bl, String string) {
-        void arg0;
-        sprwle sprwle2 = this;
-        sprwle2.cfr_renamed_3 = arg0;
-        sprwle2.cfr_renamed_1 = string;
-    }
+   public sprwle(boolean i, String s, Throwable throwable) {
+      this.spr_u201D_ = (boolean)i;
+      this.spr_u2026_ = s;
+      this.spr_u203C_ = throwable;
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprwle(boolean bl, String string, Throwable throwable) {
-        void arg1;
-        void arg0;
-        sprwle sprwle2 = this;
-        this.cfr_renamed_3 = arg0;
-        sprwle2.cfr_renamed_1 = arg1;
-        sprwle2.cfr_renamed_2 = throwable;
-    }
+   public static String spr_u2518__u222D_/* $VF was: spr┘∭ */(String s, String s1, String s2, String s3) {
+      StringBuffer stringbuffer;
+      (stringbuffer = new StringBuffer(s)).append(sprilaa.spr_u2156__u201C_/* $VF was: spr⅖“ */("R\u001d\u0013\u0012\u001e\u0012\u001c\u001cR")).append(s1);
+      stringbuffer.append(spr_u2031_).append(sprdcz.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u000bQ\u000bQN\t[\u0014H\u0005N\u0015\u0011Q")).append(s2);
+      stringbuffer.append(spr_u2031_).append(sprilaa.spr_u2156__u201C_/* $VF was: spr⅖“ */("[R[R\u001c\u001d\u000fR[R[RAR")).append(s3);
+      return stringbuffer.toString();
+   }
 
-    public static String cfr_renamed_5117(String arg0, String arg1, String arg2, String arg3) {
-        StringBuffer stringBuffer = new StringBuffer(arg0);
-        StringBuffer stringBuffer2 = stringBuffer.append(sprilaa.cfr_renamed_9("R\u001d\u0013\u0012\u001e\u0012\u001c\u001cR")).append(arg1);
-        StringBuffer stringBuffer3 = stringBuffer;
-        stringBuffer.append(cfr_renamed_4).append(sprdcz.cfr_renamed_9("\u000bQ\u000bQN\t[\u0014H\u0005N\u0015\u0011Q")).append(arg2);
-        stringBuffer3.append(cfr_renamed_4).append(sprilaa.cfr_renamed_9("[R[R\u001c\u001d\u000fR[R[RAR")).append(arg3);
-        return stringBuffer3.toString();
-    }
+   public static sprmm spr_u2532__u222C_/* $VF was: spr┲∬ */(sprom sprom, String s, Object object, Object object1) {
+      return spr_u2531__u222C_/* $VF was: spr┱∬ */(
+         sprom,
+         s
+            + spr_u2031_
+            + sprdcz.spr_u2156__u201C_/* $VF was: spr⅖“ */("n\t[\u0014H\u0005N\u0015\u0011Q")
+            + object
+            + spr_u2031_
+            + sprilaa.spr_u2156__u201C_/* $VF was: spr⅖“ */("=\u001d\u000e\u001c\u001fR[RAR")
+            + object1
+      );
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public static sprmm cfr_renamed_5118(sprom sprom2, String string, Object object, Object object2) {
-        void arg3;
-        void arg2;
-        void arg1;
-        sprom arg0;
-        return sprwle.cfr_renamed_5116(arg0, (String)arg1 + cfr_renamed_4 + sprdcz.cfr_renamed_9("n\t[\u0014H\u0005N\u0015\u0011Q") + arg2 + cfr_renamed_4 + sprilaa.cfr_renamed_9("=\u001d\u000e\u001c\u001fR[RAR") + arg3);
-    }
+   public static sprmm spr_u2156__u222C_/* $VF was: spr⅖∬ */(sprom sprom, String s, Throwable throwable) {
+      boolean flag = false;
+      return new sprwle(false, sprom.spr_u232D__uFEFF__u2014_/* $VF was: spr⌭﻿— */() + ": " + s, throwable);
+   }
 
-    public static sprmm cfr_renamed_5119(sprom arg0, String arg1, Throwable arg2) {
-        return new sprwle(false, arg0.cfr_renamed_313() + ": " + arg1, arg2);
-    }
-
-    @Override
-    public Throwable cfr_renamed_3223() {
-        return this.cfr_renamed_2;
-    }
+   @Override
+   public Throwable spr_u2533__uFEFF__u2014_/* $VF was: spr┳﻿— */() {
+      return this.spr_u203C_;
+   }
 }
-

@@ -1,17 +1,10 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
-
-import com.spire.presentation.packages.spreen;
-import com.spire.presentation.packages.sprtea;
 
 @sprtea
 public abstract class spriep {
-    public abstract int cfr_renamed_2773();
+   public abstract int spr_u252F__u2013_/* $VF was: spr┯– */();
 
-    public abstract spreen cfr_renamed_15071();
+   public abstract spreen spr_u21C7__u251F_/* $VF was: spr⇇┟ */();
 
-    public abstract boolean cfr_renamed_18488();
+   public abstract boolean spr_u2449__u251F_/* $VF was: spr⑉┟ */();
 }
-

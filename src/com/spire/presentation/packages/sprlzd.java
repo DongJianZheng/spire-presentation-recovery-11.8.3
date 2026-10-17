@@ -1,13 +1,5 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprcyd;
-import com.spire.presentation.packages.sprmcs;
-import com.spire.presentation.packages.sprrpe;
-import com.spire.presentation.packages.sprszd;
-import com.spire.presentation.packages.sprtzd;
 import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.Collections;
@@ -17,43 +9,38 @@ import java.util.List;
 import java.util.Set;
 
 public class sprlzd {
-    public static final sprcyd[] cfr_renamed_2 = new sprcyd[0];
-    public static Set cfr_renamed_3 = Collections.unmodifiableSet(new HashSet());
-    public static List cfr_renamed_4 = Collections.unmodifiableList(new ArrayList());
+   public static final sprcyd[] spr_u203C_;
+   public static Set spr_u201D_ = Collections.unmodifiableSet(new HashSet());
+   public static List spr_u2031_ = Collections.unmodifiableList(new ArrayList());
 
-    /*
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    public static Date cfr_renamed_4269(sprrpe arg0) {
-        try {
-            return arg0.cfr_renamed_110();
-        }
-        catch (Exception exception) {
-            throw new IllegalStateException(new StringBuilder().insert(0, sprmcs.cfr_renamed_9("EcC~PoItN;PiOxEhSrN|\u0000\\EuEiAwIaE\u007ftrM~\u001a;")).append(exception.getMessage()).toString());
-        }
-    }
+   static {
+      sprcyd[] asprcyd = new sprcyd[0];
+      boolean flag = true;
+      spr_u203C_ = asprcyd;
+   }
 
-    public static List cfr_renamed_582(sprszd arg0) {
-        if (arg0 == null) {
-            return cfr_renamed_4;
-        }
-        return Collections.unmodifiableList(Arrays.asList(arg0.cfr_renamed_583()));
-    }
+   public static Date spr_u2021__u21C7_/* $VF was: spr‡⇇ */(sprrpe sprrpe) {
+      try {
+         return sprrpe.spr_u2557__u2031_/* $VF was: spr╗‱ */();
+      } catch (Exception exception) {
+         throw new IllegalStateException(
+            new StringBuilder()
+               .insert(0, sprmcs.spr_u2156__u201C_/* $VF was: spr⅖“ */("EcC~PoItN;PiOxEhSrN|\u0000\\EuEiAwIaE\u007ftrM~\u001a;"))
+               .append(exception.getMessage())
+               .toString()
+         );
+      }
+   }
 
-    public static Set cfr_renamed_4234(sprszd arg0) {
-        if (arg0 == null) {
-            return cfr_renamed_3;
-        }
-        return Collections.unmodifiableSet(new HashSet<sprtzd>(Arrays.asList(arg0.cfr_renamed_665())));
-    }
+   public static List spr_u244A__u201D_/* $VF was: spr⑊” */(sprszd sprszd) {
+      return sprszd == null ? spr_u2031_ : Collections.unmodifiableList(Arrays.asList(sprszd.spr_u322E__u20DE__u201D_/* $VF was: spr㈮⃞” */()));
+   }
 
-    public static Set cfr_renamed_4236(sprszd arg0) {
-        if (arg0 == null) {
-            return cfr_renamed_3;
-        }
-        return Collections.unmodifiableSet(new HashSet<sprtzd>(Arrays.asList(arg0.cfr_renamed_662())));
-    }
+   public static Set spr_u2446__u21AE_/* $VF was: spr⑆↮ */(sprszd sprszd) {
+      return sprszd == null ? spr_u201D_ : Collections.unmodifiableSet(new HashSet<>(Arrays.asList(sprszd.spr_u2515__u2021_/* $VF was: spr┕‡ */())));
+   }
+
+   public static Set spr_u2102__u21AE_/* $VF was: sprℂ↮ */(sprszd sprszd) {
+      return sprszd == null ? spr_u201D_ : Collections.unmodifiableSet(new HashSet<>(Arrays.asList(sprszd.spr_uFEFF__u2014__u2021_/* $VF was: spr﻿—‡ */())));
+   }
 }
-

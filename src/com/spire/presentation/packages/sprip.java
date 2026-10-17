@@ -1,31 +1,12 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprlem;
-import com.spire.presentation.packages.spruzo;
-import com.spire.presentation.packages.sprxan;
-
 public interface sprip {
-    public static final sprlem cfr_renamed_112;
-    public static final sprlem cfr_renamed_119;
-    public static final sprlem cfr_renamed_91;
-    public static final sprlem cfr_renamed_0;
-    public static final sprlem cfr_renamed_1;
-    public static final sprlem cfr_renamed_2;
-    public static final sprlem cfr_renamed_3;
-    public static final sprlem cfr_renamed_4;
-
-    static {
-        cfr_renamed_1 = new sprlem(spruzo.cfr_renamed_9("$\u001c%\u001c$\u0002$\u0003-"));
-        cfr_renamed_119 = cfr_renamed_1.cfr_renamed_1436(sprxan.cfr_renamed_9("NAM"));
-        cfr_renamed_4 = cfr_renamed_119.cfr_renamed_1436(spruzo.cfr_renamed_9("\u0006,"));
-        cfr_renamed_3 = cfr_renamed_119.cfr_renamed_1436(sprxan.cfr_renamed_9("ZM"));
-        cfr_renamed_2 = cfr_renamed_119.cfr_renamed_1436(spruzo.cfr_renamed_9("\u0007 "));
-        cfr_renamed_0 = new sprlem(sprxan.cfr_renamed_9("LAMALWM\\NAO"));
-        cfr_renamed_91 = cfr_renamed_0.cfr_renamed_1436("1.2");
-        cfr_renamed_112 = cfr_renamed_0.cfr_renamed_1436(spruzo.cfr_renamed_9("'\u001c!"));
-    }
+   sprlem spr_u00B6_ = sprip.spr_u2020_.spr_uFE34__u21AE_/* $VF was: spr︴↮ */(spruzo.spr_u2156__u201C_/* $VF was: spr⅖“ */("'\u001c!"));
+   sprlem spr_u201C_ = sprip.spr_u2026_.spr_uFE34__u21AE_/* $VF was: spr︴↮ */(sprxan.spr_u2156__u201C_/* $VF was: spr⅖“ */("NAM"));
+   sprlem spr_u2018_ = sprip.spr_u2020_.spr_uFE34__u21AE_/* $VF was: spr︴↮ */("1.2");
+   sprlem spr_u2020_ = new sprlem(sprxan.spr_u2156__u201C_/* $VF was: spr⅖“ */("LAMALWM\\NAO"));
+   sprlem spr_u2026_ = new sprlem(spruzo.spr_u2156__u201C_/* $VF was: spr⅖“ */("$\u001c%\u001c$\u0002$\u0003-"));
+   sprlem spr_u203C_ = spr_u201C_.spr_uFE34__u21AE_/* $VF was: spr︴↮ */(spruzo.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u0007 "));
+   sprlem spr_u201D_ = spr_u201C_.spr_uFE34__u21AE_/* $VF was: spr︴↮ */(sprxan.spr_u2156__u201C_/* $VF was: spr⅖“ */("ZM"));
+   sprlem spr_u2031_ = spr_u201C_.spr_uFE34__u21AE_/* $VF was: spr︴↮ */(spruzo.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u0006,"));
 }
-

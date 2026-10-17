@@ -1,30 +1,21 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprebaa;
-import com.spire.presentation.packages.sproug;
-import com.spire.presentation.packages.sprplh;
+public class sprjfh extends sprplh {
+   public static sprjfh spr_u2531__u201C_/* $VF was: spr┱“ */(Object object) {
+      if (object instanceof sprjfh) {
+         return (sprjfh)object;
+      } else if (object != null) {
+         byte[] abyte = sproug.spr_u2531__u201C_/* $VF was: spr┱“ */(object).spr_u222D__u21C6_/* $VF was: spr∭⇆ */();
+         return new sprjfh(abyte);
+      } else {
+         return null;
+      }
+   }
 
-public class sprjfh
-extends sprplh {
-    public static sprjfh cfr_renamed_23(Object arg0) {
-        if (arg0 instanceof sprjfh) {
-            return (sprjfh)arg0;
-        }
-        if (arg0 != null) {
-            byte[] byArray = sproug.cfr_renamed_23(arg0).cfr_renamed_186();
-            return new sprjfh(byArray);
-        }
-        return null;
-    }
-
-    public sprjfh(byte[] arg0) {
-        super(arg0);
-        if (arg0.length != 8) {
-            throw new IllegalArgumentException(sprebaa.cfr_renamed_9("@/[&\b'LnF!\\n\u0010nJ7\\+["));
-        }
-    }
+   public sprjfh(byte[] abyte) {
+      super(abyte);
+      if (abyte.length != 8) {
+         throw new IllegalArgumentException(sprebaa.spr_u2156__u201C_/* $VF was: spr⅖“ */("@/[&\b'LnF!\\n\u0010nJ7\\+["));
+      }
+   }
 }
-

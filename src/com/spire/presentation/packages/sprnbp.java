@@ -1,319 +1,464 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
-
-import com.spire.presentation.packages.sprclg;
-import com.spire.presentation.packages.sprfzo;
-import com.spire.presentation.packages.sprigp;
-import com.spire.presentation.packages.sprmjp;
-import com.spire.presentation.packages.sprnsp;
-import com.spire.presentation.packages.sprovja;
-import com.spire.presentation.packages.sprquq;
-import com.spire.presentation.packages.sprtea;
-import com.spire.presentation.packages.sprwvn;
-import java.util.ArrayList;
 
 @sprtea
 public class sprnbp {
-    private sprmjp cfr_renamed_1;
-    private static String[] cfr_renamed_2;
-    private static String[] cfr_renamed_3;
-    private static String[] cfr_renamed_4;
+   private sprmjp spr_u2026_ = new sprmjp(false);
+   private static String[] spr_u203C_;
+   private static String[] spr_u201D_;
+   private static String[] spr_u2031_;
 
-    public sprfzo cfr_renamed_19006(String arg0, int arg1, sprigp arg2) {
-        String[] stringArray = (String[])this.cfr_renamed_1.cfr_renamed_1600(arg0);
-        if (stringArray != null) {
-            int n;
-            String[] stringArray2 = stringArray;
-            int n2 = stringArray.length;
-            int n3 = n = 0;
-            while (n3 < n2) {
-                String string = stringArray2[n];
-                sprfzo sprfzo2 = arg2.cfr_renamed_16792(string, arg1);
-                if (sprfzo2 != null) {
-                    sprfzo sprfzo3 = sprfzo2;
-                    sprfzo3.cfr_renamed_18549(true);
-                    return sprfzo3;
-                }
-                n3 = ++n;
+   public sprfzo spr_uFE3C__u251F_/* $VF was: spr︼┟ */(String s, int i, sprigp sprigp) {
+      String[] astring;
+      if ((astring = (String[])this.spr_u2026_.spr_u251A_/* $VF was: spr┚ */(s)) != null) {
+         String[] astring1 = astring;
+         int j = astring.length;
+
+         int k;
+         for (int l = k = 0; l < j; l = ++k) {
+            String s1 = astring1[k];
+            sprfzo sprfzo;
+            if ((sprfzo = sprigp.spr_u253C__u251F_/* $VF was: spr┼┟ */(s1, i)) != null) {
+               sprfzo.spr_u2155__u251C_/* $VF was: spr⅕├ */(true);
+               return sprfzo;
             }
-        }
-        return null;
-    }
+         }
+      }
 
-    public void cfr_renamed_19007(String arg0, String ... arg1) {
-        if (arg1 == null || arg1.length == 0) {
-            return;
-        }
-        String[] stringArray = (String[])this.cfr_renamed_1.cfr_renamed_1600(arg0);
-        if (stringArray == null || stringArray.length == 0) {
-            this.cfr_renamed_1.cfr_renamed_14943(arg0, arg1);
-            return;
-        }
-        this.cfr_renamed_1.cfr_renamed_14943(arg0, sprnbp.cfr_renamed_19008(stringArray, arg1));
-    }
+      return null;
+   }
 
-    static {
-        String[] stringArray = new String[3];
-        stringArray[0] = "FreeSerif";
-        stringArray[1] = sprquq.cfr_renamed_9("Pr~~nzhrsu<Hyiu}");
-        stringArray[2] = sprclg.cfr_renamed_9("2,\u001c( <V\u001a\u0013;\u001f/");
-        cfr_renamed_4 = stringArray;
-        String[] stringArray2 = new String[4];
-        stringArray2[0] = "Garuda";
-        stringArray2[1] = sprquq.cfr_renamed_9("Ziy~Ozrh");
-        stringArray2[2] = sprclg.cfr_renamed_9("\u0005\u001f+\u0013;\u0017=\u001f&\u0018i%(\u0018:");
-        stringArray2[3] = sprquq.cfr_renamed_9("_yq}Mi;Ozrh");
-        cfr_renamed_2 = stringArray2;
-        String[] stringArray3 = new String[3];
-        stringArray3[0] = "FreeMono";
-        stringArray3[1] = sprclg.cfr_renamed_9("\u0005\u001f+\u0013;\u0017=\u001f&\u0018i;&\u0018&");
-        stringArray3[2] = sprquq.cfr_renamed_9("X~vzJn<H}uo;Qtrt");
-        cfr_renamed_3 = stringArray3;
-    }
-
-    public sprnbp() {
-        sprnbp sprnbp2 = this;
-        sprnbp2.cfr_renamed_1 = new sprmjp(false);
-        if (sprnsp.cfr_renamed_19009()) {
-            sprnbp sprnbp3 = this;
-            sprnbp3.cfr_renamed_19007("Arial", cfr_renamed_2);
-            String[] stringArray = new String[1];
-            stringArray[0] = "FreeSerif";
-            sprnbp3.cfr_renamed_19007(sprclg.cfr_renamed_9("5!\u0017;\u0015&\u0017%"), stringArray);
-            String[] stringArray2 = new String[1];
-            stringArray2[0] = sprclg.cfr_renamed_9("\r\u0013#\u0017\u001f\u0003i%(\u0018:");
-            this.cfr_renamed_19007(sprquq.cfr_renamed_9("Xsvux<H}uo;QH"), stringArray2);
-            sprnbp sprnbp4 = this;
-            sprnbp4.cfr_renamed_19007(sprquq.cfr_renamed_9("Xsnnryi<Uyl"), cfr_renamed_3);
-            String[] stringArray3 = new String[1];
-            stringArray3[0] = sprquq.cfr_renamed_9("Rtnzor");
-            sprnbp4.cfr_renamed_19007(sprclg.cfr_renamed_9("\u000e\u0013&\u0004.\u001f("), stringArray3);
-            String[] stringArray4 = new String[1];
-            stringArray4[0] = sprquq.cfr_renamed_9("Ziy~Ozrh");
-            this.cfr_renamed_19007(sprclg.cfr_renamed_9("\u0001\u0013%\u0000,\u0002 \u0015("), stringArray4);
-            String[] stringArray5 = new String[1];
-            stringArray5[0] = "Garuda";
-            this.cfr_renamed_19007(sprclg.cfr_renamed_9("\u0005\u0003*\u001f-\u0017i1;\u0017'\u0012,"), stringArray5);
-            String[] stringArray6 = new String[1];
-            stringArray6[0] = "Garuda";
-            this.cfr_renamed_19007(sprquq.cfr_renamed_9("Wixu\u007f};Ozrh<Nrr\u007ftx~"), stringArray6);
-            String[] stringArray7 = new String[1];
-            stringArray7[0] = "Garuda";
-            this.cfr_renamed_19007(sprclg.cfr_renamed_9(":<\u0015 \u0012(V\n\u0019'\u0005&\u001a,"), stringArray7);
-            String[] stringArray8 = new String[1];
-            stringArray8[0] = sprclg.cfr_renamed_9("2,\u001c( <V\u001a\u0013;\u001f/");
-            this.cfr_renamed_19007(sprquq.cfr_renamed_9("R~k;Etnp"), stringArray8);
-            String[] stringArray9 = new String[1];
-            stringArray9[0] = sprclg.cfr_renamed_9("=(\u001a \u001b(\u0002 ");
-            this.cfr_renamed_19007(sprquq.cfr_renamed_9("Hzttqz"), stringArray9);
-            sprnbp sprnbp5 = this;
-            sprnbp5.cfr_renamed_19007("Times New Roman", cfr_renamed_4);
-            String[] stringArray10 = new String[1];
-            stringArray10[0] = "FreeSerif";
-            sprnbp5.cfr_renamed_19007(sprquq.cfr_renamed_9("K}w}ouus;Prrthbl~"), stringArray10);
-            String[] stringArray11 = new String[1];
-            stringArray11[0] = sprquq.cfr_renamed_9("X~vzJn<H}uo;Qtrt");
-            this.cfr_renamed_19007(sprclg.cfr_renamed_9("\u001f\u0013;\u0012(\u0018("), stringArray11);
-            String[] stringArray12 = new String[1];
-            stringArray12[0] = "Garuda";
-            this.cfr_renamed_19007(sprclg.cfr_renamed_9("\";\u0013+\u0003*\u001e,\u0002i;\u001a"), stringArray12);
-            String[] stringArray13 = new String[1];
-            stringArray13[0] = sprclg.cfr_renamed_9("\u001b\u0013\"\u001e(");
-            this.cfr_renamed_19007(sprquq.cfr_renamed_9("Uvlz\u007fo"), stringArray13);
-            String[] stringArray14 = new String[1];
-            stringArray14[0] = sprclg.cfr_renamed_9("=(\u0015:\u0002\b\u0004=");
-            this.cfr_renamed_19007(sprquq.cfr_renamed_9("]i}yux<Onzrhlzn~ro"), stringArray14);
-            sprnbp sprnbp6 = this;
-            sprnbp sprnbp7 = this;
-            sprnbp sprnbp8 = this;
-            sprnbp sprnbp9 = this;
-            sprnbp sprnbp10 = this;
-            sprnbp sprnbp11 = this;
-            sprnbp11.cfr_renamed_19007(sprquq.cfr_renamed_9("]iuzp;^zpoux"), cfr_renamed_2);
-            sprnbp11.cfr_renamed_19007(sprclg.cfr_renamed_9("7;\u001f(\u001ai5\f"), cfr_renamed_2);
-            sprnbp10.cfr_renamed_19007(sprquq.cfr_renamed_9("Znr}w<Xei"), cfr_renamed_2);
-            sprnbp10.cfr_renamed_19007(sprclg.cfr_renamed_9("\b\u0004 \u0017%V\u000e\u0004,\u0013\""), cfr_renamed_2);
-            sprnbp9.cfr_renamed_19007(sprquq.cfr_renamed_9("Znr}w<OII"), cfr_renamed_2);
-            sprnbp9.cfr_renamed_19007(sprclg.cfr_renamed_9("5&\u0003;\u001f,\u0004i8,\u0001i4(\u001a=\u001f*"), cfr_renamed_3);
-            sprnbp8.cfr_renamed_19007(sprquq.cfr_renamed_9("_tiiu~n;R~k;_^"), cfr_renamed_3);
-            sprnbp8.cfr_renamed_19007(sprclg.cfr_renamed_9("\n\u0019<\u0004 \u0013;V\u0007\u0013>V\n\u000f;"), cfr_renamed_3);
-            sprnbp7.cfr_renamed_19007(sprquq.cfr_renamed_9("Xsnnryi<Uyl<\\n~yp"), cfr_renamed_3);
-            sprnbp7.cfr_renamed_19007(sprclg.cfr_renamed_9("\n\u0019<\u0004 \u0013;V\u0007\u0013>V\u001d#\u001b"), cfr_renamed_3);
-            sprnbp6.cfr_renamed_19007("Courier", cfr_renamed_3);
-            String[] stringArray15 = new String[1];
-            stringArray15[0] = "Garuda";
-            sprnbp6.cfr_renamed_19007(sprquq.cfr_renamed_9("O}ssv};]iq~rr}u"), stringArray15);
-            sprnbp sprnbp12 = this;
-            sprnbp sprnbp13 = this;
-            sprnbp sprnbp14 = this;
-            this.cfr_renamed_19007(sprclg.cfr_renamed_9("\u001d\u001f$\u0013:"), cfr_renamed_4);
-            sprnbp14.cfr_renamed_19007(sprquq.cfr_renamed_9("Hrq~o;R~k;Ntqzr;^zpoux"), cfr_renamed_4);
-            sprnbp14.cfr_renamed_19007(sprclg.cfr_renamed_9("\" \u001b,\u0005i8,\u0001i$&\u001b(\u0018i5\f"), cfr_renamed_4);
-            sprnbp13.cfr_renamed_19007(sprquq.cfr_renamed_9("Ouvyh<Uyl<Isv}u<Xei"), cfr_renamed_4);
-            sprnbp13.cfr_renamed_19007(sprclg.cfr_renamed_9("\u001d\u001f$\u0013:V\u0007\u0013>V\u001b\u0019$\u0017'V\u000e\u0004,\u0013\""), cfr_renamed_4);
-            sprnbp12.cfr_renamed_19007(sprquq.cfr_renamed_9("Ouvyh<Uyl<Isv}u<OII"), cfr_renamed_4);
-            String[] stringArray16 = new String[1];
-            stringArray16[0] = sprclg.cfr_renamed_9("\r\u0013#\u0017\u001f\u0003i%(\u0018:");
-            sprnbp12.cfr_renamed_19007("Microsoft Sans Serif", stringArray16);
-            String[] stringArray17 = new String[1];
-            stringArray17[0] = "TakaoPGothic";
-            this.cfr_renamed_19007(sprquq.cfr_renamed_9("QH<NU;[thsux"), stringArray17);
-            String[] stringArray18 = new String[1];
-            stringArray18[0] = "FreeSerif";
-            this.cfr_renamed_19007(sprclg.cfr_renamed_9("\u0019; \u0018.: #d31\u0002\u000b"), stringArray18);
-            String[] stringArray19 = new String[1];
-            stringArray19[0] = sprquq.cfr_renamed_9("Ziy~O~nrz;Uo}wux");
-            this.cfr_renamed_19007("Cambria Math", stringArray19);
-            String[] stringArray20 = new String[1];
-            stringArray20[0] = sprquq.cfr_renamed_9("Wuyyi}outr;Ozrh");
-            this.cfr_renamed_19007(sprclg.cfr_renamed_9("\n\u0017%\u001f+\u0004 "), stringArray20);
-            String[] stringArray21 = new String[1];
-            stringArray21[0] = "TakaoPGothic";
-            this.cfr_renamed_19007("MS PGothic", stringArray21);
-            String[] stringArray22 = new String[1];
-            stringArray22[0] = "TakaoPGothic";
-            this.cfr_renamed_19007("Arial Unicode MS", stringArray22);
-            String[] stringArray23 = new String[1];
-            stringArray23[0] = sprquq.cfr_renamed_9("QHiu{\\^*$+/+_6Q~xriv");
-            this.cfr_renamed_19007(sprclg.cfr_renamed_9("\u0004\u001f*\u0004&\u0005&\u0010=V\u0010\u0017\u0001\u0013 "), stringArray23);
-            return;
-        }
-        String[] stringArray = new String[1];
-        stringArray[0] = "Arial";
-        this.cfr_renamed_19007(sprclg.cfr_renamed_9("7;\u0017+\u001f*V\u001d\u0004(\u0018:\u0006(\u0004,\u0018="), stringArray);
-        String[] stringArray24 = new String[1];
-        stringArray24[0] = "Arial";
-        this.cfr_renamed_19007(sprquq.cfr_renamed_9("]iuzp;^zpoux"), stringArray24);
-        String[] stringArray25 = new String[1];
-        stringArray25[0] = "Arial";
-        this.cfr_renamed_19007(sprclg.cfr_renamed_9("7;\u001f(\u001ai5\f"), stringArray25);
-        String[] stringArray26 = new String[1];
-        stringArray26[0] = "Arial";
-        this.cfr_renamed_19007(sprquq.cfr_renamed_9("Znr}w<Xei"), stringArray26);
-        String[] stringArray27 = new String[1];
-        stringArray27[0] = "Arial";
-        this.cfr_renamed_19007(sprclg.cfr_renamed_9("\b\u0004 \u0017%V\u000e\u0004,\u0013\""), stringArray27);
-        String[] stringArray28 = new String[1];
-        stringArray28[0] = "Arial";
-        this.cfr_renamed_19007(sprquq.cfr_renamed_9("Znr}w<OII"), stringArray28);
-        String[] stringArray29 = new String[1];
-        stringArray29[0] = "Arial";
-        this.cfr_renamed_19007("TakaoPGothic", stringArray29);
-        String[] stringArray30 = new String[1];
-        stringArray30[0] = "Arial";
-        this.cfr_renamed_19007(sprclg.cfr_renamed_9("\u001c\u0018 \u0000,\u0004:"), stringArray30);
-        String[] stringArray31 = new String[1];
-        stringArray31[0] = sprclg.cfr_renamed_9("\n\u0019<\u0004 \u0013;V\u0007\u0013>");
-        this.cfr_renamed_19007(sprquq.cfr_renamed_9("_tiiu~n;R~k;^zpoux"), stringArray31);
-        String[] stringArray32 = new String[1];
-        stringArray32[0] = sprclg.cfr_renamed_9("\n\u0019<\u0004 \u0013;V\u0007\u0013>");
-        this.cfr_renamed_19007(sprquq.cfr_renamed_9("_tiiu~n;R~k;_^"), stringArray32);
-        String[] stringArray33 = new String[1];
-        stringArray33[0] = sprclg.cfr_renamed_9("\n\u0019<\u0004 \u0013;V\u0007\u0013>");
-        this.cfr_renamed_19007(sprquq.cfr_renamed_9("Xsnnryi<Uyl<Xei"), stringArray33);
-        String[] stringArray34 = new String[1];
-        stringArray34[0] = sprclg.cfr_renamed_9("\n\u0019<\u0004 \u0013;V\u0007\u0013>");
-        this.cfr_renamed_19007(sprquq.cfr_renamed_9("Xsnnryi<Uyl<\\n~yp"), stringArray34);
-        String[] stringArray35 = new String[1];
-        stringArray35[0] = sprclg.cfr_renamed_9("\n\u0019<\u0004 \u0013;V\u0007\u0013>");
-        this.cfr_renamed_19007(sprquq.cfr_renamed_9("Xsnnryi<Uyl<OII"), stringArray35);
-        String[] stringArray36 = new String[1];
-        stringArray36[0] = sprquq.cfr_renamed_9("Xsnnryi<Uyl");
-        this.cfr_renamed_19007("Courier", stringArray36);
-        String[] stringArray37 = new String[1];
-        stringArray37[0] = sprquq.cfr_renamed_9("_}mu\u007f");
-        this.cfr_renamed_19007(sprclg.cfr_renamed_9("\r\u0017?\u001f-V\u001d\u0004(\u0018:\u0006(\u0004,\u0018="), stringArray37);
-        String[] stringArray38 = new String[1];
-        stringArray38[0] = sprquq.cfr_renamed_9("Zzr|Otr|");
-        this.cfr_renamed_19007(sprclg.cfr_renamed_9("\u000f\u0017'\u0011\u001a\u0019'\u0011\u00161\u000bDzG{"), stringArray38);
-        String[] stringArray39 = new String[1];
-        stringArray39[0] = sprquq.cfr_renamed_9("Zzr|Otr|");
-        this.cfr_renamed_19007(sprclg.cfr_renamed_9("\u4eb6\u5bfd\u00161\u000bDzG{"), stringArray39);
-        String[] stringArray40 = new String[1];
-        stringArray40[0] = sprquq.cfr_renamed_9("Qrnr}v<]ucy\u007f");
-        this.cfr_renamed_19007(sprclg.cfr_renamed_9("0 \u000e,\u0012i; \u0004 \u0017$V\u001d\u0004(\u0018:\u0006(\u0004,\u0018="), stringArray40);
-        String[] stringArray41 = new String[1];
-        stringArray41[0] = "Arial";
-        this.cfr_renamed_19007(sprclg.cfr_renamed_9("\u0001\u0013%\u0000,\u0002 \u0015("), stringArray41);
-        String[] stringArray42 = new String[1];
-        stringArray42[0] = sprclg.cfr_renamed_9("\u0002\u0017 \" ");
-        this.cfr_renamed_19007(sprquq.cfr_renamed_9("WzuOuD[Y.(-)"), stringArray42);
-        String[] stringArray43 = new String[1];
-        stringArray43[0] = sprclg.cfr_renamed_9("\u0002\u0017 \" ");
-        this.cfr_renamed_19007(sprquq.cfr_renamed_9("\u696c\u4f4fD[Y.(-)"), stringArray43);
-        String[] stringArray44 = new String[1];
-        stringArray44[0] = sprclg.cfr_renamed_9("; \u0004 \u0017$");
-        this.cfr_renamed_19007(sprquq.cfr_renamed_9("Qrnr}v<Onzrhlzn~ro"), stringArray44);
-        String[] stringArray45 = new String[1];
-        stringArray45[0] = "Microsoft Sans Serif";
-        this.cfr_renamed_19007(sprquq.cfr_renamed_9("QH<Ht~pw<_p|"), stringArray45);
-        String[] stringArray46 = new String[1];
-        stringArray46[0] = sprquq.cfr_renamed_9("Hzttqz");
-        this.cfr_renamed_19007(sprclg.cfr_renamed_9(";\u001aV\u001a\u001e,\u001a%V\r\u001a.V{"), stringArray46);
-        String[] stringArray47 = new String[1];
-        stringArray47[0] = sprquq.cfr_renamed_9("Is\u007f");
-        this.cfr_renamed_19007(sprclg.cfr_renamed_9("\u001b\u0019-V\u001d\u0004(\u0018:\u0006(\u0004,\u0018="), stringArray47);
-        String[] stringArray48 = new String[1];
-        stringArray48[0] = sprquq.cfr_renamed_9("Hzttqz");
-        this.cfr_renamed_19007(sprclg.cfr_renamed_9("\u001d\u0017!\u0019$\u0017i7;\u001b,\u0018 \u0017'"), stringArray48);
-        String[] stringArray49 = new String[1];
-        stringArray49[0] = "Times New Roman";
-        this.cfr_renamed_19007(sprclg.cfr_renamed_9("\u001d\u001f$\u0013:"), stringArray49);
-        String[] stringArray50 = new String[1];
-        stringArray50[0] = "Times New Roman";
-        this.cfr_renamed_19007(sprquq.cfr_renamed_9("Hrq~o;R~k;Ntqzr;^zpoux"), stringArray50);
-        String[] stringArray51 = new String[1];
-        stringArray51[0] = "Times New Roman";
-        this.cfr_renamed_19007(sprclg.cfr_renamed_9("\" \u001b,\u0005i8,\u0001i$&\u001b(\u0018i5\f"), stringArray51);
-        String[] stringArray52 = new String[1];
-        stringArray52[0] = "Times New Roman";
-        this.cfr_renamed_19007(sprquq.cfr_renamed_9("Ouvyh<Uyl<Isv}u<Xei"), stringArray52);
-        String[] stringArray53 = new String[1];
-        stringArray53[0] = "Times New Roman";
-        this.cfr_renamed_19007(sprclg.cfr_renamed_9("\u001d\u001f$\u0013:V\u0007\u0013>V\u001b\u0019$\u0017'V\u000e\u0004,\u0013\""), stringArray53);
-        String[] stringArray54 = new String[1];
-        stringArray54[0] = "Times New Roman";
-        this.cfr_renamed_19007(sprquq.cfr_renamed_9("Ouvyh<Uyl<Isv}u<OII"), stringArray54);
-    }
-
-    public String[] cfr_renamed_19010(String arg0) {
-        return (String[])this.cfr_renamed_1.cfr_renamed_1600(arg0);
-    }
-
-    private static /* synthetic */ String[] cfr_renamed_19008(String[] arg0, String[] arg1) {
-        String string;
-        int n;
-        sprwvn sprwvn2 = new sprwvn(arg0.length + arg1.length);
-        String[] stringArray = arg0;
-        int n2 = arg0.length;
-        int n3 = n = 0;
-        while (n3 < n2) {
-            string = stringArray[n];
-            if (!sprwvn2.contains(string)) {
-                sprovja.cfr_renamed_11658(sprwvn2, string);
+   public void spr_u257E__u251F_(java.lang.String arg0, java.lang.String[] arg1) {
+      if (arg1 == null) {
+         return;
+      } else {
+         int recoveredValue0 = arg1.length;
+         if (recoveredValue0 != 0) {
+            com.spire.presentation.packages.sprmjp recoveredValue1 = this.spr_u2026_;
+            java.lang.Object recoveredValue2 = ((com.spire.presentation.packages.sprmjp)(recoveredValue1)).spr_u251A_((java.lang.String)(arg0));
+            java.lang.String[] recoveredValue3 = (java.lang.String[])(recoveredValue2);
+            java.lang.String[] recoveredValue4 = (java.lang.String[])(recoveredValue3);
+            java.lang.String[] recoveredValue5 = recoveredValue4;
+            if (recoveredValue4 == null) {
+               com.spire.presentation.packages.sprmjp recoveredValue6 = this.spr_u2026_;
+               ((com.spire.presentation.packages.sprmjp)(recoveredValue6)).spr_u203C__u2529_((java.lang.String)(arg0), (java.lang.Object)(arg1));
+               return;
+            } else {
+               int recoveredValue7 = recoveredValue5.length;
+               if (recoveredValue7 != 0) {
+                  com.spire.presentation.packages.sprmjp recoveredValue8 = this.spr_u2026_;
+                  java.lang.String[] recoveredValue9 = com.spire.presentation.packages.sprnbp.spr_u2247__u251F_((java.lang.String[])(recoveredValue5), (java.lang.String[])(arg1));
+                  ((com.spire.presentation.packages.sprmjp)(recoveredValue8)).spr_u203C__u2529_((java.lang.String)(arg0), (java.lang.Object)(recoveredValue9));
+                  return;
+               } else {
+                  com.spire.presentation.packages.sprmjp recoveredValue10 = this.spr_u2026_;
+                  ((com.spire.presentation.packages.sprmjp)(recoveredValue10)).spr_u203C__u2529_((java.lang.String)(arg0), (java.lang.Object)(arg1));
+                  return;
+               }
             }
-            n3 = ++n;
-        }
-        stringArray = arg1;
-        n2 = arg1.length;
-        int n4 = n = 0;
-        while (n4 < n2) {
-            string = stringArray[n];
-            if (!sprwvn2.contains(string)) {
-                sprovja.cfr_renamed_11658(sprwvn2, string);
-            }
-            n4 = ++n;
-        }
-        return (String[])sprovja.cfr_renamed_13436((ArrayList)sprwvn.cfr_renamed_13437(sprwvn2), String.class);
-    }
+         } else {
+            return;
+         }
+      }
+   }
 
-    public void cfr_renamed_19011(String arg0, String ... arg1) {
-        if (arg1 == null || arg1.length == 0) {
-            this.cfr_renamed_1.cfr_renamed_2437(arg0);
-        }
-        this.cfr_renamed_1.cfr_renamed_14943(arg0, arg1);
-    }
+   static {
+      String[] astring = new String[3];
+      boolean flag = true;
+      astring[0] = "FreeSerif";
+      astring[1] = sprquq.spr_u2156__u201C_/* $VF was: spr⅖“ */("Pr~~nzhrsu<Hyiu}");
+      astring[2] = sprclg.spr_u2156__u201C_/* $VF was: spr⅖“ */("2,\u001c( <V\u001a\u0013;\u001f/");
+      spr_u2031_ = astring;
+      astring = new String[4];
+      flag = true;
+      astring[0] = "Garuda";
+      astring[1] = sprquq.spr_u2156__u201C_/* $VF was: spr⅖“ */("Ziy~Ozrh");
+      astring[2] = sprclg.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u0005\u001f+\u0013;\u0017=\u001f&\u0018i%(\u0018:");
+      astring[3] = sprquq.spr_u2156__u201C_/* $VF was: spr⅖“ */("_yq}Mi;Ozrh");
+      spr_u203C_ = astring;
+      astring = new String[3];
+      flag = true;
+      astring[0] = "FreeMono";
+      astring[1] = sprclg.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u0005\u001f+\u0013;\u0017=\u001f&\u0018i;&\u0018&");
+      astring[2] = sprquq.spr_u2156__u201C_/* $VF was: spr⅖“ */("X~vzJn<H}uo;Qtrt");
+      spr_u201D_ = astring;
+   }
+
+   public sprnbp() {
+      if (sprnsp.spr_u3020__u252A_/* $VF was: spr〠┪ */()) {
+         this.spr_u257E__u251F_/* $VF was: spr╾┟ */("Arial", spr_u203C_);
+         String s = sprclg.spr_u2156__u201C_/* $VF was: spr⅖“ */("5!\u0017;\u0015&\u0017%");
+         String[] astring = new String[1];
+         boolean flag = true;
+         astring[0] = "FreeSerif";
+         this.spr_u257E__u251F_/* $VF was: spr╾┟ */(s, astring);
+         s = sprquq.spr_u2156__u201C_/* $VF was: spr⅖“ */("Xsvux<H}uo;QH");
+         astring = new String[1];
+         flag = true;
+         astring[0] = sprclg.spr_u2156__u201C_/* $VF was: spr⅖“ */("\r\u0013#\u0017\u001f\u0003i%(\u0018:");
+         this.spr_u257E__u251F_/* $VF was: spr╾┟ */(s, astring);
+         this.spr_u257E__u251F_/* $VF was: spr╾┟ */(sprquq.spr_u2156__u201C_/* $VF was: spr⅖“ */("Xsnnryi<Uyl"), spr_u201D_);
+         s = sprclg.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u000e\u0013&\u0004.\u001f(");
+         astring = new String[1];
+         flag = true;
+         astring[0] = sprquq.spr_u2156__u201C_/* $VF was: spr⅖“ */("Rtnzor");
+         this.spr_u257E__u251F_/* $VF was: spr╾┟ */(s, astring);
+         s = sprclg.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u0001\u0013%\u0000,\u0002 \u0015(");
+         astring = new String[1];
+         flag = true;
+         astring[0] = sprquq.spr_u2156__u201C_/* $VF was: spr⅖“ */("Ziy~Ozrh");
+         this.spr_u257E__u251F_/* $VF was: spr╾┟ */(s, astring);
+         s = sprclg.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u0005\u0003*\u001f-\u0017i1;\u0017'\u0012,");
+         astring = new String[1];
+         flag = true;
+         astring[0] = "Garuda";
+         this.spr_u257E__u251F_/* $VF was: spr╾┟ */(s, astring);
+         s = sprquq.spr_u2156__u201C_/* $VF was: spr⅖“ */("Wixu\u007f};Ozrh<Nrr\u007ftx~");
+         astring = new String[1];
+         flag = true;
+         astring[0] = "Garuda";
+         this.spr_u257E__u251F_/* $VF was: spr╾┟ */(s, astring);
+         s = sprclg.spr_u2156__u201C_/* $VF was: spr⅖“ */(":<\u0015 \u0012(V\n\u0019'\u0005&\u001a,");
+         astring = new String[1];
+         flag = true;
+         astring[0] = "Garuda";
+         this.spr_u257E__u251F_/* $VF was: spr╾┟ */(s, astring);
+         s = sprquq.spr_u2156__u201C_/* $VF was: spr⅖“ */("R~k;Etnp");
+         astring = new String[1];
+         flag = true;
+         astring[0] = sprclg.spr_u2156__u201C_/* $VF was: spr⅖“ */("2,\u001c( <V\u001a\u0013;\u001f/");
+         this.spr_u257E__u251F_/* $VF was: spr╾┟ */(s, astring);
+         s = sprquq.spr_u2156__u201C_/* $VF was: spr⅖“ */("Hzttqz");
+         astring = new String[1];
+         flag = true;
+         astring[0] = sprclg.spr_u2156__u201C_/* $VF was: spr⅖“ */("=(\u001a \u001b(\u0002 ");
+         this.spr_u257E__u251F_/* $VF was: spr╾┟ */(s, astring);
+         this.spr_u257E__u251F_/* $VF was: spr╾┟ */("Times New Roman", spr_u2031_);
+         s = sprquq.spr_u2156__u201C_/* $VF was: spr⅖“ */("K}w}ouus;Prrthbl~");
+         astring = new String[1];
+         flag = true;
+         astring[0] = "FreeSerif";
+         this.spr_u257E__u251F_/* $VF was: spr╾┟ */(s, astring);
+         s = sprclg.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u001f\u0013;\u0012(\u0018(");
+         astring = new String[1];
+         flag = true;
+         astring[0] = sprquq.spr_u2156__u201C_/* $VF was: spr⅖“ */("X~vzJn<H}uo;Qtrt");
+         this.spr_u257E__u251F_/* $VF was: spr╾┟ */(s, astring);
+         s = sprclg.spr_u2156__u201C_/* $VF was: spr⅖“ */("\";\u0013+\u0003*\u001e,\u0002i;\u001a");
+         astring = new String[1];
+         flag = true;
+         astring[0] = "Garuda";
+         this.spr_u257E__u251F_/* $VF was: spr╾┟ */(s, astring);
+         s = sprquq.spr_u2156__u201C_/* $VF was: spr⅖“ */("Uvlz\u007fo");
+         astring = new String[1];
+         flag = true;
+         astring[0] = sprclg.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u001b\u0013\"\u001e(");
+         this.spr_u257E__u251F_/* $VF was: spr╾┟ */(s, astring);
+         s = sprquq.spr_u2156__u201C_/* $VF was: spr⅖“ */("]i}yux<Onzrhlzn~ro");
+         astring = new String[1];
+         flag = true;
+         astring[0] = sprclg.spr_u2156__u201C_/* $VF was: spr⅖“ */("=(\u0015:\u0002\b\u0004=");
+         this.spr_u257E__u251F_/* $VF was: spr╾┟ */(s, astring);
+         this.spr_u257E__u251F_/* $VF was: spr╾┟ */(sprquq.spr_u2156__u201C_/* $VF was: spr⅖“ */("]iuzp;^zpoux"), spr_u203C_);
+         this.spr_u257E__u251F_/* $VF was: spr╾┟ */(sprclg.spr_u2156__u201C_/* $VF was: spr⅖“ */("7;\u001f(\u001ai5\f"), spr_u203C_);
+         this.spr_u257E__u251F_/* $VF was: spr╾┟ */(sprquq.spr_u2156__u201C_/* $VF was: spr⅖“ */("Znr}w<Xei"), spr_u203C_);
+         this.spr_u257E__u251F_/* $VF was: spr╾┟ */(sprclg.spr_u2156__u201C_/* $VF was: spr⅖“ */("\b\u0004 \u0017%V\u000e\u0004,\u0013\""), spr_u203C_);
+         this.spr_u257E__u251F_/* $VF was: spr╾┟ */(sprquq.spr_u2156__u201C_/* $VF was: spr⅖“ */("Znr}w<OII"), spr_u203C_);
+         this.spr_u257E__u251F_/* $VF was: spr╾┟ */(sprclg.spr_u2156__u201C_/* $VF was: spr⅖“ */("5&\u0003;\u001f,\u0004i8,\u0001i4(\u001a=\u001f*"), spr_u201D_);
+         this.spr_u257E__u251F_/* $VF was: spr╾┟ */(sprquq.spr_u2156__u201C_/* $VF was: spr⅖“ */("_tiiu~n;R~k;_^"), spr_u201D_);
+         this.spr_u257E__u251F_/* $VF was: spr╾┟ */(sprclg.spr_u2156__u201C_/* $VF was: spr⅖“ */("\n\u0019<\u0004 \u0013;V\u0007\u0013>V\n\u000f;"), spr_u201D_);
+         this.spr_u257E__u251F_/* $VF was: spr╾┟ */(sprquq.spr_u2156__u201C_/* $VF was: spr⅖“ */("Xsnnryi<Uyl<\\n~yp"), spr_u201D_);
+         this.spr_u257E__u251F_/* $VF was: spr╾┟ */(sprclg.spr_u2156__u201C_/* $VF was: spr⅖“ */("\n\u0019<\u0004 \u0013;V\u0007\u0013>V\u001d#\u001b"), spr_u201D_);
+         this.spr_u257E__u251F_/* $VF was: spr╾┟ */("Courier", spr_u201D_);
+         s = sprquq.spr_u2156__u201C_/* $VF was: spr⅖“ */("O}ssv};]iq~rr}u");
+         astring = new String[1];
+         flag = true;
+         astring[0] = "Garuda";
+         this.spr_u257E__u251F_/* $VF was: spr╾┟ */(s, astring);
+         this.spr_u257E__u251F_/* $VF was: spr╾┟ */(sprclg.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u001d\u001f$\u0013:"), spr_u2031_);
+         this.spr_u257E__u251F_/* $VF was: spr╾┟ */(sprquq.spr_u2156__u201C_/* $VF was: spr⅖“ */("Hrq~o;R~k;Ntqzr;^zpoux"), spr_u2031_);
+         this.spr_u257E__u251F_/* $VF was: spr╾┟ */(sprclg.spr_u2156__u201C_/* $VF was: spr⅖“ */("\" \u001b,\u0005i8,\u0001i$&\u001b(\u0018i5\f"), spr_u2031_);
+         this.spr_u257E__u251F_/* $VF was: spr╾┟ */(sprquq.spr_u2156__u201C_/* $VF was: spr⅖“ */("Ouvyh<Uyl<Isv}u<Xei"), spr_u2031_);
+         this.spr_u257E__u251F_/* $VF was: spr╾┟ */(sprclg.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u001d\u001f$\u0013:V\u0007\u0013>V\u001b\u0019$\u0017'V\u000e\u0004,\u0013\""), spr_u2031_);
+         this.spr_u257E__u251F_/* $VF was: spr╾┟ */(sprquq.spr_u2156__u201C_/* $VF was: spr⅖“ */("Ouvyh<Uyl<Isv}u<OII"), spr_u2031_);
+         astring = new String[1];
+         flag = true;
+         astring[0] = sprclg.spr_u2156__u201C_/* $VF was: spr⅖“ */("\r\u0013#\u0017\u001f\u0003i%(\u0018:");
+         this.spr_u257E__u251F_/* $VF was: spr╾┟ */("Microsoft Sans Serif", astring);
+         s = sprquq.spr_u2156__u201C_/* $VF was: spr⅖“ */("QH<NU;[thsux");
+         astring = new String[1];
+         flag = true;
+         astring[0] = "TakaoPGothic";
+         this.spr_u257E__u251F_/* $VF was: spr╾┟ */(s, astring);
+         s = sprclg.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u0019; \u0018.: #d31\u0002\u000b");
+         astring = new String[1];
+         flag = true;
+         astring[0] = "FreeSerif";
+         this.spr_u257E__u251F_/* $VF was: spr╾┟ */(s, astring);
+         astring = new String[1];
+         flag = true;
+         astring[0] = sprquq.spr_u2156__u201C_/* $VF was: spr⅖“ */("Ziy~O~nrz;Uo}wux");
+         this.spr_u257E__u251F_/* $VF was: spr╾┟ */("Cambria Math", astring);
+         s = sprclg.spr_u2156__u201C_/* $VF was: spr⅖“ */("\n\u0017%\u001f+\u0004 ");
+         astring = new String[1];
+         flag = true;
+         astring[0] = sprquq.spr_u2156__u201C_/* $VF was: spr⅖“ */("Wuyyi}outr;Ozrh");
+         this.spr_u257E__u251F_/* $VF was: spr╾┟ */(s, astring);
+         astring = new String[1];
+         flag = true;
+         astring[0] = "TakaoPGothic";
+         this.spr_u257E__u251F_/* $VF was: spr╾┟ */("MS PGothic", astring);
+         astring = new String[1];
+         flag = true;
+         astring[0] = "TakaoPGothic";
+         this.spr_u257E__u251F_/* $VF was: spr╾┟ */("Arial Unicode MS", astring);
+         s = sprclg.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u0004\u001f*\u0004&\u0005&\u0010=V\u0010\u0017\u0001\u0013 ");
+         astring = new String[1];
+         flag = true;
+         astring[0] = sprquq.spr_u2156__u201C_/* $VF was: spr⅖“ */("QHiu{\\^*$+/+_6Q~xriv");
+         this.spr_u257E__u251F_/* $VF was: spr╾┟ */(s, astring);
+      } else {
+         String s1 = sprclg.spr_u2156__u201C_/* $VF was: spr⅖“ */("7;\u0017+\u001f*V\u001d\u0004(\u0018:\u0006(\u0004,\u0018=");
+         String[] astring1 = new String[1];
+         boolean flag1 = true;
+         astring1[0] = "Arial";
+         this.spr_u257E__u251F_/* $VF was: spr╾┟ */(s1, astring1);
+         s1 = sprquq.spr_u2156__u201C_/* $VF was: spr⅖“ */("]iuzp;^zpoux");
+         astring1 = new String[1];
+         flag1 = true;
+         astring1[0] = "Arial";
+         this.spr_u257E__u251F_/* $VF was: spr╾┟ */(s1, astring1);
+         s1 = sprclg.spr_u2156__u201C_/* $VF was: spr⅖“ */("7;\u001f(\u001ai5\f");
+         astring1 = new String[1];
+         flag1 = true;
+         astring1[0] = "Arial";
+         this.spr_u257E__u251F_/* $VF was: spr╾┟ */(s1, astring1);
+         s1 = sprquq.spr_u2156__u201C_/* $VF was: spr⅖“ */("Znr}w<Xei");
+         astring1 = new String[1];
+         flag1 = true;
+         astring1[0] = "Arial";
+         this.spr_u257E__u251F_/* $VF was: spr╾┟ */(s1, astring1);
+         s1 = sprclg.spr_u2156__u201C_/* $VF was: spr⅖“ */("\b\u0004 \u0017%V\u000e\u0004,\u0013\"");
+         astring1 = new String[1];
+         flag1 = true;
+         astring1[0] = "Arial";
+         this.spr_u257E__u251F_/* $VF was: spr╾┟ */(s1, astring1);
+         s1 = sprquq.spr_u2156__u201C_/* $VF was: spr⅖“ */("Znr}w<OII");
+         astring1 = new String[1];
+         flag1 = true;
+         astring1[0] = "Arial";
+         this.spr_u257E__u251F_/* $VF was: spr╾┟ */(s1, astring1);
+         astring1 = new String[1];
+         flag1 = true;
+         astring1[0] = "Arial";
+         this.spr_u257E__u251F_/* $VF was: spr╾┟ */("TakaoPGothic", astring1);
+         s1 = sprclg.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u001c\u0018 \u0000,\u0004:");
+         astring1 = new String[1];
+         flag1 = true;
+         astring1[0] = "Arial";
+         this.spr_u257E__u251F_/* $VF was: spr╾┟ */(s1, astring1);
+         s1 = sprquq.spr_u2156__u201C_/* $VF was: spr⅖“ */("_tiiu~n;R~k;^zpoux");
+         astring1 = new String[1];
+         flag1 = true;
+         astring1[0] = sprclg.spr_u2156__u201C_/* $VF was: spr⅖“ */("\n\u0019<\u0004 \u0013;V\u0007\u0013>");
+         this.spr_u257E__u251F_/* $VF was: spr╾┟ */(s1, astring1);
+         s1 = sprquq.spr_u2156__u201C_/* $VF was: spr⅖“ */("_tiiu~n;R~k;_^");
+         astring1 = new String[1];
+         flag1 = true;
+         astring1[0] = sprclg.spr_u2156__u201C_/* $VF was: spr⅖“ */("\n\u0019<\u0004 \u0013;V\u0007\u0013>");
+         this.spr_u257E__u251F_/* $VF was: spr╾┟ */(s1, astring1);
+         s1 = sprquq.spr_u2156__u201C_/* $VF was: spr⅖“ */("Xsnnryi<Uyl<Xei");
+         astring1 = new String[1];
+         flag1 = true;
+         astring1[0] = sprclg.spr_u2156__u201C_/* $VF was: spr⅖“ */("\n\u0019<\u0004 \u0013;V\u0007\u0013>");
+         this.spr_u257E__u251F_/* $VF was: spr╾┟ */(s1, astring1);
+         s1 = sprquq.spr_u2156__u201C_/* $VF was: spr⅖“ */("Xsnnryi<Uyl<\\n~yp");
+         astring1 = new String[1];
+         flag1 = true;
+         astring1[0] = sprclg.spr_u2156__u201C_/* $VF was: spr⅖“ */("\n\u0019<\u0004 \u0013;V\u0007\u0013>");
+         this.spr_u257E__u251F_/* $VF was: spr╾┟ */(s1, astring1);
+         s1 = sprquq.spr_u2156__u201C_/* $VF was: spr⅖“ */("Xsnnryi<Uyl<OII");
+         astring1 = new String[1];
+         flag1 = true;
+         astring1[0] = sprclg.spr_u2156__u201C_/* $VF was: spr⅖“ */("\n\u0019<\u0004 \u0013;V\u0007\u0013>");
+         this.spr_u257E__u251F_/* $VF was: spr╾┟ */(s1, astring1);
+         astring1 = new String[1];
+         flag1 = true;
+         astring1[0] = sprquq.spr_u2156__u201C_/* $VF was: spr⅖“ */("Xsnnryi<Uyl");
+         this.spr_u257E__u251F_/* $VF was: spr╾┟ */("Courier", astring1);
+         s1 = sprclg.spr_u2156__u201C_/* $VF was: spr⅖“ */("\r\u0017?\u001f-V\u001d\u0004(\u0018:\u0006(\u0004,\u0018=");
+         astring1 = new String[1];
+         flag1 = true;
+         astring1[0] = sprquq.spr_u2156__u201C_/* $VF was: spr⅖“ */("_}mu\u007f");
+         this.spr_u257E__u251F_/* $VF was: spr╾┟ */(s1, astring1);
+         s1 = sprclg.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u000f\u0017'\u0011\u001a\u0019'\u0011\u00161\u000bDzG{");
+         astring1 = new String[1];
+         flag1 = true;
+         astring1[0] = sprquq.spr_u2156__u201C_/* $VF was: spr⅖“ */("Zzr|Otr|");
+         this.spr_u257E__u251F_/* $VF was: spr╾┟ */(s1, astring1);
+         s1 = sprclg.spr_u2156__u201C_/* $VF was: spr⅖“ */("亶寽\u00161\u000bDzG{");
+         astring1 = new String[1];
+         flag1 = true;
+         astring1[0] = sprquq.spr_u2156__u201C_/* $VF was: spr⅖“ */("Zzr|Otr|");
+         this.spr_u257E__u251F_/* $VF was: spr╾┟ */(s1, astring1);
+         s1 = sprclg.spr_u2156__u201C_/* $VF was: spr⅖“ */("0 \u000e,\u0012i; \u0004 \u0017$V\u001d\u0004(\u0018:\u0006(\u0004,\u0018=");
+         astring1 = new String[1];
+         flag1 = true;
+         astring1[0] = sprquq.spr_u2156__u201C_/* $VF was: spr⅖“ */("Qrnr}v<]ucy\u007f");
+         this.spr_u257E__u251F_/* $VF was: spr╾┟ */(s1, astring1);
+         s1 = sprclg.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u0001\u0013%\u0000,\u0002 \u0015(");
+         astring1 = new String[1];
+         flag1 = true;
+         astring1[0] = "Arial";
+         this.spr_u257E__u251F_/* $VF was: spr╾┟ */(s1, astring1);
+         s1 = sprquq.spr_u2156__u201C_/* $VF was: spr⅖“ */("WzuOuD[Y.(-)");
+         astring1 = new String[1];
+         flag1 = true;
+         astring1[0] = sprclg.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u0002\u0017 \" ");
+         this.spr_u257E__u251F_/* $VF was: spr╾┟ */(s1, astring1);
+         s1 = sprquq.spr_u2156__u201C_/* $VF was: spr⅖“ */("楬住D[Y.(-)");
+         astring1 = new String[1];
+         flag1 = true;
+         astring1[0] = sprclg.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u0002\u0017 \" ");
+         this.spr_u257E__u251F_/* $VF was: spr╾┟ */(s1, astring1);
+         s1 = sprquq.spr_u2156__u201C_/* $VF was: spr⅖“ */("Qrnr}v<Onzrhlzn~ro");
+         astring1 = new String[1];
+         flag1 = true;
+         astring1[0] = sprclg.spr_u2156__u201C_/* $VF was: spr⅖“ */("; \u0004 \u0017$");
+         this.spr_u257E__u251F_/* $VF was: spr╾┟ */(s1, astring1);
+         s1 = sprquq.spr_u2156__u201C_/* $VF was: spr⅖“ */("QH<Ht~pw<_p|");
+         astring1 = new String[1];
+         flag1 = true;
+         astring1[0] = "Microsoft Sans Serif";
+         this.spr_u257E__u251F_/* $VF was: spr╾┟ */(s1, astring1);
+         s1 = sprclg.spr_u2156__u201C_/* $VF was: spr⅖“ */(";\u001aV\u001a\u001e,\u001a%V\r\u001a.V{");
+         astring1 = new String[1];
+         flag1 = true;
+         astring1[0] = sprquq.spr_u2156__u201C_/* $VF was: spr⅖“ */("Hzttqz");
+         this.spr_u257E__u251F_/* $VF was: spr╾┟ */(s1, astring1);
+         s1 = sprclg.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u001b\u0019-V\u001d\u0004(\u0018:\u0006(\u0004,\u0018=");
+         astring1 = new String[1];
+         flag1 = true;
+         astring1[0] = sprquq.spr_u2156__u201C_/* $VF was: spr⅖“ */("Is\u007f");
+         this.spr_u257E__u251F_/* $VF was: spr╾┟ */(s1, astring1);
+         s1 = sprclg.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u001d\u0017!\u0019$\u0017i7;\u001b,\u0018 \u0017'");
+         astring1 = new String[1];
+         flag1 = true;
+         astring1[0] = sprquq.spr_u2156__u201C_/* $VF was: spr⅖“ */("Hzttqz");
+         this.spr_u257E__u251F_/* $VF was: spr╾┟ */(s1, astring1);
+         s1 = sprclg.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u001d\u001f$\u0013:");
+         astring1 = new String[1];
+         flag1 = true;
+         astring1[0] = "Times New Roman";
+         this.spr_u257E__u251F_/* $VF was: spr╾┟ */(s1, astring1);
+         s1 = sprquq.spr_u2156__u201C_/* $VF was: spr⅖“ */("Hrq~o;R~k;Ntqzr;^zpoux");
+         astring1 = new String[1];
+         flag1 = true;
+         astring1[0] = "Times New Roman";
+         this.spr_u257E__u251F_/* $VF was: spr╾┟ */(s1, astring1);
+         s1 = sprclg.spr_u2156__u201C_/* $VF was: spr⅖“ */("\" \u001b,\u0005i8,\u0001i$&\u001b(\u0018i5\f");
+         astring1 = new String[1];
+         flag1 = true;
+         astring1[0] = "Times New Roman";
+         this.spr_u257E__u251F_/* $VF was: spr╾┟ */(s1, astring1);
+         s1 = sprquq.spr_u2156__u201C_/* $VF was: spr⅖“ */("Ouvyh<Uyl<Isv}u<Xei");
+         astring1 = new String[1];
+         flag1 = true;
+         astring1[0] = "Times New Roman";
+         this.spr_u257E__u251F_/* $VF was: spr╾┟ */(s1, astring1);
+         s1 = sprclg.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u001d\u001f$\u0013:V\u0007\u0013>V\u001b\u0019$\u0017'V\u000e\u0004,\u0013\"");
+         astring1 = new String[1];
+         flag1 = true;
+         astring1[0] = "Times New Roman";
+         this.spr_u257E__u251F_/* $VF was: spr╾┟ */(s1, astring1);
+         s1 = sprquq.spr_u2156__u201C_/* $VF was: spr⅖“ */("Ouvyh<Uyl<Isv}u<OII");
+         astring1 = new String[1];
+         flag1 = true;
+         astring1[0] = "Times New Roman";
+         this.spr_u257E__u251F_/* $VF was: spr╾┟ */(s1, astring1);
+      }
+   }
+
+   public String[] spr_u2525__u251F_/* $VF was: spr┥┟ */(String s) {
+      return (String[])this.spr_u2026_.spr_u251A_/* $VF was: spr┚ */(s);
+   }
+
+   public void spr_u252A__u251F_/* $VF was: spr┪┟ */(String s, String... astring) {
+      if (astring == null || astring.length == 0) {
+         this.spr_u2026_.spr_u252A__u00A9_/* $VF was: spr┪© */(s);
+      }
+
+      this.spr_u2026_.spr_u203C__u2529_/* $VF was: spr‼┩ */(s, astring);
+   }
+
+   private static java.lang.String[] spr_u2247__u251F_(java.lang.String[] arg0, java.lang.String[] arg1) {
+      com.spire.presentation.packages.sprwvn recoveredValue4 = new com.spire.presentation.packages.sprwvn((int)((((arg0.length) + (arg1.length)))));
+      com.spire.presentation.packages.sprwvn recoveredValue5 = recoveredValue4;
+      java.lang.String[] recoveredValue6 = arg0;
+      int recoveredValue7 = arg0.length;
+      int recoveredValue8 = recoveredValue7;
+      int recoveredValue9 = 0;
+      int recoveredValue10 = (int)(recoveredValue9);
+      int recoveredValue11 = (int)(0);
+      looprecoveredValue12: while (true) {
+         if (recoveredValue11 >= recoveredValue8) {
+            java.lang.String[] recoveredValue13 = arg1;
+            int recoveredValue14 = arg1.length;
+            int recoveredValue15 = recoveredValue14;
+            int recoveredValue16 = 0;
+            int recoveredValue17 = (int)(recoveredValue16);
+            int recoveredValue18 = (int)(0);
+            looprecoveredValue19: while (true) {
+               if (recoveredValue18 >= recoveredValue15) {
+                  java.util.List recoveredValue20 = com.spire.presentation.packages.sprwvn.spr_u233C__u2510_((com.spire.presentation.packages.sprwvn)(recoveredValue5));
+                  java.util.ArrayList recoveredValue21 = (java.util.ArrayList)((java.lang.Object)(recoveredValue20));
+                  java.lang.Class recoveredValue22 = java.lang.String.class;
+                  java.lang.Object[] recoveredValue23 = com.spire.presentation.packages.sprovja.spr_u2509__u2444__uFEFF__u2014_((java.util.ArrayList)(recoveredValue21), (java.lang.Class)(recoveredValue22));
+                  java.lang.String[] recoveredValue24 = (java.lang.String[])((java.lang.Object)(recoveredValue23));
+                  java.lang.String[] recoveredValue25 = (java.lang.String[])((java.lang.Object)(recoveredValue24));
+                  return (java.lang.String[])(recoveredValue25);
+               } else {
+                  java.lang.String recoveredValue26 = recoveredValue13[recoveredValue17];
+                  java.lang.String recoveredValue27 = recoveredValue26;
+                  boolean recoveredValue28 = ((com.spire.presentation.packages.sprwvn)(recoveredValue5)).contains((java.lang.Object)(recoveredValue27));
+                  if ((recoveredValue28 ? 1 : 0) != 0) {
+                     int recoveredValue29 = recoveredValue17 + (1);
+                     int recoveredValue30 = (int)(recoveredValue29);
+                     int recoveredValue31 = (int)(recoveredValue29);
+                     recoveredValue17 = recoveredValue30;
+                     recoveredValue18 = recoveredValue31;
+                     continue looprecoveredValue19;
+                  } else {
+                     int recoveredValue32 = com.spire.presentation.packages.sprovja.spr_u2122__u2446__uFEFF__u2014_((com.spire.presentation.packages.sprwvn)(recoveredValue5), (java.lang.Object)(recoveredValue27));
+                     int recoveredValue33 = recoveredValue17 + (1);
+                     int recoveredValue34 = (int)(recoveredValue33);
+                     int recoveredValue35 = (int)(recoveredValue33);
+                     recoveredValue17 = recoveredValue34;
+                     recoveredValue18 = recoveredValue35;
+                     continue looprecoveredValue19;
+                  }
+               }
+            }
+         } else {
+            java.lang.String recoveredValue36 = recoveredValue6[recoveredValue10];
+            java.lang.String recoveredValue37 = recoveredValue36;
+            boolean recoveredValue38 = ((com.spire.presentation.packages.sprwvn)(recoveredValue5)).contains((java.lang.Object)(recoveredValue37));
+            if ((recoveredValue38 ? 1 : 0) != 0) {
+               int recoveredValue39 = recoveredValue10 + (1);
+               int recoveredValue40 = (int)(recoveredValue39);
+               int recoveredValue41 = (int)(recoveredValue39);
+               recoveredValue10 = recoveredValue40;
+               recoveredValue11 = recoveredValue41;
+               continue looprecoveredValue12;
+            } else {
+               int recoveredValue42 = com.spire.presentation.packages.sprovja.spr_u2122__u2446__uFEFF__u2014_((com.spire.presentation.packages.sprwvn)(recoveredValue5), (java.lang.Object)(recoveredValue37));
+               int recoveredValue43 = recoveredValue10 + (1);
+               int recoveredValue44 = (int)(recoveredValue43);
+               int recoveredValue45 = (int)(recoveredValue43);
+               recoveredValue10 = recoveredValue44;
+               recoveredValue11 = recoveredValue45;
+               continue looprecoveredValue12;
+            }
+         }
+      }
+   }
 }
-

@@ -1,58 +1,54 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprjah;
-import com.spire.presentation.packages.sprlbm;
-import com.spire.presentation.packages.sprmam;
-import com.spire.presentation.packages.sprqbm;
-import com.spire.presentation.packages.sprzcm;
 import java.io.ByteArrayOutputStream;
 import java.io.IOException;
 import java.util.Vector;
 
-public class sprnzl
-extends sprzcm {
-    private sprqbm[] cfr_renamed_4;
+public class sprnzl extends sprzcm {
+   private sprqbm[] spr_u2031_;
 
-    public sprnzl(sprmam arg0) throws IOException {
-        int n;
-        sprqbm sprqbm2;
-        sprlbm sprlbm2 = new sprlbm(arg0);
-        Vector<sprqbm> vector = new Vector<sprqbm>();
-        sprlbm sprlbm3 = sprlbm2;
-        while ((sprqbm2 = sprlbm3.cfr_renamed_7676()) != null) {
-            sprlbm3 = sprlbm2;
-            vector.addElement(sprqbm2);
-        }
-        this.cfr_renamed_4 = new sprqbm[vector.size()];
-        int n2 = n = 0;
-        while (n2 != this.cfr_renamed_4.length) {
-            int n3 = n++;
-            this.cfr_renamed_4[n3] = (sprqbm)vector.elementAt(n3);
-            n2 = n;
-        }
-    }
+   public sprnzl(sprmam sprmam) throws IOException {
+      sprlbm sprlbmx = new sprlbm(sprmam);
+      Vector vector = new Vector();
+      sprlbm sprlbmx__local13_14 = sprlbmx;
 
-    @Override
-    public void cfr_renamed_11038(sprjah arg0) throws IOException {
-        int n;
-        ByteArrayOutputStream byteArrayOutputStream = new ByteArrayOutputStream();
-        int n2 = n = 0;
-        while (n2 != this.cfr_renamed_4.length) {
-            this.cfr_renamed_4[n++].cfr_renamed_2623(byteArrayOutputStream);
-            n2 = n;
-        }
-        arg0.cfr_renamed_11039(17, byteArrayOutputStream.toByteArray());
-    }
+      sprqbm sprqbmx;
+      while ((sprqbmx = sprlbmx__local13_14.spr_u2446__u2476_/* $VF was: spr⑆⑶ */()) != null) {
+         sprlbmx__local13_14 = sprlbmx__local13_14;
+         vector.addElement(sprqbmx);
+      }
 
-    public sprqbm[] cfr_renamed_7841() {
-        return this.cfr_renamed_4;
-    }
+      sprqbm[] asprqbm1 = new sprqbm[vector.size()];
+      boolean flag = true;
+      this.spr_u2031_ = asprqbm1;
 
-    public sprnzl(sprqbm[] sprqbmArray) {
-        this.cfr_renamed_4 = sprqbmArray;
-    }
+      int i;
+      for (int j = i = 0; j != this.spr_u2031_.length; j = i) {
+         sprqbm[] asprqbm = this.spr_u2031_;
+         int k = i;
+         sprqbm sprqbmx__local29_17 = (sprqbm)vector.elementAt(i);
+         i++;
+         asprqbm[k] = sprqbmx__local29_17;
+      }
+   }
+
+   @Override
+   public void spr_u2504__u2013_/* $VF was: spr┄– */(sprjah sprjah) throws IOException {
+      ByteArrayOutputStream bytearrayoutputstream = new ByteArrayOutputStream();
+
+      int i;
+      for (int j = i = 0; j != this.spr_u2031_.length; j = i) {
+         this.spr_u2031_[i++].spr_u251C__u2023_/* $VF was: spr├‣ */(bytearrayoutputstream);
+      }
+
+      sprjah.spr_u2515__u232C_/* $VF was: spr┕⌬ */(17, bytearrayoutputstream.toByteArray());
+   }
+
+   public sprqbm[] spr_u2517__u2476_/* $VF was: spr┗⑶ */() {
+      return this.spr_u2031_;
+   }
+
+   public sprnzl(sprqbm[] asprqbm) {
+      this.spr_u2031_ = asprqbm;
+   }
 }
-

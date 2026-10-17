@@ -1,43 +1,30 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprcuk;
-import com.spire.presentation.packages.sprjtk;
 import java.math.BigInteger;
 
-public class sprwrk
-extends sprjtk {
-    private BigInteger cfr_renamed_4;
+public class sprwrk extends sprjtk {
+   private BigInteger spr_u2031_;
 
-    @Override
-    public int hashCode() {
-        return this.cfr_renamed_1980().hashCode();
-    }
+   @Override
+   public int hashCode() {
+      return this.spr_u2546__uFEFF__u2014_/* $VF was: spr╆﻿— */().hashCode();
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprwrk(BigInteger bigInteger, sprcuk sprcuk2) {
-        super(true, (sprcuk)arg1);
-        void arg1;
-        this.cfr_renamed_4 = bigInteger;
-    }
+   public sprwrk(BigInteger biginteger, sprcuk sprcuk) {
+      super(true, sprcuk);
+      this.spr_u2031_ = biginteger;
+   }
 
-    public BigInteger cfr_renamed_1980() {
-        return this.cfr_renamed_4;
-    }
+   public BigInteger spr_u2546__uFEFF__u2014_/* $VF was: spr╆﻿— */() {
+      return this.spr_u2031_;
+   }
 
-    @Override
-    public boolean equals(Object arg0) {
-        if (!(arg0 instanceof sprwrk)) {
-            return false;
-        }
-        if (!((sprwrk)arg0).cfr_renamed_1980().equals(this.cfr_renamed_4)) {
-            return false;
-        }
-        return super.equals(arg0);
-    }
+   @Override
+   public boolean equals(Object object) {
+      if (!(object instanceof sprwrk)) {
+         return false;
+      } else {
+         return !((sprwrk)object).spr_u2546__uFEFF__u2014_/* $VF was: spr╆﻿— */().equals(this.spr_u2031_) ? false : super.equals(object);
+      }
+   }
 }
-

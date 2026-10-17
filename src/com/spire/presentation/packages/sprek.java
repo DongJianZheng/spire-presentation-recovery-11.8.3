@@ -1,53 +1,41 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprbuc;
-import com.spire.presentation.packages.sprhj;
-import com.spire.presentation.packages.sproc;
-import com.spire.presentation.packages.sproj;
-import com.spire.presentation.packages.sprpxc;
-import com.spire.presentation.packages.sprxc;
-import com.spire.presentation.packages.sprzc;
 import java.io.IOException;
 import java.util.Hashtable;
 import java.util.Vector;
 
-public interface sprek
-extends sprhj {
-    public Vector cfr_renamed_3038() throws IOException;
+public interface sprek extends sprhj {
+   Vector spr_u250E__uFEFF__u2014_/* $VF was: spr┎﻿— */() throws IOException;
 
-    public void cfr_renamed_3055(byte[] var1);
+   void spr_u25D0__uFEFF__u2014_/* $VF was: spr◐﻿— */(byte[] abyte);
 
-    public void cfr_renamed_3056(sprpxc var1) throws IOException;
+   void spr_u232B__uFEFF__u2014_/* $VF was: spr⌫﻿— */(sprpxc sprpxc) throws IOException;
 
-    public short[] cfr_renamed_3049();
+   short[] spr_u2513__uFEFF__u2014_/* $VF was: spr┓﻿— */();
 
-    public void cfr_renamed_3057(int var1);
+   void spr_u2536__uFEFF__u2014_/* $VF was: spr┶﻿— */(int i);
 
-    public Hashtable cfr_renamed_3051() throws IOException;
+   Hashtable spr_u2538_/* $VF was: spr┸ */() throws IOException;
 
-    public void cfr_renamed_3058(short var1);
+   void spr_u2022__uFEFF__u2014_/* $VF was: spr•﻿— */(short short1);
 
-    public sprzc cfr_renamed_3054();
+   sprzc spr_u2523__uFEFF__u2014_/* $VF was: spr┣﻿— */();
 
-    public sproc cfr_renamed_2875() throws IOException;
+   sproc spr_u2590__uFEFF__u2014_/* $VF was: spr▐﻿— */() throws IOException;
 
-    public void cfr_renamed_3059(Hashtable var1) throws IOException;
+   void spr_u203B__uFEFF__u2014_/* $VF was: spr※﻿— */(Hashtable hashtable) throws IOException;
 
-    public sprpxc cfr_renamed_2824();
+   sprpxc spr_u2593_/* $VF was: spr▓ */();
 
-    public int[] cfr_renamed_3048();
+   int[] spr_u257F_/* $VF was: spr╿ */();
 
-    public void cfr_renamed_3043(sprbuc var1) throws IOException;
+   void spr_u2154_/* $VF was: spr⅔ */(sprbuc sprbuc) throws IOException;
 
-    public sprpxc cfr_renamed_3047();
+   sprpxc spr_u2542_/* $VF was: spr╂ */();
 
-    public void cfr_renamed_2416(Vector var1) throws IOException;
+   void spr_u2557__uFEFF__u2014_/* $VF was: spr╗﻿— */(Vector vector) throws IOException;
 
-    public void cfr_renamed_3053(sprxc var1);
+   void spr_u2551__uFEFF__u2014_/* $VF was: spr║﻿— */(sprxc sprxc);
 
-    public sproj cfr_renamed_3036() throws IOException;
+   sproj spr_u201D__uFEFF__u2014_/* $VF was: spr”﻿— */() throws IOException;
 }
-

@@ -1,52 +1,56 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprox;
-import com.spire.presentation.packages.sprpmk;
-
 public class sprypk {
-    public sprox cfr_renamed_2;
-    public final String cfr_renamed_3;
-    public String cfr_renamed_4;
+   public sprox spr_u203C_;
+   public final String spr_u201D_;
+   public String spr_u2031_;
 
-    public sprypk cfr_renamed_9763(String arg0) {
-        this.cfr_renamed_4 = arg0;
-        return this;
-    }
+   public sprypk spr_u2505__u2440_/* $VF was: spr┅⑀ */(String s) {
+      this.spr_u2031_ = s;
+      return this;
+   }
 
-    public static String cfr_renamed_9(String s) {
-        int n = s.length();
-        int n2 = n - 1;
-        char[] cArray = new char[n];
-        int n3 = (3 ^ 5) << 4 ^ (3 ^ 5) << 1;
-        int cfr_ignored_0 = (2 ^ 5) << 3 ^ 4;
-        int n4 = n2;
-        int n5 = 1 << 3 ^ 4;
-        while (n4 >= 0) {
-            int n6 = n2--;
-            cArray[n6] = (char)(s.charAt(n6) ^ n5);
-            if (n2 < 0) break;
-            int n7 = n2--;
-            cArray[n7] = (char)(s.charAt(n7) ^ n3);
-            n4 = n2;
-        }
-        return new String(cArray);
-    }
+   public static String spr_u2156__u201C_/* $VF was: spr⅖“ */(String s) {
+      int j1 = (2 ^ 5) << 3 ^ 4;
+      int k1 = 1 << 3 ^ 4;
+      int l1 = (3 ^ 5) << 4 ^ (3 ^ 5) << 1;
+      int i2 = s.length();
+      char[] achar1 = new char[i2];
+      boolean flag = true;
+      int j;
+      int l = j = i2 - 1;
+      char[] achar = achar1;
+      int k = l1;
+      j1 = l;
+      int i = k1;
 
-    public sprypk(String string) {
-        this.cfr_renamed_3 = string;
-    }
+      while (j1 >= 0) {
+         k1 = j;
+         int i1 = s.charAt(j);
+         j--;
+         achar[k1] = (char)(i1 ^ i);
+         if (j < 0) {
+            break;
+         }
 
-    public sprpmk cfr_renamed_1451() {
-        sprypk sprypk2 = this;
-        return new sprpmk(sprypk2.cfr_renamed_3, sprypk2.cfr_renamed_4, this.cfr_renamed_2);
-    }
+         i1 = j--;
+         achar[i1] = (char)(s.charAt(i1) ^ k);
+         j1 = j;
+      }
 
-    public sprypk cfr_renamed_9720(sprox arg0) {
-        this.cfr_renamed_2 = arg0;
-        return this;
-    }
+      return new String(achar);
+   }
+
+   public sprypk(String s) {
+      this.spr_u201D_ = s;
+   }
+
+   public sprpmk spr_u2535__u2013_/* $VF was: spr┵– */() {
+      return new sprpmk(this.spr_u201D_, this.spr_u2031_, this.spr_u203C_);
+   }
+
+   public sprypk spr_u3020__u2440_/* $VF was: spr〠⑀ */(sprox sprox) {
+      this.spr_u203C_ = sprox;
+      return this;
+   }
 }
-

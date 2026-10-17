@@ -1,14 +1,5 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprcn;
-import com.spire.presentation.packages.sprcom;
-import com.spire.presentation.packages.sprlem;
-import com.spire.presentation.packages.sprmuaa;
-import com.spire.presentation.packages.sprojn;
-import com.spire.presentation.packages.sprvhm;
 import java.security.KeyFactorySpi;
 import java.security.PrivateKey;
 import java.security.PublicKey;
@@ -18,80 +9,77 @@ import java.security.spec.PKCS8EncodedKeySpec;
 import java.security.spec.X509EncodedKeySpec;
 import java.util.Set;
 
-public abstract class sprpqf
-extends KeyFactorySpi
-implements sprcn {
-    private final Set<sprlem> cfr_renamed_3;
-    private final sprlem cfr_renamed_4;
+public abstract class sprpqf extends KeyFactorySpi implements sprcn {
+   private final Set<sprlem> spr_u201D_;
+   private final sprlem spr_u2031_;
 
-    private /* synthetic */ void cfr_renamed_5680(sprlem arg0) throws InvalidKeySpecException {
-        if (this.cfr_renamed_4 != null) {
-            if (!this.cfr_renamed_4.cfr_renamed_5078(arg0)) {
-                throw new InvalidKeySpecException(new StringBuilder().insert(0, sprmuaa.cfr_renamed_9("\u0011P\u001bQ\nL\u001d]\f\u001e\u0019R\u001fQ\nW\fV\u0015\u001e7w<\u001e\u001eQ\n\u001e\u0013[\u0001\u0004X")).append(arg0).toString());
-            }
-        } else if (!this.cfr_renamed_3.contains(arg0)) {
-            throw new InvalidKeySpecException(new StringBuilder().insert(0, sprojn.cfr_renamed_9("2-8,)1> /c:/<,)*/+6c\u0014\n\u001fc=,)c0&\"y{")).append(arg0).toString());
-        }
-    }
+   public sprpqf(sprlem sprlem) {
+      this.spr_u2031_ = sprlem;
+      this.spr_u201D_ = null;
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprpqf(sprlem sprlem2) {
-        void arg0;
-        sprpqf sprpqf2 = this;
-        sprpqf2.cfr_renamed_4 = arg0;
-        sprpqf2.cfr_renamed_3 = null;
-    }
+   public sprpqf(Set<sprlem> set) {
+      this.spr_u2031_ = null;
+      this.spr_u201D_ = set;
+   }
 
-    public sprpqf(Set<sprlem> set) {
-        sprpqf sprpqf2 = this;
-        sprpqf2.cfr_renamed_4 = null;
-        sprpqf2.cfr_renamed_3 = set;
-    }
+   @Override
+   public PrivateKey engineGeneratePrivate(KeySpec keyspec) throws InvalidKeySpecException {
+      if (keyspec instanceof PKCS8EncodedKeySpec) {
+         byte[] abyte = ((PKCS8EncodedKeySpec)keyspec).getEncoded();
 
-    /*
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    @Override
-    public PrivateKey engineGeneratePrivate(KeySpec arg0) throws InvalidKeySpecException {
-        if (!(arg0 instanceof PKCS8EncodedKeySpec)) {
-            throw new InvalidKeySpecException(new StringBuilder().insert(0, sprmuaa.cfr_renamed_9("-P\u000bK\bN\u0017L\f[\u001c\u001e\u0013[\u0001\u001e\u000bN\u001d]\u0011X\u0011]\u0019J\u0011Q\u0016\u0004X")).append(arg0.getClass()).append(".").toString());
-        }
-        byte[] byArray = ((PKCS8EncodedKeySpec)arg0).getEncoded();
-        try {
-            sprcom sprcom2 = sprcom.cfr_renamed_23(byArray);
-            sprpqf sprpqf2 = this;
-            sprpqf2.cfr_renamed_5680(sprcom2.cfr_renamed_1254().cfr_renamed_593());
-            return sprpqf2.cfr_renamed_5653(sprcom2);
-        }
-        catch (Exception exception) {
+         try {
+            sprcom sprcomx;
+            sprcom sprcomx__local33_20 = sprcomx = sprcom.spr_u2531__u201C_/* $VF was: spr┱“ */(abyte);
+            this.spr_u00AC__u222F_/* $VF was: spr¬∯ */(sprcomx__local33_20.spr_u25D1__u21C7_/* $VF was: spr◑⇇ */().spr_u250F_/* $VF was: spr┏ */());
+            return this.spr_u2327__uFEFF__u2014_/* $VF was: spr⌧﻿— */(sprcomx__local33_20);
+         } catch (Exception exception) {
             throw new InvalidKeySpecException(exception.toString());
-        }
-    }
+         }
+      } else {
+         throw new InvalidKeySpecException(
+            new StringBuilder()
+               .insert(
+                  0,
+                  sprmuaa.spr_u2156__u201C_/* $VF was: spr⅖“ */(
+                     "-P\u000bK\bN\u0017L\f[\u001c\u001e\u0013[\u0001\u001e\u000bN\u001d]\u0011X\u0011]\u0019J\u0011Q\u0016\u0004X"
+                  )
+               )
+               .append(keyspec.getClass())
+               .append(".")
+               .toString()
+         );
+      }
+   }
 
-    /*
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    @Override
-    public PublicKey engineGeneratePublic(KeySpec arg0) throws InvalidKeySpecException {
-        if (!(arg0 instanceof X509EncodedKeySpec)) {
-            throw new InvalidKeySpecException(new StringBuilder().insert(0, sprojn.cfr_renamed_9("\u000e-0-445c0&\"c(3> 2%2 :72,5y{")).append(arg0).append(".").toString());
-        }
-        byte[] byArray = ((X509EncodedKeySpec)arg0).getEncoded();
-        try {
-            sprvhm sprvhm2 = sprvhm.cfr_renamed_23(byArray);
-            sprpqf sprpqf2 = this;
-            sprpqf2.cfr_renamed_5680(sprvhm2.cfr_renamed_593().cfr_renamed_593());
-            return sprpqf2.cfr_renamed_3215(sprvhm2);
-        }
-        catch (Exception exception) {
+   @Override
+   public PublicKey engineGeneratePublic(KeySpec keyspec) throws InvalidKeySpecException {
+      if (keyspec instanceof X509EncodedKeySpec) {
+         byte[] abyte = ((X509EncodedKeySpec)keyspec).getEncoded();
+
+         try {
+            sprvhm sprvhmx;
+            sprvhm sprvhmx__local62_20 = sprvhmx = sprvhm.spr_u2531__u201C_/* $VF was: spr┱“ */(abyte);
+            this.spr_u00AC__u222F_/* $VF was: spr¬∯ */(sprvhmx__local62_20.spr_u250F_/* $VF was: spr┏ */().spr_u250F_/* $VF was: spr┏ */());
+            return this.spr_u203C__uFEFF__u2014_/* $VF was: spr‼﻿— */(sprvhmx__local62_20);
+         } catch (Exception exception) {
             throw new InvalidKeySpecException(exception.toString());
-        }
-    }
+         }
+      } else {
+         throw new InvalidKeySpecException(
+            new StringBuilder().insert(0, sprojn.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u000e-0-445c0&\"c(3> 2%2 :72,5y{")).append(keyspec).append(".").toString()
+         );
+      }
+   }
+
+   private void spr_u00AC__u222F_(sprlem arg0) throws InvalidKeySpecException {
+      if (this.spr_u2031_ != null) {
+         if (!this.spr_u2031_.spr_u2327__u222E_(arg0)) {
+            throw new InvalidKeySpecException((new StringBuilder()).insert(0, sprmuaa.spr_u2156__u201C_("\u0011P\u001bQ\nL\u001d]\f\u001e\u0019R\u001fQ\nW\fV\u0015\u001e7w<\u001e\u001eQ\n\u001e\u0013[\u0001\u0004X")).append(arg0).toString());
+         }
+      } else if (!this.spr_u201D_.contains(arg0)) {
+         throw new InvalidKeySpecException((new StringBuilder()).insert(0, sprojn.spr_u2156__u201C_("2-8,)1> /c:/<,)*/+6c\u0014\n\u001fc=,)c0&\"y{")).append(arg0).toString());
+      }
+
+   }
 }
-

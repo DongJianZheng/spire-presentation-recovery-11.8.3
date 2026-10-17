@@ -1,20 +1,14 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprbol;
-import com.spire.presentation.packages.sprjpm;
 import java.util.Map;
 
 public interface sprak {
-    public static final String cfr_renamed_91 = "encryptedDigest";
-    public static final String cfr_renamed_0 = "contentType";
-    public static final String cfr_renamed_1 = "signatureAlgID";
-    public static final String cfr_renamed_2 = "digestAlgID";
-    public static final String cfr_renamed_3 = "digest";
-    public static final String cfr_renamed_4 = "macAlgID";
+   String spr_u2018_ = "encryptedDigest";
+   String spr_u2020_ = "contentType";
+   String spr_u2026_ = "signatureAlgID";
+   String spr_u203C_ = "digestAlgID";
+   String spr_u201D_ = "digest";
+   String spr_u2031_ = "macAlgID";
 
-    public sprjpm cfr_renamed_134(Map var1) throws sprbol;
+   sprjpm spr_u2242_/* $VF was: spr≂ */(Map map) throws sprbol;
 }
-

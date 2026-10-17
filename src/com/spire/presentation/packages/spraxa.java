@@ -1,40 +1,25 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprarg;
-import com.spire.presentation.packages.sprbbe;
-import com.spire.presentation.packages.sprdgb;
-import com.spire.presentation.packages.sprmke;
-import com.spire.presentation.packages.sproa;
 import java.io.ByteArrayOutputStream;
 import java.io.IOException;
 import java.io.OutputStream;
 
 public class spraxa {
-    private sprmke cfr_renamed_4;
+   private sprmke spr_u2031_;
 
-    public spraxa(sprmke sprmke2) {
-        this.cfr_renamed_4 = sprmke2;
-    }
+   public spraxa(sprmke sprmke) {
+      this.spr_u2031_ = sprmke;
+   }
 
-    /*
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    public sprdgb cfr_renamed_1441(sproa arg0) {
-        try {
-            ByteArrayOutputStream byteArrayOutputStream = new ByteArrayOutputStream();
-            OutputStream outputStream = arg0.cfr_renamed_1442(byteArrayOutputStream);
-            outputStream.write(this.cfr_renamed_4.cfr_renamed_91());
-            outputStream.close();
-            return new sprdgb(new sprbbe(arg0.cfr_renamed_615(), byteArrayOutputStream.toByteArray()));
-        }
-        catch (IOException iOException) {
-            throw new IllegalStateException(sprarg.cfr_renamed_9("HGEHDR\u000bCEEDBN\u0006[TBPJRNmN_bHMI"));
-        }
-    }
+   public sprdgb spr_u253B__u203B_/* $VF was: spr┻※ */(sproa sproa) {
+      try {
+         ByteArrayOutputStream bytearrayoutputstream = new ByteArrayOutputStream();
+         OutputStream outputstream = sproa.spr_u2440_/* $VF was: spr⑀ */(bytearrayoutputstream);
+         outputstream.write(this.spr_u2031_.spr_u2018_/* $VF was: spr‘ */());
+         outputstream.close();
+         return new sprdgb(new sprbbe(sproa.spr_u250C_/* $VF was: spr┌ */(), bytearrayoutputstream.toByteArray()));
+      } catch (IOException ioexception) {
+         throw new IllegalStateException(sprarg.spr_u2156__u201C_/* $VF was: spr⅖“ */("HGEHDR\u000bCEEDBN\u0006[TBPJRNmN_bHMI"));
+      }
+   }
 }
-

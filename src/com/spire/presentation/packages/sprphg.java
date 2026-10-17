@@ -1,115 +1,92 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
 public abstract class sprphg {
-    public final int cfr_renamed_1;
-    public final int cfr_renamed_2;
-    private static final long[] cfr_renamed_3;
-    public final int cfr_renamed_4;
+   public final int spr_u2026_;
+   public final int spr_u203C_;
+   private static final long[] spr_u201D_;
+   public final int spr_u2031_;
 
-    static {
-        long[] lArray = new long[6];
-        lArray[0] = 0x5555555555555555L;
-        lArray[1] = 0x3333333333333333L;
-        lArray[2] = 0xF0F0F0F0F0F0F0FL;
-        lArray[3] = 0xFF00FF00FF00FFL;
-        lArray[4] = 0xFFFF0000FFFFL;
-        lArray[5] = 0xFFFFFFFFL;
-        cfr_renamed_3 = lArray;
-    }
+   static {
+      long[] along = new long[6];
+      boolean flag = true;
+      along[0] = 6148914691236517205L;
+      along[1] = 3689348814741910323L;
+      along[2] = 1085102592571150095L;
+      along[3] = 71777214294589695L;
+      along[4] = 281470681808895L;
+      along[5] = 4294967295L;
+      spr_u201D_ = along;
+   }
 
-    public abstract void cfr_renamed_7164(short[] var1, byte[] var2);
+   public abstract void spr_u251B__u2327_/* $VF was: spr┛⌧ */(short[] ashort, byte[] abyte);
 
-    /*
-     * WARNING - void declaration
-     */
-    public static void cfr_renamed_7184(long[] lArray, long[] lArray2, int n) {
-        long l;
-        long l2;
-        long l3;
-        void var8_7;
-        void var7_6;
-        int n2;
-        long l4;
-        long[] arg0;
-        void arg1;
-        void arg2;
-        void v0 = arg2;
-        System.arraycopy(arg1, (int)v0, arg0, (int)v0, 64);
-        int n3 = 5;
-        do {
-            l4 = cfr_renamed_3[n3];
-            n2 = 1 << n3;
-            void v1 = arg2;
-            while (v1 < arg2 + 64) {
-                void v2 = var7_6;
-                while (v2 < var7_6 + n2) {
-                    long[] lArray3 = arg0;
-                    long[] lArray4 = arg0;
-                    l3 = lArray3[var8_7 + false];
-                    l2 = lArray4[var8_7 + true];
-                    l = lArray3[var8_7 + 2];
-                    long l5 = lArray4[var8_7 + 3];
-                    long l6 = lArray3[var8_7 + n2 + false];
-                    long l7 = lArray4[var8_7 + n2 + true];
-                    long l8 = lArray3[var8_7 + n2 + 2];
-                    long l9 = lArray4[var8_7 + n2 + 3];
-                    long l10 = (l3 >>> n2 ^ l6) & l4;
-                    long l11 = (l2 >>> n2 ^ l7) & l4;
-                    long l12 = (l >>> n2 ^ l8) & l4;
-                    long l13 = (l5 >>> n2 ^ l9) & l4;
-                    lArray3[var8_7 + false] = l3 ^ l10 << n2;
-                    lArray4[var8_7 + true] = l2 ^ l11 << n2;
-                    lArray3[var8_7 + 2] = l ^ l12 << n2;
-                    lArray4[var8_7 + 3] = l5 ^ l13 << n2;
-                    lArray3[var8_7 + n2 + false] = l6 ^ l10;
-                    lArray4[var8_7 + n2 + true] = l7 ^ l11;
-                    lArray3[var8_7 + n2 + 2] = l8 ^ l12;
-                    void v5 = var8_7 + n2 + 3;
-                    lArray4[v5] = l9 ^ l13;
-                    v2 = var8_7 += 4;
-                }
-                v1 = var7_6 + n2 * 2;
+   public static void spr_u244A__u2327_/* $VF was: spr⑊⌧ */(long[] along, long[] along1, int i) {
+      System.arraycopy(along1, i, along, i, 64);
+      int j = 5;
+
+      do {
+         long k = spr_u201D_[j];
+         int l = 1 << j;
+
+         int i1;
+         int j1;
+         for (int k7 = i1 = i; k7 < i + 64; k7 = i1 += l * 2) {
+            for (int j6 = j1 = i1; j6 < i1 + l; j6 = j1) {
+               long k1 = along[j1 + 0];
+               long l1 = along[j1 + 1];
+               long i2 = along[j1 + 2];
+               long j2 = along[j1 + 3];
+               long k2 = along[j1 + l + 0];
+               long l2 = along[j1 + l + 1];
+               long i3 = along[j1 + l + 2];
+               long j3 = along[j1 + l + 3];
+               long k3 = (k1 >>> l ^ k2) & k;
+               long l3 = (l1 >>> l ^ l2) & k;
+               long i4 = (i2 >>> l ^ i3) & k;
+               long j4 = (j2 >>> l ^ j3) & k;
+               along[j1 + 0] = k1 ^ k3 << l;
+               along[j1 + 1] = l1 ^ l3 << l;
+               along[j1 + 2] = i2 ^ i4 << l;
+               along[j1 + 3] = j2 ^ j4 << l;
+               along[j1 + l + 0] = k2 ^ k3;
+               along[j1 + l + 1] = l2 ^ l3;
+               along[j1 + l + 2] = i3 ^ i4;
+               int l7 = j1 + l + 3;
+               long i8 = j3 ^ j4;
+               j1 += 4;
+               along[l7] = i8;
             }
-        } while (--n3 >= 2);
-        do {
-            l4 = cfr_renamed_3[n3];
-            n2 = 1 << n3;
-            void v6 = arg2;
-            while (v6 < arg2 + 64) {
-                void v7 = var7_6;
-                while (v7 < var7_6 + n2) {
-                    long[] lArray5 = arg0;
-                    long[] lArray6 = arg0;
-                    l3 = lArray5[var8_7 + false];
-                    l2 = lArray6[var8_7 + n2];
-                    l = (l3 >>> n2 ^ l2) & l4;
-                    lArray5[var8_7 + false] = l3 ^ l << n2;
-                    void v10 = var8_7 + n2;
-                    lArray6[v10] = l2 ^ l;
-                    v7 = ++var8_7;
-                }
-                v6 = var7_6 + n2 * 2;
+         }
+      } while (--j >= 2);
+
+      do {
+         long k4 = spr_u201D_[j];
+         int l4 = 1 << j;
+
+         int i5;
+         int j5;
+         for (int k6 = i5 = i; k6 < i + 64; k6 = i5 += l4 * 2) {
+            for (int l6 = j5 = i5; l6 < i5 + l4; l6 = j5) {
+               long k5 = along[j5 + 0];
+               long l5 = along[j5 + l4];
+               long i6 = (k5 >>> l4 ^ l5) & k4;
+               along[j5 + 0] = k5 ^ i6 << l4;
+               int i7 = j5 + l4;
+               long j7 = l5 ^ i6;
+               j5++;
+               along[i7] = j7;
             }
-        } while (--n3 >= 0);
-    }
+         }
+      } while (--j >= 0);
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprphg(int n, int n2, int n3) {
-        void arg1;
-        void arg0;
-        sprphg sprphg2 = this;
-        this.cfr_renamed_1 = arg0;
-        sprphg2.cfr_renamed_2 = arg1;
-        sprphg2.cfr_renamed_4 = n3;
-    }
+   public sprphg(int i, int j, int k) {
+      this.spr_u2026_ = i;
+      this.spr_u203C_ = j;
+      this.spr_u2031_ = k;
+   }
 
-    public static void cfr_renamed_7185(long[] arg0, long[] arg1) {
-        sprphg.cfr_renamed_7184(arg0, arg1, 0);
-    }
+   public static void spr_u2595__u2327_/* $VF was: spr▕⌧ */(long[] along, long[] along1) {
+      spr_u244A__u2327_/* $VF was: spr⑊⌧ */(along, along1, 0);
+   }
 }
-

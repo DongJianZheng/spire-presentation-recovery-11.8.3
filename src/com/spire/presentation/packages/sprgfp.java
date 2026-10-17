@@ -1,31 +1,18 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprncp;
-import com.spire.presentation.packages.sprtea;
-import com.spire.presentation.packages.sprzsp;
-
 @sprtea
-public class sprgfp
-extends sprncp {
-    private static sprzsp cfr_renamed_4;
+public class sprgfp extends sprncp {
+   private static sprzsp spr_u2031_ = new sprzsp();
 
-    public sprgfp() {
-        super(cfr_renamed_4);
-    }
+   public sprgfp() {
+      super(spr_u2031_);
+   }
 
-    static {
-        int n;
-        cfr_renamed_4 = new sprzsp();
-        int n2 = n = 32;
-        while (n2 <= 255) {
-            int n3 = n;
-            cfr_renamed_4.cfr_renamed_825(n3, n3 + 61440);
-            cfr_renamed_4.cfr_renamed_825(n + 61440, n++);
-            n2 = n;
-        }
-    }
+   static {
+      int i;
+      for (int j = i = 32; j <= 255; j = i) {
+         spr_u2031_.spr_u257D__u2020_/* $VF was: spr╽† */(i, i + 61440);
+         spr_u2031_.spr_u257D__u2020_/* $VF was: spr╽† */(i + 61440, i++);
+      }
+   }
 }
-

@@ -1,55 +1,40 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprfmk;
-import com.spire.presentation.packages.sproek;
-import com.spire.presentation.packages.sprrfh;
-import com.spire.presentation.packages.sprszg;
-import com.spire.presentation.packages.spruhh;
-import com.spire.presentation.packages.sprvrg;
 import java.util.Date;
 
 public class sprnik {
-    private final long cfr_renamed_2;
-    private final sproek cfr_renamed_3;
-    private final sprrfh cfr_renamed_4;
+   private final long spr_u203C_;
+   private final sproek spr_u201D_;
+   private final sprrfh spr_u2031_;
 
-    public static sprfmk cfr_renamed_9539(Date arg0) {
-        return new sprfmk(arg0);
-    }
+   public static sprfmk spr_u222D__u2444_/* $VF was: spr∭⑄ */(Date date) {
+      return new sprfmk(date);
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprnik(sprszg sprszg2) {
-        void arg0;
-        sprnik sprnik2 = this;
-        sprnik2.cfr_renamed_2 = arg0.cfr_renamed_3156().cfr_renamed_97().longValue();
-        spruhh spruhh2 = sprszg2.cfr_renamed_8333();
-        sprnik2.cfr_renamed_4 = spruhh2.cfr_renamed_8333();
-        sprnik2.cfr_renamed_3 = sproek.values()[spruhh2.cfr_renamed_8227()];
-    }
+   public sprnik(sprszg sprszg) {
+      this.spr_u203C_ = sprszg.spr_u215D__uFE34_/* $VF was: spr⅝︴ */().spr_u2540_/* $VF was: spr╀ */().longValue();
+      spruhh spruhh;
+      this.spr_u2031_ = (spruhh = sprszg.spr_u25A2__u232B_/* $VF was: spr▢⌫ */()).spr_u25A2__u232B_/* $VF was: spr▢⌫ */();
+      this.spr_u201D_ = sproek.values()[spruhh.spr_u2530__u232C_/* $VF was: spr┰⌬ */()];
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprnik(long l, sprrfh sprrfh2, sproek sproek2) {
-        void arg1;
-        void arg0;
-        sprnik sprnik2 = this;
-        this.cfr_renamed_2 = arg0;
-        sprnik2.cfr_renamed_4 = arg1;
-        sprnik2.cfr_renamed_3 = sproek2;
-    }
+   public sprnik(long i, sprrfh sprrfh, sproek sproek) {
+      this.spr_u203C_ = i;
+      this.spr_u2031_ = sprrfh;
+      this.spr_u201D_ = sproek;
+   }
 
-    public sprszg cfr_renamed_568() {
-        return sprszg.cfr_renamed_7843().cfr_renamed_9540(new sprvrg(this.cfr_renamed_2 / 1000L)).cfr_renamed_9541(new spruhh(sproek.cfr_renamed_9542(this.cfr_renamed_3), this.cfr_renamed_4)).cfr_renamed_9543();
-    }
+   public com.spire.presentation.packages.sprszg spr_u2509__u201D_() {
+      com.spire.presentation.packages.sprhug recoveredValue0 = com.spire.presentation.packages.sprszg.spr_u244A__u232C_();
+      com.spire.presentation.packages.sprvrg recoveredValue4 = new com.spire.presentation.packages.sprvrg((long)((((((com.spire.presentation.packages.sprnik)(this)).spr_u203C_) / 1000L))));
+      com.spire.presentation.packages.sprhug recoveredValue5 = ((com.spire.presentation.packages.sprhug)(recoveredValue0)).spr_u2542__u232B_((com.spire.presentation.packages.sprvrg)(recoveredValue4));
+      com.spire.presentation.packages.spruhh recoveredValue10 = new com.spire.presentation.packages.spruhh((int)((com.spire.presentation.packages.sproek.spr_u2527__u2440_((com.spire.presentation.packages.sproek)((((com.spire.presentation.packages.sprnik)(this)).spr_u201D_))))), (com.spire.presentation.packages.sprrfh)((((com.spire.presentation.packages.sprnik)(this)).spr_u2031_)));
+      com.spire.presentation.packages.sprhug recoveredValue11 = ((com.spire.presentation.packages.sprhug)(recoveredValue5)).spr_u2556__u232C_((com.spire.presentation.packages.spruhh)(recoveredValue10));
+      com.spire.presentation.packages.sprszg recoveredValue12 = ((com.spire.presentation.packages.sprhug)(recoveredValue11)).spr_u258C__u232C_();
+      return (com.spire.presentation.packages.sprszg)(recoveredValue12);
+   }
 
-    public Date cfr_renamed_2148() {
-        return new Date(this.cfr_renamed_2);
-    }
+   public Date spr_u215C__u21A0_/* $VF was: spr⅜↠ */() {
+      return new Date(this.spr_u203C_);
+   }
 }
-

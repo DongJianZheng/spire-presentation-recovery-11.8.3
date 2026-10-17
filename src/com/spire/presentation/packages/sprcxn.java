@@ -1,86 +1,91 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprfdo;
-import com.spire.presentation.packages.sprgxn;
-import com.spire.presentation.packages.sprnco;
-import com.spire.presentation.packages.sprraia;
-import com.spire.presentation.packages.sprsly;
-import com.spire.presentation.packages.sprtea;
-import com.spire.presentation.packages.sprtsn;
-import com.spire.presentation.packages.sprvrx;
-import com.spire.presentation.packages.sprzao;
-import java.util.Iterator;
-
 @sprtea
-public class sprcxn
-extends sprtsn {
-    private int cfr_renamed_4;
+public class sprcxn extends sprtsn {
+   private int spr_u2031_ = 0;
 
-    /*
-     * WARNING - void declaration
-     */
-    @sprtea
-    public sprcxn(String string, sprtsn sprtsn2) {
-        void arg1;
-        void arg0;
-        sprcxn sprcxn2 = this;
-        super((String)arg0, (sprtsn)arg1);
-        sprcxn2.cfr_renamed_4 = 0;
-        sprcxn2.cfr_renamed_15343();
-    }
+   @sprtea
+   public sprcxn(String s, sprtsn sprtsn) {
+      super(s, sprtsn);
+      this.spr_u21A0__u250E_/* $VF was: spr↠┎ */();
+   }
 
-    private /* synthetic */ void cfr_renamed_15343() {
-        sprvrx sprvrx2 = this.cfr_renamed_119.cfr_renamed_15309();
-        if (sprvrx2 != null) {
-            Iterator iterator = sprvrx2.iterator();
-            while (iterator.hasNext()) {
-                int n;
-                String string = ((sprfdo)iterator.next()).cfr_renamed_313();
-                if (!sprraia.cfr_renamed_13266(string, "Sign_", (short)4) || this.cfr_renamed_4 > (n = Integer.parseInt(string.replace("Sign_", "")))) continue;
-                this.cfr_renamed_4 = n + 1;
+   @sprtea
+   public sprgxn spr_u25A1__u232C_/* $VF was: spr□⌬ */() throws Exception {
+      sprnco sprnco = this.spr_u232E__u250E_/* $VF was: spr⌮┎ */("Signatures.xml");
+      return new sprgxn(sprnco);
+   }
+
+   @sprtea
+   public sprzao spr_u3181__u250E_/* $VF was: sprㆁ┎ */(String s) throws Exception {
+      sprzao sprzao = new sprzao(s, this);
+      return (sprzao)this.spr_u2536__u250E_/* $VF was: spr┶┎ */(s, sprzao);
+   }
+
+   @sprtea
+   public sprzao spr_u258B__u250E_/* $VF was: spr▋┎ */() throws Exception {
+      String s = new StringBuilder().insert(0, "Sign_").append(this.spr_u2031_).toString();
+      this.spr_u2031_++;
+      sprzao sprzao = new sprzao(s, this);
+      return (sprzao)this.spr_u257D__u250E_/* $VF was: spr╽┎ */(s, sprzao);
+   }
+
+   @sprtea
+   public sprzao spr_u00B6__u250E_/* $VF was: spr¶┎ */(Integer integer) throws Exception {
+      if (integer != null && integer > 0) {
+         String s = new StringBuilder().insert(0, "Sign_").append(integer).toString();
+         sprzao sprzao = new sprzao(s, this);
+         return (sprzao)this.spr_u2536__u250E_/* $VF was: spr┶┎ */(s, sprzao);
+      } else {
+         throw new NumberFormatException(sprsly.spr_u2156__u201C_/* $VF was: spr⅖“ */("笉呿寎嘚\u001e\u001c\u0013\u0017\u000f德頌奕仹B"));
+      }
+   }
+
+   @sprtea
+   public sprcxn spr_u253A__u250E_/* $VF was: spr┺┎ */(sprgxn sprgxn) {
+      this.spr_u3181__u2511_/* $VF was: sprㆁ┑ */("Signatures.xml", sprgxn);
+      return this;
+   }
+
+   private void spr_u21A0__u250E_() {
+      com.spire.presentation.packages.sprmco recoveredValue0 = ((com.spire.presentation.packages.sprtsn)(this)).spr_u201C_;
+      com.spire.presentation.packages.sprvrx recoveredValue1 = ((com.spire.presentation.packages.sprmco)(recoveredValue0)).spr_u2510__u250E_();
+      com.spire.presentation.packages.sprvrx recoveredValue2 = recoveredValue1;
+      if (recoveredValue1 == null) {
+         return;
+      } else {
+         java.util.Iterator recoveredValue3 = ((java.lang.Iterable)(recoveredValue2)).iterator();
+         java.util.Iterator recoveredValue4 = recoveredValue3;
+         looprecoveredValue5: while (true) {
+            boolean recoveredValue6 = ((java.util.Iterator)(recoveredValue4)).hasNext();
+            if ((recoveredValue6 ? 1 : 0) == 0) {
+               return;
+            } else {
+               java.lang.Object recoveredValue7 = ((java.util.Iterator)(recoveredValue4)).next();
+               com.spire.presentation.packages.sprfdo recoveredValue8 = (com.spire.presentation.packages.sprfdo)((java.lang.Object)(recoveredValue7));
+               java.lang.String recoveredValue9 = ((com.spire.presentation.packages.sprfdo)(recoveredValue8)).spr_u232D__uFEFF__u2014_();
+               java.lang.String recoveredValue10 = recoveredValue9;
+               java.lang.String recoveredValue11 = "Sign_";
+               boolean recoveredValue12 = com.spire.presentation.packages.sprraia.spr_u2476__u222B__uFEFF__u2014_((java.lang.String)(recoveredValue9), (java.lang.String)(recoveredValue11), (short)((short)(4)));
+               if ((recoveredValue12 ? 1 : 0) == 0) {
+                  continue looprecoveredValue5;
+               } else {
+                  java.lang.String recoveredValue13 = "Sign_";
+                  java.lang.String recoveredValue14 = "";
+                  java.lang.String recoveredValue15 = ((java.lang.String)(recoveredValue10)).replace((java.lang.CharSequence)(recoveredValue13), (java.lang.CharSequence)(recoveredValue14));
+                  int recoveredValue16 = java.lang.Integer.parseInt((java.lang.String)(recoveredValue15));
+                  int recoveredValue17 = recoveredValue16;
+                  int recoveredValue18 = ((com.spire.presentation.packages.sprcxn)(this)).spr_u2031_;
+                  if (recoveredValue18 > recoveredValue17) {
+                     continue looprecoveredValue5;
+                  } else {
+                     int recoveredValue19 = (recoveredValue17 + 1);
+                     ((com.spire.presentation.packages.sprcxn)(this)).spr_u2031_ = recoveredValue19;
+                     continue looprecoveredValue5;
+                  }
+               }
             }
-        }
-    }
-
-    @sprtea
-    public sprgxn cfr_renamed_7802() throws Exception {
-        sprnco sprnco2 = this.cfr_renamed_15337("Signatures.xml");
-        return new sprgxn(sprnco2);
-    }
-
-    @sprtea
-    public sprzao cfr_renamed_15344(String arg0) throws Exception {
-        sprzao sprzao2 = new sprzao(arg0, this);
-        return (sprzao)this.cfr_renamed_15335(arg0, sprzao2);
-    }
-
-    @sprtea
-    public sprzao cfr_renamed_15345() throws Exception {
-        String string = new StringBuilder().insert(0, "Sign_").append(this.cfr_renamed_4).toString();
-        sprcxn sprcxn2 = this;
-        ++sprcxn2.cfr_renamed_4;
-        sprzao sprzao2 = new sprzao(string, this);
-        return (sprzao)sprcxn2.cfr_renamed_15326(string, sprzao2);
-    }
-
-    @sprtea
-    public sprzao cfr_renamed_15346(Integer arg0) throws Exception {
-        if (arg0 == null || arg0 <= 0) {
-            throw new NumberFormatException(sprsly.cfr_renamed_9("\u7b09\u547f\u5bce\u561a\u001e\u001c\u0013\u0017\u000f\u5fb7\u980c\u5955\u4ef9B"));
-        }
-        String string = new StringBuilder().insert(0, "Sign_").append(arg0).toString();
-        sprzao sprzao2 = new sprzao(string, this);
-        return (sprzao)this.cfr_renamed_15335(string, sprzao2);
-    }
-
-    @sprtea
-    public sprcxn cfr_renamed_15347(sprgxn arg0) {
-        sprcxn sprcxn2 = this;
-        sprcxn2.cfr_renamed_15330("Signatures.xml", arg0);
-        return sprcxn2;
-    }
+         }
+      }
+   }
 }
-

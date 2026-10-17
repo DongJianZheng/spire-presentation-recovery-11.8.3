@@ -1,7 +1,5 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
+
 
 import com.spire.presentation.packages.sprhhn;
 import com.spire.presentation.packages.sprpln;
@@ -10,65 +8,52 @@ import com.spire.presentation.packages.sprthn;
 import com.spire.presentation.packages.sprtt;
 import com.spire.presentation.packages.sprwbp;
 import com.spire.presentation.packages.sprxln;
-
 @sprtea
-public abstract class spruon
-implements sprtt {
-    public void cfr_renamed_13980(sprhhn arg0) {
-    }
+public abstract class spruon implements sprtt {
+   public void spr_u215F__u2509_/* $VF was: spr⅟┉ */(sprhhn sprhhn) {
+   }
 
-    public void cfr_renamed_13982(sprxln arg0) {
-        if (arg0.cfr_renamed_12571() != null) {
-            this.cfr_renamed_14020(arg0.cfr_renamed_12571().cfr_renamed_12551());
-        }
-        if (arg0.cfr_renamed_12551() != null) {
-            this.cfr_renamed_14020(arg0.cfr_renamed_12551());
-        }
-    }
+   public void spr_u2020__u2509_/* $VF was: spr†┉ */(sprxln sprxln) {
+      if (sprxln.spr_u253F__u2509_/* $VF was: spr┿┉ */() != null) {
+         this.spr_u2042__u2509_/* $VF was: spr⁂┉ */(sprxln.spr_u253F__u2509_/* $VF was: spr┿┉ */().spr_u2120__u2013_/* $VF was: spr℠– */());
+      }
 
-    /*
-     * Exception decompiling
-     */
-    @Override
-    public byte[] cfr_renamed_14021(byte[] arg0) {
-        /*
-         * This method has failed to decompile.  When submitting a bug report, please provide this stack trace, and (if you hold appropriate legal rights) the relevant class file.
-         * 
-         * org.benf.cfr.reader.util.ConfusedCFRException: non catch before exception catch block
-         *     at org.benf.cfr.reader.bytecode.analysis.opgraph.Op02WithProcessedDataAndRefs.insertExceptionBlocks(Op02WithProcessedDataAndRefs.java:2354)
-         *     at org.benf.cfr.reader.bytecode.CodeAnalyser.getAnalysisInner(CodeAnalyser.java:415)
-         *     at org.benf.cfr.reader.bytecode.CodeAnalyser.getAnalysisOrWrapFail(CodeAnalyser.java:278)
-         *     at org.benf.cfr.reader.bytecode.CodeAnalyser.getAnalysis(CodeAnalyser.java:201)
-         *     at org.benf.cfr.reader.entities.attributes.AttributeCode.analyse(AttributeCode.java:94)
-         *     at org.benf.cfr.reader.entities.Method.analyse(Method.java:531)
-         *     at org.benf.cfr.reader.entities.ClassFile.analyseMid(ClassFile.java:1055)
-         *     at org.benf.cfr.reader.entities.ClassFile.analyseTop(ClassFile.java:942)
-         *     at org.benf.cfr.reader.Driver.doJarVersionTypes(Driver.java:257)
-         *     at org.benf.cfr.reader.Driver.doJar(Driver.java:139)
-         *     at org.benf.cfr.reader.CfrDriverImpl.analyse(CfrDriverImpl.java:76)
-         *     at org.benf.cfr.reader.Main.main(Main.java:54)
-         */
-        throw new IllegalStateException("Decompilation failed");
-    }
+      if (sprxln.spr_u2120__u2013_/* $VF was: spr℠– */() != null) {
+         this.spr_u2042__u2509_/* $VF was: spr⁂┉ */(sprxln.spr_u2120__u2013_/* $VF was: spr℠– */());
+      }
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public void cfr_renamed_13983(sprthn sprthn2) {
-        void arg0;
-        void v0 = arg0;
-        v0.cfr_renamed_12554(this.cfr_renamed_13866(arg0.cfr_renamed_12553()));
-        v0.cfr_renamed_13733(this.cfr_renamed_13866(v0.cfr_renamed_13268()));
-    }
+   @Override
+   public byte[] spr_u2512__u00A9_/* $VF was: spr┒© */(byte[] abyte) {
+      try {
+         sprhhn sprhhn = new sprhhn(abyte);
 
-    @Override
-    public abstract sprwbp cfr_renamed_13866(sprwbp var1);
+         try {
+            this.spr_u215F__u2509_/* $VF was: spr⅟┉ */(sprhhn);
+            sprhhn.spr_u2109__u2509_/* $VF was: spr℉┉ */();
+            return sprhhn.spr_u2013__u2508_/* $VF was: spr–┈ */();
+         } finally {
+            if (sprhhn != null) {
+               sprhhn.spr_u215D__u2122_/* $VF was: spr⅝™ */();
+            }
+         }
+      } catch (Exception exception) {
+         return sprsto.spr_u2509__u251B_/* $VF was: spr┉┛ */();
+      }
+   }
 
-    private /* synthetic */ void cfr_renamed_14020(sprpln arg0) {
+   public void spr_uFE34__u250A_/* $VF was: spr︴┊ */(sprthn sprthn) {
+      sprthn.spr_u2532__u2509_/* $VF was: spr┲┉ */(this.spr_u2502__u00AC_/* $VF was: spr│¬ */(sprthn.spr_u224C__u00B6_/* $VF was: spr≌¶ */()));
+      sprthn.spr_u2550__u250A_/* $VF was: spr═┊ */(this.spr_u2502__u00AC_/* $VF was: spr│¬ */(sprthn.spr_u2507__u00AC_/* $VF was: spr┇¬ */()));
+   }
+
+   @Override
+   public abstract sprwbp spr_u2502__u00AC_/* $VF was: spr│¬ */(sprwbp sprwbp);
+
+   private /* synthetic */ void spr_u2042__u2509_(sprpln arg0) {
         if (arg0 == null) {
             return;
         }
-        arg0.cfr_renamed_13865(this);
+        arg0.spr_u2328__u250A_((sprtt)this);
     }
 }
-

@@ -1,51 +1,42 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sproze;
 import javax.crypto.SecretKey;
 
-public final class sprkdk
-implements SecretKey {
-    private final byte[] cfr_renamed_3;
-    private final SecretKey cfr_renamed_4;
+public final class sprkdk implements SecretKey {
+   private final byte[] spr_u201D_;
+   private final SecretKey spr_u2031_;
 
-    public boolean equals(Object arg0) {
-        return this.cfr_renamed_4.equals(arg0);
-    }
+   @Override
+   public boolean equals(Object object) {
+      return this.spr_u2031_.equals(object);
+   }
 
-    @Override
-    public String getAlgorithm() {
-        return this.cfr_renamed_4.getAlgorithm();
-    }
+   @Override
+   public String getAlgorithm() {
+      return this.spr_u2031_.getAlgorithm();
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprkdk(SecretKey secretKey, byte[] byArray) {
-        void arg0;
-        sprkdk sprkdk2 = this;
-        sprkdk2.cfr_renamed_4 = arg0;
-        sprkdk2.cfr_renamed_3 = sproze.cfr_renamed_158(byArray);
-    }
+   public sprkdk(SecretKey secretkey, byte[] abyte) {
+      this.spr_u2031_ = secretkey;
+      this.spr_u201D_ = sproze.spr_u2592__u201D_/* $VF was: spr▒” */(abyte);
+   }
 
-    public int hashCode() {
-        return this.cfr_renamed_4.hashCode();
-    }
+   @Override
+   public int hashCode() {
+      return this.spr_u2031_.hashCode();
+   }
 
-    @Override
-    public byte[] getEncoded() {
-        return this.cfr_renamed_4.getEncoded();
-    }
+   @Override
+   public byte[] getEncoded() {
+      return this.spr_u2031_.getEncoded();
+   }
 
-    @Override
-    public String getFormat() {
-        return this.cfr_renamed_4.getFormat();
-    }
+   @Override
+   public String getFormat() {
+      return this.spr_u2031_.getFormat();
+   }
 
-    public byte[] cfr_renamed_5684() {
-        return sproze.cfr_renamed_158(this.cfr_renamed_3);
-    }
+   public byte[] spr_u2525__u2013_/* $VF was: spr┥– */() {
+      return sproze.spr_u2592__u201D_/* $VF was: spr▒” */(this.spr_u201D_);
+   }
 }
-

@@ -1,20 +1,15 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
 import java.security.spec.AlgorithmParameterSpec;
 
-public class sprvuh
-implements AlgorithmParameterSpec {
-    private int cfr_renamed_4;
+public class sprvuh implements AlgorithmParameterSpec {
+   private int spr_u2031_;
 
-    public int cfr_renamed_2111() {
-        return this.cfr_renamed_4;
-    }
+   public int spr_u2102__u2030_/* $VF was: sprℂ‰ */() {
+      return this.spr_u2031_;
+   }
 
-    public sprvuh(int n) {
-        this.cfr_renamed_4 = n;
-    }
+   public sprvuh(int i) {
+      this.spr_u2031_ = i;
+   }
 }
-

@@ -1,53 +1,63 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprpib;
-import com.spire.presentation.packages.sprwtb;
 import java.math.BigInteger;
 
 public class sprizd {
-    public byte[] cfr_renamed_2500(BigInteger arg0, int arg1) {
-        byte[] byArray = arg0.toByteArray();
-        if (arg1 < byArray.length) {
-            byte[] byArray2 = new byte[arg1];
-            System.arraycopy(byArray, byArray.length - byArray2.length, byArray2, 0, byArray2.length);
-            return byArray2;
-        }
-        if (arg1 > byArray.length) {
-            byte[] byArray3 = new byte[arg1];
-            System.arraycopy(byArray, 0, byArray3, byArray3.length - byArray.length, byArray.length);
-            return byArray3;
-        }
-        return byArray;
-    }
+   public byte[] spr_u250D__u21AE_/* $VF was: spr┍↮ */(BigInteger biginteger, int i) {
+      byte[] abyte = biginteger.toByteArray();
+      if (i < abyte.length) {
+         byte[] abyte3 = new byte[i];
+         boolean flag = true;
+         byte[] abyte2 = abyte3;
+         System.arraycopy(abyte, abyte.length - abyte2.length, abyte2, 0, abyte2.length);
+         return abyte2;
+      } else if (i > abyte.length) {
+         byte[] abyte4 = new byte[i];
+         boolean flag1 = true;
+         byte[] abyte1 = abyte4;
+         System.arraycopy(abyte, 0, abyte1, abyte1.length - abyte.length, abyte.length);
+         return abyte1;
+      } else {
+         return abyte;
+      }
+   }
 
-    public static String cfr_renamed_9(String s) {
-        int n = s.length();
-        int n2 = n - 1;
-        char[] cArray = new char[n];
-        int n3 = (2 ^ 5) << 3 ^ 5;
-        int cfr_ignored_0 = (2 ^ 5) << 3 ^ 1;
-        int n4 = n2;
-        int n5 = 5 << 4 ^ (2 ^ 5);
-        while (n4 >= 0) {
-            int n6 = n2--;
-            cArray[n6] = (char)(s.charAt(n6) ^ n5);
-            if (n2 < 0) break;
-            int n7 = n2--;
-            cArray[n7] = (char)(s.charAt(n7) ^ n3);
-            n4 = n2;
-        }
-        return new String(cArray);
-    }
+   public static String spr_u2156__u201C_/* $VF was: spr⅖“ */(String s) {
+      int k1 = 5 << 4 ^ 2 ^ 5;
+      int l1 = (2 ^ 5) << 3 ^ 1;
+      int i2 = (2 ^ 5) << 3 ^ 5;
+      int j2 = s.length();
+      char[] achar1 = new char[j2];
+      boolean flag = true;
+      int j;
+      int i1 = j = j2 - 1;
+      char[] achar = achar1;
+      int k = i2;
+      int l = i1;
+      int i = k1;
 
-    public int cfr_renamed_2321(sprpib arg0) {
-        return (arg0.cfr_renamed_1938() + 7) / 8;
-    }
+      while (l >= 0) {
+         l1 = j;
+         int j1 = s.charAt(j);
+         j--;
+         achar[l1] = (char)(j1 ^ i);
+         if (j < 0) {
+            break;
+         }
 
-    public int cfr_renamed_4435(sprwtb arg0) {
-        return (arg0.cfr_renamed_1938() + 7) / 8;
-    }
+         j1 = j--;
+         achar[j1] = (char)(s.charAt(j1) ^ k);
+         l = j;
+      }
+
+      return new String(achar);
+   }
+
+   public int spr_u2243__u21C7_/* $VF was: spr≃⇇ */(sprpib sprpib) {
+      return (sprpib.spr_u2588_/* $VF was: spr█ */() + 7) / 8;
+   }
+
+   public int spr_u2326__u21AE_/* $VF was: spr⌦↮ */(sprwtb sprwtb) {
+      return (sprwtb.spr_u2588_/* $VF was: spr█ */() + 7) / 8;
+   }
 }
-

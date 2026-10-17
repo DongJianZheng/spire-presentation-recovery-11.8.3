@@ -1,22 +1,16 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprvei;
+/** @deprecated */
+public class sprsbi extends sprvei {
+   public int spr_u2326__u233E_/* $VF was: spr⌦⌾ */() {
+      return this.spr_u251B__u2022_/* $VF was: spr┛• */();
+   }
 
-public class sprsbi
-extends sprvei {
-    public int cfr_renamed_9201() {
-        return this.cfr_renamed_2398();
-    }
+   public sprsbi(String s, int i) {
+      super(s, i, null, null, null);
+   }
 
-    public sprsbi(String arg0, int arg1) {
-        super(arg0, arg1, null, null, null);
-    }
-
-    public sprsbi(String arg0) {
-        this(arg0, -1);
-    }
+   public sprsbi(String s) {
+      this(s, -1);
+   }
 }
-

@@ -1,62 +1,54 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprdxba;
-import com.spire.presentation.packages.sprilaa;
-import com.spire.presentation.packages.sprxl;
 import java.util.Collections;
 import java.util.HashMap;
 import java.util.Map;
 
-public final class spretf
-implements sprxl {
-    private final String cfr_renamed_2;
-    private final int cfr_renamed_3;
-    private static final Map<String, spretf> cfr_renamed_4;
+public final class spretf implements sprxl {
+   private final String spr_u203C_;
+   private final int spr_u201D_;
+   private static final Map<String, spretf> spr_u2031_;
 
-    public static spretf cfr_renamed_5870(String arg0, int arg1, int arg2, int arg3) {
-        if (arg0 == null) {
-            throw new NullPointerException(sprdxba.cfr_renamed_9("\f\\\n_\u001fY\u0019X\u0000~\f]\b\u0010P\rM^\u0018\\\u0001"));
-        }
-        return cfr_renamed_4.get(spretf.cfr_renamed_5871(arg0, arg1, arg2, arg3));
-    }
+   public static spretf spr_u232D__u222F_/* $VF was: spr⌭∯ */(String s, int i, int j, int k) {
+      if (s == null) {
+         throw new NullPointerException(sprdxba.spr_u2156__u201C_/* $VF was: spr⅖“ */("\f\\\n_\u001fY\u0019X\u0000~\f]\b\u0010P\rM^\u0018\\\u0001"));
+      } else {
+         return spr_u2031_.get(spr_u2513__u222F_/* $VF was: spr┓∯ */(s, i, j, k));
+      }
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    private /* synthetic */ spretf(int n, String string) {
-        void arg0;
-        spretf spretf2 = this;
-        spretf2.cfr_renamed_3 = arg0;
-        spretf2.cfr_renamed_2 = string;
-    }
+   static {
+      HashMap hashmap;
+      (hashmap = new HashMap())
+         .put(spr_u2513__u222F_/* $VF was: spr┓∯ */("SHA-256", 32, 16, 67), new spretf(16777217, sprilaa.spr_u2156__u201C_/* $VF was: spr⅖“ */(",=/!+-(::@V@ND$%JD")));
+      hashmap.put(
+         spr_u2513__u222F_/* $VF was: spr┓∯ */("SHA-512", 64, 16, 131), new spretf(33554434, sprdxba.spr_u2156__u201C_/* $VF was: spr⅖“ */("g\"d>`2c%q_\u001dX\u0001_o:\u0001["))
+      );
+      hashmap.put(spr_u2513__u222F_/* $VF was: spr┓∯ */("SHAKE128", 32, 16, 67), new spretf(50331651, sprilaa.spr_u2156__u201C_/* $VF was: spr⅖“ */(",=/!+-(::9>CIJ$%JD")));
+      hashmap.put(spr_u2513__u222F_/* $VF was: spr┓∯ */("SHAKE256", 64, 16, 131), new spretf(67108868, sprdxba.spr_u2156__u201C_/* $VF was: spr⅖“ */("g\"d>`2c%q&u_\u0005[o:\u0001[")));
+      spr_u2031_ = Collections.unmodifiableMap(hashmap);
+   }
 
-    static {
-        HashMap<String, spretf> hashMap = new HashMap<String, spretf>();
-        hashMap.put(spretf.cfr_renamed_5871("SHA-256", 32, 16, 67), new spretf(0x1000001, sprilaa.cfr_renamed_9(",=/!+-(::@V@ND$%JD")));
-        hashMap.put(spretf.cfr_renamed_5871("SHA-512", 64, 16, 131), new spretf(0x2000002, sprdxba.cfr_renamed_9("g\"d>`2c%q_\u001dX\u0001_o:\u0001[")));
-        hashMap.put(spretf.cfr_renamed_5871("SHAKE128", 32, 16, 67), new spretf(0x3000003, sprilaa.cfr_renamed_9(",=/!+-(::9>CIJ$%JD")));
-        hashMap.put(spretf.cfr_renamed_5871("SHAKE256", 64, 16, 131), new spretf(0x4000004, sprdxba.cfr_renamed_9("g\"d>`2c%q&u_\u0005[o:\u0001[")));
-        cfr_renamed_4 = Collections.unmodifiableMap(hashMap);
-    }
+   @Override
+   public int spr_u232B__u2013_/* $VF was: spr⌫– */() {
+      return this.spr_u201D_;
+   }
 
-    @Override
-    public int cfr_renamed_4721() {
-        return this.cfr_renamed_3;
-    }
+   @Override
+   public String toString() {
+      return this.spr_u203C_;
+   }
 
-    @Override
-    public String toString() {
-        return this.cfr_renamed_2;
-    }
+   private static String spr_u2513__u222F_(String arg0, int arg1, int arg2, int arg3) {
+      if (arg0 == null) {
+         throw new NullPointerException(sprilaa.spr_u2156__u201C_("\u0013\u0017\u0015\u0014\u0000\u0012\u0006\u0013\u001f5\u0013\u0016\u0017[OFR\u0015\u0007\u0017\u001e"));
+      } else {
+         return (new StringBuilder()).insert(0, arg0).append("-").append(arg1).append("-").append(arg2).append("-").append(arg3).toString();
+      }
+   }
 
-    private static /* synthetic */ String cfr_renamed_5871(String arg0, int arg1, int arg2, int arg3) {
-        if (arg0 == null) {
-            throw new NullPointerException(sprilaa.cfr_renamed_9("\u0013\u0017\u0015\u0014\u0000\u0012\u0006\u0013\u001f5\u0013\u0016\u0017[OFR\u0015\u0007\u0017\u001e"));
-        }
-        return new StringBuilder().insert(0, arg0).append("-").append(arg1).append("-").append(arg2).append("-").append(arg3).toString();
-    }
+   private spretf(int value, String name) {
+      this.spr_u201D_ = value;
+      this.spr_u203C_ = name;
+   }
 }
-

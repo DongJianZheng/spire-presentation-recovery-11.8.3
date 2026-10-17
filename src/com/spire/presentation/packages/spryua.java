@@ -1,59 +1,51 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.spri;
-import com.spire.presentation.packages.sprrma;
+public abstract class spryua implements spri {
+   public int spr_u201D_;
+   public sprrma spr_u2031_;
 
-public abstract class spryua
-implements spri {
-    public int cfr_renamed_3;
-    public sprrma cfr_renamed_4;
+   public abstract void spr_u25A5__u2021_/* $VF was: spr▥‡ */();
 
-    public abstract void cfr_renamed_987();
+   public abstract spryua spr_u253B__u2020_/* $VF was: spr┻† */() throws RuntimeException;
 
-    public abstract spryua cfr_renamed_1049() throws RuntimeException;
+   public abstract spryua spr_u2556__u2021_/* $VF was: spr╖‡ */();
 
-    public abstract spryua cfr_renamed_1003();
+   public abstract void spr_u2542__u2020_/* $VF was: spr╂† */();
 
-    public abstract void cfr_renamed_984();
+   public abstract spryua spr_u2584__u2021_/* $VF was: spr▄‡ */();
 
-    public abstract spryua cfr_renamed_1048();
+   @Override
+   public final spri spr_u06E9_/* $VF was: spr۩ */(spri spri) throws RuntimeException {
+      return this.spr_u2326_/* $VF was: spr⌦ */(spri);
+   }
 
-    @Override
-    public final spri cfr_renamed_956(spri arg0) throws RuntimeException {
-        return this.cfr_renamed_128(arg0);
-    }
+   public final spryua spr_u21A1__u2020_/* $VF was: spr↡† */(sprrma sprrma) throws RuntimeException {
+      return this.spr_u2031_.spr_u2578__u2020_/* $VF was: spr╸† */(this, sprrma);
+   }
 
-    public final spryua cfr_renamed_1080(sprrma arg0) throws RuntimeException {
-        return this.cfr_renamed_4.cfr_renamed_1079(this, arg0);
-    }
+   @Override
+   public abstract Object clone();
 
-    @Override
-    public abstract Object clone();
+   @Override
+   public final void spr_u232C_/* $VF was: spr⌬ */(spri spri) {
+      this.spr_u232B_/* $VF was: spr⌫ */(spri);
+   }
 
-    @Override
-    public final void cfr_renamed_133(spri arg0) {
-        this.cfr_renamed_951(arg0);
-    }
+   public abstract spryua spr_u2589__u2020_/* $VF was: spr▉† */();
 
-    public abstract spryua cfr_renamed_1045();
+   public abstract boolean spr_u2542__u2021_/* $VF was: spr╂‡ */();
 
-    public abstract boolean cfr_renamed_1044();
+   public abstract void spr_u2530__u2020_/* $VF was: spr┰† */();
 
-    public abstract void cfr_renamed_986();
+   public final sprrma spr_u2580__u2020_/* $VF was: spr▀† */() {
+      return this.spr_u2031_;
+   }
 
-    public final sprrma cfr_renamed_845() {
-        return this.cfr_renamed_4;
-    }
+   public abstract void spr_u25D1__u2021_/* $VF was: spr◑‡ */();
 
-    public abstract void cfr_renamed_1040();
+   public abstract boolean spr_u2444__u2020_/* $VF was: spr⑄† */(int i);
 
-    public abstract boolean cfr_renamed_1012(int var1);
+   public abstract int spr_u2157__u2021_/* $VF was: spr⅗‡ */();
 
-    public abstract int cfr_renamed_1051();
-
-    public abstract void cfr_renamed_1046();
+   public abstract void spr_u233B__u2020_/* $VF was: spr⌻† */();
 }
-

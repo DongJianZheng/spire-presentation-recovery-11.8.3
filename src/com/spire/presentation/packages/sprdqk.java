@@ -1,88 +1,85 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprbgk;
-import com.spire.presentation.packages.sprbj;
-import com.spire.presentation.packages.sprdzk;
-import com.spire.presentation.packages.sprhdf;
-import com.spire.presentation.packages.sprkik;
-import com.spire.presentation.packages.sprvjk;
-import com.spire.presentation.packages.sprwn;
 import java.math.BigInteger;
 
-public class sprdqk
-implements sprwn {
-    private sprkik cfr_renamed_1;
-    private BigInteger cfr_renamed_2;
-    private sprdzk cfr_renamed_3;
-    private boolean cfr_renamed_4;
+public class sprdqk implements sprwn {
+   private sprkik spr_u2026_;
+   private BigInteger spr_u203C_;
+   private sprdzk spr_u201D_ = new sprdzk();
+   private boolean spr_u2031_;
 
-    @Override
-    public void cfr_renamed_5535(boolean arg0, sprbj arg1) {
-        sprdqk sprdqk2;
-        sprvjk sprvjk2;
-        if (arg1 instanceof sprbgk) {
-            sprvjk2 = (sprvjk)((sprbgk)arg1).cfr_renamed_284();
-            sprdqk2 = this;
-        } else {
-            sprvjk2 = (sprvjk)arg1;
-            sprdqk2 = this;
-        }
-        sprdqk2.cfr_renamed_3.cfr_renamed_5535(arg0, sprvjk2.cfr_renamed_1157());
-        sprdqk sprdqk3 = this;
-        this.cfr_renamed_4 = arg0;
-        sprdqk3.cfr_renamed_1 = sprvjk2.cfr_renamed_1157();
-        sprdqk3.cfr_renamed_2 = sprvjk2.cfr_renamed_3342();
-    }
+   @Override
+   public void spr_u25A8__uFEFF__u2014_/* $VF was: spr▨﻿— */(boolean i, sprbj sprbj) {
+      sprvjk sprvjk;
+      sprdqk sprdqk;
+      if (sprbj instanceof sprbgk) {
+         sprvjk = (sprvjk)((sprbgk)sprbj).spr_u25D1_/* $VF was: spr◑ */();
+         sprdqk = this;
+      } else {
+         sprvjk = (sprvjk)sprbj;
+         sprdqk = this;
+      }
 
-    private /* synthetic */ BigInteger cfr_renamed_3614(BigInteger arg0) {
-        BigInteger bigInteger = this.cfr_renamed_2;
-        bigInteger = arg0.multiply(bigInteger.modPow(this.cfr_renamed_1.cfr_renamed_360(), this.cfr_renamed_1.cfr_renamed_2295()));
-        bigInteger = bigInteger.mod(this.cfr_renamed_1.cfr_renamed_2295());
-        return bigInteger;
-    }
+      sprdqk.spr_u201D_.spr_u25A8__uFEFF__u2014_/* $VF was: spr▨﻿— */((boolean)i, sprvjk.spr_u2157_/* $VF was: spr⅗ */());
+      this.spr_u2031_ = (boolean)i;
+      this.spr_u2026_ = sprvjk.spr_u2157_/* $VF was: spr⅗ */();
+      this.spr_u203C_ = sprvjk.spr_u3004__uFE34_/* $VF was: spr〄︴ */();
+   }
 
-    @Override
-    public int cfr_renamed_1344() {
-        return this.cfr_renamed_3.cfr_renamed_1344();
-    }
+   @Override
+   public int spr_u2507_/* $VF was: spr┇ */() {
+      return this.spr_u201D_.spr_u2507_/* $VF was: spr┇ */();
+   }
 
-    private /* synthetic */ BigInteger cfr_renamed_3613(BigInteger arg0) {
-        BigInteger bigInteger = this.cfr_renamed_1.cfr_renamed_2295();
-        BigInteger bigInteger2 = arg0;
-        BigInteger bigInteger3 = sprhdf.cfr_renamed_5234(bigInteger, this.cfr_renamed_2);
-        bigInteger2 = bigInteger2.multiply(bigInteger3);
-        bigInteger2 = bigInteger2.mod(bigInteger);
-        return bigInteger2;
-    }
+   @Override
+   public byte[] spr_u250A_/* $VF was: spr┊ */(byte[] abyte, int i, int j) {
+      BigInteger biginteger = this.spr_u201D_.spr_u2592__uFE3B_/* $VF was: spr▒︻ */(abyte, i, j);
+      sprdqk sprdqk;
+      if (this.spr_u2031_) {
+         sprdqk = this;
+         biginteger = this.spr_u250F__uFE3C_/* $VF was: spr┏︼ */(biginteger);
+      } else {
+         sprdqk = this;
+         biginteger = this.spr_u25D0__uFE3B_/* $VF was: spr◐︻ */(biginteger);
+      }
 
-    @Override
-    public byte[] cfr_renamed_1337(byte[] arg0, int arg1, int arg2) {
-        sprdqk sprdqk2;
-        sprdqk sprdqk3 = this;
-        BigInteger bigInteger = sprdqk3.cfr_renamed_3.cfr_renamed_3612(arg0, arg1, arg2);
-        if (sprdqk3.cfr_renamed_4) {
-            sprdqk sprdqk4 = this;
-            sprdqk2 = sprdqk4;
-            bigInteger = sprdqk4.cfr_renamed_3614(bigInteger);
-        } else {
-            sprdqk sprdqk5 = this;
-            sprdqk2 = sprdqk5;
-            bigInteger = sprdqk5.cfr_renamed_3613(bigInteger);
-        }
-        return sprdqk2.cfr_renamed_3.cfr_renamed_3610(bigInteger);
-    }
+      return sprdqk.spr_u201D_.spr_u322E__u20DE__uFE3C_/* $VF was: spr㈮⃞︼ */(biginteger);
+   }
 
-    public sprdqk() {
-        sprdqk sprdqk2 = this;
-        sprdqk2.cfr_renamed_3 = new sprdzk();
-    }
+   @Override
+   public int spr_u2502_/* $VF was: spr│ */() {
+      return this.spr_u201D_.spr_u2502_/* $VF was: spr│ */();
+   }
 
-    @Override
-    public int cfr_renamed_1339() {
-        return this.cfr_renamed_3.cfr_renamed_1339();
-    }
+   private java.math.BigInteger spr_u250F__uFE3C_(java.math.BigInteger arg0) {
+      java.math.BigInteger recoveredValue0 = this.spr_u203C_;
+      java.math.BigInteger recoveredValue1 = recoveredValue0;
+      com.spire.presentation.packages.sprkik recoveredValue2 = this.spr_u2026_;
+      java.math.BigInteger recoveredValue3 = ((com.spire.presentation.packages.sprkik)(recoveredValue2)).spr_u2555__uFE3B_();
+      com.spire.presentation.packages.sprkik recoveredValue4 = this.spr_u2026_;
+      java.math.BigInteger recoveredValue5 = ((com.spire.presentation.packages.sprkik)(recoveredValue4)).spr_u2542__uFE3B_();
+      java.math.BigInteger recoveredValue6 = ((java.math.BigInteger)(recoveredValue1)).modPow((java.math.BigInteger)(recoveredValue3), (java.math.BigInteger)(recoveredValue5));
+      java.math.BigInteger recoveredValue7 = ((java.math.BigInteger)(arg0)).multiply((java.math.BigInteger)(recoveredValue6));
+      java.math.BigInteger recoveredValue8 = recoveredValue7;
+      com.spire.presentation.packages.sprkik recoveredValue9 = this.spr_u2026_;
+      java.math.BigInteger recoveredValue10 = ((com.spire.presentation.packages.sprkik)(recoveredValue9)).spr_u2542__uFE3B_();
+      java.math.BigInteger recoveredValue11 = ((java.math.BigInteger)(recoveredValue7)).mod((java.math.BigInteger)(recoveredValue10));
+      java.math.BigInteger recoveredValue12 = recoveredValue11;
+      return recoveredValue11;
+   }
+
+   private java.math.BigInteger spr_u25D0__uFE3B_(java.math.BigInteger arg0) {
+      com.spire.presentation.packages.sprkik recoveredValue0 = this.spr_u2026_;
+      java.math.BigInteger recoveredValue1 = ((com.spire.presentation.packages.sprkik)(recoveredValue0)).spr_u2542__uFE3B_();
+      java.math.BigInteger recoveredValue2 = recoveredValue1;
+      java.math.BigInteger recoveredValue3 = arg0;
+      java.math.BigInteger recoveredValue4 = this.spr_u203C_;
+      java.math.BigInteger recoveredValue5 = com.spire.presentation.packages.sprhdf.spr_u2502__u222C_((java.math.BigInteger)(recoveredValue2), (java.math.BigInteger)(recoveredValue4));
+      java.math.BigInteger recoveredValue6 = recoveredValue5;
+      java.math.BigInteger recoveredValue7 = ((java.math.BigInteger)(recoveredValue3)).multiply((java.math.BigInteger)(recoveredValue6));
+      java.math.BigInteger recoveredValue8 = recoveredValue7;
+      java.math.BigInteger recoveredValue9 = ((java.math.BigInteger)(recoveredValue7)).mod((java.math.BigInteger)(recoveredValue2));
+      java.math.BigInteger recoveredValue10 = recoveredValue9;
+      return recoveredValue9;
+   }
 }
-

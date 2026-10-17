@@ -1,21 +1,15 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprowl;
-import com.spire.presentation.packages.sprrwl;
-import com.spire.presentation.packages.sprtpl;
 import java.security.cert.CertificateEncodingException;
 import java.security.cert.X509Certificate;
 
-public class sprdsl
-extends sprrwl {
-    public sprdsl(X509Certificate ... arg0) throws CertificateEncodingException {
-        super(sprdsl.cfr_renamed_10967(arg0));
-    }
+public class sprdsl extends sprrwl {
+   public sprdsl(X509Certificate... ax509certificate) throws CertificateEncodingException {
+      super(spr_u203C__u2500_/* $VF was: spr‼─ */(ax509certificate));
+   }
 
-    private static /* synthetic */ sprtpl[] cfr_renamed_10967(X509Certificate ... arg0) throws CertificateEncodingException {
+
+    private static  sprtpl[] spr_u203C__u2500_(X509Certificate ... arg0) throws CertificateEncodingException {
         int n;
         sprtpl[] sprtplArray = new sprtpl[arg0.length];
         int n2 = n = 0;
@@ -28,4 +22,3 @@ extends sprrwl {
         return sprtplArray;
     }
 }
-

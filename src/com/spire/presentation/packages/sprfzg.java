@@ -1,31 +1,19 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprdm;
+public class sprfzg implements sprdm {
+   private final int spr_u201D_;
+   private final int spr_u2031_;
 
-public class sprfzg
-implements sprdm {
-    private final int cfr_renamed_3;
-    private final int cfr_renamed_4;
+   public int spr_u2541__u2013_/* $VF was: spr╁– */() {
+      return this.spr_u2031_;
+   }
 
-    public int cfr_renamed_579() {
-        return this.cfr_renamed_4;
-    }
+   public sprfzg(int i, int j) {
+      this.spr_u2031_ = i;
+      this.spr_u201D_ = j;
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprfzg(int n, int n2) {
-        void arg0;
-        sprfzg sprfzg2 = this;
-        sprfzg2.cfr_renamed_4 = arg0;
-        sprfzg2.cfr_renamed_3 = n2;
-    }
-
-    public int cfr_renamed_7842() {
-        return this.cfr_renamed_3;
-    }
+   public int spr_uFE3C__u232C_/* $VF was: spr︼⌬ */() {
+      return this.spr_u201D_;
+   }
 }
-

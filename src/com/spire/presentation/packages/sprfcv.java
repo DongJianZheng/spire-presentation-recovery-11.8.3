@@ -1,0 +1,17 @@
+package com.spire.presentation.packages;
+
+public class sprfcv extends sprnxm {
+   public final sprovu spr_u201D_;
+   public final sprnev spr_u2031_;
+
+   @Override
+   public void spr_u25A2__u2501_/* $VF was: spr▢━ */() {
+      this.spr_u201D_.spr_u257F__u2551_/* $VF was: spr╿║ */(this.spr_u2031_);
+   }
+
+   public sprfcv(sprovu sprovu, spruym spruym, sprljda sprljda, Object object, sprnev sprnev) {
+      super(spruym, sprljda, object);
+      this.spr_u201D_ = sprovu;
+      this.spr_u2031_ = sprnev;
+   }
+}

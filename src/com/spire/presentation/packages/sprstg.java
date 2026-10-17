@@ -1,50 +1,39 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprhdf;
-import com.spire.presentation.packages.sprktm;
-import com.spire.presentation.packages.sprobh;
-import com.spire.presentation.packages.sprvrg;
 import java.math.BigInteger;
 
-public class sprstg
-extends sprobh {
-    public static long cfr_renamed_4 = sprvrg.cfr_renamed_4 * 1000L;
+public class sprstg extends sprobh {
+   public static long spr_u2031_ = sprvrg.spr_u2031_ * 1000L;
 
-    public long cfr_renamed_8337() {
-        return (sprhdf.cfr_renamed_5226(this.cfr_renamed_97()) + cfr_renamed_4) / 1000L;
-    }
+   public long spr_u2026__u232E_/* $VF was: spr…⌮ */() {
+      return (sprhdf.spr_u232B__u222C_/* $VF was: spr⌫∬ */(this.spr_u2540_/* $VF was: spr╀ */()) + spr_u2031_) / 1000L;
+   }
 
-    public sprstg(long arg0) {
-        this(BigInteger.valueOf(arg0));
-    }
+   public sprstg(long i) {
+      this(BigInteger.valueOf(i));
+   }
 
-    public sprstg(sprobh arg0) {
-        this(arg0.cfr_renamed_97());
-    }
+   public sprstg(sprobh sprobh) {
+      this(sprobh.spr_u2540_/* $VF was: spr╀ */());
+   }
 
-    public static sprstg cfr_renamed_8338(long arg0) {
-        return new sprstg(arg0 * 1000L - cfr_renamed_4);
-    }
+   public static sprstg spr_u2533__u232C_/* $VF was: spr┳⌬ */(long i) {
+      return new sprstg(i * 1000L - spr_u2031_);
+   }
 
-    public sprstg(BigInteger arg0) {
-        super(arg0);
-    }
+   public sprstg(BigInteger biginteger) {
+      super(biginteger);
+   }
 
-    public static sprstg cfr_renamed_8339() {
-        return new sprstg(1000L * System.currentTimeMillis() - cfr_renamed_4);
-    }
+   public static sprstg spr_u2505__u232C_/* $VF was: spr┅⌬ */() {
+      return new sprstg(1000L * System.currentTimeMillis() - spr_u2031_);
+   }
 
-    public static sprstg cfr_renamed_23(Object arg0) {
-        if (arg0 instanceof sprobh) {
-            return new sprstg((sprobh)arg0);
-        }
-        if (arg0 != null) {
-            return new sprstg(sprktm.cfr_renamed_23(arg0).cfr_renamed_97());
-        }
-        return null;
-    }
+   public static sprstg spr_u2531__u201C_/* $VF was: spr┱“ */(Object object) {
+      if (object instanceof sprobh) {
+         return new sprstg((sprobh)object);
+      } else {
+         return object != null ? new sprstg(sprktm.spr_u2531__u201C_/* $VF was: spr┱“ */(object).spr_u2540_/* $VF was: spr╀ */()) : null;
+      }
+   }
 }
-

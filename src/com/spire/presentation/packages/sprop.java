@@ -1,14 +1,6 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprsz;
-import com.spire.presentation.packages.sprtea;
-
 @sprtea
-public interface sprop
-extends sprsz {
-    public int[] cfr_renamed_12639();
+public interface sprop extends sprsz {
+   int[] spr_u2018__u2013_/* $VF was: spr‘– */();
 }
-

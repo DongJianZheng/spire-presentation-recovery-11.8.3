@@ -1,96 +1,79 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprcgo;
-import com.spire.presentation.packages.sprhdca;
-import com.spire.presentation.packages.sprqc;
+public class sprrrc implements sprqc {
+   @Override
+   public String spr_u25CF__uFEFF__u2014_/* $VF was: spr●﻿— */(String s) {
+      StringBuffer stringbuffer = new StringBuffer(s);
 
-public class sprrrc
-implements sprqc {
-    /*
-     * Enabled aggressive block sorting
-     */
-    @Override
-    public String cfr_renamed_2540(String arg0) {
-        int n;
-        StringBuffer stringBuffer = new StringBuffer(arg0);
-        int n2 = n = 0;
-        while (n2 < stringBuffer.length()) {
-            switch (stringBuffer.charAt(n)) {
-                case '<': {
-                    int n3 = n;
-                    stringBuffer.replace(n3, n3 + 1, sprhdca.cfr_renamed_9("R\u001fB\f"));
-                    break;
-                }
-                case '>': {
-                    int n4 = n;
-                    stringBuffer.replace(n4, n4 + 1, sprcgo.cfr_renamed_9("*9:("));
-                    break;
-                }
-                case '(': {
-                    int n5 = n;
-                    stringBuffer.replace(n5, n5 + 1, sprhdca.cfr_renamed_9("R\u001f@\f"));
-                    break;
-                }
-                case ')': {
-                    int n6 = n;
-                    stringBuffer.replace(n6, n6 + 1, sprcgo.cfr_renamed_9("*98+"));
-                    break;
-                }
-                case '#': {
-                    int n7 = n;
-                    stringBuffer.replace(n7, n7 + 1, sprhdca.cfr_renamed_9("R\u001fG\t"));
-                    break;
-                }
-                case '&': {
-                    int n8 = n;
-                    stringBuffer.replace(n8, n8 + 1, sprcgo.cfr_renamed_9("*9?\""));
-                    break;
-                }
-                case '\"': {
-                    int n9 = n;
-                    stringBuffer.replace(n9, n9 + 1, sprhdca.cfr_renamed_9("R\u001fG\b"));
-                    break;
-                }
-                case '\'': {
-                    int n10 = n;
-                    stringBuffer.replace(n10, n10 + 1, sprcgo.cfr_renamed_9("*9?#"));
-                    break;
-                }
-                case '%': {
-                    int n11 = n;
-                    stringBuffer.replace(n11, n11 + 1, sprhdca.cfr_renamed_9("R\u001fG\u000b"));
-                    break;
-                }
-                case ';': {
-                    int n12 = n;
-                    stringBuffer.replace(n12, n12 + 1, sprcgo.cfr_renamed_9("*99#"));
-                    break;
-                }
-                case '+': {
-                    int n13 = n;
-                    stringBuffer.replace(n13, n13 + 1, sprhdca.cfr_renamed_9("R\u001f@\u000f"));
-                    break;
-                }
-                case '-': {
-                    int n14 = n;
-                    stringBuffer.replace(n14, n14 + 1, sprcgo.cfr_renamed_9("*98/"));
-                    break;
-                }
-                default: {
-                    n -= 3;
-                }
-            }
-            n2 = n += 4;
-        }
-        return stringBuffer.toString();
-    }
+      byte b0;
+      for (byte b1 = b0 = 0; b1 < stringbuffer.length(); b1 = b0) {
+         switch (stringbuffer.charAt(b0)) {
+            case '"':
 
-    @Override
-    public String cfr_renamed_2541(String arg0) {
-        return this.cfr_renamed_2540(arg0);
-    }
+               stringbuffer.replace(b0, b0 + 1, sprhdca.spr_u2156__u201C_/* $VF was: spr⅖“ */("R\u001fG\b"));
+               break;
+            case '#':
+               stringbuffer.replace(b0, b0 + 1, sprhdca.spr_u2156__u201C_/* $VF was: spr⅖“ */("R\u001fG\t"));
+               break;
+            case '$':
+            case '*':
+            case ',':
+            case '.':
+            case '/':
+            case '0':
+            case '1':
+            case '2':
+            case '3':
+            case '4':
+            case '5':
+            case '6':
+            case '7':
+            case '8':
+            case '9':
+            case ':':
+            case '=':
+            default:
+               b0 -= 3;
+               break;
+            case '%':
+               stringbuffer.replace(b0, b0 + 1, sprhdca.spr_u2156__u201C_/* $VF was: spr⅖“ */("R\u001fG\u000b"));
+               break;
+            case '&':
+               stringbuffer.replace(b0, b0 + 1, sprcgo.spr_u2156__u201C_/* $VF was: spr⅖“ */("*9?\""));
+               break;
+            case '\'':
+               stringbuffer.replace(b0, b0 + 1, sprcgo.spr_u2156__u201C_/* $VF was: spr⅖“ */("*9?#"));
+               break;
+            case '(':
+               stringbuffer.replace(b0, b0 + 1, sprhdca.spr_u2156__u201C_/* $VF was: spr⅖“ */("R\u001f@\f"));
+               break;
+            case ')':
+               stringbuffer.replace(b0, b0 + 1, sprcgo.spr_u2156__u201C_/* $VF was: spr⅖“ */("*98+"));
+               break;
+            case '+':
+               stringbuffer.replace(b0, b0 + 1, sprhdca.spr_u2156__u201C_/* $VF was: spr⅖“ */("R\u001f@\u000f"));
+               break;
+            case '-':
+               stringbuffer.replace(b0, b0 + 1, sprcgo.spr_u2156__u201C_/* $VF was: spr⅖“ */("*98/"));
+               break;
+            case ';':
+               stringbuffer.replace(b0, b0 + 1, sprcgo.spr_u2156__u201C_/* $VF was: spr⅖“ */("*99#"));
+               break;
+            case '<':
+               stringbuffer.replace(b0, b0 + 1, sprhdca.spr_u2156__u201C_/* $VF was: spr⅖“ */("R\u001fB\f"));
+               break;
+            case '>':
+               stringbuffer.replace(b0, b0 + 1, sprcgo.spr_u2156__u201C_/* $VF was: spr⅖“ */("*9:("));
+         }
+
+         b0 += 4;
+      }
+
+      return stringbuffer.toString();
+   }
+
+   @Override
+   public String spr_u322B__u20E1_/* $VF was: spr㈫⃡ */(String s) {
+      return this.spr_u25CF__uFEFF__u2014_/* $VF was: spr●﻿— */(s);
+   }
 }
-

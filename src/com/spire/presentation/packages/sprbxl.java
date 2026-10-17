@@ -1,28 +1,19 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprkoe;
-import com.spire.presentation.packages.sproze;
-import com.spire.presentation.packages.sprpnl;
+public class sprbxl extends sprpnl {
+   public String spr_u2544__u00B6_/* $VF was: spr╄¶ */() {
+      return sprkoe.spr_u2102__u201D_/* $VF was: sprℂ” */(this.spr_u203C_);
+   }
 
-public class sprbxl
-extends sprpnl {
-    public String cfr_renamed_6005() {
-        return sprkoe.cfr_renamed_427(this.cfr_renamed_2);
-    }
+   public sprbxl(boolean i, boolean j, byte[] abyte) {
+      super(28, (boolean)i, (boolean)j, abyte);
+   }
 
-    public sprbxl(boolean arg0, boolean arg1, byte[] arg2) {
-        super(28, arg0, arg1, arg2);
-    }
+   public sprbxl(boolean i, String s) {
+      super(28, (boolean)i, false, sprkoe.spr_u2026__u2021_/* $VF was: spr…‡ */(s));
+   }
 
-    public sprbxl(boolean arg0, String arg1) {
-        super(28, arg0, false, sprkoe.cfr_renamed_431(arg1));
-    }
-
-    public byte[] cfr_renamed_7804() {
-        return sproze.cfr_renamed_158(this.cfr_renamed_2);
-    }
+   public byte[] spr_u2532__u2476_/* $VF was: spr┲⑶ */() {
+      return sproze.spr_u2592__u201D_/* $VF was: spr▒” */(this.spr_u203C_);
+   }
 }
-

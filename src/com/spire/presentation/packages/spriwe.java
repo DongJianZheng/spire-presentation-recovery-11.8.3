@@ -1,46 +1,39 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprbne;
-import com.spire.presentation.packages.sprkra;
-import com.spire.presentation.packages.sprvva;
-import com.spire.presentation.packages.sprxve;
+public class spriwe extends sprkra {
+   private sprbne spr_u2031_;
 
-public class spriwe
-extends sprkra {
-    private sprbne cfr_renamed_4;
+   @Override
+   public sprvva spr_u201C_/* $VF was: spr“ */() {
+      return this.spr_u2031_;
+   }
 
-    @Override
-    public sprvva cfr_renamed_119() {
-        return this.cfr_renamed_4;
-    }
+   public sprxve[] spr_u215B__u21C6_/* $VF was: spr⅛⇆ */() {
+      sprxve[] asprxve1 = new sprxve[this.spr_u2031_.spr_u2339_/* $VF was: spr⌹ */()];
+      boolean flag = true;
+      sprxve[] asprxve = asprxve1;
 
-    public sprxve[] cfr_renamed_4854() {
-        int n;
-        sprxve[] sprxveArray = new sprxve[this.cfr_renamed_4.cfr_renamed_84()];
-        int n2 = n = 0;
-        while (n2 != sprxveArray.length) {
-            int n3 = n++;
-            sprxveArray[n3] = sprxve.cfr_renamed_23(this.cfr_renamed_4.cfr_renamed_85(n3));
-            n2 = n;
-        }
-        return sprxveArray;
-    }
+      int i;
+      for (int j = i = 0; j != asprxve.length; j = i) {
+         int k = i;
+         sprxve sprxve = com.spire.presentation.packages.sprxve.spr_u2531__u201C_/* $VF was: spr┱“ */(this.spr_u2031_.spr_u2026__u222B_/* $VF was: spr…∫ */(i));
+         i++;
+         asprxve[k] = sprxve;
+      }
 
-    public static spriwe cfr_renamed_23(Object arg0) {
-        if (arg0 instanceof spriwe) {
-            return (spriwe)arg0;
-        }
-        if (arg0 != null) {
-            return new spriwe(sprbne.cfr_renamed_23(arg0));
-        }
-        return null;
-    }
+      return asprxve;
+   }
 
-    private /* synthetic */ spriwe(sprbne sprbne2) {
-        this.cfr_renamed_4 = sprbne2;
-    }
+   public static spriwe spr_u2531__u201C_/* $VF was: spr┱“ */(Object object) {
+      if (object instanceof spriwe) {
+         return (spriwe)object;
+      } else {
+         return object != null ? new spriwe(sprbne.spr_u2531__u201C_/* $VF was: spr┱“ */(object)) : null;
+      }
+   }
+
+   private spriwe(com.spire.presentation.packages.sprbne arg0) {
+      super();
+      this.spr_u2031_ = arg0;
+   }
 }
-

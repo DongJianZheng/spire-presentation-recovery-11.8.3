@@ -1,25 +1,20 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprtea;
-import com.spire.presentation.packages.spruwo;
-
 @sprtea
-public final class sprixo
-extends spruwo {
-    public sprixo() {
-        int[][] nArrayArray = new int[2][];
-        int[] nArray = new int[1];
-        nArray[0] = 7;
-        nArrayArray[0] = nArray;
-        int[] nArray2 = new int[3];
-        nArray2[0] = 3;
-        nArray2[1] = 5;
-        nArray2[2] = 1;
-        nArrayArray[1] = nArray2;
-        super(nArrayArray);
-    }
+public final class sprixo extends spruwo {
+   public sprixo() {
+      int[][] aint2 = new int[2][];
+      boolean flag = true;
+      int[] aint = new int[1];
+      boolean flag1 = true;
+      aint[0] = 7;
+      aint2[0] = aint;
+      int[] aint1 = new int[3];
+      flag1 = true;
+      aint1[0] = 3;
+      aint1[1] = 5;
+      aint1[2] = 1;
+      aint2[1] = aint1;
+      super(aint2);
+   }
 }
-

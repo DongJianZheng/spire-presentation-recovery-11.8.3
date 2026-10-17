@@ -1,47 +1,28 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprakia;
-import com.spire.presentation.packages.sprtea;
-import com.spire.presentation.packages.sprwbo;
-import com.spire.presentation.packages.spryjn;
-import com.spire.presentation.packages.sprzgia;
-import com.spire.presentation.packages.sprzvn;
-
 @sprtea
-public class sprrsn
-extends sprwbo {
-    private sprzvn cfr_renamed_4;
+public class sprrsn extends sprwbo {
+   private sprzvn spr_u2031_;
 
-    @Override
-    @sprtea
-    public String cfr_renamed_14946() {
-        return sprzgia.cfr_renamed_9("g t ");
-    }
+   @sprtea
+   @Override
+   public String spr_u00B6__u2510_/* $VF was: spr¶┐ */() {
+      return sprzgia.spr_u2156__u201C_/* $VF was: spr⅖“ */("g t ");
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    @Override
-    @sprtea
-    public void cfr_renamed_14944(spryjn spryjn2) {
-        void arg0;
-        arg0.cfr_renamed_11835(sprakia.cfr_renamed_9("FqI"));
-        this.cfr_renamed_4.cfr_renamed_14441((spryjn)arg0);
-    }
+   @sprtea
+   @Override
+   public void spr_u257C__u2510_/* $VF was: spr╼┐ */(spryjn spryjn) {
+      spryjn.spr_u251D__u250B_/* $VF was: spr┝┋ */(sprakia.spr_u2156__u201C_/* $VF was: spr⅖“ */("FqI"));
+      this.spr_u2031_.spr_u2518__u2510_/* $VF was: spr┘┐ */(spryjn);
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    @sprtea
-    public sprrsn(sprzvn sprzvn2) {
-        void arg0;
-        if (sprzvn2 == null) {
-            throw new NullPointerException("destination");
-        }
-        this.cfr_renamed_4 = arg0;
-    }
+   @sprtea
+   public sprrsn(sprzvn sprzvn) {
+      if (sprzvn == null) {
+         throw new NullPointerException("destination");
+      }
+
+      this.spr_u2031_ = sprzvn;
+   }
 }
-

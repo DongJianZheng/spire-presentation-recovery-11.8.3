@@ -1,23 +1,14 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
-
-import com.spire.presentation.packages.sprgu;
-import com.spire.presentation.packages.sprhhp;
-import com.spire.presentation.packages.sprtea;
-import com.spire.presentation.packages.sprwbp;
 
 @sprtea
 public interface sprms {
-    public sprwbp cfr_renamed_13973();
+   sprwbp spr_u257F__u00AC_/* $VF was: spr╿¬ */();
 
-    public boolean cfr_renamed_16709();
+   boolean spr_u2242__u00A9_/* $VF was: spr≂© */();
 
-    public sprgu cfr_renamed_16763();
+   sprgu spr_u215B__u00AC_/* $VF was: spr⅛¬ */();
 
-    public sprwbp cfr_renamed_13268();
+   sprwbp spr_u2507__u00AC_/* $VF was: spr┇¬ */();
 
-    public sprhhp cfr_renamed_13257();
+   sprhhp spr_u250B__u00AC_/* $VF was: spr┋¬ */();
 }
-

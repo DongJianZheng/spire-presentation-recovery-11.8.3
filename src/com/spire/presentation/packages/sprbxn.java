@@ -1,72 +1,51 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprmvn;
-import com.spire.presentation.packages.sprtea;
-import com.spire.presentation.packages.spryjn;
-import com.spire.presentation.packages.sprznp;
-import com.spire.presentation.packages.sprzsp;
-
 @sprtea
-public class sprbxn
-extends sprmvn {
-    @sprtea
-    public static sprzsp cfr_renamed_3;
-    private static final byte cfr_renamed_4 = 63;
+public class sprbxn extends sprmvn {
+   @sprtea
+   public static sprzsp spr_u201D_ = new sprzsp();
+   private static final byte spr_u2031_ = 63;
 
-    @Override
-    public void cfr_renamed_14843(spryjn arg0) {
-    }
+   @Override
+   public void spr_u2531__u2510_/* $VF was: spr┱┐ */(spryjn spryjn) {
+   }
 
-    @Override
-    public void cfr_renamed_14352(spryjn arg0) {
-        arg0.cfr_renamed_11835("<");
-    }
+   @Override
+   public void spr_u2328__u2510_/* $VF was: spr⌨┐ */(spryjn spryjn) {
+      spryjn.spr_u251D__u250B_/* $VF was: spr┝┋ */("<");
+   }
 
-    @Override
-    public void cfr_renamed_14365(spryjn arg0) {
-        arg0.cfr_renamed_11835(">");
-    }
+   @Override
+   public void spr_u2447__u2510_/* $VF was: spr⑇┐ */(spryjn spryjn) {
+      spryjn.spr_u251D__u250B_/* $VF was: spr┝┋ */(">");
+   }
 
-    static {
-        int n;
-        cfr_renamed_3 = new sprzsp();
-        int n2 = n = 32;
-        while (n2 <= 126) {
-            int n3 = n;
-            cfr_renamed_3.cfr_renamed_825(n3, n3);
-            cfr_renamed_3.cfr_renamed_825(n + 61440, n++);
-            n2 = n;
-        }
-        int n4 = n = 161;
-        while (n4 <= 254) {
-            if (n != 240) {
-                int n5 = n;
-                cfr_renamed_3.cfr_renamed_825(n5, n5);
-                cfr_renamed_3.cfr_renamed_825(n + 61440, n);
-            }
-            n4 = ++n;
-        }
-    }
+   static {
+      int i;
+      for (int k = i = 32; k <= 126; k = i) {
+         spr_u201D_.spr_u257D__u2020_/* $VF was: spr╽† */(i, i);
+         spr_u201D_.spr_u257D__u2020_/* $VF was: spr╽† */(i + 61440, i++);
+      }
 
-    /*
-     * WARNING - void declaration
-     */
-    @Override
-    public void cfr_renamed_14838(int n, int n2, spryjn spryjn2) {
-        void arg1;
-        void arg2;
-        arg2.cfr_renamed_11835(new String(sprznp.cfr_renamed_14859(sprbxn.cfr_renamed_14860((int)arg1))));
-    }
+      for (int j = i = 161; j <= 254; j = ++i) {
+         if (i != 240) {
+            spr_u201D_.spr_u257D__u2020_/* $VF was: spr╽† */(i, i);
+            spr_u201D_.spr_u257D__u2020_/* $VF was: spr╽† */(i + 61440, i);
+         }
+      }
+   }
 
-    private static /* synthetic */ byte cfr_renamed_14860(int arg0) {
-        int n = cfr_renamed_3.cfr_renamed_576(arg0);
-        if (sprzsp.cfr_renamed_14861(n)) {
+   @Override
+   public void spr_u2507__u250D_/* $VF was: spr┇┍ */(int i, int j, spryjn spryjn) {
+      spryjn.spr_u251D__u250B_/* $VF was: spr┝┋ */(new String(sprznp.spr_u2546__u252A_/* $VF was: spr╆┪ */(spr_u2019__u2510_/* $VF was: spr’┐ */(j))));
+   }
+
+
+    private static  byte spr_u2019__u2510_(int arg0) {
+        int n = spr_u201D_.spr_u2534_(arg0);
+        if (sprzsp.spr_u2339__u2521_(n)) {
             return 63;
         }
         return (byte)n;
     }
 }
-

@@ -1,18 +1,10 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprkpk;
-import com.spire.presentation.packages.sprtpk;
-import com.spire.presentation.packages.sprwfl;
-
 public class sprazf {
-    public static void cfr_renamed_6413(byte[] arg0, byte[] arg1, byte[] arg2, int arg3, int arg4) {
-        sprwfl sprwfl2;
-        sprwfl sprwfl3 = sprwfl2 = new sprwfl(20);
-        sprwfl3.cfr_renamed_5535(true, new sprkpk(new sprtpk(arg0), arg1));
-        sprwfl3.cfr_renamed_505(arg2, arg3, arg4, arg2, arg3);
-    }
+   public static void spr_u25A1__u224B_/* $VF was: spr□≋ */(byte[] abyte, byte[] abyte1, byte[] abyte2, int i, int j) {
+      sprwfl sprwfl = new sprwfl(20);
+      boolean flag = true;
+      sprwfl.spr_u25A8__uFEFF__u2014_/* $VF was: spr▨﻿— */(true, new sprkpk(new sprtpk(abyte), abyte1));
+      sprwfl.spr_u257E__uFEFF__u2014_/* $VF was: spr╾﻿— */(abyte2, i, j, abyte2, i);
+   }
 }
-

@@ -1,20 +1,13 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprvgk;
+public class sprbfk extends sprvgk {
+   private static final long spr_u2031_ = -7895880961377691266L;
 
-public class sprbfk
-extends sprvgk {
-    private static final long cfr_renamed_4 = -7895880961377691266L;
+   public sprbfk(String s) {
+      super(s);
+   }
 
-    public sprbfk(String arg0) {
-        super(arg0);
-    }
-
-    public sprbfk(String arg0, Throwable arg1) {
-        super(arg0, arg1);
-    }
+   public sprbfk(String s, Throwable throwable) {
+      super(s, throwable);
+   }
 }
-

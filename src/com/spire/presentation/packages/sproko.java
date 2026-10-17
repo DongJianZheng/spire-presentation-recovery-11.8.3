@@ -1,28 +1,19 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprgeja;
-import com.spire.presentation.packages.sprqgp;
-import com.spire.presentation.packages.sprtea;
-import com.spire.presentation.packages.sprvko;
-
 @sprtea
-public class sproko
-extends sprvko {
-    @Override
-    public sprqgp cfr_renamed_16290(sprgeja arg0) {
-        sprqgp sprqgp2;
-        sprqgp sprqgp3 = sprqgp2 = new sprqgp();
-        sprgeja sprgeja2 = arg0;
-        sprqgp sprqgp4 = sprqgp2;
-        sprqgp4.cfr_renamed_13466(-arg0.cfr_renamed_9494().cfr_renamed_1980(), -arg0.cfr_renamed_9494().spr\u3181(), 1);
-        sprqgp4.cfr_renamed_13952(90.0f, 1);
-        sprqgp2.cfr_renamed_13466(sprgeja2.cfr_renamed_1452(), 0.0f, 1);
-        sprqgp3.cfr_renamed_13255(sprgeja2.cfr_renamed_1942() / arg0.cfr_renamed_1452(), arg0.cfr_renamed_1452() / arg0.cfr_renamed_1942(), 1);
-        sprqgp3.cfr_renamed_13466(arg0.cfr_renamed_9494().cfr_renamed_1980(), arg0.cfr_renamed_9494().spr\u3181(), 1);
-        return sprqgp3;
-    }
+public class sproko extends sprvko {
+   @Override
+   public sprqgp spr_u257C__u2518_/* $VF was: spr╼┘ */(sprgeja sprgeja) {
+      sprqgp sprqgp = new sprqgp();
+      sprqgp.spr_u2444__u2520_/* $VF was: spr⑄┠ */(-sprgeja.spr_u2528__u2502_/* $VF was: spr┨│ */().spr_u2546__uFEFF__u2014_/* $VF was: spr╆﻿— */(), -sprgeja.spr_u2528__u2502_/* $VF was: spr┨│ */().spr_u3181_(), 1);
+      sprqgp.spr_u2327__u2520_/* $VF was: spr⌧┠ */(90.0F, 1);
+      sprqgp.spr_u2444__u2520_/* $VF was: spr⑄┠ */(sprgeja.spr_u2525__uFEFF__u2014_/* $VF was: spr┥﻿— */(), 0.0F, 1);
+      sprqgp.spr_u2545__u2527_/* $VF was: spr╅┧ */(
+         sprgeja.spr_u222B__u00AC_/* $VF was: spr∫¬ */() / sprgeja.spr_u2525__uFEFF__u2014_/* $VF was: spr┥﻿— */(),
+         sprgeja.spr_u2525__uFEFF__u2014_/* $VF was: spr┥﻿— */() / sprgeja.spr_u222B__u00AC_/* $VF was: spr∫¬ */(),
+         1
+      );
+      sprqgp.spr_u2444__u2520_/* $VF was: spr⑄┠ */(sprgeja.spr_u2528__u2502_/* $VF was: spr┨│ */().spr_u2546__uFEFF__u2014_/* $VF was: spr╆﻿— */(), sprgeja.spr_u2528__u2502_/* $VF was: spr┨│ */().spr_u3181_(), 1);
+      return sprqgp;
+   }
 }
-

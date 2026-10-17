@@ -1,55 +1,37 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.spreya;
-import com.spire.presentation.packages.sprije;
-import com.spire.presentation.packages.sprkaq;
-import com.spire.presentation.packages.sprmfb;
-import com.spire.presentation.packages.sprnld;
-import com.spire.presentation.packages.sprpjd;
-import com.spire.presentation.packages.sprqhb;
-import com.spire.presentation.packages.spryn;
 import java.security.SecureRandom;
 
-public class sprzab
-extends sprqhb {
-    private sprnld cfr_renamed_2;
-    private SecureRandom cfr_renamed_3;
-    private spryn cfr_renamed_4;
+public class sprzab extends sprqhb {
+   private sprnld spr_u203C_;
+   private SecureRandom spr_u201D_;
+   private spryn spr_u2031_;
 
-    public sprzab cfr_renamed_1555(SecureRandom arg0) {
-        this.cfr_renamed_3 = arg0;
-        return this;
-    }
+   public sprzab spr_u2159__u2042_/* $VF was: spr⅙⁂ */(SecureRandom securerandom) {
+      this.spr_u201D_ = securerandom;
+      return this;
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprzab(sprije sprije2, spryn spryn2, sprnld sprnld2) {
-        void arg1;
-        void arg0;
-        sprzab sprzab2 = this;
-        super((sprije)arg0);
-        sprzab2.cfr_renamed_4 = arg1;
-        sprzab2.cfr_renamed_2 = sprnld2;
-    }
+   public sprzab(sprije sprije, spryn spryn, sprnld sprnld) {
+      super(sprije);
+      this.spr_u2031_ = spryn;
+      this.spr_u203C_ = sprnld;
+   }
 
-    /*
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    @Override
-    public spreya cfr_renamed_1534(sprije arg0, byte[] arg1) throws sprmfb {
-        this.cfr_renamed_4.cfr_renamed_1217(false, this.cfr_renamed_2);
-        try {
-            return new spreya(arg0, this.cfr_renamed_4.cfr_renamed_1579(arg1, 0, arg1.length));
-        }
-        catch (sprpjd sprpjd2) {
-            throw new sprmfb(new StringBuilder().insert(0, sprkaq.cfr_renamed_9("l\u0001x\ru\n9\u001bvOl\u0001n\u001dx\u001f9\u0004|\u0016#O")).append(sprpjd2.getMessage()).toString(), sprpjd2);
-        }
-    }
+   @Override
+   public spreya spr_u251C_/* $VF was: spr├ */(sprije sprije, byte[] abyte) throws sprmfb {
+      this.spr_u2031_.spr_u2510_/* $VF was: spr┐ */(false, this.spr_u203C_);
+
+      try {
+         return new spreya(sprije, this.spr_u2031_.spr_u2242__uFEFF__u2014_/* $VF was: spr≂﻿— */(abyte, 0, abyte.length));
+      } catch (sprpjd sprpjd) {
+         throw new sprmfb(
+            new StringBuilder()
+               .insert(0, sprkaq.spr_u2156__u201C_/* $VF was: spr⅖“ */("l\u0001x\ru\n9\u001bvOl\u0001n\u001dx\u001f9\u0004|\u0016#O"))
+               .append(sprpjd.getMessage())
+               .toString(),
+            sprpjd
+         );
+      }
+   }
 }
-

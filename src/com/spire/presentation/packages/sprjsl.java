@@ -1,52 +1,27 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprhql;
-import com.spire.presentation.packages.sprjvm;
-import com.spire.presentation.packages.sprkx;
-import com.spire.presentation.packages.sprlyl;
-import com.spire.presentation.packages.sprme;
-import com.spire.presentation.packages.sprotm;
-import com.spire.presentation.packages.sprqp;
-import com.spire.presentation.packages.sprrol;
-import com.spire.presentation.packages.sprsu;
-import com.spire.presentation.packages.sprvye;
 import java.io.ByteArrayInputStream;
 import java.io.IOException;
 import java.io.InputStream;
 
-public class sprjsl
-extends sprvye {
-    /*
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    public sprhql cfr_renamed_10816(sprkx arg0) throws sprlyl {
-        try {
-            sprotm sprotm2 = new sprotm((sprqp)this.cfr_renamed_4.cfr_renamed_697(16));
-            sprjvm sprjvm2 = sprotm2.cfr_renamed_2589();
-            sprsu sprsu2 = arg0.cfr_renamed_5279(sprotm2.cfr_renamed_4187());
-            sprme sprme2 = (sprme)sprjvm2.cfr_renamed_697(4);
-            return new sprhql(sprjvm2.cfr_renamed_696(), sprsu2.cfr_renamed_1447(sprme2.cfr_renamed_698()));
-        }
-        catch (IOException iOException) {
-            throw new sprlyl(sprrol.cfr_renamed_9("@@Lwjjy{``g/{jhk`an/j`d\u007f{jz|lk)lfa}jg{'"), iOException);
-        }
-    }
+public class sprjsl extends sprvye {
+   public sprhql spr_u2511__u246B_/* $VF was: spr┑⑫ */(sprkx sprkx) throws sprlyl {
+      try {
+         sprotm sprotm;
+         sprjvm sprjvm = (sprotm = new sprotm((sprqp)this.spr_u2031_.spr_u2591__u222B_/* $VF was: spr░∫ */(16))).spr_u2579__u21C6_/* $VF was: spr╹⇆ */();
+         sprsu sprsu = sprkx.spr_u2013__u00AC_/* $VF was: spr–¬ */(sprotm.spr_u2159__u21C6_/* $VF was: spr⅙⇆ */());
+         sprme sprme = (sprme)sprjvm.spr_u2591__u222B_/* $VF was: spr░∫ */(4);
+         return new sprhql(sprjvm.spr_u322C__u20DD__uFEFF__u2014_/* $VF was: spr㈬⃝﻿— */(), sprsu.spr_u2508_/* $VF was: spr┈ */(sprme.spr_u2578__uFEFF__u2014_/* $VF was: spr╸﻿— */()));
+      } catch (IOException ioexception) {
+         throw new sprlyl(sprrol.spr_u2156__u201C_/* $VF was: spr⅖“ */("@@Lwjjy{``g/{jhk`an/j`d\u007f{jz|lk)lfa}jg{'"), ioexception);
+      }
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprjsl(byte[] byArray) throws sprlyl {
-        this(new ByteArrayInputStream((byte[])arg0));
-        void arg0;
-    }
+   public sprjsl(byte[] abyte) throws sprlyl {
+      this(new ByteArrayInputStream(abyte));
+   }
 
-    public sprjsl(InputStream arg0) throws sprlyl {
-        super(arg0);
-    }
+   public sprjsl(InputStream inputstream) throws sprlyl {
+      super(inputstream);
+   }
 }
-

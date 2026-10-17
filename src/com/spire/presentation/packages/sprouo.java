@@ -1,194 +1,191 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprhcea;
-import com.spire.presentation.packages.sprjto;
-import com.spire.presentation.packages.sprtaca;
-import com.spire.presentation.packages.sprtea;
-import com.spire.presentation.packages.sprtvp;
-
 @sprtea
-public class sprouo
-extends sprjto {
-    private static String[] cfr_renamed_119;
-    private static String[] cfr_renamed_91;
-    private static String[] cfr_renamed_0;
-    private static String[] cfr_renamed_1;
-    private static String[] cfr_renamed_2;
-    private static String[] cfr_renamed_3;
-    private static String[] cfr_renamed_4;
+public class sprouo extends sprjto {
+   private static String[] spr_u201C_;
+   private static String[] spr_u2018_;
+   private static String[] spr_u2020_;
+   private static String[] spr_u2026_;
+   private static String[] spr_u203C_;
+   private static String[] spr_u201D_;
+   private static String[] spr_u2031_;
 
-    @Override
-    public String cfr_renamed_17221() {
-        return sprtaca.cfr_renamed_9("\u0016\"\u0016");
-    }
+   @Override
+   public String spr_u251A__u251A_/* $VF was: spr┚┚ */() {
+      return sprtaca.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u0016\"\u0016");
+   }
 
-    @Override
-    public String cfr_renamed_17204() {
-        return sprhcea.cfr_renamed_9("!8!");
-    }
+   @Override
+   public String spr_u2535__u251A_/* $VF was: spr┵┚ */() {
+      return sprhcea.spr_u2156__u201C_/* $VF was: spr⅖“ */("!8!");
+   }
 
-    @Override
-    public String[] cfr_renamed_17203() {
-        return cfr_renamed_1;
-    }
+   @Override
+   public String[] spr_u2327__u2516_/* $VF was: spr⌧┖ */() {
+      return spr_u2026_;
+   }
 
-    @Override
-    public String[] cfr_renamed_17210() {
-        return cfr_renamed_2;
-    }
+   @Override
+   public String[] spr_u224C__u251A_/* $VF was: spr≌┚ */() {
+      return spr_u203C_;
+   }
 
-    @Override
-    @sprtea
-    public String cfr_renamed_17201() {
-        return "e";
-    }
+   @sprtea
+   @Override
+   public String spr_u2526__u251A_/* $VF was: spr┦┚ */() {
+      return "e";
+   }
 
-    @Override
-    @sprtea
-    public String cfr_renamed_17187(boolean arg0) {
-        return sprtaca.cfr_renamed_9("=S5Y");
-    }
+   @sprtea
+   @Override
+   public String spr_u2502__u2516_/* $VF was: spr│┖ */(boolean i) {
+      return sprtaca.spr_u2156__u201C_/* $VF was: spr⅖“ */("=S5Y");
+   }
 
-    @Override
-    @sprtea
-    public void cfr_renamed_16916(StringBuilder arg0, int arg1, boolean arg2, boolean arg3, boolean arg4, boolean arg5, boolean arg6, sprtvp arg7, int arg8) {
-        boolean bl;
-        String string;
-        if (arg1 == 1 && !arg3 && arg2) {
-            this.cfr_renamed_17195(arg0, sprhcea.cfr_renamed_9("b8l"), true);
-            return;
-        }
-        String string2 = cfr_renamed_119[arg1 - 1];
-        if (arg2) {
-            string = string2;
-            bl = arg2;
-        } else {
-            string = cfr_renamed_91[arg1 - 1];
-            bl = arg2;
-        }
-        this.cfr_renamed_17195(arg0, string, bl);
-    }
+   @sprtea
+   @Override
+   public void spr_u2122__u2516_/* $VF was: spr™┖ */(StringBuilder stringbuilder, int i, boolean j, boolean k, boolean l, boolean i1, boolean j1, sprtvp sprtvp, int k1) {
+      if (i == 1 && !k && j) {
+         this.spr_u2243__u2516_/* $VF was: spr≃┖ */(stringbuilder, sprhcea.spr_u2156__u201C_/* $VF was: spr⅖“ */("b8l"), true);
+      } else {
+         String s = spr_u201C_[i - 1];
+         String s1;
+         boolean flag;
+         if (j) {
+            s1 = s;
+            flag = (boolean)j;
+         } else {
+            s1 = spr_u2018_[i - 1];
+            flag = (boolean)j;
+         }
 
-    @Override
-    public String[] cfr_renamed_17212() {
-        return cfr_renamed_4;
-    }
+         this.spr_u2243__u2516_/* $VF was: spr≃┖ */(stringbuilder, s1, flag);
+      }
+   }
 
-    @Override
-    @sprtea
-    public String cfr_renamed_17196(int arg0, boolean arg1, int arg2, sprtvp arg3) {
-        return cfr_renamed_0[arg0 - 1];
-    }
+   @Override
+   public String[] spr_u2529__u251A_/* $VF was: spr┩┚ */() {
+      return spr_u2031_;
+   }
 
-    static {
-        String[] stringArray = new String[19];
-        stringArray[0] = sprtaca.cfr_renamed_9("2[");
-        stringArray[1] = sprhcea.cfr_renamed_9("9n4r");
-        stringArray[2] = sprtaca.cfr_renamed_9("3D\u00adE");
-        stringArray[3] = sprhcea.cfr_renamed_9(",t<u/n");
-        stringArray[4] = sprtaca.cfr_renamed_9("U.X$Y");
-        stringArray[5] = sprhcea.cfr_renamed_9(".d4r");
-        stringArray[6] = sprtaca.cfr_renamed_9("4S3S");
-        stringArray[7] = sprhcea.cfr_renamed_9("2h)n");
-        stringArray[8] = sprtaca.cfr_renamed_9(")Y1S");
-        stringArray[9] = sprhcea.cfr_renamed_9("e8{");
-        stringArray[10] = sprtaca.cfr_renamed_9("(X=S");
-        stringArray[11] = sprhcea.cfr_renamed_9("9n'd");
-        stringArray[12] = sprtaca.cfr_renamed_9("B5S=S");
-        stringArray[13] = sprhcea.cfr_renamed_9("b<u2s'd");
-        stringArray[14] = sprtaca.cfr_renamed_9("6C.X=S");
-        stringArray[15] = sprhcea.cfr_renamed_9("e8{<r.d4r");
-        stringArray[16] = sprtaca.cfr_renamed_9("R\"L&E4S3S");
-        stringArray[17] = sprhcea.cfr_renamed_9("e8{2h)n");
-        stringArray[18] = sprtaca.cfr_renamed_9("#S=W)Y1S");
-        cfr_renamed_4 = stringArray;
-        String[] stringArray2 = new String[19];
-        stringArray2[0] = sprhcea.cfr_renamed_9("-s4l8h/n");
-        stringArray2[1] = sprtaca.cfr_renamed_9("E\"Q2X#Y");
-        stringArray2[2] = sprhcea.cfr_renamed_9(")d/b8h/n");
-        stringArray2[3] = sprtaca.cfr_renamed_9("6C&D3Y");
-        stringArray2[4] = sprhcea.cfr_renamed_9(",t4o)n");
-        stringArray2[5] = sprtaca.cfr_renamed_9("E\"N3Y");
-        stringArray2[6] = sprhcea.cfr_renamed_9(".\u00e8)h0n");
-        stringArray2[7] = sprtaca.cfr_renamed_9("(_3W1Y");
-        stringArray2[8] = sprhcea.cfr_renamed_9("3n3n");
-        stringArray2[9] = sprtaca.cfr_renamed_9("#\u00df$_*Y");
-        stringArray2[10] = sprhcea.cfr_renamed_9("e\u00b4b4l2!-s4l8h/n");
-        stringArray2[11] = sprtaca.cfr_renamed_9("#\u00df$_*YgE\"Q2X#Y");
-        stringArray2[12] = sprhcea.cfr_renamed_9("e\u00b4b4l2!)d/b8h/n");
-        stringArray2[13] = sprtaca.cfr_renamed_9("R\u00aeU.[(\u00166C&D3Y");
-        stringArray2[14] = sprhcea.cfr_renamed_9("e\u00b4b4l2!,t4o)n");
-        stringArray2[15] = sprtaca.cfr_renamed_9("#\u00df$_*YgE\"N3Y");
-        stringArray2[16] = sprhcea.cfr_renamed_9("e\u00b4b4l2!.\u00e8)h0n");
-        stringArray2[17] = sprtaca.cfr_renamed_9("R\u00aeU.[(\u0016(_3W1Y");
-        stringArray2[18] = sprhcea.cfr_renamed_9("e\u00b4b4l2!3n3n");
-        cfr_renamed_2 = stringArray2;
-        String[] stringArray3 = new String[8];
-        stringArray3[0] = sprtaca.cfr_renamed_9("@.X3S");
-        stringArray3[1] = sprhcea.cfr_renamed_9(")s4o)`");
-        stringArray3[2] = sprtaca.cfr_renamed_9("6C&D\"X3W");
-        stringArray3[3] = sprhcea.cfr_renamed_9("b4o,t8o)`");
-        stringArray3[4] = sprtaca.cfr_renamed_9("4S4E\"X3W");
-        stringArray3[5] = sprhcea.cfr_renamed_9("r8u8o)`");
-        stringArray3[6] = sprtaca.cfr_renamed_9("Y.B\"X3W");
-        stringArray3[7] = sprhcea.cfr_renamed_9("o2w8o)`");
-        cfr_renamed_1 = stringArray3;
-        String[] stringArray4 = new String[8];
-        stringArray4[0] = sprtaca.cfr_renamed_9("1_ \u00df4_*Y");
-        stringArray4[1] = sprhcea.cfr_renamed_9("u/h:\u00e8.h0n");
-        stringArray4[2] = sprtaca.cfr_renamed_9("6C&R5W \u00df4_*Y");
-        stringArray4[3] = sprhcea.cfr_renamed_9("p(h3p(`:\u00e8.h0n");
-        stringArray4[4] = sprtaca.cfr_renamed_9("4S?W \u00df4_*Y");
-        stringArray4[5] = sprhcea.cfr_renamed_9(".d-u(`:\u00e8.h0n");
-        stringArray4[6] = sprtaca.cfr_renamed_9("(U3W \u00df4_*Y");
-        stringArray4[7] = sprhcea.cfr_renamed_9("3n3`:\u00e8.h0n");
-        cfr_renamed_3 = stringArray4;
-        String[] stringArray5 = new String[9];
-        stringArray5[0] = sprtaca.cfr_renamed_9("U\"X3Y");
-        stringArray5[1] = sprhcea.cfr_renamed_9("9t'd3u2r");
-        stringArray5[2] = sprtaca.cfr_renamed_9("B5S=S)B(E");
-        stringArray5[3] = sprhcea.cfr_renamed_9(",t<u/n>d3u2r");
-        stringArray5[4] = sprtaca.cfr_renamed_9("6C.X/S)B(E");
-        stringArray5[5] = sprhcea.cfr_renamed_9(".d4r>d3u2r");
-        stringArray5[6] = sprtaca.cfr_renamed_9("4S3S$S)B(E");
-        stringArray5[7] = sprhcea.cfr_renamed_9("2h)n>d3u2r");
-        stringArray5[8] = sprtaca.cfr_renamed_9(")Y1S$S)B(E");
-        cfr_renamed_119 = stringArray5;
-        String[] stringArray6 = new String[9];
-        stringArray6[0] = sprhcea.cfr_renamed_9("b8o)\u00e8.h0n");
-        stringArray6[1] = sprtaca.cfr_renamed_9("R2U\"X3\u00df4_*Y");
-        stringArray6[2] = sprhcea.cfr_renamed_9(")s4b8o)\u00e8.h0n");
-        stringArray6[3] = sprtaca.cfr_renamed_9("G2W#D.Q\"X3\u00df4_*Y");
-        stringArray6[4] = sprhcea.cfr_renamed_9("p(h3f8o)\u00e8.h0n");
-        stringArray6[5] = sprtaca.cfr_renamed_9("E\"_4U\"X3\u00df4_*Y");
-        stringArray6[6] = sprhcea.cfr_renamed_9(".d-u4f8o)\u00e8.h0n");
-        stringArray6[7] = sprtaca.cfr_renamed_9("Y$B.Q\"X3\u00df4_*Y");
-        stringArray6[8] = sprhcea.cfr_renamed_9("3n3f8o)\u00e8.h0n");
-        cfr_renamed_91 = stringArray6;
-        String[] stringArray7 = new String[3];
-        stringArray7[0] = sprtaca.cfr_renamed_9("[.Z");
-        stringArray7[1] = sprhcea.cfr_renamed_9("0h1i\u00ben");
-        stringArray7[2] = sprtaca.cfr_renamed_9("%_+_\u00a4Y");
-        cfr_renamed_0 = stringArray7;
-    }
+   @sprtea
+   @Override
+   public String spr_u233A__u2516_/* $VF was: spr⌺┖ */(int i, boolean j, int k, sprtvp sprtvp) {
+      return spr_u2020_[i - 1];
+   }
 
-    @Override
-    public String cfr_renamed_17211() {
-        return sprhcea.cfr_renamed_9("\u00e8.h0n");
-    }
+   static {
+      String[] astring = new String[19];
+      boolean flag = true;
+      astring[0] = sprtaca.spr_u2156__u201C_/* $VF was: spr⅖“ */("2[");
+      astring[1] = sprhcea.spr_u2156__u201C_/* $VF was: spr⅖“ */("9n4r");
+      astring[2] = sprtaca.spr_u2156__u201C_/* $VF was: spr⅖“ */("3D\u00adE");
+      astring[3] = sprhcea.spr_u2156__u201C_/* $VF was: spr⅖“ */(",t<u/n");
+      astring[4] = sprtaca.spr_u2156__u201C_/* $VF was: spr⅖“ */("U.X$Y");
+      astring[5] = sprhcea.spr_u2156__u201C_/* $VF was: spr⅖“ */(".d4r");
+      astring[6] = sprtaca.spr_u2156__u201C_/* $VF was: spr⅖“ */("4S3S");
+      astring[7] = sprhcea.spr_u2156__u201C_/* $VF was: spr⅖“ */("2h)n");
+      astring[8] = sprtaca.spr_u2156__u201C_/* $VF was: spr⅖“ */(")Y1S");
+      astring[9] = sprhcea.spr_u2156__u201C_/* $VF was: spr⅖“ */("e8{");
+      astring[10] = sprtaca.spr_u2156__u201C_/* $VF was: spr⅖“ */("(X=S");
+      astring[11] = sprhcea.spr_u2156__u201C_/* $VF was: spr⅖“ */("9n'd");
+      astring[12] = sprtaca.spr_u2156__u201C_/* $VF was: spr⅖“ */("B5S=S");
+      astring[13] = sprhcea.spr_u2156__u201C_/* $VF was: spr⅖“ */("b<u2s'd");
+      astring[14] = sprtaca.spr_u2156__u201C_/* $VF was: spr⅖“ */("6C.X=S");
+      astring[15] = sprhcea.spr_u2156__u201C_/* $VF was: spr⅖“ */("e8{<r.d4r");
+      astring[16] = sprtaca.spr_u2156__u201C_/* $VF was: spr⅖“ */("R\"L&E4S3S");
+      astring[17] = sprhcea.spr_u2156__u201C_/* $VF was: spr⅖“ */("e8{2h)n");
+      astring[18] = sprtaca.spr_u2156__u201C_/* $VF was: spr⅖“ */("#S=W)Y1S");
+      spr_u2031_ = astring;
+      astring = new String[19];
+      flag = true;
+      astring[0] = sprhcea.spr_u2156__u201C_/* $VF was: spr⅖“ */("-s4l8h/n");
+      astring[1] = sprtaca.spr_u2156__u201C_/* $VF was: spr⅖“ */("E\"Q2X#Y");
+      astring[2] = sprhcea.spr_u2156__u201C_/* $VF was: spr⅖“ */(")d/b8h/n");
+      astring[3] = sprtaca.spr_u2156__u201C_/* $VF was: spr⅖“ */("6C&D3Y");
+      astring[4] = sprhcea.spr_u2156__u201C_/* $VF was: spr⅖“ */(",t4o)n");
+      astring[5] = sprtaca.spr_u2156__u201C_/* $VF was: spr⅖“ */("E\"N3Y");
+      astring[6] = sprhcea.spr_u2156__u201C_/* $VF was: spr⅖“ */(".è)h0n");
+      astring[7] = sprtaca.spr_u2156__u201C_/* $VF was: spr⅖“ */("(_3W1Y");
+      astring[8] = sprhcea.spr_u2156__u201C_/* $VF was: spr⅖“ */("3n3n");
+      astring[9] = sprtaca.spr_u2156__u201C_/* $VF was: spr⅖“ */("#ß$_*Y");
+      astring[10] = sprhcea.spr_u2156__u201C_/* $VF was: spr⅖“ */("e´b4l2!-s4l8h/n");
+      astring[11] = sprtaca.spr_u2156__u201C_/* $VF was: spr⅖“ */("#ß$_*YgE\"Q2X#Y");
+      astring[12] = sprhcea.spr_u2156__u201C_/* $VF was: spr⅖“ */("e´b4l2!)d/b8h/n");
+      astring[13] = sprtaca.spr_u2156__u201C_/* $VF was: spr⅖“ */("R®U.[(\u00166C&D3Y");
+      astring[14] = sprhcea.spr_u2156__u201C_/* $VF was: spr⅖“ */("e´b4l2!,t4o)n");
+      astring[15] = sprtaca.spr_u2156__u201C_/* $VF was: spr⅖“ */("#ß$_*YgE\"N3Y");
+      astring[16] = sprhcea.spr_u2156__u201C_/* $VF was: spr⅖“ */("e´b4l2!.è)h0n");
+      astring[17] = sprtaca.spr_u2156__u201C_/* $VF was: spr⅖“ */("R®U.[(\u0016(_3W1Y");
+      astring[18] = sprhcea.spr_u2156__u201C_/* $VF was: spr⅖“ */("e´b4l2!3n3n");
+      spr_u203C_ = astring;
+      astring = new String[8];
+      flag = true;
+      astring[0] = sprtaca.spr_u2156__u201C_/* $VF was: spr⅖“ */("@.X3S");
+      astring[1] = sprhcea.spr_u2156__u201C_/* $VF was: spr⅖“ */(")s4o)`");
+      astring[2] = sprtaca.spr_u2156__u201C_/* $VF was: spr⅖“ */("6C&D\"X3W");
+      astring[3] = sprhcea.spr_u2156__u201C_/* $VF was: spr⅖“ */("b4o,t8o)`");
+      astring[4] = sprtaca.spr_u2156__u201C_/* $VF was: spr⅖“ */("4S4E\"X3W");
+      astring[5] = sprhcea.spr_u2156__u201C_/* $VF was: spr⅖“ */("r8u8o)`");
+      astring[6] = sprtaca.spr_u2156__u201C_/* $VF was: spr⅖“ */("Y.B\"X3W");
+      astring[7] = sprhcea.spr_u2156__u201C_/* $VF was: spr⅖“ */("o2w8o)`");
+      spr_u2026_ = astring;
+      astring = new String[8];
+      flag = true;
+      astring[0] = sprtaca.spr_u2156__u201C_/* $VF was: spr⅖“ */("1_ ß4_*Y");
+      astring[1] = sprhcea.spr_u2156__u201C_/* $VF was: spr⅖“ */("u/h:è.h0n");
+      astring[2] = sprtaca.spr_u2156__u201C_/* $VF was: spr⅖“ */("6C&R5W ß4_*Y");
+      astring[3] = sprhcea.spr_u2156__u201C_/* $VF was: spr⅖“ */("p(h3p(`:è.h0n");
+      astring[4] = sprtaca.spr_u2156__u201C_/* $VF was: spr⅖“ */("4S?W ß4_*Y");
+      astring[5] = sprhcea.spr_u2156__u201C_/* $VF was: spr⅖“ */(".d-u(`:è.h0n");
+      astring[6] = sprtaca.spr_u2156__u201C_/* $VF was: spr⅖“ */("(U3W ß4_*Y");
+      astring[7] = sprhcea.spr_u2156__u201C_/* $VF was: spr⅖“ */("3n3`:è.h0n");
+      spr_u201D_ = astring;
+      astring = new String[9];
+      flag = true;
+      astring[0] = sprtaca.spr_u2156__u201C_/* $VF was: spr⅖“ */("U\"X3Y");
+      astring[1] = sprhcea.spr_u2156__u201C_/* $VF was: spr⅖“ */("9t'd3u2r");
+      astring[2] = sprtaca.spr_u2156__u201C_/* $VF was: spr⅖“ */("B5S=S)B(E");
+      astring[3] = sprhcea.spr_u2156__u201C_/* $VF was: spr⅖“ */(",t<u/n>d3u2r");
+      astring[4] = sprtaca.spr_u2156__u201C_/* $VF was: spr⅖“ */("6C.X/S)B(E");
+      astring[5] = sprhcea.spr_u2156__u201C_/* $VF was: spr⅖“ */(".d4r>d3u2r");
+      astring[6] = sprtaca.spr_u2156__u201C_/* $VF was: spr⅖“ */("4S3S$S)B(E");
+      astring[7] = sprhcea.spr_u2156__u201C_/* $VF was: spr⅖“ */("2h)n>d3u2r");
+      astring[8] = sprtaca.spr_u2156__u201C_/* $VF was: spr⅖“ */(")Y1S$S)B(E");
+      spr_u201C_ = astring;
+      astring = new String[9];
+      flag = true;
+      astring[0] = sprhcea.spr_u2156__u201C_/* $VF was: spr⅖“ */("b8o)è.h0n");
+      astring[1] = sprtaca.spr_u2156__u201C_/* $VF was: spr⅖“ */("R2U\"X3ß4_*Y");
+      astring[2] = sprhcea.spr_u2156__u201C_/* $VF was: spr⅖“ */(")s4b8o)è.h0n");
+      astring[3] = sprtaca.spr_u2156__u201C_/* $VF was: spr⅖“ */("G2W#D.Q\"X3ß4_*Y");
+      astring[4] = sprhcea.spr_u2156__u201C_/* $VF was: spr⅖“ */("p(h3f8o)è.h0n");
+      astring[5] = sprtaca.spr_u2156__u201C_/* $VF was: spr⅖“ */("E\"_4U\"X3ß4_*Y");
+      astring[6] = sprhcea.spr_u2156__u201C_/* $VF was: spr⅖“ */(".d-u4f8o)è.h0n");
+      astring[7] = sprtaca.spr_u2156__u201C_/* $VF was: spr⅖“ */("Y$B.Q\"X3ß4_*Y");
+      astring[8] = sprhcea.spr_u2156__u201C_/* $VF was: spr⅖“ */("3n3f8o)è.h0n");
+      spr_u2018_ = astring;
+      astring = new String[3];
+      flag = true;
+      astring[0] = sprtaca.spr_u2156__u201C_/* $VF was: spr⅖“ */("[.Z");
+      astring[1] = sprhcea.spr_u2156__u201C_/* $VF was: spr⅖“ */("0h1i¾n");
+      astring[2] = sprtaca.spr_u2156__u201C_/* $VF was: spr⅖“ */("%_+_¤Y");
+      spr_u2020_ = astring;
+   }
 
-    @Override
-    public String[] cfr_renamed_17208() {
-        return cfr_renamed_3;
-    }
+   @Override
+   public String spr_u250E__u2516_/* $VF was: spr┎┖ */() {
+      return sprhcea.spr_u2156__u201C_/* $VF was: spr⅖“ */("è.h0n");
+   }
 
-    @Override
-    @sprtea
-    public boolean cfr_renamed_17193() {
-        return false;
-    }
+   @Override
+   public String[] spr_u2543__u2516_/* $VF was: spr╃┖ */() {
+      return spr_u201D_;
+   }
+
+   @sprtea
+   @Override
+   public boolean spr_u2517__u251A_/* $VF was: spr┗┚ */() {
+      return false;
+   }
 }
-

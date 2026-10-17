@@ -1,390 +1,300 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprpbg;
 import java.security.SecureRandom;
 
-public class sprvvf
-extends sprpbg {
-    public int cfr_renamed_3;
+public class sprvvf extends sprpbg {
+   public int spr_u201D_;
 
-    /*
-     * WARNING - void declaration
-     */
-    public void cfr_renamed_6601(int n) {
-        void arg0;
-        sprvvf sprvvf2 = this;
-        sprvvf2.cfr_renamed_3 = arg0 & 7;
-        sprvvf2.cfr_renamed_4 = n >>> 3;
-    }
+   public void spr_u2447__u224C_/* $VF was: spr⑇≌ */(int i) {
+      this.spr_u201D_ = i & 7;
+      this.spr_u2031_ = i >>> 3;
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprvvf(sprpbg sprpbg2) {
-        super((sprpbg)arg0);
-        void arg0;
-        this.cfr_renamed_3 = 0;
-    }
+   public sprvvf(sprpbg sprpbg) {
+      super(sprpbg);
+      this.spr_u201D_ = 0;
+   }
 
-    @Override
-    public void cfr_renamed_6602(long arg0) {
-        if (this.cfr_renamed_3 == 0) {
-            super.cfr_renamed_6602(arg0);
-            return;
-        }
-        sprvvf sprvvf2 = this;
-        int n = sprvvf2.cfr_renamed_3;
-        int n2 = sprvvf2.cfr_renamed_4;
-        n[n2] = n[n2] ^ arg0 << (this.cfr_renamed_3 << 3);
-        int n3 = sprvvf2.cfr_renamed_3;
-        int n4 = this.cfr_renamed_4 + 1;
-        n3[n4] = n3[n4] ^ arg0 >>> (8 - this.cfr_renamed_3 << 3);
-    }
+   @Override
+   public void spr_u203C__u224C_/* $VF was: spr‼≌ */(long i) {
+      if (this.spr_u201D_ == 0) {
+         super.spr_u203C__u224C_/* $VF was: spr‼≌ */(i);
+      } else {
+         super.spr_u201D_[this.spr_u2031_] = super.spr_u201D_[this.spr_u2031_] ^ i << (this.spr_u201D_ << 3);
+         super.spr_u201D_[this.spr_u2031_ + 1] = super.spr_u201D_[this.spr_u2031_ + 1] ^ i >>> (8 - this.spr_u201D_ << 3);
+      }
+   }
 
-    @Override
-    public long cfr_renamed_1397() {
-        if (this.cfr_renamed_3 == 0) {
-            sprvvf sprvvf2 = this;
-            return (long)sprvvf2.cfr_renamed_3[sprvvf2.cfr_renamed_4];
-        }
-        sprvvf sprvvf3 = this;
-        sprvvf sprvvf4 = this;
-        return (long)(sprvvf3.cfr_renamed_3[sprvvf3.cfr_renamed_4] >>> (this.cfr_renamed_3 << 3) | sprvvf4.cfr_renamed_3[sprvvf4.cfr_renamed_4 + 1] << (8 - this.cfr_renamed_3 << 3));
-    }
+   @Override
+   public long spr_u2500_/* $VF was: spr─ */() {
+      return this.spr_u201D_ == 0 ? super.spr_u201D_[this.spr_u2031_] : super.spr_u201D_[this.spr_u2031_] >>> (this.spr_u201D_ << 3) | super.spr_u201D_[this.spr_u2031_ + 1] << (8 - this.spr_u201D_ << 3);
+   }
 
-    public void cfr_renamed_6603(int arg0, long arg1, long arg2) {
-        int n = arg0 + this.cfr_renamed_3 + (this.cfr_renamed_4 << 3);
-        int n2 = n >>> 3;
-        sprvvf sprvvf2 = this;
-        int n3 = sprvvf2.cfr_renamed_3;
-        int n4 = n2;
-        n3[n4] = n3[n4] & ((arg1 & 0xFFL) << ((n &= 7) << 3) | 255L << (n << 3) ^ 0xFFFFFFFFFFFFFFFFL);
-        int n5 = sprvvf2.cfr_renamed_3;
-        int n6 = n2;
-        n5[n6] = n5[n6] ^ (arg2 & 0xFFL) << (n << 3);
-    }
+   public void spr_u201D__u2247_/* $VF was: spr”≇ */(int i, long j, long k) {
+      int l;
+      int i1 = (l = i + this.spr_u201D_ + (this.spr_u2031_ << 3)) >>> 3;
+      l &= 7;
+      super.spr_u201D_[i1] = super.spr_u201D_[i1] & ((j & 255L) << (l << 3) | ~(255L << (l << 3)));
+      super.spr_u201D_[i1] = super.spr_u201D_[i1] ^ (k & 255L) << (l << 3);
+   }
 
-    public long cfr_renamed_6604(int arg0) {
-        if ((arg0 += this.cfr_renamed_4) >= ((int)this.cfr_renamed_3).length) {
-            return 0L;
-        }
-        if (this.cfr_renamed_3 == 0) {
-            return (long)this.cfr_renamed_3[arg0];
-        }
-        if (arg0 == ((int)this.cfr_renamed_3).length - 1) {
-            return (long)(this.cfr_renamed_3[arg0] >>> (this.cfr_renamed_3 << 3));
-        }
-        return (long)(this.cfr_renamed_3[arg0] >>> (this.cfr_renamed_3 << 3) | this.cfr_renamed_3[arg0 + 1] << (8 - this.cfr_renamed_3 << 3));
-    }
+   public long spr_uFE3B__u224C_/* $VF was: spr︻≌ */(int i) {
+      if ((i = i + this.spr_u2031_) >= super.spr_u201D_.length) {
+         return 0L;
+      } else if (this.spr_u201D_ == 0) {
+         return super.spr_u201D_[i];
+      } else {
+         return i == super.spr_u201D_.length - 1 ? super.spr_u201D_[i] >>> (this.spr_u201D_ << 3) : super.spr_u201D_[i] >>> (this.spr_u201D_ << 3) | super.spr_u201D_[i + 1] << (8 - this.spr_u201D_ << 3);
+      }
+   }
 
-    @Override
-    public void cfr_renamed_6605() {
-        sprvvf sprvvf2 = this;
-        sprvvf2.cfr_renamed_4 = 0;
-        sprvvf2.cfr_renamed_3 = 0;
-    }
+   @Override
+   public void spr_u250C__u2247_/* $VF was: spr┌≇ */() {
+      this.spr_u2031_ = 0;
+      this.spr_u201D_ = 0;
+   }
 
-    public int cfr_renamed_6606(byte[] arg0, int arg1, int arg2) {
-        int n;
-        int n2 = n = 0;
-        while (n2 < arg2) {
-            sprvvf sprvvf2 = this;
-            arg0[arg1++] = (byte)(sprvvf2.cfr_renamed_3[sprvvf2.cfr_renamed_4] >>> (this.cfr_renamed_3++ << 3));
-            if (this.cfr_renamed_3 == 8) {
-                this.cfr_renamed_3 = 0;
-                ++this.cfr_renamed_4;
-            }
-            n2 = ++n;
-        }
-        return arg1;
-    }
+   public int spr_u322B__u20E1__u224C_/* $VF was: spr㈫⃡≌ */(byte[] abyte, int i, int j) {
+      int k;
+      for (int l = k = 0; l < j; l = ++k) {
+         abyte[i++] = (byte)(super.spr_u201D_[this.spr_u2031_] >>> (this.spr_u201D_++ << 3));
+         if (this.spr_u201D_ == 8) {
+            this.spr_u201D_ = 0;
+            this.spr_u2031_++;
+         }
+      }
 
-    public void cfr_renamed_6607(int arg0, SecureRandom arg1, int arg2) {
-        byte[] byArray = new byte[arg2];
-        arg1.nextBytes(byArray);
-        this.cfr_renamed_6608(arg0, byArray, 0, byArray.length);
-    }
+      return i;
+   }
 
-    @Override
-    public void cfr_renamed_6609(int arg0, int arg1) {
-        if (this.cfr_renamed_3 == 0) {
-            super.cfr_renamed_6609(arg0, arg1);
-            return;
-        }
-        sprvvf sprvvf2 = this;
-        int n = this.cfr_renamed_3;
-        int n2 = sprvvf2.cfr_renamed_4 + arg0;
-        n[n2] = n[n2] & -1L >>> (8 - this.cfr_renamed_3 << 3);
-        super.cfr_renamed_6609(arg0 + 1, arg1);
-        int n3 = this.cfr_renamed_3;
-        int n4 = this.cfr_renamed_4 + arg1 + 1;
-        n3[n4] = n3[n4] & -1L << (this.cfr_renamed_3 << 3);
-    }
+   public void spr_u2449__u224C_/* $VF was: spr⑉≌ */(int i, SecureRandom securerandom, int j) {
+      byte[] abyte1 = new byte[j];
+      boolean flag = true;
+      byte[] abyte = abyte1;
+      securerandom.nextBytes(abyte);
+      this.spr_u25A4__u224C_/* $VF was: spr▤≌ */(i, abyte, 0, abyte.length);
+   }
 
-    public void cfr_renamed_6610(int arg0) {
-        sprvvf sprvvf2 = this;
-        int n = sprvvf2.cfr_renamed_3;
-        int n2 = sprvvf2.cfr_renamed_4;
-        n[n2] = n[n2] ^ ((long)arg0 & 0xFFL) << (this.cfr_renamed_3 << 3);
-    }
+   @Override
+   public void spr_u2594__u224C_/* $VF was: spr▔≌ */(int i, int j) {
+      if (this.spr_u201D_ == 0) {
+         super.spr_u2594__u224C_/* $VF was: spr▔≌ */(i, j);
+      } else {
+         super.spr_u201D_[this.spr_u2031_ + i] = super.spr_u201D_[this.spr_u2031_ + i] & -1L >>> (8 - this.spr_u201D_ << 3);
+         super.spr_u2594__u224C_/* $VF was: spr▔≌ */(i + 1, j);
+         super.spr_u201D_[this.spr_u2031_ + j + 1] = super.spr_u201D_[this.spr_u2031_ + j + 1] & -1L << (this.spr_u201D_ << 3);
+      }
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public void cfr_renamed_6611(sprvvf sprvvf2) {
-        void arg0;
-        sprvvf sprvvf3 = this;
-        void v1 = arg0;
-        this.cfr_renamed_3 = v1.cfr_renamed_3;
-        sprvvf3.cfr_renamed_4 = v1.cfr_renamed_4;
-        sprvvf3.cfr_renamed_3 = sprvvf2.cfr_renamed_3;
-    }
+   public void spr_u2503__u2247_/* $VF was: spr┃≇ */(int i) {
+      super.spr_u201D_[this.spr_u2031_] = super.spr_u201D_[this.spr_u2031_] ^ (i & 255L) << (this.spr_u201D_ << 3);
+   }
 
-    @Override
-    public void cfr_renamed_6612(sprpbg arg0, int arg1, long arg2) {
-        int n;
-        if (this.cfr_renamed_3 == 0) {
-            super.cfr_renamed_6612(arg0, arg1, arg2);
-            return;
-        }
-        int n2 = this.cfr_renamed_4;
-        int n3 = arg0.cfr_renamed_4;
-        int n4 = this.cfr_renamed_3 << 3;
-        int n5 = 8 - this.cfr_renamed_3 << 3;
-        int n6 = n = 0;
-        while (n6 < arg1) {
-            long l = arg0.cfr_renamed_3[n3] & arg2;
-            ++n3;
-            long l2 = l;
-            int n7 = this.cfr_renamed_3;
-            int n8 = n2++;
-            n7[n8] = n7[n8] ^ l2 << n4;
-            int n9 = this.cfr_renamed_3;
-            int n10 = n2;
-            n9[n10] = n9[n10] ^ l2 >>> n5;
-            n6 = ++n;
-        }
-    }
+   public void spr_u233E__u224C_/* $VF was: spr⌾≌ */(sprvvf sprvvf) {
+      this.spr_u201D_ = sprvvf.spr_u201D_;
+      this.spr_u2031_ = sprvvf.spr_u2031_;
+      this.spr_u201D_ = sprvvf.spr_u201D_;
+   }
 
-    public sprvvf(byte[] arg0) {
-        super((arg0.length >> 3) + ((arg0.length & 7) != 0 ? 1 : 0));
-        int n = 0;
-        int n2 = n;
-        for (int i = 0; n2 < arg0.length && i < ((int)this.cfr_renamed_3).length; ++i) {
-            int n3;
-            int n4 = n3 = 0;
-            while (n4 < 8 && n < arg0.length) {
-                int n5 = this.cfr_renamed_3;
-                int n6 = i;
-                void v4 = n5[n6] | ((long)arg0[n] & 0xFFL) << (n3 << 3);
-                n5[n6] = v4;
-                ++n;
-                n4 = ++n3;
-            }
-            n2 = n;
-        }
-        this.cfr_renamed_3 = 0;
-    }
+   @Override
+   public void spr_u252D__u224C_/* $VF was: spr┭≌ */(sprpbg sprpbg, int i, long j) {
+      if (this.spr_u201D_ == 0) {
+         super.spr_u252D__u224C_/* $VF was: spr┭≌ */(sprpbg, i, j);
+      } else {
+         int k = this.spr_u2031_;
+         int l = sprpbg.spr_u2031_;
+         int j1 = this.spr_u201D_ << 3;
+         int k1 = 8 - this.spr_u201D_ << 3;
 
-    public void cfr_renamed_6613(int arg0) {
-        sprvvf sprvvf2 = this;
-        sprvvf sprvvf3 = this;
-        sprvvf2.cfr_renamed_3[sprvvf2.cfr_renamed_4] = ((long)arg0 & 0xFFL) << (this.cfr_renamed_3 << 3) | sprvvf3.cfr_renamed_3[sprvvf3.cfr_renamed_4] & -1L >>> (8 - this.cfr_renamed_3 << 3);
-    }
+         int l1;
+         for (int j2 = l1 = 0; j2 < i; j2 = l1) {
+            long k2 = sprpbg.spr_u201D_[l] & j;
+            l++;
+            long i1 = k2;
+            int l2 = k;
+            long i3 = super.spr_u201D_[k] ^ i1 << j1;
+            k++;
+            super.spr_u201D_[l2] = i3;
+            long i2 = super.spr_u201D_[k] ^ i1 >>> k1;
+            l1++;
+            super.spr_u201D_[k] = i2;
+         }
+      }
+   }
 
-    public long cfr_renamed_6614() {
-        sprvvf sprvvf2 = this;
-        if (sprvvf2.cfr_renamed_4 >= ((int)sprvvf2.cfr_renamed_3).length) {
-            return 0L;
-        }
-        if (this.cfr_renamed_3 == 0) {
-            sprvvf sprvvf3 = this;
-            return (long)sprvvf3.cfr_renamed_3[sprvvf3.cfr_renamed_4];
-        }
-        sprvvf sprvvf4 = this;
-        if (sprvvf4.cfr_renamed_4 == ((int)sprvvf4.cfr_renamed_3).length - 1) {
-            sprvvf sprvvf5 = this;
-            return (long)(sprvvf5.cfr_renamed_3[sprvvf5.cfr_renamed_4] >>> (this.cfr_renamed_3 << 3));
-        }
-        sprvvf sprvvf6 = this;
-        sprvvf sprvvf7 = this;
-        return (long)(sprvvf6.cfr_renamed_3[sprvvf6.cfr_renamed_4] >>> (this.cfr_renamed_3 << 3) | sprvvf7.cfr_renamed_3[sprvvf7.cfr_renamed_4 + 1] << (8 - this.cfr_renamed_3 << 3));
-    }
+   public sprvvf(byte[] abyte) {
+      super((abyte.length >> 3) + ((abyte.length & 7) != 0 ? 1 : 0));
+      int i = 0;
+      int j = 0;
 
-    @Override
-    public void cfr_renamed_6615(int arg0, byte[] arg1, int arg2, int arg3) {
-        if (this.cfr_renamed_3 != 0) {
-            sprvvf sprvvf2 = this;
-            int n = sprvvf2.cfr_renamed_4 + arg0;
-            int n2 = sprvvf2.cfr_renamed_3;
-            int n3 = sprvvf2.cfr_renamed_3;
-            int n4 = n;
-            n3[n4] = n3[n4] & (-1L << (n2 << 3) ^ 0xFFFFFFFFFFFFFFFFL);
-            int n5 = n2;
-            for (int i = 0; n5 < 8 && i < arg3; ++i) {
-                int n6 = this.cfr_renamed_3;
-                int n7 = n;
-                void v6 = n6[n7] | ((long)arg1[arg2] & 0xFFL) << (n2 << 3);
-                ++arg2;
-                n6[n7] = v6;
-                n5 = ++n2;
-            }
-            ++arg0;
-            arg3 -= 8 - this.cfr_renamed_3;
-        }
-        super.cfr_renamed_6615(arg0, arg1, arg2, arg3);
-    }
+      for (int i1 = i; i1 < abyte.length && j < super.spr_u201D_.length; i1 = i) {
+         int k;
+         for (int l = k = 0; l < 8 && i < abyte.length; l = k) {
+            long j1 = super.spr_u201D_[j] | (abyte[i] & 255L) << (k << 3);
+            k++;
+            super.spr_u201D_[j] = j1;
+            i++;
+         }
 
-    @Override
-    public byte[] cfr_renamed_6616(int arg0) {
-        int n;
-        byte[] byArray = new byte[arg0];
-        int n2 = n = this.cfr_renamed_3;
-        while (n2 < byArray.length + this.cfr_renamed_3) {
-            int n3 = n - this.cfr_renamed_3;
-            sprvvf sprvvf2 = this;
-            byte by = (byte)(sprvvf2.cfr_renamed_3[sprvvf2.cfr_renamed_4 + (n >>> 3)] >>> ((n & 7) << 3));
-            byArray[n3] = by;
-            n2 = ++n;
-        }
-        return byArray;
-    }
+         j++;
+      }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprvvf(sprvvf sprvvf2) {
-        super((sprpbg)arg0);
-        void arg0;
-        this.cfr_renamed_3 = sprvvf2.cfr_renamed_3;
-    }
+      this.spr_u201D_ = 0;
+   }
 
-    public void cfr_renamed_6617() {
-        sprvvf sprvvf2 = this;
-        ++sprvvf2.cfr_renamed_3;
-        sprvvf sprvvf3 = this;
-        sprvvf2.cfr_renamed_4 += sprvvf3.cfr_renamed_3 >>> 3;
-        sprvvf3.cfr_renamed_3 &= 7;
-    }
+   public void spr_u2444__u2247_/* $VF was: spr⑄≇ */(int i) {
+      super.spr_u201D_[this.spr_u2031_] = (i & 255L) << (this.spr_u201D_ << 3) | super.spr_u201D_[this.spr_u2031_] & -1L >>> (8 - this.spr_u201D_ << 3);
+   }
 
-    public void cfr_renamed_6618(int arg0, long arg1) {
-        int n = arg0 + this.cfr_renamed_3 + (this.cfr_renamed_4 << 3);
-        int n2 = n >>> 3;
-        int n3 = this.cfr_renamed_3;
-        int n4 = n2;
-        n3[n4] = n3[n4] & ((arg1 & 0xFFL) << ((n &= 7) << 3) | 255L << (n << 3) ^ 0xFFFFFFFFFFFFFFFFL);
-    }
+   public long spr_u2585__u224C_/* $VF was: spr▅≌ */() {
+      if (this.spr_u2031_ >= super.spr_u201D_.length) {
+         return 0L;
+      } else if (this.spr_u201D_ == 0) {
+         return super.spr_u201D_[this.spr_u2031_];
+      } else {
+         return this.spr_u2031_ == super.spr_u201D_.length - 1
+            ? super.spr_u201D_[this.spr_u2031_] >>> (this.spr_u201D_ << 3)
+            : super.spr_u201D_[this.spr_u2031_] >>> (this.spr_u201D_ << 3) | super.spr_u201D_[this.spr_u2031_ + 1] << (8 - this.spr_u201D_ << 3);
+      }
+   }
 
-    @Override
-    public void cfr_renamed_6619(int arg0, long arg1) {
-        if (this.cfr_renamed_3 == 0) {
-            super.cfr_renamed_6620(arg0, arg1);
-            return;
-        }
-        sprvvf sprvvf2 = this;
-        int n = sprvvf2.cfr_renamed_3 << 3;
-        sprvvf sprvvf3 = this;
-        int n2 = 8 - sprvvf3.cfr_renamed_3 << 3;
-        sprvvf sprvvf4 = this;
-        sprvvf3.cfr_renamed_3[this.cfr_renamed_4 + arg0] = arg1 << n | sprvvf4.cfr_renamed_3[sprvvf4.cfr_renamed_4 + arg0] & -1L >>> n2;
-        sprvvf sprvvf5 = this;
-        sprvvf2.cfr_renamed_3[this.cfr_renamed_4 + arg0 + 1] = arg1 >>> n2 | sprvvf5.cfr_renamed_3[sprvvf5.cfr_renamed_4 + arg0 + 1] & -1L << n;
-    }
+   @Override
+   public void spr_u2339__u2247_/* $VF was: spr⌹≇ */(int i, byte[] abyte, int j, int k) {
+      if (this.spr_u201D_ != 0) {
+         int l = this.spr_u2031_ + i;
+         int i1 = this.spr_u201D_;
+         super.spr_u201D_[l] = super.spr_u201D_[l] & ~(-1L << (i1 << 3));
+         int j1 = 0;
 
-    @Override
-    public void cfr_renamed_6620(int arg0, long arg1) {
-        if (this.cfr_renamed_3 == 0) {
-            super.cfr_renamed_6620(arg0, arg1);
-            return;
-        }
-        sprvvf sprvvf2 = this;
-        int n = sprvvf2.cfr_renamed_3;
-        int n2 = sprvvf2.cfr_renamed_4 + arg0;
-        n[n2] = n[n2] ^ arg1 << (this.cfr_renamed_3 << 3);
-        int n3 = sprvvf2.cfr_renamed_3;
-        int n4 = this.cfr_renamed_4 + arg0 + 1;
-        n3[n4] = n3[n4] ^ arg1 >>> (8 - this.cfr_renamed_3 << 3);
-    }
+         for (int k1 = i1; k1 < 8 && j1 < k; k1 = i1) {
+            long l1 = super.spr_u201D_[l] | (abyte[j] & 255L) << (i1 << 3);
+            j++;
+            i1++;
+            super.spr_u201D_[l] = l1;
+            j1++;
+         }
 
-    public byte cfr_renamed_3662() {
-        sprvvf sprvvf2 = this;
-        return (byte)(sprvvf2.cfr_renamed_3[sprvvf2.cfr_renamed_4] >>> (this.cfr_renamed_3 << 3));
-    }
+         i++;
+         k -= 8 - this.spr_u201D_;
+      }
 
-    @Override
-    public long cfr_renamed_576(int arg0) {
-        if (this.cfr_renamed_3 == 0) {
-            sprvvf sprvvf2 = this;
-            return (long)sprvvf2.cfr_renamed_3[sprvvf2.cfr_renamed_4 + arg0];
-        }
-        sprvvf sprvvf3 = this;
-        sprvvf sprvvf4 = this;
-        return (long)(sprvvf3.cfr_renamed_3[sprvvf3.cfr_renamed_4 + arg0] >>> (this.cfr_renamed_3 << 3) | sprvvf4.cfr_renamed_3[sprvvf4.cfr_renamed_4 + arg0 + 1] << (8 - this.cfr_renamed_3 << 3));
-    }
+      super.spr_u2339__u2247_/* $VF was: spr⌹≇ */(i, abyte, j, k);
+   }
 
-    public void cfr_renamed_6608(int arg0, byte[] arg1, int arg2, int arg3) {
-        int n = arg0 + this.cfr_renamed_3;
-        int n2 = this.cfr_renamed_4 + (n >>> 3);
-        if ((n &= 7) != 0) {
-            int n3;
-            int n4 = this.cfr_renamed_3;
-            int n5 = n2;
-            n4[n5] = n4[n5] & (-1L << (n << 3) ^ 0xFFFFFFFFFFFFFFFFL);
-            int n6 = n;
-            for (n3 = 0; n6 < 8 && n3 < arg3; ++n3) {
-                int n7 = this.cfr_renamed_3;
-                int n8 = n2;
-                void v5 = n7[n8] | ((long)arg1[arg2] & 0xFFL) << (n << 3);
-                ++arg2;
-                n7[n8] = v5;
-                n6 = ++n;
-            }
-            ++n2;
-            arg3 -= n3;
-        }
-        super.cfr_renamed_6615(n2 - this.cfr_renamed_4, arg1, arg2, arg3);
-    }
+   @Override
+   public byte[] spr_u2578__u224C_/* $VF was: spr╸≌ */(int i) {
+      byte[] abyte1 = new byte[i];
+      byte b0 = 1;
+      byte[] abyte = abyte1;
 
-    @Override
-    public void cfr_renamed_6621(int arg0, long arg1) {
-        if (this.cfr_renamed_3 == 0) {
-            super.cfr_renamed_6621(arg0, arg1);
-            return;
-        }
-        sprvvf sprvvf2 = this;
-        int n = sprvvf2.cfr_renamed_3 << 3;
-        sprvvf sprvvf3 = this;
-        int n2 = 8 - sprvvf3.cfr_renamed_3 << 3;
-        int n3 = sprvvf3.cfr_renamed_3;
-        int n4 = this.cfr_renamed_4 + arg0;
-        n3[n4] = n3[n4] & (arg1 << n | -1L >>> n2);
-        int n5 = sprvvf2.cfr_renamed_3;
-        int n6 = this.cfr_renamed_4 + arg0 + 1;
-        n5[n6] = n5[n6] & (arg1 >>> n2 | -1L << n);
-    }
+      int j;
+      for (int k = j = this.spr_u201D_; k < abyte.length + this.spr_u201D_; k = j) {
+         int l = j - this.spr_u201D_;
+         b0 = (byte)(super.spr_u201D_[this.spr_u2031_ + (j >>> 3)] >>> ((j & 7) << 3));
+         j++;
+         abyte[l] = b0;
+      }
 
-    public void cfr_renamed_6622(int n) {
-        sprvvf sprvvf2 = this;
-        sprvvf2.cfr_renamed_3 += n;
-        sprvvf sprvvf3 = this;
-        sprvvf2.cfr_renamed_4 += sprvvf3.cfr_renamed_3 >>> 3;
-        sprvvf3.cfr_renamed_3 &= 7;
-    }
+      return abyte;
+   }
 
-    public sprvvf(int arg0) {
-        super((arg0 >>> 3) + ((arg0 & 7) != 0 ? 1 : 0));
-        this.cfr_renamed_3 = 0;
-    }
+   public sprvvf(sprvvf sprvvf) {
+      super(sprvvf);
+      this.spr_u201D_ = sprvvf.spr_u201D_;
+   }
 
-    public byte cfr_renamed_6623(int arg0) {
-        sprvvf sprvvf2 = this;
-        sprvvf sprvvf3 = this;
-        int n = sprvvf2.cfr_renamed_4 + (arg0 + sprvvf3.cfr_renamed_3 >>> 3);
-        int n2 = sprvvf3.cfr_renamed_3 + arg0 & 7;
-        return (byte)(sprvvf2.cfr_renamed_3[n] >>> (n2 << 3));
-    }
+   public void spr_u2514__u2247_/* $VF was: spr└≇ */() {
+      this.spr_u201D_++;
+      this.spr_u2031_ = this.spr_u2031_ + (this.spr_u201D_ >>> 3);
+      this.spr_u201D_ &= 7;
+   }
+
+   public void spr_u2525__u224C_/* $VF was: spr┥≌ */(int i, long j) {
+      int k;
+      int l = (k = i + this.spr_u201D_ + (this.spr_u2031_ << 3)) >>> 3;
+      k &= 7;
+      super.spr_u201D_[l] = super.spr_u201D_[l] & ((j & 255L) << (k << 3) | ~(255L << (k << 3)));
+   }
+
+   @Override
+   public void spr_u00AC__u224C_/* $VF was: spr¬≌ */(int i, long j) {
+      if (this.spr_u201D_ == 0) {
+         super.spr_u2042__u2247_/* $VF was: spr⁂≇ */(i, j);
+      } else {
+         int k = this.spr_u201D_ << 3;
+         int l = 8 - this.spr_u201D_ << 3;
+         super.spr_u201D_[this.spr_u2031_ + i] = j << k | super.spr_u201D_[this.spr_u2031_ + i] & -1L >>> l;
+         super.spr_u201D_[this.spr_u2031_ + i + 1] = j >>> l | super.spr_u201D_[this.spr_u2031_ + i + 1] & -1L << k;
+      }
+   }
+
+   @Override
+   public void spr_u2042__u2247_/* $VF was: spr⁂≇ */(int i, long j) {
+      if (this.spr_u201D_ == 0) {
+         super.spr_u2042__u2247_/* $VF was: spr⁂≇ */(i, j);
+      } else {
+         super.spr_u201D_[this.spr_u2031_ + i] = super.spr_u201D_[this.spr_u2031_ + i] ^ j << (this.spr_u201D_ << 3);
+         super.spr_u201D_[this.spr_u2031_ + i + 1] = super.spr_u201D_[this.spr_u2031_ + i + 1] ^ j >>> (8 - this.spr_u201D_ << 3);
+      }
+   }
+
+   public byte spr_u2020__u21A1_/* $VF was: spr†↡ */() {
+      return (byte)(super.spr_u201D_[this.spr_u2031_] >>> (this.spr_u201D_ << 3));
+   }
+
+   @Override
+   public long spr_u2534_/* $VF was: spr┴ */(int i) {
+      return this.spr_u201D_ == 0 ? super.spr_u201D_[this.spr_u2031_ + i] : super.spr_u201D_[this.spr_u2031_ + i] >>> (this.spr_u201D_ << 3) | super.spr_u201D_[this.spr_u2031_ + i + 1] << (8 - this.spr_u201D_ << 3);
+   }
+
+   public void spr_u25A4__u224C_/* $VF was: spr▤≌ */(int i, byte[] abyte, int j, int k) {
+      int l = i + this.spr_u201D_;
+      int i1 = this.spr_u2031_ + (l >>> 3);
+      if ((l = l & 7) != 0) {
+         super.spr_u201D_[i1] = super.spr_u201D_[i1] & ~(-1L << (l << 3));
+         int j1 = 0;
+
+         for (int k1 = l; k1 < 8 && j1 < k; k1 = l) {
+            long l1 = super.spr_u201D_[i1] | (abyte[j] & 255L) << (l << 3);
+            j++;
+            l++;
+            super.spr_u201D_[i1] = l1;
+            j1++;
+         }
+
+         i1++;
+         k -= j1;
+      }
+
+      super.spr_u2339__u2247_/* $VF was: spr⌹≇ */(i1 - this.spr_u2031_, abyte, j, k);
+   }
+
+   @Override
+   public void spr_u203B__u224C_/* $VF was: spr※≌ */(int i, long j) {
+      if (this.spr_u201D_ == 0) {
+         super.spr_u203B__u224C_/* $VF was: spr※≌ */(i, j);
+      } else {
+         int k = this.spr_u201D_ << 3;
+         int l = 8 - this.spr_u201D_ << 3;
+         super.spr_u201D_[this.spr_u2031_ + i] = super.spr_u201D_[this.spr_u2031_ + i] & (j << k | -1L >>> l);
+         super.spr_u201D_[this.spr_u2031_ + i + 1] = super.spr_u201D_[this.spr_u2031_ + i + 1] & (j >>> l | -1L << k);
+      }
+   }
+
+   public void spr_u2544__u224C_/* $VF was: spr╄≌ */(int i) {
+      this.spr_u201D_ += i;
+      this.spr_u2031_ = this.spr_u2031_ + (this.spr_u201D_ >>> 3);
+      this.spr_u201D_ &= 7;
+   }
+
+   public sprvvf(int i) {
+      super((i >>> 3) + ((i & 7) != 0 ? 1 : 0));
+      this.spr_u201D_ = 0;
+   }
+
+   public byte spr_u2583__u224C_/* $VF was: spr▃≌ */(int i) {
+      int j = this.spr_u2031_ + (i + this.spr_u201D_ >>> 3);
+      int k = this.spr_u201D_ + i & 7;
+      return (byte)(super.spr_u201D_[j] >>> (k << 3));
+   }
 }
-

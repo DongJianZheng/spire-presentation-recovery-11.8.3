@@ -1,73 +1,48 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprak;
-import com.spire.presentation.packages.sprcf;
-import com.spire.presentation.packages.sprddm;
-import com.spire.presentation.packages.spret;
-import com.spire.presentation.packages.sprhjg;
-import com.spire.presentation.packages.sprjwl;
-import com.spire.presentation.packages.sprlj;
-import com.spire.presentation.packages.sprowl;
-import com.spire.presentation.packages.sprtpl;
-import com.spire.presentation.packages.spruwl;
-import com.spire.presentation.packages.sprxxl;
 import java.security.cert.CertificateEncodingException;
 import java.security.cert.X509Certificate;
 
 public class sprgul {
-    private spruwl cfr_renamed_4;
+   private spruwl spr_u2031_;
 
-    public sprxxl cfr_renamed_10655(sprcf arg0, sprtpl arg1) throws sprhjg {
-        return this.cfr_renamed_4.cfr_renamed_10655(arg0, arg1);
-    }
+   public sprxxl spr_u258D__u244A_/* $VF was: spr▍⑊ */(sprcf sprcf, sprtpl sprtpl) throws sprhjg {
+      return this.spr_u2031_.spr_u258D__u244A_/* $VF was: spr▍⑊ */(sprcf, sprtpl);
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprgul(sprlj sprlj2, spret spret2) {
-        void arg1;
-        void arg0;
-        sprgul sprgul2 = this;
-        sprgul2.cfr_renamed_4 = new spruwl((sprlj)arg0, (spret)arg1);
-    }
+   public sprgul(sprlj sprlj, spret spret) {
+      this.spr_u2031_ = new spruwl(sprlj, spret);
+   }
 
-    public sprxxl cfr_renamed_10653(sprcf arg0, byte[] arg1) throws sprhjg {
-        return this.cfr_renamed_4.cfr_renamed_10653(arg0, arg1);
-    }
+   public sprxxl spr_u203C__u246B_/* $VF was: spr‼⑫ */(sprcf sprcf, byte[] abyte) throws sprhjg {
+      return this.spr_u2031_.spr_u203C__u246B_/* $VF was: spr‼⑫ */(sprcf, abyte);
+   }
 
-    public sprgul cfr_renamed_10654(sprddm arg0) {
-        sprgul sprgul2 = this;
-        sprgul2.cfr_renamed_4.cfr_renamed_10654(arg0);
-        return sprgul2;
-    }
+   public sprgul spr_u2521__u246B_/* $VF was: spr┡⑫ */(sprddm sprddm) {
+      this.spr_u2031_.spr_u2521__u246B_/* $VF was: spr┡⑫ */(sprddm);
+      return this;
+   }
 
-    public sprgul cfr_renamed_3977(boolean arg0) {
-        sprgul sprgul2 = this;
-        sprgul2.cfr_renamed_4.cfr_renamed_3977(arg0);
-        return sprgul2;
-    }
+   public sprgul spr_u2536__u21A1_/* $VF was: spr┶↡ */(boolean i) {
+      this.spr_u2031_.spr_u2536__u21A1_/* $VF was: spr┶↡ */((boolean)i);
+      return this;
+   }
 
-    public sprgul cfr_renamed_10652(sprak arg0) {
-        sprgul sprgul2 = this;
-        sprgul2.cfr_renamed_4.cfr_renamed_10652(arg0);
-        return sprgul2;
-    }
+   public sprgul spr_u250C__u246B_/* $VF was: spr┌⑫ */(sprak sprak) {
+      this.spr_u2031_.spr_u250C__u246B_/* $VF was: spr┌⑫ */(sprak);
+      return this;
+   }
 
-    public sprgul(sprlj arg0) {
-        this(arg0, new sprjwl());
-    }
+   public sprgul(sprlj sprlj) {
+      this(sprlj, new sprjwl());
+   }
 
-    public sprxxl cfr_renamed_10742(sprcf arg0, X509Certificate arg1) throws sprhjg, CertificateEncodingException {
-        return this.cfr_renamed_10655(arg0, new sprowl(arg1));
-    }
+   public sprxxl spr_u257A__u244A_/* $VF was: spr╺⑊ */(sprcf sprcf, X509Certificate x509certificate) throws sprhjg, CertificateEncodingException {
+      return this.spr_u258D__u244A_/* $VF was: spr▍⑊ */(sprcf, new sprowl(x509certificate));
+   }
 
-    public sprgul cfr_renamed_10650(sprak arg0) {
-        sprgul sprgul2 = this;
-        sprgul2.cfr_renamed_4.cfr_renamed_10650(arg0);
-        return sprgul2;
-    }
+   public sprgul spr_u252F__u246B_/* $VF was: spr┯⑫ */(sprak sprak) {
+      this.spr_u2031_.spr_u252F__u246B_/* $VF was: spr┯⑫ */(sprak);
+      return this;
+   }
 }
-

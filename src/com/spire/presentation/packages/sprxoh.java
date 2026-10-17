@@ -1,237 +1,224 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprmeh;
-import com.spire.presentation.packages.sprpxe;
-import com.spire.presentation.packages.sprqlh;
-import com.spire.presentation.packages.sprthh;
-import com.spire.presentation.packages.sprvih;
 import java.math.BigInteger;
 import java.security.SecureRandom;
 
 public class sprxoh {
-    private static final int[] cfr_renamed_91;
-    private static final long cfr_renamed_0 = 0xFFFFFFFFL;
-    private static final int cfr_renamed_1 = 0x7FFFFFFE;
-    private static final int[] cfr_renamed_2;
-    private static final int cfr_renamed_3 = 0x7FFFFFFE;
-    public static final int[] cfr_renamed_4;
+   private static final int[] spr_u2018_ = new int[]{1, 0, 0, 4, -2, -1, 3, -4};
+   private static final long spr_u2020_ = 4294967295L;
+   private static final int spr_u2026_ = 2147483646;
+   private static final int[] spr_u203C_;
+   private static final int spr_u201D_ = 2147483646;
+   public static final int[] spr_u2031_;
 
-    static {
-        int[] nArray = new int[4];
-        nArray[0] = -1;
-        nArray[1] = -1;
-        nArray[2] = -1;
-        nArray[3] = -3;
-        cfr_renamed_4 = nArray;
-        int[] nArray2 = new int[8];
-        nArray2[0] = 1;
-        nArray2[1] = 0;
-        nArray2[2] = 0;
-        nArray2[3] = 4;
-        nArray2[4] = -2;
-        nArray2[5] = -1;
-        nArray2[6] = 3;
-        nArray2[7] = -4;
-        cfr_renamed_91 = nArray2;
-        int[] nArray3 = new int[8];
-        nArray3[0] = -1;
-        nArray3[1] = -1;
-        nArray3[2] = -1;
-        nArray3[3] = -5;
-        nArray3[4] = 1;
-        nArray3[5] = 0;
-        nArray3[6] = -4;
-        nArray3[7] = 3;
-        cfr_renamed_2 = nArray3;
-    }
+   static {
+      int[] aint = new int[4];
+      boolean flag = true;
+      aint[0] = -1;
+      aint[1] = -1;
+      aint[2] = -1;
+      aint[3] = -3;
+      spr_u2031_ = aint;
+      aint = new int[8];
+      flag = true;
+      aint[0] = -1;
+      aint[1] = -1;
+      aint[2] = -1;
+      aint[3] = -5;
+      aint[4] = 1;
+      aint[5] = 0;
+      aint[6] = -4;
+      aint[7] = 3;
+      spr_u203C_ = aint;
+   }
 
-    public static void cfr_renamed_2031(int[] arg0, int[] arg1) {
-        if ((arg0[0] & 1) == 0) {
-            sprvih.cfr_renamed_1678(4, arg0, 0, arg1);
-            return;
-        }
-        int n = sprthh.cfr_renamed_1654(arg0, cfr_renamed_4, arg1);
-        sprvih.cfr_renamed_1725(4, arg1, n);
-    }
+   public static void spr_u258E__u203B_/* $VF was: spr▎※ */(int[] aint, int[] aint1) {
+      if ((aint[0] & 1) == 0) {
+         sprvih.spr_u2444__u203C_/* $VF was: spr⑄‼ */(4, aint, 0, aint1);
+      } else {
+         int i = sprthh.spr_u2247__u203B_/* $VF was: spr≇※ */(aint, spr_u2031_, aint1);
+         sprvih.spr_u2505__u2042_/* $VF was: spr┅⁂ */(4, aint1, i);
+      }
+   }
 
-    public static void cfr_renamed_2027(int[] arg0, int[] arg1) {
-        if (0 != sprxoh.cfr_renamed_1660(arg0)) {
-            sprthh.cfr_renamed_1641(cfr_renamed_4, cfr_renamed_4, arg1);
-            return;
-        }
-        sprthh.cfr_renamed_1641(cfr_renamed_4, arg0, arg1);
-    }
+   public static void spr_u2515__u203C_/* $VF was: spr┕‼ */(int[] aint, int[] aint1) {
+      if (0 != spr_u2526__u2042_/* $VF was: spr┦⁂ */(aint)) {
+         sprthh.spr_u2555__u2042_/* $VF was: spr╕⁂ */(spr_u2031_, spr_u2031_, aint1);
+      } else {
+         sprthh.spr_u2555__u2042_/* $VF was: spr╕⁂ */(spr_u2031_, aint, aint1);
+      }
+   }
 
-    public static int[] cfr_renamed_1652(BigInteger arg0) {
-        int[] nArray = sprthh.cfr_renamed_1652(arg0);
-        if (nArray[3] >>> 1 >= 0x7FFFFFFE && sprthh.cfr_renamed_1649(nArray, cfr_renamed_4)) {
-            sprthh.cfr_renamed_1650(cfr_renamed_4, nArray);
-        }
-        return nArray;
-    }
+   public static int[] spr_u2158__u2042_/* $VF was: spr⅘⁂ */(BigInteger biginteger) {
+      int[] aint;
+      if ((aint = sprthh.spr_u2158__u2042_/* $VF was: spr⅘⁂ */(biginteger))[3] >>> 1 >= 2147483646 && sprthh.spr_uFE3B__u203B_/* $VF was: spr︻※ */(aint, spr_u2031_)) {
+         sprthh.spr_u224B__u203B_/* $VF was: spr≋※ */(spr_u2031_, aint);
+      }
 
-    public static void cfr_renamed_1627(int[] arg0, int[] arg1) {
-        int[] nArray = sprthh.cfr_renamed_1633();
-        sprthh.cfr_renamed_1627(arg0, nArray);
-        sprxoh.cfr_renamed_2028(nArray, arg1);
-    }
+      return aint;
+   }
 
-    public static void cfr_renamed_2024(int[] arg0, int[] arg1) {
-        if (sprvih.cfr_renamed_1702(4, arg0, 0, arg1) != 0 || arg1[3] >>> 1 >= 0x7FFFFFFE && sprthh.cfr_renamed_1649(arg1, cfr_renamed_4)) {
-            sprxoh.cfr_renamed_2035(arg1);
-        }
-    }
+   public static void spr_u2327__u203B_/* $VF was: spr⌧※ */(int[] aint, int[] aint1) {
+      int[] aint2 = sprthh.spr_u00B6__u203B_/* $VF was: spr¶※ */();
+      sprthh.spr_u2327__u203B_/* $VF was: spr⌧※ */(aint, aint2);
+      spr_u2584__u203B_/* $VF was: spr▄※ */(aint2, aint1);
+   }
 
-    public static void cfr_renamed_9000(SecureRandom arg0, int[] arg1) {
-        do {
-            sprxoh.cfr_renamed_9001(arg0, arg1);
-        } while (0 != sprxoh.cfr_renamed_1660(arg1));
-    }
+   public static void spr_u253A__u203C_/* $VF was: spr┺‼ */(int[] aint, int[] aint1) {
+      if (sprvih.spr_u2526__u203C_/* $VF was: spr┦‼ */(4, aint, 0, aint1) != 0 || aint1[3] >>> 1 >= 2147483646 && sprthh.spr_uFE3B__u203B_/* $VF was: spr︻※ */(aint1, spr_u2031_)) {
+         spr_u252B__u203C_/* $VF was: spr┫‼ */(aint1);
+      }
+   }
 
-    public static void cfr_renamed_2021(int[] arg0, int[] arg1, int[] arg2) {
-        if (sprthh.cfr_renamed_1641(arg0, arg1, arg2) != 0) {
-            sprxoh.cfr_renamed_2036(arg2);
-        }
-    }
+   public static void spr_u2515__u233C_/* $VF was: spr┕⌼ */(SecureRandom securerandom, int[] aint) {
+      do {
+         spr_u2531__u233B_/* $VF was: spr┱⌻ */(securerandom, aint);
+      } while (0 != spr_u2526__u2042_/* $VF was: spr┦⁂ */(aint));
+   }
 
-    public static void cfr_renamed_2032(int arg0, int[] arg1) {
-        int n = arg0;
-        while (n != 0) {
-            long l = (long)arg0 & 0xFFFFFFFFL;
-            long l2 = ((long)arg1[0] & 0xFFFFFFFFL) + l;
-            arg1[0] = (int)l2;
-            if ((l2 >>= 32) != 0L) {
-                arg1[1] = (int)(l2 += (long)arg1[1] & 0xFFFFFFFFL);
-                l2 >>= 32;
-                arg1[2] = (int)(l2 += (long)arg1[2] & 0xFFFFFFFFL);
-                l2 >>= 32;
-            }
-            long l3 = l2 += ((long)arg1[3] & 0xFFFFFFFFL) + (l << 1);
-            arg1[3] = (int)l3;
-            l2 = l3 >> 32;
-            n = (int)l2;
-        }
-        if (arg1[3] >>> 1 >= 0x7FFFFFFE && sprthh.cfr_renamed_1649(arg1, cfr_renamed_4)) {
-            sprxoh.cfr_renamed_2035(arg1);
-        }
-    }
+   public static void spr_u2542__u203C_/* $VF was: spr╂‼ */(int[] aint, int[] aint1, int[] aint2) {
+      if (sprthh.spr_u2555__u2042_/* $VF was: spr╕⁂ */(aint, aint1, aint2) != 0) {
+         spr_u25A7__u203C_/* $VF was: spr▧‼ */(aint2);
+      }
+   }
 
-    public static void cfr_renamed_8805(int[] arg0, int[] arg1) {
-        sprqlh.cfr_renamed_8588(cfr_renamed_4, arg0, arg1);
-    }
+   public static void spr_u322C__u20DD__u203B_/* $VF was: spr㈬⃝※ */(int i, int[] aint) {
+      int j1 = i;
 
-    public static void cfr_renamed_2028(int[] arg0, int[] arg1) {
-        long l = (long)arg0[0] & 0xFFFFFFFFL;
-        long l2 = (long)arg0[1] & 0xFFFFFFFFL;
-        long l3 = (long)arg0[2] & 0xFFFFFFFFL;
-        long l4 = (long)arg0[3] & 0xFFFFFFFFL;
-        long l5 = (long)arg0[4] & 0xFFFFFFFFL;
-        long l6 = (long)arg0[5] & 0xFFFFFFFFL;
-        long l7 = (long)arg0[6] & 0xFFFFFFFFL;
-        long l8 = (long)arg0[7] & 0xFFFFFFFFL;
-        l4 += l8;
-        l3 += (l7 += l8 << 1);
-        l2 += (l6 += l7 << 1);
-        l4 += l5 << 1;
-        int[] nArray = arg1;
-        arg1[0] = (int)(l += (l5 += l6 << 1));
-        nArray[1] = (int)(l2 += l >>> 32);
-        arg1[2] = (int)(l3 += l2 >>> 32);
-        nArray[3] = (int)(l4 += l3 >>> 32);
-        sprxoh.cfr_renamed_2032((int)(l4 >>> 32), arg1);
-    }
+      while (j1 != 0) {
+         long k = i & 4294967295L;
+         long j = (aint[0] & 4294967295L) + k;
+         aint[0] = (int)j;
+         if ((j = j >> 32) != 0L) {
+            long l;
+            long k1 = l = j + (aint[1] & 4294967295L);
+            aint[1] = (int)l;
+            j = (k1 >> 32) + (aint[2] & 4294967295L);
+            aint[2] = (int)j;
+            j >>= 32;
+         }
 
-    private static /* synthetic */ void cfr_renamed_2036(int[] arg0) {
-        long l = ((long)arg0[0] & 0xFFFFFFFFL) - 1L;
-        arg0[0] = (int)l;
-        if ((l >>= 32) != 0L) {
-            arg0[1] = (int)(l += (long)arg0[1] & 0xFFFFFFFFL);
-            l >>= 32;
-            arg0[2] = (int)(l += (long)arg0[2] & 0xFFFFFFFFL);
-            l >>= 32;
-        }
-        arg0[3] = (int)(l += ((long)arg0[3] & 0xFFFFFFFFL) - 2L);
-    }
+         j += (aint[3] & 4294967295L) + (k << 1);
+         aint[3] = (int)j;
+         long i1;
+         j1 = i = (int)(i1 = j >> 32);
+      }
 
-    public static void cfr_renamed_2033(int[] arg0, int[] arg1, int[] arg2) {
-        if (sprmeh.cfr_renamed_1654(arg0, arg1, arg2) != 0 || arg2[7] >>> 1 >= 0x7FFFFFFE && sprmeh.cfr_renamed_1649(arg2, cfr_renamed_91)) {
-            sprvih.cfr_renamed_1688(cfr_renamed_2.length, cfr_renamed_2, arg2);
-        }
-    }
+      if (aint[3] >>> 1 >= 2147483646 && sprthh.spr_uFE3B__u203B_/* $VF was: spr︻※ */(aint, spr_u2031_)) {
+         spr_u252B__u203C_/* $VF was: spr┫‼ */(aint);
+      }
+   }
 
-    public static void cfr_renamed_2025(int[] arg0, int[] arg1) {
-        if (sprvih.cfr_renamed_1719(4, arg0, arg1) != 0 || arg1[3] >>> 1 >= 0x7FFFFFFE && sprthh.cfr_renamed_1649(arg1, cfr_renamed_4)) {
-            sprxoh.cfr_renamed_2035(arg1);
-        }
-    }
+   public static void spr_u21AE__u233A_/* $VF was: spr↮⌺ */(int[] aint, int[] aint1) {
+      sprqlh.spr_u2021__u233A_/* $VF was: spr‡⌺ */(spr_u2031_, aint, aint1);
+   }
 
-    public static void cfr_renamed_2037(int[] arg0, int[] arg1, int[] arg2) {
-        if (sprthh.cfr_renamed_1665(arg0, arg1, arg2) != 0 || arg2[7] >>> 1 >= 0x7FFFFFFE && sprmeh.cfr_renamed_1649(arg2, cfr_renamed_91)) {
-            sprvih.cfr_renamed_1688(cfr_renamed_2.length, cfr_renamed_2, arg2);
-        }
-    }
+   public static void spr_u2584__u203B_/* $VF was: spr▄※ */(int[] aint, int[] aint1) {
+      long i = aint[0] & 4294967295L;
+      long j = aint[1] & 4294967295L;
+      long k = aint[2] & 4294967295L;
+      long l = aint[3] & 4294967295L;
+      long i1 = aint[4] & 4294967295L;
+      long j1 = aint[5] & 4294967295L;
+      long k1 = aint[6] & 4294967295L;
+      long l1 = aint[7] & 4294967295L;
+      l += l1;
+      k1 += l1 << 1;
+      k += k1;
+      j1 += k1 << 1;
+      j += j1;
+      i1 += j1 << 1;
+      i += i1;
+      l += i1 << 1;
+      aint1[0] = (int)i;
+      j += i >>> 32;
+      aint1[1] = (int)j;
+      k += j >>> 32;
+      aint1[2] = (int)k;
+      l += k >>> 32;
+      aint1[3] = (int)l;
+      spr_u322C__u20DD__u203B_/* $VF was: spr㈬⃝※ */((int)(l >>> 32), aint1);
+   }
 
-    public static void cfr_renamed_9001(SecureRandom arg0, int[] arg1) {
-        byte[] byArray = new byte[16];
-        do {
-            arg0.nextBytes(byArray);
-            sprpxe.cfr_renamed_438(byArray, 0, arg1, 0, 4);
-        } while (0 == sprvih.cfr_renamed_8550(4, arg1, cfr_renamed_4));
-    }
+   public static void spr_u25A9__u203B_/* $VF was: spr▩※ */(int[] aint, int[] aint1, int[] aint2) {
+      if (sprmeh.spr_u2247__u203B_/* $VF was: spr≇※ */(aint, aint1, aint2) != 0 || aint2[7] >>> 1 >= 2147483646 && sprmeh.spr_uFE3B__u203B_/* $VF was: spr︻※ */(aint2, spr_u2018_)) {
+         sprvih.spr_u252E__u203C_/* $VF was: spr┮‼ */(spr_u203C_.length, spr_u203C_, aint2);
+      }
+   }
 
-    public static int cfr_renamed_1660(int[] arg0) {
-        int n;
-        int n2 = 0;
-        int n3 = n = 0;
-        while (n3 < 4) {
-            n2 |= arg0[n++];
-            n3 = n;
-        }
-        n2 = n2 >>> 1 | n2 & 1;
-        return n2 - 1 >> 31;
-    }
+   public static void spr_u2512__u203C_/* $VF was: spr┒‼ */(int[] aint, int[] aint1) {
+      if (sprvih.spr_u3181__u203B_/* $VF was: sprㆁ※ */(4, aint, aint1) != 0 || aint1[3] >>> 1 >= 2147483646 && sprthh.spr_uFE3B__u203B_/* $VF was: spr︻※ */(aint1, spr_u2031_)) {
+         spr_u252B__u203C_/* $VF was: spr┫‼ */(aint1);
+      }
+   }
 
-    public static void cfr_renamed_2034(int[] arg0, int[] arg1, int[] arg2) {
-        if (sprvih.cfr_renamed_1707(10, arg0, arg1, arg2) != 0) {
-            sprvih.cfr_renamed_1687(cfr_renamed_2.length, cfr_renamed_2, arg2);
-        }
-    }
+   public static void spr_u2593__u203C_/* $VF was: spr▓‼ */(int[] aint, int[] aint1, int[] aint2) {
+      if (sprthh.spr_u2513__u2042_/* $VF was: spr┓⁂ */(aint, aint1, aint2) != 0 || aint2[7] >>> 1 >= 2147483646 && sprmeh.spr_uFE3B__u203B_/* $VF was: spr︻※ */(aint2, spr_u2018_)) {
+         sprvih.spr_u252E__u203C_/* $VF was: spr┮‼ */(spr_u203C_.length, spr_u203C_, aint2);
+      }
+   }
 
-    public static void cfr_renamed_2026(int[] arg0, int arg1, int[] arg2) {
-        int[] nArray = sprthh.cfr_renamed_1633();
-        sprthh.cfr_renamed_1627(arg0, nArray);
-        sprxoh.cfr_renamed_2028(nArray, arg2);
-        while (--arg1 > 0) {
-            sprthh.cfr_renamed_1627(arg2, nArray);
-            sprxoh.cfr_renamed_2028(nArray, arg2);
-        }
-    }
+   public static void spr_u2531__u233B_/* $VF was: spr┱⌻ */(SecureRandom securerandom, int[] aint) {
+      byte[] abyte1 = new byte[16];
+      boolean flag = true;
+      byte[] abyte = abyte1;
 
-    public static void cfr_renamed_1654(int[] arg0, int[] arg1, int[] arg2) {
-        if (sprthh.cfr_renamed_1654(arg0, arg1, arg2) != 0 || arg2[3] >>> 1 >= 0x7FFFFFFE && sprthh.cfr_renamed_1649(arg2, cfr_renamed_4)) {
-            sprxoh.cfr_renamed_2035(arg2);
-        }
-    }
+      do {
+         securerandom.nextBytes(abyte);
+         sprpxe.spr_u322D__u20DF__u201D_/* $VF was: spr㈭⃟” */(abyte, 0, aint, 0, 4);
+      } while (0 == sprvih.spr_u2103__u2339_/* $VF was: spr℃⌹ */(4, aint, spr_u2031_));
+   }
 
-    private static /* synthetic */ void cfr_renamed_2035(int[] arg0) {
-        long l = ((long)arg0[0] & 0xFFFFFFFFL) + 1L;
-        arg0[0] = (int)l;
-        if ((l >>= 32) != 0L) {
-            arg0[1] = (int)(l += (long)arg0[1] & 0xFFFFFFFFL);
-            l >>= 32;
-            arg0[2] = (int)(l += (long)arg0[2] & 0xFFFFFFFFL);
-            l >>= 32;
-        }
-        arg0[3] = (int)(l += ((long)arg0[3] & 0xFFFFFFFFL) + 2L);
-    }
+   public static int spr_u2526__u2042_/* $VF was: spr┦⁂ */(int[] aint) {
+      int i = 0;
 
-    public static void cfr_renamed_2022(int[] arg0, int[] arg1, int[] arg2) {
-        int[] nArray = sprthh.cfr_renamed_1633();
-        sprthh.cfr_renamed_1636(arg0, arg1, nArray);
-        sprxoh.cfr_renamed_2028(nArray, arg2);
-    }
+      int j;
+      for (int k = j = 0; k < 4; k = j) {
+         i |= aint[j++];
+      }
+
+      return (i >>> 1 | i & 1) - 1 >> 31;
+   }
+
+   public static void spr_u222F__u203C_/* $VF was: spr∯‼ */(int[] aint, int[] aint1, int[] aint2) {
+      if (sprvih.spr_u2580__u203C_/* $VF was: spr▀‼ */(10, aint, aint1, aint2) != 0) {
+         sprvih.spr_u2551__u203C_/* $VF was: spr║‼ */(spr_u203C_.length, spr_u203C_, aint2);
+      }
+   }
+
+   public static void spr_u2534__u203C_/* $VF was: spr┴‼ */(int[] aint, int i, int[] aint1) {
+      int[] aint2 = sprthh.spr_u00B6__u203B_/* $VF was: spr¶※ */();
+      sprthh.spr_u2327__u203B_/* $VF was: spr⌧※ */(aint, aint2);
+      spr_u2584__u203B_/* $VF was: spr▄※ */(aint2, aint1);
+
+      while (--i > 0) {
+         sprthh.spr_u2327__u203B_/* $VF was: spr⌧※ */(aint1, aint2);
+         spr_u2584__u203B_/* $VF was: spr▄※ */(aint2, aint1);
+      }
+   }
+
+   public static void spr_u2247__u203B_/* $VF was: spr≇※ */(int[] aint, int[] aint1, int[] aint2) {
+      if (sprthh.spr_u2247__u203B_/* $VF was: spr≇※ */(aint, aint1, aint2) != 0 || aint2[3] >>> 1 >= 2147483646 && sprthh.spr_uFE3B__u203B_/* $VF was: spr︻※ */(aint2, spr_u2031_)) {
+         spr_u252B__u203C_/* $VF was: spr┫‼ */(aint2);
+      }
+   }
+
+   public static void spr_u258D__u203C_/* $VF was: spr▍‼ */(int[] aint, int[] aint1, int[] aint2) {
+      int[] aint3;
+      int[] aint4 = aint3 = sprthh.spr_u00B6__u203B_/* $VF was: spr¶※ */();
+      sprthh.spr_u215E__u2042_/* $VF was: spr⅞⁂ */(aint, aint1, aint3);
+      spr_u2584__u203B_/* $VF was: spr▄※ */(aint4, aint2);
+   }
+
+   private static void spr_u252B__u203C_(int[] a) {
+      long v = ((long)a[0] & 0xFFFFFFFFL) + 1L; a[0] = (int)v;
+      if ((v >>= 32) != 0L) { a[1] = (int)(v += (long)a[1] & 0xFFFFFFFFL); v >>= 32; a[2] = (int)(v += (long)a[2] & 0xFFFFFFFFL); v >>= 32; }
+      a[3] = (int)(v += ((long)a[3] & 0xFFFFFFFFL) + 2L);
+   }
+
+   private static void spr_u25A7__u203C_(int[] a) {
+      long v = ((long)a[0] & 0xFFFFFFFFL) - 1L; a[0] = (int)v;
+      if ((v >>= 32) != 0L) { a[1] = (int)(v += (long)a[1] & 0xFFFFFFFFL); v >>= 32; a[2] = (int)(v += (long)a[2] & 0xFFFFFFFFL); v >>= 32; }
+      a[3] = (int)(v += ((long)a[3] & 0xFFFFFFFFL) - 2L);
+   }
 }
-

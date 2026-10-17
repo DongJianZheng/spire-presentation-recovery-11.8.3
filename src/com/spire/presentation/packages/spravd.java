@@ -1,15 +1,9 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprn;
-
 public class spravd {
-    public sprn cfr_renamed_4 = null;
+   public sprn spr_u2031_ = null;
 
-    public void cfr_renamed_4160(sprn arg0) {
-        this.cfr_renamed_4 = arg0;
-    }
+   public void spr_u2525__u21A0_/* $VF was: spr┥↠ */(sprn sprn) {
+      this.spr_u2031_ = sprn;
+   }
 }
-

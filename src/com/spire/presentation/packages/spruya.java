@@ -1,36 +1,9 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprbfaa;
-import com.spire.presentation.packages.sprdg;
-import com.spire.presentation.packages.sprfap;
-import com.spire.presentation.packages.sprfbe;
-import com.spire.presentation.packages.sprfya;
-import com.spire.presentation.packages.sprgbe;
-import com.spire.presentation.packages.sprgza;
-import com.spire.presentation.packages.sprhn;
-import com.spire.presentation.packages.sprije;
-import com.spire.presentation.packages.spritd;
-import com.spire.presentation.packages.sprkee;
-import com.spire.presentation.packages.sprkvd;
-import com.spire.presentation.packages.sprlqe;
-import com.spire.presentation.packages.sprlre;
-import com.spire.presentation.packages.sprm;
-import com.spire.presentation.packages.sproa;
-import com.spire.presentation.packages.sproab;
-import com.spire.presentation.packages.sprooe;
-import com.spire.presentation.packages.sprpse;
-import com.spire.presentation.packages.sprrwd;
-import com.spire.presentation.packages.sprtzd;
-import com.spire.presentation.packages.sprvva;
-import com.spire.presentation.packages.sprzje;
 import java.io.IOException;
 import java.security.AlgorithmParameterGenerator;
 import java.security.AlgorithmParameters;
 import java.security.GeneralSecurityException;
-import java.security.Key;
 import java.security.Provider;
 import java.security.SecureRandom;
 import javax.crypto.Cipher;
@@ -40,165 +13,136 @@ import javax.crypto.spec.PBEKeySpec;
 import javax.crypto.spec.PBEParameterSpec;
 
 public class spruya {
-    private Cipher cfr_renamed_272;
-    private AlgorithmParameterGenerator cfr_renamed_145;
-    private SecretKeyFactory cfr_renamed_114;
-    public static final String cfr_renamed_96;
-    private SecretKey cfr_renamed_105;
-    private char[] cfr_renamed_137;
-    private sprhn cfr_renamed_79;
-    public static final String cfr_renamed_107;
-    public static final String cfr_renamed_132;
-    public static final String cfr_renamed_102;
-    public static final String cfr_renamed_93;
-    private AlgorithmParameters cfr_renamed_86;
-    private sprtzd cfr_renamed_152;
-    public static final String cfr_renamed_112;
-    private SecureRandom cfr_renamed_119;
-    public static final String cfr_renamed_91;
-    public static final String cfr_renamed_0;
-    public static final String cfr_renamed_1;
-    public int cfr_renamed_2;
-    public byte[] cfr_renamed_3;
-    public static final String cfr_renamed_4;
+   private Cipher spr_u2013_;
+   private AlgorithmParameterGenerator spr_uFEFF__u2014_;
+   private SecretKeyFactory spr_u00AC_;
+   public static final String spr_uFE3B_ = sprm.spr_u21AE_.spr_u2539__u2018_/* $VF was: spr┹‘ */();
+   private SecretKey spr_u203B_;
+   private char[] spr_u00A7_;
+   private sprhn spr_u2046_ = new sprkvd();
+   public static final String spr_u2122_ = sprm.spr_u246B_.spr_u2539__u2018_/* $VF was: spr┹‘ */();
+   public static final String spr_u2021_ = sprm.spr_u251E_.spr_u2539__u2018_/* $VF was: spr┹‘ */();
+   public static final String spr_u2022_ = sprm.spr_u201C_.spr_u2539__u2018_/* $VF was: spr┹‘ */();
+   public static final String spr_u00AE_ = sprdg.spr_u2022_.spr_u2539__u2018_/* $VF was: spr┹‘ */();
+   private AlgorithmParameters spr_u00A9_;
+   private sprtzd spr_u2019_;
+   public static final String spr_u00B6_ = sprm.spr_u2520_.spr_u2539__u2018_/* $VF was: spr┹‘ */();
+   private SecureRandom spr_u201C_;
+   public static final String spr_u2018_ = sprm.spr_u2513_.spr_u2539__u2018_/* $VF was: spr┹‘ */();
+   public static final String spr_u2020_ = sprdg.spr_u224C_.spr_u2539__u2018_/* $VF was: spr┹‘ */();
+   public static final String spr_u2026_ = sprm.spr_u2528_.spr_u2539__u2018_/* $VF was: spr┹‘ */();
+   public int spr_u203C_;
+   public byte[] spr_u201D_;
+   public static final String spr_u2031_ = sprdg.spr_u2019_.spr_u2539__u2018_/* $VF was: spr┹‘ */();
 
-    /*
-     * WARNING - void declaration
-     */
-    public spruya(sprtzd sprtzd2) {
-        void arg0;
-        spruya spruya2 = this;
-        spruya spruya3 = this;
-        spruya3.cfr_renamed_79 = new sprkvd();
-        spruya2.cfr_renamed_152 = arg0;
-        spruya2.cfr_renamed_2 = 2048;
-    }
+   public spruya(sprtzd sprtzd) {
+      this.spr_u2019_ = sprtzd;
+      this.spr_u203C_ = 2048;
+   }
 
-    static {
-        cfr_renamed_0 = sprdg.cfr_renamed_287.cfr_renamed_19();
-        cfr_renamed_4 = sprdg.cfr_renamed_152.cfr_renamed_19();
-        cfr_renamed_93 = sprdg.cfr_renamed_102.cfr_renamed_19();
-        cfr_renamed_107 = sprm.cfr_renamed_1262.cfr_renamed_19();
-        cfr_renamed_1 = sprm.cfr_renamed_813.cfr_renamed_19();
-        cfr_renamed_91 = sprm.cfr_renamed_1480.cfr_renamed_19();
-        cfr_renamed_96 = sprm.cfr_renamed_805.cfr_renamed_19();
-        cfr_renamed_132 = sprm.cfr_renamed_613.cfr_renamed_19();
-        cfr_renamed_102 = sprm.cfr_renamed_119.cfr_renamed_19();
-        cfr_renamed_112 = sprm.cfr_renamed_1512.cfr_renamed_19();
-    }
+   public spruya spr_u2509__uFEFF__u2014_/* $VF was: spr┉﻿— */(SecureRandom securerandom) {
+      this.spr_u201C_ = securerandom;
+      return this;
+   }
 
-    public spruya cfr_renamed_1613(SecureRandom arg0) {
-        this.cfr_renamed_119 = arg0;
-        return this;
-    }
+   public spruya spr_u222E__u203B_/* $VF was: spr∮※ */(char[] achar) {
+      this.spr_u00A7_ = achar;
+      return this;
+   }
 
-    public spruya cfr_renamed_1614(char[] arg0) {
-        this.cfr_renamed_137 = arg0;
-        return this;
-    }
+   public spruya spr_u3180__u2042_/* $VF was: sprㆀ⁂ */(Provider provider) {
+      this.spr_u2046_ = new spritd(provider);
+      return this;
+   }
 
-    public static /* synthetic */ Cipher cfr_renamed_1615(spruya arg0) {
-        return arg0.cfr_renamed_272;
-    }
+   public sproa spr_u2535__u2013_/* $VF was: spr┵– */() throws sprfya {
+      byte[] abyte = new byte[20];
+      boolean flag = true;
+      this.spr_u201D_ = abyte;
+      if (this.spr_u201C_ == null) {
+         this.spr_u201C_ = new SecureRandom();
+      }
 
-    /*
-     * WARNING - void declaration
-     */
-    public spruya cfr_renamed_1498(Provider provider) {
-        void arg0;
-        this.cfr_renamed_79 = new spritd((Provider)arg0);
-        return this;
-    }
+      this.spr_u201C_.nextBytes(this.spr_u201D_);
 
-    /*
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    public sproa cfr_renamed_1451() throws sprfya {
-        sprije sprije2;
-        this.cfr_renamed_3 = new byte[20];
-        if (this.cfr_renamed_119 == null) {
-            spruya spruya2 = this;
-            spruya2.cfr_renamed_119 = new SecureRandom();
-        }
-        spruya spruya3 = this;
-        spruya3.cfr_renamed_119.nextBytes(spruya3.cfr_renamed_3);
-        try {
-            spruya spruya4 = this;
-            this.cfr_renamed_272 = spruya4.cfr_renamed_79.cfr_renamed_1496(this.cfr_renamed_152.cfr_renamed_19());
-            if (sprgza.cfr_renamed_1593(spruya4.cfr_renamed_152)) {
-                this.cfr_renamed_145 = this.cfr_renamed_79.cfr_renamed_107(this.cfr_renamed_152.cfr_renamed_19());
-            } else {
-                spruya spruya5 = this;
-                spruya5.cfr_renamed_114 = spruya5.cfr_renamed_79.cfr_renamed_1495(spruya5.cfr_renamed_152.cfr_renamed_19());
-            }
-        }
-        catch (GeneralSecurityException generalSecurityException) {
-            throw new sprfya(this.cfr_renamed_152 + sprbfaa.cfr_renamed_9("\"WmM\"XtXkUc[n\\8\u0019") + generalSecurityException.getMessage(), generalSecurityException);
-        }
-        if (sprgza.cfr_renamed_1593(this.cfr_renamed_152)) {
-            this.cfr_renamed_86 = this.cfr_renamed_145.generateParameters();
-            try {
-                sprlre sprlre2;
-                spruya spruya6 = this;
-                sprzje sprzje2 = new sprzje(spruya6.cfr_renamed_152, sprvva.cfr_renamed_184(spruya6.cfr_renamed_86.getEncoded()));
-                spruya spruya7 = this;
-                sprzje sprzje3 = new sprzje(sprm.cfr_renamed_1217, new sprkee(spruya7.cfr_renamed_3, spruya7.cfr_renamed_2));
-                sprlre sprlre3 = sprlre2 = new sprlre();
-                sprlre3.cfr_renamed_49(sprzje3);
-                sprlre3.cfr_renamed_49(sprzje2);
-                sprije2 = new sprije(sprm.cfr_renamed_1494, sprgbe.cfr_renamed_23(new sprpse(sprlre2)));
-            }
-            catch (IOException iOException) {
-                throw new sprfya(iOException.getMessage(), iOException);
-            }
-            spruya spruya8 = this;
-            this.cfr_renamed_105 = sprgza.cfr_renamed_1605(this.cfr_renamed_152.cfr_renamed_19(), spruya8.cfr_renamed_137, spruya8.cfr_renamed_3, this.cfr_renamed_2);
-            try {
-                spruya spruya9 = this;
-                this.cfr_renamed_272.init(1, (Key)spruya9.cfr_renamed_105, spruya9.cfr_renamed_86);
-                return new sproab(this, sprije2);
-            }
-            catch (GeneralSecurityException generalSecurityException) {
-                throw new sprfya(generalSecurityException.getMessage(), generalSecurityException);
-            }
-        }
-        if (!sprgza.cfr_renamed_1492(this.cfr_renamed_152)) throw new sprfya(new StringBuilder().insert(0, sprfap.cfr_renamed_9("A]_][DZ\u0013U_S\\FZ@[Y\t\u0014")).append(this.cfr_renamed_152).toString(), null);
-        sprlre sprlre4 = new sprlre();
-        sprlre4.cfr_renamed_49(new sprlqe(this.cfr_renamed_3));
-        sprlre4.cfr_renamed_49(new sprooe(this.cfr_renamed_2));
-        sprije2 = new sprije(this.cfr_renamed_152, sprfbe.cfr_renamed_23(new sprpse(sprlre4)));
-        try {
-            PBEKeySpec pBEKeySpec = new PBEKeySpec(this.cfr_renamed_137);
-            spruya spruya10 = this;
-            PBEParameterSpec pBEParameterSpec = new PBEParameterSpec(spruya10.cfr_renamed_3, spruya10.cfr_renamed_2);
-            spruya spruya11 = this;
-            spruya11.cfr_renamed_105 = spruya11.cfr_renamed_114.generateSecret(pBEKeySpec);
-            spruya11.cfr_renamed_272.init(1, (Key)this.cfr_renamed_105, pBEParameterSpec);
-            return new sproab(this, sprije2);
-        }
-        catch (GeneralSecurityException generalSecurityException) {
-            throw new sprfya(generalSecurityException.getMessage(), generalSecurityException);
-        }
-    }
+      try {
+         this.spr_u2013_ = this.spr_u2046_.spr_u2121_/* $VF was: spr℡ */(this.spr_u2019_.spr_u2539__u2018_/* $VF was: spr┹‘ */());
+         if (sprgza.spr_u2584__u2042_/* $VF was: spr▄⁂ */(this.spr_u2019_)) {
+            this.spr_uFEFF__u2014_ = this.spr_u2046_.spr_u2122_/* $VF was: spr™ */(this.spr_u2019_.spr_u2539__u2018_/* $VF was: spr┹‘ */());
+         } else {
+            this.spr_u00AC_ = this.spr_u2046_.spr_u25CD__uFEFF__u2014_/* $VF was: spr◍﻿— */(this.spr_u2019_.spr_u2539__u2018_/* $VF was: spr┹‘ */());
+         }
+      } catch (GeneralSecurityException generalsecurityexception2) {
+         throw new sprfya(
+            this.spr_u2019_ + sprbfaa.spr_u2156__u201C_/* $VF was: spr⅖“ */("\"WmM\"XtXkUc[n\\8\u0019") + generalsecurityexception2.getMessage(), generalsecurityexception2
+         );
+      }
 
-    /*
-     * WARNING - void declaration
-     */
-    public spruya cfr_renamed_1499(String string) {
-        void arg0;
-        this.cfr_renamed_79 = new sprrwd((String)arg0);
-        return this;
-    }
+      sprije sprije;
+      if (sprgza.spr_u2584__u2042_/* $VF was: spr▄⁂ */(this.spr_u2019_)) {
+         this.spr_u00A9_ = this.spr_uFEFF__u2014_.generateParameters();
 
-    public spruya cfr_renamed_1616(int arg0) {
-        this.cfr_renamed_2 = arg0;
-        return this;
-    }
+         try {
+            sprzje sprzjex = new sprzje(this.spr_u2019_, sprvva.spr_u25D1__u2019_/* $VF was: spr◑’ */(this.spr_u00A9_.getEncoded()));
+            sprzje sprzjex__local87_20 = new sprzje(sprm.spr_u2510_, new sprkee(this.spr_u201D_, this.spr_u203C_));
+            sprlre sprlrexx = new sprlre();
+            sprlrexx.spr_u2557__u222B_/* $VF was: spr╗∫ */(sprzjex__local87_20);
+            sprlrexx.spr_u2557__u222B_/* $VF was: spr╗∫ */(sprzjex__local87_20);
+            sprije = new sprije(sprm.spr_u2524_, sprgbe.spr_u2531__u201C_/* $VF was: spr┱“ */(new sprpse(sprlrexx)));
+         } catch (IOException ioexception) {
+            throw new sprfya(ioexception.getMessage(), ioexception);
+         }
 
-    public static /* synthetic */ SecretKey cfr_renamed_1617(spruya arg0) {
-        return arg0.cfr_renamed_105;
-    }
+         this.spr_u203B_ = sprgza.spr_u322E__u20DE__u2042_/* $VF was: spr㈮⃞⁂ */(this.spr_u2019_.spr_u2539__u2018_/* $VF was: spr┹‘ */(), this.spr_u00A7_, this.spr_u201D_, this.spr_u203C_);
+
+         try {
+            this.spr_u2013_.init(1, this.spr_u203B_, this.spr_u00A9_);
+         } catch (GeneralSecurityException generalsecurityexception1) {
+            throw new sprfya(generalsecurityexception1.getMessage(), generalsecurityexception1);
+         }
+      } else {
+         if (!sprgza.spr_u203B__u203B_/* $VF was: spr※※ */(this.spr_u2019_)) {
+            throw new sprfya(
+               new StringBuilder().insert(0, sprfap.spr_u2156__u201C_/* $VF was: spr⅖“ */("A]_][DZ\u0013U_S\\FZ@[Y\t\u0014")).append(this.spr_u2019_).toString(), null
+            );
+         }
+
+         sprlre sprlrex;
+         sprlre sprlrex__local111_17 = sprlrex = new sprlre();
+         sprlrex__local111_17.spr_u2557__u222B_/* $VF was: spr╗∫ */(new sprlqe(this.spr_u201D_));
+         sprlrex__local111_17.spr_u2557__u222B_/* $VF was: spr╗∫ */(new sprooe(this.spr_u203C_));
+         sprije = new sprije(this.spr_u2019_, sprfbe.spr_u2531__u201C_/* $VF was: spr┱“ */(new sprpse(sprlrex__local111_17)));
+
+         try {
+            PBEKeySpec pbekeyspec = new PBEKeySpec(this.spr_u00A7_);
+            PBEParameterSpec pbeparameterspec = new PBEParameterSpec(this.spr_u201D_, this.spr_u203C_);
+            this.spr_u203B_ = this.spr_u00AC_.generateSecret(pbekeyspec);
+            this.spr_u2013_.init(1, this.spr_u203B_, pbeparameterspec);
+         } catch (GeneralSecurityException generalsecurityexception) {
+            throw new sprfya(generalsecurityexception.getMessage(), generalsecurityexception);
+         }
+      }
+
+      return new sproab(this, sprije);
+   }
+
+   public spruya spr_u253B__u2042_/* $VF was: spr┻⁂ */(String s) {
+      this.spr_u2046_ = new sprrwd(s);
+      return this;
+   }
+
+   public spruya spr_u2517__u2042_/* $VF was: spr┗⁂ */(int i) {
+      this.spr_u203C_ = i;
+      return this;
+   }
+
+   public static javax.crypto.Cipher spr_u252E__u203B_(com.spire.presentation.packages.spruya arg0) {
+      javax.crypto.Cipher recoveredValue0 = arg0.spr_u2013_;
+      return recoveredValue0;
+   }
+
+   public static javax.crypto.SecretKey spr_u3020__u2042_(com.spire.presentation.packages.spruya arg0) {
+      javax.crypto.SecretKey recoveredValue0 = arg0.spr_u203B_;
+      return recoveredValue0;
+   }
 }
-

@@ -1,7 +1,5 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
+
 
 import com.spire.presentation.packages.sprcql;
 import com.spire.presentation.packages.spreyl;
@@ -10,83 +8,63 @@ import com.spire.presentation.packages.sprtpl;
 import com.spire.presentation.packages.sprtr;
 import com.spire.presentation.packages.sprwwl;
 import com.spire.presentation.packages.sprxwl;
-
 public class sprupl {
-    private final sprtpl[] cfr_renamed_4;
+   private final sprtpl[] spr_u2031_;
 
-    public sprtpl[] cfr_renamed_617() {
-        sprupl sprupl2 = this;
-        return sprupl2.cfr_renamed_10905(sprupl2.cfr_renamed_4);
-    }
+   public sprtpl[] spr_u233B__u2021_/* $VF was: spr⌻‡ */() {
+      return this.spr_u2030__u2500_/* $VF was: spr‰─ */(this.spr_u2031_);
+   }
 
-    public sprupl(sprtpl[] sprtplArray) {
-        sprupl sprupl2 = this;
-        sprupl2.cfr_renamed_4 = sprupl2.cfr_renamed_10905(sprtplArray);
-    }
+   public sprupl(sprtpl[] asprtpl) {
+      this.spr_u2031_ = this.spr_u2030__u2500_/* $VF was: spr‰─ */(asprtpl);
+   }
 
-    /*
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    public sprmxl cfr_renamed_10906(sprtr[] arg0) {
-        int n;
-        sprxwl sprxwl2 = new sprxwl(sprcql.cfr_renamed_10904(this.cfr_renamed_4));
-        sprwwl sprwwl2 = new sprwwl(sprxwl2);
-        int n2 = n = 0;
-        while (n2 != arg0.length) {
-            int n3 = this.cfr_renamed_4.length - 1;
-            while (n3 >= 0) {
-                int n4;
-                try {
-                    sprxwl2.cfr_renamed_4264(n4 == 0);
-                    arg0[n].cfr_renamed_10893(sprxwl2, this.cfr_renamed_4[n4]);
-                }
-                catch (spreyl spreyl2) {
-                    sprwwl2.cfr_renamed_10897(n4, n, spreyl2);
-                }
-                n3 = --n4;
+   public sprmxl spr_u25A2__u2476_/* $VF was: spr▢⑶ */(sprtr[] asprtr) {
+      sprxwl sprxwl = new sprxwl(sprcql.spr_u2557__u2476_/* $VF was: spr╗⑶ */(this.spr_u2031_));
+      sprwwl sprwwl = new sprwwl(sprxwl);
+
+      int i;
+      int j;
+      for (int l = i = 0; l != asprtr.length; l = ++i) {
+         for (int k = j = this.spr_u2031_.length - 1; k >= 0; k = --j) {
+            try {
+               sprxwl.spr_u2542__u21A0_/* $VF was: spr╂↠ */(j == 0);
+               asprtr[i].spr_u2527__u2013_/* $VF was: spr┧– */(sprxwl, this.spr_u2031_[j]);
+            } catch (spreyl spreyl) {
+               sprwwl.spr_u2543__u2476_/* $VF was: spr╃⑶ */(j, i, spreyl);
             }
-            n2 = ++n;
-        }
-        return sprwwl2.cfr_renamed_1451();
-    }
+         }
+      }
 
-    private /* synthetic */ sprtpl[] cfr_renamed_10905(sprtpl[] arg0) {
+      return sprwwl.spr_u2535__u2013_/* $VF was: spr┵– */();
+   }
+
+   public int spr_u2026__u21A0_/* $VF was: spr…↠ */() {
+      return this.spr_u2031_.length;
+   }
+
+   public sprmxl spr_u222F__u2476_/* $VF was: spr∯⑶ */(sprtr[] asprtr) {
+      sprxwl sprxwl = new sprxwl(sprcql.spr_u2557__u2476_/* $VF was: spr╗⑶ */(this.spr_u2031_));
+
+      int i;
+      int j;
+      for (int l = i = 0; l != asprtr.length; l = ++i) {
+         for (int k = j = this.spr_u2031_.length - 1; k >= 0; k = --j) {
+            try {
+               sprxwl.spr_u2542__u21A0_/* $VF was: spr╂↠ */(j == 0);
+               asprtr[i].spr_u2527__u2013_/* $VF was: spr┧– */(sprxwl, this.spr_u2031_[j]);
+            } catch (spreyl spreyl) {
+               return new sprmxl(sprxwl, j, i, spreyl);
+            }
+         }
+      }
+
+      return new sprmxl(sprxwl);
+   }
+
+   private /* synthetic */ sprtpl[] spr_u2030__u2500_(sprtpl[] arg0) {
         sprtpl[] sprtplArray = new sprtpl[arg0.length];
         System.arraycopy(arg0, 0, sprtplArray, 0, sprtplArray.length);
         return sprtplArray;
     }
-
-    public int cfr_renamed_4256() {
-        return this.cfr_renamed_4.length;
-    }
-
-    /*
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    public sprmxl cfr_renamed_10907(sprtr[] arg0) {
-        int n;
-        sprxwl sprxwl2 = new sprxwl(sprcql.cfr_renamed_10904(this.cfr_renamed_4));
-        int n2 = n = 0;
-        while (n2 != arg0.length) {
-            int n3 = this.cfr_renamed_4.length - 1;
-            while (n3 >= 0) {
-                int n4;
-                try {
-                    sprxwl2.cfr_renamed_4264(n4 == 0);
-                    arg0[n].cfr_renamed_10893(sprxwl2, this.cfr_renamed_4[n4]);
-                }
-                catch (spreyl spreyl2) {
-                    return new sprmxl(sprxwl2, n4, n, spreyl2);
-                }
-                n3 = --n4;
-            }
-            n2 = ++n;
-        }
-        return new sprmxl(sprxwl2);
-    }
 }
-

@@ -1,11 +1,7 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
 public class sprpef {
-    public static Double cfr_renamed_5222(double arg0) {
-        return arg0;
-    }
+   public static Double spr_uFE3B__u222C_/* $VF was: spr︻∬ */(double d0) {
+      return d0;
+   }
 }
-

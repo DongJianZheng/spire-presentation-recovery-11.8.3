@@ -1,13 +1,7 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.spridn;
-
 public interface sprlq {
-    public boolean cfr_renamed_10667();
+   boolean spr_u2242__u00AC_/* $VF was: spr≂¬ */();
 
-    public spridn cfr_renamed_4005();
+   spridn spr_u2554__uFEFF__u2014_/* $VF was: spr╔﻿— */();
 }
-

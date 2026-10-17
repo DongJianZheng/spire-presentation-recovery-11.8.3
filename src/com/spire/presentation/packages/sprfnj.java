@@ -1,63 +1,58 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprfqe;
-import com.spire.presentation.packages.sprkoe;
-import com.spire.presentation.packages.sprlnk;
-import com.spire.presentation.packages.sprnuk;
-import com.spire.presentation.packages.sprpxk;
-import com.spire.presentation.packages.sprscf;
-import com.spire.presentation.packages.sprudy;
-import com.spire.presentation.packages.sprwgk;
-import com.spire.presentation.packages.spryye;
-import com.spire.presentation.packages.sprzmg;
-
 public class sprfnj {
-    public static String cfr_renamed_9414(String arg0, String arg1, spryye arg2) {
-        StringBuffer stringBuffer;
-        byte[] byArray;
-        StringBuffer stringBuffer2 = new StringBuffer();
-        String string = sprkoe.cfr_renamed_5114();
-        if (arg2 instanceof sprlnk) {
-            byArray = ((sprlnk)arg2).cfr_renamed_91();
-            stringBuffer = stringBuffer2;
-        } else if (arg2 instanceof sprpxk) {
-            byArray = ((sprpxk)arg2).cfr_renamed_91();
-            stringBuffer = stringBuffer2;
-        } else {
-            spryye spryye2 = arg2;
-            if (arg2 instanceof sprwgk) {
-                byArray = ((sprwgk)spryye2).cfr_renamed_91();
-                stringBuffer = stringBuffer2;
-            } else {
-                byArray = ((sprnuk)spryye2).cfr_renamed_91();
-                stringBuffer = stringBuffer2;
-            }
-        }
-        stringBuffer.append(arg1).append(" ").append(arg0).append(sprudy.cfr_renamed_9("A\u0003")).append(sprfnj.cfr_renamed_9415(byArray)).append("]").append(string).append(sprzmg.cfr_renamed_9("|r|r,'>>51|6=&=h|")).append(sprfqe.cfr_renamed_503(byArray)).append(string);
-        return stringBuffer2.toString();
-    }
+   public static String spr_u222B__u2440_/* $VF was: spr∫⑀ */(String s, String s1, spryye spryye) {
+      StringBuffer stringbuffer = new StringBuffer();
+      String s2 = sprkoe.spr_u2508__u222D_/* $VF was: spr┈∭ */();
+      byte[] abyte;
+      StringBuffer stringbuffer1;
+      if (spryye instanceof sprlnk) {
+         abyte = ((sprlnk)spryye).spr_u2018_/* $VF was: spr‘ */();
+         stringbuffer1 = stringbuffer;
+      } else if (spryye instanceof sprpxk) {
+         abyte = ((sprpxk)spryye).spr_u2018_/* $VF was: spr‘ */();
+         stringbuffer1 = stringbuffer;
+      } else if (spryye instanceof sprwgk) {
+         abyte = ((sprwgk)spryye).spr_u2018_/* $VF was: spr‘ */();
+         stringbuffer1 = stringbuffer;
+      } else {
+         abyte = ((sprnuk)spryye).spr_u2018_/* $VF was: spr‘ */();
+         stringbuffer1 = stringbuffer;
+      }
 
-    public static boolean cfr_renamed_9416(byte[] arg0, byte[] arg1) {
-        int n;
-        if (arg1.length < arg0.length) {
-            return !sprfnj.cfr_renamed_9416(arg0, arg0);
-        }
-        int n2 = 0;
-        int n3 = n = 0;
-        while (n3 != arg0.length) {
-            byte by = arg0[n];
-            byte by2 = arg1[n];
-            n2 |= by ^ by2;
-            n3 = ++n;
-        }
-        return n2 == 0;
-    }
+      stringbuffer1.append(s1)
+         .append(" ")
+         .append(s)
+         .append(sprudy.spr_u2156__u201C_/* $VF was: spr⅖“ */("A\u0003"))
+         .append(spr_u233C__u2440_/* $VF was: spr⌼⑀ */(abyte))
+         .append("]")
+         .append(s2)
+         .append(sprzmg.spr_u2156__u201C_/* $VF was: spr⅖“ */("|r|r,'>>51|6=&=h|"))
+         .append(sprfqe.spr_u252A__u201D_/* $VF was: spr┪” */(abyte))
+         .append(s2);
+      return stringbuffer.toString();
+   }
 
-    private static /* synthetic */ String cfr_renamed_9415(byte[] arg0) {
+   public static boolean spr_u2031__u2444_/* $VF was: spr‱⑄ */(byte[] abyte, byte[] abyte1) {
+      if (abyte1.length < abyte.length) {
+         return !spr_u2031__u2444_/* $VF was: spr‱⑄ */(abyte, abyte);
+      }
+
+      int i = 0;
+
+      int j;
+      for (int k = j = 0; k != abyte.length; k = j) {
+         byte b0 = abyte[j];
+         byte b1 = abyte1[j];
+         j++;
+         i |= b0 ^ b1;
+      }
+
+      return i == 0;
+   }
+
+
+    private static  String spr_u233C__u2440_(byte[] arg0) {
         return new sprscf(arg0).toString();
     }
 }
-

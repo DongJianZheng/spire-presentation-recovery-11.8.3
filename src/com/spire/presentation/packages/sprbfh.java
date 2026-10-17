@@ -1,48 +1,46 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprdye;
-import com.spire.presentation.packages.sprgbf;
-import com.spire.presentation.packages.sprqqe;
-import com.spire.presentation.packages.sprxgf;
+public class sprbfh extends sprqqe {
+   public static final int spr_u203C_ = 64;
+   private final sprgbf spr_u201D_;
+   public static final int spr_u2031_ = 128;
 
-public class sprbfh
-extends sprqqe {
-    public static final int cfr_renamed_2 = 64;
-    private final sprgbf cfr_renamed_3;
-    public static final int cfr_renamed_4 = 128;
+   public static com.spire.presentation.packages.sprbfh spr_u2531__u201C_(java.lang.Object arg0) {
+      boolean recoveredValue0 = (arg0 instanceof com.spire.presentation.packages.sprbfh);
+      if ((recoveredValue0 ? 1 : 0) == 0) {
+         if (arg0 == null) {
+            return (com.spire.presentation.packages.sprbfh)(null);
+         } else {
+            com.spire.presentation.packages.sprbfh recoveredValue3 = new com.spire.presentation.packages.sprbfh((com.spire.presentation.packages.sprgbf)((com.spire.presentation.packages.sprgbf.spr_u2531__u201C_((java.lang.Object)(arg0)))));
+            return (com.spire.presentation.packages.sprbfh)(recoveredValue3);
+         }
+      } else {
+         com.spire.presentation.packages.sprbfh recoveredValue4 = (com.spire.presentation.packages.sprbfh)(arg0);
+         return (com.spire.presentation.packages.sprbfh)(recoveredValue4);
+      }
+   }
 
-    public static sprbfh cfr_renamed_23(Object arg0) {
-        if (arg0 instanceof sprbfh) {
-            return (sprbfh)arg0;
-        }
-        if (arg0 != null) {
-            return new sprbfh(sprgbf.cfr_renamed_23(arg0));
-        }
-        return null;
-    }
+   @Override
+   public sprxgf spr_u201C_/* $VF was: spr“ */() {
+      return this.spr_u201D_;
+   }
 
-    @Override
-    public sprxgf cfr_renamed_119() {
-        return this.cfr_renamed_3;
-    }
+   
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprbfh(int n) {
-        this(new sprdye((int)arg0));
-        void arg0;
-    }
+   public sprgbf spr_u2583_/* $VF was: spr▃ */() {
+      return this.spr_u201D_;
+   }
 
-    public sprgbf cfr_renamed_324() {
-        return this.cfr_renamed_3;
-    }
 
-    private /* synthetic */ sprbfh(sprgbf sprgbf2) {
-        this.cfr_renamed_3 = sprgbf2;
-    }
+   public sprbfh(int arg0) {
+      com.spire.presentation.packages.sprdye recoveredValue1 = new com.spire.presentation.packages.sprdye((int)(arg0));
+      this((com.spire.presentation.packages.sprgbf)(recoveredValue1));
+      return;
+   }
+
+   private sprbfh(com.spire.presentation.packages.sprgbf arg0) {
+      super();
+      this.spr_u201D_ = arg0;
+      return;
+   }
 }
-

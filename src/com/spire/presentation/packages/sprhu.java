@@ -1,33 +1,26 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
-
-import com.spire.presentation.packages.sprct;
-import com.spire.presentation.packages.sprtea;
 
 @sprtea
 public interface sprhu {
-    public void cfr_renamed_12834(String var1);
+   void spr_u2515__u00A9_/* $VF was: spr┕© */(String s);
 
-    public String cfr_renamed_313();
+   String spr_u232D__uFEFF__u2014_/* $VF was: spr⌭﻿— */();
 
-    public void cfr_renamed_12831(String var1);
+   void spr_u2501__u00AC_/* $VF was: spr━¬ */(String s);
 
-    public String cfr_renamed_12858();
+   String spr_u201C__u00A9_/* $VF was: spr“© */();
 
-    public String cfr_renamed_12462();
+   String spr_u2517__u00A9_/* $VF was: spr┗© */();
 
-    public void cfr_renamed_12841(String var1);
+   void spr_u2524__u00A9_/* $VF was: spr┤© */(String s);
 
-    public void cfr_renamed_12811(long var1);
+   void spr_u2553__u00A9_/* $VF was: spr╓© */(long i);
 
-    public sprct cfr_renamed_12845();
+   sprct spr_u2524__u00AC_/* $VF was: spr┤¬ */();
 
-    public long cfr_renamed_12851();
+   long spr_u2449__u00A9_/* $VF was: spr⑉© */();
 
-    public String cfr_renamed_12857();
+   String spr_u2476__u00A9_/* $VF was: spr⑶© */();
 
-    public void cfr_renamed_11640(String var1);
+   void spr_u2503__u00AC_/* $VF was: spr┃¬ */(String s);
 }
-

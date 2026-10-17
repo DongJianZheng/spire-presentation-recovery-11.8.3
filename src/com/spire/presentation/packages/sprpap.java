@@ -1,51 +1,35 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
-
-import com.spire.presentation.packages.sprrpp;
-import com.spire.presentation.packages.sprtea;
-import com.spire.presentation.packages.sprwbp;
 
 @sprtea
 public class sprpap {
-    private int cfr_renamed_2;
-    private sprrpp cfr_renamed_3;
-    private int cfr_renamed_4;
+   private int spr_u203C_;
+   private sprrpp spr_u201D_ = new sprrpp();
+   private int spr_u2031_;
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprpap(int n, int n2) {
-        void arg0;
-        sprpap sprpap2 = this;
-        sprpap sprpap3 = this;
-        sprpap3.cfr_renamed_3 = new sprrpp();
-        sprpap2.cfr_renamed_4 = arg0;
-        sprpap2.cfr_renamed_2 = n2;
-    }
+   public sprpap(int i, int j) {
+      this.spr_u2031_ = i;
+      this.spr_u203C_ = j;
+   }
 
-    @sprtea
-    public sprwbp cfr_renamed_17036(int arg0) {
-        if (this.cfr_renamed_17619().cfr_renamed_576(arg0) == null) {
-            return sprwbp.cfr_renamed_1447;
-        }
-        return (sprwbp)this.cfr_renamed_17619().cfr_renamed_576(arg0);
-    }
+   @sprtea
+   public sprwbp spr_u2508__u2018_/* $VF was: spr┈‘ */(int i) {
+      return this.spr_u253D__u2517_/* $VF was: spr┽┗ */().spr_u2534_/* $VF was: spr┴ */(i) == null
+         ? sprwbp.spr_u2508_
+         : (sprwbp)this.spr_u253D__u2517_/* $VF was: spr┽┗ */().spr_u2534_/* $VF was: spr┴ */(i);
+   }
 
-    @sprtea
-    public int cfr_renamed_17644() {
-        return this.cfr_renamed_4;
-    }
+   @sprtea
+   public int spr_u257A__u251A_/* $VF was: spr╺┚ */() {
+      return this.spr_u2031_;
+   }
 
-    @sprtea
-    public sprrpp cfr_renamed_17619() {
-        return this.cfr_renamed_3;
-    }
+   @sprtea
+   public sprrpp spr_u253D__u2517_/* $VF was: spr┽┗ */() {
+      return this.spr_u201D_;
+   }
 
-    @sprtea
-    public int cfr_renamed_17645() {
-        return this.cfr_renamed_2;
-    }
+   @sprtea
+   public int spr_uFE3B__u2517_/* $VF was: spr︻┗ */() {
+      return this.spr_u203C_;
+   }
 }
-

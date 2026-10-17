@@ -1,77 +1,58 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
-
-import com.spire.presentation.packages.sprazo;
-import com.spire.presentation.packages.sprjfd;
-import com.spire.presentation.packages.sprtea;
 
 @sprtea
 public final class sprbhn {
-    public static final int cfr_renamed_1 = 1;
-    public static final int cfr_renamed_2 = 3;
-    public static final int cfr_renamed_3 = 2;
-    public static final int cfr_renamed_4 = 0;
+   public static final int spr_u2026_ = 1;
+   public static final int spr_u203C_ = 3;
+   public static final int spr_u201D_ = 2;
+   public static final int spr_u2031_ = 0;
 
-    /*
-     * Enabled aggressive block sorting
-     */
-    public static String cfr_renamed_5544(int arg0) {
-        switch (arg0) {
-            case 0: {
-                return sprazo.cfr_renamed_9("baT`cuP");
-            }
-            case 1: {
-                return sprjfd.cfr_renamed_9("\u0018F?G.j+Y");
-            }
-            case 2: {
-                return sprazo.cfr_renamed_9("seUuRqcuP");
-            }
-        }
-        return sprjfd.cfr_renamed_9("\u001fG!G%^$\t\u0006@$L\tH:\t<H&\\/\u0007");
-    }
+   public static String spr_u253E__u2019_/* $VF was: spr┾’ */(int i) {
+      switch (i) {
+         case 0:
 
-    private /* synthetic */ sprbhn() {
-    }
+            return sprazo.spr_u2156__u201C_/* $VF was: spr⅖“ */("baT`cuP");
+         case 1:
+            return sprjfd.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u0018F?G.j+Y");
+         case 2:
+            return sprazo.spr_u2156__u201C_/* $VF was: spr⅖“ */("seUuRqcuP");
+         default:
+            return sprjfd.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u001fG!G%^$\t\u0006@$L\tH:\t<H&\\/\u0007");
+      }
+   }
 
-    public static int[] cfr_renamed_205() {
-        int[] nArray = new int[3];
-        nArray[0] = 0;
-        nArray[1] = 1;
-        nArray[2] = 2;
-        return nArray;
-    }
+   public static int[] spr_u2551__u00AC_/* $VF was: spr║¬ */() {
+      int[] aint = new int[3];
+      boolean flag = true;
+      aint[0] = 0;
+      aint[1] = 1;
+      aint[2] = 2;
+      return aint;
+   }
 
-    /*
-     * Enabled aggressive block sorting
-     */
-    public static String cfr_renamed_957(int arg0) {
-        switch (arg0) {
-            case 0: {
-                return sprazo.cfr_renamed_9("baT`cuP");
-            }
-            case 1: {
-                return sprjfd.cfr_renamed_9("\u0018F?G.j+Y");
-            }
-            case 2: {
-                return sprazo.cfr_renamed_9("seUuRqcuP");
-            }
-        }
-        return sprjfd.cfr_renamed_9("\u001fG!G%^$\t\u0006@$L\tH:\t<H&\\/\u0007");
-    }
+   public static String spr_u2243_/* $VF was: spr≃ */(int i) {
+      switch (i) {
+         case 0:
 
-    public static int cfr_renamed_5644(String arg0) {
-        if (sprazo.cfr_renamed_9("baT`cuP").equals(arg0)) {
-            return 0;
-        }
-        if (sprjfd.cfr_renamed_9("\u0018F?G.j+Y").equals(arg0)) {
-            return 1;
-        }
-        if (sprazo.cfr_renamed_9("seUuRqcuP").equals(arg0)) {
-            return 2;
-        }
-        throw new IllegalArgumentException(sprjfd.cfr_renamed_9("|$B$F=Gje#G/j+YjG+D/\u0007"));
-    }
+            return sprazo.spr_u2156__u201C_/* $VF was: spr⅖“ */("baT`cuP");
+         case 1:
+            return sprjfd.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u0018F?G.j+Y");
+         case 2:
+            return sprazo.spr_u2156__u201C_/* $VF was: spr⅖“ */("seUuRqcuP");
+         default:
+            return sprjfd.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u001fG!G%^$\t\u0006@$L\tH:\t<H&\\/\u0007");
+      }
+   }
+
+   public static int spr_u322B__u20E1__u222F_/* $VF was: spr㈫⃡∯ */(String s) {
+      if (sprazo.spr_u2156__u201C_/* $VF was: spr⅖“ */("baT`cuP").equals(s)) {
+         return 0;
+      } else if (sprjfd.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u0018F?G.j+Y").equals(s)) {
+         return 1;
+      } else if (sprazo.spr_u2156__u201C_/* $VF was: spr⅖“ */("seUuRqcuP").equals(s)) {
+         return 2;
+      } else {
+         throw new IllegalArgumentException(sprjfd.spr_u2156__u201C_/* $VF was: spr⅖“ */("|$B$F=Gje#G/j+YjG+D/\u0007"));
+      }
+   }
 }
-

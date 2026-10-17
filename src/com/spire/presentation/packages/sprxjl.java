@@ -1,46 +1,35 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprbj;
-import com.spire.presentation.packages.sprcgp;
-import com.spire.presentation.packages.sprevk;
-import com.spire.presentation.packages.sprhdf;
-import com.spire.presentation.packages.sprhgl;
-import com.spire.presentation.packages.sprlal;
-import com.spire.presentation.packages.sprvhl;
-import com.spire.presentation.packages.sprybl;
 import java.math.BigInteger;
 
 public class sprxjl {
-    private sprevk cfr_renamed_4;
+   private sprevk spr_u2031_;
 
-    public byte[] cfr_renamed_5695(sprbj arg0) {
-        sprlal sprlal2 = (sprlal)arg0;
-        sprvhl sprvhl2 = new sprvhl();
-        sprvhl sprvhl3 = new sprvhl();
-        sprvhl sprvhl4 = sprvhl2;
-        sprvhl4.cfr_renamed_5692(this.cfr_renamed_4.cfr_renamed_2095());
-        BigInteger bigInteger = sprvhl4.cfr_renamed_5695(sprlal2.cfr_renamed_3351());
-        sprvhl sprvhl5 = sprvhl3;
-        sprvhl5.cfr_renamed_5692(this.cfr_renamed_4.cfr_renamed_2094());
-        BigInteger bigInteger2 = sprvhl5.cfr_renamed_5695(sprlal2.cfr_renamed_2096());
-        int n = this.cfr_renamed_1938();
-        byte[] byArray = new byte[n * 2];
-        sprhdf.cfr_renamed_5224(bigInteger2, byArray, 0, n);
-        int n2 = n;
-        sprhdf.cfr_renamed_5224(bigInteger, byArray, n2, n2);
-        return byArray;
-    }
+   public byte[] spr_u2531__u2013_/* $VF was: spr┱– */(sprbj sprbj) {
+      sprlal sprlal = (sprlal)sprbj;
+      sprvhl sprvhlx = new sprvhl();
+      sprvhl sprvhlx__local11_14 = new sprvhl();
+      sprvhlx__local11_14.spr_u2547__u2013_/* $VF was: spr╇– */(this.spr_u2031_.spr_u21A0__uFEFF__u2014_/* $VF was: spr↠﻿— */());
+      BigInteger biginteger = sprvhlx__local11_14.spr_u2531__u2013_/* $VF was: spr┱– */(sprlal.spr_u2440__uFE3B_/* $VF was: spr⑀︻ */());
+      sprvhlx__local11_14.spr_u2547__u2013_/* $VF was: spr╇– */(this.spr_u2031_.spr_u251D__uFEFF__u2014_/* $VF was: spr┝﻿— */());
+      BigInteger biginteger1 = sprvhlx__local11_14.spr_u2531__u2013_/* $VF was: spr┱– */(sprlal.spr_u2541__uFEFF__u2014_/* $VF was: spr╁﻿— */());
+      int i;
+      byte[] abyte1 = new byte[(i = this.spr_u2588_/* $VF was: spr█ */()) * 2];
+      boolean flag = true;
+      byte[] abyte = abyte1;
+      sprhdf.spr_u2022__u222D_/* $VF was: spr•∭ */(biginteger1, abyte, 0, i);
+      sprhdf.spr_u2022__u222D_/* $VF was: spr•∭ */(biginteger, abyte, i, i);
+      return abyte;
+   }
 
-    public void cfr_renamed_5692(sprbj arg0) {
-        this.cfr_renamed_4 = (sprevk)arg0;
-        sprybl.cfr_renamed_9170(sprhgl.cfr_renamed_10591(sprcgp.cfr_renamed_9("\u001a\b\u001c\u000f\u0017\u001e"), this.cfr_renamed_4.cfr_renamed_2095()));
-    }
+   public void spr_u2547__u2013_/* $VF was: spr╇– */(sprbj sprbj) {
+      this.spr_u2031_ = (sprevk)sprbj;
+      sprybl.spr_u322C__u20DD__u246B_/* $VF was: spr㈬⃝⑫ */(
+         sprhgl.spr_u257D__u246B_/* $VF was: spr╽⑫ */(sprcgp.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u001a\b\u001c\u000f\u0017\u001e"), this.spr_u2031_.spr_u21A0__uFEFF__u2014_/* $VF was: spr↠﻿— */())
+      );
+   }
 
-    public int cfr_renamed_1938() {
-        return (this.cfr_renamed_4.cfr_renamed_2095().cfr_renamed_284().cfr_renamed_1769().cfr_renamed_1938() + 7) / 8;
-    }
+   public int spr_u2588_/* $VF was: spr█ */() {
+      return (this.spr_u2031_.spr_u21A0__uFEFF__u2014_/* $VF was: spr↠﻿— */().spr_u25D1_/* $VF was: spr◑ */().spr_u00AC__u203C_/* $VF was: spr¬‼ */().spr_u2588_/* $VF was: spr█ */() + 7) / 8;
+   }
 }
-

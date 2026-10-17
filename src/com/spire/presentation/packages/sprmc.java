@@ -1,15 +1,11 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
 import java.io.IOException;
 
 public interface sprmc {
-    public byte[] cfr_renamed_2776(long var1, short var3, byte[] var4, int var5, int var6) throws IOException;
+   byte[] spr_u2122__uFEFF__u2014_/* $VF was: spr™﻿— */(long i, short short1, byte[] abyte, int j, int k) throws IOException;
 
-    public byte[] cfr_renamed_2771(long var1, short var3, byte[] var4, int var5, int var6) throws IOException;
+   byte[] spr_u215F_/* $VF was: spr⅟ */(long i, short short1, byte[] abyte, int j, int k) throws IOException;
 
-    public int cfr_renamed_2775(int var1);
+   int spr_u2535__uFEFF__u2014_/* $VF was: spr┵﻿— */(int i);
 }
-

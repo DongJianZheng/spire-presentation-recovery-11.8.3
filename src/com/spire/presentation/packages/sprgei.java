@@ -1,70 +1,56 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sproze;
 import java.security.KeyPair;
 import java.security.PrivateKey;
 import java.security.PublicKey;
 import java.security.spec.AlgorithmParameterSpec;
 
-public class sprgei
-implements AlgorithmParameterSpec {
-    private final PublicKey cfr_renamed_1;
-    private final PublicKey cfr_renamed_2;
-    private final byte[] cfr_renamed_3;
-    private final PrivateKey cfr_renamed_4;
+public class sprgei implements AlgorithmParameterSpec {
+   private final PublicKey spr_u2026_;
+   private final PublicKey spr_u203C_;
+   private final byte[] spr_u201D_;
+   private final PrivateKey spr_u2031_;
 
-    public PublicKey cfr_renamed_2096() {
-        return this.cfr_renamed_2;
-    }
+   public PublicKey spr_u2541__uFEFF__u2014_/* $VF was: spr╁﻿— */() {
+      return this.spr_u203C_;
+   }
 
-    public sprgei(PrivateKey arg0, PublicKey arg1, byte[] arg2) {
-        this(null, arg0, arg1, arg2);
-    }
+   public sprgei(PrivateKey privatekey, PublicKey publickey, byte[] abyte) {
+      this(null, privatekey, publickey, abyte);
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprgei(PublicKey publicKey, PrivateKey privateKey, PublicKey publicKey2, byte[] byArray) {
-        void arg2;
-        void arg1;
-        void arg0;
-        sprgei sprgei2 = this;
-        sprgei sprgei3 = this;
-        sprgei3.cfr_renamed_2 = arg0;
-        sprgei3.cfr_renamed_4 = arg1;
-        sprgei2.cfr_renamed_1 = arg2;
-        sprgei2.cfr_renamed_3 = sproze.cfr_renamed_158(byArray);
-    }
+   public sprgei(PublicKey publickey, PrivateKey privatekey, PublicKey publickey1, byte[] abyte) {
+      this.spr_u203C_ = publickey;
+      this.spr_u2031_ = privatekey;
+      this.spr_u2026_ = publickey1;
+      this.spr_u201D_ = sproze.spr_u2592__u201D_/* $VF was: spr▒” */(abyte);
+   }
 
-    public sprgei(KeyPair arg0, PublicKey arg1) {
-        this(arg0.getPublic(), arg0.getPrivate(), arg1, null);
-    }
+   public sprgei(KeyPair keypair, PublicKey publickey) {
+      this(keypair.getPublic(), keypair.getPrivate(), publickey, null);
+   }
 
-    public PublicKey cfr_renamed_9200() {
-        return this.cfr_renamed_1;
-    }
+   public PublicKey spr_u2109__u233C_/* $VF was: spr℉⌼ */() {
+      return this.spr_u2026_;
+   }
 
-    public PrivateKey cfr_renamed_2094() {
-        return this.cfr_renamed_4;
-    }
+   public PrivateKey spr_u251D__uFEFF__u2014_/* $VF was: spr┝﻿— */() {
+      return this.spr_u2031_;
+   }
 
-    public sprgei(PublicKey arg0, PrivateKey arg1, PublicKey arg2) {
-        this(arg0, arg1, arg2, null);
-    }
+   public sprgei(PublicKey publickey, PrivateKey privatekey, PublicKey publickey1) {
+      this(publickey, privatekey, publickey1, null);
+   }
 
-    public byte[] cfr_renamed_4032() {
-        return sproze.cfr_renamed_158(this.cfr_renamed_3);
-    }
+   public byte[] spr_u2578__u222B_/* $VF was: spr╸∫ */() {
+      return sproze.spr_u2592__u201D_/* $VF was: spr▒” */(this.spr_u201D_);
+   }
 
-    public sprgei(PrivateKey arg0, PublicKey arg1) {
-        this(null, arg0, arg1, null);
-    }
+   public sprgei(PrivateKey privatekey, PublicKey publickey) {
+      this(null, privatekey, publickey, null);
+   }
 
-    public sprgei(KeyPair arg0, PublicKey arg1, byte[] arg2) {
-        this(arg0.getPublic(), arg0.getPrivate(), arg1, arg2);
-    }
+   public sprgei(KeyPair keypair, PublicKey publickey, byte[] abyte) {
+      this(keypair.getPublic(), keypair.getPrivate(), publickey, abyte);
+   }
 }
-

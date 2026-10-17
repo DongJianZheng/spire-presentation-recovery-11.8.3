@@ -1,37 +1,23 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprakd;
 import java.math.BigInteger;
 import java.util.Vector;
 
-public class sprpdd
-extends sprakd {
-    private Vector cfr_renamed_3;
-    private BigInteger cfr_renamed_4;
+public class sprpdd extends sprakd {
+   private Vector spr_u201D_;
+   private BigInteger spr_u2031_;
 
-    public Vector cfr_renamed_3346() {
-        return this.cfr_renamed_3;
-    }
+   public Vector spr_u25A7__uFE34_/* $VF was: spr▧︴ */() {
+      return this.spr_u201D_;
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprpdd(BigInteger bigInteger, BigInteger bigInteger2, int n, Vector vector, BigInteger bigInteger3) {
-        void arg3;
-        void arg2;
-        void arg1;
-        void arg0;
-        sprpdd sprpdd2 = this;
-        super(true, (BigInteger)arg0, (BigInteger)arg1, (int)arg2);
-        sprpdd2.cfr_renamed_3 = arg3;
-        sprpdd2.cfr_renamed_4 = bigInteger3;
-    }
+   public sprpdd(BigInteger biginteger, BigInteger biginteger1, int i, Vector vector, BigInteger biginteger2) {
+      super(true, biginteger, biginteger1, i);
+      this.spr_u201D_ = vector;
+      this.spr_u2031_ = biginteger2;
+   }
 
-    public BigInteger cfr_renamed_3347() {
-        return this.cfr_renamed_4;
-    }
+   public BigInteger spr_u2518__uFE34_/* $VF was: spr┘︴ */() {
+      return this.spr_u2031_;
+   }
 }
-

@@ -1,51 +1,41 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprhna;
-import com.spire.presentation.packages.sprkra;
-import com.spire.presentation.packages.sprooe;
-import com.spire.presentation.packages.sprreaa;
-import com.spire.presentation.packages.sprvva;
-import com.spire.presentation.packages.spryte;
+public class spruke extends sprkra {
+   private sprooe spr_u2031_;
 
-public class spruke
-extends sprkra {
-    private sprooe cfr_renamed_4;
+   @Override
+   public sprvva spr_u201C_/* $VF was: spr“ */() {
+      return this.spr_u2031_;
+   }
 
-    @Override
-    public sprvva cfr_renamed_119() {
-        return this.cfr_renamed_4;
-    }
+   public static spruke spr_u2531__u201C_/* $VF was: spr┱“ */(Object object) {
+      if (object == null || object instanceof spruke) {
+         return (spruke)object;
+      } else if (object instanceof sprooe) {
+         return new spruke((sprooe)object);
+      } else {
+         throw new IllegalArgumentException(
+            new StringBuilder()
+               .insert(0, sprreaa.spr_u2156__u201C_/* $VF was: spr⅖“ */("/\u0001\u0010\u000e\n\u0006\u0002O\"'6\u001a\u0004\u0003\u000f\f-\n\u001fUF"))
+               .append(object.getClass().getName())
+               .toString()
+         );
+      }
+   }
 
-    public static spruke cfr_renamed_23(Object arg0) {
-        if (arg0 == null || arg0 instanceof spruke) {
-            return (spruke)arg0;
-        }
-        if (arg0 instanceof sprooe) {
-            return new spruke((sprooe)arg0);
-        }
-        throw new IllegalArgumentException(new StringBuilder().insert(0, sprreaa.cfr_renamed_9("/\u0001\u0010\u000e\n\u0006\u0002O\"'6\u001a\u0004\u0003\u000f\f-\n\u001fUF")).append(arg0.getClass().getName()).toString());
-    }
+   public static spruke spr_u2516__u201C_/* $VF was: spr┖“ */(spryte spryte, boolean i) {
+      return spr_u2531__u201C_/* $VF was: spr┱“ */(sprooe.spr_u2516__u201C_/* $VF was: spr┖“ */(spryte, (boolean)i));
+   }
 
-    public static spruke cfr_renamed_341(spryte arg0, boolean arg1) {
-        return spruke.cfr_renamed_23(sprooe.cfr_renamed_341(arg0, arg1));
-    }
+   public sprooe spr_u3181_() {
+      return this.spr_u2031_;
+   }
 
-    public sprooe spr\u3181() {
-        return this.cfr_renamed_4;
-    }
+   public spruke(sprooe sprooe) {
+      if (sprooe == null) {
+         throw new IllegalArgumentException(sprhna.spr_u2156__u201C_/* $VF was: spr⅖“ */("4\u00014Xp\u0019}\u0016|\f3\u001avX}\r\u007f\u0014"));
+      }
 
-    /*
-     * WARNING - void declaration
-     */
-    public spruke(sprooe sprooe2) {
-        void arg0;
-        if (sprooe2 == null) {
-            throw new IllegalArgumentException(sprhna.cfr_renamed_9("4\u00014Xp\u0019}\u0016|\f3\u001avX}\r\u007f\u0014"));
-        }
-        this.cfr_renamed_4 = arg0;
-    }
+      this.spr_u2031_ = sprooe;
+   }
 }
-

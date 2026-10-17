@@ -1,95 +1,80 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.spray;
-import com.spire.presentation.packages.sprdx;
-import com.spire.presentation.packages.sprir;
-import com.spire.presentation.packages.sprny;
-import com.spire.presentation.packages.sprpln;
-import com.spire.presentation.packages.sprru;
-import com.spire.presentation.packages.sprtea;
-import com.spire.presentation.packages.sprvp;
-import com.spire.presentation.packages.spryx;
-
 @sprtea
-public interface sprtv
-extends sprdx {
-    public sprpln cfr_renamed_12697();
+public interface sprtv extends sprdx {
+   sprpln spr_u25A9__u00AC_/* $VF was: spr▩¬ */();
 
-    public void cfr_renamed_12731(float var1);
+   void spr_u222E__u00A9_/* $VF was: spr∮© */(float f);
 
-    public void cfr_renamed_12732(int var1);
+   void spr_u2019__u00A9_/* $VF was: spr’© */(int i);
 
-    public spryx cfr_renamed_12671();
+   spryx spr_u2339__u00A9_/* $VF was: spr⌹© */();
 
-    public spryx cfr_renamed_12683();
+   spryx spr_u252C__u00A9_/* $VF was: spr┬© */();
 
-    public int cfr_renamed_12733();
+   int spr_u257A__u00A9_/* $VF was: spr╺© */();
 
-    public sprny cfr_renamed_12734();
+   sprny spr_u2523__u00A9_/* $VF was: spr┣© */();
 
-    public int cfr_renamed_12576();
+   int spr_u2547__u00A9_/* $VF was: spr╇© */();
 
-    public float[] cfr_renamed_12582();
+   float[] spr_u2031__u00A9_/* $VF was: spr‱© */();
 
-    public spray cfr_renamed_12735();
+   spray spr_u2538__u00AC_/* $VF was: spr┸¬ */();
 
-    public void cfr_renamed_12519(spryx var1);
+   void spr_uFE3C__u00A9_/* $VF was: spr︼© */(spryx spryx);
 
-    public float cfr_renamed_12578();
+   float spr_u2155__u00AC_/* $VF was: spr⅕¬ */();
 
-    public void cfr_renamed_12736(int var1);
+   void spr_u2509__u00A9_/* $VF was: spr┉© */(int i);
 
-    public int cfr_renamed_12580();
+   int spr_u253E__u00A9_/* $VF was: spr┾© */();
 
-    public void cfr_renamed_12737(int var1);
+   void spr_u2578__u00A9_/* $VF was: spr╸© */(int i);
 
-    public sprvp cfr_renamed_12491();
+   sprvp spr_u2540__u00AC_/* $VF was: spr╀¬ */();
 
-    public void cfr_renamed_12738(float var1);
+   void spr_u252D__u00AC_/* $VF was: spr┭¬ */(float f);
 
-    public void cfr_renamed_12663(sprpln var1);
+   void spr_u06E9__u00A9_/* $VF was: spr۩© */(sprpln sprpln);
 
-    public spray cfr_renamed_12739();
+   spray spr_u2580__u00AC_/* $VF was: spr▀¬ */();
 
-    public boolean cfr_renamed_12740();
+   boolean spr_u25A0__u00AC_/* $VF was: spr■¬ */();
 
-    public float cfr_renamed_12574();
+   float spr_u2578__u00AC_/* $VF was: spr╸¬ */();
 
-    public void cfr_renamed_12741(float[] var1);
+   void spr_u253D__u00AC_/* $VF was: spr┽¬ */(float[] afloat);
 
-    public float cfr_renamed_12534();
+   float spr_u2326__u00A9_/* $VF was: spr⌦© */();
 
-    public void cfr_renamed_12518(spryx var1);
+   void spr_u222D__u00A9_/* $VF was: spr∭© */(spryx spryx);
 
-    public void cfr_renamed_12575(int var1);
+   void spr_u2589__u00AC_/* $VF was: spr▉¬ */(int i);
 
-    public void cfr_renamed_12742(float var1);
+   void spr_u224B__u00A9_/* $VF was: spr≋© */(float f);
 
-    public float cfr_renamed_12523();
+   float spr_u2533__u00AC_/* $VF was: spr┳¬ */();
 
-    public void cfr_renamed_12743(boolean var1);
+   void spr_u254B__u00A9_/* $VF was: spr╋© */(boolean flag);
 
-    public void cfr_renamed_12539(sprru var1);
+   void spr_u250C__u00A9_/* $VF was: spr┌© */(sprru sprru);
 
-    public void cfr_renamed_12744(spray var1);
+   void spr_u222C__u00A9_/* $VF was: spr∬© */(spray spray);
 
-    public void cfr_renamed_12745(spray var1);
+   void spr_u253E__u00AC_/* $VF was: spr┾¬ */(spray spray);
 
-    public void cfr_renamed_12548(sprny var1);
+   void spr_u215D__u00AC_/* $VF was: spr⅝¬ */(sprny sprny);
 
-    public sprir cfr_renamed_12746();
+   sprir spr_u2540__u00A9_/* $VF was: spr╀© */();
 
-    public double cfr_renamed_12747();
+   double spr_u257E__u00AC_/* $VF was: spr╾¬ */();
 
-    public int cfr_renamed_12748();
+   int spr_u25A8__u00AC_/* $VF was: spr▨¬ */();
 
-    public sprru cfr_renamed_12546();
+   sprru spr_u2446__u00A9_/* $VF was: spr⑆© */();
 
-    public void cfr_renamed_12749(float var1);
+   void spr_u2536__u00A9_/* $VF was: spr┶© */(float f);
 
-    public void cfr_renamed_12750(double var1);
+   void spr_u2514__u00AC_/* $VF was: spr└¬ */(double d0);
 }
-

@@ -1,71 +1,54 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprbne;
-import com.spire.presentation.packages.sprcge;
-import com.spire.presentation.packages.sprhse;
-import com.spire.presentation.packages.sprkj;
-import com.spire.presentation.packages.sprkra;
-import com.spire.presentation.packages.sprnfe;
-import com.spire.presentation.packages.sprtua;
-import com.spire.presentation.packages.sprugk;
-import com.spire.presentation.packages.sprvva;
-import com.spire.presentation.packages.spryte;
+public class sprtne extends sprkra implements sprkj {
+   private sprcge spr_u201D_;
+   private sprnfe spr_u2031_;
 
-public class sprtne
-extends sprkra
-implements sprkj {
-    private sprcge cfr_renamed_3;
-    private sprnfe cfr_renamed_4;
+   public sprcge spr_u25A1__u21C6_/* $VF was: spr□⇆ */() {
+      return this.spr_u201D_;
+   }
 
-    public sprcge cfr_renamed_4415() {
-        return this.cfr_renamed_3;
-    }
+   public sprnfe spr_u2591__u21C6_/* $VF was: spr░⇆ */() {
+      return this.spr_u2031_;
+   }
 
-    public sprnfe cfr_renamed_4892() {
-        return this.cfr_renamed_4;
-    }
+   public sprtne(sprnfe sprnfe) {
+      this.spr_u2031_ = sprnfe;
+   }
 
-    public sprtne(sprnfe sprnfe2) {
-        this.cfr_renamed_4 = sprnfe2;
-    }
+   public static sprtne spr_u2531__u201C_/* $VF was: spr┱“ */(Object object) {
+      if (object == null || object instanceof sprtne) {
+         return (sprtne)object;
+      } else if (object instanceof sprbne || object instanceof byte[]) {
+         return new sprtne(sprcge.spr_u2531__u201C_/* $VF was: spr┱“ */(object));
+      } else if (object instanceof spryte) {
+         return new sprtne(sprnfe.spr_u2531__u201C_/* $VF was: spr┱“ */(((spryte)object).spr_u2514__u2022_/* $VF was: spr└• */()));
+      } else {
+         throw new IllegalArgumentException(
+            new StringBuilder()
+               .insert(0, sprugk.spr_u2156__u201C_/* $VF was: spr⅖“ */("\r\u00042\u000b(\u0003 J+\b.\u000f'\u001e~J"))
+               .append(object.getClass().getName())
+               .toString()
+         );
+      }
+   }
 
-    public static sprtne cfr_renamed_23(Object arg0) {
-        if (arg0 == null || arg0 instanceof sprtne) {
-            return (sprtne)arg0;
-        }
-        if (arg0 instanceof sprbne || arg0 instanceof byte[]) {
-            return new sprtne(sprcge.cfr_renamed_23(arg0));
-        }
-        if (arg0 instanceof spryte) {
-            return new sprtne(sprnfe.cfr_renamed_23(((spryte)arg0).cfr_renamed_2456()));
-        }
-        throw new IllegalArgumentException(new StringBuilder().insert(0, sprugk.cfr_renamed_9("\r\u00042\u000b(\u0003 J+\b.\u000f'\u001e~J")).append(arg0.getClass().getName()).toString());
-    }
+   public boolean spr_u2528__u222B_/* $VF was: spr┨∫ */() {
+      return this.spr_u201D_ != null;
+   }
 
-    public boolean cfr_renamed_4893() {
-        return this.cfr_renamed_3 != null;
-    }
+   @Override
+   public sprvva spr_u201C_/* $VF was: spr“ */() {
+      return this.spr_u2031_ != null ? new sprhse(true, 1, this.spr_u2031_) : this.spr_u201D_.spr_u201C_/* $VF was: spr“ */();
+   }
 
-    @Override
-    public sprvva cfr_renamed_119() {
-        if (this.cfr_renamed_4 != null) {
-            return new sprhse(1 != 0, 1, this.cfr_renamed_4);
-        }
-        return this.cfr_renamed_3.cfr_renamed_119();
-    }
+   public sprtne(sprcge sprcge) {
+      if (sprcge.spr_u2546__u21AE_/* $VF was: spr╆↮ */() != 3) {
+         throw new IllegalArgumentException(
+            sprtua.spr_u2156__u201C_/* $VF was: spr⅖“ */("\n[\tLEC\u0000G\u0016\\\n[E\u0006EV\u0000G\u0011\\\u0003\\\u0006T\u0011P\u0016\u0015\u0004Y\tZ\u0012P\u0001")
+         );
+      }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprtne(sprcge sprcge2) {
-        void arg0;
-        if (sprcge2.cfr_renamed_569() != 3) {
-            throw new IllegalArgumentException(sprtua.cfr_renamed_9("\n[\tLEC\u0000G\u0016\\\n[E\u0006EV\u0000G\u0011\\\u0003\\\u0006T\u0011P\u0016\u0015\u0004Y\tZ\u0012P\u0001"));
-        }
-        this.cfr_renamed_3 = arg0;
-    }
+      this.spr_u201D_ = sprcge;
+   }
 }
-

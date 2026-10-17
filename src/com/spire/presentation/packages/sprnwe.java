@@ -1,298 +1,326 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
+/** @deprecated */
 public final class sprnwe {
-    private static final char[] cfr_renamed_4;
+   private static final char[] spr_u2031_;
 
-    public static byte[] cfr_renamed_543(byte[] arg0, byte[] arg1) {
-        byte[] byArray = new byte[arg0.length + arg1.length];
-        System.arraycopy(arg0, 0, byArray, 0, arg0.length);
-        System.arraycopy(arg1, 0, byArray, arg0.length, arg1.length);
-        return byArray;
-    }
+   public static byte[] spr_u2339__u2021_/* $VF was: spr⌹‡ */(byte[] abyte, byte[] abyte1) {
+      byte[] abyte3 = new byte[abyte.length + abyte1.length];
+      boolean flag = true;
+      byte[] abyte2 = abyte3;
+      System.arraycopy(abyte, 0, abyte2, 0, abyte.length);
+      System.arraycopy(abyte1, 0, abyte2, abyte.length, abyte1.length);
+      return abyte2;
+   }
 
-    public static String cfr_renamed_1111(byte[] arg0) {
-        int n;
-        String string = "";
-        int n2 = n = 0;
-        while (n2 < arg0.length) {
-            int n3;
-            byte by = arg0[n];
-            int n4 = n3 = 0;
-            while (n4 < 8) {
-                int n5 = by >>> n3 & 1;
-                string = new StringBuilder().insert(0, string).append(n5).toString();
-                n4 = ++n3;
-            }
-            if (n != arg0.length - 1) {
-                string = new StringBuilder().insert(0, string).append(" ").toString();
-            }
-            n2 = ++n;
-        }
-        return string;
-    }
+   public static String spr_u2529__u2046_/* $VF was: spr┩⁆ */(byte[] abyte) {
+      String s = "";
 
-    public static String cfr_renamed_503(byte[] arg0) {
-        int n;
-        String string = "";
-        int n2 = n = 0;
-        while (n2 < arg0.length) {
-            string = new StringBuilder().insert(0, string).append(cfr_renamed_4[arg0[n] >>> 4 & 0xF]).toString();
-            char c = cfr_renamed_4[arg0[n] & 0xF];
-            string = new StringBuilder().insert(0, string).append(c).toString();
-            n2 = ++n;
-        }
-        return string;
-    }
+      int i;
+      for (int i1 = i = 0; i1 < abyte.length; i1 = ++i) {
+         byte b0 = abyte[i];
 
-    static {
-        char[] cArray = new char[16];
-        cArray[0] = 48;
-        cArray[1] = 49;
-        cArray[2] = 50;
-        cArray[3] = 51;
-        cArray[4] = 52;
-        cArray[5] = 53;
-        cArray[6] = 54;
-        cArray[7] = 55;
-        cArray[8] = 56;
-        cArray[9] = 57;
-        cArray[10] = 97;
-        cArray[11] = 98;
-        cArray[12] = 99;
-        cArray[13] = 100;
-        cArray[14] = 101;
-        cArray[15] = 102;
-        cfr_renamed_4 = cArray;
-    }
+         int j;
+         for (int l = j = 0; l < 8; l = j) {
+            int k = b0 >>> j & 1;
+            StringBuilder stringbuilder = new StringBuilder().insert(0, s);
+            j++;
+            s = stringbuilder.append(k).toString();
+         }
 
-    public static int cfr_renamed_1114(byte[][] arg0) {
-        int n;
-        int n2 = 1;
-        int n3 = n = 0;
-        while (n3 < arg0.length) {
-            byte[] byArray = arg0[n];
-            n2 = 31 * n2 + sprnwe.cfr_renamed_1116(byArray);
-            n3 = ++n;
-        }
-        return n2;
-    }
+         if (i != abyte.length - 1) {
+            s = new StringBuilder().insert(0, s).append(" ").toString();
+         }
+      }
 
-    public static int cfr_renamed_1113(byte[][][] arg0) {
-        int n;
-        int n2 = 1;
-        int n3 = n = 0;
-        while (n3 < arg0.length) {
-            byte[][] byArray = arg0[n];
-            n2 = 31 * n2 + sprnwe.cfr_renamed_1114(byArray);
-            n3 = ++n;
-        }
-        return n2;
-    }
+      return s;
+   }
 
-    public static byte[] cfr_renamed_1108(byte[] byArray, int n) {
-        byte[] arg0;
-        return sprnwe.cfr_renamed_1109(arg0, n, arg0.length);
-    }
+   public static String spr_u252A__u201D_/* $VF was: spr┪” */(byte[] abyte) {
+      String s = "";
 
-    public static byte[][] cfr_renamed_1121(byte[] arg0, int arg1) throws ArrayIndexOutOfBoundsException {
-        if (arg1 > arg0.length) {
-            throw new ArrayIndexOutOfBoundsException();
-        }
-        byte[][] byArrayArray = new byte[2][];
-        byArrayArray[0] = new byte[arg1];
-        byArrayArray[1] = new byte[arg0.length - arg1];
-        System.arraycopy(arg0, 0, byArrayArray[0], 0, arg1);
-        System.arraycopy(arg0, arg1, byArrayArray[1], 0, arg0.length - arg1);
-        return byArrayArray;
-    }
+      int i;
+      for (int j = i = 0; j < abyte.length; j = i) {
+         s = new StringBuilder().insert(0, s).append(spr_u2031_[abyte[i] >>> 4 & 15]).toString();
+         StringBuilder stringbuilder = new StringBuilder().insert(0, s);
+         char c0 = spr_u2031_[abyte[i] & 15];
+         i++;
+         s = stringbuilder.append(c0).toString();
+      }
 
-    public static int cfr_renamed_1116(byte[] arg0) {
-        int n;
-        int n2 = 1;
-        int n3 = n = 0;
-        while (n3 < arg0.length) {
-            n2 = 31 * n2 + arg0[n++];
-            n3 = n;
-        }
-        return n2;
-    }
+      return s;
+   }
 
-    public static byte[] cfr_renamed_1120(byte[][] arg0) {
-        int n;
-        int n2 = arg0[0].length;
-        byte[] byArray = new byte[arg0.length * n2];
-        int n3 = 0;
-        int n4 = n = 0;
-        while (n4 < arg0.length) {
-            System.arraycopy(arg0[n], 0, byArray, n3, n2);
-            n3 += n2;
-            n4 = ++n;
-        }
-        return byArray;
-    }
+   static {
+      char[] achar = new char[16];
+      boolean flag = true;
+      achar[0] = '0';
+      achar[1] = '1';
+      achar[2] = '2';
+      achar[3] = '3';
+      achar[4] = '4';
+      achar[5] = '5';
+      achar[6] = '6';
+      achar[7] = '7';
+      achar[8] = '8';
+      achar[9] = '9';
+      achar[10] = 'a';
+      achar[11] = 'b';
+      achar[12] = 'c';
+      achar[13] = 'd';
+      achar[14] = 'e';
+      achar[15] = 'f';
+      spr_u2031_ = achar;
+   }
 
-    private /* synthetic */ sprnwe() {
-    }
+   public static int spr_u2159__u2020_/* $VF was: spr⅙† */(byte[][] abyte) {
+      int i = 1;
 
-    public static boolean cfr_renamed_1115(byte[][][] arg0, byte[][][] arg1) {
-        int n;
-        if (arg0.length != arg1.length) {
+      int j;
+      for (int k = j = 0; k < abyte.length; k = j) {
+         k = 31 * i;
+         byte[] abyte1 = abyte[j];
+         j++;
+         i = k + spr_u215A__u2020_/* $VF was: spr⅚† */(abyte1);
+      }
+
+      return i;
+   }
+
+   public static int spr_u251D__u2046_/* $VF was: spr┝⁆ */(byte[][][] abyte) {
+      int i = 1;
+
+      int j;
+      for (int k = j = 0; k < abyte.length; k = j) {
+         k = 31 * i;
+         byte[][] abyte1 = abyte[j];
+         j++;
+         i = k + spr_u2159__u2020_/* $VF was: spr⅙† */(abyte1);
+      }
+
+      return i;
+   }
+
+   public static byte[] spr_u2109__u2020_/* $VF was: spr℉† */(byte[] abyte, int i) {
+      return spr_u2528__u2046_/* $VF was: spr┨⁆ */(abyte, i, abyte.length);
+   }
+
+   public static byte[][] spr_u21A0__u2042_/* $VF was: spr↠⁂ */(byte[] abyte, int i) throws ArrayIndexOutOfBoundsException {
+      if (i > abyte.length) {
+         throw new ArrayIndexOutOfBoundsException();
+      }
+
+      byte[][] abyte3 = new byte[2][];
+      boolean flag1 = true;
+      byte[][] abyte1 = abyte3;
+      byte[] abyte4 = new byte[i];
+      boolean flag2 = true;
+      abyte1[0] = abyte4;
+      byte[] abyte2 = new byte[abyte.length - i];
+      boolean flag = true;
+      abyte1[1] = abyte2;
+      System.arraycopy(abyte, 0, abyte1[0], 0, i);
+      System.arraycopy(abyte, i, abyte1[1], 0, abyte.length - i);
+      return abyte1;
+   }
+
+   public static int spr_u215A__u2020_/* $VF was: spr⅚† */(byte[] abyte) {
+      int i = 1;
+
+      int j;
+      for (int k = j = 0; k < abyte.length; k = j) {
+         i = 31 * i + abyte[j++];
+      }
+
+      return i;
+   }
+
+   public static byte[] spr_u2551__u2046_/* $VF was: spr║⁆ */(byte[][] abyte) {
+      int i = abyte[0].length;
+      byte[] abyte2 = new byte[abyte.length * i];
+      boolean flag = true;
+      byte[] abyte1 = abyte2;
+      int j = 0;
+
+      int k;
+      for (int l = k = 0; l < abyte.length; l = k) {
+         System.arraycopy(abyte[k], 0, abyte1, j, i);
+         k++;
+         j += i;
+      }
+
+      return abyte1;
+   }
+
+   public static boolean spr_u2588__u2046_/* $VF was: spr█⁆ */(byte[][][] abyte, byte[][][] abyte1) {
+      if (abyte.length != abyte1.length) {
+         return false;
+      }
+
+      boolean flag = true;
+
+      int i;
+      for (int l = i = abyte.length - 1; l >= 0; l = --i) {
+         if (abyte[i].length != abyte1[i].length) {
             return false;
-        }
-        boolean bl = true;
-        int n2 = n = arg0.length - 1;
-        while (n2 >= 0) {
-            if (arg0[n].length != arg1[n].length) {
-                return false;
+         }
+
+         int j;
+         for (int k = j = abyte[i].length - 1; k >= 0; k = j) {
+            byte[] abyte2 = abyte[i][j];
+            byte[] abyte3 = abyte1[i][j];
+            j--;
+            flag &= spr_u2154__u2020_/* $VF was: spr⅔† */(abyte2, abyte3);
+         }
+      }
+
+      return flag;
+   }
+
+   public static boolean spr_u21C7__u2046_/* $VF was: spr⇇⁆ */(byte[][] abyte, byte[][] abyte1) {
+      if (abyte.length != abyte1.length) {
+         return false;
+      }
+
+      boolean flag = true;
+
+      int i;
+      for (int j = i = abyte.length - 1; j >= 0; j = i) {
+         byte[] abyte2 = abyte[i];
+         byte[] abyte3 = abyte1[i];
+         i--;
+         flag &= spr_u2154__u2020_/* $VF was: spr⅔† */(abyte2, abyte3);
+      }
+
+      return flag;
+   }
+
+   public static byte[] spr_u2592__u201D_/* $VF was: spr▒” */(byte[] abyte) {
+      if (abyte == null) {
+         return null;
+      }
+
+      byte[] abyte2 = new byte[abyte.length];
+      boolean flag = true;
+      byte[] abyte1 = abyte2;
+      System.arraycopy(abyte, 0, abyte1, 0, abyte.length);
+      return abyte1;
+   }
+
+   public static String spr_u253D__u2046_/* $VF was: spr┽⁆ */(byte[] abyte, String s, String s1) {
+      String s2 = new String(s);
+
+      int i;
+      for (int j = i = 0; j < abyte.length; j = ++i) {
+         s2 = new StringBuilder().insert(0, s2).append(spr_u2031_[abyte[i] >>> 4 & 15]).toString();
+         s2 = new StringBuilder().insert(0, s2).append(spr_u2031_[abyte[i] & 15]).toString();
+         if (i < abyte.length - 1) {
+            s2 = new StringBuilder().insert(0, s2).append(s1).toString();
+         }
+      }
+
+      return s2;
+   }
+
+   public static char[] spr_u2589__u2046_/* $VF was: spr▉⁆ */(byte[] abyte) {
+      char[] achar1 = new char[abyte.length];
+      char c0 = '\u0001';
+      char[] achar = achar1;
+
+      int i;
+      for (int j = i = 0; j < abyte.length; j = i) {
+         int k = i;
+         c0 = (char)abyte[i];
+         i++;
+         achar[k] = c0;
+      }
+
+      return achar;
+   }
+
+   public static byte[] spr_u2528__u2046_/* $VF was: spr┨⁆ */(byte[] abyte, int i, int j) {
+      byte[] abyte2 = new byte[j - i];
+      boolean flag = true;
+      byte[] abyte1 = abyte2;
+      System.arraycopy(abyte, i, abyte1, 0, j - i);
+      return abyte1;
+   }
+
+   public static byte[] spr_u25D1__u2046_/* $VF was: spr◑⁆ */(byte[] abyte, byte[] abyte1) {
+      byte[] abyte3 = new byte[abyte.length];
+      byte b0 = 1;
+      byte[] abyte2 = abyte3;
+
+      int i;
+      for (int j = i = abyte.length - 1; j >= 0; j = i) {
+         b0 = abyte[i];
+         int k = i;
+         b0 = (byte)(b0 ^ abyte1[i]);
+         i--;
+         abyte2[k] = b0;
+      }
+
+      return abyte2;
+   }
+
+   public static boolean spr_u2154__u2020_/* $VF was: spr⅔† */(byte[] abyte, byte[] abyte1) {
+      if (abyte == null) {
+         return abyte1 == null;
+      }
+
+      if (abyte1 == null) {
+         return false;
+      }
+
+      if (abyte.length != abyte1.length) {
+         return false;
+      }
+
+      boolean flag = true;
+
+      int i;
+      for (int j = i = abyte.length - 1; j >= 0; j = i) {
+         boolean flag1 = flag & abyte[i] == abyte1[i];
+         i--;
+         flag = flag1;
+      }
+
+      return flag;
+   }
+
+   public static byte[] spr_u2102__u2020_/* $VF was: sprℂ† */(String s) {
+      char[] achar = s.toUpperCase().toCharArray();
+      int i = 0;
+
+      int j;
+      for (int j1 = j = 0; j1 < achar.length; j1 = ++j) {
+         if (achar[j] >= '0' && achar[j] <= '9' || achar[j] >= 'A' && achar[j] <= 'F') {
+            i++;
+         }
+      }
+
+      byte[] abyte1 = new byte[i + 1 >> 1];
+      boolean flag = true;
+      byte[] abyte = abyte1;
+      int k = i & 1;
+
+      int l;
+      for (int i1 = l = 0; i1 < achar.length; i1 = ++l) {
+         if (achar[l] >= '0' && achar[l] <= '9') {
+            abyte[k >> 1] = (byte)(abyte[k >> 1] << 4);
+            abyte[k >> 1] = (byte)(abyte[k >> 1] | achar[l] - '0');
+         } else {
+            if (achar[l] < 'A' || achar[l] > 'F') {
+               continue;
             }
-            int n3 = arg0[n].length - 1;
-            while (n3 >= 0) {
-                int n4;
-                byte[] byArray = arg0[n][n4];
-                byte[] byArray2 = arg1[n][n4];
-                bl &= sprnwe.cfr_renamed_1110(byArray, byArray2);
-                n3 = --n4;
-            }
-            n2 = --n;
-        }
-        return bl;
-    }
 
-    public static boolean cfr_renamed_1119(byte[][] arg0, byte[][] arg1) {
-        int n;
-        if (arg0.length != arg1.length) {
-            return false;
-        }
-        boolean bl = true;
-        int n2 = n = arg0.length - 1;
-        while (n2 >= 0) {
-            byte[] byArray = arg0[n];
-            byte[] byArray2 = arg1[n];
-            bl &= sprnwe.cfr_renamed_1110(byArray, byArray2);
-            n2 = --n;
-        }
-        return bl;
-    }
+            abyte[k >> 1] = (byte)(abyte[k >> 1] << 4);
+            abyte[k >> 1] = (byte)(abyte[k >> 1] | achar[l] - 'A' + 10);
+         }
 
-    public static byte[] cfr_renamed_158(byte[] arg0) {
-        if (arg0 == null) {
-            return null;
-        }
-        byte[] byArray = new byte[arg0.length];
-        System.arraycopy(arg0, 0, byArray, 0, arg0.length);
-        return byArray;
-    }
+         k++;
+      }
 
-    public static String cfr_renamed_1117(byte[] arg0, String arg1, String arg2) {
-        int n;
-        String string = new String(arg1);
-        int n2 = n = 0;
-        while (n2 < arg0.length) {
-            string = new StringBuilder().insert(0, string).append(cfr_renamed_4[arg0[n] >>> 4 & 0xF]).toString();
-            string = new StringBuilder().insert(0, string).append(cfr_renamed_4[arg0[n] & 0xF]).toString();
-            if (n < arg0.length - 1) {
-                string = new StringBuilder().insert(0, string).append(arg2).toString();
-            }
-            n2 = ++n;
-        }
-        return string;
-    }
-
-    public static char[] cfr_renamed_1112(byte[] arg0) {
-        int n;
-        char[] cArray = new char[arg0.length];
-        int n2 = n = 0;
-        while (n2 < arg0.length) {
-            int n3 = n++;
-            cArray[n3] = (char)arg0[n3];
-            n2 = n;
-        }
-        return cArray;
-    }
-
-    public static byte[] cfr_renamed_1109(byte[] arg0, int arg1, int arg2) {
-        byte[] byArray = new byte[arg2 - arg1];
-        System.arraycopy(arg0, arg1, byArray, 0, arg2 - arg1);
-        return byArray;
-    }
-
-    public static byte[] cfr_renamed_1122(byte[] arg0, byte[] arg1) {
-        int n;
-        byte[] byArray = new byte[arg0.length];
-        int n2 = n = arg0.length - 1;
-        while (n2 >= 0) {
-            int n3 = n;
-            byte by = (byte)(arg0[n] ^ arg1[n3]);
-            byArray[n3] = by;
-            n2 = --n;
-        }
-        return byArray;
-    }
-
-    public static boolean cfr_renamed_1110(byte[] arg0, byte[] arg1) {
-        int n;
-        if (arg0 == null) {
-            return arg1 == null;
-        }
-        if (arg1 == null) {
-            return false;
-        }
-        if (arg0.length != arg1.length) {
-            return false;
-        }
-        boolean bl = true;
-        int n2 = n = arg0.length - 1;
-        while (n2 >= 0) {
-            bl &= arg0[n] == arg1[n];
-            n2 = --n;
-        }
-        return bl;
-    }
-
-    public static byte[] cfr_renamed_1118(String arg0) {
-        int n;
-        int n2;
-        char[] cArray = arg0.toUpperCase().toCharArray();
-        int n3 = 0;
-        int n4 = n2 = 0;
-        while (n4 < cArray.length) {
-            if (cArray[n2] >= '0' && cArray[n2] <= '9' || cArray[n2] >= 'A' && cArray[n2] <= 'F') {
-                ++n3;
-            }
-            n4 = ++n2;
-        }
-        byte[] byArray = new byte[n3 + 1 >> 1];
-        int n5 = n3 & 1;
-        int n6 = n = 0;
-        while (n6 < cArray.length) {
-            block8: {
-                block7: {
-                    block6: {
-                        if (cArray[n] < '0' || cArray[n] > '9') break block6;
-                        byte[] byArray2 = byArray;
-                        byte[] byArray3 = byArray;
-                        int n7 = n5 >> 1;
-                        byArray2[n7] = (byte)(byArray2[n7] << 4);
-                        int n8 = n5 >> 1;
-                        byArray3[n8] = (byte)(byArray3[n8] | cArray[n] - 48);
-                        break block7;
-                    }
-                    if (cArray[n] < 'A' || cArray[n] > 'F') break block8;
-                    byte[] byArray4 = byArray;
-                    byte[] byArray5 = byArray;
-                    int n9 = n5 >> 1;
-                    byArray4[n9] = (byte)(byArray4[n9] << 4);
-                    int n10 = n5 >> 1;
-                    byArray5[n10] = (byte)(byArray5[n10] | cArray[n] - 65 + 10);
-                }
-                ++n5;
-            }
-            n6 = ++n;
-        }
-        return byArray;
-    }
+      return abyte;
+   }
 }
-

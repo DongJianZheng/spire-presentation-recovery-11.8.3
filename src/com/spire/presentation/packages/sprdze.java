@@ -1,133 +1,127 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
+
 
 import com.spire.presentation.packages.sprgf;
 import com.spire.presentation.packages.sprjhf;
 import com.spire.presentation.packages.sprugf;
-
 public class sprdze {
-    private sprgf cfr_renamed_93;
-    private int cfr_renamed_86;
-    private byte[] cfr_renamed_152;
-    private int cfr_renamed_112;
-    private int cfr_renamed_119;
-    private int cfr_renamed_91;
-    private sprjhf cfr_renamed_0;
-    private int cfr_renamed_1;
-    private boolean cfr_renamed_2;
-    private int cfr_renamed_3;
-    private int cfr_renamed_4;
+   private sprgf spr_u00AE_;
+   private int spr_u00A9_;
+   private byte[] spr_u2019_;
+   private int spr_u00B6_;
+   private int spr_u201C_;
+   private int spr_u2018_;
+   private sprjhf spr_u2020_;
+   private int spr_u2026_;
+   private boolean spr_u203C_;
+   private int spr_u201D_;
+   private int spr_u2031_;
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprdze(byte[] byArray, sprugf sprugf2) {
-        void arg0;
-        void arg1;
+   public sprdze(byte[] abyte, sprugf sprugf) {
+      this.spr_u2019_ = abyte;
+      this.spr_u00A9_ = sprugf.spr_u201C_;
+      this.spr_u2026_ = sprugf.spr_u2026_;
+      this.spr_u2031_ = sprugf.spr_u203B_;
+      this.spr_u00B6_ = 0;
+      this.spr_u201D_ = 0;
+      this.spr_u2018_ = 0;
+      this.spr_u00AE_ = sprugf.spr_u203C_;
+      this.spr_u201C_ = this.spr_u00AE_.spr_u2522__uFEFF__u2014_/* $VF was: spr┢﻿— */();
+      this.spr_u203C_ = false;
+   }
+
+   public int spr_u2155__u2042_/* $VF was: spr⅕⁂ */() {
+      if (!this.spr_u203C_) {
+         sprdze sprdze = this;
+         this.spr_u2020_ = new sprjhf();
+         byte[] abyte3 = new byte[this.spr_u00AE_.spr_u2522__uFEFF__u2014_/* $VF was: spr┢﻿— */()];
+         boolean flag1 = true;
+         byte[] abyte = abyte3;
+
+         while (sprdze.spr_u2018_ < this.spr_u2031_) {
+            sprdze = this;
+            this.spr_uFE3C__u222E_/* $VF was: spr︼∮ */(this.spr_u2020_, abyte);
+            this.spr_u2018_++;
+         }
+
+         this.spr_u00B6_ = this.spr_u2031_ * 8 * this.spr_u201C_;
+         this.spr_u201D_ = this.spr_u00B6_;
+         this.spr_u203C_ = true;
+      }
+
+      int j;
+      sprjhf sprjhf;
+      do {
+         this.spr_u00B6_ = this.spr_u00B6_ + this.spr_u2026_;
+         sprjhf sprjhfx = this.spr_u2020_.spr_u2590__u2042_/* $VF was: spr▐⁂ */(this.spr_u201D_);
+         if (this.spr_u201D_ >= this.spr_u2026_) {
+            this.spr_u201D_ = this.spr_u201D_ - this.spr_u2026_;
+            sprjhf = sprjhfx;
+         } else {
+            j = this.spr_u2026_ - this.spr_u201D_;
+            int i = this.spr_u2018_ + (j + this.spr_u201C_ - 1) / this.spr_u201C_;
+            byte[] abyte2 = new byte[this.spr_u00AE_.spr_u2522__uFEFF__u2014_/* $VF was: spr┢﻿— */()];
+            boolean flag = true;
+            byte[] abyte1 = abyte2;
+
+            label32:
+            while (true) {
+               for (sprdze sprdzex = this; sprdzex.spr_u2018_ < i; sprdzex = this) {
+                  this.spr_uFE3C__u222E_/* $VF was: spr︼∮ */(sprjhfx, abyte1);
+                  this.spr_u2018_++;
+                  if (j <= 8 * this.spr_u201C_) {
+                     continue label32;
+                  }
+
+                  j -= 8 * this.spr_u201C_;
+               }
+
+               this.spr_u201D_ = 8 * this.spr_u201C_ - j;
+               this.spr_u2020_ = new sprjhf();
+               this.spr_u2020_.spr_u2121__u2042_/* $VF was: spr℡⁂ */(abyte1);
+               sprjhf = sprjhfx;
+               break;
+            }
+         }
+      } while ((j = sprjhf.spr_u2515__u2042_/* $VF was: spr┕⁂ */(this.spr_u2026_)) >= (1 << this.spr_u2026_) - (1 << this.spr_u2026_) % this.spr_u00A9_);
+
+      return j % this.spr_u00A9_;
+   }
+
+   private /* synthetic */ void spr_uFE3C__u222E_(sprjhf arg0, byte[] arg1) {
         sprdze sprdze2 = this;
+        sprdze2.spr_u00AE_.spr_u2449_(sprdze2.spr_u2019_, 0, this.spr_u2019_.length);
         sprdze sprdze3 = this;
         sprdze sprdze4 = this;
-        void v3 = arg1;
-        this.cfr_renamed_152 = arg0;
-        this.cfr_renamed_86 = v3.cfr_renamed_119;
-        sprdze4.cfr_renamed_1 = v3.cfr_renamed_1;
-        sprdze4.cfr_renamed_4 = arg1.cfr_renamed_105;
-        sprdze3.cfr_renamed_112 = 0;
-        sprdze3.cfr_renamed_3 = 0;
-        sprdze2.cfr_renamed_91 = 0;
-        sprdze2.cfr_renamed_93 = arg1.cfr_renamed_2;
-        this.cfr_renamed_119 = this.cfr_renamed_93.cfr_renamed_1218();
-        this.cfr_renamed_2 = false;
+        sprdze3.spr_u25A7__u222D_(sprdze3.spr_u00AE_, sprdze4.spr_u2018_);
+        sprdze4.spr_u00AE_.spr_u257E_(arg1, 0);
+        arg0.spr_u2121__u2042_(arg1);
     }
 
-    private /* synthetic */ void cfr_renamed_5623(sprjhf arg0, byte[] arg1) {
-        sprdze sprdze2 = this;
-        sprdze2.cfr_renamed_93.cfr_renamed_1197(sprdze2.cfr_renamed_152, 0, this.cfr_renamed_152.length);
-        sprdze sprdze3 = this;
-        sprdze sprdze4 = this;
-        sprdze3.cfr_renamed_5621(sprdze3.cfr_renamed_93, sprdze4.cfr_renamed_91);
-        sprdze4.cfr_renamed_93.cfr_renamed_1219(arg1, 0);
-        arg0.cfr_renamed_1348(arg1);
+
+    public static  byte[] spr_u257A__u2042_(byte[] arg0, int arg1) {
+        return sprdze.spr_u2023__u201D_(arg0, arg1);
     }
 
-    private static /* synthetic */ byte[] cfr_renamed_523(byte[] arg0, int arg1) {
+
+    private static  byte[] spr_u2023__u201D_(byte[] arg0, int arg1) {
         byte[] byArray = new byte[arg1];
         System.arraycopy(arg0, 0, byArray, 0, arg1 < arg0.length ? arg1 : arg0.length);
         return byArray;
     }
 
-    public int cfr_renamed_1336() {
-        Object object;
-        int n;
-        Object object2;
-        if (!this.cfr_renamed_2) {
-            sprdze sprdze2 = this;
-            this.cfr_renamed_0 = new sprjhf();
-            object2 = new byte[this.cfr_renamed_93.cfr_renamed_1218()];
-            while (sprdze2.cfr_renamed_91 < this.cfr_renamed_4) {
-                sprdze sprdze3 = this;
-                sprdze2 = sprdze3;
-                sprdze3.cfr_renamed_5623(sprdze3.cfr_renamed_0, (byte[])object2);
-                ++sprdze3.cfr_renamed_91;
-            }
-            sprdze sprdze4 = this;
-            this.cfr_renamed_112 = this.cfr_renamed_4 * 8 * sprdze4.cfr_renamed_119;
-            this.cfr_renamed_3 = sprdze4.cfr_renamed_112;
-            this.cfr_renamed_2 = true;
-        }
-        do {
-            sprdze sprdze5 = this;
-            sprdze sprdze6 = this;
-            sprdze5.cfr_renamed_112 += sprdze6.cfr_renamed_1;
-            object2 = sprdze6.cfr_renamed_0.cfr_renamed_1350(this.cfr_renamed_3);
-            if (sprdze5.cfr_renamed_3 < this.cfr_renamed_1) {
-                sprdze sprdze7 = this;
-                sprdze sprdze8 = this;
-                n = sprdze7.cfr_renamed_1 - sprdze8.cfr_renamed_3;
-                int n2 = sprdze7.cfr_renamed_91 + (n + this.cfr_renamed_119 - 1) / this.cfr_renamed_119;
-                byte[] byArray = new byte[sprdze8.cfr_renamed_93.cfr_renamed_1218()];
-                block2: while (true) {
-                    sprdze sprdze9 = this;
-                    while (sprdze9.cfr_renamed_91 < n2) {
-                        sprdze sprdze10 = this;
-                        sprdze10.cfr_renamed_5623((sprjhf)object2, byArray);
-                        ++sprdze10.cfr_renamed_91;
-                        if (n <= 8 * this.cfr_renamed_119) continue block2;
-                        n -= 8 * this.cfr_renamed_119;
-                        sprdze9 = this;
-                    }
-                    break;
-                }
-                this.cfr_renamed_3 = 8 * this.cfr_renamed_119 - n;
-                this.cfr_renamed_0 = new sprjhf();
-                this.cfr_renamed_0.cfr_renamed_1348(byArray);
-                object = object2;
-                continue;
-            }
-            this.cfr_renamed_3 -= this.cfr_renamed_1;
-            object = object2;
-        } while ((n = ((sprjhf)object).cfr_renamed_1351(this.cfr_renamed_1)) >= (1 << this.cfr_renamed_1) - (1 << this.cfr_renamed_1) % this.cfr_renamed_86);
-        return n % this.cfr_renamed_86;
-    }
-
-    public static /* synthetic */ byte[] cfr_renamed_1349(byte[] arg0, int arg1) {
-        return sprdze.cfr_renamed_523(arg0, arg1);
-    }
-
-    /*
-     * WARNING - void declaration
-     */
-    private /* synthetic */ void cfr_renamed_5621(sprgf sprgf2, int n) {
-        void arg1;
-        void arg0;
-        void v0 = arg0;
-        void v1 = arg1;
-        arg0.cfr_renamed_1221((byte)(arg1 >> 24));
-        arg0.cfr_renamed_1221((byte)(v1 >> 16));
-        v0.cfr_renamed_1221((byte)(v1 >> 8));
-        v0.cfr_renamed_1221((byte)n);
-    }
+   private void spr_u25A7__u222D_(com.spire.presentation.packages.sprgf arg0, int arg1) {
+      int recoveredValue0 = (arg1 >> 24);
+      byte recoveredValue1 = (byte)(recoveredValue0);
+      ((com.spire.presentation.packages.sprgf)(arg0)).spr_u244A_((byte)(recoveredValue1));
+      int recoveredValue3 = (arg1 >> 16);
+      byte recoveredValue4 = (byte)(recoveredValue3);
+      ((com.spire.presentation.packages.sprgf)(arg0)).spr_u244A_((byte)(recoveredValue4));
+      int recoveredValue6 = (arg1 >> 8);
+      byte recoveredValue7 = (byte)(recoveredValue6);
+      ((com.spire.presentation.packages.sprgf)(arg0)).spr_u244A_((byte)(recoveredValue7));
+      byte recoveredValue9 = (byte)(arg1);
+      ((com.spire.presentation.packages.sprgf)(arg0)).spr_u244A_((byte)(recoveredValue9));
+      return;
+   }
 }
-

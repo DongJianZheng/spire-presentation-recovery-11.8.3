@@ -1,68 +1,46 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprfzj;
-import com.spire.presentation.packages.sprkhi;
-import com.spire.presentation.packages.sprlvj;
-import com.spire.presentation.packages.sprmq;
-import com.spire.presentation.packages.sprnjh;
-import com.spire.presentation.packages.sprrr;
-import com.spire.presentation.packages.sprrul;
-import com.spire.presentation.packages.sprrvj;
-import com.spire.presentation.packages.sprwgh;
-import com.spire.presentation.packages.sprxil;
-import com.spire.presentation.packages.spryhk;
 import java.security.Provider;
 import java.security.interfaces.ECPublicKey;
 
-public class sprbck
-extends sprlvj {
-    private sprrr cfr_renamed_4;
+public class sprbck extends sprlvj {
+   private sprrr spr_u2031_;
 
-    public spryhk cfr_renamed_9533(sprwgh arg0, ECPublicKey arg1, ECPublicKey arg2) {
-        sprrvj sprrvj2 = null;
-        if (arg2 != null) {
-            sprrvj2 = new sprrvj(arg2, this.cfr_renamed_4);
-        }
-        return super.cfr_renamed_9534(arg0, new sprfzj(arg1, this.cfr_renamed_4), sprrvj2);
-    }
+   public spryhk spr_u233E__u2444_/* $VF was: spr⌾⑄ */(sprwgh sprwgh, ECPublicKey ecpublickey, ECPublicKey ecpublickey1) {
+      sprrvj sprrvj = null;
+      if (ecpublickey1 != null) {
+         sprrvj = new sprrvj(ecpublickey1, this.spr_u2031_);
+      }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprbck cfr_renamed_1499(String string) {
-        void arg0;
-        this.cfr_renamed_4 = new sprxil((String)arg0);
-        return this;
-    }
+      return super.spr_u215F__u2440_/* $VF was: spr⅟⑀ */(sprwgh, new sprfzj(ecpublickey, this.spr_u2031_), sprrvj);
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    private /* synthetic */ sprbck(sprmq sprmq2, sprnjh sprnjh2, sprrr sprrr2) {
-        super((sprmq)arg0, (sprnjh)arg1);
-        void arg1;
-        void arg0;
-        this.cfr_renamed_4 = sprrr2;
-    }
+   public sprbck spr_u253B__u2042_/* $VF was: spr┻⁂ */(String s) {
+      this.spr_u2031_ = new sprxil(s);
+      return this;
+   }
 
-    public sprbck(sprmq arg0, sprnjh arg1) {
-        this(arg0, arg1, new sprrul());
-    }
+   
 
-    public spryhk cfr_renamed_9535(sprwgh arg0, ECPublicKey arg1) {
-        return this.cfr_renamed_9533(arg0, arg1, null);
-    }
+   public spryhk spr_u251B__u2440_/* $VF was: spr┛⑀ */(sprwgh sprwgh, ECPublicKey ecpublickey) {
+      return this.spr_u233E__u2444_/* $VF was: spr⌾⑄ */(sprwgh, ecpublickey, null);
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprbck cfr_renamed_1498(Provider provider) {
-        void arg0;
-        this.cfr_renamed_4 = new sprkhi((Provider)arg0);
-        return this;
-    }
+   public sprbck spr_u3180__u2042_/* $VF was: sprㆀ⁂ */(Provider provider) {
+      this.spr_u2031_ = new sprkhi(provider);
+      return this;
+   }
+
+
+   private sprbck(com.spire.presentation.packages.sprmq arg0, com.spire.presentation.packages.sprnjh arg1, com.spire.presentation.packages.sprrr arg2) {
+      super((com.spire.presentation.packages.sprmq)(arg0), (com.spire.presentation.packages.sprnjh)(arg1));
+      this.spr_u2031_ = arg2;
+      return;
+   }
+
+   public sprbck(com.spire.presentation.packages.sprmq arg0, com.spire.presentation.packages.sprnjh arg1) {
+      com.spire.presentation.packages.sprrul recoveredValue1 = new com.spire.presentation.packages.sprrul();
+      this((com.spire.presentation.packages.sprmq)(arg0), (com.spire.presentation.packages.sprnjh)(arg1), (com.spire.presentation.packages.sprrr)(recoveredValue1));
+      return;
+   }
 }
-

@@ -1,36 +1,43 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprese;
 import java.io.InputStream;
 import java.util.Collection;
 
 public abstract class sprjth {
-    public abstract void cfr_renamed_138(InputStream var1);
+   public abstract void spr_u2514__u2030_/* $VF was: spr└‰ */(InputStream inputstream);
 
-    public abstract Object cfr_renamed_139() throws sprese;
+   public abstract Object spr_u2243__u2031_/* $VF was: spr≃‱ */() throws sprese;
 
-    public abstract Collection cfr_renamed_140() throws sprese;
+   public abstract Collection spr_u201D__u2030_/* $VF was: spr”‰ */() throws sprese;
 
-    public static String cfr_renamed_9(String s) {
-        int n = s.length();
-        int n2 = n - 1;
-        char[] cArray = new char[n];
-        int n3 = 1 << 3 ^ 3;
-        int cfr_ignored_0 = 4 << 3 ^ 5;
-        int n4 = n2;
-        int n5 = 5 << 3 ^ 5;
-        while (n4 >= 0) {
-            int n6 = n2--;
-            cArray[n6] = (char)(s.charAt(n6) ^ n5);
-            if (n2 < 0) break;
-            int n7 = n2--;
-            cArray[n7] = (char)(s.charAt(n7) ^ n3);
-            n4 = n2;
-        }
-        return new String(cArray);
-    }
+   public static String spr_u2156__u201C_/* $VF was: spr⅖“ */(String s) {
+      int k1 = 5 << 3 ^ 5;
+      int l1 = 4 << 3 ^ 5;
+      int i2 = 1 << 3 ^ 3;
+      int j2 = s.length();
+      char[] achar1 = new char[j2];
+      boolean flag = true;
+      int j;
+      int i1 = j = j2 - 1;
+      char[] achar = achar1;
+      int k = i2;
+      int l = i1;
+      int i = k1;
+
+      while (l >= 0) {
+         l1 = j;
+         int j1 = s.charAt(j);
+         j--;
+         achar[l1] = (char)(j1 ^ i);
+         if (j < 0) {
+            break;
+         }
+
+         j1 = j--;
+         achar[j1] = (char)(s.charAt(j1) ^ k);
+         l = j;
+      }
+
+      return new String(achar);
+   }
 }
-

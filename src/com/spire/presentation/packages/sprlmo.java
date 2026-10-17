@@ -1,53 +1,34 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.spriy;
-import com.spire.presentation.packages.sprqt;
-import com.spire.presentation.packages.sprtea;
-import com.spire.presentation.packages.sprwp;
-import com.spire.presentation.packages.sprxdn;
-
 @sprtea
-public class sprlmo
-implements sprwp {
-    private spriy cfr_renamed_2;
-    private boolean cfr_renamed_3;
-    private sprwp cfr_renamed_4;
+public class sprlmo implements sprwp {
+   private spriy spr_u203C_;
+   private boolean spr_u201D_;
+   private sprwp spr_u2031_;
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprlmo(spriy spriy2, sprwp sprwp2) {
-        void arg0;
-        sprlmo sprlmo2 = this;
-        sprlmo2.cfr_renamed_2 = arg0;
-        sprlmo2.cfr_renamed_4 = sprwp2;
-    }
+   public sprlmo(spriy spriy, sprwp sprwp) {
+      this.spr_u203C_ = spriy;
+      this.spr_u2031_ = sprwp;
+   }
 
-    public boolean cfr_renamed_16193() {
-        return this.cfr_renamed_3;
-    }
+   public boolean spr_u258B__u2518_/* $VF was: spr▋┘ */() {
+      return this.spr_u201D_;
+   }
 
-    @Override
-    public sprqt cfr_renamed_12479() {
-        if (this.cfr_renamed_4 == null) {
-            return sprxdn.cfr_renamed_4;
-        }
-        return this.cfr_renamed_4.cfr_renamed_12479();
-    }
+   @Override
+   public sprqt spr_u2159__u00AC_/* $VF was: spr⅙¬ */() {
+      return this.spr_u2031_ == null ? sprxdn.spr_u2031_ : this.spr_u2031_.spr_u2159__u00AC_/* $VF was: spr⅙¬ */();
+   }
 
-    public void cfr_renamed_16212(boolean arg0) {
-        this.cfr_renamed_3 = arg0;
-    }
+   public void spr_u322E__u20DE__u2515_/* $VF was: spr㈮⃞┕ */(boolean i) {
+      this.spr_u201D_ = (boolean)i;
+   }
 
-    public sprlmo(spriy arg0) {
-        this(arg0, null);
-    }
+   public sprlmo(spriy spriy) {
+      this(spriy, null);
+   }
 
-    public spriy cfr_renamed_13400() {
-        return this.cfr_renamed_2;
-    }
+   public spriy spr_u244A__u00A9_/* $VF was: spr⑊© */() {
+      return this.spr_u203C_;
+   }
 }
-

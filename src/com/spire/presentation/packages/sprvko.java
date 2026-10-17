@@ -1,67 +1,53 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprgdp;
-import com.spire.presentation.packages.sprgeja;
-import com.spire.presentation.packages.sprhio;
-import com.spire.presentation.packages.sprmrn;
-import com.spire.presentation.packages.sprqgp;
-import com.spire.presentation.packages.sprsuja;
-import com.spire.presentation.packages.sprtea;
-import com.spire.presentation.packages.sprwbp;
-import com.spire.presentation.packages.sprxln;
-import com.spire.presentation.packages.spryjo;
-
 @sprtea
-public abstract class sprvko
-extends spryjo {
-    private int[] cfr_renamed_3;
-    private int[] cfr_renamed_4;
+public abstract class sprvko extends spryjo {
+   private int[] spr_u201D_;
+   private int[] spr_u2031_;
 
-    public abstract sprqgp cfr_renamed_16290(sprgeja var1);
+   public abstract sprqgp spr_u257C__u2518_/* $VF was: spr╼┘ */(sprgeja sprgeja);
 
-    /*
-     * WARNING - void declaration
-     */
-    @Override
-    public void cfr_renamed_16289(sprhio sprhio2, int n) {
-        int n2;
-        void arg1;
-        sprvko sprvko2 = this;
-        sprvko2.cfr_renamed_4 = new int[arg1];
-        sprvko2.cfr_renamed_3 = new int[arg1];
-        int n3 = n2 = 0;
-        while (n3 < arg1) {
-            void arg0;
-            sprvko sprvko3 = this;
-            sprvko3.cfr_renamed_4[n2] = arg0.cfr_renamed_12261();
-            sprvko3.cfr_renamed_3[n2++] = arg0.cfr_renamed_12261();
-            n3 = n2;
-        }
-    }
+   @Override
+   public void spr_u2508__u2518_/* $VF was: spr┈┘ */(sprhio sprhio, int i) {
+      int l = 0;
+      int[] aint2 = new int[i];
+      boolean flag1 = true;
+      this.spr_u2031_ = aint2;
+      int[] aint1 = new int[i];
+      boolean flag = true;
+      this.spr_u201D_ = aint1;
 
-    @Override
-    public sprmrn cfr_renamed_16288(sprsuja[] arg0, sprwbp[] arg1) {
-        int n;
-        sprmrn sprmrn2 = new sprmrn();
-        int n2 = n = 0;
-        while (n2 < this.cfr_renamed_4.length) {
-            sprxln sprxln2;
-            sprsuja sprsuja2 = arg0[this.cfr_renamed_4[n]];
-            sprwbp sprwbp2 = arg1[this.cfr_renamed_4[n]];
-            sprsuja sprsuja3 = arg0[this.cfr_renamed_3[n]];
-            sprwbp sprwbp3 = arg1[this.cfr_renamed_3[n]];
-            sprgeja sprgeja2 = sprgeja.cfr_renamed_14827(sprsuja2.cfr_renamed_1980(), sprsuja2.spr\u3181(), sprsuja3.cfr_renamed_1980(), sprsuja3.spr\u3181());
-            sprgdp sprgdp2 = new sprgdp(sprgeja2, sprwbp2, sprwbp3);
-            sprxln sprxln3 = sprxln2 = sprxln.cfr_renamed_13253(sprgeja2);
-            sprxln3.cfr_renamed_12550(sprgdp2);
-            sprxln3.cfr_renamed_12511(this.cfr_renamed_16290(sprgeja2));
-            sprmrn2.cfr_renamed_12507(sprxln3);
-            n2 = ++n;
-        }
-        return sprmrn2;
-    }
+      for (int j = 0; l < i; l = j) {
+         this.spr_u2031_[j] = sprhio.spr_u232C__u2503_/* $VF was: spr⌬┃ */();
+         int[] aint = this.spr_u201D_;
+         int i1 = j;
+         int k = sprhio.spr_u232C__u2503_/* $VF was: spr⌬┃ */();
+         j++;
+         aint[i1] = k;
+      }
+   }
+
+   @Override
+   public sprmrn spr_u250F__u2515_/* $VF was: spr┏┕ */(sprsuja[] asprsuja, sprwbp[] asprwbp) {
+      sprmrn sprmrn = new sprmrn();
+
+      int i;
+      for (int j = i = 0; j < this.spr_u2031_.length; j = i) {
+         sprsuja sprsujax = asprsuja[this.spr_u2031_[i]];
+         sprwbp sprwbpx = asprwbp[this.spr_u2031_[i]];
+         sprsuja sprsujax__local38_18 = asprsuja[this.spr_u201D_[i]];
+         sprwbp sprwbpx__local39_17 = asprwbp[this.spr_u201D_[i]];
+         sprgeja sprgeja = com.spire.presentation.packages.sprgeja.spr_u2530__u2153_/* $VF was: spr┰⅓ */(
+            sprsujax__local38_18.spr_u2546__uFEFF__u2014_/* $VF was: spr╆﻿— */(), sprsujax__local38_18.spr_u3181_(), sprsujax__local38_18.spr_u2546__uFEFF__u2014_/* $VF was: spr╆﻿— */(), sprsujax__local38_18.spr_u3181_()
+         );
+         sprgdp sprgdp = new sprgdp(sprgeja, sprwbpx__local39_17, sprwbpx__local39_17);
+         sprxln sprxln = com.spire.presentation.packages.sprxln.spr_u21A1__u250A_/* $VF was: spr↡┊ */(sprgeja);
+         sprxln.spr_u2502__u2013_/* $VF was: spr│– */(sprgdp);
+         i++;
+         sprxln.spr_u2595__u2508_/* $VF was: spr▕┈ */(this.spr_u257C__u2518_/* $VF was: spr╼┘ */(sprgeja));
+         sprmrn.spr_u3181__u2509_/* $VF was: sprㆁ┉ */(sprxln);
+      }
+
+      return sprmrn;
+   }
 }
-

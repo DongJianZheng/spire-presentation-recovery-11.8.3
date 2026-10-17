@@ -1,23 +1,17 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
-
-import com.spire.presentation.packages.sprtea;
 
 @sprtea
 public class sprmdn {
-    public static final int cfr_renamed_102 = 128;
-    public static final int cfr_renamed_93 = 33639248;
-    public static final int cfr_renamed_86 = 26126;
-    public static final int cfr_renamed_152 = 26127;
-    public static final int cfr_renamed_112 = 192;
-    public static final int cfr_renamed_119 = 134695760;
-    public static final long cfr_renamed_91 = 808471376L;
-    public static final int cfr_renamed_0 = 67324752;
-    public static final long cfr_renamed_1 = 101075792L;
-    public static final long cfr_renamed_2 = 117853008L;
-    public static final int cfr_renamed_3 = 26128;
-    public static final long cfr_renamed_4 = 101010256L;
+   public static final int spr_u2022_ = 128;
+   public static final int spr_u00AE_ = 33639248;
+   public static final int spr_u00A9_ = 26126;
+   public static final int spr_u2019_ = 26127;
+   public static final int spr_u00B6_ = 192;
+   public static final int spr_u201C_ = 134695760;
+   public static final long spr_u2018_ = 808471376L;
+   public static final int spr_u2020_ = 67324752;
+   public static final long spr_u2026_ = 101075792L;
+   public static final long spr_u203C_ = 117853008L;
+   public static final int spr_u201D_ = 26128;
+   public static final long spr_u2031_ = 101010256L;
 }
-

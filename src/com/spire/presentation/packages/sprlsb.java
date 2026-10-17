@@ -1,55 +1,26 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprlpb;
-import com.spire.presentation.packages.sprpib;
-import com.spire.presentation.packages.sprrlb;
 import java.math.BigInteger;
 
-public class sprlsb
-extends sprlpb {
-    private String cfr_renamed_4;
+public class sprlsb extends sprlpb {
+   private String spr_u2031_;
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprlsb(String string, sprpib sprpib2, sprrlb sprrlb2, BigInteger bigInteger) {
-        super((sprpib)arg1, (sprrlb)arg2, (BigInteger)arg3);
-        void arg3;
-        void arg2;
-        void arg1;
-        this.cfr_renamed_4 = string;
-    }
+   public sprlsb(String s, sprpib sprpib, sprrlb sprrlb, BigInteger biginteger) {
+      super(sprpib, sprrlb, biginteger);
+      this.spr_u2031_ = s;
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprlsb(String string, sprpib sprpib2, sprrlb sprrlb2, BigInteger bigInteger, BigInteger bigInteger2, byte[] byArray) {
-        super((sprpib)arg1, (sprrlb)arg2, (BigInteger)arg3, (BigInteger)arg4, (byte[])arg5);
-        void arg5;
-        void arg4;
-        void arg3;
-        void arg2;
-        void arg1;
-        this.cfr_renamed_4 = string;
-    }
+   public sprlsb(String s, sprpib sprpib, sprrlb sprrlb, BigInteger biginteger, BigInteger biginteger1, byte[] abyte) {
+      super(sprpib, sprrlb, biginteger, biginteger1, abyte);
+      this.spr_u2031_ = s;
+   }
 
-    public String cfr_renamed_313() {
-        return this.cfr_renamed_4;
-    }
+   public String spr_u232D__uFEFF__u2014_/* $VF was: spr⌭﻿— */() {
+      return this.spr_u2031_;
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprlsb(String string, sprpib sprpib2, sprrlb sprrlb2, BigInteger bigInteger, BigInteger bigInteger2) {
-        super((sprpib)arg1, (sprrlb)arg2, (BigInteger)arg3, (BigInteger)arg4);
-        void arg4;
-        void arg3;
-        void arg2;
-        void arg1;
-        this.cfr_renamed_4 = string;
-    }
+   public sprlsb(String s, sprpib sprpib, sprrlb sprrlb, BigInteger biginteger, BigInteger biginteger1) {
+      super(sprpib, sprrlb, biginteger, biginteger1);
+      this.spr_u2031_ = s;
+   }
 }
-

@@ -1,16 +1,11 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprsm;
 import java.io.OutputStream;
 
 public interface sprvl {
-    public sprsm cfr_renamed_7571();
+   sprsm spr_u2153__uFEFF__u2014_/* $VF was: spr⅓﻿— */();
 
-    public int cfr_renamed_1195();
+   int spr_u257C_/* $VF was: spr╼ */();
 
-    public OutputStream cfr_renamed_1442(OutputStream var1);
+   OutputStream spr_u2440_/* $VF was: spr⑀ */(OutputStream outputstream);
 }
-

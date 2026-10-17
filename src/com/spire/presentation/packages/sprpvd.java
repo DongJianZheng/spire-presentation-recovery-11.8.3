@@ -1,29 +1,5 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprbne;
-import com.spire.presentation.packages.sprbud;
-import com.spire.presentation.packages.sprcod;
-import com.spire.presentation.packages.sprcwd;
-import com.spire.presentation.packages.sprcyd;
-import com.spire.presentation.packages.sprdce;
-import com.spire.presentation.packages.sprdi;
-import com.spire.presentation.packages.sprfzd;
-import com.spire.presentation.packages.sprhzo;
-import com.spire.presentation.packages.sprige;
-import com.spire.presentation.packages.sprije;
-import com.spire.presentation.packages.sprkrl;
-import com.spire.presentation.packages.sprlre;
-import com.spire.presentation.packages.sprmra;
-import com.spire.presentation.packages.sprpa;
-import com.spire.presentation.packages.sprpse;
-import com.spire.presentation.packages.sprqa;
-import com.spire.presentation.packages.sprrpe;
-import com.spire.presentation.packages.sprsce;
-import com.spire.presentation.packages.sprszd;
-import com.spire.presentation.packages.spryyd;
 import java.io.OutputStream;
 import java.util.ArrayList;
 import java.util.Date;
@@ -31,103 +7,86 @@ import java.util.Iterator;
 import java.util.List;
 
 public class sprpvd {
-    private List cfr_renamed_2;
-    private spryyd cfr_renamed_3;
-    private sprszd cfr_renamed_4;
+   private List spr_u203C_ = new ArrayList();
+   private spryyd spr_u201D_;
+   private sprszd spr_u2031_ = null;
 
-    public sprpvd cfr_renamed_4307(sprfzd arg0, sprdi arg1, Date arg2, Date arg3, sprszd arg4) {
-        sprpvd sprpvd2 = this;
-        sprpvd2.cfr_renamed_2.add(new sprcod(this, arg0, arg1, arg2, arg3, arg4));
-        return sprpvd2;
-    }
+   public sprpvd spr_u2519__u21A0_/* $VF was: spr┙↠ */(sprfzd sprfzd, sprdi sprdi, Date date, Date date1, sprszd sprszd) {
+      this.spr_u203C_.add(new sprcod(this, sprfzd, sprdi, date, date1, sprszd));
+      return this;
+   }
 
-    public sprpvd cfr_renamed_4308(sprfzd arg0, sprdi arg1) {
-        sprpvd sprpvd2 = this;
-        sprpvd2.cfr_renamed_2.add(new sprcod(this, arg0, arg1, new Date(), null, null));
-        return sprpvd2;
-    }
+   public sprpvd spr_u322C__u20DD__u21A1_/* $VF was: spr㈬⃝↡ */(sprfzd sprfzd, sprdi sprdi) {
+      this.spr_u203C_.add(new sprcod(this, sprfzd, sprdi, new Date(), null, null));
+      return this;
+   }
 
-    /*
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    public sprcwd cfr_renamed_4309(sprqa arg0, sprcyd[] arg1, Date arg2) throws sprbud {
-        sprmra sprmra2;
-        Object object;
-        Iterator iterator = this.cfr_renamed_2.iterator();
-        sprlre sprlre2 = new sprlre();
-        Iterator iterator2 = iterator;
-        while (iterator2.hasNext()) {
-            try {
-                sprlre2.cfr_renamed_49(((sprcod)iterator.next()).cfr_renamed_4310());
-                iterator2 = iterator;
-            }
-            catch (Exception exception) {
-                throw new sprbud(sprhzo.cfr_renamed_9(".\u000e(\u0013;\u0002\"\u0019%V(\u0004.\u0017?\u001f%\u0011k$.\u0007>\u00138\u0002"), exception);
-            }
-        }
-        sprige sprige2 = new sprige(this.cfr_renamed_3.cfr_renamed_94(), new sprrpe(arg2), (sprbne)new sprpse(sprlre2), this.cfr_renamed_4);
-        try {
-            object = arg0.cfr_renamed_470();
-            ((OutputStream)object).write(sprige2.cfr_renamed_104("DER"));
-            ((OutputStream)object).close();
-            sprmra2 = new sprmra(arg0.cfr_renamed_79());
-        }
-        catch (Exception exception) {
-            throw new sprbud(new StringBuilder().insert(0, sprkrl.cfr_renamed_9("781%\"4;/<`\"2=#73!)<'r\u0014\u0010\u0013\u0000%#573&zr")).append(exception.getMessage()).toString(), exception);
-        }
-        object = arg0.cfr_renamed_615();
-        sprpse sprpse2 = null;
-        if (arg1 != null && arg1.length > 0) {
-            int n;
-            sprlre sprlre3 = new sprlre();
-            int n2 = n = 0;
-            while (n2 != arg1.length) {
-                sprlre3.cfr_renamed_49(arg1[n++].cfr_renamed_568());
-                n2 = n;
-            }
-            sprpse2 = new sprpse(sprlre3);
-        }
-        return new sprcwd(new sprsce(sprige2, (sprije)object, sprmra2, sprpse2));
-    }
+   public sprcwd spr_u2504__u21A0_/* $VF was: spr┄↠ */(sprqa sprqa, sprcyd[] asprcyd, Date date) throws sprbud {
+      Iterator iterator = this.spr_u203C_.iterator();
+      sprlre sprlrex = new sprlre();
 
-    public sprpvd(spryyd spryyd2) {
-        sprpvd sprpvd2 = this;
-        sprpvd sprpvd3 = this;
-        sprpvd3.cfr_renamed_2 = new ArrayList();
-        sprpvd2.cfr_renamed_4 = null;
-        sprpvd2.cfr_renamed_3 = spryyd2;
-    }
+      for (Iterator iterator1 = iterator; iterator1.hasNext(); iterator1 = iterator) {
+         try {
+            sprlrex.spr_u2557__u222B_/* $VF was: spr╗∫ */(((sprcod)iterator.next()).spr_u2583__u21AE_/* $VF was: spr▃↮ */());
+         } catch (Exception exception1) {
+            throw new sprbud(sprhzo.spr_u2156__u201C_/* $VF was: spr⅖“ */(".\u000e(\u0013;\u0002\"\u0019%V(\u0004.\u0017?\u001f%\u0011k$.\u0007>\u00138\u0002"), exception1);
+         }
+      }
 
-    public sprpvd cfr_renamed_4311(sprfzd arg0, sprdi arg1, Date arg2, sprszd arg3) {
-        sprpvd sprpvd2 = this;
-        sprpvd2.cfr_renamed_2.add(new sprcod(this, arg0, arg1, new Date(), arg2, arg3));
-        return sprpvd2;
-    }
+      sprige sprige = new sprige(this.spr_u201D_.spr_u222E__u201C_/* $VF was: spr∮“ */(), new sprrpe(date), new sprpse(sprlrex), this.spr_u2031_);
 
-    public sprpvd cfr_renamed_4312(sprfzd arg0, sprdi arg1, sprszd arg2) {
-        sprpvd sprpvd2 = this;
-        sprpvd2.cfr_renamed_2.add(new sprcod(this, arg0, arg1, new Date(), null, arg2));
-        return sprpvd2;
-    }
+      sprmra sprmra;
+      try {
+         OutputStream outputstream = sprqa.spr_u233C_/* $VF was: spr⌼ */();
+         outputstream.write(sprige.spr_u2339__u201C_/* $VF was: spr⌹“ */("DER"));
+         outputstream.close();
+         sprmra = new sprmra(sprqa.spr_u2046_/* $VF was: spr⁆ */());
+      } catch (Exception exception) {
+         throw new sprbud(
+            new StringBuilder()
+               .insert(0, sprkrl.spr_u2156__u201C_/* $VF was: spr⅖“ */("781%\"4;/<`\"2=#73!)<'r\u0014\u0010\u0013\u0000%#573&zr"))
+               .append(exception.getMessage())
+               .toString(),
+            exception
+         );
+      }
 
-    public sprpvd cfr_renamed_4313(sprszd arg0) {
-        this.cfr_renamed_4 = arg0;
-        return this;
-    }
+      sprije sprije = sprqa.spr_u250C_/* $VF was: spr┌ */();
+      sprpse sprpse = null;
+      if (asprcyd != null && asprcyd.length > 0) {
+         sprlre sprlrex__local57_17 = new sprlre();
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprpvd(sprdce sprdce2, sprpa sprpa2) throws sprbud {
-        void arg1;
-        void arg0;
-        sprpvd sprpvd2 = this;
-        sprpvd sprpvd3 = this;
-        sprpvd2.cfr_renamed_2 = new ArrayList();
-        sprpvd2.cfr_renamed_4 = null;
-        sprpvd2.cfr_renamed_3 = new spryyd((sprdce)arg0, (sprpa)arg1);
-    }
+         int i;
+         for (int j = i = 0; j != asprcyd.length; j = i) {
+            sprlrex__local57_17.spr_u2557__u222B_/* $VF was: spr╗∫ */(asprcyd[i++].spr_u2509__u201D_/* $VF was: spr┉” */());
+         }
+
+         sprpse = new sprpse(sprlrex__local57_17);
+      }
+
+      return new sprcwd(new sprsce(sprige, sprije, sprmra, sprpse));
+   }
+
+   public sprpvd(spryyd spryyd) {
+      this.spr_u201D_ = spryyd;
+   }
+
+   public sprpvd spr_u25A1__u21A0_/* $VF was: spr□↠ */(sprfzd sprfzd, sprdi sprdi, Date date, sprszd sprszd) {
+      this.spr_u203C_.add(new sprcod(this, sprfzd, sprdi, new Date(), date, sprszd));
+      return this;
+   }
+
+   public sprpvd spr_u3181__u21A1_/* $VF was: sprㆁ↡ */(sprfzd sprfzd, sprdi sprdi, sprszd sprszd) {
+      this.spr_u203C_.add(new sprcod(this, sprfzd, sprdi, new Date(), null, sprszd));
+      return this;
+   }
+
+   public sprpvd spr_u00B6__u21A0_/* $VF was: spr¶↠ */(sprszd sprszd) {
+      this.spr_u2031_ = sprszd;
+      return this;
+   }
+
+   public sprpvd(sprdce sprdce, sprpa sprpa) throws sprbud {
+      this.spr_u201D_ = new spryyd(sprdce, sprpa);
+   }
 }
-

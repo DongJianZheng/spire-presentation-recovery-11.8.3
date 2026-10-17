@@ -1,151 +1,151 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprazf;
-import com.spire.presentation.packages.sprbwf;
-import com.spire.presentation.packages.sprfwf;
-import com.spire.presentation.packages.spriuf;
-import com.spire.presentation.packages.sprnil;
-import com.spire.presentation.packages.sprpxe;
-
 public class sprcbg {
-    public static void cfr_renamed_6403(short[] arg0) {
-        short[] sArray = arg0;
-        spriuf.cfr_renamed_6404(sArray);
-        spriuf.cfr_renamed_6405(arg0, sprfwf.cfr_renamed_2);
-        spriuf.cfr_renamed_6406(sArray, sprfwf.cfr_renamed_4);
-    }
+   public static void spr_u253D__u224B_/* $VF was: spr┽≋ */(short[] ashort) {
+      spriuf.spr_u257B__u224B_/* $VF was: spr╻≋ */(ashort);
+      spriuf.spr_u3028__u2243_/* $VF was: spr〨≃ */(ashort, sprfwf.spr_u203C_);
+      spriuf.spr_u2541__u224B_/* $VF was: spr╁≋ */(ashort, sprfwf.spr_u2031_);
+   }
 
-    public static void cfr_renamed_6407(byte[] arg0, short[] arg1) {
-        int n;
-        int n2 = n = 0;
-        while (n2 < 256) {
-            int n3;
-            int n4 = 4 * n;
-            short s = sprcbg.cfr_renamed_6408(arg1[n4 + 0]);
-            short s2 = sprcbg.cfr_renamed_6408(arg1[n4 + 1]);
-            short s3 = sprcbg.cfr_renamed_6408(arg1[n4 + 2]);
-            short s4 = sprcbg.cfr_renamed_6408(arg1[n4 + 3]);
-            int n5 = n3 = 7 * n;
-            int n6 = n3;
-            arg0[n3 + 0] = (byte)s;
-            arg0[n6 + 1] = (byte)(s >> 8 | s2 << 6);
-            arg0[n6 + 2] = (byte)(s2 >> 2);
-            arg0[n3 + 3] = (byte)(s2 >> 10 | s3 << 4);
-            arg0[n5 + 4] = (byte)(s3 >> 4);
-            arg0[n5 + 5] = (byte)(s3 >> 12 | s4 << 2);
-            arg0[n3 + 6] = (byte)(s4 >> 6);
-            n2 = ++n;
-        }
-    }
+   public static void spr_u222C__u224B_/* $VF was: spr∬≋ */(byte[] abyte, short[] ashort) {
+      int i;
+      for (int l = i = 0; l < 256; l = i) {
+         int j = 4 * i;
+         short short1 = spr_u2507__u224B_/* $VF was: spr┇≋ */(ashort[j + 0]);
+         short short2 = spr_u2507__u224B_/* $VF was: spr┇≋ */(ashort[j + 1]);
+         short short3 = spr_u2507__u224B_/* $VF was: spr┇≋ */(ashort[j + 2]);
+         short short4 = spr_u2507__u224B_/* $VF was: spr┇≋ */(ashort[j + 3]);
+         int k;
+         int i1 = k = 7 * i;
+         abyte[k + 0] = (byte)short1;
+         abyte[k + 1] = (byte)(short1 >> 8 | short2 << 6);
+         abyte[k + 2] = (byte)(short2 >> 2);
+         abyte[k + 3] = (byte)(short2 >> 10 | short3 << 4);
+         abyte[k + 4] = (byte)(short3 >> 4);
+         abyte[k + 5] = (byte)(short3 >> 12 | short4 << 2);
+         i1 += 6;
+         byte b0 = (byte)(short4 >> 6);
+         i++;
+         abyte[i1] = b0;
+      }
+   }
 
-    public static void cfr_renamed_6409(short[] arg0, byte[] arg1) {
-        sprnil sprnil2 = new sprnil(128);
-        sprnil2.cfr_renamed_1197(arg1, 0, arg1.length);
-        int n = 0;
-        block0: while (true) {
-            byte[] byArray = new byte[256];
-            sprnil2.cfr_renamed_6410(byArray, 0, byArray.length);
-            int n2 = 0;
-            int n3 = n2;
-            while (true) {
-                if (n3 >= byArray.length) continue block0;
-                int n4 = byArray[n2] & 0xFF | (byArray[n2 + 1] & 0xFF) << 8;
-                if (n4 < 61445) {
-                    arg0[n++] = (short)n4;
-                    if (n == 1024) {
-                        return;
-                    }
-                }
-                n3 = n2 += 2;
+   public static void spr_u2516__u224B_/* $VF was: spr┖≋ */(short[] ashort, byte[] abyte) {
+      sprnil sprnil;
+      (sprnil = new sprnil(128)).spr_u2449_/* $VF was: spr⑉ */(abyte, 0, abyte.length);
+      int i = 0;
+
+      while (true) {
+         byte[] abyte2 = new byte[256];
+         short short1 = 1;
+         byte[] abyte1 = abyte2;
+         sprnil.spr_u2511__u2013_/* $VF was: spr┑– */(abyte1, 0, abyte1.length);
+         byte b0 = 0;
+
+         for (byte b1 = b0; b1 < abyte1.length; b1 = b0) {
+            int j;
+            if ((j = abyte1[b0] & 255 | (abyte1[b0 + 1] & 255) << 8) < 61445) {
+               int k = i;
+               short1 = (short)j;
+               i++;
+               ashort[k] = short1;
+               if (i == 1024) {
+                  return;
+               }
             }
-            break;
-        }
-    }
 
-    public static void cfr_renamed_6411(short[] arg0, short[] arg1, short[] arg2) {
-        int n;
-        int n2 = n = 0;
-        while (n2 < 1024) {
-            int n3 = n;
-            short s = sprbwf.cfr_renamed_6402((short)(arg0[n] + arg1[n3]));
-            arg2[n3] = s;
-            n2 = ++n;
-        }
-    }
+            b0 += 2;
+         }
+      }
+   }
 
-    public static void cfr_renamed_6412(short[] arg0, byte[] arg1, byte arg2) {
-        int n;
-        byte[] byArray = new byte[8];
-        byArray[0] = arg2;
-        byte[] byArray2 = new byte[4096];
-        sprazf.cfr_renamed_6413(arg1, byArray, byArray2, 0, byArray2.length);
-        int n2 = n = 0;
-        while (n2 < 1024) {
-            int n3;
-            int n4 = sprpxe.cfr_renamed_446(byArray2, n * 4);
-            int n5 = 0;
-            int n6 = n3 = 0;
-            while (n6 < 8) {
-                int n7 = n4 >> n3;
-                n5 += n7 & 0x1010101;
-                n6 = ++n3;
-            }
-            n3 = (n5 >>> 24) + (n5 >>> 0) & 0xFF;
-            int n8 = (n5 >>> 16) + (n5 >>> 8) & 0xFF;
-            arg0[n++] = (short)(n3 + 12289 - n8);
-            n2 = n;
-        }
-    }
+   public static void spr_u2528__u224B_/* $VF was: spr┨≋ */(short[] ashort, short[] ashort1, short[] ashort2) {
+      int i;
+      for (int j = i = 0; j < 1024; j = i) {
+         short short1 = ashort[i];
+         int k = i;
+         short1 = sprbwf.spr_u2013__u224B_/* $VF was: spr–≋ */((short)(short1 + ashort1[i]));
+         i++;
+         ashort2[k] = short1;
+      }
+   }
 
-    public static void cfr_renamed_6414(short[] arg0, byte[] arg1) {
-        int n;
-        int n2 = n = 0;
-        while (n2 < 256) {
-            int n3;
-            int n4 = 7 * n;
-            int n5 = arg1[n4 + 0] & 0xFF;
-            int n6 = arg1[n4 + 1] & 0xFF;
-            int n7 = arg1[n4 + 2] & 0xFF;
-            int n8 = arg1[n4 + 3] & 0xFF;
-            int n9 = arg1[n4 + 4] & 0xFF;
-            int n10 = arg1[n4 + 5] & 0xFF;
-            int n11 = arg1[n4 + 6] & 0xFF;
-            int n12 = n3 = 4 * n;
-            arg0[n3 + 0] = (short)(n5 | (n6 & 0x3F) << 8);
-            arg0[n12 + 1] = (short)(n6 >>> 6 | n7 << 2 | (n8 & 0xF) << 10);
-            arg0[n12 + 2] = (short)(n8 >>> 4 | n9 << 4 | (n10 & 3) << 12);
-            arg0[n3 + 3] = (short)(n10 >>> 2 | n11 << 6);
-            n2 = ++n;
-        }
-    }
+   public static void spr_u215A__u2243_/* $VF was: spr⅚≃ */(short[] ashort, byte[] abyte, byte i) {
+      byte[] abyte3 = new byte[8];
+      short short1 = 1;
+      byte[] abyte1 = abyte3;
+      abyte1[0] = (byte)i;
+      abyte3 = new byte[4096];
+      short1 = 1;
+      byte[] abyte2 = abyte3;
+      sprazf.spr_u25A1__u224B_/* $VF was: spr□≋ */(abyte, abyte1, abyte2, 0, abyte2.length);
 
-    public static void cfr_renamed_6415(short[] arg0, short[] arg1, short[] arg2) {
-        int n;
-        int n2 = n = 0;
-        while (n2 < 1024) {
-            int n3 = arg0[n] & 0xFFFF;
-            int n4 = arg1[n] & 0xFFFF;
-            short s = sprbwf.cfr_renamed_6401(3186 * n4);
-            arg2[n++] = sprbwf.cfr_renamed_6401(n3 * (s & 0xFFFF));
-            n2 = n;
-        }
-    }
+      int j;
+      for (int k1 = j = 0; k1 < 1024; k1 = j) {
+         int k = sprpxe.spr_u246B__u201D_/* $VF was: spr⑫” */(abyte2, j * 4);
+         int l = 0;
 
-    private static /* synthetic */ short cfr_renamed_6408(short arg0) {
-        int n = sprbwf.cfr_renamed_6402(arg0);
-        int n2 = n - 12289;
-        int n3 = n2 >> 31;
-        int n4 = n2;
-        n = n4 ^ (n ^ n4) & n3;
-        return (short)n;
-    }
+         int i1;
+         for (int l1 = i1 = 0; l1 < 8; l1 = i1) {
+            int j2 = k >> i1;
+            i1++;
+            l += j2 & 16843009;
+         }
 
-    public static void cfr_renamed_6416(short[] arg0) {
-        spriuf.cfr_renamed_6406(arg0, sprfwf.cfr_renamed_1);
-        spriuf.cfr_renamed_6405(arg0, sprfwf.cfr_renamed_3);
-    }
+         i1 = (l >>> 24) + (l >>> 0) & 0xFF;
+         int j1 = (l >>> 16) + (l >>> 8) & 0xFF;
+         int i2 = j;
+         short1 = (short)(i1 + 12289 - j1);
+         j++;
+         ashort[i2] = short1;
+      }
+   }
+
+   public static void spr_u2588__u2243_/* $VF was: spr█≃ */(short[] ashort, byte[] abyte) {
+      int i;
+      for (int k2 = i = 0; k2 < 256; k2 = i) {
+         int j = 7 * i;
+         int k = abyte[j + 0] & 255;
+         int l = abyte[j + 1] & 255;
+         int i1 = abyte[j + 2] & 255;
+         int j1 = abyte[j + 3] & 255;
+         int k1 = abyte[j + 4] & 255;
+         int l1 = abyte[j + 5] & 255;
+         int i2 = abyte[j + 6] & 255;
+         int j2;
+         int l2 = j2 = 4 * i;
+         ashort[j2 + 0] = (short)(k | (l & 63) << 8);
+         ashort[j2 + 1] = (short)(l >>> 6 | i1 << 2 | (j1 & 15) << 10);
+         ashort[j2 + 2] = (short)(j1 >>> 4 | k1 << 4 | (l1 & 3) << 12);
+         l2 += 3;
+         short short1 = (short)(l1 >>> 2 | i2 << 6);
+         i++;
+         ashort[l2] = short1;
+      }
+   }
+
+   public static void spr_u252E__u224B_/* $VF was: spr┮≋ */(short[] ashort, short[] ashort1, short[] ashort2) {
+      int i;
+      for (int l = i = 0; l < 1024; l = i) {
+         int j = ashort[i] & '\uffff';
+         int k = ashort1[i] & '\uffff';
+         short short1 = sprbwf.spr_u2508__u224B_/* $VF was: spr┈≋ */(3186 * k);
+         int i1 = i;
+         short short2 = sprbwf.spr_u2508__u224B_/* $VF was: spr┈≋ */(j * (short1 & '\uffff'));
+         i++;
+         ashort2[i1] = short2;
+      }
+   }
+
+   public static void spr_u215F__u2243_/* $VF was: spr⅟≃ */(short[] ashort) {
+      spriuf.spr_u2541__u224B_/* $VF was: spr╁≋ */(ashort, sprfwf.spr_u2026_);
+      spriuf.spr_u3028__u2243_/* $VF was: spr〨≃ */(ashort, sprfwf.spr_u201D_);
+   }
+
+   private static short spr_u2507__u224B_(short arg0) {
+      short var1;
+      int var2;
+      int var3 = (var2 = (var1 = sprbwf.spr_u2013__u224B_((short)arg0)) - 12289) >> 31;
+      return (short)(var2 ^ (var1 ^ var2) & var3);
+   }
 }
-

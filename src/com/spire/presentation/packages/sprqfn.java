@@ -1,66 +1,57 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprktm;
-import com.spire.presentation.packages.sprqqe;
-import com.spire.presentation.packages.sprqry;
-import com.spire.presentation.packages.sprxgf;
 import java.util.HashMap;
 import java.util.Map;
 
-public class sprqfn
-extends sprqqe {
-    public static final sprqfn cfr_renamed_152;
-    public static final sprqfn cfr_renamed_112;
-    public static final sprqfn cfr_renamed_119;
-    public static final sprqfn cfr_renamed_91;
-    public static final sprqfn cfr_renamed_0;
-    private final sprktm cfr_renamed_1;
-    private static Map cfr_renamed_2;
-    public static final sprqfn cfr_renamed_3;
-    public static final sprqfn cfr_renamed_4;
+public class sprqfn extends sprqqe {
+   private sprqfn(sprktm value) {
+      this.spr_u2026_ = value;
+   }
 
-    @Override
-    public sprxgf cfr_renamed_119() {
-        return this.cfr_renamed_1;
-    }
+   public static final sprqfn spr_u2019_ = new sprqfn(new sprktm(7L));
+   public static final sprqfn spr_u00B6_ = new sprqfn(new sprktm(0L));
+   public static final sprqfn spr_u201C_ = new sprqfn(new sprktm(2L));
+   public static final sprqfn spr_u2018_ = new sprqfn(new sprktm(3L));
+   public static final sprqfn spr_u2020_ = new sprqfn(new sprktm(6L));
+   private final sprktm spr_u2026_;
+   private static Map spr_u203C_ = new HashMap();
+   public static final sprqfn spr_u201D_ = new sprqfn(new sprktm(5L));
+   public static final sprqfn spr_u2031_ = new sprqfn(new sprktm(4L));
 
-    public static sprqfn cfr_renamed_23(Object arg0) {
-        if (arg0 instanceof sprqfn) {
-            return (sprqfn)arg0;
-        }
-        if (arg0 != null) {
-            sprqfn sprqfn2 = (sprqfn)cfr_renamed_2.get(sprktm.cfr_renamed_23(arg0));
-            if (sprqfn2 != null) {
-                return sprqfn2;
-            }
-            throw new IllegalArgumentException(new StringBuilder().insert(0, sprqry.cfr_renamed_9("gKyK}R|\u0005}Gx@qQ2L|\u0005u@fl|VfD|Fw\r;\u001f2")).append(arg0.getClass().getName()).toString());
-        }
-        return null;
-    }
+   @Override
+   public sprxgf spr_u201C_/* $VF was: spr“ */() {
+      return this.spr_u2026_;
+   }
 
-    private /* synthetic */ sprqfn(sprktm sprktm2) {
-        this.cfr_renamed_1 = sprktm2;
-    }
+   public static sprqfn spr_u2531__u201C_/* $VF was: spr┱“ */(Object object) {
+      if (object instanceof sprqfn) {
+         return (sprqfn)object;
+      }
 
-    static {
-        cfr_renamed_112 = new sprqfn(new sprktm(0L));
-        cfr_renamed_119 = new sprqfn(new sprktm(2L));
-        cfr_renamed_91 = new sprqfn(new sprktm(3L));
-        cfr_renamed_4 = new sprqfn(new sprktm(4L));
-        cfr_renamed_3 = new sprqfn(new sprktm(5L));
-        cfr_renamed_0 = new sprqfn(new sprktm(6L));
-        cfr_renamed_152 = new sprqfn(new sprktm(7L));
-        cfr_renamed_2 = new HashMap();
-        cfr_renamed_2.put(sprqfn.cfr_renamed_112.cfr_renamed_1, cfr_renamed_112);
-        cfr_renamed_2.put(sprqfn.cfr_renamed_119.cfr_renamed_1, cfr_renamed_119);
-        cfr_renamed_2.put(sprqfn.cfr_renamed_91.cfr_renamed_1, cfr_renamed_91);
-        cfr_renamed_2.put(sprqfn.cfr_renamed_4.cfr_renamed_1, cfr_renamed_4);
-        cfr_renamed_2.put(sprqfn.cfr_renamed_3.cfr_renamed_1, cfr_renamed_3);
-        cfr_renamed_2.put(sprqfn.cfr_renamed_0.cfr_renamed_1, cfr_renamed_0);
-        cfr_renamed_2.put(sprqfn.cfr_renamed_152.cfr_renamed_1, cfr_renamed_152);
-    }
+      if (object != null) {
+         sprqfn sprqfn;
+         if ((sprqfn = (sprqfn)spr_u203C_.get(sprktm.spr_u2531__u201C_/* $VF was: spr┱“ */(object))) != null) {
+            return sprqfn;
+         } else {
+            throw new IllegalArgumentException(
+               new StringBuilder()
+                  .insert(0, sprqry.spr_u2156__u201C_/* $VF was: spr⅖“ */("gKyK}R|\u0005}Gx@qQ2L|\u0005u@fl|VfD|Fw\r;\u001f2"))
+                  .append(object.getClass().getName())
+                  .toString()
+            );
+         }
+      } else {
+         return null;
+      }
+   }
+
+   static {
+      spr_u203C_.put(spr_u00B6_.spr_u2026_, spr_u00B6_);
+      spr_u203C_.put(spr_u201C_.spr_u2026_, spr_u201C_);
+      spr_u203C_.put(spr_u2018_.spr_u2026_, spr_u2018_);
+      spr_u203C_.put(spr_u2031_.spr_u2026_, spr_u2031_);
+      spr_u203C_.put(spr_u201D_.spr_u2026_, spr_u201D_);
+      spr_u203C_.put(spr_u2020_.spr_u2026_, spr_u2020_);
+      spr_u203C_.put(spr_u2019_.spr_u2026_, spr_u2019_);
+   }
 }
-

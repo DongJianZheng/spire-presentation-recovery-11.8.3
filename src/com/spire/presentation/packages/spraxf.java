@@ -1,37 +1,28 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprgye;
-import com.spire.presentation.packages.sprgzf;
-import com.spire.presentation.packages.sprii;
-import com.spire.presentation.packages.spriyf;
-import com.spire.presentation.packages.sprsil;
-import com.spire.presentation.packages.sprtcg;
-import com.spire.presentation.packages.spruzf;
 import java.security.SecureRandom;
 
-public class spraxf
-implements sprii {
-    public sprtcg cfr_renamed_4;
+public class spraxf implements sprii {
+   public sprtcg spr_u2031_;
 
-    @Override
-    public sprsil cfr_renamed_1223() {
-        spraxf spraxf2 = this;
-        SecureRandom secureRandom = spraxf2.cfr_renamed_4.cfr_renamed_1295();
-        byte[] byArray = new byte[16];
-        secureRandom.nextBytes(byArray);
-        sprgzf sprgzf2 = spraxf2.cfr_renamed_4.cfr_renamed_284().cfr_renamed_6467();
-        byte[] byArray2 = new byte[sprgzf2.cfr_renamed_1186()];
-        secureRandom.nextBytes(byArray2);
-        spriyf spriyf2 = spruzf.cfr_renamed_6490(sprgzf2, this.cfr_renamed_4.cfr_renamed_284().cfr_renamed_6489(), 0, byArray, byArray2);
-        return new sprsil(spriyf2.cfr_renamed_1157(), spriyf2);
-    }
+   @Override
+   public sprsil spr_u2503_/* $VF was: spr┃ */() {
+      SecureRandom securerandom = this.spr_u2031_.spr_u257D__u2046_/* $VF was: spr╽⁆ */();
+      byte[] abyte2 = new byte[16];
+      boolean flag = true;
+      byte[] abyte = abyte2;
+      securerandom.nextBytes(abyte);
+      sprgzf sprgzf = this.spr_u2031_.spr_u25D1_/* $VF was: spr◑ */().spr_u3004__u224B_/* $VF was: spr〄≋ */();
+      abyte2 = new byte[sprgzf.spr_u21AE__u2042_/* $VF was: spr↮⁂ */()];
+      flag = true;
+      byte[] abyte1 = abyte2;
+      securerandom.nextBytes(abyte1);
+      spriyf spriyf = spruzf.spr_u2533__u224B_/* $VF was: spr┳≋ */(sprgzf, this.spr_u2031_.spr_u25D1_/* $VF was: spr◑ */().spr_u2592__u224B_/* $VF was: spr▒≋ */(), 0, abyte, abyte1);
+      return new sprsil(spriyf.spr_u2157_/* $VF was: spr⅗ */(), spriyf);
+   }
 
-    @Override
-    public void cfr_renamed_5536(sprgye arg0) {
-        this.cfr_renamed_4 = (sprtcg)arg0;
-    }
+   @Override
+   public void spr_u253A_/* $VF was: spr┺ */(sprgye sprgye) {
+      this.spr_u2031_ = (sprtcg)sprgye;
+   }
 }
-

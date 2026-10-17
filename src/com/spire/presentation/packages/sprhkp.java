@@ -1,42 +1,29 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.spreen;
-import com.spire.presentation.packages.spriep;
-import com.spire.presentation.packages.sprpdja;
-import com.spire.presentation.packages.sprtea;
-
 @sprtea
-public class sprhkp
-extends spriep {
-    private byte[] cfr_renamed_4;
+public class sprhkp extends spriep {
+   private byte[] spr_u2031_;
 
-    @Override
-    public boolean cfr_renamed_18488() {
-        return this.cfr_renamed_2609() != null;
-    }
+   @Override
+   public boolean spr_u2449__u251F_/* $VF was: spr⑉┟ */() {
+      return this.spr_u2534__u00AE_/* $VF was: spr┴® */() != null;
+   }
 
-    @Override
-    public int cfr_renamed_2773() {
-        if (!this.cfr_renamed_18488()) {
-            return 0;
-        }
-        return this.cfr_renamed_2609().length;
-    }
+   @Override
+   public int spr_u252F__u2013_/* $VF was: spr┯– */() {
+      return !this.spr_u2449__u251F_/* $VF was: spr⑉┟ */() ? 0 : this.spr_u2534__u00AE_/* $VF was: spr┴® */().length;
+   }
 
-    public sprhkp(byte[] byArray) {
-        this.cfr_renamed_4 = byArray;
-    }
+   public sprhkp(byte[] abyte) {
+      this.spr_u2031_ = abyte;
+   }
 
-    public byte[] cfr_renamed_2609() {
-        return this.cfr_renamed_4;
-    }
+   public byte[] spr_u2534__u00AE_/* $VF was: spr┴® */() {
+      return this.spr_u2031_;
+   }
 
-    @Override
-    public spreen cfr_renamed_15071() {
-        return new sprpdja(this.cfr_renamed_2609());
-    }
+   @Override
+   public spreen spr_u21C7__u251F_/* $VF was: spr⇇┟ */() {
+      return new sprpdja(this.spr_u2534__u00AE_/* $VF was: spr┴® */());
+   }
 }
-

@@ -1,32 +1,24 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprqrq;
-
 public final class sprnwb {
-    private static final Class cfr_renamed_4 = sprnwb.cfr_renamed_2406(sprqrq.cfr_renamed_9("\u001fj\u0003j\r%\u0016y\f{\u0001d[x\u0005n\u0016%2H8[\u0014y\u0014f\u0010\u007f\u0010y&{\u0010h"));
+   private static final Class spr_u2031_ = spr_u2121__u00A9_/* $VF was: spr℡© */(
+      sprqrq.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u001fj\u0003j\r%\u0016y\f{\u0001d[x\u0005n\u0016%2H8[\u0014y\u0014f\u0010\u007f\u0010y&{\u0010h")
+   );
 
-    /*
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    private static /* synthetic */ Class cfr_renamed_2406(String arg0) {
-        try {
-            return sprnwb.class.getClassLoader().loadClass(arg0);
-        }
-        catch (Exception exception) {
-            return null;
-        }
-    }
+   
+       public static /* synthetic */ Class spr_u2584__u2022_() {
+           return spr_u2031_;
+       }
 
-    public static /* synthetic */ Class cfr_renamed_2413() {
-        return cfr_renamed_4;
-    }
-
-    private /* synthetic */ sprnwb() {
-    }
+   private static java.lang.Class spr_u2121__u00A9_(java.lang.String arg0) {
+      try {
+         java.lang.Class recoveredValue0 = com.spire.presentation.packages.sprnwb.class;
+         java.lang.ClassLoader recoveredValue1 = ((java.lang.Class)(recoveredValue0)).getClassLoader();
+         java.lang.Class recoveredValue2 = ((java.lang.ClassLoader)(recoveredValue1)).loadClass((java.lang.String)(arg0));
+         java.lang.Class recoveredValue3 = recoveredValue2;
+         return (java.lang.Class)(recoveredValue3);
+      } catch (java.lang.Exception recoveredValue4) {
+         return (java.lang.Class)(null);
+      }
+   }
 }
-

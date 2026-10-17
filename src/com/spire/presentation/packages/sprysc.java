@@ -1,24 +1,18 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprtuc;
 import java.security.NoSuchAlgorithmException;
 import java.security.NoSuchProviderException;
 import java.security.Signature;
 
-public class sprysc
-extends sprtuc {
-    private final String cfr_renamed_4;
+public class sprysc extends sprtuc {
+   private final String spr_u2031_;
 
-    @Override
-    public Signature cfr_renamed_1539(String arg0) throws NoSuchProviderException, NoSuchAlgorithmException {
-        return Signature.getInstance(arg0, this.cfr_renamed_4);
-    }
+   @Override
+   public Signature spr_u2588__uFEFF__u2014_/* $VF was: spr█﻿— */(String s) throws NoSuchProviderException, NoSuchAlgorithmException {
+      return Signature.getInstance(s, this.spr_u2031_);
+   }
 
-    public sprysc(String string) {
-        this.cfr_renamed_4 = string;
-    }
+   public sprysc(String s) {
+      this.spr_u2031_ = s;
+   }
 }
-

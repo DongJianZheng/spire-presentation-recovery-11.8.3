@@ -1,0 +1,16 @@
+{
+  "status": "PASS",
+  "exit": 0,
+  "stdout": "PASS cases=10056 origin=file:/Users/lifengyuan/Documents/ai/spire-pptx/recovery-work/analysis/runtime-metadata-r3551/restored/\n",
+  "stderr": "",
+  "command": [
+    "/opt/homebrew/opt/openjdk@26/bin/java",
+    "-cp",
+    "/Users/lifengyuan/Documents/ai/spire-pptx/recovery-work/analysis/little-endian-vectors-r3557/tools",
+    "LE",
+    "/Users/lifengyuan/Documents/ai/spire/doc-recovery-idea/presentation-recovery-11.8.3/input/spire.presentation-11.8.3.jar",
+    "/Users/lifengyuan/Documents/ai/spire-pptx/recovery-work/analysis/runtime-metadata-r3551/restored",
+    "/Users/lifengyuan/Documents/ai/spire-pptx/recovery-work/analysis/reference-resources-r1666/resource-root"
+  ],
+  "scope": "10000 seeded signed-long/offset/width0..10 original and independent arithmetic little-endian checks;56boundarycases comparebytes/exceptionclass+message;source-only isolatedloader"
+}

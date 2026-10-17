@@ -1,46 +1,44 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprkra;
-import com.spire.presentation.packages.sprlqe;
-import com.spire.presentation.packages.sprvva;
-import com.spire.presentation.packages.sprxue;
+public class spreje extends sprkra {
+   public sprxue spr_u2031_;
 
-public class spreje
-extends sprkra {
-    public sprxue cfr_renamed_4;
+   
 
-    /*
-     * WARNING - void declaration
-     */
-    public spreje(byte[] byArray) {
-        this(new sprlqe((byte[])arg0));
-        void arg0;
-    }
+   public static com.spire.presentation.packages.spreje spr_u2531__u201C_(java.lang.Object arg0) {
+      boolean recoveredValue0 = (arg0 instanceof com.spire.presentation.packages.spreje);
+      if ((recoveredValue0 ? 1 : 0) == 0) {
+         if (arg0 == null) {
+            return (com.spire.presentation.packages.spreje)(null);
+         } else {
+            com.spire.presentation.packages.spreje recoveredValue3 = new com.spire.presentation.packages.spreje((com.spire.presentation.packages.sprxue)((com.spire.presentation.packages.sprxue.spr_u2531__u201C_((java.lang.Object)(arg0)))));
+            return (com.spire.presentation.packages.spreje)(recoveredValue3);
+         }
+      } else {
+         com.spire.presentation.packages.spreje recoveredValue4 = (com.spire.presentation.packages.spreje)(arg0);
+         return (com.spire.presentation.packages.spreje)(recoveredValue4);
+      }
+   }
 
-    public static spreje cfr_renamed_23(Object arg0) {
-        if (arg0 instanceof spreje) {
-            return (spreje)arg0;
-        }
-        if (arg0 != null) {
-            return new spreje(sprxue.cfr_renamed_23(arg0));
-        }
-        return null;
-    }
+   @Override
+   public sprvva spr_u201C_/* $VF was: spr“ */() {
+      return this.spr_u2031_;
+   }
 
-    @Override
-    public sprvva cfr_renamed_119() {
-        return this.cfr_renamed_4;
-    }
+   public sprxue spr_u2540_/* $VF was: spr╀ */() {
+      return this.spr_u2031_;
+   }
 
-    public sprxue cfr_renamed_97() {
-        return this.cfr_renamed_4;
-    }
 
-    private /* synthetic */ spreje(sprxue sprxue2) {
-        this.cfr_renamed_4 = sprxue2;
-    }
+   public spreje(byte[] arg0) {
+      com.spire.presentation.packages.sprlqe recoveredValue1 = new com.spire.presentation.packages.sprlqe((byte[])(arg0));
+      this((com.spire.presentation.packages.sprxue)(recoveredValue1));
+      return;
+   }
+
+   private spreje(com.spire.presentation.packages.sprxue arg0) {
+      super();
+      this.spr_u2031_ = arg0;
+      return;
+   }
 }
-

@@ -1,90 +1,92 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprbrg;
-import com.spire.presentation.packages.sprczl;
-import com.spire.presentation.packages.sprdmo;
-import com.spire.presentation.packages.sprebh;
-import com.spire.presentation.packages.spriyg;
-import com.spire.presentation.packages.sprmah;
-import com.spire.presentation.packages.sprmwg;
-import com.spire.presentation.packages.sprmxg;
-import com.spire.presentation.packages.sprpzl;
-import com.spire.presentation.packages.sprqrg;
-import com.spire.presentation.packages.sprrk;
-import com.spire.presentation.packages.sprsci;
-import com.spire.presentation.packages.sprssg;
-import com.spire.presentation.packages.sprsxg;
-import com.spire.presentation.packages.sprtbh;
-import com.spire.presentation.packages.sprtgba;
-import com.spire.presentation.packages.sprvbh;
-import com.spire.presentation.packages.sprzyg;
 import java.io.ByteArrayInputStream;
 import java.io.FileInputStream;
 import java.io.FileOutputStream;
+import java.io.PrintStream;
 import java.security.Security;
 import java.util.Iterator;
 
 public class sprcug {
-    public static void main(String[] arg0) throws Exception {
-        Security.addProvider(new sprsci());
-        if (arg0.length == 1) {
-            sprtbh sprtbh2 = new sprtbh(sprmxg.cfr_renamed_7556(new FileInputStream(arg0[0])), (sprrk)new sprmwg());
-            sprvbh sprvbh2 = sprtbh2.cfr_renamed_1157();
-            Iterator<sprzyg> iterator = sprvbh2.cfr_renamed_7808(31);
-            while (iterator.hasNext()) {
-                int n;
-                sprzyg sprzyg2 = iterator.next();
-                System.out.println(new StringBuilder().insert(0, sprtgba.cfr_renamed_9("o([/]5I3YaX H$\u001c(O{\u001c")).append(sprzyg2.cfr_renamed_7677().cfr_renamed_7604()).toString());
-                sprpzl[] sprpzlArray = sprzyg2.cfr_renamed_7677().cfr_renamed_7612();
-                int n2 = n = 0;
-                while (n2 < sprpzlArray.length) {
-                    StringBuilder stringBuilder = new StringBuilder().insert(0, sprdmo.cfr_renamed_9("1R\u0002S\u0013\u001d9R\u0003\\\u0003T\u0018SWS\u0016P\u0012YW\u001a")).append(sprpzlArray[n].cfr_renamed_7626()).append(sprtgba.cfr_renamed_9("f\u001c6U5Ta_.R5Y/Ha\u001b")).append(sprpzlArray[n].cfr_renamed_8079());
-                    System.out.println(stringBuilder.append(sprdmo.cfr_renamed_9("P\u0013")).toString());
-                    n2 = ++n;
-                }
-            }
-        } else {
-            if (arg0.length == 5) {
-                sprtbh sprtbh3;
-                sprbrg sprbrg2 = new sprbrg(sprmxg.cfr_renamed_7556(new FileInputStream(arg0[0])), (sprrk)new sprmwg());
-                String string = arg0[1];
-                sprtbh sprtbh4 = new sprtbh(sprmxg.cfr_renamed_7556(new FileInputStream(arg0[2])), (sprrk)new sprmwg());
-                String string2 = arg0[3];
-                String string3 = arg0[4];
-                sprtbh4 = sprtbh3 = new sprtbh(new ByteArrayInputStream(sprcug.cfr_renamed_8080(sprbrg2.cfr_renamed_7711(), string, sprtbh4.cfr_renamed_1157(), string2, string3)), (sprrk)new sprmwg());
-                sprczl sprczl2 = new sprczl(new FileOutputStream(sprtgba.cfr_renamed_9("o([/Y%w$Eo]2_")));
-                sprtbh3.cfr_renamed_2623(sprczl2);
-                sprczl sprczl3 = sprczl2;
-                sprczl3.flush();
-                sprczl3.close();
-                return;
-            }
-            System.err.println(sprdmo.cfr_renamed_9("\u0002N\u0016Z\u0012\u0007Wy\u001eO\u0012^\u0003v\u0012D$T\u0010S\u0016I\u0002O\u0012\u001d\u0004X\u0014O\u0012I<X\u000e{\u001eQ\u0012\u001d\u0004X\u0014O\u0012I<X\u000em\u0016N\u0004\u001d\u0007H\u0015Q\u001e^<X\u000e{\u001eQ\u0012\u0015\u001cX\u000e\u001d\u0003RW_\u0012\u001d\u0004T\u0010S\u0012Y^\u001d9R\u0003\\\u0003T\u0018S9\\\u001aXWs\u0018I\u0016I\u001eR\u0019k\u0016Q\u0002X"));
-            System.err.println(sprtgba.cfr_renamed_9(".N{\u001c\u0005U3Y\"H\nY8o([/]5I3YaO([/Y%l4^-U\"w$E\u0007U-Y"));
-        }
-    }
+   public static void main(String[] astring) throws Exception {
+      Security.addProvider(new sprsci());
+      if (astring.length == 1) {
+         Iterator iterator = new sprtbh(sprmxg.spr_u250D__u232B_/* $VF was: spr┍⌫ */(new FileInputStream(astring[0])), new sprmwg())
+            .spr_u2157_/* $VF was: spr⅗ */()
+            .spr_u2545__u232B_/* $VF was: spr╅⌫ */(31);
 
-    /*
-     * WARNING - void declaration
-     */
-    private static /* synthetic */ byte[] cfr_renamed_8080(spriyg spriyg2, String string, sprvbh sprvbh2, String string2, String string3) throws Exception {
-        void arg2;
-        void arg4;
-        void arg3;
-        void arg1;
-        spriyg arg0;
-        sprmah sprmah2 = arg0.cfr_renamed_7744(new sprqrg().cfr_renamed_1499("BC").cfr_renamed_1480(arg1.toCharArray()));
-        sprssg sprssg2 = new sprssg(new sprebh(arg0.cfr_renamed_1157().cfr_renamed_593(), 2).cfr_renamed_1499("BC"));
-        sprssg2.cfr_renamed_7538(31, sprmah2);
-        sprsxg sprsxg2 = new sprsxg();
-        boolean bl = true;
-        sprsxg sprsxg3 = sprsxg2;
-        sprsxg3.cfr_renamed_7642(true, bl, (String)arg3, (String)arg4);
-        sprssg2.cfr_renamed_7666(sprsxg3.cfr_renamed_31());
-        return sprvbh.cfr_renamed_7805((sprvbh)arg2, sprssg2.cfr_renamed_31()).cfr_renamed_91();
-    }
+         while (iterator.hasNext()) {
+            sprzyg sprzyg = (sprzyg)iterator.next();
+            System.out
+               .println(
+                  new StringBuilder()
+                     .insert(0, sprtgba.spr_u2156__u201C_/* $VF was: spr⅖“ */("o([/]5I3YaX H$\u001c(O{\u001c"))
+                     .append(sprzyg.spr_u2339__u232C_/* $VF was: spr⌹⌬ */().spr_u215F__u232B_/* $VF was: spr⅟⌫ */())
+                     .toString()
+               );
+            sprpzl[] asprpzl = sprzyg.spr_u2339__u232C_/* $VF was: spr⌹⌬ */().spr_u25A5__u232C_/* $VF was: spr▥⌬ */();
+
+            int i;
+            for (int j = i = 0; j < asprpzl.length; j = i) {
+               PrintStream printstream = System.out;
+               StringBuilder stringbuilder = new StringBuilder()
+                  .insert(0, sprdmo.spr_u2156__u201C_/* $VF was: spr⅖“ */("1R\u0002S\u0013\u001d9R\u0003\\\u0003T\u0018SWS\u0016P\u0012YW\u001a"))
+                  .append(asprpzl[i].spr_u224B__u2476_/* $VF was: spr≋⑶ */())
+                  .append(sprtgba.spr_u2156__u201C_/* $VF was: spr⅖“ */("f\u001c6U5Ta_.R5Y/Ha\u001b"))
+                  .append(asprpzl[i].spr_u2031__u2476_/* $VF was: spr‱⑶ */());
+               String s3 = sprdmo.spr_u2156__u201C_/* $VF was: spr⅖“ */("P\u0013");
+               i++;
+               printstream.println(stringbuilder.append(s3).toString());
+            }
+         }
+      } else {
+         if (astring.length == 5) {
+            sprbrg sprbrg = new sprbrg(sprmxg.spr_u250D__u232B_/* $VF was: spr┍⌫ */(new FileInputStream(astring[0])), new sprmwg());
+            String s = astring[1];
+            sprtbh sprtbh = new sprtbh(sprmxg.spr_u250D__u232B_/* $VF was: spr┍⌫ */(new FileInputStream(astring[2])), new sprmwg());
+            String s1 = astring[3];
+            String s2 = astring[4];
+            sprczl sprczl;
+            new sprtbh(
+                  new ByteArrayInputStream(spr_u2525__u2326_/* $VF was: spr┥⌦ */(sprbrg.spr_u322D__u20DF__u2326_/* $VF was: spr㈭⃟⌦ */(), s, sprtbh.spr_u2157_/* $VF was: spr⅗ */(), s1, s2)),
+                  new sprmwg()
+               )
+               .spr_u251C__u2023_/* $VF was: spr├‣ */(sprczl = new sprczl(new FileOutputStream(sprtgba.spr_u2156__u201C_/* $VF was: spr⅖“ */("o([/Y%w$Eo]2_"))));
+            sprczl.flush();
+            sprczl.close();
+            return;
+         }
+
+         System.err
+            .println(
+               sprdmo.spr_u2156__u201C_/* $VF was: spr⅖“ */(
+                  "\u0002N\u0016Z\u0012\u0007Wy\u001eO\u0012^\u0003v\u0012D$T\u0010S\u0016I\u0002O\u0012\u001d\u0004X\u0014O\u0012I<X\u000e{\u001eQ\u0012\u001d\u0004X\u0014O\u0012I<X\u000em\u0016N\u0004\u001d\u0007H\u0015Q\u001e^<X\u000e{\u001eQ\u0012\u0015\u001cX\u000e\u001d\u0003RW_\u0012\u001d\u0004T\u0010S\u0012Y^\u001d9R\u0003\\\u0003T\u0018S9\\\u001aXWs\u0018I\u0016I\u001eR\u0019k\u0016Q\u0002X"
+               )
+            );
+         System.err.println(sprtgba.spr_u2156__u201C_/* $VF was: spr⅖“ */(".N{\u001c\u0005U3Y\"H\nY8o([/]5I3YaO([/Y%l4^-U\"w$E\u0007U-Y"));
+      }
+   }
+
+   private static byte[] spr_u2525__u2326_(com.spire.presentation.packages.spriyg arg0, java.lang.String arg1, com.spire.presentation.packages.sprvbh arg2, java.lang.String arg3, java.lang.String arg4) throws java.lang.Exception {
+      com.spire.presentation.packages.sprqrg recoveredValue1 = new com.spire.presentation.packages.sprqrg();
+      java.lang.String recoveredValue2 = "BC";
+      com.spire.presentation.packages.sprqrg recoveredValue3 = ((com.spire.presentation.packages.sprqrg)(recoveredValue1)).spr_u253B__u2042_((java.lang.String)(recoveredValue2));
+      char[] recoveredValue4 = ((java.lang.String)(arg1)).toCharArray();
+      com.spire.presentation.packages.sprgwg recoveredValue5 = ((com.spire.presentation.packages.sprqrg)(recoveredValue3)).spr_u2513_((char[])(recoveredValue4));
+      com.spire.presentation.packages.sprmah recoveredValue6 = ((com.spire.presentation.packages.spriyg)(arg0)).spr_u2013__u232C_((com.spire.presentation.packages.sprgwg)(recoveredValue5));
+      com.spire.presentation.packages.sprmah recoveredValue7 = recoveredValue6;
+      com.spire.presentation.packages.sprssg recoveredValue15 = new com.spire.presentation.packages.sprssg((com.spire.presentation.packages.sprtm)((((com.spire.presentation.packages.sprebh)((new com.spire.presentation.packages.sprebh((int)((((com.spire.presentation.packages.sprvbh)((((com.spire.presentation.packages.spriyg)(arg0)).spr_u2157_()))).spr_u250F_())), (int)(2))))).spr_u253B__u2042_((java.lang.String)(("BC"))))));
+      com.spire.presentation.packages.sprssg recoveredValue16 = recoveredValue15;
+      ((com.spire.presentation.packages.sprssg)(recoveredValue15)).spr_u251C__u232B_((int)(31), (com.spire.presentation.packages.sprmah)(recoveredValue7));
+      com.spire.presentation.packages.sprsxg recoveredValue18 = new com.spire.presentation.packages.sprsxg();
+      com.spire.presentation.packages.sprsxg recoveredValue19 = recoveredValue18;
+      int recoveredValue20 = 1;
+      ((com.spire.presentation.packages.sprsxg)(recoveredValue19)).spr_u2501__u232C_((boolean)(((1 & 1) != 0)), (boolean)(((recoveredValue20 & 1) != 0)), (java.lang.String)(arg3), (java.lang.String)(arg4));
+      com.spire.presentation.packages.sprhzg recoveredValue21 = ((com.spire.presentation.packages.sprsxg)(recoveredValue19)).spr_u2023_();
+      ((com.spire.presentation.packages.sprssg)(recoveredValue15)).spr_u2511__u232C_((com.spire.presentation.packages.sprhzg)(recoveredValue21));
+      com.spire.presentation.packages.sprzyg recoveredValue22 = ((com.spire.presentation.packages.sprssg)(recoveredValue16)).spr_u2023_();
+      com.spire.presentation.packages.sprvbh recoveredValue23 = com.spire.presentation.packages.sprvbh.spr_u2504__u232C_((com.spire.presentation.packages.sprvbh)(arg2), (com.spire.presentation.packages.sprzyg)(recoveredValue22));
+      byte[] recoveredValue24 = ((com.spire.presentation.packages.sprvbh)(recoveredValue23)).spr_u2018_();
+      return (byte[])(recoveredValue24);
+   }
 }
-

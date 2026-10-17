@@ -1,34 +1,27 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprdjl;
-import com.spire.presentation.packages.sprnbm;
-import com.spire.presentation.packages.sproul;
 import java.math.BigInteger;
 import java.security.cert.X509Certificate;
 import javax.security.auth.x500.X500Principal;
 
-public class sprubl
-extends sprdjl {
-    public sprubl(X500Principal arg0, BigInteger arg1, byte[] arg2) {
-        super(sprubl.cfr_renamed_124(arg0), arg1, arg2);
-    }
+public class sprubl extends sprdjl {
+   public sprubl(X500Principal x500principal, BigInteger biginteger, byte[] abyte) {
+      super(spr_u215C__u201C_/* $VF was: spr⅜“ */(x500principal), biginteger, abyte);
+   }
 
-    public sprubl(X500Principal arg0, BigInteger arg1) {
-        super(sprubl.cfr_renamed_124(arg0), arg1);
-    }
+   public sprubl(X500Principal x500principal, BigInteger biginteger) {
+      super(spr_u215C__u201C_/* $VF was: spr⅜“ */(x500principal), biginteger);
+   }
 
-    private static /* synthetic */ sprnbm cfr_renamed_124(X500Principal arg0) {
-        if (arg0 == null) {
-            return null;
-        }
-        return sprnbm.cfr_renamed_23(arg0.getEncoded());
-    }
+   public sprubl(X509Certificate x509certificate) {
+      super(
+         spr_u215C__u201C_/* $VF was: spr⅜“ */(x509certificate.getIssuerX500Principal()),
+         x509certificate.getSerialNumber(),
+         sproul.spr_u2530__u21A1_/* $VF was: spr┰↡ */(x509certificate)
+      );
+   }
 
-    public sprubl(X509Certificate arg0) {
-        super(sprubl.cfr_renamed_124(arg0.getIssuerX500Principal()), arg0.getSerialNumber(), sproul.cfr_renamed_4044(arg0));
-    }
+   private static sprnbm spr_u215C__u201C_(X500Principal arg0) {
+      return arg0 == null ? null : sprnbm.spr_u2531__u201C_(arg0.getEncoded());
+   }
 }
-

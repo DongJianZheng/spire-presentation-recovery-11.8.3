@@ -1,10 +1,9 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
+
 
 import com.spire.presentation.packages.sprarj;
 import com.spire.presentation.packages.sprask;
+import com.spire.presentation.packages.sprgye;
 import com.spire.presentation.packages.sprhxk;
 import com.spire.presentation.packages.sprinj;
 import com.spire.presentation.packages.spriyk;
@@ -17,68 +16,64 @@ import com.spire.presentation.packages.sprvnj;
 import com.spire.presentation.packages.sprybl;
 import com.spire.presentation.packages.spryxh;
 import com.spire.presentation.packages.sprzrk;
+import java.security.PrivateKey;
+import java.security.PublicKey;
 import java.security.InvalidAlgorithmParameterException;
 import java.security.KeyPair;
 import java.security.KeyPairGenerator;
 import java.security.SecureRandom;
 import java.security.spec.AlgorithmParameterSpec;
 
-public class sprjlj
-extends KeyPairGenerator {
-    public SecureRandom cfr_renamed_91;
-    public spryxh cfr_renamed_0;
-    public int cfr_renamed_1;
-    public sprhxk cfr_renamed_2;
-    public boolean cfr_renamed_3;
-    public sprask cfr_renamed_4;
+public class sprjlj extends KeyPairGenerator {
+   public SecureRandom spr_u2018_;
+   public spryxh spr_u2020_;
+   public int spr_u2026_;
+   public sprhxk spr_u203C_;
+   public boolean spr_u201D_;
+   public sprask spr_u2031_ = new sprask();
 
-    /*
-     * WARNING - void declaration
-     */
-    @Override
-    public void initialize(int n, SecureRandom secureRandom) {
-        void arg0;
+   @Override
+   public void initialize(int i, SecureRandom securerandom) {
+      this.spr_u2026_ = i;
+      this.spr_u2018_ = securerandom;
+   }
+
+   @Override
+   public void initialize(AlgorithmParameterSpec algorithmparameterspec, SecureRandom securerandom) throws InvalidAlgorithmParameterException {
+      if (!(algorithmparameterspec instanceof spryxh)) {
+         throw new InvalidAlgorithmParameterException(
+            sprlui.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u001c>\u001e>\u0001:\u0018:\u001e\u007f\u0003=\u0006:\u000f+L1\u0003+L>L\u0018#\f8lXn\\\u000f\r-\r2\t+\t-?/\t<")
+         );
+      }
+
+      this.spr_u232E__u233E_/* $VF was: spr⌮⌾ */((spryxh)algorithmparameterspec, securerandom);
+   }
+
+   public sprjlj() {
+      super(sprvnj.spr_u2156__u201C_/* $VF was: spr⅖“ */("Oc[x;\u00189\u001c"));
+      this.spr_u2026_ = 1024;
+      this.spr_u2018_ = null;
+      this.spr_u201D_ = false;
+   }
+
+   @Override
+   public KeyPair generateKeyPair() {
+      if (!this.spr_u201D_) {
+         this.spr_u232E__u233E_/* $VF was: spr⌮⌾ */(new spryxh(sprqo.spr_u203C_.spr_u2539__u2018_/* $VF was: spr┹‘ */()), sprybl.spr_u21C6__uFEFF__u2014_/* $VF was: spr⇆﻿— */());
+      }
+
+      sprsil sprsil;
+      sprmtk sprmtk = (sprmtk)(sprsil = this.spr_u2031_.spr_u2503_/* $VF was: spr┃ */()).spr_u2155_/* $VF was: spr⅕ */();
+      sprzrk sprzrk = (sprzrk)sprsil.spr_u252B_/* $VF was: spr┫ */();
+      return new KeyPair(new sprinj(sprmtk, this.spr_u2020_), new sprarj(sprzrk, this.spr_u2020_));
+   }
+
+   private /* synthetic */ void spr_u232E__u233E_(spryxh arg0, SecureRandom arg1) {
+        sprmsh sprmsh2 = arg0.spr_u2506__uFEFF__u2014_();
         sprjlj sprjlj2 = this;
-        sprjlj2.cfr_renamed_1 = arg0;
-        sprjlj2.cfr_renamed_91 = secureRandom;
-    }
-
-    @Override
-    public void initialize(AlgorithmParameterSpec arg0, SecureRandom arg1) throws InvalidAlgorithmParameterException {
-        if (!(arg0 instanceof spryxh)) {
-            throw new InvalidAlgorithmParameterException(sprlui.cfr_renamed_9("\u001c>\u001e>\u0001:\u0018:\u001e\u007f\u0003=\u0006:\u000f+L1\u0003+L>L\u0018#\f8lXn\\\u000f\r-\r2\t+\t-?/\t<"));
-        }
-        this.cfr_renamed_9408((spryxh)arg0, arg1);
-    }
-
-    public sprjlj() {
-        sprjlj sprjlj2 = this;
-        super(sprvnj.cfr_renamed_9("Oc[x;\u00189\u001c"));
-        sprjlj sprjlj3 = this;
-        this.cfr_renamed_4 = new sprask();
-        this.cfr_renamed_1 = 1024;
-        sprjlj2.cfr_renamed_91 = null;
-        sprjlj2.cfr_renamed_3 = false;
-    }
-
-    private /* synthetic */ void cfr_renamed_9408(spryxh arg0, SecureRandom arg1) {
-        sprmsh sprmsh2 = arg0.cfr_renamed_130();
-        sprjlj sprjlj2 = this;
-        this.cfr_renamed_2 = new sprhxk(arg1, new spriyk(sprmsh2.cfr_renamed_1155(), sprmsh2.cfr_renamed_1604(), sprmsh2.cfr_renamed_1778()));
-        this.cfr_renamed_4.cfr_renamed_5536(this.cfr_renamed_2);
-        sprjlj2.cfr_renamed_3 = true;
-        sprjlj2.cfr_renamed_0 = arg0;
-    }
-
-    @Override
-    public KeyPair generateKeyPair() {
-        if (!this.cfr_renamed_3) {
-            this.cfr_renamed_9408(new spryxh(sprqo.cfr_renamed_2.cfr_renamed_19()), sprybl.cfr_renamed_2794());
-        }
-        sprsil sprsil2 = this.cfr_renamed_4.cfr_renamed_1223();
-        sprmtk sprmtk2 = (sprmtk)sprsil2.cfr_renamed_1224();
-        sprzrk sprzrk2 = (sprzrk)sprsil2.cfr_renamed_1225();
-        return new KeyPair(new sprinj(sprmtk2, this.cfr_renamed_0), new sprarj(sprzrk2, this.cfr_renamed_0));
+        this.spr_u203C_ = new sprhxk(arg1, new spriyk(sprmsh2.spr_u2523__u2046_(), sprmsh2.spr_u322C__u20DD_(), sprmsh2.spr_u2026__u00A9_()));
+        this.spr_u2031_.spr_u253A_((sprgye)this.spr_u203C_);
+        sprjlj2.spr_u201D_ = true;
+        sprjlj2.spr_u2020_ = arg0;
     }
 }
-

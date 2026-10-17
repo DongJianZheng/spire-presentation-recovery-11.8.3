@@ -1,15 +1,9 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.spreuh;
-
 public interface sprfk {
-    public spreuh cfr_renamed_4272(int var1);
+   spreuh spr_u2501__u2013_/* $VF was: spr━– */(int i);
 
-    public int cfr_renamed_2773();
+   int spr_u252F__u2013_/* $VF was: spr┯– */();
 
-    public spreuh cfr_renamed_8701(int var1);
+   spreuh spr_u00B6__u2013_/* $VF was: spr¶– */(int i);
 }
-

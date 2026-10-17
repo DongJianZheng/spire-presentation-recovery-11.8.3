@@ -1,43 +1,32 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprajp;
-import com.spire.presentation.packages.spravo;
-import com.spire.presentation.packages.sprtea;
-import com.spire.presentation.packages.sprujo;
-
 @sprtea
-public class sprdxo
-extends spravo {
-    private boolean cfr_renamed_4;
+public class sprdxo extends spravo {
+   private boolean spr_u2031_;
 
-    public sprdxo(sprajp sprajp2) {
-        sprdxo sprdxo2 = this;
-        sprdxo2.cfr_renamed_18365(sprajp2);
-    }
+   public sprdxo(sprajp sprajp) {
+      this.spr_u251C__u2525_/* $VF was: spr├┥ */(sprajp);
+   }
 
-    @Override
-    public String cfr_renamed_313() {
-        return this.cfr_renamed_4409().cfr_renamed_8159();
-    }
+   @Override
+   public String spr_u232D__uFEFF__u2014_/* $VF was: spr⌭﻿— */() {
+      return this.spr_u2530__u2122_/* $VF was: spr┰™ */().spr_u232E__u00AC_/* $VF was: spr⌮¬ */();
+   }
 
-    public Object cfr_renamed_18685(sprujo arg0, Object arg1) {
-        throw new UnsupportedOperationException();
-    }
+   public Object spr_u253E__u2525_/* $VF was: spr┾┥ */(sprujo sprujo, Object object) {
+      throw new UnsupportedOperationException();
+   }
 
-    @Override
-    public final void cfr_renamed_18686(sprujo arg0) {
-        throw new UnsupportedOperationException();
-    }
+   @Override
+   public final void spr_u25A5__u2525_/* $VF was: spr▥┥ */(sprujo sprujo) {
+      throw new UnsupportedOperationException();
+   }
 
-    public boolean cfr_renamed_18687() {
-        return this.cfr_renamed_4;
-    }
+   public boolean spr_u2528__u251E_/* $VF was: spr┨┞ */() {
+      return this.spr_u2031_;
+   }
 
-    public void cfr_renamed_18688(boolean arg0) {
-        this.cfr_renamed_4 = arg0;
-    }
+   public void spr_u2510__u2525_/* $VF was: spr┐┥ */(boolean i) {
+      this.spr_u2031_ = (boolean)i;
+   }
 }
-

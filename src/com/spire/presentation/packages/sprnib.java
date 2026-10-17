@@ -1,26 +1,24 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprdob;
+/** @deprecated */
+public class sprnib extends sprdob {
+   /** @deprecated */
+   public sprnib(byte[] abyte) {
+      super(abyte);
+   }
 
-public class sprnib
-extends sprdob {
-    public sprnib(byte[] arg0) {
-        super(arg0);
-    }
+   /** @deprecated */
+   public sprnib(String s) {
+      super(s);
+   }
 
-    public sprnib(String arg0) {
-        super(arg0);
-    }
+   /** @deprecated */
+   public sprnib(byte[] abyte, byte[] abyte1) {
+      super(abyte, abyte1);
+   }
 
-    public sprnib(byte[] arg0, byte[] arg1) {
-        super(arg0, arg1);
-    }
-
-    public sprnib(String arg0, byte[] arg1) {
-        super(arg0, arg1);
-    }
+   /** @deprecated */
+   public sprnib(String s, byte[] abyte) {
+      super(s, abyte);
+   }
 }
-

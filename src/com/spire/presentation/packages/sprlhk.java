@@ -1,137 +1,101 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprdv;
-import com.spire.presentation.packages.sprry;
-import com.spire.presentation.packages.sprumk;
-import com.spire.presentation.packages.sprwj;
 import java.security.SecureRandom;
 
-public class sprlhk
-extends SecureRandom {
-    private final boolean cfr_renamed_0;
-    private final sprwj cfr_renamed_1;
-    private final SecureRandom cfr_renamed_2;
-    private final sprry cfr_renamed_3;
-    private sprdv cfr_renamed_4;
+public class sprlhk extends SecureRandom {
+   private final boolean spr_u2020_;
+   private final sprwj spr_u2026_;
+   private final SecureRandom spr_u203C_;
+   private final sprry spr_u201D_;
+   private sprdv spr_u2031_;
 
-    /*
-     * WARNING - Removed try catching itself - possible behaviour change.
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    @Override
-    public void nextBytes(byte[] arg0) {
-        sprlhk sprlhk2 = this;
-        synchronized (sprlhk2) {
-            if (this.cfr_renamed_4 == null) {
-                this.cfr_renamed_4 = this.cfr_renamed_3.cfr_renamed_9961(this.cfr_renamed_1);
-            }
-            if (this.cfr_renamed_4.cfr_renamed_3298(arg0, null, this.cfr_renamed_0) < 0) {
-                sprlhk sprlhk3 = this;
-                sprlhk3.cfr_renamed_4.cfr_renamed_3299(null);
-                sprlhk3.cfr_renamed_4.cfr_renamed_3298(arg0, null, this.cfr_renamed_0);
-            }
-            return;
-        }
-    }
+   @Override
+   public void nextBytes(byte[] abyte) {
+      synchronized (this) {
+         if (this.spr_u2031_ == null) {
+            this.spr_u2031_ = this.spr_u201D_.spr_u2019__u00AC_/* $VF was: spr’¬ */(this.spr_u2026_);
+         }
 
-    /*
-     * WARNING - Removed try catching itself - possible behaviour change.
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    @Override
-    public void setSeed(long arg0) {
-        sprlhk sprlhk2 = this;
-        synchronized (sprlhk2) {
-            if (this.cfr_renamed_2 != null) {
-                this.cfr_renamed_2.setSeed(arg0);
-            }
-            return;
-        }
-    }
+         if (this.spr_u2031_.spr_u2554_/* $VF was: spr╔ */(abyte, null, this.spr_u2020_) < 0) {
+            this.spr_u2031_.spr_u233C__uFEFF__u2014_/* $VF was: spr⌼﻿— */(null);
+            this.spr_u2031_.spr_u2554_/* $VF was: spr╔ */(abyte, null, this.spr_u2020_);
+         }
+      }
+   }
 
-    @Override
-    public byte[] generateSeed(int arg0) {
-        return sprumk.cfr_renamed_9951(this.cfr_renamed_1, arg0);
-    }
+   @Override
+   public void setSeed(long i) {
+      synchronized (this) {
+         if (this.spr_u203C_ != null) {
+            this.spr_u203C_.setSeed(i);
+         }
+      }
+   }
 
-    /*
-     * WARNING - Removed try catching itself - possible behaviour change.
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    @Override
-    public void setSeed(byte[] arg0) {
-        sprlhk sprlhk2 = this;
-        synchronized (sprlhk2) {
-            if (this.cfr_renamed_2 != null) {
-                this.cfr_renamed_2.setSeed(arg0);
-            }
-            return;
-        }
-    }
+   @Override
+   public byte[] generateSeed(int i) {
+      return sprumk.spr_u2526__u2444_/* $VF was: spr┦⑄ */(this.spr_u2026_, i);
+   }
 
-    public static String cfr_renamed_9(String s) {
-        int n = s.length();
-        int n2 = n - 1;
-        char[] cArray = new char[n];
-        int n3 = 4 << 3;
-        int cfr_ignored_0 = 4 << 4 ^ (3 << 2 ^ 1);
-        int n4 = n2;
-        int n5 = 1 << 3 ^ 5;
-        while (n4 >= 0) {
-            int n6 = n2--;
-            cArray[n6] = (char)(s.charAt(n6) ^ n5);
-            if (n2 < 0) break;
-            int n7 = n2--;
-            cArray[n7] = (char)(s.charAt(n7) ^ n3);
-            n4 = n2;
-        }
-        return new String(cArray);
-    }
+   @Override
+   public void setSeed(byte[] abyte) {
+      synchronized (this) {
+         if (this.spr_u203C_ != null) {
+            this.spr_u203C_.setSeed(abyte);
+         }
+      }
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprlhk(SecureRandom secureRandom, sprwj sprwj2, sprry sprry2, boolean bl) {
-        void arg2;
-        void arg1;
-        void arg0;
-        sprlhk sprlhk2 = this;
-        sprlhk sprlhk3 = this;
-        sprlhk3.cfr_renamed_2 = arg0;
-        sprlhk3.cfr_renamed_1 = arg1;
-        sprlhk2.cfr_renamed_3 = arg2;
-        sprlhk2.cfr_renamed_0 = bl;
-    }
+   public static String spr_u2156__u201C_/* $VF was: spr⅖“ */(String s) {
+      int j1 = 4 << 4 ^ 3 << 2 ^ 1;
+      int k1 = 1 << 3 ^ 5;
+      int l1 = 4 << 3;
+      int i2 = s.length();
+      char[] achar1 = new char[i2];
+      boolean flag = true;
+      int j;
+      int l = j = i2 - 1;
+      char[] achar = achar1;
+      int k = l1;
+      j1 = l;
+      int i = k1;
 
-    @Override
-    public String getAlgorithm() {
-        return this.cfr_renamed_3.cfr_renamed_593();
-    }
+      while (j1 >= 0) {
+         k1 = j;
+         int i1 = s.charAt(j);
+         j--;
+         achar[k1] = (char)(i1 ^ i);
+         if (j < 0) {
+            break;
+         }
 
-    /*
-     * WARNING - Removed try catching itself - possible behaviour change.
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    public void cfr_renamed_3299(byte[] arg0) {
-        sprlhk sprlhk2 = this;
-        synchronized (sprlhk2) {
-            if (this.cfr_renamed_4 == null) {
-                this.cfr_renamed_4 = this.cfr_renamed_3.cfr_renamed_9961(this.cfr_renamed_1);
-            }
-            this.cfr_renamed_4.cfr_renamed_3299(arg0);
-            return;
-        }
-    }
+         i1 = j--;
+         achar[i1] = (char)(s.charAt(i1) ^ k);
+         j1 = j;
+      }
+
+      return new String(achar);
+   }
+
+   public sprlhk(SecureRandom securerandom, sprwj sprwj, sprry sprry, boolean i) {
+      this.spr_u203C_ = securerandom;
+      this.spr_u2026_ = sprwj;
+      this.spr_u201D_ = sprry;
+      this.spr_u2020_ = (boolean)i;
+   }
+
+   @Override
+   public String getAlgorithm() {
+      return this.spr_u201D_.spr_u250F_/* $VF was: spr┏ */();
+   }
+
+   public void spr_u233C__uFEFF__u2014_/* $VF was: spr⌼﻿— */(byte[] abyte) {
+      synchronized (this) {
+         if (this.spr_u2031_ == null) {
+            this.spr_u2031_ = this.spr_u201D_.spr_u2019__u00AC_/* $VF was: spr’¬ */(this.spr_u2026_);
+         }
+
+         this.spr_u2031_.spr_u233C__uFEFF__u2014_/* $VF was: spr⌼﻿— */(abyte);
+      }
+   }
 }
-

@@ -1,35 +1,40 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.spregh;
-import com.spire.presentation.packages.sprjfh;
-import com.spire.presentation.packages.sprktm;
-import com.spire.presentation.packages.sprszm;
+public class sprxjh extends spregh {
+   
 
-public class sprxjh
-extends spregh {
-    public sprxjh(spregh arg0) {
-        super(arg0.cfr_renamed_8428(), arg0.cfr_renamed_8429());
-    }
+   
 
-    public sprxjh(sprjfh arg0, sprktm arg1) {
-        super(arg0, arg1);
-    }
+   public static com.spire.presentation.packages.sprxjh spr_u2531__u201C_(java.lang.Object arg0) {
+      boolean recoveredValue0 = (arg0 instanceof com.spire.presentation.packages.sprxjh);
+      if ((recoveredValue0 ? 1 : 0) == 0) {
+         if (arg0 == null) {
+            return (com.spire.presentation.packages.sprxjh)(null);
+         } else {
+            com.spire.presentation.packages.sprxjh recoveredValue3 = new com.spire.presentation.packages.sprxjh((com.spire.presentation.packages.sprszm)((com.spire.presentation.packages.sprszm.spr_u2531__u201C_((java.lang.Object)(arg0)))));
+            return (com.spire.presentation.packages.sprxjh)(recoveredValue3);
+         }
+      } else {
+         com.spire.presentation.packages.sprxjh recoveredValue4 = (com.spire.presentation.packages.sprxjh)(arg0);
+         return (com.spire.presentation.packages.sprxjh)(recoveredValue4);
+      }
+   }
 
-    public static sprxjh cfr_renamed_23(Object arg0) {
-        if (arg0 instanceof sprxjh) {
-            return (sprxjh)arg0;
-        }
-        if (arg0 != null) {
-            return new sprxjh(sprszm.cfr_renamed_23(arg0));
-        }
-        return null;
-    }
 
-    private /* synthetic */ sprxjh(sprszm arg0) {
-        super(arg0);
-    }
+   public sprxjh(com.spire.presentation.packages.spregh arg0) {
+      com.spire.presentation.packages.sprjfh recoveredValue0 = ((com.spire.presentation.packages.spregh)(arg0)).spr_u2327__u2339_();
+      com.spire.presentation.packages.sprktm recoveredValue1 = ((com.spire.presentation.packages.spregh)(arg0)).spr_u25A7__u232E_();
+      super((com.spire.presentation.packages.sprjfh)(recoveredValue0), (com.spire.presentation.packages.sprktm)(recoveredValue1));
+      return;
+   }
+
+   public sprxjh(com.spire.presentation.packages.sprjfh arg0, com.spire.presentation.packages.sprktm arg1) {
+      super((com.spire.presentation.packages.sprjfh)(arg0), (com.spire.presentation.packages.sprktm)(arg1));
+      return;
+   }
+
+   private sprxjh(com.spire.presentation.packages.sprszm arg0) {
+      super((com.spire.presentation.packages.sprszm)(arg0));
+      return;
+   }
 }
-

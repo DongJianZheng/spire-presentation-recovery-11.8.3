@@ -1,47 +1,40 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprigm;
-import com.spire.presentation.packages.sprnbm;
-import com.spire.presentation.packages.sprvhm;
-import com.spire.presentation.packages.sprvsl;
 import java.math.BigInteger;
 import java.security.PublicKey;
 import javax.security.auth.x500.X500Principal;
 
-public class sprgsl
-extends sprvsl {
-    public sprgsl cfr_renamed_4348(X500Principal arg0) {
-        if (arg0 != null) {
-            this.cfr_renamed_10846(sprnbm.cfr_renamed_23(arg0.getEncoded()));
-        }
-        return this;
-    }
+public class sprgsl extends sprvsl {
+   public sprgsl spr_u2019__u21AE_/* $VF was: spr’↮ */(X500Principal x500principal) {
+      if (x500principal != null) {
+         this.spr_u2120__u2476_/* $VF was: spr℠⑶ */(sprnbm.spr_u2531__u201C_/* $VF was: spr┱“ */(x500principal.getEncoded()));
+      }
 
-    public sprgsl(BigInteger arg0) {
-        super(arg0);
-    }
+      return this;
+   }
 
-    public sprgsl cfr_renamed_4346(X500Principal arg0) {
-        if (arg0 != null) {
-            this.cfr_renamed_10964(new sprigm(sprnbm.cfr_renamed_23(arg0.getEncoded())));
-        }
-        return this;
-    }
+   public sprgsl(BigInteger biginteger) {
+      super(biginteger);
+   }
 
-    public sprgsl cfr_renamed_21(PublicKey arg0) {
-        sprgsl sprgsl2 = this;
-        sprgsl2.cfr_renamed_10965(sprvhm.cfr_renamed_23(arg0.getEncoded()));
-        return sprgsl2;
-    }
+   public sprgsl spr_u25A9__u21AE_/* $VF was: spr▩↮ */(X500Principal x500principal) {
+      if (x500principal != null) {
+         this.spr_u244A__u2476_/* $VF was: spr⑊⑶ */(new sprigm(sprnbm.spr_u2531__u201C_/* $VF was: spr┱“ */(x500principal.getEncoded())));
+      }
 
-    public sprgsl cfr_renamed_4349(X500Principal arg0) {
-        if (arg0 != null) {
-            this.cfr_renamed_10847(sprnbm.cfr_renamed_23(arg0.getEncoded()));
-        }
-        return this;
-    }
+      return this;
+   }
+
+   public sprgsl spr_u201C__u201C_/* $VF was: spr““ */(PublicKey publickey) {
+      this.spr_u2525__u2476_/* $VF was: spr┥⑶ */(sprvhm.spr_u2531__u201C_/* $VF was: spr┱“ */(publickey.getEncoded()));
+      return this;
+   }
+
+   public sprgsl spr_u2013__u21AE_/* $VF was: spr–↮ */(X500Principal x500principal) {
+      if (x500principal != null) {
+         this.spr_u2578__u2476_/* $VF was: spr╸⑶ */(sprnbm.spr_u2531__u201C_/* $VF was: spr┱“ */(x500principal.getEncoded()));
+      }
+
+      return this;
+   }
 }
-

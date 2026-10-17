@@ -1,30 +1,16 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprhml;
-import com.spire.presentation.packages.sprii;
-import com.spire.presentation.packages.sprpu;
-import com.spire.presentation.packages.sprsil;
-
 public class sprpyk {
-    private sprii cfr_renamed_3;
-    private sprpu cfr_renamed_4;
+   private sprii spr_u201D_;
+   private sprpu spr_u2031_;
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprpyk(sprii sprii2, sprpu sprpu2) {
-        void arg0;
-        sprpyk sprpyk2 = this;
-        sprpyk2.cfr_renamed_3 = arg0;
-        sprpyk2.cfr_renamed_4 = sprpu2;
-    }
+   public sprpyk(sprii sprii, sprpu sprpu) {
+      this.spr_u201D_ = sprii;
+      this.spr_u2031_ = sprpu;
+   }
 
-    public sprhml cfr_renamed_31() {
-        sprsil sprsil2 = this.cfr_renamed_3.cfr_renamed_1223();
-        return new sprhml(sprsil2, this.cfr_renamed_4);
-    }
+   public sprhml spr_u2023_/* $VF was: spr‣ */() {
+      sprsil sprsil = this.spr_u201D_.spr_u2503_/* $VF was: spr┃ */();
+      return new sprhml(sprsil, this.spr_u2031_);
+   }
 }
-

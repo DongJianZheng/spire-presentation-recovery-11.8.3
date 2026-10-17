@@ -1,27 +1,23 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
 public interface sprje {
-    public static final int cfr_renamed_114 = 12;
-    public static final int cfr_renamed_96 = 312;
-    public static final int cfr_renamed_105 = 4;
-    public static final int cfr_renamed_137 = 9;
-    public static final int cfr_renamed_79 = 7;
-    public static final int cfr_renamed_107 = 326;
-    public static final int cfr_renamed_132 = 14;
-    public static final int cfr_renamed_102 = 1;
-    public static final int cfr_renamed_93 = 10;
-    public static final int cfr_renamed_86 = 6;
-    public static final int cfr_renamed_152 = 8;
-    public static final int cfr_renamed_112 = 2;
-    public static final int cfr_renamed_119 = 315;
-    public static final int cfr_renamed_91 = 3;
-    public static final int cfr_renamed_0 = 313;
-    public static final int cfr_renamed_1 = 11;
-    public static final int cfr_renamed_2 = 314;
-    public static final int cfr_renamed_3 = 301;
-    public static final int cfr_renamed_4 = 5;
+   int spr_u00AC_ = 12;
+   int spr_uFE3B_ = 312;
+   int spr_u203B_ = 4;
+   int spr_u00A7_ = 9;
+   int spr_u2046_ = 7;
+   int spr_u2122_ = 326;
+   int spr_u2021_ = 14;
+   int spr_u2022_ = 1;
+   int spr_u00AE_ = 10;
+   int spr_u00A9_ = 6;
+   int spr_u2019_ = 8;
+   int spr_u00B6_ = 2;
+   int spr_u201C_ = 315;
+   int spr_u2018_ = 3;
+   int spr_u2020_ = 313;
+   int spr_u2026_ = 11;
+   int spr_u203C_ = 314;
+   int spr_u201D_ = 301;
+   int spr_u2031_ = 5;
 }
-

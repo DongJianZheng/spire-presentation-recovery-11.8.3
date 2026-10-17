@@ -1,9 +1,5 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
 public interface sprbi {
-    public boolean cfr_renamed_1532(byte[] var1, byte[] var2);
+   boolean spr_u2517_/* $VF was: spr┗ */(byte[] abyte, byte[] abyte1);
 }
-

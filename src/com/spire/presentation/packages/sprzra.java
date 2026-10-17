@@ -1,739 +1,856 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprogb;
 import java.math.BigInteger;
 
 public final class sprzra {
-    public static void cfr_renamed_516(long[] arg0, long arg1) {
-        int n;
-        int n2 = n = 0;
-        while (n2 < arg0.length) {
-            arg0[n++] = arg1;
-            n2 = n;
-        }
-    }
+   public static void spr_u257A__u201D_/* $VF was: spr╺” */(long[] along, long i) {
+      int j;
+      for (int k = j = 0; k < along.length; k = j) {
+         along[j++] = i;
+      }
+   }
 
-    public static int cfr_renamed_517(short[][] arg0) {
-        int n;
-        int n2 = 0;
-        int n3 = n = 0;
-        while (n3 != arg0.length) {
-            short[] sArray = arg0[n];
-            n2 = n2 * 257 + sprzra.cfr_renamed_518(sArray);
-            n3 = ++n;
-        }
-        return n2;
-    }
+   public static int spr_u2242__u201D_/* $VF was: spr≂” */(short[][] ashort) {
+      int i = 0;
 
-    public static long[] cfr_renamed_519(long[] arg0, long[] arg1) {
-        if (arg0 == null) {
-            return null;
-        }
-        if (arg1 == null || arg1.length != arg0.length) {
-            return sprzra.cfr_renamed_520(arg0);
-        }
-        System.arraycopy(arg0, 0, arg1, 0, arg1.length);
-        return arg1;
-    }
+      int j;
+      for (int k = j = 0; k != ashort.length; k = j) {
+         k = i * 257;
+         short[] ashort1 = ashort[j];
+         j++;
+         i = k + spr_u2157__u201D_/* $VF was: spr⅗” */(ashort1);
+      }
 
-    public static byte[][][] cfr_renamed_521(byte[][][] arg0) {
-        int n;
-        if (arg0 == null) {
-            return null;
-        }
-        byte[][][] byArrayArray = new byte[arg0.length][][];
-        int n2 = n = 0;
-        while (n2 != byArrayArray.length) {
-            int n3 = n++;
-            byArrayArray[n3] = sprzra.cfr_renamed_522(arg0[n3]);
-            n2 = n;
-        }
-        return byArrayArray;
-    }
+      return i;
+   }
 
-    public static byte[] cfr_renamed_523(byte[] arg0, int arg1) {
-        byte[] byArray = new byte[arg1];
-        if (arg1 < arg0.length) {
-            System.arraycopy(arg0, 0, byArray, 0, arg1);
-            return byArray;
-        }
-        System.arraycopy(arg0, 0, byArray, 0, arg0.length);
-        return byArray;
-    }
+   public static long[] spr_u2535__u201D_/* $VF was: spr┵” */(long[] along, long[] along1) {
+      if (along == null) {
+         return null;
+      } else if (along1 != null && along1.length == along.length) {
+         System.arraycopy(along, 0, along1, 0, along1.length);
+         return along1;
+      } else {
+         return spr_u257E__u201D_/* $VF was: spr╾” */(along);
+      }
+   }
 
-    public static long[] cfr_renamed_524(long[] arg0, int arg1) {
-        long[] lArray = new long[arg1];
-        if (arg1 < arg0.length) {
-            System.arraycopy(arg0, 0, lArray, 0, arg1);
-            return lArray;
-        }
-        System.arraycopy(arg0, 0, lArray, 0, arg0.length);
-        return lArray;
-    }
+   public static byte[][][] spr_u2440__u2021_/* $VF was: spr⑀‡ */(byte[][][] abyte) {
+      if (abyte == null) {
+         return (byte[][][])null;
+      }
 
-    public static int[] cfr_renamed_525(int[] arg0, int arg1) {
-        int[] nArray;
-        if (arg0 == null) {
-            int[] nArray2 = new int[1];
-            nArray2[0] = arg1;
-            return nArray2;
-        }
-        int n = arg0.length;
-        int[] nArray3 = nArray = new int[n + 1];
-        System.arraycopy(arg0, 0, nArray3, 1, n);
-        nArray3[0] = arg1;
-        return nArray;
-    }
+      byte[][][] abyte3 = new byte[abyte.length][][];
+      boolean flag = true;
+      byte[][][] abyte1 = abyte3;
 
-    public static byte[] cfr_renamed_526(byte[] arg0, byte[] arg1, byte[] arg2, byte[] arg3) {
-        if (arg0 != null && arg1 != null && arg2 != null && arg3 != null) {
-            byte[] byArray = new byte[arg0.length + arg1.length + arg2.length + arg3.length];
-            System.arraycopy(arg0, 0, byArray, 0, arg0.length);
-            System.arraycopy(arg1, 0, byArray, arg0.length, arg1.length);
-            System.arraycopy(arg2, 0, byArray, arg0.length + arg1.length, arg2.length);
-            System.arraycopy(arg3, 0, byArray, arg0.length + arg1.length + arg2.length, arg3.length);
-            return byArray;
-        }
-        if (arg3 == null) {
-            return sprzra.cfr_renamed_527(arg0, arg1, arg2);
-        }
-        if (arg2 == null) {
-            return sprzra.cfr_renamed_527(arg0, arg1, arg3);
-        }
-        if (arg1 == null) {
-            return sprzra.cfr_renamed_527(arg0, arg2, arg3);
-        }
-        return sprzra.cfr_renamed_527(arg1, arg2, arg3);
-    }
+      int i;
+      for (int j = i = 0; j != abyte1.length; j = i) {
+         int k = i;
+         byte[][] abyte2 = spr_u2522__u201D_/* $VF was: spr┢” */(abyte[i]);
+         i++;
+         abyte1[k] = abyte2;
+      }
 
-    public static void cfr_renamed_528(short[] arg0, short arg1) {
-        int n;
-        int n2 = n = 0;
-        while (n2 < arg0.length) {
-            arg0[n++] = arg1;
-            n2 = n;
-        }
-    }
+      return abyte1;
+   }
 
-    public static void cfr_renamed_529(char[] arg0, char arg1) {
-        int n;
-        int n2 = n = 0;
-        while (n2 < arg0.length) {
-            arg0[n++] = arg1;
-            n2 = n;
-        }
-    }
+   public static byte[] spr_u2023__u201D_/* $VF was: spr‣” */(byte[] abyte, int i) {
+      byte[] abyte2 = new byte[i];
+      boolean flag = true;
+      byte[] abyte1 = abyte2;
+      if (i < abyte.length) {
+         System.arraycopy(abyte, 0, abyte1, 0, i);
+         return abyte1;
+      } else {
+         System.arraycopy(abyte, 0, abyte1, 0, abyte.length);
+         return abyte1;
+      }
+   }
 
-    public static byte[][] cfr_renamed_522(byte[][] arg0) {
-        int n;
-        if (arg0 == null) {
-            return null;
-        }
-        byte[][] byArrayArray = new byte[arg0.length][];
-        int n2 = n = 0;
-        while (n2 != byArrayArray.length) {
-            int n3 = n++;
-            byArrayArray[n3] = sprzra.cfr_renamed_158(arg0[n3]);
-            n2 = n;
-        }
-        return byArrayArray;
-    }
+   public static long[] spr_u244A__u2021_/* $VF was: spr⑊‡ */(long[] along, int i) {
+      long[] along2 = new long[i];
+      boolean flag = true;
+      long[] along1 = along2;
+      if (i < along.length) {
+         System.arraycopy(along, 0, along1, 0, i);
+         return along1;
+      } else {
+         System.arraycopy(along, 0, along1, 0, along.length);
+         return along1;
+      }
+   }
 
-    public static BigInteger[] cfr_renamed_530(BigInteger[] arg0) {
-        if (arg0 == null) {
-            return null;
-        }
-        BigInteger[] bigIntegerArray = new BigInteger[arg0.length];
-        System.arraycopy(arg0, 0, bigIntegerArray, 0, arg0.length);
-        return bigIntegerArray;
-    }
+   public static int[] spr_u21C6__u2021_/* $VF was: spr⇆‡ */(int[] aint, int i) {
+      if (aint == null) {
+         int[] aint2 = new int[1];
+         boolean flag = true;
+         aint2[0] = i;
+         return aint2;
+      } else {
+         int j;
+         int[] aint3 = new int[(j = aint.length) + 1];
+         boolean flag1 = true;
+         int[] aint1 = aint3;
+         System.arraycopy(aint, 0, aint1, 1, j);
+         aint1[0] = i;
+         return aint1;
+      }
+   }
 
-    public static int[] cfr_renamed_531(int[] arg0, int arg1, int arg2) {
-        int n = sprzra.cfr_renamed_532(arg1, arg2);
-        int[] nArray = new int[n];
-        if (arg0.length - arg1 < n) {
-            System.arraycopy(arg0, arg1, nArray, 0, arg0.length - arg1);
-            return nArray;
-        }
-        System.arraycopy(arg0, arg1, nArray, 0, n);
-        return nArray;
-    }
+   public static byte[] spr_u2510__u2021_/* $VF was: spr┐‡ */(byte[] abyte, byte[] abyte1, byte[] abyte2, byte[] abyte3) {
+      if (abyte != null && abyte1 != null && abyte2 != null && abyte3 != null) {
+         byte[] abyte5 = new byte[abyte.length + abyte1.length + abyte2.length + abyte3.length];
+         boolean flag = true;
+         byte[] abyte4 = abyte5;
+         System.arraycopy(abyte, 0, abyte4, 0, abyte.length);
+         System.arraycopy(abyte1, 0, abyte4, abyte.length, abyte1.length);
+         System.arraycopy(abyte2, 0, abyte4, abyte.length + abyte1.length, abyte2.length);
+         System.arraycopy(abyte3, 0, abyte4, abyte.length + abyte1.length + abyte2.length, abyte3.length);
+         return abyte4;
+      } else if (abyte3 == null) {
+         return spr_u2584__u201D_/* $VF was: spr▄” */(abyte, abyte1, abyte2);
+      } else if (abyte2 == null) {
+         return spr_u2584__u201D_/* $VF was: spr▄” */(abyte, abyte1, abyte3);
+      } else {
+         return abyte1 == null ? spr_u2584__u201D_/* $VF was: spr▄” */(abyte, abyte2, abyte3) : spr_u2584__u201D_/* $VF was: spr▄” */(abyte1, abyte2, abyte3);
+      }
+   }
 
-    public static byte[] cfr_renamed_533(byte[] arg0, int arg1, int arg2) {
-        int n = sprzra.cfr_renamed_532(arg1, arg2);
-        byte[] byArray = new byte[n];
-        if (arg0.length - arg1 < n) {
-            System.arraycopy(arg0, arg1, byArray, 0, arg0.length - arg1);
-            return byArray;
-        }
-        System.arraycopy(arg0, arg1, byArray, 0, n);
-        return byArray;
-    }
+   public static void spr_u2326__u201D_/* $VF was: spr⌦” */(short[] ashort, short i) {
+      int j;
+      for (int k = j = 0; k < ashort.length; k = j) {
+         ashort[j++] = (short)i;
+      }
+   }
 
-    public static long[] cfr_renamed_520(long[] arg0) {
-        if (arg0 == null) {
-            return null;
-        }
-        long[] lArray = new long[arg0.length];
-        System.arraycopy(arg0, 0, lArray, 0, arg0.length);
-        return lArray;
-    }
+   public static void spr_u25A4__u201D_/* $VF was: spr▤” */(char[] achar, char i) {
+      int j;
+      for (int k = j = 0; k < achar.length; k = j) {
+         achar[j++] = (char)i;
+      }
+   }
 
-    private /* synthetic */ sprzra() {
-    }
+   public static byte[][] spr_u2522__u201D_/* $VF was: spr┢” */(byte[][] abyte) {
+      if (abyte == null) {
+         return (byte[][])null;
+      }
 
-    public static int[] cfr_renamed_534(int[] arg0, int[] arg1) {
-        if (arg0 == null) {
-            return sprzra.cfr_renamed_535(arg1);
-        }
-        if (arg1 == null) {
-            return sprzra.cfr_renamed_535(arg0);
-        }
-        int[] nArray = new int[arg0.length + arg1.length];
-        System.arraycopy(arg0, 0, nArray, 0, arg0.length);
-        System.arraycopy(arg1, 0, nArray, arg0.length, arg1.length);
-        return nArray;
-    }
+      byte[][] abyte3 = new byte[abyte.length][];
+      boolean flag = true;
+      byte[][] abyte1 = abyte3;
 
-    public static int cfr_renamed_536(int[] arg0, int arg1, int arg2) {
-        if (arg0 == null) {
-            return 0;
-        }
-        int n = arg2;
-        int n2 = n + 1;
-        while (--n >= 0) {
-            n2 *= 257;
-            n2 ^= arg0[arg1 + n];
-        }
-        return n2;
-    }
+      int i;
+      for (int j = i = 0; j != abyte1.length; j = i) {
+         int k = i;
+         byte[] abyte2 = spr_u2592__u201D_/* $VF was: spr▒” */(abyte[i]);
+         i++;
+         abyte1[k] = abyte2;
+      }
 
-    public static byte[] cfr_renamed_537(byte[] arg0) {
-        if (arg0 == null) {
-            return null;
-        }
-        int n = 0;
-        int n2 = arg0.length;
-        byte[] byArray = new byte[n2];
-        while (--n2 >= 0) {
-            byte by = arg0[n];
-            ++n;
-            byArray[n2] = by;
-        }
-        return byArray;
-    }
+      return abyte1;
+   }
 
-    public static short[] cfr_renamed_538(short[] arg0) {
-        if (arg0 == null) {
-            return null;
-        }
-        short[] sArray = new short[arg0.length];
-        System.arraycopy(arg0, 0, sArray, 0, arg0.length);
-        return sArray;
-    }
+   public static BigInteger[] spr_u2533__u201D_/* $VF was: spr┳” */(BigInteger[] abiginteger) {
+      if (abiginteger == null) {
+         return null;
+      }
 
-    public static void cfr_renamed_492(byte[] arg0, byte arg1) {
-        int n;
-        int n2 = n = 0;
-        while (n2 < arg0.length) {
-            arg0[n++] = arg1;
-            n2 = n;
-        }
-    }
+      BigInteger[] abiginteger2 = new BigInteger[abiginteger.length];
+      boolean flag = true;
+      BigInteger[] abiginteger1 = abiginteger2;
+      System.arraycopy(abiginteger, 0, abiginteger1, 0, abiginteger.length);
+      return abiginteger1;
+   }
 
-    public static boolean cfr_renamed_539(int[] arg0, int arg1) {
-        int n;
-        int n2 = n = 0;
-        while (n2 < arg0.length) {
-            if (arg0[n] == arg1) {
-                return true;
-            }
-            n2 = ++n;
-        }
-        return false;
-    }
+   public static int[] spr_u3004__u201D_/* $VF was: spr〄” */(int[] aint, int i, int j) {
+      int k;
+      int[] aint2 = new int[k = spr_u253D__u201D_/* $VF was: spr┽” */(i, j)];
+      boolean flag = true;
+      int[] aint1 = aint2;
+      if (aint.length - i < k) {
+         System.arraycopy(aint, i, aint1, 0, aint.length - i);
+         return aint1;
+      } else {
+         System.arraycopy(aint, i, aint1, 0, k);
+         return aint1;
+      }
+   }
 
-    public static short[] cfr_renamed_540(short[] arg0, short arg1) {
-        short[] sArray;
-        if (arg0 == null) {
-            short[] sArray2 = new short[1];
-            sArray2[0] = arg1;
-            return sArray2;
-        }
-        int n = arg0.length;
-        short[] sArray3 = sArray = new short[n + 1];
-        System.arraycopy(arg0, 0, sArray3, 1, n);
-        sArray3[0] = arg1;
-        return sArray;
-    }
+   public static byte[] spr_u25A7__u201D_/* $VF was: spr▧” */(byte[] abyte, int i, int j) {
+      int k;
+      byte[] abyte2 = new byte[k = spr_u253D__u201D_/* $VF was: spr┽” */(i, j)];
+      boolean flag = true;
+      byte[] abyte1 = abyte2;
+      if (abyte.length - i < k) {
+         System.arraycopy(abyte, i, abyte1, 0, abyte.length - i);
+         return abyte1;
+      } else {
+         System.arraycopy(abyte, i, abyte1, 0, k);
+         return abyte1;
+      }
+   }
 
-    public static int[] cfr_renamed_541(int[] arg0, int arg1) {
-        int[] nArray = new int[arg1];
-        if (arg1 < arg0.length) {
-            System.arraycopy(arg0, 0, nArray, 0, arg1);
-            return nArray;
-        }
-        System.arraycopy(arg0, 0, nArray, 0, arg0.length);
-        return nArray;
-    }
+   public static long[] spr_u257E__u201D_/* $VF was: spr╾” */(long[] along) {
+      if (along == null) {
+         return null;
+      }
 
-    public static int cfr_renamed_95(byte[] arg0) {
-        if (arg0 == null) {
-            return 0;
-        }
-        int n = arg0.length;
-        int n2 = n + 1;
-        while (--n >= 0) {
-            n2 *= 257;
-            n2 ^= arg0[n];
-        }
-        return n2;
-    }
+      long[] along2 = new long[along.length];
+      boolean flag = true;
+      long[] along1 = along2;
+      System.arraycopy(along, 0, along1, 0, along.length);
+      return along1;
+   }
 
-    public static int[] cfr_renamed_542(int[] arg0, int arg1) {
-        int[] nArray;
-        if (arg0 == null) {
-            int[] nArray2 = new int[1];
-            nArray2[0] = arg1;
-            return nArray2;
-        }
-        int n = arg0.length;
-        int[] nArray3 = nArray = new int[n + 1];
-        System.arraycopy(arg0, 0, nArray3, 0, n);
-        nArray3[n] = arg1;
-        return nArray;
-    }
+   public static int[] spr_u3181__u201D_/* $VF was: sprㆁ” */(int[] aint, int[] aint1) {
+      if (aint == null) {
+         return spr_u2247__u2021_/* $VF was: spr≇‡ */(aint1);
+      }
 
-    public static byte[] cfr_renamed_543(byte[] arg0, byte[] arg1) {
-        if (arg0 != null && arg1 != null) {
-            byte[] byArray = new byte[arg0.length + arg1.length];
-            System.arraycopy(arg0, 0, byArray, 0, arg0.length);
-            System.arraycopy(arg1, 0, byArray, arg0.length, arg1.length);
-            return byArray;
-        }
-        if (arg1 != null) {
-            return sprzra.cfr_renamed_158(arg1);
-        }
-        return sprzra.cfr_renamed_158(arg0);
-    }
+      if (aint1 == null) {
+         return spr_u2247__u2021_/* $VF was: spr≇‡ */(aint);
+      }
 
-    public static int cfr_renamed_544(char[] arg0) {
-        if (arg0 == null) {
-            return 0;
-        }
-        int n = arg0.length;
-        int n2 = n + 1;
-        while (--n >= 0) {
-            n2 *= 257;
-            n2 ^= arg0[n];
-        }
-        return n2;
-    }
+      int[] aint3 = new int[aint.length + aint1.length];
+      boolean flag = true;
+      int[] aint2 = aint3;
+      System.arraycopy(aint, 0, aint2, 0, aint.length);
+      System.arraycopy(aint1, 0, aint2, aint.length, aint1.length);
+      return aint2;
+   }
 
-    public static int cfr_renamed_545(short[][][] arg0) {
-        int n;
-        int n2 = 0;
-        int n3 = n = 0;
-        while (n3 != arg0.length) {
-            short[][] sArray = arg0[n];
-            n2 = n2 * 257 + sprzra.cfr_renamed_517(sArray);
-            n3 = ++n;
-        }
-        return n2;
-    }
+   public static int spr_u2505__u2021_/* $VF was: spr┅‡ */(int[] aint, int i, int j) {
+      if (aint == null) {
+         return 0;
+      }
 
-    public static int cfr_renamed_546(Object[] arg0) {
-        if (arg0 == null) {
-            return 0;
-        }
-        int n = arg0.length;
-        int n2 = n + 1;
-        while (--n >= 0) {
-            n2 *= 257;
-            n2 ^= arg0[n].hashCode();
-        }
-        return n2;
-    }
+      int k = j;
+      int l = j + 1;
 
-    public static char[] cfr_renamed_547(char[] arg0, int arg1) {
-        char[] cArray = new char[arg1];
-        if (arg1 < arg0.length) {
-            System.arraycopy(arg0, 0, cArray, 0, arg1);
-            return cArray;
-        }
-        System.arraycopy(arg0, 0, cArray, 0, arg0.length);
-        return cArray;
-    }
+      while (--k >= 0) {
+         int i1;
+         l = (i1 = l * 257) ^ aint[i + k];
+      }
 
-    public static BigInteger[] cfr_renamed_548(BigInteger[] arg0, int arg1, int arg2) {
-        int n = sprzra.cfr_renamed_532(arg1, arg2);
-        BigInteger[] bigIntegerArray = new BigInteger[n];
-        if (arg0.length - arg1 < n) {
-            System.arraycopy(arg0, arg1, bigIntegerArray, 0, arg0.length - arg1);
-            return bigIntegerArray;
-        }
-        System.arraycopy(arg0, arg1, bigIntegerArray, 0, n);
-        return bigIntegerArray;
-    }
+      return l;
+   }
 
-    public static boolean cfr_renamed_549(int[] arg0, int[] arg1) {
-        int n;
-        if (arg0 == arg1) {
+   public static byte[] spr_u222D__u201D_/* $VF was: spr∭” */(byte[] abyte) {
+      if (abyte == null) {
+         return null;
+      }
+
+      int i = 0;
+      int j;
+      byte[] abyte2 = new byte[j = abyte.length];
+      byte b0 = 1;
+      byte[] abyte1 = abyte2;
+
+      while (--j >= 0) {
+         b0 = abyte[i];
+         i++;
+         abyte1[j] = b0;
+      }
+
+      return abyte1;
+   }
+
+   public static short[] spr_u2449__u2021_/* $VF was: spr⑉‡ */(short[] ashort) {
+      if (ashort == null) {
+         return null;
+      }
+
+      short[] ashort2 = new short[ashort.length];
+      boolean flag = true;
+      short[] ashort1 = ashort2;
+      System.arraycopy(ashort, 0, ashort1, 0, ashort.length);
+      return ashort1;
+   }
+
+   public static void spr_u21C7__u2021_/* $VF was: spr⇇‡ */(byte[] abyte, byte i) {
+      int j;
+      for (int k = j = 0; k < abyte.length; k = j) {
+         abyte[j++] = (byte)i;
+      }
+   }
+
+   public static boolean spr_u2514__u2021_/* $VF was: spr└‡ */(int[] aint, int i) {
+      int j;
+      for (int k = j = 0; k < aint.length; k = ++j) {
+         if (aint[j] == i) {
             return true;
-        }
-        if (arg0 == null || arg1 == null) {
+         }
+      }
+
+      return false;
+   }
+
+   public static short[] spr_u232E__u201D_/* $VF was: spr⌮” */(short[] ashort, short i) {
+      if (ashort == null) {
+         short[] ashort2 = new short[1];
+         boolean flag = true;
+         ashort2[0] = (short)i;
+         return ashort2;
+      } else {
+         int j;
+         short[] ashort3 = new short[(j = ashort.length) + 1];
+         boolean flag1 = true;
+         short[] ashort1 = ashort3;
+         System.arraycopy(ashort, 0, ashort1, 1, j);
+         ashort1[0] = (short)i;
+         return ashort1;
+      }
+   }
+
+   public static int[] spr_u250E__u2021_/* $VF was: spr┎‡ */(int[] aint, int i) {
+      int[] aint2 = new int[i];
+      boolean flag = true;
+      int[] aint1 = aint2;
+      if (i < aint.length) {
+         System.arraycopy(aint, 0, aint1, 0, i);
+         return aint1;
+      } else {
+         System.arraycopy(aint, 0, aint1, 0, aint.length);
+         return aint1;
+      }
+   }
+
+   public static int spr_u06E9__u2021_/* $VF was: spr۩‡ */(byte[] abyte) {
+      if (abyte == null) {
+         return 0;
+      }
+
+      int i;
+      int j = (i = abyte.length) + 1;
+
+      while (--i >= 0) {
+         int k;
+         j = (k = j * 257) ^ abyte[i];
+      }
+
+      return j;
+   }
+
+   public static int[] spr_u2019__u2021_/* $VF was: spr’‡ */(int[] aint, int i) {
+      if (aint == null) {
+         int[] aint2 = new int[1];
+         boolean flag = true;
+         aint2[0] = i;
+         return aint2;
+      } else {
+         int j;
+         int[] aint3 = new int[(j = aint.length) + 1];
+         boolean flag1 = true;
+         int[] aint1 = aint3;
+         System.arraycopy(aint, 0, aint1, 0, j);
+         aint1[j] = i;
+         return aint1;
+      }
+   }
+
+   public static byte[] spr_u2339__u2021_/* $VF was: spr⌹‡ */(byte[] abyte, byte[] abyte1) {
+      if (abyte != null && abyte1 != null) {
+         byte[] abyte3 = new byte[abyte.length + abyte1.length];
+         boolean flag = true;
+         byte[] abyte2 = abyte3;
+         System.arraycopy(abyte, 0, abyte2, 0, abyte.length);
+         System.arraycopy(abyte1, 0, abyte2, abyte.length, abyte1.length);
+         return abyte2;
+      } else {
+         return abyte1 != null ? spr_u2592__u201D_/* $VF was: spr▒” */(abyte1) : spr_u2592__u201D_/* $VF was: spr▒” */(abyte);
+      }
+   }
+
+   public static int spr_u2585__u201D_/* $VF was: spr▅” */(char[] achar) {
+      if (achar == null) {
+         return 0;
+      }
+
+      int i;
+      int j = (i = achar.length) + 1;
+
+      while (--i >= 0) {
+         int k;
+         j = (k = j * 257) ^ achar[i];
+      }
+
+      return j;
+   }
+
+   public static int spr_u2020__u201D_/* $VF was: spr†” */(short[][][] ashort) {
+      int i = 0;
+
+      int j;
+      for (int k = j = 0; k != ashort.length; k = j) {
+         k = i * 257;
+         short[][] ashort1 = ashort[j];
+         j++;
+         i = k + spr_u2242__u201D_/* $VF was: spr≂” */(ashort1);
+      }
+
+      return i;
+   }
+
+   public static int spr_u233A__u2021_/* $VF was: spr⌺‡ */(Object[] aobject) {
+      if (aobject == null) {
+         return 0;
+      }
+
+      int i;
+      int j = (i = aobject.length) + 1;
+
+      while (--i >= 0) {
+         int k;
+         j = (k = j * 257) ^ aobject[i].hashCode();
+      }
+
+      return j;
+   }
+
+   public static char[] spr_u2500__u2021_/* $VF was: spr─‡ */(char[] achar, int i) {
+      char[] achar2 = new char[i];
+      boolean flag = true;
+      char[] achar1 = achar2;
+      if (i < achar.length) {
+         System.arraycopy(achar, 0, achar1, 0, i);
+         return achar1;
+      } else {
+         System.arraycopy(achar, 0, achar1, 0, achar.length);
+         return achar1;
+      }
+   }
+
+   public static BigInteger[] spr_u2544__u201D_/* $VF was: spr╄” */(BigInteger[] abiginteger, int i, int j) {
+      int k;
+      BigInteger[] abiginteger2 = new BigInteger[k = spr_u253D__u201D_/* $VF was: spr┽” */(i, j)];
+      boolean flag = true;
+      BigInteger[] abiginteger1 = abiginteger2;
+      if (abiginteger.length - i < k) {
+         System.arraycopy(abiginteger, i, abiginteger1, 0, abiginteger.length - i);
+         return abiginteger1;
+      } else {
+         System.arraycopy(abiginteger, i, abiginteger1, 0, k);
+         return abiginteger1;
+      }
+   }
+
+   public static boolean spr_u2447__u201D_/* $VF was: spr⑇” */(int[] aint, int[] aint1) {
+      if (aint == aint1) {
+         return true;
+      }
+
+      if (aint != null && aint1 != null) {
+         if (aint.length != aint1.length) {
             return false;
-        }
-        if (arg0.length != arg1.length) {
-            return false;
-        }
-        int n2 = n = 0;
-        while (n2 != arg0.length) {
-            if (arg0[n] != arg1[n]) {
-                return false;
+         }
+
+         int i;
+         for (int j = i = 0; j != aint.length; j = ++i) {
+            if (aint[i] != aint1[i]) {
+               return false;
             }
-            n2 = ++n;
-        }
-        return true;
-    }
+         }
 
-    public static BigInteger[] cfr_renamed_550(BigInteger[] arg0, int arg1) {
-        BigInteger[] bigIntegerArray = new BigInteger[arg1];
-        if (arg1 < arg0.length) {
-            System.arraycopy(arg0, 0, bigIntegerArray, 0, arg1);
-            return bigIntegerArray;
-        }
-        System.arraycopy(arg0, 0, bigIntegerArray, 0, arg0.length);
-        return bigIntegerArray;
-    }
+         return true;
+      } else {
+         return false;
+      }
+   }
 
-    public static int cfr_renamed_551(int[][] arg0) {
-        int n;
-        int n2 = 0;
-        int n3 = n = 0;
-        while (n3 != arg0.length) {
-            int[] nArray = arg0[n];
-            n2 = n2 * 257 + sprzra.cfr_renamed_552(nArray);
-            n3 = ++n;
-        }
-        return n2;
-    }
+   public static BigInteger[] spr_u222E__u2021_/* $VF was: spr∮‡ */(BigInteger[] abiginteger, int i) {
+      BigInteger[] abiginteger2 = new BigInteger[i];
+      boolean flag = true;
+      BigInteger[] abiginteger1 = abiginteger2;
+      if (i < abiginteger.length) {
+         System.arraycopy(abiginteger, 0, abiginteger1, 0, i);
+         return abiginteger1;
+      } else {
+         System.arraycopy(abiginteger, 0, abiginteger1, 0, abiginteger.length);
+         return abiginteger1;
+      }
+   }
 
-    public static boolean cfr_renamed_553(boolean[] arg0, boolean[] arg1) {
-        int n;
-        if (arg0 == arg1) {
+   public static int spr_u203B__u201D_/* $VF was: spr※” */(int[][] aint) {
+      int i = 0;
+
+      int j;
+      for (int k = j = 0; k != aint.length; k = j) {
+         k = i * 257;
+         int[] aint1 = aint[j];
+         j++;
+         i = k + spr_u215E__u201D_/* $VF was: spr⅞” */(aint1);
+      }
+
+      return i;
+   }
+
+   public static boolean spr_u250D__u2021_/* $VF was: spr┍‡ */(boolean[] aboolean, boolean[] aboolean1) {
+      if (aboolean == aboolean1) {
+         return true;
+      }
+
+      if (aboolean != null && aboolean1 != null) {
+         if (aboolean.length != aboolean1.length) {
+            return false;
+         }
+
+         int i;
+         for (int j = i = 0; j != aboolean.length; j = ++i) {
+            if (aboolean[i] != aboolean1[i]) {
+               return false;
+            }
+         }
+
+         return true;
+      } else {
+         return false;
+      }
+   }
+
+   public static int spr_u215E__u201D_/* $VF was: spr⅞” */(int[] aint) {
+      if (aint == null) {
+         return 0;
+      }
+
+      int i;
+      int j = (i = aint.length) + 1;
+
+      while (--i >= 0) {
+         int k;
+         j = (k = j * 257) ^ aint[i];
+      }
+
+      return j;
+   }
+
+   public static int spr_u2557__u201D_/* $VF was: spr╗” */(byte[] abyte, int i, int j) {
+      if (abyte == null) {
+         return 0;
+      }
+
+      int k = j;
+      int l = j + 1;
+
+      while (--k >= 0) {
+         int i1;
+         l = (i1 = l * 257) ^ abyte[i + k];
+      }
+
+      return l;
+   }
+
+   public static byte[] spr_u2326__u2021_/* $VF was: spr⌦‡ */(byte[] abyte, byte i) {
+      if (abyte == null) {
+         byte[] abyte2 = new byte[1];
+         boolean flag = true;
+         abyte2[0] = (byte)i;
+         return abyte2;
+      } else {
+         int j;
+         byte[] abyte3 = new byte[(j = abyte.length) + 1];
+         boolean flag1 = true;
+         byte[] abyte1 = abyte3;
+         System.arraycopy(abyte, 0, abyte1, 0, j);
+         abyte1[j] = (byte)i;
+         return abyte1;
+      }
+   }
+
+   public static void spr_u322F__u20E0__u201D_/* $VF was: spr㈯⃠” */(int[] aint, int i) {
+      int j;
+      for (int k = j = 0; k < aint.length; k = j) {
+         aint[j++] = i;
+      }
+   }
+
+   public static boolean spr_u251D__u201D_/* $VF was: spr┝” */(short[] ashort, short i) {
+      int j;
+      for (int k = j = 0; k < ashort.length; k = ++j) {
+         if (ashort[j] == i) {
             return true;
-        }
-        if (arg0 == null || arg1 == null) {
+         }
+      }
+
+      return false;
+   }
+
+   public static boolean spr_u2516__u2021_/* $VF was: spr┖‡ */(Object[] aobject, Object[] aobject1) {
+      if (aobject == aobject1) {
+         return true;
+      }
+
+      if (aobject != null && aobject1 != null) {
+         if (aobject.length != aobject1.length) {
             return false;
-        }
-        if (arg0.length != arg1.length) {
-            return false;
-        }
-        int n2 = n = 0;
-        while (n2 != arg0.length) {
-            if (arg0[n] != arg1[n]) {
-                return false;
+         }
+
+         int i;
+         for (int j = i = 0; j != aobject.length; j = ++i) {
+            Object object = aobject[i];
+            Object object1 = aobject1[i];
+            if (object == null) {
+               if (object1 != null) {
+                  return false;
+               }
+            } else if (!object.equals(object1)) {
+               return false;
             }
-            n2 = ++n;
-        }
-        return true;
-    }
+         }
 
-    public static int cfr_renamed_552(int[] arg0) {
-        if (arg0 == null) {
-            return 0;
-        }
-        int n = arg0.length;
-        int n2 = n + 1;
-        while (--n >= 0) {
-            n2 *= 257;
-            n2 ^= arg0[n];
-        }
-        return n2;
-    }
+         return true;
+      } else {
+         return false;
+      }
+   }
 
-    public static int cfr_renamed_554(byte[] arg0, int arg1, int arg2) {
-        if (arg0 == null) {
-            return 0;
-        }
-        int n = arg2;
-        int n2 = n + 1;
-        while (--n >= 0) {
-            n2 *= 257;
-            n2 ^= arg0[arg1 + n];
-        }
-        return n2;
-    }
+   public static int[] spr_u2247__u2021_/* $VF was: spr≇‡ */(int[] aint) {
+      if (aint == null) {
+         return null;
+      }
 
-    public static byte[] cfr_renamed_555(byte[] arg0, byte arg1) {
-        byte[] byArray;
-        if (arg0 == null) {
-            byte[] byArray2 = new byte[1];
-            byArray2[0] = arg1;
-            return byArray2;
-        }
-        int n = arg0.length;
-        byte[] byArray3 = byArray = new byte[n + 1];
-        System.arraycopy(arg0, 0, byArray3, 0, n);
-        byArray3[n] = arg1;
-        return byArray;
-    }
+      int[] aint2 = new int[aint.length];
+      boolean flag = true;
+      int[] aint1 = aint2;
+      System.arraycopy(aint, 0, aint1, 0, aint.length);
+      return aint1;
+   }
 
-    public static void cfr_renamed_556(int[] arg0, int arg1) {
-        int n;
-        int n2 = n = 0;
-        while (n2 < arg0.length) {
-            arg0[n++] = arg1;
-            n2 = n;
-        }
-    }
+   public static byte[] spr_u2584__u201D_/* $VF was: spr▄” */(byte[] abyte, byte[] abyte1, byte[] abyte2) {
+      if (abyte != null && abyte1 != null && abyte2 != null) {
+         byte[] abyte4 = new byte[abyte.length + abyte1.length + abyte2.length];
+         boolean flag = true;
+         byte[] abyte3 = abyte4;
+         System.arraycopy(abyte, 0, abyte3, 0, abyte.length);
+         System.arraycopy(abyte1, 0, abyte3, abyte.length, abyte1.length);
+         System.arraycopy(abyte2, 0, abyte3, abyte.length + abyte1.length, abyte2.length);
+         return abyte3;
+      } else {
+         return abyte1 == null ? spr_u2339__u2021_/* $VF was: spr⌹‡ */(abyte, abyte2) : spr_u2339__u2021_/* $VF was: spr⌹‡ */(abyte, abyte1);
+      }
+   }
 
-    public static boolean cfr_renamed_557(short[] arg0, short arg1) {
-        int n;
-        int n2 = n = 0;
-        while (n2 < arg0.length) {
-            if (arg0[n] == arg1) {
-                return true;
+   public static boolean spr_u233C__u2021_/* $VF was: spr⌼‡ */(byte[] abyte, byte[] abyte1) {
+      if (abyte == abyte1) {
+         return true;
+      }
+
+      if (abyte != null && abyte1 != null) {
+         if (abyte.length != abyte1.length) {
+            return false;
+         }
+
+         int i = 0;
+
+         int j;
+         for (int k = j = 0; k != abyte.length; k = j) {
+            byte b0 = abyte[j];
+            byte b1 = abyte1[j];
+            j++;
+            i |= b0 ^ b1;
+         }
+
+         return i == 0;
+      } else {
+         return false;
+      }
+   }
+
+   public static byte[] spr_u233E__u201D_/* $VF was: spr⌾” */(byte[] abyte, byte i) {
+      if (abyte == null) {
+         byte[] abyte2 = new byte[1];
+         boolean flag = true;
+         abyte2[0] = (byte)i;
+         return abyte2;
+      } else {
+         int j;
+         byte[] abyte3 = new byte[(j = abyte.length) + 1];
+         boolean flag1 = true;
+         byte[] abyte1 = abyte3;
+         System.arraycopy(abyte, 0, abyte1, 1, j);
+         abyte1[0] = (byte)i;
+         return abyte1;
+      }
+   }
+
+   public static boolean spr_u2242__u2021_/* $VF was: spr≂‡ */(char[] achar, char[] achar1) {
+      if (achar == achar1) {
+         return true;
+      }
+
+      if (achar != null && achar1 != null) {
+         if (achar.length != achar1.length) {
+            return false;
+         }
+
+         int i;
+         for (int j = i = 0; j != achar.length; j = ++i) {
+            if (achar[i] != achar1[i]) {
+               return false;
             }
-            n2 = ++n;
-        }
-        return false;
-    }
+         }
 
-    public static boolean cfr_renamed_558(Object[] arg0, Object[] arg1) {
-        int n;
-        if (arg0 == arg1) {
-            return true;
-        }
-        if (arg0 == null || arg1 == null) {
+         return true;
+      } else {
+         return false;
+      }
+   }
+
+   public static int spr_u2157__u201D_/* $VF was: spr⅗” */(short[] ashort) {
+      if (ashort == null) {
+         return 0;
+      }
+
+      int i;
+      int j = (i = ashort.length) + 1;
+
+      while (--i >= 0) {
+         int k;
+         j = (k = j * 257) ^ ashort[i] & 255;
+      }
+
+      return j;
+   }
+
+   public static long[] spr_u2103__u201D_/* $VF was: spr℃” */(long[] along, int i, int j) {
+      int k;
+      long[] along2 = new long[k = spr_u253D__u201D_/* $VF was: spr┽” */(i, j)];
+      boolean flag = true;
+      long[] along1 = along2;
+      if (along.length - i < k) {
+         System.arraycopy(along, i, along1, 0, along.length - i);
+         return along1;
+      } else {
+         System.arraycopy(along, i, along1, 0, k);
+         return along1;
+      }
+   }
+
+   public static boolean spr_u2520__u201D_/* $VF was: spr┠” */(byte[] abyte, byte[] abyte1) {
+      if (abyte == abyte1) {
+         return true;
+      }
+
+      if (abyte != null && abyte1 != null) {
+         if (abyte.length != abyte1.length) {
             return false;
-        }
-        if (arg0.length != arg1.length) {
-            return false;
-        }
-        int n2 = n = 0;
-        while (n2 != arg0.length) {
-            Object object = arg0[n];
-            Object object2 = arg1[n];
-            if (object == null ? object2 != null : !object.equals(object2)) {
-                return false;
+         }
+
+         int i;
+         for (int j = i = 0; j != abyte.length; j = ++i) {
+            if (abyte[i] != abyte1[i]) {
+               return false;
             }
-            n2 = ++n;
-        }
-        return true;
-    }
+         }
 
-    public static int[] cfr_renamed_535(int[] arg0) {
-        if (arg0 == null) {
-            return null;
-        }
-        int[] nArray = new int[arg0.length];
-        System.arraycopy(arg0, 0, nArray, 0, arg0.length);
-        return nArray;
-    }
+         return true;
+      } else {
+         return false;
+      }
+   }
 
-    public static byte[] cfr_renamed_527(byte[] arg0, byte[] arg1, byte[] arg2) {
-        if (arg0 != null && arg1 != null && arg2 != null) {
-            byte[] byArray = new byte[arg0.length + arg1.length + arg2.length];
-            System.arraycopy(arg0, 0, byArray, 0, arg0.length);
-            System.arraycopy(arg1, 0, byArray, arg0.length, arg1.length);
-            System.arraycopy(arg2, 0, byArray, arg0.length + arg1.length, arg2.length);
-            return byArray;
-        }
-        if (arg1 == null) {
-            return sprzra.cfr_renamed_543(arg0, arg2);
-        }
-        return sprzra.cfr_renamed_543(arg0, arg1);
-    }
+   public static short[] spr_u2504__u2021_/* $VF was: spr┄‡ */(short[] ashort, short i) {
+      if (ashort == null) {
+         short[] ashort2 = new short[1];
+         boolean flag = true;
+         ashort2[0] = (short)i;
+         return ashort2;
+      } else {
+         int j;
+         short[] ashort3 = new short[(j = ashort.length) + 1];
+         boolean flag1 = true;
+         short[] ashort1 = ashort3;
+         System.arraycopy(ashort, 0, ashort1, 0, j);
+         ashort1[j] = (short)i;
+         return ashort1;
+      }
+   }
 
-    public static boolean cfr_renamed_559(byte[] arg0, byte[] arg1) {
-        int n;
-        if (arg0 == arg1) {
-            return true;
-        }
-        if (arg0 == null || arg1 == null) {
+   public static String spr_u2156__u201C_/* $VF was: spr⅖“ */(String s) {
+      int k1 = (3 ^ 5) << 4 ^ 1 << 1;
+      int l1 = (2 ^ 5) << 3 ^ 4;
+      int i2 = 4 << 4 ^ 3 << 1;
+      int j2 = s.length();
+      char[] achar1 = new char[j2];
+      boolean flag = true;
+      int j;
+      int i1 = j = j2 - 1;
+      char[] achar = achar1;
+      int k = i2;
+      int l = i1;
+      int i = k1;
+
+      while (l >= 0) {
+         l1 = j;
+         int j1 = s.charAt(j);
+         j--;
+         achar[l1] = (char)(j1 ^ i);
+         if (j < 0) {
+            break;
+         }
+
+         j1 = j--;
+         achar[j1] = (char)(s.charAt(j1) ^ k);
+         l = j;
+      }
+
+      return new String(achar);
+   }
+
+   public static byte[] spr_u2042__u201D_/* $VF was: spr⁂” */(byte[] abyte, byte[] abyte1) {
+      if (abyte == null) {
+         return null;
+      } else if (abyte1 != null && abyte1.length == abyte.length) {
+         System.arraycopy(abyte, 0, abyte1, 0, abyte1.length);
+         return abyte1;
+      } else {
+         return spr_u2592__u201D_/* $VF was: spr▒” */(abyte);
+      }
+   }
+
+   public static byte[] spr_u2592__u201D_/* $VF was: spr▒” */(byte[] abyte) {
+      if (abyte == null) {
+         return null;
+      }
+
+      byte[] abyte2 = new byte[abyte.length];
+      boolean flag = true;
+      byte[] abyte1 = abyte2;
+      System.arraycopy(abyte, 0, abyte1, 0, abyte.length);
+      return abyte1;
+   }
+
+   public static boolean spr_u250D__u201D_/* $VF was: spr┍” */(long[] along, long[] along1) {
+      if (along == along1) {
+         return true;
+      }
+
+      if (along != null && along1 != null) {
+         if (along.length != along1.length) {
             return false;
-        }
-        if (arg0.length != arg1.length) {
-            return false;
-        }
-        int n2 = 0;
-        int n3 = n = 0;
-        while (n3 != arg0.length) {
-            byte by = arg0[n];
-            byte by2 = arg1[n];
-            n2 |= by ^ by2;
-            n3 = ++n;
-        }
-        return n2 == 0;
-    }
+         }
 
-    public static byte[] cfr_renamed_560(byte[] arg0, byte arg1) {
-        byte[] byArray;
-        if (arg0 == null) {
-            byte[] byArray2 = new byte[1];
-            byArray2[0] = arg1;
-            return byArray2;
-        }
-        int n = arg0.length;
-        byte[] byArray3 = byArray = new byte[n + 1];
-        System.arraycopy(arg0, 0, byArray3, 1, n);
-        byArray3[0] = arg1;
-        return byArray;
-    }
-
-    public static boolean cfr_renamed_561(char[] arg0, char[] arg1) {
-        int n;
-        if (arg0 == arg1) {
-            return true;
-        }
-        if (arg0 == null || arg1 == null) {
-            return false;
-        }
-        if (arg0.length != arg1.length) {
-            return false;
-        }
-        int n2 = n = 0;
-        while (n2 != arg0.length) {
-            if (arg0[n] != arg1[n]) {
-                return false;
+         int i;
+         for (int j = i = 0; j != along.length; j = ++i) {
+            if (along[i] != along1[i]) {
+               return false;
             }
-            n2 = ++n;
-        }
-        return true;
-    }
+         }
 
-    public static int cfr_renamed_518(short[] arg0) {
-        if (arg0 == null) {
-            return 0;
-        }
-        int n = arg0.length;
-        int n2 = n + 1;
-        while (--n >= 0) {
-            n2 *= 257;
-            n2 ^= arg0[n] & 0xFF;
-        }
-        return n2;
-    }
+         return true;
+      } else {
+         return false;
+      }
+   }
+   private static int spr_u253D__u201D_(int i, int j) {
+      int k = j - i;
+      if (k < 0) {
+         StringBuffer message = new StringBuffer(i);
+         message.append(sprogb.spr_u2156__u201C_/* $VF was: spr⅖“ */("5o5"));
+         message.append(j);
+         throw new IllegalArgumentException(message.toString());
+      }
+      return k;
+   }
 
-    private static /* synthetic */ int cfr_renamed_532(int arg0, int arg1) {
-        int n = arg1 - arg0;
-        if (n < 0) {
-            StringBuffer stringBuffer = new StringBuffer(arg0);
-            stringBuffer.append(sprogb.cfr_renamed_9("5o5")).append(arg1);
-            throw new IllegalArgumentException(stringBuffer.toString());
-        }
-        return n;
-    }
-
-    public static long[] cfr_renamed_562(long[] arg0, int arg1, int arg2) {
-        int n = sprzra.cfr_renamed_532(arg1, arg2);
-        long[] lArray = new long[n];
-        if (arg0.length - arg1 < n) {
-            System.arraycopy(arg0, arg1, lArray, 0, arg0.length - arg1);
-            return lArray;
-        }
-        System.arraycopy(arg0, arg1, lArray, 0, n);
-        return lArray;
-    }
-
-    public static boolean cfr_renamed_92(byte[] arg0, byte[] arg1) {
-        int n;
-        if (arg0 == arg1) {
-            return true;
-        }
-        if (arg0 == null || arg1 == null) {
-            return false;
-        }
-        if (arg0.length != arg1.length) {
-            return false;
-        }
-        int n2 = n = 0;
-        while (n2 != arg0.length) {
-            if (arg0[n] != arg1[n]) {
-                return false;
-            }
-            n2 = ++n;
-        }
-        return true;
-    }
-
-    public static short[] cfr_renamed_563(short[] arg0, short arg1) {
-        short[] sArray;
-        if (arg0 == null) {
-            short[] sArray2 = new short[1];
-            sArray2[0] = arg1;
-            return sArray2;
-        }
-        int n = arg0.length;
-        short[] sArray3 = sArray = new short[n + 1];
-        System.arraycopy(arg0, 0, sArray3, 0, n);
-        sArray3[n] = arg1;
-        return sArray;
-    }
-
-    public static String cfr_renamed_9(String s) {
-        int n = s.length();
-        int n2 = n - 1;
-        char[] cArray = new char[n];
-        int n3 = 4 << 4 ^ 3 << 1;
-        int cfr_ignored_0 = (2 ^ 5) << 3 ^ 4;
-        int n4 = n2;
-        int n5 = (3 ^ 5) << 4 ^ 1 << 1;
-        while (n4 >= 0) {
-            int n6 = n2--;
-            cArray[n6] = (char)(s.charAt(n6) ^ n5);
-            if (n2 < 0) break;
-            int n7 = n2--;
-            cArray[n7] = (char)(s.charAt(n7) ^ n3);
-            n4 = n2;
-        }
-        return new String(cArray);
-    }
-
-    public static byte[] cfr_renamed_564(byte[] arg0, byte[] arg1) {
-        if (arg0 == null) {
-            return null;
-        }
-        if (arg1 == null || arg1.length != arg0.length) {
-            return sprzra.cfr_renamed_158(arg0);
-        }
-        System.arraycopy(arg0, 0, arg1, 0, arg1.length);
-        return arg1;
-    }
-
-    public static byte[] cfr_renamed_158(byte[] arg0) {
-        if (arg0 == null) {
-            return null;
-        }
-        byte[] byArray = new byte[arg0.length];
-        System.arraycopy(arg0, 0, byArray, 0, arg0.length);
-        return byArray;
-    }
-
-    public static boolean cfr_renamed_565(long[] arg0, long[] arg1) {
-        int n;
-        if (arg0 == arg1) {
-            return true;
-        }
-        if (arg0 == null || arg1 == null) {
-            return false;
-        }
-        if (arg0.length != arg1.length) {
-            return false;
-        }
-        int n2 = n = 0;
-        while (n2 != arg0.length) {
-            if (arg0[n] != arg1[n]) {
-                return false;
-            }
-            n2 = ++n;
-        }
-        return true;
-    }
 }
-

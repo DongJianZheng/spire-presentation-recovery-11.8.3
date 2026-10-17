@@ -1,17 +1,5 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprcme;
-import com.spire.presentation.packages.sprjsg;
-import com.spire.presentation.packages.sprope;
-import com.spire.presentation.packages.sprtxca;
-import com.spire.presentation.packages.sprvva;
-import com.spire.presentation.packages.sprxue;
-import com.spire.presentation.packages.spryte;
-import com.spire.presentation.packages.sprywa;
-import com.spire.presentation.packages.sprzra;
 import java.io.IOException;
 import java.text.ParseException;
 import java.text.SimpleDateFormat;
@@ -20,249 +8,413 @@ import java.util.Locale;
 import java.util.SimpleTimeZone;
 import java.util.TimeZone;
 
-public class sprrpe
-extends sprvva {
-    private byte[] cfr_renamed_4;
+public class sprrpe extends sprvva {
+   private byte[] spr_u2031_;
 
-    /*
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    public static sprrpe cfr_renamed_23(Object arg0) {
-        if (arg0 == null || arg0 instanceof sprrpe) {
-            return (sprrpe)arg0;
-        }
-        if (!(arg0 instanceof byte[])) {
-            throw new IllegalArgumentException(new StringBuilder().insert(0, sprtxca.cfr_renamed_9(".z+s w+6(t-s$bg\u007f)6 s3_)e3w)u\",g")).append(arg0.getClass().getName()).toString());
-        }
-        try {
-            return (sprrpe)sprrpe.cfr_renamed_184((byte[])arg0);
-        }
-        catch (Exception exception) {
-            throw new IllegalArgumentException(new StringBuilder().insert(0, sprjsg.cfr_renamed_9("4J2K5M?CqA#V>VqM?\u00046A%m?W%E?G4\u001eq")).append(exception.toString()).toString());
-        }
-    }
+   public static sprrpe spr_u2531__u201C_/* $VF was: spr┱“ */(Object object) {
+      if (object == null || object instanceof sprrpe) {
+         return (sprrpe)object;
+      }
 
-    public String cfr_renamed_4939() {
-        return sprywa.cfr_renamed_184(this.cfr_renamed_4);
-    }
+      if (object instanceof byte[]) {
+         try {
+            return (sprrpe)spr_u25D1__u2019_/* $VF was: spr◑’ */((byte[])object);
+         } catch (Exception exception) {
+            throw new IllegalArgumentException(
+               new StringBuilder()
+                  .insert(0, sprjsg.spr_u2156__u201C_/* $VF was: spr⅖“ */("4J2K5M?CqA#V>VqM?\u00046A%m?W%E?G4\u001eq"))
+                  .append(exception.toString())
+                  .toString()
+            );
+         }
+      } else {
+         throw new IllegalArgumentException(
+            new StringBuilder()
+               .insert(0, sprtxca.spr_u2156__u201C_/* $VF was: spr⅖“ */(".z+s w+6(t-s$bg\u007f)6 s3_)e3w)u\",g"))
+               .append(object.getClass().getName())
+               .toString()
+         );
+      }
+   }
 
-    @Override
-    public boolean cfr_renamed_4788(sprvva arg0) {
-        if (!(arg0 instanceof sprrpe)) {
-            return false;
-        }
-        return sprzra.cfr_renamed_92(this.cfr_renamed_4, ((sprrpe)arg0).cfr_renamed_4);
-    }
+   public String spr_u2533__u222B_/* $VF was: spr┳∫ */() {
+      return sprywa.spr_u25D1__u2019_/* $VF was: spr◑’ */(this.spr_u2031_);
+   }
 
-    public sprrpe(Date arg0, Locale arg1) {
-        SimpleDateFormat simpleDateFormat;
-        SimpleDateFormat simpleDateFormat2 = simpleDateFormat = new SimpleDateFormat(sprjsg.cfr_renamed_9("(](]\u001ci5@\u0019l<I\"Wv~v"), arg1);
-        SimpleDateFormat simpleDateFormat3 = simpleDateFormat;
-        simpleDateFormat2.setTimeZone(new SimpleTimeZone(0, sprtxca.cfr_renamed_9("\u001d")));
-        this.cfr_renamed_4 = sprywa.cfr_renamed_433(simpleDateFormat2.format(arg0));
-    }
+   @Override
+   public boolean spr_u2502__u2021_/* $VF was: spr│‡ */(sprvva sprvva) {
+      return !(sprvva instanceof sprrpe) ? false : sprzra.spr_u2520__u201D_/* $VF was: spr┠” */(this.spr_u2031_, ((sprrpe)sprvva).spr_u2031_);
+   }
 
-    /*
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    public sprrpe(String string) {
-        this.cfr_renamed_4 = sprywa.cfr_renamed_433(string);
-        try {
-            this.cfr_renamed_110();
-            return;
-        }
-        catch (ParseException parseException) {
-            throw new IllegalArgumentException(new StringBuilder().insert(0, sprjsg.cfr_renamed_9("8J'E=M5\u00045E%AqW%V8J6\u001eq")).append(parseException.getMessage()).toString());
-        }
-    }
+   public sprrpe(Date date, Locale locale) {
+      SimpleDateFormat simpledateformat = new SimpleDateFormat(sprjsg.spr_u2156__u201C_/* $VF was: spr⅖“ */("(](]\u001ci5@\u0019l<I\"Wv~v"), locale);
+      simpledateformat.setTimeZone(new SimpleTimeZone(0, sprtxca.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u001d")));
+      this.spr_u2031_ = sprywa.spr_u215D__u201D_/* $VF was: spr⅝” */(simpledateformat.format(date));
+   }
 
-    @Override
-    public int hashCode() {
-        return sprzra.cfr_renamed_95(this.cfr_renamed_4);
-    }
+   public sprrpe(String s) {
+      this.spr_u2031_ = sprywa.spr_u215D__u201D_/* $VF was: spr⅝” */(s);
 
-    /*
-     * Enabled aggressive block sorting
-     */
-    public Date cfr_renamed_110() throws ParseException {
-        SimpleDateFormat simpleDateFormat;
-        sprrpe sprrpe2;
-        SimpleDateFormat simpleDateFormat2;
-        String string;
-        String string2 = string = sprywa.cfr_renamed_184(this.cfr_renamed_4);
-        if (string.endsWith(sprtxca.cfr_renamed_9("\u001d"))) {
-            (this.cfr_renamed_4940() ? (simpleDateFormat2 = new SimpleDateFormat(sprjsg.cfr_renamed_9("(](]\u001ci5@\u0019l<I\"W\u007fw\u0002wv~v"))) : (simpleDateFormat2 = new SimpleDateFormat(sprtxca.cfr_renamed_9(">o>o\n[#r\u000f^*{4e`L`")))).setTimeZone(new SimpleTimeZone(0, sprjsg.cfr_renamed_9("\u000b")));
-            sprrpe2 = this;
-        } else if (string.indexOf(45) > 0 || string.indexOf(43) > 0) {
-            SimpleDateFormat simpleDateFormat3;
-            SimpleDateFormat simpleDateFormat4;
-            sprrpe sprrpe3 = this;
-            string2 = sprrpe3.cfr_renamed_2147();
-            if (sprrpe3.cfr_renamed_4940()) {
-                simpleDateFormat4 = new SimpleDateFormat(sprtxca.cfr_renamed_9(">o>o\n[#r\u000f^*{4eiE\u0014E="));
-                simpleDateFormat3 = simpleDateFormat2 = simpleDateFormat4;
+      try {
+         this.spr_u2557__u2031_/* $VF was: spr╗‱ */();
+      } catch (ParseException parseexception) {
+         throw new IllegalArgumentException(
+            new StringBuilder().insert(0, sprjsg.spr_u2156__u201C_/* $VF was: spr⅖“ */("8J'E=M5\u00045E%AqW%V8J6\u001eq")).append(parseexception.getMessage()).toString()
+         );
+      }
+   }
+
+   @Override
+   public int hashCode() {
+      return sprzra.spr_u06E9__u2021_/* $VF was: spr۩‡ */(this.spr_u2031_);
+   }
+
+   public Date spr_u2557__u2031_/* $VF was: spr╗‱ */() throws ParseException {
+      int k;
+      SimpleDateFormat simpledateformat;
+      String s;
+      String s1;
+      sprrpe sprrpe;
+      if ((s1 = s = sprywa.spr_u25D1__u2019_/* $VF was: spr◑’ */(this.spr_u2031_)).endsWith(sprtxca.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u001d"))) {
+         (this.spr_u2540__u222B_/* $VF was: spr╀∫ */()
+               ? (simpledateformat = new SimpleDateFormat(sprjsg.spr_u2156__u201C_/* $VF was: spr⅖“ */("(](]\u001ci5@\u0019l<I\"W\u007fw\u0002wv~v")))
+               : (simpledateformat = new SimpleDateFormat(sprtxca.spr_u2156__u201C_/* $VF was: spr⅖“ */(">o>o\n[#r\u000f^*{4e`L`"))))
+            .setTimeZone(new SimpleTimeZone(0, sprjsg.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u000b")));
+         sprrpe = this;
+      } else if (s.indexOf(45) <= 0 && s.indexOf(43) <= 0) {
+         boolean flag1 = this.spr_u2540__u222B_/* $VF was: spr╀∫ */();
+         SimpleDateFormat simpledateformat1 = new SimpleDateFormat();
+         if (flag1) {
+            simpledateformat1 = new SimpleDateFormat(sprjsg.spr_u2156__u201C_/* $VF was: spr⅖“ */("](](i\u001c@5l\u0019I<W\"\n\u0002w\u0002"));
+            simpledateformat = simpledateformat1;
+         } else {
+            simpledateformat1 = new SimpleDateFormat(sprtxca.spr_u2156__u201C_/* $VF was: spr⅖“ */("o>o>[\nr#^\u000f{*e4"));
+            simpledateformat = simpledateformat1;
+         }
+
+         simpledateformat1.setTimeZone(new SimpleTimeZone(0, TimeZone.getDefault().getID()));
+         sprrpe = this;
+      } else {
+         s1 = this.spr_u215E__u21A0_/* $VF was: spr⅞↠ */();
+         boolean flag = this.spr_u2540__u222B_/* $VF was: spr╀∫ */();
+         SimpleDateFormat simpledateformat2 = new SimpleDateFormat();
+         if (flag) {
+            simpledateformat2 = new SimpleDateFormat(sprtxca.spr_u2156__u201C_/* $VF was: spr⅖“ */(">o>o\n[#r\u000f^*{4eiE\u0014E="));
+            simpledateformat = simpledateformat2;
+         } else {
+            simpledateformat2 = new SimpleDateFormat(sprjsg.spr_u2156__u201C_/* $VF was: spr⅖“ */("(](]\u001ci5@\u0019l<I\"W+"));
+            simpledateformat = simpledateformat2;
+         }
+
+         simpledateformat2.setTimeZone(new SimpleTimeZone(0, sprtxca.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u001d")));
+         sprrpe = this;
+      }
+
+      if (sprrpe.spr_u2540__u222B_/* $VF was: spr╀∫ */()) {
+         String s2 = s1.substring(14);
+
+         int i;
+         label58: {
+            for (int j = i = 1; j < s2.length(); j = ++i) {
+               char c0 = s2.charAt(i);
+               if ('0' > c0) {
+                  break;
+               }
+
+               if (c0 > '9') {
+                  k = i;
+                  break label58;
+               }
+            }
+
+            k = i;
+         }
+
+         if (k - 1 > 3) {
+            s2 = new StringBuilder().insert(0, s2.substring(0, 4)).append(s2.substring(i)).toString();
+            s1 = new StringBuilder().insert(0, s1.substring(0, 14)).append(s2).toString();
+            return simpledateformat.parse(s1);
+         }
+
+         if (i - 1 == 1) {
+            s2 = new StringBuilder().insert(0, s2.substring(0, i)).append(sprjsg.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u0014a")).append(s2.substring(i)).toString();
+            s1 = new StringBuilder().insert(0, s1.substring(0, 14)).append(s2).toString();
+            return simpledateformat.parse(s1);
+         }
+
+         if (i - 1 == 2) {
+            s2 = new StringBuilder().insert(0, s2.substring(0, i)).append("0").append(s2.substring(i)).toString();
+            s1 = new StringBuilder().insert(0, s1.substring(0, 14)).append(s2).toString();
+         }
+      }
+
+      return simpledateformat.parse(s1);
+   }
+
+   @Override
+   public boolean spr_u252F__u201D_/* $VF was: spr┯” */() {
+      return false;
+   }
+
+   @Override
+   public void spr_u2588__u201D_/* $VF was: spr█” */(sprope sprope) throws IOException {
+      sprope.spr_u2506__u222B_/* $VF was: spr┆∫ */(24, this.spr_u2031_);
+   }
+
+   public java.lang.String spr_u215E__u21A0_() {
+      byte[] recoveredValue0 = ((com.spire.presentation.packages.sprrpe)(this)).spr_u2031_;
+      java.lang.String recoveredValue1 = com.spire.presentation.packages.sprywa.spr_u25D1__u2019_((byte[])(recoveredValue0));
+      java.lang.String recoveredValue2 = recoveredValue1;
+      int recoveredValue3 = ((java.lang.String)(recoveredValue1)).length();
+      int recoveredValue4 = (recoveredValue3 - 1);
+      char recoveredValue5 = ((java.lang.String)(recoveredValue1)).charAt((int)(recoveredValue4));
+      if (!(recoveredValue5 != 90)) {
+         java.lang.StringBuilder recoveredValue7 = new java.lang.StringBuilder();
+         int recoveredValue8 = ((java.lang.String)(recoveredValue2)).length();
+         int recoveredValue9 = (recoveredValue8 - 1);
+         java.lang.String recoveredValue10 = ((java.lang.String)(recoveredValue2)).substring((int)(0), (int)(recoveredValue9));
+         java.lang.StringBuilder recoveredValue11 = ((java.lang.StringBuilder)(recoveredValue7)).insert((int)(0), (java.lang.String)(recoveredValue10));
+         java.lang.String recoveredValue12 = "\u0000[\u0013=w&}&w";
+         java.lang.String recoveredValue13 = com.spire.presentation.packages.sprtxca.spr_u2156__u201C_((java.lang.String)(recoveredValue12));
+         java.lang.StringBuilder recoveredValue14 = ((java.lang.StringBuilder)(recoveredValue11)).append((java.lang.String)(recoveredValue13));
+         java.lang.String recoveredValue15 = ((java.lang.StringBuilder)(recoveredValue14)).toString();
+         return (java.lang.String)(recoveredValue15);
+      }
+      int recoveredValue16 = ((java.lang.String)(recoveredValue2)).length();
+      int recoveredValue17 = (recoveredValue16 - 5);
+      int recoveredValue18 = recoveredValue17;
+      char recoveredValue19 = ((java.lang.String)(recoveredValue2)).charAt((int)(recoveredValue17));
+      char recoveredValue20 = recoveredValue19;
+      if (recoveredValue19 == 45) {
+         java.lang.StringBuilder recoveredValue22 = new java.lang.StringBuilder();
+         java.lang.String recoveredValue23 = ((java.lang.String)(recoveredValue2)).substring((int)(0), (int)(recoveredValue18));
+         java.lang.StringBuilder recoveredValue24 = ((java.lang.StringBuilder)(recoveredValue22)).insert((int)(0), (java.lang.String)(recoveredValue23));
+         java.lang.String recoveredValue25 = "\u0016i\u0005";
+         java.lang.String recoveredValue26 = com.spire.presentation.packages.sprjsg.spr_u2156__u201C_((java.lang.String)(recoveredValue25));
+         java.lang.StringBuilder recoveredValue27 = ((java.lang.StringBuilder)(recoveredValue24)).append((java.lang.String)(recoveredValue26));
+         int recoveredValue28 = (recoveredValue18 + 3);
+         java.lang.String recoveredValue29 = ((java.lang.String)(recoveredValue2)).substring((int)(recoveredValue18), (int)(recoveredValue28));
+         java.lang.StringBuilder recoveredValue30 = ((java.lang.StringBuilder)(recoveredValue27)).append((java.lang.String)(recoveredValue29));
+         java.lang.String recoveredValue31 = ":";
+         java.lang.StringBuilder recoveredValue32 = ((java.lang.StringBuilder)(recoveredValue30)).append((java.lang.String)(recoveredValue31));
+         int recoveredValue33 = (recoveredValue18 + 3);
+         java.lang.String recoveredValue34 = ((java.lang.String)(recoveredValue2)).substring((int)(recoveredValue33));
+         java.lang.StringBuilder recoveredValue35 = ((java.lang.StringBuilder)(recoveredValue32)).append((java.lang.String)(recoveredValue34));
+         java.lang.String recoveredValue36 = ((java.lang.StringBuilder)(recoveredValue35)).toString();
+         return (java.lang.String)(recoveredValue36);
+      } else {
+         if (!(recoveredValue20 != 43)) {
+            java.lang.StringBuilder recoveredValue38 = new java.lang.StringBuilder();
+            java.lang.String recoveredValue39 = ((java.lang.String)(recoveredValue2)).substring((int)(0), (int)(recoveredValue18));
+            java.lang.StringBuilder recoveredValue40 = ((java.lang.StringBuilder)(recoveredValue38)).insert((int)(0), (java.lang.String)(recoveredValue39));
+            java.lang.String recoveredValue41 = "\u0016i\u0005";
+            java.lang.String recoveredValue42 = com.spire.presentation.packages.sprjsg.spr_u2156__u201C_((java.lang.String)(recoveredValue41));
+            java.lang.StringBuilder recoveredValue43 = ((java.lang.StringBuilder)(recoveredValue40)).append((java.lang.String)(recoveredValue42));
+            int recoveredValue44 = (recoveredValue18 + 3);
+            java.lang.String recoveredValue45 = ((java.lang.String)(recoveredValue2)).substring((int)(recoveredValue18), (int)(recoveredValue44));
+            java.lang.StringBuilder recoveredValue46 = ((java.lang.StringBuilder)(recoveredValue43)).append((java.lang.String)(recoveredValue45));
+            java.lang.String recoveredValue47 = ":";
+            java.lang.StringBuilder recoveredValue48 = ((java.lang.StringBuilder)(recoveredValue46)).append((java.lang.String)(recoveredValue47));
+            int recoveredValue49 = (recoveredValue18 + 3);
+            java.lang.String recoveredValue50 = ((java.lang.String)(recoveredValue2)).substring((int)(recoveredValue49));
+            java.lang.StringBuilder recoveredValue51 = ((java.lang.StringBuilder)(recoveredValue48)).append((java.lang.String)(recoveredValue50));
+            java.lang.String recoveredValue52 = ((java.lang.StringBuilder)(recoveredValue51)).toString();
+            return (java.lang.String)(recoveredValue52);
+         }
+         int recoveredValue53 = ((java.lang.String)(recoveredValue2)).length();
+         int recoveredValue54 = (recoveredValue53 - 3);
+         int recoveredValue55 = recoveredValue54;
+         char recoveredValue56 = ((java.lang.String)(recoveredValue2)).charAt((int)(recoveredValue54));
+         char recoveredValue57 = recoveredValue56;
+         if (recoveredValue56 == 45) {
+            java.lang.StringBuilder recoveredValue59 = new java.lang.StringBuilder();
+            java.lang.String recoveredValue60 = ((java.lang.String)(recoveredValue2)).substring((int)(0), (int)(recoveredValue55));
+            java.lang.StringBuilder recoveredValue61 = ((java.lang.StringBuilder)(recoveredValue59)).insert((int)(0), (java.lang.String)(recoveredValue60));
+            java.lang.String recoveredValue62 = "\u0000[\u0013";
+            java.lang.String recoveredValue63 = com.spire.presentation.packages.sprtxca.spr_u2156__u201C_((java.lang.String)(recoveredValue62));
+            java.lang.StringBuilder recoveredValue64 = ((java.lang.StringBuilder)(recoveredValue61)).append((java.lang.String)(recoveredValue63));
+            java.lang.String recoveredValue65 = ((java.lang.String)(recoveredValue2)).substring((int)(recoveredValue55));
+            java.lang.StringBuilder recoveredValue66 = ((java.lang.StringBuilder)(recoveredValue64)).append((java.lang.String)(recoveredValue65));
+            java.lang.String recoveredValue67 = "k\u0014a";
+            java.lang.String recoveredValue68 = com.spire.presentation.packages.sprjsg.spr_u2156__u201C_((java.lang.String)(recoveredValue67));
+            java.lang.StringBuilder recoveredValue69 = ((java.lang.StringBuilder)(recoveredValue66)).append((java.lang.String)(recoveredValue68));
+            java.lang.String recoveredValue70 = ((java.lang.StringBuilder)(recoveredValue69)).toString();
+            return (java.lang.String)(recoveredValue70);
+         } else {
+            if (!(recoveredValue57 != 43)) {
+               java.lang.StringBuilder recoveredValue72 = new java.lang.StringBuilder();
+               java.lang.String recoveredValue73 = ((java.lang.String)(recoveredValue2)).substring((int)(0), (int)(recoveredValue55));
+               java.lang.StringBuilder recoveredValue74 = ((java.lang.StringBuilder)(recoveredValue72)).insert((int)(0), (java.lang.String)(recoveredValue73));
+               java.lang.String recoveredValue75 = "\u0000[\u0013";
+               java.lang.String recoveredValue76 = com.spire.presentation.packages.sprtxca.spr_u2156__u201C_((java.lang.String)(recoveredValue75));
+               java.lang.StringBuilder recoveredValue77 = ((java.lang.StringBuilder)(recoveredValue74)).append((java.lang.String)(recoveredValue76));
+               java.lang.String recoveredValue78 = ((java.lang.String)(recoveredValue2)).substring((int)(recoveredValue55));
+               java.lang.StringBuilder recoveredValue79 = ((java.lang.StringBuilder)(recoveredValue77)).append((java.lang.String)(recoveredValue78));
+               java.lang.String recoveredValue80 = "k\u0014a";
+               java.lang.String recoveredValue81 = com.spire.presentation.packages.sprjsg.spr_u2156__u201C_((java.lang.String)(recoveredValue80));
+               java.lang.StringBuilder recoveredValue82 = ((java.lang.StringBuilder)(recoveredValue79)).append((java.lang.String)(recoveredValue81));
+               java.lang.String recoveredValue83 = ((java.lang.StringBuilder)(recoveredValue82)).toString();
+               return (java.lang.String)(recoveredValue83);
+            }
+            java.lang.StringBuilder recoveredValue85 = new java.lang.StringBuilder();
+            java.lang.StringBuilder recoveredValue86 = ((java.lang.StringBuilder)(recoveredValue85)).insert((int)(0), (java.lang.String)(recoveredValue2));
+            java.lang.String recoveredValue87 = this.spr_u2590__u222B_();
+            java.lang.StringBuilder recoveredValue88 = ((java.lang.StringBuilder)(recoveredValue86)).append((java.lang.String)(recoveredValue87));
+            java.lang.String recoveredValue89 = ((java.lang.StringBuilder)(recoveredValue88)).toString();
+            return (java.lang.String)(recoveredValue89);
+         }
+      }
+   }
+
+   @Override
+   public int spr_u201D__u2021_/* $VF was: spr”‡ */() {
+      int i = this.spr_u2031_.length;
+      return 1 + sprcme.spr_u252C__u222B_/* $VF was: spr┬∫ */(i) + i;
+   }
+
+   public static sprrpe spr_u2516__u201C_/* $VF was: spr┖“ */(spryte spryte, boolean i) {
+      sprvva sprvva = spryte.spr_u2514__u2022_/* $VF was: spr└• */();
+      return !i && !(sprvva instanceof sprrpe) ? new sprrpe(((sprxue)sprvva).spr_u222D__u21C6_/* $VF was: spr∭⇆ */()) : spr_u2531__u201C_/* $VF was: spr┱“ */(sprvva);
+   }
+
+   public sprrpe(Date date) {
+      SimpleDateFormat simpledateformat = new SimpleDateFormat(sprtxca.spr_u2156__u201C_/* $VF was: spr⅖“ */(">o>o\n[#r\u000f^*{4e`L`"));
+      simpledateformat.setTimeZone(new SimpleTimeZone(0, sprjsg.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u000b")));
+      this.spr_u2031_ = sprywa.spr_u215D__u201D_/* $VF was: spr⅝” */(simpledateformat.format(date));
+   }
+
+   public sprrpe(byte[] abyte) {
+      this.spr_u2031_ = abyte;
+   }
+
+   private boolean spr_u2540__u222B_() {
+      int var1;
+      for(int var10000 = var1 = 0; var10000 != this.spr_u2031_.length; var10000 = var1) {
+         if (this.spr_u2031_[var1] == 46 && var1 == 14) {
+            return true;
+         }
+
+         ++var1;
+      }
+
+      return false;
+   }
+
+   private java.lang.String spr_u2590__u222B_() {
+      java.lang.String recoveredValue0 = "+";
+      java.lang.String recoveredValue1 = recoveredValue0;
+      java.util.TimeZone recoveredValue2 = java.util.TimeZone.getDefault();
+      java.util.TimeZone recoveredValue3 = recoveredValue2;
+      int recoveredValue4 = ((java.util.TimeZone)(recoveredValue2)).getRawOffset();
+      int recoveredValue5 = recoveredValue4;
+      java.lang.String recoveredValue13;
+      int recoveredValue14;
+      joinrecoveredValue6: {
+if (recoveredValue4 >= 0) {
+         recoveredValue13 = (java.lang.String)(recoveredValue1);
+recoveredValue14 = (int)(recoveredValue5);
+         break joinrecoveredValue6;
+      } else {
+         java.lang.String recoveredValue8 = "-";
+         java.lang.String recoveredValue9 = recoveredValue8;
+         int recoveredValue10 = -(recoveredValue5);
+         int recoveredValue11 = recoveredValue10;
+         recoveredValue13 = (java.lang.String)(recoveredValue9);
+recoveredValue14 = (int)(recoveredValue11);
+         break joinrecoveredValue6;
+      }
+      }
+      int recoveredValue15 = (recoveredValue14 / 3600000);
+      int recoveredValue16 = recoveredValue15;
+      int recoveredValue17 = (recoveredValue16 * 60);
+      int recoveredValue18 = (recoveredValue17 * 60);
+      int recoveredValue19 = (recoveredValue18 * 1000);
+      int recoveredValue20 = (recoveredValue14 - recoveredValue19);
+      int recoveredValue21 = (recoveredValue20 / 60000);
+      int recoveredValue22 = recoveredValue21;
+      int recoveredValue23 = (int)(recoveredValue16);
+      int recoveredValue43;
+      int recoveredValue44;
+      tryExitrecoveredValue24: {
+tryExitrecoveredValue25: {
+try {
+         boolean recoveredValue26 = ((java.util.TimeZone)(recoveredValue3)).useDaylightTime();
+         if ((recoveredValue26 ? 1 : 0) == 0) {
+            recoveredValue44 = (int)(recoveredValue16);
+            break tryExitrecoveredValue25;
+         } else {
+            java.util.Date recoveredValue28 = ((com.spire.presentation.packages.sprrpe)(this)).spr_u2557__u2031_();
+            boolean recoveredValue29 = ((java.util.TimeZone)(recoveredValue3)).inDaylightTime((java.util.Date)(recoveredValue28));
+            if ((recoveredValue29 ? 1 : 0) == 0) {
+               recoveredValue44 = (int)(recoveredValue16);
+               break tryExitrecoveredValue25;
             } else {
-                simpleDateFormat4 = new SimpleDateFormat(sprjsg.cfr_renamed_9("(](]\u001ci5@\u0019l<I\"W+"));
-                simpleDateFormat3 = simpleDateFormat2 = simpleDateFormat4;
+               java.lang.String recoveredValue31 = "+";
+               boolean recoveredValue32 = ((java.lang.String)(recoveredValue13)).equals((java.lang.Object)(recoveredValue31));
+               int recoveredValue36;
+               joinrecoveredValue33: {
+         if ((recoveredValue32 ? 1 : 0) == 0) {
+                  recoveredValue36 = (int)(-1);
+                  break joinrecoveredValue33;
+               } else {
+                  recoveredValue36 = (int)(1);
+                  break joinrecoveredValue33;
+               }
+               }
+               int recoveredValue37 = (recoveredValue16 + recoveredValue36);
+               int recoveredValue38 = recoveredValue37;
+               recoveredValue23 = (int)(recoveredValue38);
+               recoveredValue43 = (int)(recoveredValue38);
+               break tryExitrecoveredValue24;
             }
-            simpleDateFormat3.setTimeZone(new SimpleTimeZone(0, sprtxca.cfr_renamed_9("\u001d")));
-            sprrpe2 = this;
-        } else {
-            SimpleDateFormat simpleDateFormat5;
-            SimpleDateFormat simpleDateFormat6;
-            if (this.cfr_renamed_4940()) {
-                simpleDateFormat6 = new SimpleDateFormat(sprjsg.cfr_renamed_9("](](i\u001c@5l\u0019I<W\"\n\u0002w\u0002"));
-                simpleDateFormat5 = simpleDateFormat2 = simpleDateFormat6;
-            } else {
-                simpleDateFormat6 = new SimpleDateFormat(sprtxca.cfr_renamed_9("o>o>[\nr#^\u000f{*e4"));
-                simpleDateFormat5 = simpleDateFormat2 = simpleDateFormat6;
-            }
-            simpleDateFormat5.setTimeZone(new SimpleTimeZone(0, TimeZone.getDefault().getID()));
-            sprrpe2 = this;
-        }
-        if (sprrpe2.cfr_renamed_4940()) {
-            int n;
-            int n2;
-            String string3;
-            block14: {
-                char c;
-                string3 = string2.substring(14);
-                int n3 = n2 = 1;
-                while (n3 < string3.length() && '0' <= (c = string3.charAt(n2))) {
-                    if (c > '9') {
-                        n = n2;
-                        break block14;
-                    }
-                    n3 = ++n2;
-                }
-                n = n2;
-            }
-            if (n - 1 > 3) {
-                string3 = new StringBuilder().insert(0, string3.substring(0, 4)).append(string3.substring(n2)).toString();
-                string2 = new StringBuilder().insert(0, string2.substring(0, 14)).append(string3).toString();
-                simpleDateFormat = simpleDateFormat2;
-                return simpleDateFormat.parse(string2);
-            }
-            if (n2 - 1 == 1) {
-                string3 = new StringBuilder().insert(0, string3.substring(0, n2)).append(sprjsg.cfr_renamed_9("\u0014a")).append(string3.substring(n2)).toString();
-                string2 = new StringBuilder().insert(0, string2.substring(0, 14)).append(string3).toString();
-                simpleDateFormat = simpleDateFormat2;
-                return simpleDateFormat.parse(string2);
-            }
-            if (n2 - 1 == 2) {
-                string3 = new StringBuilder().insert(0, string3.substring(0, n2)).append("0").append(string3.substring(n2)).toString();
-                string2 = new StringBuilder().insert(0, string2.substring(0, 14)).append(string3).toString();
-            }
-        }
-        simpleDateFormat = simpleDateFormat2;
-        return simpleDateFormat.parse(string2);
-    }
+         }
+      } catch (java.text.ParseException recoveredValue40) {
+         int recoveredValue41 = recoveredValue23;
+         recoveredValue44 = (int)(recoveredValue41);
+         break tryExitrecoveredValue25;
+      }
+      }
+      java.lang.StringBuilder recoveredValue46 = new java.lang.StringBuilder();
+      java.lang.String recoveredValue47 = "\u0000[\u0013";
+      java.lang.String recoveredValue48 = com.spire.presentation.packages.sprtxca.spr_u2156__u201C_((java.lang.String)(recoveredValue47));
+      java.lang.StringBuilder recoveredValue49 = ((java.lang.StringBuilder)(recoveredValue46)).insert((int)(0), (java.lang.String)(recoveredValue48));
+      java.lang.StringBuilder recoveredValue50 = ((java.lang.StringBuilder)(recoveredValue49)).append((java.lang.String)(recoveredValue13));
+      java.lang.String recoveredValue51 = this.spr_u257D__u222B_((int)(recoveredValue44));
+      java.lang.StringBuilder recoveredValue52 = ((java.lang.StringBuilder)(recoveredValue50)).append((java.lang.String)(recoveredValue51));
+      java.lang.String recoveredValue53 = ":";
+      java.lang.StringBuilder recoveredValue54 = ((java.lang.StringBuilder)(recoveredValue52)).append((java.lang.String)(recoveredValue53));
+      java.lang.String recoveredValue55 = this.spr_u257D__u222B_((int)(recoveredValue22));
+      java.lang.StringBuilder recoveredValue56 = ((java.lang.StringBuilder)(recoveredValue54)).append((java.lang.String)(recoveredValue55));
+      java.lang.String recoveredValue57 = ((java.lang.StringBuilder)(recoveredValue56)).toString();
+      return (java.lang.String)(recoveredValue57);
 
-    @Override
-    public boolean cfr_renamed_4575() {
-        return false;
-    }
+      }
+      java.lang.StringBuilder recoveredValue59 = new java.lang.StringBuilder();
+      java.lang.String recoveredValue60 = "\u0000[\u0013";
+      java.lang.String recoveredValue61 = com.spire.presentation.packages.sprtxca.spr_u2156__u201C_((java.lang.String)(recoveredValue60));
+      java.lang.StringBuilder recoveredValue62 = ((java.lang.StringBuilder)(recoveredValue59)).insert((int)(0), (java.lang.String)(recoveredValue61));
+      java.lang.StringBuilder recoveredValue63 = ((java.lang.StringBuilder)(recoveredValue62)).append((java.lang.String)(recoveredValue13));
+      java.lang.String recoveredValue64 = this.spr_u257D__u222B_((int)(recoveredValue43));
+      java.lang.StringBuilder recoveredValue65 = ((java.lang.StringBuilder)(recoveredValue63)).append((java.lang.String)(recoveredValue64));
+      java.lang.String recoveredValue66 = ":";
+      java.lang.StringBuilder recoveredValue67 = ((java.lang.StringBuilder)(recoveredValue65)).append((java.lang.String)(recoveredValue66));
+      java.lang.String recoveredValue68 = this.spr_u257D__u222B_((int)(recoveredValue22));
+      java.lang.StringBuilder recoveredValue69 = ((java.lang.StringBuilder)(recoveredValue67)).append((java.lang.String)(recoveredValue68));
+      java.lang.String recoveredValue70 = ((java.lang.StringBuilder)(recoveredValue69)).toString();
+      return (java.lang.String)(recoveredValue70);
 
-    @Override
-    public void cfr_renamed_4613(sprope arg0) throws IOException {
-        arg0.cfr_renamed_4614(24, this.cfr_renamed_4);
-    }
+   }
 
-    private /* synthetic */ String cfr_renamed_4941(int arg0) {
-        if (arg0 < 10) {
-            return new StringBuilder().insert(0, "0").append(arg0).toString();
-        }
-        return Integer.toString(arg0);
-    }
-
-    public String cfr_renamed_2147() {
-        String string = sprywa.cfr_renamed_184(this.cfr_renamed_4);
-        if (string.charAt(string.length() - 1) == 'Z') {
-            String string2 = string;
-            return new StringBuilder().insert(0, string2.substring(0, string2.length() - 1)).append(sprtxca.cfr_renamed_9("\u0000[\u0013=w&}&w")).toString();
-        }
-        String string3 = string;
-        int n = string3.length() - 5;
-        char c = string3.charAt(n);
-        if (c == '-' || c == '+') {
-            int n2 = n;
-            return new StringBuilder().insert(0, string.substring(0, n)).append(sprjsg.cfr_renamed_9("\u0016i\u0005")).append(string.substring(n2, n2 + 3)).append(":").append(string.substring(n + 3)).toString();
-        }
-        String string4 = string;
-        n = string4.length() - 3;
-        c = string4.charAt(n);
-        if (c == '-' || c == '+') {
-            return new StringBuilder().insert(0, string.substring(0, n)).append(sprtxca.cfr_renamed_9("\u0000[\u0013")).append(string.substring(n)).append(sprjsg.cfr_renamed_9("k\u0014a")).toString();
-        }
-        return new StringBuilder().insert(0, string).append(this.cfr_renamed_4942()).toString();
-    }
-
-    @Override
-    public int cfr_renamed_4616() {
-        int n = this.cfr_renamed_4.length;
-        return 1 + sprcme.cfr_renamed_4586(n) + n;
-    }
-
-    public static sprrpe cfr_renamed_341(spryte arg0, boolean arg1) {
-        sprvva sprvva2 = arg0.cfr_renamed_2456();
-        if (arg1 || sprvva2 instanceof sprrpe) {
-            return sprrpe.cfr_renamed_23(sprvva2);
-        }
-        return new sprrpe(((sprxue)sprvva2).cfr_renamed_186());
-    }
-
-    public sprrpe(Date arg0) {
-        SimpleDateFormat simpleDateFormat;
-        SimpleDateFormat simpleDateFormat2 = simpleDateFormat = new SimpleDateFormat(sprtxca.cfr_renamed_9(">o>o\n[#r\u000f^*{4e`L`"));
-        SimpleDateFormat simpleDateFormat3 = simpleDateFormat;
-        simpleDateFormat2.setTimeZone(new SimpleTimeZone(0, sprjsg.cfr_renamed_9("\u000b")));
-        this.cfr_renamed_4 = sprywa.cfr_renamed_433(simpleDateFormat2.format(arg0));
-    }
-
-    private /* synthetic */ boolean cfr_renamed_4940() {
-        int n;
-        int n2 = n = 0;
-        while (n2 != this.cfr_renamed_4.length) {
-            if (this.cfr_renamed_4[n] == 46 && n == 14) {
-                return true;
-            }
-            n2 = ++n;
-        }
-        return false;
-    }
-
-    public sprrpe(byte[] byArray) {
-        this.cfr_renamed_4 = byArray;
-    }
-
-    /*
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    private /* synthetic */ String cfr_renamed_4942() {
-        String string = "+";
-        TimeZone timeZone = TimeZone.getDefault();
-        int n = timeZone.getRawOffset();
-        if (n < 0) {
-            string = "-";
-            n = -n;
-        }
-        int n2 = n / 3600000;
-        int n3 = (n - n2 * 60 * 60 * 1000) / 60000;
-        try {
-            if (!timeZone.useDaylightTime()) return new StringBuilder().insert(0, sprtxca.cfr_renamed_9("\u0000[\u0013")).append(string).append(this.cfr_renamed_4941(n2)).append(":").append(this.cfr_renamed_4941(n3)).toString();
-            if (!timeZone.inDaylightTime(this.cfr_renamed_110())) return new StringBuilder().insert(0, sprtxca.cfr_renamed_9("\u0000[\u0013")).append(string).append(this.cfr_renamed_4941(n2)).append(":").append(this.cfr_renamed_4941(n3)).toString();
-            return new StringBuilder().insert(0, sprtxca.cfr_renamed_9("\u0000[\u0013")).append(string).append(this.cfr_renamed_4941(n2 += string.equals("+") ? 1 : -1)).append(":").append(this.cfr_renamed_4941(n3)).toString();
-        }
-        catch (ParseException parseException) {
-            // empty catch block
-        }
-        return new StringBuilder().insert(0, sprtxca.cfr_renamed_9("\u0000[\u0013")).append(string).append(this.cfr_renamed_4941(n2)).append(":").append(this.cfr_renamed_4941(n3)).toString();
-    }
+   private java.lang.String spr_u257D__u222B_(int arg0) {
+      if (!(arg0 >= 10)) {
+         java.lang.StringBuilder recoveredValue1 = new java.lang.StringBuilder();
+         java.lang.String recoveredValue2 = "0";
+         java.lang.StringBuilder recoveredValue3 = ((java.lang.StringBuilder)(recoveredValue1)).insert((int)(0), (java.lang.String)(recoveredValue2));
+         java.lang.StringBuilder recoveredValue4 = ((java.lang.StringBuilder)(recoveredValue3)).append((int)(arg0));
+         java.lang.String recoveredValue5 = ((java.lang.StringBuilder)(recoveredValue4)).toString();
+         return (java.lang.String)(recoveredValue5);
+      }
+      java.lang.String recoveredValue6 = java.lang.Integer.toString((int)(arg0));
+      return (java.lang.String)(recoveredValue6);
+   }
 }
-

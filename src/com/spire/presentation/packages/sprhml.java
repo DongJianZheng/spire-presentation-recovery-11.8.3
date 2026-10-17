@@ -1,51 +1,50 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprpu;
-import com.spire.presentation.packages.sprsil;
-
 public class sprhml {
-    private sprsil cfr_renamed_3;
-    private sprpu cfr_renamed_4;
+   private sprsil spr_u201D_;
+   private sprpu spr_u2031_;
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprhml(sprsil sprsil2, sprpu sprpu2) {
-        void arg0;
-        sprhml sprhml2 = this;
-        sprhml2.cfr_renamed_3 = arg0;
-        sprhml2.cfr_renamed_4 = sprpu2;
-    }
+   public sprhml(sprsil sprsil, sprpu sprpu) {
+      this.spr_u201D_ = sprsil;
+      this.spr_u2031_ = sprpu;
+   }
 
-    public byte[] cfr_renamed_3536() {
-        sprhml sprhml2 = this;
-        return sprhml2.cfr_renamed_4.cfr_renamed_5983(sprhml2.cfr_renamed_3.cfr_renamed_1224());
-    }
+   public byte[] spr_u3020__u21A1_/* $VF was: spr〠↡ */() {
+      return this.spr_u2031_.spr_u2594__u2013_/* $VF was: spr▔– */(this.spr_u201D_.spr_u2155_/* $VF was: spr⅕ */());
+   }
 
-    public static String cfr_renamed_9(String s) {
-        int n = s.length();
-        int n2 = n - 1;
-        char[] cArray = new char[n];
-        int n3 = (3 ^ 5) << 4 ^ 4 << 1;
-        int cfr_ignored_0 = 1 << 3 ^ 1;
-        int n4 = n2;
-        int n5 = (2 ^ 5) << 4 ^ 1 << 1;
-        while (n4 >= 0) {
-            int n6 = n2--;
-            cArray[n6] = (char)(s.charAt(n6) ^ n5);
-            if (n2 < 0) break;
-            int n7 = n2--;
-            cArray[n7] = (char)(s.charAt(n7) ^ n3);
-            n4 = n2;
-        }
-        return new String(cArray);
-    }
+   public static String spr_u2156__u201C_/* $VF was: spr⅖“ */(String s) {
+      int k1 = (2 ^ 5) << 4 ^ 1 << 1;
+      int l1 = 1 << 3 ^ 1;
+      int i2 = (3 ^ 5) << 4 ^ 4 << 1;
+      int j2 = s.length();
+      char[] achar1 = new char[j2];
+      boolean flag = true;
+      int j;
+      int i1 = j = j2 - 1;
+      char[] achar = achar1;
+      int k = i2;
+      int l = i1;
+      int i = k1;
 
-    public sprsil cfr_renamed_3537() {
-        return this.cfr_renamed_3;
-    }
+      while (l >= 0) {
+         l1 = j;
+         int j1 = s.charAt(j);
+         j--;
+         achar[l1] = (char)(j1 ^ i);
+         if (j < 0) {
+            break;
+         }
+
+         j1 = j--;
+         achar[j1] = (char)(s.charAt(j1) ^ k);
+         l = j;
+      }
+
+      return new String(achar);
+   }
+
+   public sprsil spr_u2542__u21A1_/* $VF was: spr╂↡ */() {
+      return this.spr_u201D_;
+   }
 }
-

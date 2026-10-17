@@ -1,415 +1,448 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprove;
-import com.spire.presentation.packages.sprtf;
-import com.spire.presentation.packages.sprtip;
 import java.io.IOException;
 import java.io.OutputStream;
 
-public class spryme
-implements sprtf {
-    public byte cfr_renamed_2;
-    public final byte[] cfr_renamed_3;
-    public final byte[] cfr_renamed_4;
+public class spryme implements sprtf {
+   public byte spr_u203C_;
+   public final byte[] spr_u201D_;
+   public final byte[] spr_u2031_;
 
-    /*
-     * Enabled aggressive block sorting
-     */
-    public int cfr_renamed_499(byte[] arg0, int arg1, int arg2, byte[] arg3, int arg4) throws IOException {
-        int n;
-        int n2;
-        int n3;
-        int n4 = arg1;
-        int n5 = arg1 + arg2 - 2;
-        int n6 = arg4;
-        int n7 = n4;
-        while (n7 < n5) {
-            n3 = arg0[n4];
-            int n8 = arg0[++n4] & 0xFF;
-            n2 = n8;
-            int n9 = arg0[++n4] & 0xFF;
-            int n10 = n9;
-            byte[] byArray = arg3;
-            byArray[n6++] = this.cfr_renamed_3[n3 >>> 2 & 0x3F];
-            arg3[n6++] = this.cfr_renamed_3[(n3 << 4 | n2 >>> 4) & 0x3F];
-            byArray[n6++] = this.cfr_renamed_3[(n2 << 2 | n10 >>> 6) & 0x3F];
-            byArray[n6++] = this.cfr_renamed_3[n10 & 0x3F];
-            n7 = ++n4;
-        }
-        switch (arg2 - (n4 - arg1)) {
-            case 1: {
-                int n11 = arg0[n4] & 0xFF;
-                ++n4;
-                n3 = n11;
-                byte[] byArray = arg3;
-                byte[] byArray2 = arg3;
-                byArray[n6++] = this.cfr_renamed_3[n3 >>> 2 & 0x3F];
-                byArray2[n6++] = this.cfr_renamed_3[n3 << 4 & 0x3F];
-                byArray[n6++] = this.cfr_renamed_2;
-                byArray2[n6++] = this.cfr_renamed_2;
-                n = n6;
-                return n - arg4;
-            }
-            case 2: {
-                int n12 = arg0[n4] & 0xFF;
-                n3 = n12;
-                int n13 = arg0[++n4] & 0xFF;
-                ++n4;
-                n2 = n13;
-                byte[] byArray = arg3;
-                byte[] byArray3 = arg3;
-                byArray[n6++] = this.cfr_renamed_3[n3 >>> 2 & 0x3F];
-                byArray3[n6++] = this.cfr_renamed_3[(n3 << 4 | n2 >>> 4) & 0x3F];
-                byArray[n6++] = this.cfr_renamed_3[n2 << 2 & 0x3F];
-                byArray3[n6++] = this.cfr_renamed_2;
-                n = n6;
-                return n - arg4;
-            }
-        }
-        n = n6;
-        return n - arg4;
-    }
+   public int spr_u222B_/* $VF was: spr∫ */(byte[] abyte, int i, int j, byte[] abyte1, int k) throws IOException {
+      int l = i;
+      int i1 = i + j - 2;
+      int j1 = k;
 
-    @Override
-    public int cfr_renamed_3226(int arg0) {
-        return arg0 / 4 * 3;
-    }
+      for (int j3 = l; j3 < i1; j3 = l) {
+         byte b0 = abyte[l];
+         int k3 = abyte[++l] & 255;
+         l++;
+         int k1 = k3;
+         j3 = abyte[l] & 255;
+         l++;
+         int l1 = j3;
+         abyte1[j1++] = this.spr_u201D_[b0 >>> 2 & 63];
+         abyte1[j1++] = this.spr_u201D_[(b0 << 4 | k1 >>> 4) & 63];
+         abyte1[j1++] = this.spr_u201D_[(k1 << 2 | l1 >>> 6) & 63];
+         abyte1[j1++] = this.spr_u201D_[l1 & 63];
+      }
 
-    @Override
-    public int cfr_renamed_272(byte[] arg0, int arg1, int arg2, OutputStream arg3) throws IOException {
-        int n;
-        int n2;
-        int n3;
-        int n4;
-        byte[] byArray;
-        block9: {
-            byArray = new byte[54];
-            n4 = 0;
-            int n5 = 0;
-            int n6 = n3 = arg1 + arg2;
-            while (n6 > arg1) {
-                if (!this.cfr_renamed_500((char)arg0[n3 - 1])) {
-                    n2 = n3;
-                    break block9;
-                }
-                n6 = --n3;
-            }
-            n2 = n3;
-        }
-        if (n2 == 0) {
-            return 0;
-        }
-        int n7 = 0;
-        int n8 = n = n3;
-        while (n8 > arg1 && n7 != 4) {
-            if (!this.cfr_renamed_500((char)arg0[n - 1])) {
-                ++n7;
-            }
-            n8 = --n;
-        }
-        int n9 = n7 = this.cfr_renamed_508(arg0, arg1, n);
-        while (n9 < n) {
-            spryme spryme2 = this;
-            spryme spryme3 = this;
-            byte by = arg0[n7];
-            ++n7;
-            byte by2 = this.cfr_renamed_4[by];
-            n7 = spryme3.cfr_renamed_508(arg0, n7, n);
-            byte by3 = arg0[n7];
-            ++n7;
-            byte by4 = spryme3.cfr_renamed_4[by3];
-            n7 = spryme3.cfr_renamed_508(arg0, n7, n);
-            byte by5 = arg0[n7];
-            ++n7;
-            byte by6 = spryme2.cfr_renamed_4[by5];
-            n7 = spryme2.cfr_renamed_508(arg0, n7, n);
-            byte by7 = arg0[n7];
-            ++n7;
-            byte by8 = spryme2.cfr_renamed_4[by7];
-            if ((by2 | by4 | by6 | by8) < 0) {
-                throw new IOException(sprtip.cfr_renamed_9("zwex\u007fpw9pqrkrzg|aj3|}z|l}mvkv}3p}9qx`|%-3}rmr"));
-            }
-            byte[] byArray2 = byArray;
-            byArray2[n4++] = (byte)(by2 << 2 | by4 >> 4);
-            byArray[n4++] = (byte)(by4 << 4 | by6 >> 2);
-            byArray2[n4++] = (byte)(by6 << 6 | by8);
-            if (n4 == byArray.length) {
-                arg3.write(byArray);
-                n4 = 0;
-            }
-            n5 += 3;
-            n9 = n7 = this.cfr_renamed_508(arg0, n7, n);
-        }
-        if (n4 > 0) {
-            arg3.write(byArray, 0, n4);
-        }
-        spryme spryme4 = this;
-        spryme spryme5 = this;
-        int n10 = spryme5.cfr_renamed_508(arg0, n7, n3);
-        int n11 = spryme5.cfr_renamed_508(arg0, n10 + 1, n3);
-        int n12 = spryme4.cfr_renamed_508(arg0, n11 + 1, n3);
-        int n13 = spryme4.cfr_renamed_508(arg0, n12 + 1, n3);
-        return n5 += this.cfr_renamed_507(arg3, (char)arg0[n10], (char)arg0[n11], (char)arg0[n12], (char)arg0[n13]);
-    }
+      int l2;
+      switch (j - (l - i)) {
+         case 1:
 
-    public void cfr_renamed_495() {
-        int n;
-        int n2 = n = 0;
-        while (n2 < this.cfr_renamed_4.length) {
-            this.cfr_renamed_4[n++] = -1;
-            n2 = n;
-        }
-        int n3 = n = 0;
-        while (n3 < this.cfr_renamed_3.length) {
-            spryme spryme2 = this;
-            byte by = spryme2.cfr_renamed_3[n];
-            byte by2 = (byte)n;
-            spryme2.cfr_renamed_4[by] = by2;
-            n3 = ++n;
-        }
-    }
+            l2 = abyte[l] & 255;
+            l++;
+            int j2 = l2;
+            abyte1[j1++] = this.spr_u201D_[j2 >>> 2 & 63];
+            abyte1[j1++] = this.spr_u201D_[j2 << 4 & 63];
+            abyte1[j1++] = this.spr_u203C_;
+            abyte1[j1++] = this.spr_u203C_;
+            l2 = j1;
+            break;
+         case 2:
+            int i3 = abyte[l] & 255;
+            l++;
+            int i2 = i3;
+            l2 = abyte[l] & 255;
+            l++;
+            int k2 = l2;
+            abyte1[j1++] = this.spr_u201D_[i2 >>> 2 & 63];
+            abyte1[j1++] = this.spr_u201D_[(i2 << 4 | k2 >>> 4) & 63];
+            abyte1[j1++] = this.spr_u201D_[k2 << 2 & 63];
+            abyte1[j1++] = this.spr_u203C_;
+            l2 = j1;
+            break;
+         default:
+            l2 = j1;
+      }
 
-    public spryme() {
-        byte[] byArray = new byte[64];
-        byArray[0] = 65;
-        byArray[1] = 66;
-        byArray[2] = 67;
-        byArray[3] = 68;
-        byArray[4] = 69;
-        byArray[5] = 70;
-        byArray[6] = 71;
-        byArray[7] = 72;
-        byArray[8] = 73;
-        byArray[9] = 74;
-        byArray[10] = 75;
-        byArray[11] = 76;
-        byArray[12] = 77;
-        byArray[13] = 78;
-        byArray[14] = 79;
-        byArray[15] = 80;
-        byArray[16] = 81;
-        byArray[17] = 82;
-        byArray[18] = 83;
-        byArray[19] = 84;
-        byArray[20] = 85;
-        byArray[21] = 86;
-        byArray[22] = 87;
-        byArray[23] = 88;
-        byArray[24] = 89;
-        byArray[25] = 90;
-        byArray[26] = 97;
-        byArray[27] = 98;
-        byArray[28] = 99;
-        byArray[29] = 100;
-        byArray[30] = 101;
-        byArray[31] = 102;
-        byArray[32] = 103;
-        byArray[33] = 104;
-        byArray[34] = 105;
-        byArray[35] = 106;
-        byArray[36] = 107;
-        byArray[37] = 108;
-        byArray[38] = 109;
-        byArray[39] = 110;
-        byArray[40] = 111;
-        byArray[41] = 112;
-        byArray[42] = 113;
-        byArray[43] = 114;
-        byArray[44] = 115;
-        byArray[45] = 116;
-        byArray[46] = 117;
-        byArray[47] = 118;
-        byArray[48] = 119;
-        byArray[49] = 120;
-        byArray[50] = 121;
-        byArray[51] = 122;
-        byArray[52] = 48;
-        byArray[53] = 49;
-        byArray[54] = 50;
-        byArray[55] = 51;
-        byArray[56] = 52;
-        byArray[57] = 53;
-        byArray[58] = 54;
-        byArray[59] = 55;
-        byArray[60] = 56;
-        byArray[61] = 57;
-        byArray[62] = 43;
-        byArray[63] = 47;
-        this.cfr_renamed_3 = byArray;
-        this.cfr_renamed_2 = (byte)61;
-        this.cfr_renamed_4 = new byte[128];
-        this.cfr_renamed_495();
-    }
+      return l2 - k;
+   }
 
-    private /* synthetic */ int cfr_renamed_508(byte[] arg0, int arg1, int arg2) {
-        int n = arg1;
-        while (n < arg2 && this.cfr_renamed_500((char)arg0[arg1])) {
-            n = ++arg1;
-        }
-        return arg1;
-    }
+   @Override
+   public int spr_u3004_/* $VF was: spr〄 */(int i) {
+      return i / 4 * 3;
+   }
 
-    private /* synthetic */ int cfr_renamed_506(String arg0, int arg1, int arg2) {
-        int n = arg1;
-        while (n < arg2 && this.cfr_renamed_500(arg0.charAt(arg1))) {
-            n = ++arg1;
-        }
-        return arg1;
-    }
+   @Override
+   public int spr_u2013_/* $VF was: spr– */(byte[] abyte, int i, int j, OutputStream outputstream) throws IOException {
+      byte[] abyte2 = new byte[54];
+      int l3 = 1;
+      byte[] abyte1 = abyte2;
+      int k = 0;
+      byte b4 = 0;
+      int l;
+      int l2;
+      int k2 = l = i + j;
 
-    @Override
-    public int cfr_renamed_1(String arg0, OutputStream arg1) throws IOException {
-        int n;
-        int n2;
-        int n3;
-        int n4;
-        byte[] byArray;
-        block9: {
-            byArray = new byte[54];
-            n4 = 0;
-            int n5 = 0;
-            int n6 = n3 = arg0.length();
-            while (n6 > 0) {
-                if (!this.cfr_renamed_500(arg0.charAt(n3 - 1))) {
-                    n2 = n3;
-                    break block9;
-                }
-                n6 = --n3;
-            }
-            n2 = n3;
-        }
-        if (n2 == 0) {
-            return 0;
-        }
-        int n7 = 0;
-        int n8 = n = n3;
-        while (n8 > 0 && n7 != 4) {
-            if (!this.cfr_renamed_500(arg0.charAt(n - 1))) {
-                ++n7;
-            }
-            n8 = --n;
-        }
-        int n9 = n7 = this.cfr_renamed_506(arg0, 0, n);
-        while (n9 < n) {
-            spryme spryme2 = this;
-            spryme spryme3 = this;
-            String string = arg0;
-            char c = string.charAt(n7);
-            ++n7;
-            byte by = this.cfr_renamed_4[c];
-            n7 = spryme3.cfr_renamed_506(string, n7, n);
-            char c2 = arg0.charAt(n7);
-            ++n7;
-            byte by2 = spryme3.cfr_renamed_4[c2];
-            n7 = spryme3.cfr_renamed_506(arg0, n7, n);
-            char c3 = arg0.charAt(n7);
-            ++n7;
-            byte by3 = spryme2.cfr_renamed_4[c3];
-            n7 = spryme2.cfr_renamed_506(arg0, n7, n);
-            char c4 = arg0.charAt(n7);
-            ++n7;
-            byte by4 = spryme2.cfr_renamed_4[c4];
-            if ((by | by2 | by3 | by4) < 0) {
-                throw new IOException(sprove.cfr_renamed_9("w(h'r/zf}.\u007f4\u007f%j#l5>#p%q3p2{4{\">/pf|'m#(r>\"\u007f2\u007f"));
-            }
-            byte[] byArray2 = byArray;
-            byArray2[n4++] = (byte)(by << 2 | by2 >> 4);
-            byArray[n4++] = (byte)(by2 << 4 | by3 >> 2);
-            int n10 = n4++;
-            n5 += 3;
-            byArray2[n10] = (byte)(by3 << 6 | by4);
-            if (n4 == byArray.length) {
-                arg1.write(byArray);
-                n4 = 0;
-            }
-            n9 = n7 = this.cfr_renamed_506(arg0, n7, n);
-        }
-        if (n4 > 0) {
-            arg1.write(byArray, 0, n4);
-        }
-        spryme spryme4 = this;
-        String string = arg0;
-        spryme spryme5 = this;
-        int n11 = spryme5.cfr_renamed_506(arg0, n7, n3);
-        int n12 = spryme5.cfr_renamed_506(arg0, n11 + 1, n3);
-        int n13 = spryme4.cfr_renamed_506(string, n12 + 1, n3);
-        int n14 = spryme4.cfr_renamed_506(string, n13 + 1, n3);
-        return n5 += this.cfr_renamed_507(arg1, arg0.charAt(n11), arg0.charAt(n12), arg0.charAt(n13), arg0.charAt(n14));
-    }
+      while (true) {
+         if (k2 <= i) {
+            l2 = l;
+            break;
+         }
 
-    private /* synthetic */ boolean cfr_renamed_500(char arg0) {
-        return arg0 == '\n' || arg0 == '\r' || arg0 == '\t' || arg0 == ' ';
-    }
+         if (!this.spr_u25CD__u201D_/* $VF was: spr◍” */((char)abyte[l - 1])) {
+            l2 = l;
+            break;
+         }
 
-    @Override
-    public int cfr_renamed_5215(int arg0) {
-        return (arg0 + 2) / 3 * 4;
-    }
+         k2 = --l;
+      }
 
-    private /* synthetic */ int cfr_renamed_507(OutputStream arg0, char arg1, char arg2, char arg3, char arg4) throws IOException {
-        if (arg3 == this.cfr_renamed_2) {
-            if (arg4 != this.cfr_renamed_2) {
-                throw new IOException(sprtip.cfr_renamed_9("p}oruz}3z{xaxpmvk`9vwpvfwg|a|w9rm3|}}3vu9qx`|%-3}rmr"));
+      if (l2 == 0) {
+         return 0;
+      }
+
+      int i1 = 0;
+
+      int j1;
+      for (int i3 = j1 = l; i3 > i && i1 != 4; i3 = --j1) {
+         if (!this.spr_u25CD__u201D_/* $VF was: spr◍” */((char)abyte[j1 - 1])) {
+            i1++;
+         }
+      }
+
+      int j3 = i1 = this.spr_uFE3C__u201D_/* $VF was: spr︼” */(abyte, i, j1);
+
+      while (j3 < j1) {
+         byte b6 = abyte[i1];
+         i1++;
+         byte b0 = this.spr_u2031_[b6];
+         i1 = this.spr_uFE3C__u201D_/* $VF was: spr︼” */(abyte, i1, j1);
+         byte b5 = abyte[i1];
+         i1++;
+         byte b1 = this.spr_u2031_[b5];
+         i1 = this.spr_uFE3C__u201D_/* $VF was: spr︼” */(abyte, i1, j1);
+         int j4 = abyte[i1];
+         i1++;
+         byte b2 = this.spr_u2031_[j4];
+         i1 = this.spr_uFE3C__u201D_/* $VF was: spr︼” */(abyte, i1, j1);
+         int k3 = abyte[i1];
+         i1++;
+         byte b3 = this.spr_u2031_[k3];
+         if ((b0 | b1 | b2 | b3) < 0) {
+            throw new IOException(sprtip.spr_u2156__u201C_/* $VF was: spr⅖“ */("zwex\u007fpw9pqrkrzg|aj3|}z|l}mvkv}3p}9qx`|%-3}rmr"));
+         }
+
+         int i4 = k;
+         j4 = b0 << 2;
+         k++;
+         abyte1[i4] = (byte)(j4 | b1 >> 4);
+         l3 = k;
+         i4 = b1 << 4;
+         k++;
+         abyte1[l3] = (byte)(i4 | b2 >> 2);
+         k3 = k;
+         l3 = b2 << 6;
+         k++;
+         abyte1[k3] = (byte)(l3 | b3);
+         if (k == abyte1.length) {
+            outputstream.write(abyte1);
+            k = 0;
+         }
+
+         b4 += 3;
+         j3 = i1 = this.spr_uFE3C__u201D_/* $VF was: spr︼” */(abyte, i1, j1);
+      }
+
+      if (k > 0) {
+         outputstream.write(abyte1, 0, k);
+      }
+
+      int k1;
+      int l1;
+      int i2;
+      int j2 = this.spr_uFE3C__u201D_/* $VF was: spr︼” */(
+         abyte,
+         (
+               i2 = this.spr_uFE3C__u201D_/* $VF was: spr︼” */(
+                  abyte, (l1 = this.spr_uFE3C__u201D_/* $VF was: spr︼” */(abyte, (k1 = this.spr_uFE3C__u201D_/* $VF was: spr︼” */(abyte, i1, l)) + 1, l)) + 1, l
+               )
+            )
+            + 1,
+         l
+      );
+      return b4 + this.spr_u215B__u201D_/* $VF was: spr⅛” */(outputstream, (char)abyte[k1], (char)abyte[l1], (char)abyte[i2], (char)abyte[j2]);
+   }
+
+   public void spr_u2030__u2021_/* $VF was: spr‰‡ */() {
+      int i;
+      for (int k = i = 0; k < this.spr_u2031_.length; k = i) {
+         this.spr_u2031_[i++] = -1;
+      }
+
+      for (int j = i = 0; j < this.spr_u201D_.length; j = i) {
+         byte b0 = this.spr_u201D_[i];
+         byte b1 = (byte)i;
+         i++;
+         this.spr_u2031_[b0] = b1;
+      }
+   }
+
+   public spryme() {
+      byte[] abyte1 = new byte[64];
+      boolean flag1 = true;
+      abyte1[0] = 65;
+      abyte1[1] = 66;
+      abyte1[2] = 67;
+      abyte1[3] = 68;
+      abyte1[4] = 69;
+      abyte1[5] = 70;
+      abyte1[6] = 71;
+      abyte1[7] = 72;
+      abyte1[8] = 73;
+      abyte1[9] = 74;
+      abyte1[10] = 75;
+      abyte1[11] = 76;
+      abyte1[12] = 77;
+      abyte1[13] = 78;
+      abyte1[14] = 79;
+      abyte1[15] = 80;
+      abyte1[16] = 81;
+      abyte1[17] = 82;
+      abyte1[18] = 83;
+      abyte1[19] = 84;
+      abyte1[20] = 85;
+      abyte1[21] = 86;
+      abyte1[22] = 87;
+      abyte1[23] = 88;
+      abyte1[24] = 89;
+      abyte1[25] = 90;
+      abyte1[26] = 97;
+      abyte1[27] = 98;
+      abyte1[28] = 99;
+      abyte1[29] = 100;
+      abyte1[30] = 101;
+      abyte1[31] = 102;
+      abyte1[32] = 103;
+      abyte1[33] = 104;
+      abyte1[34] = 105;
+      abyte1[35] = 106;
+      abyte1[36] = 107;
+      abyte1[37] = 108;
+      abyte1[38] = 109;
+      abyte1[39] = 110;
+      abyte1[40] = 111;
+      abyte1[41] = 112;
+      abyte1[42] = 113;
+      abyte1[43] = 114;
+      abyte1[44] = 115;
+      abyte1[45] = 116;
+      abyte1[46] = 117;
+      abyte1[47] = 118;
+      abyte1[48] = 119;
+      abyte1[49] = 120;
+      abyte1[50] = 121;
+      abyte1[51] = 122;
+      abyte1[52] = 48;
+      abyte1[53] = 49;
+      abyte1[54] = 50;
+      abyte1[55] = 51;
+      abyte1[56] = 52;
+      abyte1[57] = 53;
+      abyte1[58] = 54;
+      abyte1[59] = 55;
+      abyte1[60] = 56;
+      abyte1[61] = 57;
+      abyte1[62] = 43;
+      abyte1[63] = 47;
+      this.spr_u201D_ = abyte1;
+      this.spr_u203C_ = 61;
+      byte[] abyte = new byte[128];
+      boolean flag = true;
+      this.spr_u2031_ = abyte;
+      this.spr_u2030__u2021_/* $VF was: spr‰‡ */();
+   }
+
+   @Override
+   public int spr_u2026_/* $VF was: spr… */(String s, OutputStream outputstream) throws IOException {
+      byte[] abyte1 = new byte[54];
+      int l3 = 1;
+      byte[] abyte = abyte1;
+      int i = 0;
+      byte b4 = 0;
+      int j;
+      int j2;
+      int i2 = j = s.length();
+
+      while (true) {
+         if (i2 <= 0) {
+            j2 = j;
+            break;
+         }
+
+         if (!this.spr_u25CD__u201D_/* $VF was: spr◍” */(s.charAt(j - 1))) {
+            j2 = j;
+            break;
+         }
+
+         i2 = --j;
+      }
+
+      if (j2 == 0) {
+         return 0;
+      }
+
+      int k = 0;
+
+      int l;
+      for (int k2 = l = j; k2 > 0 && k != 4; k2 = --l) {
+         if (!this.spr_u25CD__u201D_/* $VF was: spr◍” */(s.charAt(l - 1))) {
+            k++;
+         }
+      }
+
+      int l2 = k = this.spr_u2022__u2021_/* $VF was: spr•‡ */(s, 0, l);
+
+      while (l2 < l) {
+         byte[] abyte4 = this.spr_u2031_;
+         char c1 = s.charAt(k);
+         k++;
+         byte b0 = abyte4[c1];
+         k = this.spr_u2022__u2021_/* $VF was: spr•‡ */(s, k, l);
+         byte[] abyte3 = this.spr_u2031_;
+         char c0 = s.charAt(k);
+         k++;
+         byte b1 = abyte3[c0];
+         k = this.spr_u2022__u2021_/* $VF was: spr•‡ */(s, k, l);
+         byte[] abyte2 = this.spr_u2031_;
+         int i4 = s.charAt(k);
+         k++;
+         byte b2 = abyte2[i4];
+         k = this.spr_u2022__u2021_/* $VF was: spr•‡ */(s, k, l);
+         abyte1 = this.spr_u2031_;
+         int k3 = s.charAt(k);
+         k++;
+         byte b3 = abyte1[k3];
+         if ((b0 | b1 | b2 | b3) < 0) {
+            throw new IOException(sprove.spr_u2156__u201C_/* $VF was: spr⅖“ */("w(h'r/zf}.\u007f4\u007f%j#l5>#p%q3p2{4{\">/pf|'m#(r>\"\u007f2\u007f"));
+         }
+
+         int i3 = i;
+         i4 = b0 << 2;
+         i++;
+         abyte[i3] = (byte)(i4 | b1 >> 4);
+         l3 = i;
+         int j3 = b1 << 4;
+         i++;
+         abyte[l3] = (byte)(j3 | b2 >> 2);
+         k3 = i;
+         l3 = b2 << 6;
+         i++;
+         byte b5 = (byte)(l3 | b3);
+         b4 += 3;
+         abyte[k3] = b5;
+         if (i == abyte.length) {
+            outputstream.write(abyte);
+            i = 0;
+         }
+
+         l2 = k = this.spr_u2022__u2021_/* $VF was: spr•‡ */(s, k, l);
+      }
+
+      if (i > 0) {
+         outputstream.write(abyte, 0, i);
+      }
+
+      int i1;
+      int j1;
+      int k1;
+      int l1 = this.spr_u2022__u2021_/* $VF was: spr•‡ */(
+         s,
+         (k1 = this.spr_u2022__u2021_/* $VF was: spr•‡ */(s, (j1 = this.spr_u2022__u2021_/* $VF was: spr•‡ */(s, (i1 = this.spr_u2022__u2021_/* $VF was: spr•‡ */(s, k, j)) + 1, j)) + 1, j)) + 1,
+         j
+      );
+      return b4 + this.spr_u215B__u201D_/* $VF was: spr⅛” */(outputstream, s.charAt(i1), s.charAt(j1), s.charAt(k1), s.charAt(l1));
+   }
+
+   @Override
+   public int spr_u2555__uFEFF__u2014_/* $VF was: spr╕﻿— */(int i) {
+      return (i + 2) / 3 * 4;
+   }
+
+   @Override
+   public int spr_u2030_/* $VF was: spr‰ */(byte[] abyte, int i, int j, OutputStream outputstream) throws IOException {
+      if (j < 0) {
+         return 0;
+      }
+
+      byte[] abyte2 = new byte[72];
+      boolean flag = true;
+      byte[] abyte1 = abyte2;
+      int k;
+      int j1 = k = j;
+
+      while (j1 > 0) {
+         int l = Math.min(54, k);
+         int i1 = this.spr_u222B_/* $VF was: spr∫ */(abyte, i, l, abyte1, 0);
+         outputstream.write(abyte1, 0, i1);
+         i += l;
+         j1 = k -= l;
+      }
+
+      return (j + 2) / 3 * 4;
+   }
+
+
+   private boolean spr_u25CD__u201D_(char arg0) {
+      return arg0 == 10 || arg0 == 13 || arg0 == 9 || arg0 == 32;
+   }
+
+   private int spr_uFE3C__u201D_(byte[] arg0, int arg1, int arg2) {
+      for(int var10000 = arg1; var10000 < arg2 && this.spr_u25CD__u201D_((char)arg0[arg1]); var10000 = arg1) {
+         ++arg1;
+      }
+
+      return arg1;
+   }
+
+   private int spr_u215B__u201D_(OutputStream arg0, char arg1, char arg2, char arg3, char arg4) throws IOException {
+      if (arg3 == this.spr_u203C_) {
+         if (arg4 != this.spr_u203C_) {
+            throw new IOException(sprtip.spr_u2156__u201C_("p}oruz}3z{xaxpmvk`9vwpvfwg|a|w9rm3|}}3vu9qx`|%-3}rmr"));
+         } else {
+            byte var11 = this.spr_u2031_[arg1];
+            byte var13 = this.spr_u2031_[arg2];
+            if ((var11 | var13) < 0) {
+               throw new IOException(sprove.spr_u2156__u201C_("/p0\u007f*w\">%v'l'}2{4mf{(})k(j#l#zf\u007f2>#p\">)xf|'m#(r>\"\u007f2\u007f"));
+            } else {
+               arg0.write(var11 << 2 | var13 >> 4);
+               return 1;
             }
-            spryme spryme2 = this;
-            byte by = spryme2.cfr_renamed_4[arg1];
-            byte by2 = spryme2.cfr_renamed_4[arg2];
-            if ((by | by2) < 0) {
-                throw new IOException(sprove.cfr_renamed_9("/p0\u007f*w\">%v'l'}2{4mf{(})k(j#l#zf\u007f2>#p\">)xf|'m#(r>\"\u007f2\u007f"));
-            }
-            arg0.write(by << 2 | by2 >> 4);
-            return 1;
-        }
-        if (arg4 == this.cfr_renamed_2) {
-            spryme spryme3 = this;
-            byte by = spryme3.cfr_renamed_4[arg1];
-            byte by3 = spryme3.cfr_renamed_4[arg2];
-            byte by4 = spryme3.cfr_renamed_4[arg3];
-            if ((by | by3 | by4) < 0) {
-                throw new IOException(sprtip.cfr_renamed_9("p}oruz}3z{xaxpmvk`9vwpvfwg|a|w9rm3|}}3vu9qx`|%-3}rmr"));
-            }
-            OutputStream outputStream = arg0;
-            byte by5 = by3;
-            outputStream.write(by << 2 | by5 >> 4);
-            outputStream.write(by5 << 4 | by4 >> 2);
+         }
+      } else if (arg4 == this.spr_u203C_) {
+         byte var10 = this.spr_u2031_[arg1];
+         byte var12 = this.spr_u2031_[arg2];
+         byte var14 = this.spr_u2031_[arg3];
+         if ((var10 | var12 | var14) < 0) {
+            throw new IOException(sprtip.spr_u2156__u201C_("p}oruz}3z{xaxpmvk`9vwpvfwg|a|w9rm3|}}3vu9qx`|%-3}rmr"));
+         } else {
+            arg0.write(var10 << 2 | var12 >> 4);
+            arg0.write(var12 << 4 | var14 >> 2);
             return 2;
-        }
-        spryme spryme4 = this;
-        byte by = spryme4.cfr_renamed_4[arg1];
-        byte by6 = spryme4.cfr_renamed_4[arg2];
-        byte by7 = spryme4.cfr_renamed_4[arg3];
-        byte by8 = spryme4.cfr_renamed_4[arg4];
-        if ((by | by6 | by7 | by8) < 0) {
-            throw new IOException(sprove.cfr_renamed_9("/p0\u007f*w\">%v'l'}2{4mf{(})k(j#l#zf\u007f2>#p\">)xf|'m#(r>\"\u007f2\u007f"));
-        }
-        OutputStream outputStream = arg0;
-        byte by9 = by6;
-        outputStream.write(by << 2 | by9 >> 4);
-        byte by10 = by7;
-        outputStream.write(by9 << 4 | by10 >> 2);
-        outputStream.write(by10 << 6 | by8);
-        return 3;
-    }
+         }
+      } else {
+         byte var6 = this.spr_u2031_[arg1];
+         byte var7 = this.spr_u2031_[arg2];
+         byte var8 = this.spr_u2031_[arg3];
+         byte var9 = this.spr_u2031_[arg4];
+         if ((var6 | var7 | var8 | var9) < 0) {
+            throw new IOException(sprove.spr_u2156__u201C_("/p0\u007f*w\">%v'l'}2{4mf{(})k(j#l#zf\u007f2>#p\">)xf|'m#(r>\"\u007f2\u007f"));
+         } else {
+            arg0.write(var6 << 2 | var7 >> 4);
+            arg0.write(var7 << 4 | var8 >> 2);
+            arg0.write(var8 << 6 | var9);
+            return 3;
+         }
+      }
+   }
 
-    @Override
-    public int cfr_renamed_126(byte[] arg0, int arg1, int arg2, OutputStream arg3) throws IOException {
-        int n;
-        if (arg2 < 0) {
-            return 0;
-        }
-        byte[] byArray = new byte[72];
-        int n2 = n = arg2;
-        while (n2 > 0) {
-            int n3 = Math.min(54, n);
-            int n4 = this.cfr_renamed_499(arg0, arg1, n3, byArray, 0);
-            arg3.write(byArray, 0, n4);
-            arg1 += n3;
-            n2 = n - n3;
-        }
-        return (arg2 + 2) / 3 * 4;
-    }
+   private int spr_u2022__u2021_(String arg0, int arg1, int arg2) {
+      for(int var10000 = arg1; var10000 < arg2 && this.spr_u25CD__u201D_(arg0.charAt(arg1)); var10000 = arg1) {
+         ++arg1;
+      }
+
+      return arg1;
+   }
 }
-

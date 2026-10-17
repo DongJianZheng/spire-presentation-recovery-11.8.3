@@ -1,16 +1,10 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
-
-import com.spire.presentation.packages.sprtea;
 
 @sprtea
 public interface sprew {
-    public boolean cfr_renamed_15064();
+   boolean spr_u258A__u00AC_/* $VF was: spr▊¬ */();
 
-    public int cfr_renamed_16767();
+   int spr_u2508__u00A9_/* $VF was: spr┈© */();
 
-    public String cfr_renamed_17060();
+   String spr_u2579__u00AC_/* $VF was: spr╹¬ */();
 }
-

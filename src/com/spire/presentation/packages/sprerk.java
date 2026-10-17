@@ -1,54 +1,47 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprcs;
-import com.spire.presentation.packages.sprkki;
-import com.spire.presentation.packages.sprljn;
-import com.spire.presentation.packages.sprull;
 import java.security.SecureRandom;
 
-public class sprerk
-implements sprcs {
-    @Override
-    public int cfr_renamed_3210(byte[] arg0, int arg1) {
-        int n = arg0.length - arg1;
-        arg0[arg1++] = -128;
-        int n2 = arg1;
-        while (n2 < arg0.length) {
-            arg0[arg1++] = 0;
-            n2 = arg1;
-        }
-        return n;
-    }
+public class sprerk implements sprcs {
+   @Override
+   public int spr_u253B__uFEFF__u2014_/* $VF was: spr┻﻿— */(byte[] abyte, int i) {
+      int j = abyte.length - i;
+      abyte[i++] = -128;
 
-    @Override
-    public void cfr_renamed_3251(SecureRandom arg0) throws IllegalArgumentException {
-    }
+      for (int k = i; k < abyte.length; k = i) {
+         abyte[i++] = 0;
+      }
 
-    @Override
-    public int cfr_renamed_3236(byte[] arg0) throws sprull {
-        int n = -1;
-        int n2 = -1;
-        int n3 = arg0.length;
-        while (--n3 >= 0) {
-            int n4 = arg0[n3] & 0xFF;
-            int n5 = (n4 ^ 0) - 1 >> 31;
-            int n6 = (n4 ^ 0x80) - 1 >> 31;
-            int n7 = n;
-            n = n7 ^ (n3 ^ n7) & (n2 & n6);
-            n2 &= n5;
-        }
-        if (n < 0) {
-            throw new sprull(sprljn.cfr_renamed_9("\u0000Q\u0014\u0010\u0012\\\u001fS\u001b\u0010\u0013_\u0002B\u0005@\u0004U\u0014"));
-        }
-        return arg0.length - n;
-    }
+      return j;
+   }
 
-    @Override
-    public String cfr_renamed_3389() {
-        return sprkki.cfr_renamed_9("\u001a<\u001cXk^eBg");
-    }
+   @Override
+   public void spr_u2578_/* $VF was: spr╸ */(SecureRandom securerandom) throws IllegalArgumentException {
+   }
+
+   @Override
+   public int spr_u2581_/* $VF was: spr▁ */(byte[] abyte) throws sprull {
+      int i = -1;
+      int j = -1;
+      int k = abyte.length;
+
+      while (--k >= 0) {
+         int l;
+         int i1 = ((l = abyte[k] & 255) ^ 0) - 1 >> 31;
+         int j1 = (l ^ 128) - 1 >> 31;
+         i ^= (k ^ i) & j & j1;
+         j &= i1;
+      }
+
+      if (i < 0) {
+         throw new sprull(sprljn.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u0000Q\u0014\u0010\u0012\\\u001fS\u001b\u0010\u0013_\u0002B\u0005@\u0004U\u0014"));
+      } else {
+         return abyte.length - i;
+      }
+   }
+
+   @Override
+   public String spr_u2544_/* $VF was: spr╄ */() {
+      return sprkki.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u001a<\u001cXk^eBg");
+   }
 }
-

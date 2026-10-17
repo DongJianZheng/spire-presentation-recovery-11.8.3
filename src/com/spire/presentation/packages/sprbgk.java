@@ -1,37 +1,34 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprbj;
-import com.spire.presentation.packages.sprybl;
 import java.security.SecureRandom;
 
-public class sprbgk
-implements sprbj {
-    private sprbj cfr_renamed_3;
-    private SecureRandom cfr_renamed_4;
+public class sprbgk implements sprbj {
+   private sprbj spr_u201D_;
+   private SecureRandom spr_u2031_;
 
-    public sprbgk(sprbj arg0) {
-        this(arg0, null);
-    }
+   
 
-    public sprbj cfr_renamed_284() {
-        return this.cfr_renamed_3;
-    }
+   public sprbj spr_u25D1_/* $VF was: spr◑ */() {
+      return this.spr_u201D_;
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprbgk(sprbj sprbj2, SecureRandom secureRandom) {
-        void arg1;
-        sprbgk sprbgk2 = this;
-        sprbgk2.cfr_renamed_4 = sprybl.cfr_renamed_5688((SecureRandom)arg1);
-        sprbgk2.cfr_renamed_3 = sprbj2;
-    }
+   
 
-    public SecureRandom cfr_renamed_1295() {
-        return this.cfr_renamed_4;
-    }
+   public SecureRandom spr_u257D__u2046_/* $VF was: spr╽⁆ */() {
+      return this.spr_u2031_;
+   }
+
+
+   public sprbgk(com.spire.presentation.packages.sprbj arg0) {
+      this((com.spire.presentation.packages.sprbj)(arg0), (java.security.SecureRandom)(null));
+      return;
+   }
+
+   public sprbgk(com.spire.presentation.packages.sprbj arg0, java.security.SecureRandom arg1) {
+      super();
+      java.security.SecureRandom recoveredValue0 = com.spire.presentation.packages.sprybl.spr_u2554__u244A_((java.security.SecureRandom)(arg1));
+      this.spr_u2031_ = recoveredValue0;
+      this.spr_u201D_ = arg0;
+      return;
+   }
 }
-

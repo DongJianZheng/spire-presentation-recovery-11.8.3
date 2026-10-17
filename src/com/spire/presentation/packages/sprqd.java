@@ -1,17 +1,9 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprpjd;
-import com.spire.presentation.packages.sprta;
+public interface sprqd extends sprta {
+   byte[] spr_u253E__uFEFF__u2014_/* $VF was: spr┾﻿— */();
 
-public interface sprqd
-extends sprta {
-    public byte[] cfr_renamed_3276();
+   void spr_u25A1_/* $VF was: spr□ */(byte[] abyte) throws sprpjd;
 
-    public void cfr_renamed_3219(byte[] var1) throws sprpjd;
-
-    public boolean cfr_renamed_2425();
+   boolean spr_u2582_/* $VF was: spr▂ */();
 }
-

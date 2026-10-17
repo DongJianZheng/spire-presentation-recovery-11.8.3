@@ -1,45 +1,44 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprice;
-import com.spire.presentation.packages.sprkra;
-import com.spire.presentation.packages.sprvva;
+public class sprlge extends sprkra {
+   private sprice spr_u2031_;
 
-public class sprlge
-extends sprkra {
-    private sprice cfr_renamed_4;
+   public static com.spire.presentation.packages.sprlge spr_u2531__u201C_(java.lang.Object arg0) {
+      boolean recoveredValue0 = (arg0 instanceof com.spire.presentation.packages.sprlge);
+      if ((recoveredValue0 ? 1 : 0) == 0) {
+         if (arg0 == null) {
+            return (com.spire.presentation.packages.sprlge)(null);
+         } else {
+            com.spire.presentation.packages.sprlge recoveredValue3 = new com.spire.presentation.packages.sprlge((com.spire.presentation.packages.sprice)((com.spire.presentation.packages.sprice.spr_u2531__u201C_((java.lang.Object)(arg0)))));
+            return (com.spire.presentation.packages.sprlge)(recoveredValue3);
+         }
+      } else {
+         com.spire.presentation.packages.sprlge recoveredValue4 = (com.spire.presentation.packages.sprlge)(arg0);
+         return (com.spire.presentation.packages.sprlge)(recoveredValue4);
+      }
+   }
 
-    public static sprlge cfr_renamed_23(Object arg0) {
-        if (arg0 instanceof sprlge) {
-            return (sprlge)arg0;
-        }
-        if (arg0 != null) {
-            return new sprlge(sprice.cfr_renamed_23(arg0));
-        }
-        return null;
-    }
+   
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprlge(String string) {
-        this(new sprice((String)arg0));
-        void arg0;
-    }
+   public sprice spr_u2582__u21C7_/* $VF was: spr▂⇇ */() {
+      return this.spr_u2031_;
+   }
 
-    private /* synthetic */ sprlge(sprice sprice2) {
-        this.cfr_renamed_4 = sprice2;
-    }
+   @Override
+   public sprvva spr_u201C_/* $VF was: spr“ */() {
+      return this.spr_u2031_.spr_u201C_/* $VF was: spr“ */();
+   }
 
-    public sprice cfr_renamed_4635() {
-        return this.cfr_renamed_4;
-    }
 
-    @Override
-    public sprvva cfr_renamed_119() {
-        return this.cfr_renamed_4.cfr_renamed_119();
-    }
+   public sprlge(java.lang.String arg0) {
+      com.spire.presentation.packages.sprice recoveredValue1 = new com.spire.presentation.packages.sprice((java.lang.String)(arg0));
+      this((com.spire.presentation.packages.sprice)(recoveredValue1));
+      return;
+   }
+
+   private sprlge(com.spire.presentation.packages.sprice arg0) {
+      super();
+      this.spr_u2031_ = arg0;
+      return;
+   }
 }
-

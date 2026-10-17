@@ -1,11 +1,5 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprbjk;
-import com.spire.presentation.packages.sprccb;
-import com.spire.presentation.packages.sprwed;
 import java.security.InvalidAlgorithmParameterException;
 import java.security.InvalidParameterException;
 import java.security.SecureRandom;
@@ -14,67 +8,53 @@ import javax.crypto.KeyGeneratorSpi;
 import javax.crypto.SecretKey;
 import javax.crypto.spec.SecretKeySpec;
 
-public class sprgkb
-extends KeyGeneratorSpi {
-    public int cfr_renamed_0;
-    public sprwed cfr_renamed_1;
-    public int cfr_renamed_2;
-    public boolean cfr_renamed_3;
-    public String cfr_renamed_4;
+public class sprgkb extends KeyGeneratorSpi {
+   public int spr_u2020_;
+   public sprwed spr_u2026_;
+   public int spr_u203C_;
+   public boolean spr_u201D_ = true;
+   public String spr_u2031_;
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprgkb(String string, int n, sprwed sprwed2) {
-        void arg2;
-        void arg0;
-        sprgkb sprgkb2 = this;
-        this.cfr_renamed_3 = true;
-        sprgkb2.cfr_renamed_4 = arg0;
-        sprgkb2.cfr_renamed_0 = sprgkb2.cfr_renamed_2 = n;
-        this.cfr_renamed_1 = arg2;
-    }
+   public sprgkb(String s, int i, sprwed sprwed) {
+      this.spr_u2031_ = s;
+      this.spr_u2020_ = this.spr_u203C_ = i;
+      this.spr_u2026_ = sprwed;
+   }
 
-    @Override
-    public SecretKey engineGenerateKey() {
-        if (this.cfr_renamed_3) {
-            this.cfr_renamed_1.cfr_renamed_1222(new sprccb(new SecureRandom(), this.cfr_renamed_2));
-            this.cfr_renamed_3 = false;
-        }
-        return new SecretKeySpec(this.cfr_renamed_1.cfr_renamed_2405(), this.cfr_renamed_4);
-    }
+   @Override
+   public SecretKey engineGenerateKey() {
+      if (this.spr_u201D_) {
+         this.spr_u2026_.spr_u250D_/* $VF was: spr┍ */(new sprccb(new SecureRandom(), this.spr_u203C_));
+         this.spr_u201D_ = false;
+      }
 
-    @Override
-    public void engineInit(SecureRandom arg0) {
-        if (arg0 != null) {
-            this.cfr_renamed_1.cfr_renamed_1222(new sprccb(arg0, this.cfr_renamed_2));
-            this.cfr_renamed_3 = false;
-        }
-    }
+      return new SecretKeySpec(this.spr_u2026_.spr_u258B__uFE3C_/* $VF was: spr▋︼ */(), this.spr_u2031_);
+   }
 
-    /*
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    @Override
-    public void engineInit(int arg0, SecureRandom arg1) {
-        try {
-            if (arg1 == null) {
-                arg1 = new SecureRandom();
-            }
-            this.cfr_renamed_1.cfr_renamed_1222(new sprccb(arg1, arg0));
-            this.cfr_renamed_3 = false;
-            return;
-        }
-        catch (IllegalArgumentException illegalArgumentException) {
-            throw new InvalidParameterException(illegalArgumentException.getMessage());
-        }
-    }
+   @Override
+   public void engineInit(SecureRandom securerandom) {
+      if (securerandom != null) {
+         this.spr_u2026_.spr_u250D_/* $VF was: spr┍ */(new sprccb(securerandom, this.spr_u203C_));
+         this.spr_u201D_ = false;
+      }
+   }
 
-    @Override
-    public void engineInit(AlgorithmParameterSpec arg0, SecureRandom arg1) throws InvalidAlgorithmParameterException {
-        throw new InvalidAlgorithmParameterException(sprbjk.cfr_renamed_9("}3G|z1C0V1V2G9W"));
-    }
+   @Override
+   public void engineInit(int i, SecureRandom securerandom) {
+      try {
+         if (securerandom == null) {
+            securerandom = new SecureRandom();
+         }
+
+         this.spr_u2026_.spr_u250D_/* $VF was: spr┍ */(new sprccb(securerandom, i));
+         this.spr_u201D_ = false;
+      } catch (IllegalArgumentException illegalargumentexception) {
+         throw new InvalidParameterException(illegalargumentexception.getMessage());
+      }
+   }
+
+   @Override
+   public void engineInit(AlgorithmParameterSpec algorithmparameterspec, SecureRandom securerandom) throws InvalidAlgorithmParameterException {
+      throw new InvalidAlgorithmParameterException(sprbjk.spr_u2156__u201C_/* $VF was: spr⅖“ */("}3G|z1C0V1V2G9W"));
+   }
 }
-

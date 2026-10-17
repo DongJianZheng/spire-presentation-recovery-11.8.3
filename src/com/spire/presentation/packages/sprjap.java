@@ -1,48 +1,39 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprjt;
-import com.spire.presentation.packages.sprtea;
-import com.spire.presentation.packages.sprvrx;
-
 @sprtea
-public class sprjap
-implements sprjt {
-    private boolean cfr_renamed_3 = true;
-    private sprvrx<String> cfr_renamed_4;
+public class sprjap implements sprjt {
+   private boolean spr_u201D_ = true;
+   private sprvrx<String> spr_u2031_;
 
-    @sprtea
-    public boolean cfr_renamed_17350() {
-        return this.cfr_renamed_3;
-    }
+   @sprtea
+   public boolean spr_u2580__u2516_/* $VF was: spr▀┖ */() {
+      return this.spr_u201D_;
+   }
 
-    @sprtea
-    public sprvrx<String> cfr_renamed_17102() {
-        if (this.cfr_renamed_4 == null) {
-            sprjap sprjap2 = this;
-            sprjap2.cfr_renamed_4 = new sprvrx();
-        }
-        return this.cfr_renamed_4;
-    }
+   @sprtea
+   public sprvrx<String> spr_u257C__u2519_/* $VF was: spr╼┙ */() {
+      if (this.spr_u2031_ == null) {
+         this.spr_u2031_ = new sprvrx<>();
+      }
 
-    @sprtea
-    public void cfr_renamed_17370(boolean arg0) {
-        this.cfr_renamed_3 = arg0;
-    }
+      return this.spr_u2031_;
+   }
 
-    @Override
-    public void cfr_renamed_2637() {
-        if (this.cfr_renamed_4 != null) {
-            this.cfr_renamed_4.clear();
-            this.cfr_renamed_4 = null;
-        }
-    }
+   @sprtea
+   public void spr_u2242__u251A_/* $VF was: spr≂┚ */(boolean i) {
+      this.spr_u201D_ = (boolean)i;
+   }
 
-    @sprtea
-    public void cfr_renamed_17371(sprvrx arg0) {
-        this.cfr_renamed_4 = arg0;
-    }
+   @Override
+   public void spr_u222C__uFEFF__u2014_/* $VF was: spr∬﻿— */() {
+      if (this.spr_u2031_ != null) {
+         this.spr_u2031_.clear();
+         this.spr_u2031_ = null;
+      }
+   }
+
+   @sprtea
+   public void spr_u251D__u251A_/* $VF was: spr┝┚ */(sprvrx sprvrx) {
+      this.spr_u2031_ = sprvrx;
+   }
 }
-

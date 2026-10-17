@@ -1,59 +1,51 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprtbf;
-import com.spire.presentation.packages.sprzd;
+public abstract class sprdcf implements sprzd {
+   public sprtbf spr_u201D_;
+   public int spr_u2031_;
 
-public abstract class sprdcf
-implements sprzd {
-    public sprtbf cfr_renamed_3;
-    public int cfr_renamed_4;
+   @Override
+   public final void spr_u215A_/* $VF was: spr⅚ */(sprzd sprzd) {
+      this.spr_u2550__uFEFF__u2014_/* $VF was: spr═﻿— */(sprzd);
+   }
 
-    @Override
-    public final void cfr_renamed_5495(sprzd arg0) {
-        this.cfr_renamed_3229(arg0);
-    }
+   public abstract sprdcf spr_u2556__u2021_/* $VF was: spr╖‡ */();
 
-    public abstract sprdcf cfr_renamed_1003();
+   public abstract sprdcf spr_u253B__u2020_/* $VF was: spr┻† */() throws RuntimeException;
 
-    public abstract sprdcf cfr_renamed_1049() throws RuntimeException;
+   public abstract void spr_u2530__u2020_/* $VF was: spr┰† */();
 
-    public abstract void cfr_renamed_986();
+   public abstract boolean spr_u2444__u2020_/* $VF was: spr⑄† */(int i);
 
-    public abstract boolean cfr_renamed_1012(int var1);
+   public final sprdcf spr_u251D__u222E_/* $VF was: spr┝∮ */(sprtbf sprtbf) {
+      return this.spr_u201D_.spr_u2542__u222D_/* $VF was: spr╂∭ */(this, sprtbf);
+   }
 
-    public final sprdcf cfr_renamed_5530(sprtbf arg0) {
-        return this.cfr_renamed_3.cfr_renamed_5529(this, arg0);
-    }
+   public abstract boolean spr_u2542__u2021_/* $VF was: spr╂‡ */();
 
-    public abstract boolean cfr_renamed_1044();
+   @Override
+   public abstract Object clone();
 
-    @Override
-    public abstract Object clone();
+   @Override
+   public final sprzd spr_u25A4__uFEFF__u2014_/* $VF was: spr▤﻿— */(sprzd sprzd) {
+      return this.spr_u2524__uFEFF__u2014_/* $VF was: spr┤﻿— */(sprzd);
+   }
 
-    @Override
-    public final sprzd cfr_renamed_5491(sprzd arg0) {
-        return this.cfr_renamed_5492(arg0);
-    }
+   public abstract void spr_u25D1__u2021_/* $VF was: spr◑‡ */();
 
-    public abstract void cfr_renamed_1040();
+   public final sprtbf spr_u2580__u2020_/* $VF was: spr▀† */() {
+      return this.spr_u201D_;
+   }
 
-    public final sprtbf cfr_renamed_845() {
-        return this.cfr_renamed_3;
-    }
+   public abstract int spr_u2157__u2021_/* $VF was: spr⅗‡ */();
 
-    public abstract int cfr_renamed_1051();
+   public abstract void spr_u25A5__u2021_/* $VF was: spr▥‡ */();
 
-    public abstract void cfr_renamed_987();
+   public abstract void spr_u2542__u2020_/* $VF was: spr╂† */();
 
-    public abstract void cfr_renamed_984();
+   public abstract sprdcf spr_u2589__u2020_/* $VF was: spr▉† */();
 
-    public abstract sprdcf cfr_renamed_1045();
+   public abstract void spr_u233B__u2020_/* $VF was: spr⌻† */();
 
-    public abstract void cfr_renamed_1046();
-
-    public abstract sprdcf cfr_renamed_1048();
+   public abstract sprdcf spr_u2584__u2021_/* $VF was: spr▄‡ */();
 }
-

@@ -1,42 +1,52 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprpnl;
+public class sprscm extends sprpnl {
+   public sprscm(int i, boolean j, int[] aint) {
+      super(i, (boolean)j, false, spr_u2339__u2500_/* $VF was: spr⌹─ */(aint));
+   }
 
-public class sprscm
-extends sprpnl {
-    public sprscm(int arg0, boolean arg1, int[] arg2) {
-        super(arg0, arg1, false, sprscm.cfr_renamed_11060(arg2));
-    }
+   public sprscm(int i, boolean j, boolean k, byte[] abyte) {
+      super(i, (boolean)j, (boolean)k, abyte);
+   }
 
-    public sprscm(int arg0, boolean arg1, boolean arg2, byte[] arg3) {
-        super(arg0, arg1, arg2, arg3);
-    }
+   public int[] spr_u2020__u2476_/* $VF was: spr†⑶ */() {
+      int[] aint1 = new int[this.spr_u203C_.length];
+      int l = 1;
+      int[] aint = aint1;
 
-    private static /* synthetic */ byte[] cfr_renamed_11060(int[] arg0) {
-        int n;
-        byte[] byArray = new byte[arg0.length];
-        int n2 = n = 0;
-        while (n2 != arg0.length) {
-            int n3 = n++;
-            byArray[n3] = (byte)arg0[n3];
-            n2 = n;
-        }
-        return byArray;
-    }
+      int i;
+      for (int j = i = 0; j != aint.length; j = i) {
+         int k = i;
+         l = this.spr_u203C_[i] & 255;
+         i++;
+         aint[k] = l;
+      }
 
-    public int[] cfr_renamed_7599() {
-        int n;
-        int[] nArray = new int[this.cfr_renamed_2.length];
-        int n2 = n = 0;
-        while (n2 != nArray.length) {
-            int n3 = n++;
-            nArray[n3] = this.cfr_renamed_2[n3] & 0xFF;
-            n2 = n;
-        }
-        return nArray;
-    }
+      return aint;
+   }
+
+   private static byte[] spr_u2339__u2500_(int[] arg0) {
+      int recoveredValue0 = arg0.length;
+      byte[] recoveredValue1 = new byte[recoveredValue0];
+      byte[] recoveredValue2 = recoveredValue1;
+      int recoveredValue3 = 0;
+      int recoveredValue4 = (int)(recoveredValue3);
+      int recoveredValue5 = (int)(0);
+      looprecoveredValue6: while (true) {
+         int recoveredValue7 = arg0.length;
+         if (recoveredValue5 == recoveredValue7) {
+            return (byte[])(recoveredValue2);
+         } else {
+            int recoveredValue8 = arg0[recoveredValue4];
+            byte recoveredValue9 = (byte)(recoveredValue8);
+            int recoveredValue10 = recoveredValue4 + (1);
+            recoveredValue2[recoveredValue4] = recoveredValue9;
+            int recoveredValue11 = (int)(recoveredValue10);
+            int recoveredValue12 = (int)(recoveredValue10);
+            recoveredValue4 = recoveredValue11;
+            recoveredValue5 = recoveredValue12;
+            continue looprecoveredValue6;
+         }
+      }
+   }
 }
-

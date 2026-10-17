@@ -1,93 +1,68 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.spra;
-import com.spire.presentation.packages.spresy;
-import com.spire.presentation.packages.sprhse;
-import com.spire.presentation.packages.sprkj;
-import com.spire.presentation.packages.sprkra;
-import com.spire.presentation.packages.sprume;
-import com.spire.presentation.packages.sprvva;
-import com.spire.presentation.packages.sprwae;
-import com.spire.presentation.packages.spryte;
+public class sproge extends sprkra implements sprkj {
+   private spra spr_u201D_;
+   private int spr_u2031_;
 
-public class sproge
-extends sprkra
-implements sprkj {
-    private spra cfr_renamed_3;
-    private int cfr_renamed_4;
+   public spra spr_u2591__u201D_/* $VF was: spr░” */() {
+      return this.spr_u201D_;
+   }
 
-    public spra cfr_renamed_648() {
-        return this.cfr_renamed_3;
-    }
+   public static sproge spr_u2516__u201C_/* $VF was: spr┖“ */(spryte spryte, boolean i) {
+      return spr_u2531__u201C_/* $VF was: spr┱“ */(spryte.spr_u2514__u2022_/* $VF was: spr└• */());
+   }
 
-    public static sproge cfr_renamed_341(spryte arg0, boolean arg1) {
-        return sproge.cfr_renamed_23(arg0.cfr_renamed_2456());
-    }
+   @Override
+   public sprvva spr_u201C_/* $VF was: spr“ */() {
+      return new sprhse(false, this.spr_u2031_, this.spr_u201D_);
+   }
 
-    @Override
-    public sprvva cfr_renamed_119() {
-        sproge sproge2 = this;
-        return new sprhse(false, sproge2.cfr_renamed_4, sproge2.cfr_renamed_3);
-    }
+   public sproge(int i, spra spra) {
+      this.spr_u2031_ = i;
+      this.spr_u201D_ = spra;
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sproge(int n, spra spra2) {
-        void arg0;
-        sproge sproge2 = this;
-        sproge2.cfr_renamed_4 = arg0;
-        sproge2.cfr_renamed_3 = spra2;
-    }
+   public sproge(sprwae sprwae) {
+      this.spr_u2031_ = 1;
+      this.spr_u201D_ = sprwae;
+   }
 
-    public sproge(sprwae sprwae2) {
-        sproge sproge2 = this;
-        sproge2.cfr_renamed_4 = 1;
-        sproge2.cfr_renamed_3 = sprwae2;
-    }
+   public sproge(spryte spryte) {
+      this.spr_u2031_ = spryte.spr_u2502__uFEFF__u2014_/* $VF was: spr│﻿— */();
+      switch (spryte.spr_u2502__uFEFF__u2014_/* $VF was: spr│﻿— */()) {
+         case 0:
 
-    /*
-     * Enabled aggressive block sorting
-     */
-    public sproge(spryte arg0) {
-        spryte spryte2 = arg0;
-        this.cfr_renamed_4 = spryte2.cfr_renamed_312();
-        switch (spryte2.cfr_renamed_312()) {
-            case 0: {
-                this.cfr_renamed_3 = sprume.cfr_renamed_3;
-                return;
-            }
-            case 1: {
-                this.cfr_renamed_3 = sprwae.cfr_renamed_341(arg0, false);
-                return;
-            }
-            case 2: {
-                this.cfr_renamed_3 = sprume.cfr_renamed_3;
-                return;
-            }
-        }
-    }
+            this.spr_u201D_ = sprume.spr_u201D_;
+            return;
+         case 1:
+            this.spr_u201D_ = sprwae.spr_u2516__u201C_/* $VF was: spr┖“ */(spryte, false);
+            return;
+         case 2:
+            this.spr_u201D_ = sprume.spr_u201D_;
+      }
+   }
 
-    public int cfr_renamed_312() {
-        return this.cfr_renamed_4;
-    }
+   public int spr_u2502__uFEFF__u2014_/* $VF was: spr│﻿— */() {
+      return this.spr_u2031_;
+   }
 
-    public sproge() {
-        this.cfr_renamed_4 = 0;
-        this.cfr_renamed_3 = sprume.cfr_renamed_3;
-    }
+   public sproge() {
+      this.spr_u2031_ = 0;
+      this.spr_u201D_ = sprume.spr_u201D_;
+   }
 
-    public static sproge cfr_renamed_23(Object arg0) {
-        if (arg0 == null || arg0 instanceof sproge) {
-            return (sproge)arg0;
-        }
-        if (arg0 instanceof spryte) {
-            return new sproge((spryte)arg0);
-        }
-        throw new IllegalArgumentException(new StringBuilder().insert(0, spresy.cfr_renamed_9("TVJVNOO\u0018NZK]BL\u0001QO\u0018GYBLNJX\u0002\u0001")).append(arg0.getClass().getName()).toString());
-    }
+   public static sproge spr_u2531__u201C_/* $VF was: spr┱“ */(Object object) {
+      if (object == null || object instanceof sproge) {
+         return (sproge)object;
+      } else if (object instanceof spryte) {
+         return new sproge((spryte)object);
+      } else {
+         throw new IllegalArgumentException(
+            new StringBuilder()
+               .insert(0, spresy.spr_u2156__u201C_/* $VF was: spr⅖“ */("TVJVNOO\u0018NZK]BL\u0001QO\u0018GYBLNJX\u0002\u0001"))
+               .append(object.getClass().getName())
+               .toString()
+         );
+      }
+   }
 }
-

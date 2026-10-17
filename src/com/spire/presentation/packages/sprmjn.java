@@ -1,112 +1,121 @@
-/*
- * Decompiled with CFR 0.152.
- * 
- * Could not load the following classes:
- *  com.sun.jna.Pointer
- *  com.sun.jna.Structure
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprqu;
-import com.spire.presentation.packages.sprtea;
 import com.sun.jna.Pointer;
 import com.sun.jna.Structure;
 import java.util.Arrays;
 import java.util.List;
 
 @sprtea
-public class sprmjn
-extends Structure
-implements sprqu<sprmjn> {
-    public static final sprmjn cfr_renamed_2 = new sprmjn(0, 0, 0, 0);
-    public static final sprmjn cfr_renamed_3;
-    public int value;
-    public static final sprmjn cfr_renamed_4;
+public class sprmjn extends Structure implements sprqu<sprmjn> {
+   public static final sprmjn spr_u203C_ = new sprmjn(0, 0, 0, 0);
+   public static final sprmjn spr_u201D_ = new sprmjn(127, 127, 127, 127);
+   public int value;
+   public static final sprmjn spr_u2031_ = new sprmjn(127, 127, 127, 127);
 
-    public List<String> getFieldOrder() {
-        String[] stringArray = new String[1];
-        stringArray[0] = "value";
-        return Arrays.asList(stringArray);
-    }
+   public List<String> getFieldOrder() {
+      String[] astring = new String[1];
+      boolean flag = true;
+      astring[0] = "value";
+      return Arrays.asList(astring);
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    private /* synthetic */ sprmjn(int n, int n2, int n3, int n4) {
-        void arg3;
-        void arg2;
-        void arg1;
-        this.value = n << 24 | arg1 << 16 | arg2 << 8 | arg3;
-    }
+   
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprmjn(char c, char c2, char c3, char c4) {
-        void arg3;
-        void arg2;
-        void arg1;
-        this.value = (byte)c << 24 | (byte)arg1 << 16 | (byte)arg2 << 8 | (byte)arg3;
-    }
+   public static sprmjn spr_u00AE__u2507_/* $VF was: spr®┇ */(String s) {
+      if (s != null && "".equals(s)) {
+         return spr_u203C_;
+      }
 
-    static {
-        cfr_renamed_4 = new sprmjn(127, 127, 127, 127);
-        cfr_renamed_3 = new sprmjn(127, 127, 127, 127);
-    }
+      char[] achar1 = new char[4];
+      char c0 = '\u0001';
+      char[] achar = achar1;
+      int i = Math.min(4, s.length());
 
-    public static sprmjn cfr_renamed_12969(String arg0) {
-        int n;
-        if (arg0 != null && "".equals(arg0)) {
-            return cfr_renamed_2;
-        }
-        char[] cArray = new char[4];
-        int n2 = Math.min(4, arg0.length());
-        int n3 = n = 0;
-        while (n3 < n2) {
-            int n4 = n++;
-            cArray[n4] = arg0.charAt(n4);
-            n3 = n;
-        }
-        int n5 = n;
-        while (n5 < 4) {
-            cArray[n++] = 32;
-            n5 = n;
-        }
-        return new sprmjn(cArray[0], cArray[1], cArray[2], cArray[3]);
-    }
+      int j;
+      for (int k = j = 0; k < i; k = j) {
+         int i1 = j;
+         c0 = s.charAt(j);
+         j++;
+         achar[i1] = c0;
+      }
 
-    public sprmjn() {
-    }
+      for (int l = j; l < 4; l = j) {
+         achar[j++] = ' ';
+      }
 
-    private /* synthetic */ sprmjn(int n) {
-        this.value = n;
-    }
+      return new sprmjn(achar[0], achar[1], achar[2], achar[3]);
+   }
 
-    public static sprmjn cfr_renamed_4704(int arg0) {
-        return new sprmjn(arg0);
-    }
+   
 
-    @Override
-    public boolean equals(Object arg0) {
-        if (arg0 instanceof sprmjn) {
-            sprmjn sprmjn2 = (sprmjn)arg0;
-            return this.value == sprmjn2.value;
-        }
-        return false;
-    }
+   public static com.spire.presentation.packages.sprmjn spr_u21C6__u21C6_(int arg0) {
+      com.spire.presentation.packages.sprmjn recoveredValue1 = new com.spire.presentation.packages.sprmjn((int)(arg0));
+      return (com.spire.presentation.packages.sprmjn)(recoveredValue1);
+   }
 
-    public sprmjn(Pointer arg0) {
-        sprmjn sprmjn2 = this;
-        super(arg0);
-        sprmjn2.read();
-    }
+   @Override
+   public boolean equals(Object object) {
+      if (object instanceof sprmjn) {
+         sprmjn sprmjn = (sprmjn)object;
+         return this.value == sprmjn.value;
+      } else {
+         return false;
+      }
+   }
 
-    public static int cfr_renamed_12970(sprmjn arg0) {
-        return arg0.value;
-    }
+   
 
-    public boolean equals(sprmjn arg0) {
-        return this.value == arg0.value;
-    }
+   public static int spr_u21A0__u2506_/* $VF was: spr↠┆ */(sprmjn sprmjn) {
+      return sprmjn.value;
+   }
+
+   public boolean equals(sprmjn sprmjn) {
+      return this.value == sprmjn.value;
+   }
+
+
+   private sprmjn(int arg0, int arg1, int arg2, int arg3) {
+      super();
+      int recoveredValue0 = (arg0 << 24);
+      int recoveredValue1 = (arg1 << 16);
+      int recoveredValue2 = (recoveredValue0 | recoveredValue1);
+      int recoveredValue3 = (arg2 << 8);
+      int recoveredValue4 = (recoveredValue2 | recoveredValue3);
+      int recoveredValue5 = (recoveredValue4 | arg3);
+      this.value = recoveredValue5;
+      return;
+   }
+
+   public sprmjn(char arg0, char arg1, char arg2, char arg3) {
+      super();
+      byte recoveredValue0 = (byte)(arg0);
+      int recoveredValue1 = (recoveredValue0 << 24);
+      byte recoveredValue2 = (byte)(arg1);
+      int recoveredValue3 = (recoveredValue2 << 16);
+      int recoveredValue4 = (recoveredValue1 | recoveredValue3);
+      byte recoveredValue5 = (byte)(arg2);
+      int recoveredValue6 = (recoveredValue5 << 8);
+      int recoveredValue7 = (recoveredValue4 | recoveredValue6);
+      byte recoveredValue8 = (byte)(arg3);
+      int recoveredValue9 = (recoveredValue7 | recoveredValue8);
+      this.value = recoveredValue9;
+      return;
+   }
+
+   public sprmjn() {
+      super();
+      return;
+   }
+
+   private sprmjn(int arg0) {
+      super();
+      this.value = arg0;
+      return;
+   }
+
+   public sprmjn(com.sun.jna.Pointer arg0) {
+      super((com.sun.jna.Pointer)(arg0));
+      ((com.spire.presentation.packages.sprmjn)(this)).read();
+      return;
+   }
 }
-

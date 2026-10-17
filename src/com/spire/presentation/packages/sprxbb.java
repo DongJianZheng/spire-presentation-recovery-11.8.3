@@ -1,52 +1,33 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprije;
-import com.spire.presentation.packages.sprqa;
-import com.spire.presentation.packages.sprzla;
 import java.io.OutputStream;
 
-public class sprxbb
-implements sprqa {
-    private final sprqa cfr_renamed_3;
-    private final OutputStream cfr_renamed_4;
+public class sprxbb implements sprqa {
+   private final sprqa spr_u201D_;
+   private final OutputStream spr_u2031_;
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprxbb(sprqa sprqa2, int n) {
-        void arg1;
-        void arg0;
-        this.cfr_renamed_3 = sprqa2;
-        sprxbb sprxbb2 = this;
-        this.cfr_renamed_4 = new sprzla(arg0.cfr_renamed_470(), (int)arg1);
-    }
+   public sprxbb(sprqa sprqa, int i) {
+      this.spr_u201D_ = sprqa;
+      this.spr_u2031_ = new sprzla(sprqa.spr_u233C_/* $VF was: spr⌼ */(), i);
+   }
 
-    @Override
-    public sprije cfr_renamed_615() {
-        return this.cfr_renamed_3.cfr_renamed_615();
-    }
+   @Override
+   public sprije spr_u250C_/* $VF was: spr┌ */() {
+      return this.spr_u201D_.spr_u250C_/* $VF was: spr┌ */();
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprxbb(sprqa sprqa2) {
-        void arg0;
-        this.cfr_renamed_3 = sprqa2;
-        sprxbb sprxbb2 = this;
-        this.cfr_renamed_4 = new sprzla(arg0.cfr_renamed_470());
-    }
+   public sprxbb(sprqa sprqa) {
+      this.spr_u201D_ = sprqa;
+      this.spr_u2031_ = new sprzla(sprqa.spr_u233C_/* $VF was: spr⌼ */());
+   }
 
-    @Override
-    public OutputStream cfr_renamed_470() {
-        return this.cfr_renamed_4;
-    }
+   @Override
+   public OutputStream spr_u233C_/* $VF was: spr⌼ */() {
+      return this.spr_u2031_;
+   }
 
-    @Override
-    public byte[] cfr_renamed_79() {
-        return this.cfr_renamed_3.cfr_renamed_79();
-    }
+   @Override
+   public byte[] spr_u2046_/* $VF was: spr⁆ */() {
+      return this.spr_u201D_.spr_u2046_/* $VF was: spr⁆ */();
+   }
 }
-

@@ -1,45 +1,37 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprbbd;
-import com.spire.presentation.packages.sprfrc;
-import com.spire.presentation.packages.sprsc;
-import com.spire.presentation.packages.sprsj;
 import java.io.IOException;
 import java.io.InputStream;
 import java.io.OutputStream;
 
 public interface sproc {
-    public void cfr_renamed_2798() throws IOException;
+   void spr_u2521__uFEFF__u2014_/* $VF was: spr┡﻿— */() throws IOException;
 
-    public void cfr_renamed_2956() throws IOException;
+   void spr_u2585_/* $VF was: spr▅ */() throws IOException;
 
-    public void cfr_renamed_2801(OutputStream var1) throws IOException;
+   void spr_u2519__uFEFF__u2014_/* $VF was: spr┙﻿— */(OutputStream outputstream) throws IOException;
 
-    public byte[] cfr_renamed_2799() throws IOException;
+   byte[] spr_u25A0_/* $VF was: spr■ */() throws IOException;
 
-    public void cfr_renamed_2789(InputStream var1) throws IOException;
+   void spr_u2534__uFEFF__u2014_/* $VF was: spr┴﻿— */(InputStream inputstream) throws IOException;
 
-    public void cfr_renamed_2803(sprfrc var1) throws IOException;
+   void spr_u246B__uFEFF__u2014_/* $VF was: spr⑫﻿— */(sprfrc sprfrc) throws IOException;
 
-    public boolean cfr_renamed_2788();
+   boolean spr_u2581__uFEFF__u2014_/* $VF was: spr▁﻿— */();
 
-    public void cfr_renamed_2786(sprbbd var1) throws IOException;
+   void spr_u2591_/* $VF was: spr░ */(sprbbd sprbbd) throws IOException;
 
-    public void cfr_renamed_2797(sprsc var1);
+   void spr_u252F_/* $VF was: spr┯ */(sprsc sprsc);
 
-    public void spr\u3027(sprsj var1) throws IOException;
+   void spr_u3027_(sprsj sprsj) throws IOException;
 
-    public byte[] cfr_renamed_2879() throws IOException;
+   byte[] spr_u25A1__uFEFF__u2014_/* $VF was: spr□﻿— */() throws IOException;
 
-    public void cfr_renamed_2796(sprsj var1) throws IOException;
+   void spr_u251C__uFEFF__u2014_/* $VF was: spr├﻿— */(sprsj sprsj) throws IOException;
 
-    public void cfr_renamed_2846(sprbbd var1) throws IOException;
+   void spr_u2447__uFEFF__u2014_/* $VF was: spr⑇﻿— */(sprbbd sprbbd) throws IOException;
 
-    public void cfr_renamed_2857(InputStream var1) throws IOException;
+   void spr_u2594_/* $VF was: spr▔ */(InputStream inputstream) throws IOException;
 
-    public void cfr_renamed_2845() throws IOException;
+   void spr_u252C_/* $VF was: spr┬ */() throws IOException;
 }
-

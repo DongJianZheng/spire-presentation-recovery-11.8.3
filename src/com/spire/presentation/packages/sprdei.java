@@ -1,49 +1,35 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sproze;
 import java.security.spec.KeySpec;
 
-public class sprdei
-implements KeySpec {
-    private final String cfr_renamed_91;
-    public static final String cfr_renamed_0 = "key expansion";
-    private final int cfr_renamed_1;
-    public static final String cfr_renamed_2 = "master secret";
-    private final byte[] cfr_renamed_3;
-    private final byte[] cfr_renamed_4;
+public class sprdei implements KeySpec {
+   private final String spr_u2018_;
+   public static final String spr_u2020_ = "key expansion";
+   private final int spr_u2026_;
+   public static final String spr_u203C_ = "master secret";
+   private final byte[] spr_u201D_;
+   private final byte[] spr_u2031_;
 
-    public String cfr_renamed_8132() {
-        return this.cfr_renamed_91;
-    }
+   public String spr_u2327__u2018_/* $VF was: spr⌧‘ */() {
+      return this.spr_u2018_;
+   }
 
-    public byte[] cfr_renamed_3880() {
-        return sproze.cfr_renamed_158(this.cfr_renamed_4);
-    }
+   public byte[] spr_u2519__u2013_/* $VF was: spr┙– */() {
+      return sproze.spr_u2592__u201D_/* $VF was: spr▒” */(this.spr_u2031_);
+   }
 
-    public byte[] cfr_renamed_2113() {
-        return sproze.cfr_renamed_158(this.cfr_renamed_3);
-    }
+   public byte[] spr_u222E__u2031_/* $VF was: spr∮‱ */() {
+      return sproze.spr_u2592__u201D_/* $VF was: spr▒” */(this.spr_u201D_);
+   }
 
-    public int cfr_renamed_806() {
-        return this.cfr_renamed_1;
-    }
+   public int spr_u2031__u2013_/* $VF was: spr‱– */() {
+      return this.spr_u2026_;
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprdei(byte[] byArray, String string, int n, byte[] ... byArray2) {
-        void arg2;
-        void arg1;
-        void arg0;
-        sprdei sprdei2 = this;
-        sprdei sprdei3 = this;
-        sprdei3.cfr_renamed_4 = sproze.cfr_renamed_158((byte[])arg0);
-        sprdei3.cfr_renamed_91 = arg1;
-        sprdei2.cfr_renamed_1 = arg2;
-        sprdei2.cfr_renamed_3 = sproze.cfr_renamed_1120(byArray2);
-    }
+   public sprdei(byte[] abyte, String s, int i, byte[]... abyte1) {
+      this.spr_u2031_ = sproze.spr_u2592__u201D_/* $VF was: spr▒” */(abyte);
+      this.spr_u2018_ = s;
+      this.spr_u2026_ = i;
+      this.spr_u201D_ = sproze.spr_u2551__u2046_/* $VF was: spr║⁆ */(abyte1);
+   }
 }
-

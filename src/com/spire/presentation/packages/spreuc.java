@@ -1,96 +1,83 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprasg;
-import com.spire.presentation.packages.sprmzn;
-import com.spire.presentation.packages.spryad;
-import com.spire.presentation.packages.sprywa;
-import com.spire.presentation.packages.sprzsc;
 import java.io.IOException;
 import java.io.InputStream;
 import java.io.OutputStream;
 
 public class spreuc {
-    public short cfr_renamed_3;
-    public Object cfr_renamed_4;
+   public short spr_u201D_;
+   public Object spr_u2031_;
 
-    /*
-     * Enabled aggressive block sorting
-     */
-    public static boolean cfr_renamed_3074(short arg0, Object arg1) {
-        switch (arg0) {
-            case 0: {
-                return arg1 instanceof String;
+   public static boolean spr_u2509__uFE3B_/* $VF was: spr┉︻ */(short i, Object object) {
+      switch (i) {
+         case 0:
+
+            return object instanceof String;
+         default:
+            throw new IllegalArgumentException(sprasg.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u001dN[M_\u0007\u001aII\u0000[N\u001aUTSOPJOHT_D\u001aV[LOE"));
+      }
+   }
+
+   public String spr_u2122__uFE3B_/* $VF was: spr™︻ */() {
+      if (!spr_u2509__uFE3B_/* $VF was: spr┉︻ */((short)0, this.spr_u2031_)) {
+         throw new IllegalStateException(
+            sprmzn.spr_u2156__u201C_/* $VF was: spr⅖“ */("+\u0003m\u0000iJ,\u0004\u007fMb\u0002xMmMD\u0002\u007f\u0019B\fa\b,\u001ex\u001fe\u0003k")
+         );
+      } else {
+         return (String)this.spr_u2031_;
+      }
+   }
+
+   public short spr_u222C__uFE3B_/* $VF was: spr∬︻ */() {
+      return this.spr_u201D_;
+   }
+
+   public static spreuc spr_u2592__uFE34_/* $VF was: spr▒︴ */(InputStream inputstream) throws IOException {
+      short short1;
+      switch (short1 = sprzsc.spr_u2327__u2023_/* $VF was: spr⌧‣ */(inputstream)) {
+         case 0:
+
+            byte[] abyte;
+            if ((abyte = sprzsc.spr_u2122__u2023_/* $VF was: spr™‣ */(inputstream)).length < 1) {
+               throw new spryad((short)50);
+            } else {
+               String s = sprywa.spr_u2102__u201D_/* $VF was: sprℂ” */(abyte);
+               return new spreuc(short1, s);
             }
-        }
-        throw new IllegalArgumentException(sprasg.cfr_renamed_9("\u001dN[M_\u0007\u001aII\u0000[N\u001aUTSOPJOHT_D\u001aV[LOE"));
-    }
+         default:
+            throw new spryad((short)50);
+      }
+   }
 
-    public String cfr_renamed_3075() {
-        if (!spreuc.cfr_renamed_3074((short)0, this.cfr_renamed_4)) {
-            throw new IllegalStateException(sprmzn.cfr_renamed_9("+\u0003m\u0000iJ,\u0004\u007fMb\u0002xMmMD\u0002\u007f\u0019B\fa\b,\u001ex\u001fe\u0003k"));
-        }
-        return (String)this.cfr_renamed_4;
-    }
+   public void spr_u251C__u2023_/* $VF was: spr├‣ */(OutputStream outputstream) throws IOException {
+      sprzsc.spr_u2159__u2023_/* $VF was: spr⅙‣ */(this.spr_u201D_, outputstream);
+      switch (this.spr_u201D_) {
+         case 0:
 
-    public short cfr_renamed_3076() {
-        return this.cfr_renamed_3;
-    }
-
-    /*
-     * Enabled aggressive block sorting
-     */
-    public static spreuc cfr_renamed_2661(InputStream arg0) throws IOException {
-        short s = sprzsc.cfr_renamed_2630(arg0);
-        switch (s) {
-            case 0: {
-                byte[] byArray = sprzsc.cfr_renamed_2629(arg0);
-                if (byArray.length < 1) {
-                    throw new spryad(50);
-                }
-                String string = sprywa.cfr_renamed_427(byArray);
-                return new spreuc(s, string);
+            byte[] abyte;
+            if ((abyte = sprywa.spr_u2026__u2021_/* $VF was: spr…‡ */((String)this.spr_u2031_)).length < 1) {
+               throw new spryad((short)80);
+            } else {
+               sprzsc.spr_u2440__u2023_/* $VF was: spr⑀‣ */(abyte, outputstream);
+               return;
             }
-        }
-        throw new spryad(50);
-    }
+         default:
+            throw new spryad((short)80);
+      }
+   }
 
-    /*
-     * Enabled aggressive block sorting
-     */
-    public void cfr_renamed_2623(OutputStream arg0) throws IOException {
-        spreuc spreuc2 = this;
-        sprzsc.cfr_renamed_2676(spreuc2.cfr_renamed_3, arg0);
-        switch (spreuc2.cfr_renamed_3) {
-            case 0: {
-                byte[] byArray = sprywa.cfr_renamed_431((String)this.cfr_renamed_4);
-                if (byArray.length < 1) {
-                    throw new spryad(80);
-                }
-                sprzsc.cfr_renamed_2624(byArray, arg0);
-                return;
-            }
-        }
-        throw new spryad(80);
-    }
+   public Object spr_u232D__uFEFF__u2014_/* $VF was: spr⌭﻿— */() {
+      return this.spr_u2031_;
+   }
 
-    public Object cfr_renamed_313() {
-        return this.cfr_renamed_4;
-    }
+   public spreuc(short i, Object object) {
+      if (!spr_u2509__uFE3B_/* $VF was: spr┉︻ */((short)i, object)) {
+         throw new IllegalArgumentException(
+            sprasg.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u0007TAWE\u001d\u0000SS\u001aNUT\u001aAT\u0000SNIT[NYE\u001aO\\\u0000NH_\u0000YOHR_CN\u0000NYJE")
+         );
+      }
 
-    /*
-     * WARNING - void declaration
-     */
-    public spreuc(short s, Object object) {
-        void arg0;
-        void arg1;
-        if (!spreuc.cfr_renamed_3074(s, arg1)) {
-            throw new IllegalArgumentException(sprasg.cfr_renamed_9("\u0007TAWE\u001d\u0000SS\u001aNUT\u001aAT\u0000SNIT[NYE\u001aO\\\u0000NH_\u0000YOHR_CN\u0000NYJE"));
-        }
-        this.cfr_renamed_3 = arg0;
-        this.cfr_renamed_4 = arg1;
-    }
+      this.spr_u201D_ = (short)i;
+      this.spr_u2031_ = object;
+   }
 }
-

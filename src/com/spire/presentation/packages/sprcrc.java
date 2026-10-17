@@ -1,131 +1,125 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprbwc;
-import com.spire.presentation.packages.sprefg;
-import com.spire.presentation.packages.sprgbd;
-import com.spire.presentation.packages.sprpxc;
-import com.spire.presentation.packages.sprsc;
-import com.spire.presentation.packages.sprsva;
-import com.spire.presentation.packages.sprtj;
-import com.spire.presentation.packages.spruofa;
-import com.spire.presentation.packages.sprzc;
-import com.spire.presentation.packages.sprzsc;
 import java.security.SecureRandom;
 
-public abstract class sprcrc
-implements sprsc {
-    private sprtj cfr_renamed_112;
-    private SecureRandom cfr_renamed_119;
-    private Object cfr_renamed_91;
-    private sprpxc cfr_renamed_0;
-    private sprzc cfr_renamed_1;
-    private static long cfr_renamed_2 = sprsva.cfr_renamed_424();
-    private sprgbd cfr_renamed_3;
-    private sprpxc cfr_renamed_4;
+public abstract class sprcrc implements sprsc {
+   private sprtj spr_u00B6_;
+   private SecureRandom spr_u201C_;
+   private Object spr_u2018_;
+   private sprpxc spr_u2020_ = null;
+   private sprzc spr_u2026_;
+   private static long spr_u203C_ = sprsva.spr_u21A0__u2021_/* $VF was: spr↠‡ */();
+   private sprgbd spr_u201D_;
+   private sprpxc spr_u2031_ = null;
 
-    public void cfr_renamed_2850(sprpxc arg0) {
-        this.cfr_renamed_0 = arg0;
-    }
+   public void spr_u2536__u2023_/* $VF was: spr┶‣ */(sprpxc sprpxc) {
+      this.spr_u2020_ = sprpxc;
+   }
 
-    public void cfr_renamed_2828(sprpxc arg0) {
-        this.cfr_renamed_4 = arg0;
-    }
+   public void spr_u2520__u2023_/* $VF was: spr┠‣ */(sprpxc sprpxc) {
+      this.spr_u2031_ = sprpxc;
+   }
 
-    @Override
-    public sprgbd cfr_renamed_2666() {
-        return this.cfr_renamed_3;
-    }
+   @Override
+   public sprgbd spr_u21C7__uFEFF__u2014_/* $VF was: spr⇇﻿— */() {
+      return this.spr_u201D_;
+   }
 
-    @Override
-    public void cfr_renamed_3032(Object arg0) {
-        this.cfr_renamed_91 = arg0;
-    }
+   @Override
+   public void spr_u2544__uFEFF__u2014_/* $VF was: spr╄﻿— */(Object object) {
+      this.spr_u2018_ = object;
+   }
 
-    @Override
-    public sprpxc cfr_renamed_2683() {
-        return this.cfr_renamed_4;
-    }
+   @Override
+   public sprpxc spr_u252D_/* $VF was: spr┭ */() {
+      return this.spr_u2031_;
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprcrc(SecureRandom secureRandom, sprgbd sprgbd2) {
-        void arg0;
-        sprcrc sprcrc2 = this;
-        void v1 = arg0;
-        sprcrc sprcrc3 = this;
-        sprcrc sprcrc4 = this;
-        sprcrc4.cfr_renamed_0 = null;
-        sprcrc4.cfr_renamed_4 = null;
-        sprcrc3.cfr_renamed_1 = null;
-        sprcrc3.cfr_renamed_91 = null;
-        arg0.setSeed(++sprcrc.cfr_renamed_2);
-        v1.setSeed(sprsva.cfr_renamed_424());
-        sprcrc sprcrc5 = this;
-        this.cfr_renamed_112 = new sprbwc(sprzsc.cfr_renamed_2640((short)4));
-        this.cfr_renamed_112.cfr_renamed_1353(arg0.generateSeed(32));
-        sprcrc2.cfr_renamed_119 = v1;
-        sprcrc2.cfr_renamed_3 = sprgbd2;
-    }
+   public sprcrc(SecureRandom securerandom, sprgbd sprgbd) {
+      this.spr_u2026_ = null;
+      this.spr_u2018_ = null;
+      securerandom.setSeed(spr_u2547__u2023_/* $VF was: spr╇‣ */());
+      securerandom.setSeed(sprsva.spr_u21A0__u2021_/* $VF was: spr↠‡ */());
+      this.spr_u00B6_ = new sprbwc(sprzsc.spr_u2506__u2023_/* $VF was: spr┆‣ */((short)4));
+      this.spr_u00B6_.spr_u251B__uFEFF__u2014_/* $VF was: spr┛﻿— */(securerandom.generateSeed(32));
+      this.spr_u201C_ = securerandom;
+      this.spr_u201D_ = sprgbd;
+   }
 
-    @Override
-    public sprzc cfr_renamed_3031() {
-        return this.cfr_renamed_1;
-    }
+   @Override
+   public sprzc spr_u252A__uFEFF__u2014_/* $VF was: spr┪﻿— */() {
+      return this.spr_u2026_;
+   }
 
-    public void cfr_renamed_2940(sprzc arg0) {
-        this.cfr_renamed_1 = arg0;
-    }
+   public void spr_u2021__u2023_/* $VF was: spr‡‣ */(sprzc sprzc) {
+      this.spr_u2026_ = sprzc;
+   }
 
-    @Override
-    public sprpxc cfr_renamed_2824() {
-        return this.cfr_renamed_0;
-    }
+   @Override
+   public sprpxc spr_u2593_/* $VF was: spr▓ */() {
+      return this.spr_u2020_;
+   }
 
-    @Override
-    public byte[] cfr_renamed_3034(String arg0, byte[] arg1, int arg2) {
-        if (arg1 != null && !sprzsc.cfr_renamed_2677(arg1.length)) {
-            throw new IllegalArgumentException(sprefg.cfr_renamed_9("\n`BmYfUwruLoXf\n#@v^w\rkLuH#AfCdYk\roHp^#YkLm\r1s2\u001b#\u0005l_#Of\rmXoA*"));
-        }
-        sprgbd sprgbd2 = this.cfr_renamed_2666();
-        byte[] byArray = sprgbd2.cfr_renamed_2726();
-        byte[] byArray2 = sprgbd2.cfr_renamed_2727();
-        int n = byArray.length + byArray2.length;
-        if (arg1 != null) {
-            n += 2 + arg1.length;
-        }
-        byte[] byArray3 = new byte[n];
-        int n2 = 0;
-        System.arraycopy(byArray, 0, byArray3, n2, byArray.length);
-        System.arraycopy(byArray2, 0, byArray3, n2 += byArray.length, byArray2.length);
-        n2 += byArray2.length;
-        if (arg1 != null) {
-            sprzsc.cfr_renamed_2679(arg1.length, byArray3, n2);
-            System.arraycopy(arg1, 0, byArray3, n2 += 2, arg1.length);
-            n2 += arg1.length;
-        }
-        if (n2 != n) {
-            throw new IllegalStateException(spruofa.cfr_renamed_9("t\u0019c\u0004cKx\u00051\bp\u0007r\u001e}\ne\u0002~\u00051\u0004wKb\u000et\u000f1\r~\u00191\u000ei\u001b~\u0019e"));
-        }
-        return sprzsc.cfr_renamed_2669(this, sprgbd2.cfr_renamed_2667(), arg0, byArray3, arg2);
-    }
+   @Override
+   public byte[] spr_u258F_/* $VF was: spr▏ */(String s, byte[] abyte, int i) {
+      if (abyte != null && !sprzsc.spr_u244A__u2023_/* $VF was: spr⑊‣ */(abyte.length)) {
+         throw new IllegalArgumentException(sprefg.spr_u2156__u201C_/* $VF was: spr⅖“ */("\n`BmYfUwruLoXf\n#@v^w\rkLuH#AfCdYk\roHp^#YkLm\r1s2\u001b#\u0005l_#Of\rmXoA*"));
+      }
 
-    @Override
-    public SecureRandom cfr_renamed_2794() {
-        return this.cfr_renamed_119;
-    }
+      sprgbd sprgbdx;
+      sprgbd sprgbdx__local70_14 = sprgbdx = this.spr_u21C7__uFEFF__u2014_/* $VF was: spr⇇﻿— */();
+      byte[] abyte1 = sprgbdx__local70_14.spr_u257A__uFE34_/* $VF was: spr╺︴ */();
+      byte[] abyte2 = sprgbdx__local70_14.spr_u2544__uFE34_/* $VF was: spr╄︴ */();
+      int j = abyte1.length + abyte2.length;
+      if (abyte != null) {
+         j += 2 + abyte.length;
+      }
 
-    @Override
-    public Object cfr_renamed_3033() {
-        return this.cfr_renamed_91;
-    }
+      byte[] abyte4 = new byte[j];
+      boolean flag = true;
+      byte[] abyte3 = abyte4;
+      int k = 0;
+      System.arraycopy(abyte1, 0, abyte3, k, abyte1.length);
+      k += abyte1.length;
+      System.arraycopy(abyte2, 0, abyte3, k, abyte2.length);
+      k += abyte2.length;
+      if (abyte != null) {
+         sprzsc.spr_u2545__u2023_/* $VF was: spr╅‣ */(abyte.length, abyte3, k);
+         k += 2;
+         System.arraycopy(abyte, 0, abyte3, k, abyte.length);
+         k += abyte.length;
+      }
 
-    @Override
-    public sprtj cfr_renamed_2866() {
-        return this.cfr_renamed_112;
-    }
+      if (k != j) {
+         throw new IllegalStateException(
+            spruofa.spr_u2156__u201C_/* $VF was: spr⅖“ */(
+               "t\u0019c\u0004cKx\u00051\bp\u0007r\u001e}\ne\u0002~\u00051\u0004wKb\u000et\u000f1\r~\u00191\u000ei\u001b~\u0019e"
+            )
+         );
+      } else {
+         return sprzsc.spr_u2528__u2023_/* $VF was: spr┨‣ */(this, sprgbdx__local70_14.spr_u215E__uFE34_/* $VF was: spr⅞︴ */(), s, abyte3, i);
+      }
+   }
+
+   @Override
+   public SecureRandom spr_u21C6__uFEFF__u2014_/* $VF was: spr⇆﻿— */() {
+      return this.spr_u201C_;
+   }
+
+   @Override
+   public Object spr_u2547_/* $VF was: spr╇ */() {
+      return this.spr_u2018_;
+   }
+
+   @Override
+   public sprtj spr_u2580_/* $VF was: spr▀ */() {
+      return this.spr_u00B6_;
+   }
+
+   private static synchronized long spr_u2547__u2023_() {
+      long recoveredValue0 = com.spire.presentation.packages.sprcrc.spr_u203C_;
+      long recoveredValue1 = (recoveredValue0 + 1L);
+      com.spire.presentation.packages.sprcrc.spr_u203C_ = recoveredValue1;
+      return (long)(recoveredValue1);
+   }
 }
-

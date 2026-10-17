@@ -1,101 +1,70 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprang;
-import com.spire.presentation.packages.sprcen;
-import com.spire.presentation.packages.sprfkba;
-import com.spire.presentation.packages.sprfvg;
-import com.spire.presentation.packages.sprktm;
-import com.spire.presentation.packages.sproug;
-import com.spire.presentation.packages.sproze;
-import com.spire.presentation.packages.sprqqe;
-import com.spire.presentation.packages.sprrvm;
-import com.spire.presentation.packages.sprszm;
-import com.spire.presentation.packages.sprxgf;
+public class sprhqg extends sprqqe {
+   private int spr_u2026_;
+   private byte[] spr_u203C_;
+   private sprang spr_u201D_;
+   private byte[] spr_u2031_;
 
-public class sprhqg
-extends sprqqe {
-    private int cfr_renamed_1;
-    private byte[] cfr_renamed_2;
-    private sprang cfr_renamed_3;
-    private byte[] cfr_renamed_4;
+   public sprang spr_u2157_/* $VF was: spr⅗ */() {
+      return this.spr_u201D_;
+   }
 
-    public sprang cfr_renamed_1157() {
-        return this.cfr_renamed_3;
-    }
+   public int spr_u201D_/* $VF was: spr” */() {
+      return this.spr_u2026_;
+   }
 
-    public int cfr_renamed_3() {
-        return this.cfr_renamed_1;
-    }
+   public byte[] spr_u224B__u2327_/* $VF was: spr≋⌧ */() {
+      return sproze.spr_u2592__u201D_/* $VF was: spr▒” */(this.spr_u203C_);
+   }
 
-    public byte[] cfr_renamed_5968() {
-        return sproze.cfr_renamed_158(this.cfr_renamed_2);
-    }
+   @Override
+   public sprxgf spr_u201C_/* $VF was: spr“ */() {
+      sprrvm sprrvm = new sprrvm();
+      sprrvm.spr_u2153__u2502_/* $VF was: spr⅓│ */(new sprktm(this.spr_u2026_));
+      sprrvm.spr_u2153__u2502_/* $VF was: spr⅓│ */(new sprfvg(this.spr_u203C_));
+      sprrvm.spr_u2153__u2502_/* $VF was: spr⅓│ */(new sprfvg(this.spr_u2031_));
+      if (this.spr_u201D_ != null) {
+         sprrvm.spr_u2153__u2502_/* $VF was: spr⅓│ */(new sprang(this.spr_u201D_.spr_u25A1__u2327_/* $VF was: spr□⌧ */(), this.spr_u201D_.spr_u2120__u2327_/* $VF was: spr℠⌧ */()));
+      }
 
-    @Override
-    public sprxgf cfr_renamed_119() {
-        sprrvm sprrvm2;
-        sprrvm sprrvm3 = sprrvm2 = new sprrvm();
-        sprrvm3.cfr_renamed_5004(new sprktm(this.cfr_renamed_1));
-        sprrvm2.cfr_renamed_5004(new sprfvg(this.cfr_renamed_2));
-        sprrvm3.cfr_renamed_5004(new sprfvg(this.cfr_renamed_4));
-        if (this.cfr_renamed_3 != null) {
-            sprrvm2.cfr_renamed_5004(new sprang(this.cfr_renamed_3.cfr_renamed_5970(), this.cfr_renamed_3.cfr_renamed_5971()));
-        }
-        return new sprcen(sprrvm2);
-    }
+      return new sprcen(sprrvm);
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprhqg(int n, byte[] byArray, byte[] byArray2, sprang sprang2) {
-        void arg2;
-        void arg1;
-        void arg0;
-        sprhqg sprhqg2 = this;
-        sprhqg sprhqg3 = this;
-        sprhqg3.cfr_renamed_1 = arg0;
-        sprhqg3.cfr_renamed_2 = arg1;
-        sprhqg2.cfr_renamed_4 = arg2;
-        sprhqg2.cfr_renamed_3 = sprang2;
-    }
+   public sprhqg(int i, byte[] abyte, byte[] abyte1, sprang sprang) {
+      this.spr_u2026_ = i;
+      this.spr_u203C_ = abyte;
+      this.spr_u2031_ = abyte1;
+      this.spr_u201D_ = sprang;
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprhqg(sprszm sprszm2) {
-        void arg0;
-        sprhqg sprhqg2 = this;
-        sprhqg2.cfr_renamed_1 = sprktm.cfr_renamed_23(sprszm2.cfr_renamed_85(0)).cfr_renamed_5023();
-        if (sprhqg2.cfr_renamed_1 != 0) {
-            throw new IllegalArgumentException(sprfkba.cfr_renamed_9("\u0017,\u0010'\u0001-\u0005,\u000b8\u0007&B4\u00070\u0011+\r,"));
-        }
-        void v1 = arg0;
-        this.cfr_renamed_2 = sproze.cfr_renamed_158(sproug.cfr_renamed_23(v1.cfr_renamed_85(1)).cfr_renamed_186());
-        this.cfr_renamed_4 = sproze.cfr_renamed_158(sproug.cfr_renamed_23(v1.cfr_renamed_85(2)).cfr_renamed_186());
-        if (arg0.cfr_renamed_84() == 4) {
-            this.cfr_renamed_3 = sprang.cfr_renamed_23(arg0.cfr_renamed_85(3));
-        }
-    }
+   /** @deprecated */
+   public sprhqg(sprszm sprszm) {
+      this.spr_u2026_ = sprktm.spr_u2531__u201C_/* $VF was: spr┱“ */(sprszm.spr_u2026__u222B_/* $VF was: spr…∫ */(0)).spr_u2122__u232E_/* $VF was: spr™⌮ */();
+      if (this.spr_u2026_ != 0) {
+         throw new IllegalArgumentException(sprfkba.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u0017,\u0010'\u0001-\u0005,\u000b8\u0007&B4\u00070\u0011+\r,"));
+      }
 
-    public static sprhqg cfr_renamed_23(Object arg0) {
-        if (arg0 instanceof sprhqg) {
-            return (sprhqg)arg0;
-        }
-        if (arg0 != null) {
-            return new sprhqg(sprszm.cfr_renamed_23(arg0));
-        }
-        return null;
-    }
+      this.spr_u203C_ = sproze.spr_u2592__u201D_/* $VF was: spr▒” */(sproug.spr_u2531__u201C_/* $VF was: spr┱“ */(sprszm.spr_u2026__u222B_/* $VF was: spr…∫ */(1)).spr_u222D__u21C6_/* $VF was: spr∭⇆ */());
+      this.spr_u2031_ = sproze.spr_u2592__u201D_/* $VF was: spr▒” */(sproug.spr_u2531__u201C_/* $VF was: spr┱“ */(sprszm.spr_u2026__u222B_/* $VF was: spr…∫ */(2)).spr_u222D__u21C6_/* $VF was: spr∭⇆ */());
+      if (sprszm.spr_u2339_/* $VF was: spr⌹ */() == 4) {
+         this.spr_u201D_ = sprang.spr_u2531__u201C_/* $VF was: spr┱“ */(sprszm.spr_u2026__u222B_/* $VF was: spr…∫ */(3));
+      }
+   }
 
-    public byte[] cfr_renamed_5969() {
-        return sproze.cfr_renamed_158(this.cfr_renamed_4);
-    }
+   public static sprhqg spr_u2531__u201C_/* $VF was: spr┱“ */(Object object) {
+      if (object instanceof sprhqg) {
+         return (sprhqg)object;
+      } else {
+         return object != null ? new sprhqg(sprszm.spr_u2531__u201C_/* $VF was: spr┱“ */(object)) : null;
+      }
+   }
 
-    public sprhqg(int arg0, byte[] arg1, byte[] arg2) {
-        this(arg0, arg1, arg2, null);
-    }
+   public byte[] spr_u2509__u2327_/* $VF was: spr┉⌧ */() {
+      return sproze.spr_u2592__u201D_/* $VF was: spr▒” */(this.spr_u2031_);
+   }
+
+   public sprhqg(int i, byte[] abyte, byte[] abyte1) {
+      this(i, abyte, abyte1, null);
+   }
 }
-

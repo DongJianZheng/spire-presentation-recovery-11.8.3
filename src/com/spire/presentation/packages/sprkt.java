@@ -1,13 +1,7 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprfpk;
-import com.spire.presentation.packages.sprvnk;
 import java.io.IOException;
 
 public interface sprkt {
-    public sprfpk cfr_renamed_9746(sprvnk var1) throws IOException;
+   sprfpk spr_u3180__u2013_/* $VF was: sprㆀ– */(sprvnk sprvnk) throws IOException;
 }
-

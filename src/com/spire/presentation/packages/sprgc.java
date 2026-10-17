@@ -1,19 +1,15 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
 import java.io.IOException;
 
 public interface sprgc {
-    public void cfr_renamed_2635(byte[] var1, int var2, int var3) throws IOException;
+   void spr_u2520__uFEFF__u2014_/* $VF was: spr┠﻿— */(byte[] abyte, int i, int j) throws IOException;
 
-    public int cfr_renamed_2634() throws IOException;
+   int spr_u224B__uFEFF__u2014_/* $VF was: spr≋﻿— */() throws IOException;
 
-    public void cfr_renamed_2637() throws IOException;
+   void spr_u222C__uFEFF__u2014_/* $VF was: spr∬﻿— */() throws IOException;
 
-    public int cfr_renamed_2636() throws IOException;
+   int spr_u2533_/* $VF was: spr┳ */() throws IOException;
 
-    public int cfr_renamed_2633(byte[] var1, int var2, int var3, int var4) throws IOException;
+   int spr_u253F_/* $VF was: spr┿ */(byte[] abyte, int i, int j, int k) throws IOException;
 }
-

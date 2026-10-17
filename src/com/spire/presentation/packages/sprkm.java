@@ -1,29 +1,11 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprpaz;
-import com.spire.presentation.packages.sprtzd;
-import com.spire.presentation.packages.sprxpo;
-
 public interface sprkm {
-    public static final sprtzd cfr_renamed_119;
-    public static final sprtzd cfr_renamed_91;
-    public static final sprtzd cfr_renamed_0;
-    public static final sprtzd cfr_renamed_1;
-    public static final sprtzd cfr_renamed_2;
-    public static final sprtzd cfr_renamed_3;
-    public static final sprtzd cfr_renamed_4;
-
-    static {
-        cfr_renamed_4 = new sprtzd(sprxpo.cfr_renamed_9("fedeaefebebe`"));
-        cfr_renamed_119 = new sprtzd(sprpaz.cfr_renamed_9("\u0015o\u0016o\u001cu\u0014o\u0015p\u0017t\u0010x\np\nx\np\u0012"));
-        cfr_renamed_91 = cfr_renamed_4.cfr_renamed_1436(sprxpo.cfr_renamed_9("\u007foec"));
-        cfr_renamed_2 = cfr_renamed_4.cfr_renamed_1436(sprpaz.cfr_renamed_9("r\np\u0014"));
-        cfr_renamed_0 = cfr_renamed_119.cfr_renamed_1436(sprxpo.cfr_renamed_9("fe`"));
-        cfr_renamed_1 = cfr_renamed_119.cfr_renamed_1436(sprpaz.cfr_renamed_9("\u0015o\u001c"));
-        cfr_renamed_3 = cfr_renamed_119.cfr_renamed_1436(sprxpo.cfr_renamed_9("yyyn"));
-    }
+   sprtzd spr_u201C_ = new sprtzd(sprpaz.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u0015o\u0016o\u001cu\u0014o\u0015p\u0017t\u0010x\np\nx\np\u0012"));
+   sprtzd spr_u2018_ = sprkm.spr_u2031_.spr_uFE34__u21AE_/* $VF was: spr︴↮ */(sprxpo.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u007foec"));
+   sprtzd spr_u2020_ = spr_u201C_.spr_uFE34__u21AE_/* $VF was: spr︴↮ */(sprxpo.spr_u2156__u201C_/* $VF was: spr⅖“ */("fe`"));
+   sprtzd spr_u2026_ = spr_u201C_.spr_uFE34__u21AE_/* $VF was: spr︴↮ */(sprpaz.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u0015o\u001c"));
+   sprtzd spr_u203C_ = sprkm.spr_u2031_.spr_uFE34__u21AE_/* $VF was: spr︴↮ */(sprpaz.spr_u2156__u201C_/* $VF was: spr⅖“ */("r\np\u0014"));
+   sprtzd spr_u201D_ = spr_u201C_.spr_uFE34__u21AE_/* $VF was: spr︴↮ */(sprxpo.spr_u2156__u201C_/* $VF was: spr⅖“ */("yyyn"));
+   sprtzd spr_u2031_ = new sprtzd(sprxpo.spr_u2156__u201C_/* $VF was: spr⅖“ */("fedeaefebebe`"));
 }
-

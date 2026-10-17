@@ -1,29 +1,5 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.spraqb;
-import com.spire.presentation.packages.sprbqd;
-import com.spire.presentation.packages.sprdce;
-import com.spire.presentation.packages.sprdsb;
-import com.spire.presentation.packages.sprei;
-import com.spire.presentation.packages.sprhah;
-import com.spire.presentation.packages.sprije;
-import com.spire.presentation.packages.sprizc;
-import com.spire.presentation.packages.sprlqd;
-import com.spire.presentation.packages.sprmke;
-import com.spire.presentation.packages.sprqrd;
-import com.spire.presentation.packages.sprswd;
-import com.spire.presentation.packages.sprtzd;
-import com.spire.presentation.packages.sprvva;
-import com.spire.presentation.packages.sprwrd;
-import com.spire.presentation.packages.sprxme;
-import com.spire.presentation.packages.sprxue;
-import com.spire.presentation.packages.sprypd;
-import com.spire.presentation.packages.sprzxd;
-import java.io.IOException;
-import java.security.GeneralSecurityException;
 import java.security.InvalidKeyException;
 import java.security.Key;
 import java.security.NoSuchAlgorithmException;
@@ -32,105 +8,137 @@ import java.security.Provider;
 import java.security.PublicKey;
 import java.security.spec.InvalidKeySpecException;
 import java.security.spec.X509EncodedKeySpec;
-import javax.crypto.Cipher;
-import javax.crypto.KeyAgreement;
 import javax.crypto.NoSuchPaddingException;
 import javax.crypto.SecretKey;
 
-public abstract class sprtrd
-implements sprei {
-    public sprzxd cfr_renamed_2;
-    public sprzxd cfr_renamed_3;
-    private PrivateKey cfr_renamed_4;
+public abstract class sprtrd implements sprei {
+   public sprzxd spr_u203C_ = new sprzxd(new sprypd());
+   public sprzxd spr_u201D_ = this.spr_u203C_;
+   private PrivateKey spr_u2031_;
 
-    @Override
-    public sprije cfr_renamed_3241() {
-        return sprmke.cfr_renamed_23(this.cfr_renamed_4.getEncoded()).cfr_renamed_1254();
-    }
+   @Override
+   public sprije spr_u253F__uFEFF__u2014_/* $VF was: spr┿﻿— */() {
+      return sprmke.spr_u2531__u201C_/* $VF was: spr┱“ */(this.spr_u2031_.getEncoded()).spr_u25D1__u21C7_/* $VF was: spr◑⇇ */();
+   }
 
-    public sprtrd cfr_renamed_1499(String arg0) {
-        this.cfr_renamed_2 = new sprzxd(new sprbqd(arg0));
-        this.cfr_renamed_3 = this.cfr_renamed_2;
-        return this;
-    }
+   public sprtrd spr_u253B__u2042_/* $VF was: spr┻⁂ */(String s) {
+      this.spr_u203C_ = new sprzxd(new sprbqd(s));
+      this.spr_u201D_ = this.spr_u203C_;
+      return this;
+   }
 
-    private /* synthetic */ Key cfr_renamed_4060(sprtzd arg0, SecretKey arg1, sprtzd arg2, byte[] arg3) throws sprlqd, InvalidKeyException, NoSuchAlgorithmException {
-        Cipher cipher;
-        Cipher cipher2 = cipher = this.cfr_renamed_2.cfr_renamed_4059(arg0);
-        cipher2.init(4, arg1);
-        return cipher2.unwrap(arg3, this.cfr_renamed_2.cfr_renamed_4061(arg2), 3);
-    }
+      public java.security.Key spr_u3180__u21A1_(com.spire.presentation.packages.sprije arg0, com.spire.presentation.packages.sprije arg1, com.spire.presentation.packages.sprdce arg2, com.spire.presentation.packages.sprxue arg3, byte[] arg4) throws com.spire.presentation.packages.sprlqd {
+      try {
+         com.spire.presentation.packages.spra recoveredValue0 = ((com.spire.presentation.packages.sprije)(arg0)).spr_u25D1_();
+         com.spire.presentation.packages.sprije recoveredValue1 = com.spire.presentation.packages.sprije.spr_u2531__u201C_((java.lang.Object)(recoveredValue0));
+         com.spire.presentation.packages.sprtzd recoveredValue2 = ((com.spire.presentation.packages.sprije)(recoveredValue1)).spr_u250F_();
+         com.spire.presentation.packages.sprtzd recoveredValue3 = recoveredValue2;
+         java.security.spec.X509EncodedKeySpec recoveredValue6 = new java.security.spec.X509EncodedKeySpec((byte[])((((com.spire.presentation.packages.sprdce)(arg2)).spr_u2018_())));
+         java.security.spec.X509EncodedKeySpec recoveredValue7 = recoveredValue6;
+         com.spire.presentation.packages.sprzxd recoveredValue8 = ((com.spire.presentation.packages.sprtrd)(this)).spr_u203C_;
+         com.spire.presentation.packages.sprtzd recoveredValue9 = ((com.spire.presentation.packages.sprije)(arg0)).spr_u250F_();
+         java.security.KeyFactory recoveredValue10 = ((com.spire.presentation.packages.sprzxd)(recoveredValue8)).spr_u00A7__u21A0_((com.spire.presentation.packages.sprtzd)(recoveredValue9));
+         java.security.PublicKey recoveredValue11 = ((java.security.KeyFactory)(recoveredValue10)).generatePublic((java.security.spec.KeySpec)(recoveredValue7));
+         java.security.PublicKey recoveredValue12 = recoveredValue11;
+         java.security.PrivateKey recoveredValue13 = ((com.spire.presentation.packages.sprtrd)(this)).spr_u2031_;
+         javax.crypto.SecretKey recoveredValue14 = this.spr_u25A2__u21A1_((com.spire.presentation.packages.sprije)(arg0), (com.spire.presentation.packages.sprtzd)(recoveredValue3), (java.security.PublicKey)(recoveredValue12), (com.spire.presentation.packages.sprxue)(arg3), (java.security.PrivateKey)(recoveredValue13));
+         javax.crypto.SecretKey recoveredValue15 = recoveredValue14;
+         com.spire.presentation.packages.sprtzd recoveredValue16 = ((com.spire.presentation.packages.sprije)(arg1)).spr_u250F_();
+         java.security.Key recoveredValue17 = this.spr_u253B__u21A0_((com.spire.presentation.packages.sprtzd)(recoveredValue3), (javax.crypto.SecretKey)(recoveredValue15), (com.spire.presentation.packages.sprtzd)(recoveredValue16), (byte[])(arg4));
+         return (java.security.Key)(recoveredValue17);
+      } catch (java.security.NoSuchAlgorithmException recoveredValue18) {
+         com.spire.presentation.packages.sprlqd recoveredValue22 = new com.spire.presentation.packages.sprlqd((java.lang.String)((com.spire.presentation.packages.sprizc.spr_u2156__u201C_((java.lang.String)(("}}p;j<xupx>}r{qnwhvq0"))))), (java.lang.Exception)(recoveredValue18));
+         throw recoveredValue22;
+      } catch (java.security.InvalidKeyException recoveredValue23) {
+         com.spire.presentation.packages.sprlqd recoveredValue27 = new com.spire.presentation.packages.sprlqd((java.lang.String)((com.spire.presentation.packages.sprhah.spr_u2156__u201C_((java.lang.String)((";\u0002)G9\t&\u0006<\u000e4G9\tp\n5\u0014#\u00067\u0002~"))))), (java.lang.Exception)(recoveredValue23));
+         throw recoveredValue27;
+      } catch (java.security.spec.InvalidKeySpecException recoveredValue28) {
+         com.spire.presentation.packages.sprlqd recoveredValue32 = new com.spire.presentation.packages.sprlqd((java.lang.String)((com.spire.presentation.packages.sprizc.spr_u2156__u201C_((java.lang.String)(("sluyup}jsl<uyg<ml{\u007f>upj\u007fpwx0"))))), (java.lang.Exception)(recoveredValue28));
+         throw recoveredValue32;
+      } catch (javax.crypto.NoSuchPaddingException recoveredValue33) {
+         com.spire.presentation.packages.sprlqd recoveredValue37 = new com.spire.presentation.packages.sprlqd((java.lang.String)((com.spire.presentation.packages.sprhah.spr_u2156__u201C_((java.lang.String)(("\"\u0002!\u00129\u00155\u0003p\u00171\u00034\u000e>\u0000p\t?\u0013p\u0014%\u0017 \b\"\u00135\u0003~"))))), (java.lang.Exception)(recoveredValue33));
+         throw recoveredValue37;
+      } catch (java.lang.Exception recoveredValue38) {
+         com.spire.presentation.packages.sprlqd recoveredValue42 = new com.spire.presentation.packages.sprlqd((java.lang.String)((com.spire.presentation.packages.sprizc.spr_u2156__u201C_((java.lang.String)(("qnw{wr\u007fhqn>w{e>upj\u007fpwx0"))))), (java.lang.Exception)(recoveredValue38));
+         throw recoveredValue42;
+      }
+   }
 
-    /*
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    public Key cfr_renamed_4062(sprije arg0, sprije arg1, sprdce arg2, sprxue arg3, byte[] arg4) throws sprlqd {
-        try {
-            sprtzd sprtzd2 = sprije.cfr_renamed_23(arg0.cfr_renamed_284()).cfr_renamed_593();
-            X509EncodedKeySpec x509EncodedKeySpec = new X509EncodedKeySpec(arg2.cfr_renamed_91());
-            sprtrd sprtrd2 = this;
-            PublicKey publicKey = sprtrd2.cfr_renamed_2.cfr_renamed_4063(arg0.cfr_renamed_593()).generatePublic(x509EncodedKeySpec);
-            SecretKey secretKey = sprtrd2.cfr_renamed_4064(arg0, sprtzd2, publicKey, arg3, this.cfr_renamed_4);
-            return sprtrd2.cfr_renamed_4060(sprtzd2, secretKey, arg1.cfr_renamed_593(), arg4);
-        }
-        catch (NoSuchAlgorithmException noSuchAlgorithmException) {
-            throw new sprlqd(sprizc.cfr_renamed_9("}}p;j<xupx>}r{qnwhvq0"), noSuchAlgorithmException);
-        }
-        catch (InvalidKeyException invalidKeyException) {
-            throw new sprlqd(sprhah.cfr_renamed_9(";\u0002)G9\t&\u0006<\u000e4G9\tp\n5\u0014#\u00067\u0002~"), invalidKeyException);
-        }
-        catch (InvalidKeySpecException invalidKeySpecException) {
-            throw new sprlqd(sprizc.cfr_renamed_9("sluyup}jsl<uyg<ml{\u007f>upj\u007fpwx0"), invalidKeySpecException);
-        }
-        catch (NoSuchPaddingException noSuchPaddingException) {
-            throw new sprlqd(sprhah.cfr_renamed_9("\"\u0002!\u00129\u00155\u0003p\u00171\u00034\u000e>\u0000p\t?\u0013p\u0014%\u0017 \b\"\u00135\u0003~"), noSuchPaddingException);
-        }
-        catch (Exception exception) {
-            throw new sprlqd(sprizc.cfr_renamed_9("qnw{wr\u007fhqn>w{e>upj\u007fpwx0"), exception);
-        }
-    }
 
-    public sprtrd cfr_renamed_4051(Provider arg0) {
-        this.cfr_renamed_3 = sprwrd.cfr_renamed_4052(arg0);
-        return this;
-    }
+   public sprtrd spr_u252A__u21A0_/* $VF was: spr┪↠ */(Provider provider) {
+      this.spr_u201D_ = sprwrd.spr_u2326__u21A0_/* $VF was: spr⌦↠ */(provider);
+      return this;
+   }
 
-    public sprtrd(PrivateKey privateKey) {
-        sprtrd sprtrd2 = this;
-        sprtrd2.cfr_renamed_2 = new sprzxd(new sprypd());
-        this.cfr_renamed_3 = this.cfr_renamed_2;
-        this.cfr_renamed_4 = privateKey;
-    }
+   public sprtrd(PrivateKey privatekey) {
+      this.spr_u2031_ = privatekey;
+   }
 
-    private /* synthetic */ SecretKey cfr_renamed_4064(sprije arg0, sprtzd arg1, PublicKey arg2, sprxue arg3, PrivateKey arg4) throws sprlqd, GeneralSecurityException, IOException {
-        Object object;
-        if (arg0.cfr_renamed_593().cfr_renamed_19().equals(sprswd.cfr_renamed_112)) {
-            object = arg3.cfr_renamed_186();
-            sprxme sprxme2 = sprxme.cfr_renamed_23(sprvva.cfr_renamed_184((byte[])object));
-            sprdce sprdce2 = new sprdce(this.cfr_renamed_3241(), sprxme2.cfr_renamed_2096().cfr_renamed_1157().cfr_renamed_81());
-            X509EncodedKeySpec x509EncodedKeySpec = new X509EncodedKeySpec(sprdce2.cfr_renamed_91());
-            PublicKey publicKey = this.cfr_renamed_2.cfr_renamed_4063(arg0.cfr_renamed_593()).generatePublic(x509EncodedKeySpec);
-            arg2 = new spraqb(arg2, publicKey);
-            PrivateKey privateKey = arg4;
-            arg4 = new sprdsb(privateKey, privateKey);
-        }
-        Object object2 = object = (Object)this.cfr_renamed_2.cfr_renamed_4058(arg0.cfr_renamed_593());
-        ((KeyAgreement)object).init(arg4);
-        ((KeyAgreement)object2).doPhase(arg2, true);
-        return ((KeyAgreement)object2).generateSecret(arg1.cfr_renamed_19());
-    }
+   public sprtrd spr_u253E__u21A1_/* $VF was: spr┾↡ */(String s) {
+      this.spr_u201D_ = sprwrd.spr_u215C__u21A1_/* $VF was: spr⅜↡ */(s);
+      return this;
+   }
 
-    public sprtrd cfr_renamed_4045(String arg0) {
-        this.cfr_renamed_3 = sprwrd.cfr_renamed_4046(arg0);
-        return this;
-    }
+   public sprtrd spr_u3180__u2042_/* $VF was: sprㆀ⁂ */(Provider provider) {
+      this.spr_u203C_ = new sprzxd(new sprqrd(provider));
+      this.spr_u201D_ = this.spr_u203C_;
+      return this;
+   }
 
-    public sprtrd cfr_renamed_1498(Provider arg0) {
-        this.cfr_renamed_2 = new sprzxd(new sprqrd(arg0));
-        this.cfr_renamed_3 = this.cfr_renamed_2;
-        return this;
-    }
+   private java.security.Key spr_u253B__u21A0_(com.spire.presentation.packages.sprtzd arg0, javax.crypto.SecretKey arg1, com.spire.presentation.packages.sprtzd arg2, byte[] arg3) throws com.spire.presentation.packages.sprlqd, java.security.InvalidKeyException, java.security.NoSuchAlgorithmException {
+      com.spire.presentation.packages.sprzxd recoveredValue0 = this.spr_u203C_;
+      javax.crypto.Cipher recoveredValue1 = ((com.spire.presentation.packages.sprzxd)(recoveredValue0)).spr_u25CF__u21A1_((com.spire.presentation.packages.sprtzd)(arg0));
+      javax.crypto.Cipher recoveredValue2 = recoveredValue1;
+      ((javax.crypto.Cipher)(recoveredValue2)).init((int)(4), (java.security.Key)(arg1));
+      com.spire.presentation.packages.sprzxd recoveredValue4 = this.spr_u203C_;
+      java.lang.String recoveredValue5 = ((com.spire.presentation.packages.sprzxd)(recoveredValue4)).spr_u257A__u21A0_((com.spire.presentation.packages.sprtzd)(arg2));
+      java.security.Key recoveredValue6 = ((javax.crypto.Cipher)(recoveredValue2)).unwrap((byte[])(arg3), (java.lang.String)(recoveredValue5), (int)(3));
+      return recoveredValue6;
+   }
+
+   private javax.crypto.SecretKey spr_u25A2__u21A1_(com.spire.presentation.packages.sprije arg0, com.spire.presentation.packages.sprtzd arg1, java.security.PublicKey arg2, com.spire.presentation.packages.sprxue arg3, java.security.PrivateKey arg4) throws com.spire.presentation.packages.sprlqd, java.security.GeneralSecurityException, java.io.IOException {
+      com.spire.presentation.packages.sprtzd recoveredValue0 = ((com.spire.presentation.packages.sprije)(arg0)).spr_u250F_();
+      java.lang.String recoveredValue1 = ((com.spire.presentation.packages.sprtzd)(recoveredValue0)).spr_u2539__u2018_();
+      java.lang.String recoveredValue2 = com.spire.presentation.packages.sprswd.spr_u00B6_;
+      boolean recoveredValue3 = ((java.lang.String)(recoveredValue1)).equals((java.lang.Object)(recoveredValue2));
+      if ((recoveredValue3 ? 1 : 0) == 0) {
+         com.spire.presentation.packages.sprzxd recoveredValue4 = ((com.spire.presentation.packages.sprtrd)(this)).spr_u203C_;
+         com.spire.presentation.packages.sprtzd recoveredValue5 = ((com.spire.presentation.packages.sprije)(arg0)).spr_u250F_();
+         javax.crypto.KeyAgreement recoveredValue6 = ((com.spire.presentation.packages.sprzxd)(recoveredValue4)).spr_u222F__u21A0_((com.spire.presentation.packages.sprtzd)(recoveredValue5));
+         javax.crypto.KeyAgreement recoveredValue7 = recoveredValue6;
+         ((javax.crypto.KeyAgreement)(recoveredValue7)).init((java.security.Key)(arg4));
+         java.security.Key recoveredValue8 = ((javax.crypto.KeyAgreement)(recoveredValue7)).doPhase((java.security.Key)(arg2), (boolean)(((1 & 1) != 0)));
+         java.lang.String recoveredValue9 = ((com.spire.presentation.packages.sprtzd)(arg1)).spr_u2539__u2018_();
+         javax.crypto.SecretKey recoveredValue10 = ((javax.crypto.KeyAgreement)(recoveredValue7)).generateSecret((java.lang.String)(recoveredValue9));
+         return (javax.crypto.SecretKey)(recoveredValue10);
+      } else {
+         byte[] recoveredValue11 = ((com.spire.presentation.packages.sprxue)(arg3)).spr_u222D__u21C6_();
+         byte[] recoveredValue12 = recoveredValue11;
+         com.spire.presentation.packages.sprvva recoveredValue13 = com.spire.presentation.packages.sprvva.spr_u25D1__u2019_((byte[])(recoveredValue11));
+         com.spire.presentation.packages.sprxme recoveredValue14 = com.spire.presentation.packages.sprxme.spr_u2531__u201C_((java.lang.Object)(recoveredValue13));
+         com.spire.presentation.packages.sprxme recoveredValue15 = recoveredValue14;
+         com.spire.presentation.packages.sprdce recoveredValue21 = new com.spire.presentation.packages.sprdce((com.spire.presentation.packages.sprije)((((com.spire.presentation.packages.sprtrd)(this)).spr_u253F__uFEFF__u2014_())), (byte[])((((com.spire.presentation.packages.sprmra)((((com.spire.presentation.packages.sprvqe)((((com.spire.presentation.packages.sprxme)(recoveredValue15)).spr_u2541__uFEFF__u2014_()))).spr_u2157_()))).spr_u00A7__u00AC_())));
+         com.spire.presentation.packages.sprdce recoveredValue22 = recoveredValue21;
+         java.security.spec.X509EncodedKeySpec recoveredValue25 = new java.security.spec.X509EncodedKeySpec((byte[])((((com.spire.presentation.packages.sprdce)(recoveredValue22)).spr_u2018_())));
+         java.security.spec.X509EncodedKeySpec recoveredValue26 = recoveredValue25;
+         com.spire.presentation.packages.sprzxd recoveredValue27 = ((com.spire.presentation.packages.sprtrd)(this)).spr_u203C_;
+         com.spire.presentation.packages.sprtzd recoveredValue28 = ((com.spire.presentation.packages.sprije)(arg0)).spr_u250F_();
+         java.security.KeyFactory recoveredValue29 = ((com.spire.presentation.packages.sprzxd)(recoveredValue27)).spr_u00A7__u21A0_((com.spire.presentation.packages.sprtzd)(recoveredValue28));
+         java.security.PublicKey recoveredValue30 = ((java.security.KeyFactory)(recoveredValue29)).generatePublic((java.security.spec.KeySpec)(recoveredValue26));
+         java.security.PublicKey recoveredValue31 = recoveredValue30;
+         com.spire.presentation.packages.spraqb recoveredValue33 = new com.spire.presentation.packages.spraqb((java.security.PublicKey)(arg2), (java.security.PublicKey)(recoveredValue31));
+         com.spire.presentation.packages.spraqb recoveredValue34 = recoveredValue33;
+         com.spire.presentation.packages.sprdsb recoveredValue36 = new com.spire.presentation.packages.sprdsb((java.security.PrivateKey)(arg4), (java.security.PrivateKey)(arg4));
+         com.spire.presentation.packages.sprdsb recoveredValue37 = recoveredValue36;
+         com.spire.presentation.packages.sprzxd recoveredValue38 = ((com.spire.presentation.packages.sprtrd)(this)).spr_u203C_;
+         com.spire.presentation.packages.sprtzd recoveredValue39 = ((com.spire.presentation.packages.sprije)(arg0)).spr_u250F_();
+         javax.crypto.KeyAgreement recoveredValue40 = ((com.spire.presentation.packages.sprzxd)(recoveredValue38)).spr_u222F__u21A0_((com.spire.presentation.packages.sprtzd)(recoveredValue39));
+         javax.crypto.KeyAgreement recoveredValue41 = recoveredValue40;
+         ((javax.crypto.KeyAgreement)(recoveredValue41)).init((java.security.Key)(recoveredValue37));
+         java.security.Key recoveredValue42 = ((javax.crypto.KeyAgreement)(recoveredValue41)).doPhase((java.security.Key)(recoveredValue34), (boolean)(((1 & 1) != 0)));
+         java.lang.String recoveredValue43 = ((com.spire.presentation.packages.sprtzd)(arg1)).spr_u2539__u2018_();
+         javax.crypto.SecretKey recoveredValue44 = ((javax.crypto.KeyAgreement)(recoveredValue41)).generateSecret((java.lang.String)(recoveredValue43));
+         return (javax.crypto.SecretKey)(recoveredValue44);
+      }
+   }
 }
-

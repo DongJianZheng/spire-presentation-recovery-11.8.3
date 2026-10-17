@@ -1,19 +1,5 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprbr;
-import com.spire.presentation.packages.sprdl;
-import com.spire.presentation.packages.sprkhi;
-import com.spire.presentation.packages.sprmqg;
-import com.spire.presentation.packages.sprmzh;
-import com.spire.presentation.packages.sprnica;
-import com.spire.presentation.packages.sprrbaa;
-import com.spire.presentation.packages.sprrr;
-import com.spire.presentation.packages.sprrul;
-import com.spire.presentation.packages.sprvhm;
-import com.spire.presentation.packages.sprxil;
 import java.io.IOException;
 import java.security.InvalidKeyException;
 import java.security.KeyFactory;
@@ -25,84 +11,68 @@ import java.security.spec.InvalidKeySpecException;
 import java.security.spec.X509EncodedKeySpec;
 import java.util.Hashtable;
 
-public class sprrig
-extends sprmqg {
-    private sprrr cfr_renamed_3;
-    private static Hashtable cfr_renamed_4 = new Hashtable();
+public class sprrig extends sprmqg {
+   private sprrr spr_u201D_ = new sprrul();
+   private static Hashtable spr_u2031_ = new Hashtable();
 
-    public sprrig(sprmzh sprmzh2) {
-        super(sprmzh2);
-        sprrig sprrig2 = this;
-        sprrig2.cfr_renamed_3 = new sprrul();
-    }
+   public sprrig(sprmzh sprmzh) {
+      super(sprmzh);
+   }
 
-    /*
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    public PublicKey cfr_renamed_1157() throws InvalidKeyException, NoSuchAlgorithmException {
-        try {
-            KeyFactory keyFactory;
-            sprvhm sprvhm2 = this.cfr_renamed_1489();
-            X509EncodedKeySpec x509EncodedKeySpec = new X509EncodedKeySpec(sprvhm2.cfr_renamed_91());
-            try {
-                KeyFactory keyFactory2;
-                keyFactory = keyFactory2 = this.cfr_renamed_3.cfr_renamed_1511(sprvhm2.cfr_renamed_593().cfr_renamed_593().cfr_renamed_19());
-                return keyFactory.generatePublic(x509EncodedKeySpec);
+   public PublicKey spr_u2157_/* $VF was: spr⅗ */() throws InvalidKeyException, NoSuchAlgorithmException {
+      try {
+         sprvhm sprvhm = this.spr_u2503__u203B_/* $VF was: spr┃※ */();
+         X509EncodedKeySpec x509encodedkeyspec = new X509EncodedKeySpec(sprvhm.spr_u2018_/* $VF was: spr‘ */());
+
+         KeyFactory keyfactory;
+         try {
+            keyfactory = this.spr_u201D_.spr_u2158_/* $VF was: spr⅘ */(sprvhm.spr_u250F_/* $VF was: spr┏ */().spr_u250F_/* $VF was: spr┏ */().spr_u2539__u2018_/* $VF was: spr┹‘ */());
+         } catch (NoSuchAlgorithmException nosuchalgorithmexception) {
+            if (spr_u2031_.get(sprvhm.spr_u250F_/* $VF was: spr┏ */().spr_u250F_/* $VF was: spr┏ */()) != null) {
+               String s = (String)spr_u2031_.get(sprvhm.spr_u250F_/* $VF was: spr┏ */().spr_u250F_/* $VF was: spr┏ */());
+               return this.spr_u201D_.spr_u2158_/* $VF was: spr⅘ */(s).generatePublic(x509encodedkeyspec);
             }
-            catch (NoSuchAlgorithmException noSuchAlgorithmException) {
-                KeyFactory keyFactory3;
-                if (cfr_renamed_4.get(sprvhm2.cfr_renamed_593().cfr_renamed_593()) == null) throw noSuchAlgorithmException;
-                String string = (String)cfr_renamed_4.get(sprvhm2.cfr_renamed_593().cfr_renamed_593());
-                keyFactory = keyFactory3 = this.cfr_renamed_3.cfr_renamed_1511(string);
-                return keyFactory.generatePublic(x509EncodedKeySpec);
-            }
-        }
-        catch (InvalidKeySpecException invalidKeySpecException) {
-            throw new InvalidKeyException(sprnica.cfr_renamed_9("\u0018P\u000fM\u000f\u0002\u0019G\u001eM\u0019K\u0013E]R\b@\u0011K\u001e\u0002\u0016G\u0004"));
-        }
-        catch (IOException iOException) {
-            throw new InvalidKeyException(sprrbaa.cfr_renamed_9("Q'F:FuQ-@'U6@<Z2\u0014>Q,\u00140Z6[1];S"));
-        }
-        catch (NoSuchProviderException noSuchProviderException) {
-            throw new NoSuchAlgorithmException(new StringBuilder().insert(0, sprnica.cfr_renamed_9("A\u001cL\u0013M\t\u0002\u001bK\u0013F]R\u000fM\u000bK\u0019G\u000f\u0018]")).append(noSuchProviderException.getMessage()).toString());
-        }
-    }
 
-    static {
-        cfr_renamed_4.put(sprdl.cfr_renamed_1205, "RSA");
-        cfr_renamed_4.put(sprbr.cfr_renamed_84, "DSA");
-    }
+            throw nosuchalgorithmexception;
+         }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprrig cfr_renamed_1498(Provider provider) {
-        void arg0;
-        this.cfr_renamed_3 = new sprkhi((Provider)arg0);
-        return this;
-    }
+         return keyfactory.generatePublic(x509encodedkeyspec);
+      } catch (InvalidKeySpecException invalidkeyspecexception) {
+         throw new InvalidKeyException(
+            sprnica.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u0018P\u000fM\u000f\u0002\u0019G\u001eM\u0019K\u0013E]R\b@\u0011K\u001e\u0002\u0016G\u0004")
+         );
+      } catch (IOException ioexception) {
+         throw new InvalidKeyException(sprrbaa.spr_u2156__u201C_/* $VF was: spr⅖“ */("Q'F:FuQ-@'U6@<Z2\u0014>Q,\u00140Z6[1];S"));
+      } catch (NoSuchProviderException nosuchproviderexception) {
+         throw new NoSuchAlgorithmException(
+            new StringBuilder()
+               .insert(0, sprnica.spr_u2156__u201C_/* $VF was: spr⅖“ */("A\u001cL\u0013M\t\u0002\u001bK\u0013F]R\u000fM\u000bK\u0019G\u000f\u0018]"))
+               .append(nosuchproviderexception.getMessage())
+               .toString()
+         );
+      }
+   }
 
-    public sprrig(byte[] byArray) throws IOException {
-        super(byArray);
-        sprrig sprrig2 = this;
-        sprrig2.cfr_renamed_3 = new sprrul();
-    }
+   static {
+      spr_u2031_.put(sprdl.spr_u252A_, "RSA");
+      spr_u2031_.put(sprbr.spr_u2339_, "DSA");
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprrig cfr_renamed_1499(String string) {
-        void arg0;
-        this.cfr_renamed_3 = new sprxil((String)arg0);
-        return this;
-    }
+   public sprrig spr_u3180__u2042_/* $VF was: sprㆀ⁂ */(Provider provider) {
+      this.spr_u201D_ = new sprkhi(provider);
+      return this;
+   }
 
-    public sprrig(sprmqg sprmqg2) {
-        super(sprmqg2.cfr_renamed_568());
-        sprrig sprrig2 = this;
-        sprrig2.cfr_renamed_3 = new sprrul();
-    }
+   public sprrig(byte[] abyte) throws IOException {
+      super(abyte);
+   }
+
+   public sprrig spr_u253B__u2042_/* $VF was: spr┻⁂ */(String s) {
+      this.spr_u201D_ = new sprxil(s);
+      return this;
+   }
+
+   public sprrig(sprmqg sprmqg) {
+      super(sprmqg.spr_u2509__u201D_/* $VF was: spr┉” */());
+   }
 }
-

@@ -1,44 +1,33 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprmija;
-import com.spire.presentation.packages.sprtea;
-
 @sprtea
-public class spriso
-implements Comparable {
-    private int cfr_renamed_3;
-    private int cfr_renamed_4;
+public class spriso implements Comparable {
+   private int spr_u201D_;
+   private int spr_u2031_;
 
-    @sprtea
-    public int cfr_renamed_320() {
-        return this.cfr_renamed_4;
-    }
+   @sprtea
+   public int spr_u250D__uFEFF__u2014_/* $VF was: spr┍﻿— */() {
+      return this.spr_u2031_;
+   }
 
-    @sprtea
-    public int cfr_renamed_12561() {
-        return this.cfr_renamed_3;
-    }
+   @sprtea
+   public int spr_u2030__u00A9_/* $VF was: spr‰© */() {
+      return this.spr_u201D_;
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    @sprtea
-    public spriso(int n, int n2) {
-        void arg0;
-        spriso spriso2 = this;
-        spriso2.cfr_renamed_3 = arg0;
-        spriso2.cfr_renamed_4 = n2;
-    }
+   @sprtea
+   public spriso(int i, int j) {
+      this.spr_u201D_ = i;
+      this.spr_u2031_ = j;
+   }
 
-    public int compareTo(Object arg0) {
-        if (arg0 == null) {
-            return 1;
-        }
-        spriso spriso2 = (spriso)arg0;
-        return sprmija.cfr_renamed_18684(this.cfr_renamed_320(), spriso2.cfr_renamed_320());
-    }
+   @Override
+   public int compareTo(Object object) {
+      if (object == null) {
+         return 1;
+      }
+
+      spriso spriso = (spriso)object;
+      return sprmija.spr_u215D__u21C7__uFEFF__u2014_/* $VF was: spr⅝⇇﻿— */(this.spr_u250D__uFEFF__u2014_/* $VF was: spr┍﻿— */(), spriso.spr_u250D__uFEFF__u2014_/* $VF was: spr┍﻿— */());
+   }
 }
-

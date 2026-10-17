@@ -1,73 +1,52 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprgf;
-import com.spire.presentation.packages.sprgzf;
-import com.spire.presentation.packages.sprieg;
-import com.spire.presentation.packages.sprnuf;
-import com.spire.presentation.packages.sprpag;
-import com.spire.presentation.packages.sprsuf;
-import com.spire.presentation.packages.sprvcg;
-
 public class sprxag {
-    private final byte[] cfr_renamed_1;
-    private final int cfr_renamed_2;
-    private final byte[] cfr_renamed_3;
-    private final sprsuf cfr_renamed_4;
+   private final byte[] spr_u2026_;
+   private final int spr_u203C_;
+   private final byte[] spr_u201D_;
+   private final sprsuf spr_u2031_;
 
-    public byte[] cfr_renamed_2667() {
-        return this.cfr_renamed_1;
-    }
+   public byte[] spr_u215E__uFE34_/* $VF was: spr⅞︴ */() {
+      return this.spr_u2026_;
+   }
 
-    public int cfr_renamed_1604() {
-        return this.cfr_renamed_2;
-    }
+   public int spr_u322C__u20DD_/* $VF was: spr㈬⃝ */() {
+      return this.spr_u203C_;
+   }
 
-    public sprnuf cfr_renamed_6448() {
-        sprxag sprxag2 = this;
-        sprnuf sprnuf2 = new sprnuf(sprxag2.cfr_renamed_3, sprxag2.cfr_renamed_1, sprieg.cfr_renamed_6447(this.cfr_renamed_4));
-        sprnuf2.cfr_renamed_6442(this.cfr_renamed_2);
-        return sprnuf2;
-    }
+   public sprnuf spr_u2581__u2243_/* $VF was: spr▁≃ */() {
+      sprnuf sprnuf = new sprnuf(this.spr_u201D_, this.spr_u2026_, sprieg.spr_u2121__u224B_/* $VF was: spr℡≋ */(this.spr_u2031_));
+      sprnuf.spr_u2247__u224B_/* $VF was: spr≇≋ */(this.spr_u203C_);
+      return sprnuf;
+   }
 
-    public byte[] cfr_renamed_6439() {
-        return this.cfr_renamed_3;
-    }
+   public byte[] spr_u2120__u2243_/* $VF was: spr℠≃ */() {
+      return this.spr_u201D_;
+   }
 
-    public sprsuf cfr_renamed_6445() {
-        return this.cfr_renamed_4;
-    }
+   public sprsuf spr_u322D__u20DF__u224B_/* $VF was: spr㈭⃟≋ */() {
+      return this.spr_u2031_;
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprxag(sprsuf sprsuf2, byte[] byArray, int n, byte[] byArray2) {
-        void arg2;
-        void arg1;
-        void arg0;
-        sprxag sprxag2 = this;
-        sprxag sprxag3 = this;
-        sprxag3.cfr_renamed_4 = arg0;
-        sprxag3.cfr_renamed_3 = arg1;
-        sprxag2.cfr_renamed_2 = arg2;
-        sprxag2.cfr_renamed_1 = byArray2;
-    }
+   public sprxag(sprsuf sprsuf, byte[] abyte, int i, byte[] abyte1) {
+      this.spr_u2031_ = sprsuf;
+      this.spr_u201D_ = abyte;
+      this.spr_u203C_ = i;
+      this.spr_u2026_ = abyte1;
+   }
 
-    public sprvcg cfr_renamed_6464(sprgzf arg0, byte[][] arg1) {
-        sprnuf sprnuf2;
-        sprxag sprxag2 = this;
-        byte[] byArray = new byte[sprxag2.cfr_renamed_4.cfr_renamed_1146()];
-        sprnuf sprnuf3 = sprnuf2 = sprxag2.cfr_renamed_6448();
-        sprnuf3.cfr_renamed_6440(-3);
-        sprnuf3.cfr_renamed_6437(byArray, false);
-        sprgf sprgf2 = sprieg.cfr_renamed_6447(sprxag2.cfr_renamed_4);
-        sprpag.cfr_renamed_6455(sprxag2.cfr_renamed_6439(), sprgf2);
-        sprpag.cfr_renamed_6460(sprxag2.cfr_renamed_1604(), sprgf2);
-        sprpag.cfr_renamed_6461((short)-32383, sprgf2);
-        sprpag.cfr_renamed_6455(byArray, sprgf2);
-        return new sprvcg(this, arg0, sprgf2, byArray, arg1);
-    }
+   public sprvcg spr_u233A__u224B_/* $VF was: spr⌺≋ */(sprgzf sprgzf, byte[][] abyte) {
+      byte[] abyte2 = new byte[this.spr_u2031_.spr_u2444__u00AC_/* $VF was: spr⑄¬ */()];
+      boolean flag = true;
+      byte[] abyte1 = abyte2;
+      sprnuf sprnuf = this.spr_u2581__u2243_/* $VF was: spr▁≃ */();
+      sprnuf.spr_u2582__u224B_/* $VF was: spr▂≋ */(-3);
+      sprnuf.spr_u2539__u224B_/* $VF was: spr┹≋ */(abyte1, false);
+      sprgf sprgf = sprieg.spr_u2121__u224B_/* $VF was: spr℡≋ */(this.spr_u2031_);
+      sprpag.spr_u2586__u224B_/* $VF was: spr▆≋ */(this.spr_u2120__u2243_/* $VF was: spr℠≃ */(), sprgf);
+      sprpag.spr_u2120__u224B_/* $VF was: spr℠≋ */(this.spr_u322C__u20DD_/* $VF was: spr㈬⃝ */(), sprgf);
+      sprpag.spr_u2551__u224B_/* $VF was: spr║≋ */((short)-32383, sprgf);
+      sprpag.spr_u2586__u224B_/* $VF was: spr▆≋ */(abyte1, sprgf);
+      return new sprvcg(this, sprgzf, sprgf, abyte1, abyte);
+   }
 }
-

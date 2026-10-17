@@ -1,40 +1,30 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.spra;
 import java.util.Enumeration;
 import java.util.Vector;
 
 public class sprlre {
-    public Vector cfr_renamed_4;
+   public Vector spr_u2031_ = new Vector();
 
-    public void cfr_renamed_4943(sprlre arg0) {
-        Enumeration enumeration;
-        Enumeration enumeration2 = enumeration = arg0.cfr_renamed_4.elements();
-        while (enumeration2.hasMoreElements()) {
-            Enumeration enumeration3 = enumeration;
-            enumeration2 = enumeration3;
-            this.cfr_renamed_4.addElement(enumeration3.nextElement());
-        }
-    }
+   public void spr_u2592__u21C6_/* $VF was: spr▒⇆ */(sprlre sprlre) {
+      Enumeration enumeration;
+      Enumeration enumeration1 = enumeration = sprlre.spr_u2031_.elements();
 
-    public spra cfr_renamed_576(int arg0) {
-        return (spra)this.cfr_renamed_4.elementAt(arg0);
-    }
+      while (enumeration1.hasMoreElements()) {
+         enumeration1 = enumeration;
+         this.spr_u2031_.addElement(enumeration.nextElement());
+      }
+   }
 
-    public void cfr_renamed_49(spra arg0) {
-        this.cfr_renamed_4.addElement(arg0);
-    }
+   public spra spr_u2534_/* $VF was: spr┴ */(int i) {
+      return (spra)this.spr_u2031_.elementAt(i);
+   }
 
-    public sprlre() {
-        sprlre sprlre2 = this;
-        sprlre2.cfr_renamed_4 = new Vector();
-    }
+   public void spr_u2557__u222B_/* $VF was: spr╗∫ */(spra spra) {
+      this.spr_u2031_.addElement(spra);
+   }
 
-    public int cfr_renamed_84() {
-        return this.cfr_renamed_4.size();
-    }
+   public int spr_u2339_/* $VF was: spr⌹ */() {
+      return this.spr_u2031_.size();
+   }
 }
-

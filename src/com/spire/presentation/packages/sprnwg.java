@@ -1,7 +1,5 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
+
 
 import com.spire.presentation.packages.sprfrg;
 import com.spire.presentation.packages.sprjah;
@@ -15,101 +13,98 @@ import com.spire.presentation.packages.sprzrg;
 import java.io.IOException;
 import java.io.OutputStream;
 
-public class sprnwg
-implements sprpf,
-sprqm {
-    private int cfr_renamed_119;
-    private sprjah cfr_renamed_91;
-    private int cfr_renamed_0;
-    private OutputStream cfr_renamed_4;
+public class sprnwg implements sprpf, sprqm {
+   private int spr_u201C_;
+   private sprjah spr_u2018_;
+   private int spr_u2020_;
+   private OutputStream spr_u2031_;
 
-    @Override
-    public void cfr_renamed_2637() throws IOException {
-        if (this.cfr_renamed_4 != null) {
-            sprnwg sprnwg2 = this;
-            if (sprnwg2.cfr_renamed_4 != sprnwg2.cfr_renamed_91) {
-                this.cfr_renamed_4.close();
+   @Override
+   public void spr_u222C__uFEFF__u2014_/* $VF was: spr∬﻿— */() throws IOException {
+      if (this.spr_u2031_ != null) {
+         if (this.spr_u2031_ != this.spr_u2018_) {
+            this.spr_u2031_.close();
+         }
+
+         this.spr_u2031_ = null;
+         this.spr_u2018_.spr_u2547__uFE34_/* $VF was: spr╇︴ */();
+         this.spr_u2018_.flush();
+         this.spr_u2018_ = null;
+      }
+   }
+
+   public OutputStream spr_u233B__u232C_/* $VF was: spr⌻⌬ */(OutputStream outputstream, byte[] abyte) throws IOException, sprtqg {
+      if (this.spr_u2031_ != null) {
+         throw new IllegalStateException(sprmpd.spr_u2156__u201C_/* $VF was: spr⅖“ */("HAAA]E[K]\u0004NH]AN@V\u0004FJ\u000fK_AA\u0004\\PNPJ"));
+      }
+
+      this.spr_u2018_ = new sprjah(outputstream, 8, abyte);
+      this.spr_u2509__u232C_/* $VF was: spr┉⌬ */();
+      return new sprzrg(this.spr_u2031_, this);
+   }
+
+   public OutputStream spr_u252D__u21A0_/* $VF was: spr┭↠ */(OutputStream outputstream) throws IOException {
+      if (this.spr_u2031_ != null) {
+         throw new IllegalStateException(
+            sprmzo.spr_u2156__u201C_/* $VF was: spr⅖“ */("S\u001dZ\u001dF\u0019@\u0017FXU\u0014F\u001dU\u001cMX]\u0016\u0014\u0017D\u001dZXG\fU\fQ")
+         );
+      }
+
+      this.spr_u2018_ = new sprjah(outputstream, 8);
+      this.spr_u2509__u232C_/* $VF was: spr┉⌬ */();
+      return new sprzrg(this.spr_u2031_, this);
+   }
+
+   public sprnwg(int i) {
+      this(i, -1);
+   }
+
+   public sprnwg(int i, int j) {
+      switch (i) {
+         case 0:
+         case 1:
+         case 2:
+         case 3:
+            if (j == -1 || j >= 0 && j <= 9) {
+               this.spr_u201C_ = i;
+               this.spr_u2020_ = j;
+               return;
+            } else {
+               throw new IllegalArgumentException(
+                  new StringBuilder()
+                     .insert(0, sprmzo.spr_u2156__u201C_/* $VF was: spr⅖“ */("A\u0016_\u0016[\u000fZXW\u0017Y\bF\u001dG\u000b]\u0017ZXX\u001dB\u001dXB\u0014"))
+                     .append(j)
+                     .toString()
+               );
             }
-            sprnwg sprnwg3 = this;
-            sprnwg3.cfr_renamed_4 = null;
-            sprnwg3.cfr_renamed_91.cfr_renamed_3120();
-            sprnwg3.cfr_renamed_91.flush();
-            this.cfr_renamed_91 = null;
-        }
-    }
+         default:
+            throw new IllegalArgumentException(sprmpd.spr_u2156__u201C_/* $VF was: spr⅖“ */("ZJDJ@SA\u0004LKBT]A\\WFKA\u0004NHHK]M[LB"));
+      }
+   }
 
-    public OutputStream cfr_renamed_7847(OutputStream arg0, byte[] arg1) throws IOException, sprtqg {
-        if (this.cfr_renamed_4 != null) {
-            throw new IllegalStateException(sprmpd.cfr_renamed_9("HAAA]E[K]\u0004NH]AN@V\u0004FJ\u000fK_AA\u0004\\PNPJ"));
-        }
-        this.cfr_renamed_91 = new sprjah(arg0, 8, arg1);
-        this.cfr_renamed_7870();
-        return new sprzrg(this.cfr_renamed_4, this);
-    }
-
-    public OutputStream cfr_renamed_4137(OutputStream arg0) throws IOException {
-        if (this.cfr_renamed_4 != null) {
-            throw new IllegalStateException(sprmzo.cfr_renamed_9("S\u001dZ\u001dF\u0019@\u0017FXU\u0014F\u001dU\u001cMX]\u0016\u0014\u0017D\u001dZXG\fU\fQ"));
-        }
-        this.cfr_renamed_91 = new sprjah(arg0, 8);
-        this.cfr_renamed_7870();
-        return new sprzrg(this.cfr_renamed_4, this);
-    }
-
-    public sprnwg(int arg0) {
-        this(arg0, -1);
-    }
-
-    /*
-     * WARNING - void declaration
-     */
-    public sprnwg(int n, int n2) {
-        void arg0;
-        void arg1;
-        switch (n) {
-            case 0: 
-            case 1: 
-            case 2: 
-            case 3: {
-                break;
-            }
-            default: {
-                throw new IllegalArgumentException(sprmpd.cfr_renamed_9("ZJDJ@SA\u0004LKBT]A\\WFKA\u0004NHHK]M[LB"));
-            }
-        }
-        if (arg1 != -1 && (arg1 < 0 || arg1 > 9)) {
-            throw new IllegalArgumentException(new StringBuilder().insert(0, sprmzo.cfr_renamed_9("A\u0016_\u0016[\u000fZXW\u0017Y\bF\u001dG\u000b]\u0017ZXX\u001dB\u001dXB\u0014")).append((int)arg1).toString());
-        }
-        this.cfr_renamed_119 = arg0;
-        this.cfr_renamed_0 = arg1;
-    }
-
-    private /* synthetic */ void cfr_renamed_7870() throws IOException {
+   private /* synthetic */ void spr_u2509__u232C_() throws IOException {
         sprnwg sprnwg2 = this;
-        this.cfr_renamed_91.write(sprnwg2.cfr_renamed_119);
-        switch (sprnwg2.cfr_renamed_119) {
+        this.spr_u2018_.write(sprnwg2.spr_u201C_);
+        switch (sprnwg2.spr_u201C_) {
             case 0: {
-                while (false) {
-                }
-                this.cfr_renamed_4 = this.cfr_renamed_91;
+                this.spr_u2031_ = this.spr_u2018_;
                 return;
             }
             case 1: {
                 sprnwg sprnwg3 = this;
-                this.cfr_renamed_4 = new sprfrg((OutputStream)sprnwg3.cfr_renamed_91, sprnwg3.cfr_renamed_0, true);
+                this.spr_u2031_ = new sprfrg((OutputStream)sprnwg3.spr_u2018_, sprnwg3.spr_u2020_, true);
                 return;
             }
             case 2: {
                 sprnwg sprnwg4 = this;
-                this.cfr_renamed_4 = new sprfrg((OutputStream)sprnwg4.cfr_renamed_91, sprnwg4.cfr_renamed_0, false);
+                this.spr_u2031_ = new sprfrg((OutputStream)sprnwg4.spr_u2018_, sprnwg4.spr_u2020_, false);
                 return;
             }
             case 3: {
-                this.cfr_renamed_4 = new sprvvg(this.cfr_renamed_91);
+                this.spr_u2031_ = new sprvvg((OutputStream)this.spr_u2018_);
                 return;
             }
         }
         throw new IllegalStateException();
     }
 }
-

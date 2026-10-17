@@ -1,44 +1,32 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprccb;
-import com.spire.presentation.packages.sprded;
-import com.spire.presentation.packages.sprlhd;
-import com.spire.presentation.packages.sprned;
+public class spried extends sprded {
+   @Override
+   public byte[] spr_u258B__uFE3C_/* $VF was: spr▋︼ */() {
+      byte[] abyte1 = new byte[this.spr_u201D_];
+      boolean flag = true;
+      byte[] abyte = abyte1;
 
-public class spried
-extends sprded {
-    @Override
-    public byte[] cfr_renamed_2405() {
-        byte[] byArray = new byte[this.cfr_renamed_3];
-        do {
-            this.cfr_renamed_4.nextBytes(byArray);
-            sprlhd.cfr_renamed_1520(byArray);
-        } while (sprlhd.cfr_renamed_3379(byArray, 0, byArray.length));
-        return byArray;
-    }
+      do {
+         this.spr_u2031_.nextBytes(abyte);
+         sprlhd.spr_u2509__u2030_/* $VF was: spr┉‰ */(abyte);
+      } while (sprlhd.spr_u2122__uFE3C_/* $VF was: spr™︼ */(abyte, 0, abyte.length));
 
-    /*
-     * WARNING - void declaration
-     */
-    @Override
-    public void cfr_renamed_1222(sprccb sprccb2) {
-        void arg0;
-        this.cfr_renamed_4 = arg0.cfr_renamed_1295();
-        this.cfr_renamed_3 = (sprccb2.cfr_renamed_3483() + 7) / 8;
-        if (this.cfr_renamed_3 == 0 || this.cfr_renamed_3 == 21) {
-            this.cfr_renamed_3 = 24;
-            return;
-        }
-        if (this.cfr_renamed_3 == 14) {
-            this.cfr_renamed_3 = 16;
-            return;
-        }
-        if (this.cfr_renamed_3 != 24 && this.cfr_renamed_3 != 16) {
-            throw new IllegalArgumentException(sprned.cfr_renamed_9("\u0005^\u0012~%~ap$bav4h5;#~a*x)at3;p)y;#r5haw.u&5"));
-        }
-    }
+      return abyte;
+   }
+
+   @Override
+   public void spr_u250D_/* $VF was: spr┍ */(sprccb sprccb) {
+      this.spr_u2031_ = sprccb.spr_u257D__u2046_/* $VF was: spr╽⁆ */();
+      this.spr_u201D_ = (sprccb.spr_u251B__u2046_/* $VF was: spr┛⁆ */() + 7) / 8;
+      if (this.spr_u201D_ == 0 || this.spr_u201D_ == 21) {
+         this.spr_u201D_ = 24;
+      } else if (this.spr_u201D_ == 14) {
+         this.spr_u201D_ = 16;
+      } else {
+         if (this.spr_u201D_ != 24 && this.spr_u201D_ != 16) {
+            throw new IllegalArgumentException(sprned.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u0005^\u0012~%~ap$bav4h5;#~a*x)at3;p)y;#r5haw.u&5"));
+         }
+      }
+   }
 }
-

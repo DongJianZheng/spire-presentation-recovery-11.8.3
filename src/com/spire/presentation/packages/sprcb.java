@@ -1,13 +1,7 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprlb;
-
 public interface sprcb {
-    public boolean spr\u3180();
+   boolean spr_u3180_();
 
-    public sprlb cfr_renamed_1934();
+   sprlb spr_u2592_/* $VF was: spr▒ */();
 }
-

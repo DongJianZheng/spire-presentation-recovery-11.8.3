@@ -1,45 +1,25 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.spreen;
-import com.spire.presentation.packages.sprhro;
-import com.spire.presentation.packages.sprjun;
-import com.spire.presentation.packages.sprtea;
-
 @sprtea
-public class sprrtn
-extends sprjun {
-    private int cfr_renamed_2;
-    private float cfr_renamed_3;
-    private int cfr_renamed_4;
+public class sprrtn extends sprjun {
+   private int spr_u203C_;
+   private float spr_u201D_;
+   private int spr_u2031_;
 
-    /*
-     * WARNING - void declaration
-     */
-    @sprtea
-    public sprrtn(spreen spreen2, int n, float f, int n2) {
-        void arg2;
-        void arg1;
-        void arg0;
-        sprrtn sprrtn2 = this;
-        super((spreen)arg0);
-        this.cfr_renamed_4 = arg1;
-        sprrtn2.cfr_renamed_3 = arg2;
-        sprrtn2.cfr_renamed_2 = n2;
-    }
+   @sprtea
+   public sprrtn(spreen spreen, int i, float f, int j) {
+      super(spreen);
+      this.spr_u2031_ = i;
+      this.spr_u201D_ = f;
+      this.spr_u203C_ = j;
+   }
 
-    @Override
-    public void cfr_renamed_4924(byte[] arg0, int arg1, int arg2) {
-        sprhro sprhro2;
-        sprhro sprhro3 = sprhro2 = new sprhro();
-        sprhro sprhro4 = sprhro2;
-        sprhro4.cfr_renamed_14917(1);
-        sprhro4.cfr_renamed_14918(false);
-        sprhro3.cfr_renamed_14919(false);
-        sprrtn sprrtn2 = this;
-        sprhro3.cfr_renamed_14920(arg0, this.cfr_renamed_4, sprrtn2.cfr_renamed_3, sprrtn2.cfr_renamed_2, super.cfr_renamed_470());
-    }
+   @Override
+   public void spr_u215F__u00A9_/* $VF was: spr⅟© */(byte[] abyte, int i, int j) {
+      sprhro sprhro = new sprhro();
+      sprhro.spr_u251F__u251B_/* $VF was: spr┟┛ */(1);
+      sprhro.spr_u25A0__u251B_/* $VF was: spr■┛ */(false);
+      sprhro.spr_u2121__u2517_/* $VF was: spr℡┗ */(false);
+      sprhro.spr_u00A9__u251C_/* $VF was: spr©├ */(abyte, this.spr_u2031_, this.spr_u201D_, this.spr_u203C_, super.spr_u233C_/* $VF was: spr⌼ */());
+   }
 }
-

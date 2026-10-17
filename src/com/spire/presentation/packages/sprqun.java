@@ -1,96 +1,80 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprdz;
-import com.spire.presentation.packages.sprnoq;
-import com.spire.presentation.packages.sprpkja;
-import com.spire.presentation.packages.sprraia;
-import com.spire.presentation.packages.sprriia;
-import com.spire.presentation.packages.sprtea;
-import com.spire.presentation.packages.spruab;
-import com.spire.presentation.packages.sprvrx;
+import java.util.Iterator;
 
 @sprtea
 public final class sprqun {
-    private int cfr_renamed_152;
-    @sprtea
-    public int cfr_renamed_112;
-    @sprtea
-    public static sprqun cfr_renamed_119;
-    private static int cfr_renamed_91;
-    private String cfr_renamed_0;
-    private static sprdz cfr_renamed_1;
-    @sprtea
-    public static sprqun cfr_renamed_2;
-    @sprtea
-    public static sprqun cfr_renamed_3;
-    private int cfr_renamed_4;
+   private int spr_u2019_;
+   @sprtea
+   public int spr_u00B6_;
+   @sprtea
+   public static sprqun spr_u201C_ = new sprqun(sprnoq.spr_u2156__u201C_/* $VF was: spr⅖“ */("zr"), 2, 2);
+   private static int spr_u2018_ = 0;
+   private String spr_u2020_;
+   private static sprdz spr_u2026_ = new sprvrx();
+   @sprtea
+   public static sprqun spr_u203C_ = new sprqun(spruab.spr_u2156__u201C_/* $VF was: spr⅖“ */(",8"), 1, 1);
+   @sprtea
+   public static sprqun spr_u201D_ = new sprqun(sprnoq.spr_u2156__u201C_/* $VF was: spr⅖“ */("zp"), 0, 0);
+   private int spr_u2031_;
 
-    @sprtea
-    public static sprdz cfr_renamed_15473() {
-        return cfr_renamed_1;
-    }
+   @sprtea
+   public static sprdz spr_u2588__u250E_/* $VF was: spr█┎ */() {
+      return spr_u2026_;
+   }
 
-    public String toString() {
-        return sprpkja.cfr_renamed_15512(this.cfr_renamed_152);
-    }
+   @Override
+   public String toString() {
+      return sprpkja.spr_u2554__u2444__uFEFF__u2014_/* $VF was: spr╔⑄﻿— */(this.spr_u2019_);
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    @sprtea
-    public sprqun(String string, int n, int n2) {
-        void arg0;
-        void arg2;
-        sprqun sprqun2 = this;
-        this.cfr_renamed_152 = arg2;
-        sprqun2.cfr_renamed_0 = arg0;
-        sprqun2.cfr_renamed_4 = cfr_renamed_91++;
-        sprqun2.cfr_renamed_112 = n;
-    }
+   @sprtea
+   public sprqun(String s, int i, int j) {
+      this.spr_u2019_ = j;
+      this.spr_u2020_ = s;
+      this.spr_u2031_ = spr_u2018_++;
+      this.spr_u00B6_ = i;
+   }
 
-    @sprtea
-    public static sprqun cfr_renamed_15474(String arg0) {
-        for (sprqun sprqun2 : cfr_renamed_1) {
-            if (!sprraia.cfr_renamed_11730(sprqun2.cfr_renamed_0, arg0)) continue;
-            return sprqun2;
-        }
-        throw new IllegalArgumentException(arg0);
-    }
+   @sprtea
+   public static sprqun spr_u215A__u2511_/* $VF was: spr⅚┑ */(String s) {
+      Iterator iterator = spr_u2026_.iterator();
 
-    static {
-        cfr_renamed_3 = new sprqun(sprnoq.cfr_renamed_9("zp"), 0, 0);
-        cfr_renamed_2 = new sprqun(spruab.cfr_renamed_9(",8"), 1, 1);
-        cfr_renamed_119 = new sprqun(sprnoq.cfr_renamed_9("zr"), 2, 2);
-        cfr_renamed_1 = new sprvrx();
-        cfr_renamed_91 = 0;
-        cfr_renamed_1.cfr_renamed_12808(cfr_renamed_3);
-        cfr_renamed_1.cfr_renamed_12808(cfr_renamed_2);
-        cfr_renamed_1.cfr_renamed_12808(cfr_renamed_119);
-    }
+      while (iterator.hasNext()) {
+         sprqun sprqun;
+         if (sprraia.spr_u25A5__u21C6__uFEFF__u2014_/* $VF was: spr▥⇆﻿— */((sprqun = (sprqun)iterator.next()).spr_u2020_, s)) {
+            return sprqun;
+         }
+      }
 
-    @sprtea
-    public static sprqun cfr_renamed_141(String arg0) {
-        if (sprriia.cfr_renamed_15321(arg0, null) || sprraia.cfr_renamed_12806(arg0).length() == 0) {
-            arg0 = "";
-        }
-        if ("0".equals(arg0) || "".equals(arg0)) {
-            return cfr_renamed_3;
-        }
-        if ("1".equals(arg0)) {
-            return cfr_renamed_2;
-        }
-        if (spruab.cfr_renamed_9(";").equals(arg0)) {
-            return cfr_renamed_119;
-        }
-        throw new IllegalArgumentException(new StringBuilder().insert(0, sprnoq.cfr_renamed_9("\u676a\u77c0\u76c4\u4e2c\u8992\u5370\u5103\u5222\u6322\u76a1\u65f9\u5434\u6847\u5ff2\uff5a")).append(arg0).toString());
-    }
+      throw new IllegalArgumentException(s);
+   }
 
-    @sprtea
-    public int cfr_renamed_15472() {
-        return this.cfr_renamed_4;
-    }
+   static {
+      spr_u2026_.spr_u3028__u00AC_/* $VF was: spr〨¬ */(spr_u201D_);
+      spr_u2026_.spr_u3028__u00AC_/* $VF was: spr〨¬ */(spr_u203C_);
+      spr_u2026_.spr_u3028__u00AC_/* $VF was: spr〨¬ */(spr_u201C_);
+   }
+
+   @sprtea
+   public static sprqun spr_u2544__u201C_/* $VF was: spr╄“ */(String s) {
+      if (sprriia.spr_u250F__u2242__uFEFF__u2014_/* $VF was: spr┏≂﻿— */(s, null) || sprraia.spr_u2542__u222B__uFEFF__u2014_/* $VF was: spr╂∫﻿— */(s).length() == 0) {
+         s = "";
+      }
+
+      if ("0".equals(s) || "".equals(s)) {
+         return spr_u201D_;
+      } else if ("1".equals(s)) {
+         return spr_u203C_;
+      } else if (spruab.spr_u2156__u201C_/* $VF was: spr⅖“ */(";").equals(s)) {
+         return spr_u201C_;
+      } else {
+         throw new IllegalArgumentException(new StringBuilder().insert(0, sprnoq.spr_u2156__u201C_/* $VF was: spr⅖“ */("杪矀盄丬覒印儃刢挢皡旹吴桇忲ｚ")).append(s).toString());
+      }
+   }
+
+   @sprtea
+   public int spr_u244A__u250E_/* $VF was: spr⑊┎ */() {
+      return this.spr_u2031_;
+   }
 }
-

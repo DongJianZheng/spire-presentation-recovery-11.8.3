@@ -1,28 +1,19 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-public class spritl
-extends Exception {
-    private final Throwable cfr_renamed_4;
+public class spritl extends Exception {
+   private final Throwable spr_u2031_;
 
-    /*
-     * WARNING - void declaration
-     */
-    public spritl(String string, Throwable throwable) {
-        super((String)arg0);
-        void arg0;
-        this.cfr_renamed_4 = throwable;
-    }
+   public spritl(String s, Throwable throwable) {
+      super(s);
+      this.spr_u2031_ = throwable;
+   }
 
-    public spritl(String arg0) {
-        this(arg0, null);
-    }
+   public spritl(String s) {
+      this(s, null);
+   }
 
-    @Override
-    public Throwable getCause() {
-        return this.cfr_renamed_4;
-    }
+   @Override
+   public Throwable getCause() {
+      return this.spr_u2031_;
+   }
 }
-

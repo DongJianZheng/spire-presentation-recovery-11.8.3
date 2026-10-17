@@ -1,58 +1,39 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.spriqf;
-import com.spire.presentation.packages.sprjof;
-import com.spire.presentation.packages.sprpxe;
-import com.spire.presentation.packages.sprxjf;
-import com.spire.presentation.packages.spryof;
+public final class sprjqf extends spryof {
+   private sprjqf(sprxjf value) {
+      super(value);
+      this.spr_u2026_ = sprxjf.spr_u2510__u222F_(value);
+      this.spr_u203C_ = sprxjf.spr_u25A8__u222F_(value);
+   }
 
-public final class sprjqf
-extends spryof {
-    private static final int cfr_renamed_0 = 2;
-    private final int cfr_renamed_1;
-    private final int cfr_renamed_2;
-    private final int cfr_renamed_3;
-    private static final int cfr_renamed_4 = 0;
+   public sprjqf(sprxjf value, sprjof ignored) { this(value); }
 
-    public int cfr_renamed_5888() {
-        return this.cfr_renamed_3;
-    }
 
-    public int cfr_renamed_5744() {
-        return this.cfr_renamed_2;
-    }
+   private static final int spr_u2020_ = 2;
+   private final int spr_u2026_;
+   private final int spr_u203C_;
+   private final int spr_u201D_ = 0;
+   private static final int spr_u2031_ = 0;
 
-    @Override
-    public byte[] cfr_renamed_954() {
-        sprjqf sprjqf2 = this;
-        byte[] byArray = super.cfr_renamed_954();
-        sprpxe.cfr_renamed_442(sprjqf2.cfr_renamed_3, byArray, 16);
-        sprpxe.cfr_renamed_442(sprjqf2.cfr_renamed_1, byArray, 20);
-        sprpxe.cfr_renamed_442(sprjqf2.cfr_renamed_2, byArray, 24);
-        return byArray;
-    }
+   public int spr_u322C__u20DD__u222F_/* $VF was: spr㈬⃝∯ */() {
+      return this.spr_u201D_;
+   }
 
-    public int cfr_renamed_5747() {
-        return this.cfr_renamed_1;
-    }
+   public int spr_u2327__u222F_/* $VF was: spr⌧∯ */() {
+      return this.spr_u203C_;
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    private /* synthetic */ sprjqf(sprxjf sprxjf2) {
-        void arg0;
-        sprjqf sprjqf2 = this;
-        super((spriqf)arg0);
-        this.cfr_renamed_3 = 0;
-        sprjqf2.cfr_renamed_1 = sprxjf.cfr_renamed_5889((sprxjf)arg0);
-        sprjqf2.cfr_renamed_2 = sprxjf.cfr_renamed_5890(sprxjf2);
-    }
+   @Override
+   public byte[] spr_u21C7_/* $VF was: spr⇇ */() {
+      byte[] abyte = super.spr_u21C7_/* $VF was: spr⇇ */();
+      sprpxe.spr_u2503__u2021_/* $VF was: spr┃‡ */(this.spr_u201D_, abyte, 16);
+      sprpxe.spr_u2503__u2021_/* $VF was: spr┃‡ */(this.spr_u2026_, abyte, 20);
+      sprpxe.spr_u2503__u2021_/* $VF was: spr┃‡ */(this.spr_u203C_, abyte, 24);
+      return abyte;
+   }
 
-    public /* synthetic */ sprjqf(sprxjf arg0, sprjof arg1) {
-        this(arg0);
-    }
+   public int spr_u258F__u222F_/* $VF was: spr▏∯ */() {
+      return this.spr_u2026_;
+   }
 }
-

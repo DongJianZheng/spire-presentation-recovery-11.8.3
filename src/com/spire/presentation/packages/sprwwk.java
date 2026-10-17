@@ -1,81 +1,65 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sproal;
-import com.spire.presentation.packages.sprxvr;
+public class sprwwk extends sproal {
+   public static final int spr_u2031_ = 24;
 
-public class sprwwk
-extends sproal {
-    public static final int cfr_renamed_4 = 24;
+   public static boolean spr_u215D__u2446_/* $VF was: spr⅝⑆ */(byte[] abyte, int i) {
+      return abyte.length == 16 ? spr_uFE3B__u2446_/* $VF was: spr︻⑆ */(abyte, i) : spr_u2521__u2446_/* $VF was: spr┡⑆ */(abyte, i);
+   }
 
-    public static boolean cfr_renamed_9992(byte[] arg0, int arg1) {
-        if (arg0.length == 16) {
-            return sprwwk.cfr_renamed_9993(arg0, arg1);
-        }
-        return sprwwk.cfr_renamed_9994(arg0, arg1);
-    }
+   public static boolean spr_u2545__uFE3C_/* $VF was: spr╅︼ */(byte[] abyte, int i) {
+      return spr_u2122__uFE3C_/* $VF was: spr™︼ */(abyte, i, abyte.length - i);
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public static boolean cfr_renamed_3378(byte[] byArray, int n) {
-        void arg1;
-        byte[] arg0;
-        return sprwwk.cfr_renamed_3379(arg0, n, arg0.length - arg1);
-    }
+   public sprwwk(byte[] abyte) {
+      super(abyte);
+      if (spr_u2122__uFE3C_/* $VF was: spr™︼ */(abyte, 0, abyte.length)) {
+         throw new IllegalArgumentException(
+            sprxvr.spr_u2156__u201C_/* $VF was: spr⅖“ */("\fI\u0019X\u0000M\u0019\u001d\u0019RM^\u001fX\fI\b\u001d\u001aX\fVMy(n\bY\b\u001d\u0006X\u0014")
+         );
+      }
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprwwk(byte[] byArray) {
-        void arg0;
-        void v0 = arg0;
-        super((byte[])v0);
-        if (sprwwk.cfr_renamed_3379((byte[])v0, 0, ((void)arg0).length)) {
-            throw new IllegalArgumentException(sprxvr.cfr_renamed_9("\fI\u0019X\u0000M\u0019\u001d\u0019RM^\u001fX\fI\b\u001d\u001aX\fVMy(n\bY\b\u001d\u0006X\u0014"));
-        }
-    }
+   public static boolean spr_uFE3B__u2446_/* $VF was: spr︻⑆ */(byte[] abyte, int i) {
+      boolean flag = false;
 
-    public static boolean cfr_renamed_9993(byte[] arg0, int arg1) {
-        int n;
-        boolean bl = false;
-        int n2 = n = arg1;
-        while (n2 != arg1 + 8) {
-            if (arg0[n] != arg0[n + 8]) {
-                bl = true;
-            }
-            n2 = ++n;
-        }
-        return bl;
-    }
+      int j;
+      for (int k = j = i; k != i + 8; k = ++j) {
+         if (abyte[j] != abyte[j + 8]) {
+            flag = true;
+         }
+      }
 
-    public static boolean cfr_renamed_3379(byte[] arg0, int arg1, int arg2) {
-        int n;
-        int n2 = n = arg1;
-        while (n2 < arg2) {
-            if (sproal.cfr_renamed_3378(arg0, n)) {
-                return true;
-            }
-            n2 = n += 8;
-        }
-        return false;
-    }
+      return flag;
+   }
 
-    public static boolean cfr_renamed_9994(byte[] arg0, int arg1) {
-        int n;
-        boolean bl = false;
-        boolean bl2 = false;
-        boolean bl3 = false;
-        int n2 = n = arg1;
-        while (n2 != arg1 + 8) {
-            bl |= arg0[n] != arg0[n + 8];
-            bl2 |= arg0[n] != arg0[n + 16];
-            bl3 |= arg0[n + 8] != arg0[n + 16];
-            n2 = ++n;
-        }
-        return bl && bl2 && bl3;
-    }
+   public static boolean spr_u2122__uFE3C_/* $VF was: spr™︼ */(byte[] abyte, int i, int j) {
+      int k;
+      for (int l = k = i; l < j; l = k) {
+         if (sproal.spr_u2545__uFE3C_/* $VF was: spr╅︼ */(abyte, k)) {
+            return true;
+         }
+
+         k += 8;
+      }
+
+      return false;
+   }
+
+   public static boolean spr_u2521__u2446_/* $VF was: spr┡⑆ */(byte[] abyte, int i) {
+      boolean flag = false;
+      boolean flag1 = false;
+      boolean flag2 = false;
+
+      int j;
+      for (int k = j = i; k != i + 8; k = j) {
+         flag |= abyte[j] != abyte[j + 8];
+         flag1 |= abyte[j] != abyte[j + 16];
+         boolean flag3 = flag2 | abyte[j + 8] != abyte[j + 16];
+         j++;
+         flag2 = flag3;
+      }
+
+      return flag && flag1 && flag2;
+   }
 }
-

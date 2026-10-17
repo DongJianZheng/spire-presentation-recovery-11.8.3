@@ -1,34 +1,28 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprjog;
-import com.spire.presentation.packages.sprntf;
-import com.spire.presentation.packages.spryh;
-import com.spire.presentation.packages.spryvf;
-import com.spire.presentation.packages.spryye;
 import java.security.SecureRandom;
 
-public class sprkbg
-implements spryh {
-    private final SecureRandom cfr_renamed_4;
+public class sprkbg implements spryh {
+   private final SecureRandom spr_u2031_;
 
-    @Override
-    public sprjog cfr_renamed_5693(spryye arg0) {
-        spryvf spryvf2 = (spryvf)arg0;
-        byte[] byArray = new byte[32];
-        byte[] byArray2 = new byte[2048];
-        sprntf.cfr_renamed_6421(this.cfr_renamed_4, byArray, byArray2, spryvf2.cfr_renamed_4);
-        return new sprjog(new spryvf(byArray2), byArray);
-    }
+   @Override
+   public sprjog spr_u232D__u00AC_/* $VF was: spr⌭¬ */(spryye spryye) {
+      spryvf spryvf = (spryvf)spryye;
+      byte[] abyte2 = new byte[32];
+      boolean flag = true;
+      byte[] abyte = abyte2;
+      abyte2 = new byte[2048];
+      flag = true;
+      byte[] abyte1 = abyte2;
+      sprntf.spr_u2587__u2243_/* $VF was: spr▇≃ */(this.spr_u2031_, abyte, abyte1, spryvf.spr_u2031_);
+      return new sprjog(new spryvf(abyte1), abyte);
+   }
 
-    public sprkbg(SecureRandom secureRandom) {
-        this.cfr_renamed_4 = secureRandom;
-    }
+   public sprkbg(SecureRandom securerandom) {
+      this.spr_u2031_ = securerandom;
+   }
 
-    public sprjog cfr_renamed_6422(spryye arg0) {
-        return this.cfr_renamed_5693(arg0);
-    }
+   public sprjog spr_u203B__u224B_/* $VF was: spr※≋ */(spryye spryye) {
+      return this.spr_u232D__u00AC_/* $VF was: spr⌭¬ */(spryye);
+   }
 }
-

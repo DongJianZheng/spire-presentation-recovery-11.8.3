@@ -1,0 +1,199 @@
+{
+  "status": "PASS",
+  "runtime": "runtime-metadata-r3615",
+  "rows": [
+    {
+      "format": "PPT",
+      "exit": 0,
+      "changedMethodsCalled": false,
+      "calls": "{}"
+    },
+    {
+      "format": "PPTX_2007",
+      "exit": 0,
+      "changedMethodsCalled": false,
+      "calls": "{}"
+    },
+    {
+      "format": "PPTX_2010",
+      "exit": 0,
+      "changedMethodsCalled": false,
+      "calls": "{}"
+    },
+    {
+      "format": "PPTX_2013",
+      "exit": 0,
+      "changedMethodsCalled": false,
+      "calls": "{}"
+    },
+    {
+      "format": "PPSX_2007",
+      "exit": 0,
+      "changedMethodsCalled": false,
+      "calls": "{}"
+    },
+    {
+      "format": "PPSX_2010",
+      "exit": 0,
+      "changedMethodsCalled": false,
+      "calls": "{}"
+    },
+    {
+      "format": "PPSX_2013",
+      "exit": 0,
+      "changedMethodsCalled": false,
+      "calls": "{}"
+    },
+    {
+      "format": "PPS",
+      "exit": 0,
+      "changedMethodsCalled": false,
+      "calls": "{}"
+    },
+    {
+      "format": "ODP",
+      "exit": 0,
+      "changedMethodsCalled": false,
+      "calls": "{}"
+    },
+    {
+      "format": "HTML",
+      "exit": 0,
+      "changedMethodsCalled": true,
+      "calls": "{sprjwaa.changed=37}"
+    },
+    {
+      "format": "TIFF",
+      "exit": 0,
+      "changedMethodsCalled": false,
+      "calls": "{}"
+    },
+    {
+      "format": "XPS",
+      "exit": 0,
+      "changedMethodsCalled": false,
+      "calls": "{}"
+    },
+    {
+      "format": "PDF",
+      "exit": 0,
+      "changedMethodsCalled": false,
+      "calls": "{}"
+    },
+    {
+      "format": "POTX",
+      "exit": 0,
+      "changedMethodsCalled": false,
+      "calls": "{}"
+    },
+    {
+      "format": "PPTX_2016",
+      "exit": 0,
+      "changedMethodsCalled": false,
+      "calls": "{}"
+    },
+    {
+      "format": "PPTX_2019",
+      "exit": 0,
+      "changedMethodsCalled": false,
+      "calls": "{}"
+    },
+    {
+      "format": "PPSX_2016",
+      "exit": 0,
+      "changedMethodsCalled": false,
+      "calls": "{}"
+    },
+    {
+      "format": "DPS",
+      "exit": 0,
+      "changedMethodsCalled": false,
+      "calls": "{}"
+    },
+    {
+      "format": "DPT",
+      "exit": 0,
+      "changedMethodsCalled": false,
+      "calls": "{}"
+    },
+    {
+      "format": "OFD",
+      "exit": 0,
+      "changedMethodsCalled": false,
+      "calls": "{}"
+    },
+    {
+      "format": "PPTM",
+      "exit": 0,
+      "changedMethodsCalled": false,
+      "calls": "{}"
+    },
+    {
+      "format": "ENUM_22",
+      "exit": 0,
+      "changedMethodsCalled": false,
+      "calls": "{}"
+    },
+    {
+      "format": "PPSX_2019",
+      "exit": 0,
+      "changedMethodsCalled": false,
+      "calls": "{}"
+    },
+    {
+      "format": "Markdown",
+      "exit": 0,
+      "changedMethodsCalled": false,
+      "calls": "{}"
+    },
+    {
+      "format": "SVG_API",
+      "exit": 0,
+      "changedMethodsCalled": false,
+      "calls": "{}"
+    },
+    {
+      "format": "SVGZ_API",
+      "exit": 0,
+      "changedMethodsCalled": false,
+      "calls": "{}"
+    },
+    {
+      "format": "IMAGE_PNG",
+      "exit": 0,
+      "changedMethodsCalled": false,
+      "calls": "{}"
+    },
+    {
+      "format": "IMAGE_JPEG",
+      "exit": 0,
+      "changedMethodsCalled": false,
+      "calls": "{}"
+    },
+    {
+      "format": "IMAGE_BMP",
+      "exit": 0,
+      "changedMethodsCalled": false,
+      "calls": "{}"
+    },
+    {
+      "format": "IMAGE_GIF",
+      "exit": 0,
+      "changedMethodsCalled": false,
+      "calls": "{}"
+    },
+    {
+      "format": "IMAGE_TIFF",
+      "exit": 0,
+      "changedMethodsCalled": false,
+      "calls": "{}"
+    },
+    {
+      "format": "IMAGE_WBMP",
+      "exit": 0,
+      "changedMethodsCalled": false,
+      "calls": "{}"
+    }
+  ],
+  "scope": "QA-only stack-neutral entry counters on9changed sprjwaa methods;32fresh source exports. HTML positivecontrol required;otherformats mustnot execute changedmethods. Productionfiles untouched."
+}

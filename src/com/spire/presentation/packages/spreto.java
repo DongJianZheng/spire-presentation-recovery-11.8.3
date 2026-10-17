@@ -1,77 +1,71 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
-
-import com.spire.presentation.packages.sprmzo;
-import com.spire.presentation.packages.sprrgga;
-import com.spire.presentation.packages.sprruo;
-import com.spire.presentation.packages.sprtea;
-import com.spire.presentation.packages.sprtvp;
 
 @sprtea
 public class spreto {
-    private static final short cfr_renamed_91 = 176;
-    private static final short cfr_renamed_0 = 183;
-    private static final short cfr_renamed_1 = 65;
-    private static final short cfr_renamed_2 = 64;
-    private static final short cfr_renamed_3 = 191;
-    private static final short cfr_renamed_4 = 184;
+   private static final short spr_u2018_ = 176;
+   private static final short spr_u2020_ = 183;
+   private static final short spr_u2026_ = 65;
+   private static final short spr_u203C_ = 64;
+   private static final short spr_u201D_ = 191;
+   private static final short spr_u2031_ = 184;
 
-    @sprtea
-    public static sprtvp cfr_renamed_18314(sprmzo arg0) {
-        sprtvp sprtvp2 = sprtvp.cfr_renamed_14846();
-        while (arg0.cfr_renamed_14060().cfr_renamed_3274() < arg0.cfr_renamed_14060().cfr_renamed_806()) {
-            int n;
-            int n2;
-            boolean bl;
-            short s = (short)(arg0.cfr_renamed_12137() & 0xFF);
-            if (s == 64) {
-                bl = false;
-                n2 = arg0.cfr_renamed_12137() & 0xFF;
-            } else if (s == 65) {
-                bl = true;
-                n2 = arg0.cfr_renamed_12137() & 0xFF;
-            } else if (s >= 176 && s <= 183) {
-                bl = false;
-                n2 = s - 176 + 1;
-            } else if (s >= 184 && s <= 191) {
-                bl = true;
-                n2 = s - 184 + 1;
-            } else {
-                arg0.cfr_renamed_14060().cfr_renamed_11548(arg0.cfr_renamed_14060().cfr_renamed_3274() - 1L);
-                return sprtvp2;
-            }
-            int n3 = n = 0;
-            while (n3 < n2) {
-                sprmzo sprmzo2 = arg0;
-                sprtvp2.cfr_renamed_12819(bl ? sprmzo2.cfr_renamed_12254() : sprmzo2.cfr_renamed_12137() & 0xFF);
-                n3 = ++n;
-            }
-        }
-        return sprtvp2;
-    }
+   @sprtea
+   public static sprtvp spr_u257B__u2524_/* $VF was: spr╻┤ */(sprmzo sprmzo) {
+      sprtvp sprtvp = com.spire.presentation.packages.sprtvp.spr_u2022__u2521_/* $VF was: spr•┡ */();
 
-    private static /* synthetic */ void cfr_renamed_18315(sprruo sprruo2, int n) {
-        sprruo arg0;
-        sprruo sprruo3 = arg0;
-        sprruo3.cfr_renamed_11594((byte)65);
-        sprruo3.cfr_renamed_11594((byte)n);
-    }
-
-    public static void cfr_renamed_18316(sprruo arg0, short[] arg1) {
-        int n = 0;
-        while (n < arg1.length) {
-            int n2;
-            int n3 = sprrgga.cfr_renamed_12461(255, arg1.length - n);
-            spreto.cfr_renamed_18315(arg0, n3);
-            int n4 = n2 = 0;
-            while (n4 < n3) {
-                arg0.cfr_renamed_15085(arg1[n]);
-                ++n;
-                n4 = ++n2;
+      while (sprmzo.spr_u251A__u250B_/* $VF was: spr┚┋ */().spr_u25A6_/* $VF was: spr▦ */() < sprmzo.spr_u251A__u250B_/* $VF was: spr┚┋ */().spr_u2031__u2013_/* $VF was: spr‱– */()) {
+         short short1;
+         boolean flag;
+         int i;
+         if ((short1 = (short)(sprmzo.spr_u2501__u00A9_/* $VF was: spr━© */() & 0xFF)) == 64) {
+            flag = false;
+            i = sprmzo.spr_u2501__u00A9_/* $VF was: spr━© */() & 255;
+         } else if (short1 == 65) {
+            flag = true;
+            i = sprmzo.spr_u2501__u00A9_/* $VF was: spr━© */() & 255;
+         } else if (short1 >= 176 && short1 <= 183) {
+            flag = false;
+            i = short1 - 176 + 1;
+         } else {
+            if (short1 < 184 || short1 > 191) {
+               sprmzo.spr_u251A__u250B_/* $VF was: spr┚┋ */().spr_u25CF__u2501_/* $VF was: spr●━ */(sprmzo.spr_u251A__u250B_/* $VF was: spr┚┋ */().spr_u25A6_/* $VF was: spr▦ */() - 1L);
+               return sprtvp;
             }
-        }
-    }
+
+            flag = true;
+            i = short1 - 184 + 1;
+         }
+
+         int j;
+         for (int k = j = 0; k < i; k = ++j) {
+            sprtvp.spr_u2554__u00B6_/* $VF was: spr╔¶ */(flag ? sprmzo.spr_u2592__u2503_/* $VF was: spr▒┃ */() : sprmzo.spr_u2501__u00A9_/* $VF was: spr━© */() & 255);
+         }
+      }
+
+      return sprtvp;
+   }
+
+   public static void spr_u253C__u2524_/* $VF was: spr┼┤ */(sprruo sprruo, short[] ashort) {
+      int i = 0;
+
+      while (i < ashort.length) {
+         int j = sprrgga.spr_u2023__u2042__uFEFF__u2014_/* $VF was: spr‣⁂﻿— */(255, ashort.length - i);
+         int l = 0;
+         spr_u2530__u251C_/* $VF was: spr┰├ */(sprruo, j);
+
+         for (int k = 0; l < j; l = k) {
+            sprruo.spr_u251B__u2517_/* $VF was: spr┛┗ */(ashort[i]);
+            k++;
+            i++;
+         }
+      }
+   }
+
+
+    private static void spr_u2530__u251C_(com.spire.presentation.packages.sprruo arg0, int arg1) {
+      ((com.spire.presentation.packages.sprruo)(arg0)).spr_u00AE__u2503_((byte)((byte)(65)));
+      byte recoveredValue0 = (byte)(arg1);
+      ((com.spire.presentation.packages.sprruo)(arg0)).spr_u00AE__u2503_((byte)(recoveredValue0));
+      return;
+   }
 }
-

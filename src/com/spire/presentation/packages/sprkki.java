@@ -1,69 +1,80 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprnlj;
-import com.spire.presentation.packages.sproze;
-import com.spire.presentation.packages.sprqxk;
-import com.spire.presentation.packages.sprxzl;
 import java.security.spec.ECParameterSpec;
 
-public class sprkki
-extends ECParameterSpec {
-    private final byte[] cfr_renamed_3;
-    private final sprqxk cfr_renamed_4;
+public class sprkki extends ECParameterSpec {
+   private final byte[] spr_u201D_;
+   private final sprqxk spr_u2031_;
 
-    public static String cfr_renamed_9(String s) {
-        int n = s.length();
-        int n2 = n - 1;
-        char[] cArray = new char[n];
-        int n3 = (3 ^ 5) << 4 ^ (3 << 2 ^ 3);
-        int cfr_ignored_0 = 5 << 4 ^ (2 << 2 ^ 3);
-        int n4 = n2;
-        int n5 = 5 << 4 ^ 3;
-        while (n4 >= 0) {
-            int n6 = n2--;
-            cArray[n6] = (char)(s.charAt(n6) ^ n5);
-            if (n2 < 0) break;
-            int n7 = n2--;
-            cArray[n7] = (char)(s.charAt(n7) ^ n3);
-            n4 = n2;
-        }
-        return new String(cArray);
-    }
+   public static String spr_u2156__u201C_/* $VF was: spr⅖“ */(String s) {
+      int k1 = 5 << 4 ^ 3;
+      int l1 = 5 << 4 ^ 2 << 2 ^ 3;
+      int i2 = (3 ^ 5) << 4 ^ 3 << 2 ^ 3;
+      int j2 = s.length();
+      char[] achar1 = new char[j2];
+      boolean flag = true;
+      int j;
+      int i1 = j = j2 - 1;
+      char[] achar = achar1;
+      int k = i2;
+      int l = i1;
+      int i = k1;
 
-    public int hashCode() {
-        return this.cfr_renamed_4.hashCode();
-    }
+      while (l >= 0) {
+         l1 = j;
+         int j1 = s.charAt(j);
+         j--;
+         achar[l1] = (char)(j1 ^ i);
+         if (j < 0) {
+            break;
+         }
 
-    /*
-     * WARNING - void declaration
-     */
-    private /* synthetic */ sprkki(sprqxk sprqxk2, ECParameterSpec eCParameterSpec, byte[] byArray) {
-        void arg0;
-        void arg1;
-        sprkki sprkki2 = this;
-        super(arg1.getCurve(), arg1.getGenerator(), arg1.getOrder(), arg1.getCofactor());
-        sprkki2.cfr_renamed_4 = arg0;
-        sprkki2.cfr_renamed_3 = sproze.cfr_renamed_158(byArray);
-    }
+         j1 = j--;
+         achar[j1] = (char)(s.charAt(j1) ^ k);
+         l = j;
+      }
 
-    public byte[] cfr_renamed_2510() {
-        return sproze.cfr_renamed_158(this.cfr_renamed_3);
-    }
+      return new String(achar);
+   }
 
-    public boolean equals(Object arg0) {
-        if (arg0 instanceof sprkki) {
-            sprkki sprkki2 = (sprkki)arg0;
-            return this.cfr_renamed_4.equals(sprkki2.cfr_renamed_4);
-        }
-        return false;
-    }
+   @Override
+   public int hashCode() {
+      return this.spr_u2031_.hashCode();
+   }
 
-    public sprkki(sprqxk arg0) {
-        sprqxk sprqxk2 = arg0;
-        this(sprqxk2, sprnlj.cfr_renamed_9211(sprqxk2), sprxzl.cfr_renamed_2511());
-    }
+   public byte[] spr_u250D__u21C6_/* $VF was: spr┍⇆ */() {
+      return sproze.spr_u2592__u201D_/* $VF was: spr▒” */(this.spr_u201D_);
+   }
+
+   @Override
+   public boolean equals(Object object) {
+      if (object instanceof sprkki) {
+         sprkki sprkki = (sprkki)object;
+         return this.spr_u2031_.equals(sprkki.spr_u2031_);
+      } else {
+         return false;
+      }
+   }
+
+   
+
+
+   private sprkki(com.spire.presentation.packages.sprqxk arg0, java.security.spec.ECParameterSpec arg1, byte[] arg2) {
+      java.security.spec.EllipticCurve recoveredValue0 = ((java.security.spec.ECParameterSpec)(arg1)).getCurve();
+      java.security.spec.ECPoint recoveredValue1 = ((java.security.spec.ECParameterSpec)(arg1)).getGenerator();
+      java.math.BigInteger recoveredValue2 = ((java.security.spec.ECParameterSpec)(arg1)).getOrder();
+      int recoveredValue3 = ((java.security.spec.ECParameterSpec)(arg1)).getCofactor();
+      super((java.security.spec.EllipticCurve)(recoveredValue0), (java.security.spec.ECPoint)(recoveredValue1), (java.math.BigInteger)(recoveredValue2), (int)(recoveredValue3));
+      this.spr_u2031_ = arg0;
+      byte[] recoveredValue4 = com.spire.presentation.packages.sproze.spr_u2592__u201D_((byte[])(arg2));
+      this.spr_u201D_ = recoveredValue4;
+      return;
+   }
+
+   public sprkki(com.spire.presentation.packages.sprqxk arg0) {
+      java.security.spec.ECParameterSpec recoveredValue0 = com.spire.presentation.packages.sprnlj.spr_u2551__u233C_((com.spire.presentation.packages.sprqxk)(arg0));
+      byte[] recoveredValue1 = com.spire.presentation.packages.sprxzl.spr_u2516__u21C7_();
+      this((com.spire.presentation.packages.sprqxk)(arg0), (java.security.spec.ECParameterSpec)(recoveredValue0), (byte[])(recoveredValue1));
+      return;
+   }
 }
-

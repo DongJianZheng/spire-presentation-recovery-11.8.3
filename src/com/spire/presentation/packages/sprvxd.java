@@ -1,71 +1,75 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprbne;
-import com.spire.presentation.packages.sprige;
-import com.spire.presentation.packages.sprlzd;
-import com.spire.presentation.packages.sprpje;
-import com.spire.presentation.packages.sprspd;
-import com.spire.presentation.packages.sprszd;
-import com.spire.presentation.packages.spryyd;
 import java.util.Date;
 
 public class sprvxd {
-    private sprige cfr_renamed_4;
+   private sprige spr_u2031_;
 
-    public spryyd cfr_renamed_4276() {
-        return new spryyd(this.cfr_renamed_4.cfr_renamed_4277());
-    }
+   public spryyd spr_u00B6__u21AE_/* $VF was: spr¶↮ */() {
+      return new spryyd(this.spr_u2031_.spr_u322E__u20DE__u21C7_/* $VF was: spr㈮⃞⇇ */());
+   }
 
-    public sprszd cfr_renamed_4278() {
-        return this.cfr_renamed_4.cfr_renamed_4278();
-    }
+   public sprszd spr_u2530__u21AE_/* $VF was: spr┰↮ */() {
+      return this.spr_u2031_.spr_u2530__u21AE_/* $VF was: spr┰↮ */();
+   }
 
-    public static String cfr_renamed_9(String s) {
-        int n = s.length();
-        int n2 = n - 1;
-        char[] cArray = new char[n];
-        int n3 = 4 << 3 ^ 5;
-        int cfr_ignored_0 = (2 ^ 5) << 4 ^ 3 << 1;
-        int n4 = n2;
-        int n5 = (2 ^ 5) << 4 ^ (2 << 2 ^ 1);
-        while (n4 >= 0) {
-            int n6 = n2--;
-            cArray[n6] = (char)(s.charAt(n6) ^ n5);
-            if (n2 < 0) break;
-            int n7 = n2--;
-            cArray[n7] = (char)(s.charAt(n7) ^ n3);
-            n4 = n2;
-        }
-        return new String(cArray);
-    }
+   public static String spr_u2156__u201C_/* $VF was: spr⅖“ */(String s) {
+      int j1 = (2 ^ 5) << 4 ^ 3 << 1;
+      int k1 = (2 ^ 5) << 4 ^ 2 << 2 ^ 1;
+      int l1 = 4 << 3 ^ 5;
+      int i2 = s.length();
+      char[] achar1 = new char[i2];
+      boolean flag = true;
+      int j;
+      int l = j = i2 - 1;
+      char[] achar = achar1;
+      int k = l1;
+      j1 = l;
+      int i = k1;
 
-    public int cfr_renamed_3() {
-        return this.cfr_renamed_4.cfr_renamed_3().cfr_renamed_97().intValue() + 1;
-    }
+      while (j1 >= 0) {
+         k1 = j;
+         int i1 = s.charAt(j);
+         j--;
+         achar[k1] = (char)(i1 ^ i);
+         if (j < 0) {
+            break;
+         }
 
-    public Date cfr_renamed_4279() {
-        return sprlzd.cfr_renamed_4269(this.cfr_renamed_4.cfr_renamed_4279());
-    }
+         i1 = j--;
+         achar[i1] = (char)(s.charAt(i1) ^ k);
+         j1 = j;
+      }
 
-    public sprspd[] cfr_renamed_4280() {
-        int n;
-        sprbne sprbne2 = this.cfr_renamed_4.cfr_renamed_4280();
-        sprspd[] sprspdArray = new sprspd[sprbne2.cfr_renamed_84()];
-        int n2 = n = 0;
-        while (n2 != sprspdArray.length) {
-            int n3 = n;
-            sprspd sprspd2 = new sprspd(sprpje.cfr_renamed_23(sprbne2.cfr_renamed_85(n)));
-            sprspdArray[n3] = sprspd2;
-            n2 = ++n;
-        }
-        return sprspdArray;
-    }
+      return new String(achar);
+   }
 
-    public sprvxd(sprige sprige2) {
-        this.cfr_renamed_4 = sprige2;
-    }
+   public int spr_u201D_/* $VF was: spr” */() {
+      return this.spr_u2031_.spr_u201D_/* $VF was: spr” */().spr_u2540_/* $VF was: spr╀ */().intValue() + 1;
+   }
+
+   public Date spr_u2586__u21AE_/* $VF was: spr▆↮ */() {
+      return sprlzd.spr_u2021__u21C7_/* $VF was: spr‡⇇ */(this.spr_u2031_.spr_u2586__u21AE_/* $VF was: spr▆↮ */());
+   }
+
+   public sprspd[] spr_u251E__u21A1_/* $VF was: spr┞↡ */() {
+      sprbne sprbne;
+      sprspd[] asprspd1 = new sprspd[(sprbne = this.spr_u2031_.spr_u251E__u21A1_/* $VF was: spr┞↡ */()).spr_u2339_/* $VF was: spr⌹ */()];
+      boolean flag = true;
+      sprspd[] asprspd = asprspd1;
+
+      int i;
+      for (int j = i = 0; j != asprspd.length; j = i) {
+         int k = i;
+         sprspd sprspd = new sprspd(sprpje.spr_u2531__u201C_/* $VF was: spr┱“ */(sprbne.spr_u2026__u222B_/* $VF was: spr…∫ */(i)));
+         i++;
+         asprspd[k] = sprspd;
+      }
+
+      return asprspd;
+   }
+
+   public sprvxd(sprige sprige) {
+      this.spr_u2031_ = sprige;
+   }
 }
-

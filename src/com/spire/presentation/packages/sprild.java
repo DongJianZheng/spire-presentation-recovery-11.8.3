@@ -1,36 +1,26 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprhtc;
-import com.spire.presentation.packages.sprt;
+public class sprild implements sprt {
+   private byte[] spr_u201D_;
+   private int spr_u2031_;
 
-public class sprild
-implements sprt {
-    private byte[] cfr_renamed_3;
-    private int cfr_renamed_4;
+   public byte[] spr_u2447_/* $VF was: spr⑇ */() {
+      return this.spr_u201D_;
+   }
 
-    public byte[] cfr_renamed_1521() {
-        return this.cfr_renamed_3;
-    }
+   public int spr_u2021__uFE3B_/* $VF was: spr‡︻ */() {
+      return this.spr_u2031_;
+   }
 
-    public int cfr_renamed_3343() {
-        return this.cfr_renamed_4;
-    }
+   public sprild(byte[] abyte, int i) {
+      if (abyte.length > 255) {
+         throw new IllegalArgumentException(sprhtc.spr_u2156__u201C_/* $VF was: spr⅖“ */("G\u0003 `~%l`y%{'a(5#t.5\"p`{/5'g%t4p254}!{`'u "));
+      }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprild(byte[] byArray, int n) {
-        void arg1;
-        void arg0;
-        if (byArray.length > 255) {
-            throw new IllegalArgumentException(sprhtc.cfr_renamed_9("G\u0003 `~%l`y%{'a(5#t.5\"p`{/5'g%t4p254}!{`'u "));
-        }
-        this.cfr_renamed_3 = new byte[((void)arg0).length];
-        this.cfr_renamed_4 = arg1;
-        System.arraycopy(arg0, 0, this.cfr_renamed_3, 0, ((void)arg0).length);
-    }
+      byte[] abyte1 = new byte[abyte.length];
+      boolean flag = true;
+      this.spr_u201D_ = abyte1;
+      this.spr_u2031_ = i;
+      System.arraycopy(abyte, 0, this.spr_u201D_, 0, abyte.length);
+   }
 }
-

@@ -1,96 +1,77 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprclg;
-import com.spire.presentation.packages.sprco;
-import com.spire.presentation.packages.sprcom;
-import com.spire.presentation.packages.sprdl;
-import com.spire.presentation.packages.sprffm;
-import com.spire.presentation.packages.sprfvg;
-import com.spire.presentation.packages.sprkam;
-import com.spire.presentation.packages.sprlem;
-import com.spire.presentation.packages.sprmh;
-import com.spire.presentation.packages.sprndm;
-import com.spire.presentation.packages.sprocn;
-import com.spire.presentation.packages.sprpxl;
-import com.spire.presentation.packages.sprrvm;
-import com.spire.presentation.packages.sprtom;
-import com.spire.presentation.packages.sprtpl;
-import com.spire.presentation.packages.sprurm;
-import com.spire.presentation.packages.sprypg;
 import java.io.IOException;
 
 public class sprulg {
-    private sprlem cfr_renamed_2;
-    private sprrvm cfr_renamed_3;
-    private sprco cfr_renamed_4;
+   private sprlem spr_u203C_;
+   private sprrvm spr_u201D_ = new sprrvm();
+   private sprco spr_u2031_;
 
-    public sprulg(sprpxl arg0) throws IOException {
-        this(arg0.cfr_renamed_568());
-    }
+   public sprulg(sprpxl sprpxl) throws IOException {
+      this(sprpxl.spr_u2509__u201D_/* $VF was: spr┉” */());
+   }
 
-    public sprulg cfr_renamed_7360(sprlem arg0, sprco arg1) {
-        sprulg sprulg2 = this;
-        sprulg2.cfr_renamed_3.cfr_renamed_5004(new sprurm(arg0, new sprocn(arg1)));
-        return sprulg2;
-    }
+   public sprulg spr_u00B6__u2327_/* $VF was: spr¶⌧ */(sprlem sprlem, sprco sprco) {
+      this.spr_u201D_.spr_u2153__u2502_/* $VF was: spr⅓│ */(new sprurm(sprlem, new sprocn(sprco)));
+      return this;
+   }
 
-    public sprulg(sprndm arg0) throws IOException {
-        sprulg sprulg2 = this;
-        this.cfr_renamed_3 = new sprrvm();
-        sprulg2.cfr_renamed_2 = sprdl.cfr_renamed_593;
-        this.cfr_renamed_4 = new sprtom(sprdl.cfr_renamed_1197, new sprfvg(arg0.cfr_renamed_91()));
-    }
+   public sprulg(sprndm sprndm) throws IOException {
+      this.spr_u203C_ = sprdl.spr_u250F_;
+      this.spr_u2031_ = new sprtom(sprdl.spr_u2449_, new sprfvg(sprndm.spr_u2018_/* $VF was: spr‘ */()));
+   }
 
-    public sprulg(sprcom arg0, sprmh arg1) {
-        sprulg sprulg2 = this;
-        this.cfr_renamed_3 = new sprrvm();
-        sprulg2.cfr_renamed_2 = sprdl.cfr_renamed_2541;
-        this.cfr_renamed_4 = new sprclg(arg0).cfr_renamed_7357(arg1).cfr_renamed_568();
-    }
+   public sprulg(sprcom sprcom, sprmh sprmh) {
+      this.spr_u203C_ = sprdl.spr_u322B__u20E1_;
+      this.spr_u2031_ = new sprclg(sprcom).spr_u2542__u2327_/* $VF was: spr╂⌧ */(sprmh).spr_u2509__u201D_/* $VF was: spr┉” */();
+   }
 
-    public sprulg(sprcom sprcom2) {
-        sprulg sprulg2 = this;
-        sprulg sprulg3 = this;
-        sprulg2.cfr_renamed_3 = new sprrvm();
-        sprulg2.cfr_renamed_2 = sprdl.cfr_renamed_1497;
-        sprulg2.cfr_renamed_4 = sprcom2;
-    }
+   public sprulg(sprcom sprcom) {
+      this.spr_u203C_ = sprdl.spr_u250E_;
+      this.spr_u2031_ = sprcom;
+   }
 
-    public sprulg(sprffm arg0) throws IOException {
-        sprulg sprulg2 = this;
-        this.cfr_renamed_3 = new sprrvm();
-        sprulg2.cfr_renamed_2 = sprdl.cfr_renamed_955;
-        this.cfr_renamed_4 = new sprtom(sprdl.cfr_renamed_1217, new sprfvg(arg0.cfr_renamed_91()));
-    }
+   public sprulg(sprffm sprffm) throws IOException {
+      this.spr_u203C_ = sprdl.spr_u21A1_;
+      this.spr_u2031_ = new sprtom(sprdl.spr_u2510_, new sprfvg(sprffm.spr_u2018_/* $VF was: spr‘ */()));
+   }
 
-    public sprypg cfr_renamed_1451() {
-        sprulg sprulg2 = this;
-        return new sprypg(new sprkam(sprulg2.cfr_renamed_2, sprulg2.cfr_renamed_4, new sprocn(this.cfr_renamed_3)));
-    }
+   public sprypg spr_u2535__u2013_/* $VF was: spr┵– */() {
+      return new sprypg(new sprkam(this.spr_u203C_, this.spr_u2031_, new sprocn(this.spr_u201D_)));
+   }
 
-    public static String cfr_renamed_9(String s) {
-        int n = s.length();
-        int n2 = n - 1;
-        char[] cArray = new char[n];
-        int n3 = 4 << 4 ^ 1 << 1;
-        int n4 = n2;
-        int n5 = (3 ^ 5) << 4 ^ 5;
-        while (n4 >= 0) {
-            int n6 = n2--;
-            cArray[n6] = (char)(s.charAt(n6) ^ n5);
-            if (n2 < 0) break;
-            int n7 = n2--;
-            cArray[n7] = (char)(s.charAt(n7) ^ n3);
-            n4 = n2;
-        }
-        return new String(cArray);
-    }
+   public static String spr_u2156__u201C_/* $VF was: spr⅖“ */(String s) {
+      int l1 = (3 ^ 5) << 4 ^ 5;
+      int i2 = 4 << 4 ^ 1 << 1;
+      int j2 = s.length();
+      char[] achar1 = new char[j2];
+      boolean flag = true;
+      int j;
+      int j1 = j = j2 - 1;
+      char[] achar = achar1;
+      int k = i2;
+      int k1 = 2;
+      int l = j1;
+      int i = l1;
 
-    public sprulg(sprtpl arg0) throws IOException {
-        this(arg0.cfr_renamed_568());
-    }
+      while (l >= 0) {
+         int i1 = j;
+         char c0 = s.charAt(j);
+         j--;
+         achar[i1] = (char)(c0 ^ i);
+         if (j < 0) {
+            break;
+         }
+
+         k1 = j--;
+         achar[k1] = (char)(s.charAt(k1) ^ k);
+         l = j;
+      }
+
+      return new String(achar);
+   }
+
+   public sprulg(sprtpl sprtpl) throws IOException {
+      this(sprtpl.spr_u2509__u201D_/* $VF was: spr┉” */());
+   }
 }
-

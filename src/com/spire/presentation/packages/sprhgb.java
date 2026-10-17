@@ -1,20 +1,13 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprt;
+public class sprhgb implements sprt {
+   public boolean spr_u2031_;
 
-public class sprhgb
-implements sprt {
-    public boolean cfr_renamed_4;
+   public sprhgb(boolean i) {
+      this.spr_u2031_ = (boolean)i;
+   }
 
-    public sprhgb(boolean bl) {
-        this.cfr_renamed_4 = bl;
-    }
-
-    public boolean cfr_renamed_1352() {
-        return this.cfr_renamed_4;
-    }
+   public boolean spr_uFEFF__u2014__u2046_/* $VF was: spr﻿—⁆ */() {
+      return this.spr_u2031_;
+   }
 }
-

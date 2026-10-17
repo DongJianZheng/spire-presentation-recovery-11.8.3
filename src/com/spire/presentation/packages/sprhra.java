@@ -1,68 +1,77 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
 public final class sprhra {
-    public static byte[] cfr_renamed_429(char[] arg0) {
-        int n;
-        byte[] byArray = new byte[arg0.length];
-        int n2 = n = arg0.length - 1;
-        while (n2 >= 0) {
-            int n3 = n--;
-            byArray[n3] = (byte)arg0[n3];
-            n2 = n;
-        }
-        return byArray;
-    }
+   public static byte[] spr_u2521__u201D_/* $VF was: spr┡” */(char[] achar) {
+      byte[] abyte1 = new byte[achar.length];
+      byte b0 = 1;
+      byte[] abyte = abyte1;
 
-    private /* synthetic */ sprhra() {
-    }
+      int i;
+      for (int j = i = achar.length - 1; j >= 0; j = i) {
+         int k = i;
+         b0 = (byte)achar[i];
+         i--;
+         abyte[k] = b0;
+      }
 
-    public static byte[] cfr_renamed_1105(char[] arg0) {
-        int n;
-        int n2;
-        byte[] byArray = new byte[arg0.length];
-        int n3 = n2 = 0;
-        while (n3 < arg0.length) {
-            int n4 = n2++;
-            byArray[n4] = (byte)arg0[n4];
-            n3 = n2;
-        }
-        n2 = byArray.length * 2;
-        byte[] byArray2 = new byte[n2 + 2];
-        int n5 = 0;
-        int n6 = n = 0;
-        while (n6 < byArray.length) {
-            n5 = n * 2;
-            byArray2[n5] = 0;
-            byte by = byArray[n];
-            byArray2[n5 + 1] = by;
-            n6 = ++n;
-        }
-        byArray2[n2] = 0;
-        byArray2[n2 + 1] = 0;
-        return byArray2;
-    }
+      return abyte;
+   }
 
-    public static char[] cfr_renamed_1106(char[] arg0) {
-        char[] cArray = new char[arg0.length];
-        System.arraycopy(arg0, 0, cArray, 0, arg0.length);
-        return cArray;
-    }
+   public static byte[] spr_u2508__u2046_/* $VF was: spr┈⁆ */(char[] achar) {
+      byte[] abyte2 = new byte[achar.length];
+      byte b1 = 1;
+      byte[] abyte = abyte2;
 
-    public static boolean cfr_renamed_1107(char[] arg0, char[] arg1) {
-        int n;
-        if (arg0.length != arg1.length) {
-            return false;
-        }
-        boolean bl = true;
-        int n2 = n = arg0.length - 1;
-        while (n2 >= 0) {
-            bl &= arg0[n] == arg1[n];
-            n2 = --n;
-        }
-        return bl;
-    }
+      int i;
+      for (int l = i = 0; l < achar.length; l = i) {
+         int k1 = i;
+         b1 = (byte)achar[i];
+         i++;
+         abyte[k1] = b1;
+      }
+
+      abyte2 = new byte[(i = abyte.length * 2) + 2];
+      byte b0 = 1;
+      byte[] abyte1 = abyte2;
+      int j = 0;
+
+      int k;
+      for (int i1 = k = 0; i1 < abyte.length; i1 = k) {
+         int j1 = j = k * 2;
+         abyte1[j] = 0;
+         j1 += 1;
+         b0 = abyte[k];
+         k++;
+         abyte1[j1] = b0;
+      }
+
+      abyte1[i] = 0;
+      abyte1[i + 1] = 0;
+      return abyte1;
+   }
+
+   public static char[] spr_u2580__u2046_/* $VF was: spr▀⁆ */(char[] achar) {
+      char[] achar2 = new char[achar.length];
+      boolean flag = true;
+      char[] achar1 = achar2;
+      System.arraycopy(achar, 0, achar1, 0, achar.length);
+      return achar1;
+   }
+
+   public static boolean spr_u2519__u2046_/* $VF was: spr┙⁆ */(char[] achar, char[] achar1) {
+      if (achar.length != achar1.length) {
+         return false;
+      }
+
+      boolean flag = true;
+
+      int i;
+      for (int j = i = achar.length - 1; j >= 0; j = i) {
+         boolean flag1 = flag & achar[i] == achar1[i];
+         i--;
+         flag = flag1;
+      }
+
+      return flag;
+   }
 }
-

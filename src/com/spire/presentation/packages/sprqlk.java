@@ -1,37 +1,23 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprnhk;
 import java.math.BigInteger;
 import java.util.Vector;
 
-public class sprqlk
-extends sprnhk {
-    private BigInteger cfr_renamed_3;
-    private Vector cfr_renamed_4;
+public class sprqlk extends sprnhk {
+   private BigInteger spr_u201D_;
+   private Vector spr_u2031_;
 
-    public Vector cfr_renamed_3346() {
-        return this.cfr_renamed_4;
-    }
+   public Vector spr_u25A7__uFE34_/* $VF was: spr▧︴ */() {
+      return this.spr_u2031_;
+   }
 
-    public BigInteger cfr_renamed_3347() {
-        return this.cfr_renamed_3;
-    }
+   public BigInteger spr_u2518__uFE34_/* $VF was: spr┘︴ */() {
+      return this.spr_u201D_;
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprqlk(BigInteger bigInteger, BigInteger bigInteger2, int n, Vector vector, BigInteger bigInteger3) {
-        void arg3;
-        void arg2;
-        void arg1;
-        void arg0;
-        sprqlk sprqlk2 = this;
-        super(true, (BigInteger)arg0, (BigInteger)arg1, (int)arg2);
-        sprqlk2.cfr_renamed_4 = arg3;
-        sprqlk2.cfr_renamed_3 = bigInteger3;
-    }
+   public sprqlk(BigInteger biginteger, BigInteger biginteger1, int i, Vector vector, BigInteger biginteger2) {
+      super(true, biginteger, biginteger1, i);
+      this.spr_u2031_ = vector;
+      this.spr_u201D_ = biginteger2;
+   }
 }
-

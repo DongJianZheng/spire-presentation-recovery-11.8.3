@@ -1,7 +1,5 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
+
 
 import com.spire.presentation.packages.sprhd;
 import com.spire.presentation.packages.spriue;
@@ -17,67 +15,49 @@ import java.security.NoSuchProviderException;
 import java.security.Provider;
 import java.util.Collection;
 
-public class sprile
-implements sprug {
-    private Provider cfr_renamed_3;
-    private sprsvh cfr_renamed_4;
+/** @deprecated */
+public class sprile implements sprug {
+   private Provider spr_u201D_;
+   private sprsvh spr_u2031_;
 
-    public static sprile cfr_renamed_5029(String arg0, sprxi arg1, String arg2) throws sprmte, NoSuchProviderException {
-        return sprile.cfr_renamed_5030(arg0, arg1, spriue.cfr_renamed_121(arg2));
+   public static sprile spr_u2019__u222D_/* $VF was: spr’∭ */(String s, sprxi sprxi, String s1) throws sprmte, NoSuchProviderException {
+      return spr_u2440__u222D_/* $VF was: spr⑀∭ */(s, sprxi, spriue.spr_u252C__u201C_/* $VF was: spr┬“ */(s1));
+   }
+
+   public static sprile spr_uFE34__u222D_/* $VF was: spr︴∭ */(String s, sprxi sprxi) throws sprmte {
+      try {
+         return spr_u2021__u222C_/* $VF was: spr‡∬ */(spriue.spr_u2517__u201C_/* $VF was: spr┗“ */(sprjan.spr_u2156__u201C_/* $VF was: spr⅖“ */("#7K;(v\u0014p\u001e"), s), sprxi);
+      } catch (NoSuchAlgorithmException nosuchalgorithmexception) {
+         throw new sprmte(nosuchalgorithmexception.getMessage());
+      }
+   }
+
+   public Provider spr_u250F__u201C_/* $VF was: spr┏“ */() {
+      return this.spr_u201D_;
+   }
+
+   public static sprile spr_u2440__u222D_/* $VF was: spr⑀∭ */(String s, sprxi sprxi, Provider provider) throws sprmte {
+      try {
+         return spr_u2021__u222C_/* $VF was: spr‡∬ */(spriue.spr_u25A9__u201C_/* $VF was: spr▩“ */(sprqld.spr_u2156__u201C_/* $VF was: spr⅖“ */("?!W-4`\bf\u0002"), s, provider), sprxi);
+      } catch (NoSuchAlgorithmException nosuchalgorithmexception) {
+         throw new sprmte(nosuchalgorithmexception.getMessage());
+      }
+   }
+
+   @Override
+   public Collection spr_u2159_/* $VF was: spr⅙ */(sprhd sprhd) {
+      return this.spr_u2031_.spr_u257A__u233B_/* $VF was: spr╺⌻ */(sprhd);
+   }
+
+   private static /* synthetic */ sprile spr_u2021__u222C_(sprque arg0, sprxi arg1) {
+        sprsvh sprsvh2 = (sprsvh)arg0.spr_u2541__u201C_();
+        sprsvh2.spr_u253A__u233C_(arg1);
+        return new sprile(arg0.spr_u250F__u201C_(), sprsvh2);
     }
 
-    /*
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    public static sprile cfr_renamed_5031(String arg0, sprxi arg1) throws sprmte {
-        try {
-            sprque sprque2 = spriue.cfr_renamed_117(sprjan.cfr_renamed_9("#7K;(v\u0014p\u001e"), arg0);
-            return sprile.cfr_renamed_5032(sprque2, arg1);
-        }
-        catch (NoSuchAlgorithmException noSuchAlgorithmException) {
-            throw new sprmte(noSuchAlgorithmException.getMessage());
-        }
-    }
-
-    /*
-     * WARNING - void declaration
-     */
-    private /* synthetic */ sprile(Provider provider, sprsvh sprsvh2) {
-        void arg0;
-        sprile sprile2 = this;
-        sprile2.cfr_renamed_3 = arg0;
-        sprile2.cfr_renamed_4 = sprsvh2;
-    }
-
-    private static /* synthetic */ sprile cfr_renamed_5032(sprque arg0, sprxi arg1) {
-        sprsvh sprsvh2 = (sprsvh)arg0.cfr_renamed_143();
-        sprsvh2.cfr_renamed_5027(arg1);
-        return new sprile(arg0.cfr_renamed_144(), sprsvh2);
-    }
-
-    public Provider cfr_renamed_144() {
-        return this.cfr_renamed_3;
-    }
-
-    /*
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    public static sprile cfr_renamed_5030(String arg0, sprxi arg1, Provider arg2) throws sprmte {
-        try {
-            sprque sprque2 = spriue.cfr_renamed_115(sprqld.cfr_renamed_9("?!W-4`\bf\u0002"), arg0, arg2);
-            return sprile.cfr_renamed_5032(sprque2, arg1);
-        }
-        catch (NoSuchAlgorithmException noSuchAlgorithmException) {
-            throw new sprmte(noSuchAlgorithmException.getMessage());
-        }
-    }
-
-    public Collection cfr_renamed_3216(sprhd arg0) {
-        return this.cfr_renamed_4.cfr_renamed_5028(arg0);
-    }
+   private sprile(java.security.Provider arg0, com.spire.presentation.packages.sprsvh arg1) {
+      super();
+      this.spr_u201D_ = arg0;
+      this.spr_u2031_ = arg1;
+   }
 }
-

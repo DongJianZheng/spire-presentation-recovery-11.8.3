@@ -1,32 +1,23 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-public class sprlyl
-extends Exception {
-    public Exception cfr_renamed_4;
+public class sprlyl extends Exception {
+   public Exception spr_u2031_;
 
-    public sprlyl(String arg0) {
-        super(arg0);
-    }
+   public sprlyl(String s) {
+      super(s);
+   }
 
-    public Exception cfr_renamed_584() {
-        return this.cfr_renamed_4;
-    }
+   public Exception spr_u251F__u201D_/* $VF was: spr┟” */() {
+      return this.spr_u2031_;
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprlyl(String string, Exception exception) {
-        super((String)arg0);
-        void arg0;
-        this.cfr_renamed_4 = exception;
-    }
+   public sprlyl(String s, Exception exception) {
+      super(s);
+      this.spr_u2031_ = exception;
+   }
 
-    @Override
-    public Throwable getCause() {
-        return this.cfr_renamed_4;
-    }
+   @Override
+   public Throwable getCause() {
+      return this.spr_u2031_;
+   }
 }
-

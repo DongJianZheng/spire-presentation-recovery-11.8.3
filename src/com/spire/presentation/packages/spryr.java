@@ -1,22 +1,14 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
-
-import com.spire.presentation.packages.spreu;
-import com.spire.presentation.packages.sprpq;
-import com.spire.presentation.packages.sprtea;
 
 @sprtea
 public interface spryr {
-    public void cfr_renamed_16738(double var1);
+   void spr_u2327__u00A9_/* $VF was: spr⌧© */(double d0);
 
-    public void cfr_renamed_16739(sprpq var1, spreu var2, double var3, double var5, int var7);
+   void spr_u3181__u00AC_/* $VF was: sprㆁ¬ */(sprpq sprpq, spreu spreu, double d0, double d1, int i);
 
-    public void cfr_renamed_16747(double var1);
+   void spr_u250D__u00AC_/* $VF was: spr┍¬ */(double d0);
 
-    public void cfr_renamed_16744(int var1);
+   void spr_u25A7__u00AC_/* $VF was: spr▧¬ */(int i);
 
-    public double cfr_renamed_16748();
+   double spr_u2528__u00AC_/* $VF was: spr┨¬ */();
 }
-

@@ -1,47 +1,38 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprdoe;
-import com.spire.presentation.packages.sprfj;
-import com.spire.presentation.packages.sprnp;
-import com.spire.presentation.packages.sprsf;
 import java.io.InputStream;
 import java.io.OutputStream;
 
 public class sprmtl {
-    private final Object cfr_renamed_4;
+   private final Object spr_u2031_;
 
-    public sprmtl(sprsf sprsf2) {
-        this.cfr_renamed_4 = sprsf2;
-    }
+   public sprmtl(sprsf sprsf) {
+      this.spr_u2031_ = sprsf;
+   }
 
-    public boolean cfr_renamed_10661() {
-        return this.cfr_renamed_4 instanceof sprnp;
-    }
+   public boolean spr_u3181__u246B_/* $VF was: sprㆁ⑫ */() {
+      return this.spr_u2031_ instanceof sprnp;
+   }
 
-    public boolean cfr_renamed_3992() {
-        return this.cfr_renamed_4 instanceof sprsf;
-    }
+   public boolean spr_u322D__u20DF__u21A1_/* $VF was: spr㈭⃟↡ */() {
+      return this.spr_u2031_ instanceof sprsf;
+   }
 
-    public sprmtl(sprfj sprfj2) {
-        this.cfr_renamed_4 = sprfj2;
-    }
+   public sprmtl(sprfj sprfj) {
+      this.spr_u2031_ = sprfj;
+   }
 
-    public byte[] cfr_renamed_1472() {
-        return ((sprsf)this.cfr_renamed_4).cfr_renamed_1472();
-    }
+   public byte[] spr_u2444_/* $VF was: spr⑄ */() {
+      return ((sprsf)this.spr_u2031_).spr_u2444_/* $VF was: spr⑄ */();
+   }
 
-    public InputStream cfr_renamed_1447(InputStream arg0) {
-        if (this.cfr_renamed_4 instanceof sprfj) {
-            return ((sprfj)this.cfr_renamed_4).cfr_renamed_1447(arg0);
-        }
-        return new sprdoe(arg0, ((sprsf)this.cfr_renamed_4).cfr_renamed_470());
-    }
+   public InputStream spr_u2508_/* $VF was: spr┈ */(InputStream inputstream) {
+      return this.spr_u2031_ instanceof sprfj
+         ? ((sprfj)this.spr_u2031_).spr_u2508_/* $VF was: spr┈ */(inputstream)
+         : new sprdoe(inputstream, ((sprsf)this.spr_u2031_).spr_u233C_/* $VF was: spr⌼ */());
+   }
 
-    public OutputStream cfr_renamed_7491() {
-        return ((sprnp)this.cfr_renamed_4).cfr_renamed_7491();
-    }
+   public OutputStream spr_u21C7__u2013_/* $VF was: spr⇇– */() {
+      return ((sprnp)this.spr_u2031_).spr_u21C7__u2013_/* $VF was: spr⇇– */();
+   }
 }
-

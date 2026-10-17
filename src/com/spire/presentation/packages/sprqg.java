@@ -1,13 +1,7 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.spruxe;
 import java.security.Key;
 
-public interface sprqg
-extends Key {
-    public spruxe cfr_renamed_5682();
+public interface sprqg extends Key {
+   spruxe spr_u2587__uFEFF__u2014_/* $VF was: spr▇﻿— */();
 }
-

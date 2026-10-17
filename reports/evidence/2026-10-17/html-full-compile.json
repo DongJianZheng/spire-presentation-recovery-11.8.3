@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "sourceRun": "full-flow-r3616",
+  "compilerErrors": 0,
+  "classes": 25758,
+  "changed": [
+    "com/spire/presentation/packages/sprjwaa.class"
+  ],
+  "targetedRawMatchesFullCompile": true,
+  "automatic7MethodAudit": "analysis/html-fill-source-audit-r3618/verification.json",
+  "manual2MethodProof": "candidates/candidate-r3612-html-fill-two-image-geometries/provenance.json",
+  "browserPixels": "output/playwright/rich-html-r3619/verification.json",
+  "metadata": "analysis/runtime-metadata-r3615/restored",
+  "scope": "Exact1classdelta fromfull3549;7regeneratedmethods+2manualbytecodeboundgeometryfixes;finalcanonicalrebuild pending"
+}

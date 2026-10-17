@@ -1,103 +1,77 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprdl;
-import com.spire.presentation.packages.sprgf;
-import com.spire.presentation.packages.sprhl;
-import com.spire.presentation.packages.sprjp;
-import com.spire.presentation.packages.sprttg;
-import com.spire.presentation.packages.sprvtb;
-import com.spire.presentation.packages.sprys;
 import java.math.BigInteger;
 import java.security.SignatureException;
 import java.security.SignatureSpi;
 import java.security.spec.AlgorithmParameterSpec;
 
-public abstract class spreqj
-extends SignatureSpi
-implements sprdl,
-sprhl {
-    public sprys cfr_renamed_2;
-    public sprjp cfr_renamed_3;
-    public sprgf cfr_renamed_4;
+public abstract class spreqj extends SignatureSpi implements sprdl, sprhl {
+   public sprys spr_u203C_;
+   public sprjp spr_u201D_;
+   public sprgf spr_u2031_;
 
-    @Override
-    public void engineSetParameter(AlgorithmParameterSpec arg0) {
-        throw new UnsupportedOperationException(sprttg.cfr_renamed_9("5g7`>l\u0003l$Y1{1d5}5{p|>z%y f\"}5m"));
-    }
+   @Override
+   public void engineSetParameter(AlgorithmParameterSpec algorithmparameterspec) {
+      throw new UnsupportedOperationException(sprttg.spr_u2156__u201C_/* $VF was: spr⅖“ */("5g7`>l\u0003l$Y1{1d5}5{p|>z%y f\"}5m"));
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public spreqj(sprgf sprgf2, sprjp sprjp2, sprys sprys2) {
-        void arg1;
-        void arg0;
-        spreqj spreqj2 = this;
-        this.cfr_renamed_4 = arg0;
-        spreqj2.cfr_renamed_3 = arg1;
-        spreqj2.cfr_renamed_2 = sprys2;
-    }
+   public spreqj(sprgf sprgf, sprjp sprjp, sprys sprys) {
+      this.spr_u2031_ = sprgf;
+      this.spr_u201D_ = sprjp;
+      this.spr_u203C_ = sprys;
+   }
 
-    /*
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    @Override
-    public boolean engineVerify(byte[] arg0) throws SignatureException {
-        spreqj spreqj2 = this;
-        byte[] byArray = new byte[spreqj2.cfr_renamed_4.cfr_renamed_1218()];
-        spreqj2.cfr_renamed_4.cfr_renamed_1219(byArray, 0);
-        try {
-            spreqj spreqj3 = this;
-            BigInteger[] bigIntegerArray = spreqj3.cfr_renamed_2.cfr_renamed_9387(spreqj3.cfr_renamed_3.cfr_renamed_1932(), arg0);
-            return this.cfr_renamed_3.cfr_renamed_2474(byArray, bigIntegerArray[0], bigIntegerArray[1]);
-        }
-        catch (Exception exception) {
-            throw new SignatureException(sprvtb.cfr_renamed_9(",H;U;\u001a-_*U-S']iI ]'[=O;_iX0N,Ig"));
-        }
-    }
+   @Override
+   public boolean engineVerify(byte[] abyte) throws SignatureException {
+      byte[] abyte2 = new byte[this.spr_u2031_.spr_u2522__uFEFF__u2014_/* $VF was: spr┢﻿— */()];
+      boolean flag = true;
+      byte[] abyte1 = abyte2;
+      this.spr_u2031_.spr_u257E_/* $VF was: spr╾ */(abyte1, 0);
 
-    @Override
-    public void engineSetParameter(String arg0, Object arg1) {
-        throw new UnsupportedOperationException(sprttg.cfr_renamed_9("5g7`>l\u0003l$Y1{1d5}5{p|>z%y f\"}5m"));
-    }
+      BigInteger[] abiginteger;
+      try {
+         abiginteger = this.spr_u203C_.spr_u2517__u2013_/* $VF was: spr┗– */(this.spr_u201D_.spr_u252D__u2013_/* $VF was: spr┭– */(), abyte);
+      } catch (Exception exception) {
+         throw new SignatureException(sprvtb.spr_u2156__u201C_/* $VF was: spr⅖“ */(",H;U;\u001a-_*U-S']iI ]'[=O;_iX0N,Ig"));
+      }
 
-    @Override
-    public Object engineGetParameter(String arg0) {
-        throw new UnsupportedOperationException(sprvtb.cfr_renamed_9("_'] T,i,N\u0019[;[$_=_;\u001a<T:O9J&H=_-"));
-    }
+      return this.spr_u201D_.spr_u252E_/* $VF was: spr┮ */(abyte1, abiginteger[0], abiginteger[1]);
+   }
 
-    @Override
-    public void engineUpdate(byte arg0) throws SignatureException {
-        this.cfr_renamed_4.cfr_renamed_1221(arg0);
-    }
+   /** @deprecated */
+   @Override
+   public void engineSetParameter(String s, Object object) {
+      throw new UnsupportedOperationException(sprttg.spr_u2156__u201C_/* $VF was: spr⅖“ */("5g7`>l\u0003l$Y1{1d5}5{p|>z%y f\"}5m"));
+   }
 
-    /*
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    @Override
-    public byte[] engineSign() throws SignatureException {
-        spreqj spreqj2 = this;
-        byte[] byArray = new byte[spreqj2.cfr_renamed_4.cfr_renamed_1218()];
-        spreqj2.cfr_renamed_4.cfr_renamed_1219(byArray, 0);
-        try {
-            spreqj spreqj3 = this;
-            BigInteger[] bigIntegerArray = spreqj3.cfr_renamed_3.cfr_renamed_125(byArray);
-            return spreqj3.cfr_renamed_2.cfr_renamed_9388(this.cfr_renamed_3.cfr_renamed_1932(), bigIntegerArray[0], bigIntegerArray[1]);
-        }
-        catch (Exception exception) {
-            throw new SignatureException(exception.toString());
-        }
-    }
+   /** @deprecated */
+   @Override
+   public Object engineGetParameter(String s) {
+      throw new UnsupportedOperationException(sprvtb.spr_u2156__u201C_/* $VF was: spr⅖“ */("_'] T,i,N\u0019[;[$_=_;\u001a<T:O9J&H=_-"));
+   }
 
-    @Override
-    public void engineUpdate(byte[] arg0, int arg1, int arg2) throws SignatureException {
-        this.cfr_renamed_4.cfr_renamed_1197(arg0, arg1, arg2);
-    }
+   @Override
+   public void engineUpdate(byte i) throws SignatureException {
+      this.spr_u2031_.spr_u244A_/* $VF was: spr⑊ */((byte)i);
+   }
+
+   @Override
+   public byte[] engineSign() throws SignatureException {
+      byte[] abyte1 = new byte[this.spr_u2031_.spr_u2522__uFEFF__u2014_/* $VF was: spr┢﻿— */()];
+      boolean flag = true;
+      byte[] abyte = abyte1;
+      this.spr_u2031_.spr_u257E_/* $VF was: spr╾ */(abyte, 0);
+
+      try {
+         BigInteger[] abiginteger = this.spr_u201D_.spr_u2476_/* $VF was: spr⑶ */(abyte);
+         return this.spr_u203C_.spr_u2158__u2013_/* $VF was: spr⅘– */(this.spr_u201D_.spr_u252D__u2013_/* $VF was: spr┭– */(), abiginteger[0], abiginteger[1]);
+      } catch (Exception exception) {
+         throw new SignatureException(exception.toString());
+      }
+   }
+
+   @Override
+   public void engineUpdate(byte[] abyte, int i, int j) throws SignatureException {
+      this.spr_u2031_.spr_u2449_/* $VF was: spr⑉ */(abyte, i, j);
+   }
 }
-

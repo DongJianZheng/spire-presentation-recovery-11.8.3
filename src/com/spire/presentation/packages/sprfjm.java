@@ -1,89 +1,63 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprar;
-import com.spire.presentation.packages.sprghm;
-import com.spire.presentation.packages.sprgpr;
-import com.spire.presentation.packages.sprjah;
-import com.spire.presentation.packages.sprklk;
-import com.spire.presentation.packages.sprmam;
 import java.io.IOException;
 import java.math.BigInteger;
 
-public class sprfjm
-extends sprklk
-implements sprar {
-    public sprghm cfr_renamed_1;
-    public sprghm cfr_renamed_2;
-    public sprghm cfr_renamed_3;
-    public sprghm cfr_renamed_4;
+public class sprfjm extends sprklk implements sprar {
+   public sprghm spr_u2026_;
+   public sprghm spr_u203C_;
+   public sprghm spr_u201D_;
+   public sprghm spr_u2031_;
 
-    /*
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    @Override
-    public byte[] cfr_renamed_91() {
-        try {
-            return super.cfr_renamed_91();
-        }
-        catch (IOException iOException) {
-            return null;
-        }
-    }
+   @Override
+   public byte[] spr_u2018_/* $VF was: spr‘ */() {
+      try {
+         return super.spr_u2018_/* $VF was: spr‘ */();
+      } catch (IOException ioexception) {
+         return null;
+      }
+   }
 
-    public sprfjm(sprmam arg0) throws IOException {
-        sprfjm sprfjm2 = this;
-        this.cfr_renamed_3 = new sprghm(arg0);
-        sprfjm2.cfr_renamed_4 = new sprghm(arg0);
-        this.cfr_renamed_2 = new sprghm(arg0);
-        this.cfr_renamed_1 = new sprghm(arg0);
-    }
+   public sprfjm(sprmam sprmam) throws IOException {
+      this.spr_u201D_ = new sprghm(sprmam);
+      this.spr_u2031_ = new sprghm(sprmam);
+      this.spr_u203C_ = new sprghm(sprmam);
+      this.spr_u2026_ = new sprghm(sprmam);
+   }
 
-    public BigInteger cfr_renamed_1155() {
-        return this.cfr_renamed_3.cfr_renamed_97();
-    }
+   public BigInteger spr_u2523__u2046_/* $VF was: spr┣⁆ */() {
+      return this.spr_u201D_.spr_u2540_/* $VF was: spr╀ */();
+   }
 
-    public sprfjm(BigInteger arg0, BigInteger arg1, BigInteger arg2, BigInteger arg3) {
-        sprfjm sprfjm2 = this;
-        this.cfr_renamed_3 = new sprghm(arg0);
-        sprfjm2.cfr_renamed_4 = new sprghm(arg1);
-        this.cfr_renamed_2 = new sprghm(arg2);
-        this.cfr_renamed_1 = new sprghm(arg3);
-    }
+   public sprfjm(BigInteger biginteger, BigInteger biginteger1, BigInteger biginteger2, BigInteger biginteger3) {
+      this.spr_u201D_ = new sprghm(biginteger);
+      this.spr_u2031_ = new sprghm(biginteger1);
+      this.spr_u203C_ = new sprghm(biginteger2);
+      this.spr_u2026_ = new sprghm(biginteger3);
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    @Override
-    public void cfr_renamed_11038(sprjah sprjah2) throws IOException {
-        void arg0;
-        void v0 = arg0;
-        sprfjm sprfjm2 = this;
-        arg0.cfr_renamed_7759(this.cfr_renamed_3);
-        arg0.cfr_renamed_7759(sprfjm2.cfr_renamed_4);
-        v0.cfr_renamed_7759(sprfjm2.cfr_renamed_2);
-        v0.cfr_renamed_7759(this.cfr_renamed_1);
-    }
+   @Override
+   public void spr_u2504__u2013_/* $VF was: spr┄– */(sprjah sprjah) throws IOException {
+      sprjah.spr_u2154__u232B_/* $VF was: spr⅔⌫ */(this.spr_u201D_);
+      sprjah.spr_u2154__u232B_/* $VF was: spr⅔⌫ */(this.spr_u2031_);
+      sprjah.spr_u2154__u232B_/* $VF was: spr⅔⌫ */(this.spr_u203C_);
+      sprjah.spr_u2154__u232B_/* $VF was: spr⅔⌫ */(this.spr_u2026_);
+   }
 
-    public BigInteger spr\u3181() {
-        return this.cfr_renamed_1.cfr_renamed_97();
-    }
+   public BigInteger spr_u3181_() {
+      return this.spr_u2026_.spr_u2540_/* $VF was: spr╀ */();
+   }
 
-    public BigInteger cfr_renamed_1145() {
-        return this.cfr_renamed_2.cfr_renamed_97();
-    }
+   public BigInteger spr_u2584__u2020_/* $VF was: spr▄† */() {
+      return this.spr_u203C_.spr_u2540_/* $VF was: spr╀ */();
+   }
 
-    @Override
-    public String cfr_renamed_7832() {
-        return sprgpr.cfr_renamed_9("7K7");
-    }
+   @Override
+   public String spr_u2440__u00AC_/* $VF was: spr⑀¬ */() {
+      return sprgpr.spr_u2156__u201C_/* $VF was: spr⅖“ */("7K7");
+   }
 
-    public BigInteger cfr_renamed_1604() {
-        return this.cfr_renamed_4.cfr_renamed_97();
-    }
+   public BigInteger spr_u322C__u20DD_/* $VF was: spr㈬⃝ */() {
+      return this.spr_u2031_.spr_u2540_/* $VF was: spr╀ */();
+   }
 }
-

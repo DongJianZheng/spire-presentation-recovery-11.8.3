@@ -1,44 +1,34 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.spreed;
-import com.spire.presentation.packages.sprt;
-import com.spire.presentation.packages.sprwmd;
+public class sprtnd implements sprt {
+   private spreed spr_u203C_;
+   private spreed spr_u201D_;
+   private sprwmd spr_u2031_;
 
-public class sprtnd
-implements sprt {
-    private spreed cfr_renamed_2;
-    private spreed cfr_renamed_3;
-    private sprwmd cfr_renamed_4;
+   public sprwmd spr_u2541__uFEFF__u2014_/* $VF was: spr╁﻿— */() {
+      return this.spr_u2031_;
+   }
 
-    public sprwmd cfr_renamed_2096() {
-        return this.cfr_renamed_4;
-    }
+   public spreed spr_u251D__uFEFF__u2014_/* $VF was: spr┝﻿— */() {
+      return this.spr_u203C_;
+   }
 
-    public spreed cfr_renamed_2094() {
-        return this.cfr_renamed_2;
-    }
+      public sprtnd(com.spire.presentation.packages.spreed arg0, com.spire.presentation.packages.spreed arg1) {
+      this((com.spire.presentation.packages.spreed)(arg0), (com.spire.presentation.packages.spreed)(arg1), (com.spire.presentation.packages.sprwmd)(null));
+      return;
+   }
 
-    public sprtnd(spreed arg0, spreed arg1) {
-        this(arg0, arg1, null);
-    }
 
-    public spreed cfr_renamed_2095() {
-        return this.cfr_renamed_3;
-    }
+   public spreed spr_u21A0__uFEFF__u2014_/* $VF was: spr↠﻿— */() {
+      return this.spr_u201D_;
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprtnd(spreed spreed2, spreed spreed3, sprwmd sprwmd2) {
-        void arg1;
-        void arg0;
-        sprtnd sprtnd2 = this;
-        this.cfr_renamed_3 = arg0;
-        sprtnd2.cfr_renamed_2 = arg1;
-        sprtnd2.cfr_renamed_4 = sprwmd2;
-    }
+      public sprtnd(com.spire.presentation.packages.spreed arg0, com.spire.presentation.packages.spreed arg1, com.spire.presentation.packages.sprwmd arg2) {
+      super();
+      this.spr_u201D_ = arg0;
+      this.spr_u203C_ = arg1;
+      this.spr_u2031_ = arg2;
+      return;
+   }
+
 }
-

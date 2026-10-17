@@ -1,110 +1,91 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprqvg;
-import com.spire.presentation.packages.spruqr;
 import java.math.BigInteger;
 
-public class sproch
-extends sprqvg {
-    public static final sproch cfr_renamed_185;
-    public static final sproch spr\ufe34;
-    public static final sproch cfr_renamed_82;
-    public static final sproch cfr_renamed_126;
-    public static final sproch cfr_renamed_88;
-    public static final sproch cfr_renamed_31;
-    public static final sproch cfr_renamed_272;
-    public static final sproch cfr_renamed_145;
-    public static final sproch cfr_renamed_114;
-    public static final sproch cfr_renamed_96;
-    public static final sproch cfr_renamed_105;
-    public static final sproch cfr_renamed_137;
-    public static final sproch cfr_renamed_79;
-    public static final sproch cfr_renamed_107;
-    public static final sproch cfr_renamed_132;
-    public static final sproch cfr_renamed_102;
-    public static final sproch cfr_renamed_93;
-    public static final sproch cfr_renamed_86;
-    public static final sproch cfr_renamed_152;
-    public static final sproch cfr_renamed_112;
-    public static final sproch cfr_renamed_119;
-    public static final sproch cfr_renamed_91;
-    public static final sproch cfr_renamed_0;
-    public static final sproch cfr_renamed_1;
-    public static final sproch cfr_renamed_2;
-    public static final sproch cfr_renamed_3;
-    public static final sproch cfr_renamed_4;
+public class sproch extends sprqvg {
+   public static final sproch spr_u224B_ = new sproch(16);
+   public static final sproch spr_uFE34_ = new sproch(5);
+   public static final sproch spr_u2042_ = new sproch(15);
+   public static final sproch spr_u2030_ = new sproch(11);
+   public static final sproch spr_uFE3C_ = new sproch(21);
+   public static final sproch spr_u2023_ = new sproch(8);
+   public static final sproch spr_u2013_ = new sproch(4);
+   public static final sproch spr_uFEFF__u2014_ = new sproch(2);
+   public static final sproch spr_u00AC_ = new sproch(9);
+   public static final sproch spr_uFE3B_ = new sproch(1);
+   public static final sproch spr_u203B_ = new sproch(20);
+   public static final sproch spr_u00A7_ = new sproch(25);
+   public static final sproch spr_u2046_ = new sproch(7);
+   public static final sproch spr_u2122_ = new sproch(22);
+   public static final sproch spr_u2021_ = new sproch(6);
+   public static final sproch spr_u2022_ = new sproch(19);
+   public static final sproch spr_u00AE_ = new sproch(17);
+   public static final sproch spr_u00A9_ = new sproch(14);
+   public static final sproch spr_u2019_ = new sproch(23);
+   public static final sproch spr_u00B6_ = new sproch(12);
+   public static final sproch spr_u201C_ = new sproch(3);
+   public static final sproch spr_u2018_ = new sproch(0);
+   public static final sproch spr_u2020_ = new sproch(24);
+   public static final sproch spr_u2026_ = new sproch(26);
+   public static final sproch spr_u203C_ = new sproch(10);
+   public static final sproch spr_u201D_ = new sproch(18);
+   public static final sproch spr_u2031_ = new sproch(13);
 
-    public void cfr_renamed_8326() {
-        if (this.cfr_renamed_97().intValue() < 0 || this.cfr_renamed_97().intValue() > 26) {
-            throw new IllegalArgumentException(new StringBuilder().insert(0, spruqr.cfr_renamed_9("c\u001f|\u0010f\u0018nQo\u001f\u007f\u001co\u0003k\u0005c\u001edQ|\u0010f\u0004oQ")).append(this.cfr_renamed_97()).toString());
-        }
-    }
+   public void spr_u2122__u232D_/* $VF was: spr™⌭ */() {
+      if (this.spr_u2540_/* $VF was: spr╀ */().intValue() < 0 || this.spr_u2540_/* $VF was: spr╀ */().intValue() > 26) {
+         throw new IllegalArgumentException(
+            new StringBuilder()
+               .insert(0, spruqr.spr_u2156__u201C_/* $VF was: spr⅖“ */("c\u001f|\u0010f\u0018nQo\u001f\u007f\u001co\u0003k\u0005c\u001edQ|\u0010f\u0004oQ"))
+               .append(this.spr_u2540_/* $VF was: spr╀ */())
+               .toString()
+         );
+      }
+   }
 
-    public sproch(int arg0) {
-        sproch sproch2 = this;
-        super(arg0);
-        sproch2.cfr_renamed_8326();
-    }
+   
 
-    public sproch(BigInteger arg0) {
-        sproch sproch2 = this;
-        super(arg0);
-        sproch2.cfr_renamed_8326();
-    }
+   
 
-    public sproch(byte[] arg0) {
-        sproch sproch2 = this;
-        super(arg0);
-        sproch2.cfr_renamed_8326();
-    }
+   
 
-    private /* synthetic */ sproch(sprqvg arg0) {
-        sproch sproch2 = this;
-        super(arg0.cfr_renamed_97());
-        sproch2.cfr_renamed_8326();
-    }
+   public static com.spire.presentation.packages.sproch spr_u2531__u201C_(java.lang.Object arg0) {
+      boolean recoveredValue0 = (arg0 instanceof com.spire.presentation.packages.sproch);
+      if ((recoveredValue0 ? 1 : 0) == 0) {
+         if (arg0 == null) {
+            return (com.spire.presentation.packages.sproch)(null);
+         } else {
+            com.spire.presentation.packages.sproch recoveredValue3 = new com.spire.presentation.packages.sproch((com.spire.presentation.packages.sprqvg)((com.spire.presentation.packages.sprqvg.spr_u2531__u201C_((java.lang.Object)(arg0)))));
+            return (com.spire.presentation.packages.sproch)(recoveredValue3);
+         }
+      } else {
+         com.spire.presentation.packages.sproch recoveredValue4 = (com.spire.presentation.packages.sproch)(arg0);
+         return (com.spire.presentation.packages.sproch)(recoveredValue4);
+      }
+   }
 
-    public static sproch cfr_renamed_23(Object arg0) {
-        if (arg0 instanceof sproch) {
-            return (sproch)arg0;
-        }
-        if (arg0 != null) {
-            return new sproch(sprqvg.cfr_renamed_23(arg0));
-        }
-        return null;
-    }
 
-    static {
-        cfr_renamed_91 = new sproch(0);
-        cfr_renamed_96 = new sproch(1);
-        cfr_renamed_145 = new sproch(2);
-        cfr_renamed_119 = new sproch(3);
-        cfr_renamed_272 = new sproch(4);
-        spr\ufe34 = new sproch(5);
-        cfr_renamed_132 = new sproch(6);
-        cfr_renamed_79 = new sproch(7);
-        cfr_renamed_31 = new sproch(8);
-        cfr_renamed_114 = new sproch(9);
-        cfr_renamed_2 = new sproch(10);
-        cfr_renamed_126 = new sproch(11);
-        cfr_renamed_112 = new sproch(12);
-        cfr_renamed_4 = new sproch(13);
-        cfr_renamed_86 = new sproch(14);
-        cfr_renamed_82 = new sproch(15);
-        cfr_renamed_185 = new sproch(16);
-        cfr_renamed_93 = new sproch(17);
-        cfr_renamed_3 = new sproch(18);
-        cfr_renamed_102 = new sproch(19);
-        cfr_renamed_105 = new sproch(20);
-        cfr_renamed_88 = new sproch(21);
-        cfr_renamed_107 = new sproch(22);
-        cfr_renamed_152 = new sproch(23);
-        cfr_renamed_0 = new sproch(24);
-        cfr_renamed_137 = new sproch(25);
-        cfr_renamed_1 = new sproch(26);
-    }
+   public sproch(int arg0) {
+      super((int)(arg0));
+      ((com.spire.presentation.packages.sproch)(this)).spr_u2122__u232D_();
+      return;
+   }
+
+   public sproch(java.math.BigInteger arg0) {
+      super((java.math.BigInteger)(arg0));
+      ((com.spire.presentation.packages.sproch)(this)).spr_u2122__u232D_();
+      return;
+   }
+
+   public sproch(byte[] arg0) {
+      super((byte[])(arg0));
+      ((com.spire.presentation.packages.sproch)(this)).spr_u2122__u232D_();
+      return;
+   }
+
+   private sproch(com.spire.presentation.packages.sprqvg arg0) {
+      java.math.BigInteger recoveredValue0 = ((com.spire.presentation.packages.sprqvg)(arg0)).spr_u2540_();
+      super((java.math.BigInteger)(recoveredValue0));
+      ((com.spire.presentation.packages.sproch)(this)).spr_u2122__u232D_();
+      return;
+   }
 }
-

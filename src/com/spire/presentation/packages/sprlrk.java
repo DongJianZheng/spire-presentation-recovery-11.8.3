@@ -1,16 +1,7 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.spriil;
-
 public class sprlrk {
-    public static spriil cfr_renamed_9915(boolean arg0) {
-        if (arg0) {
-            return spriil.cfr_renamed_3;
-        }
-        return spriil.cfr_renamed_152;
-    }
+   public static spriil spr_u251C__u2446_/* $VF was: spr├⑆ */(boolean i) {
+      return i ? spriil.spr_u201D_ : spriil.spr_u2019_;
+   }
 }
-

@@ -1,60 +1,38 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprcre;
-import com.spire.presentation.packages.sprkra;
-import com.spire.presentation.packages.sprrbe;
-import com.spire.presentation.packages.sprume;
-import com.spire.presentation.packages.sprvva;
+public class sprike extends sprkra {
+   private boolean spr_u201D_;
+   private sprrbe spr_u2031_;
 
-public class sprike
-extends sprkra {
-    private boolean cfr_renamed_3;
-    private sprrbe cfr_renamed_4;
+   @Override
+   public sprvva spr_u201C_/* $VF was: spr“ */() {
+      return this.spr_u201D_ ? sprume.spr_u201D_ : this.spr_u2031_.spr_u201C_/* $VF was: spr“ */();
+   }
 
-    @Override
-    public sprvva cfr_renamed_119() {
-        if (this.cfr_renamed_3) {
-            return sprume.cfr_renamed_3;
-        }
-        return this.cfr_renamed_4.cfr_renamed_119();
-    }
+   public sprike() {
+      this.spr_u201D_ = true;
+   }
 
-    public sprike() {
-        this.cfr_renamed_3 = true;
-    }
+   public sprrbe spr_u203B__u21C6_/* $VF was: spr※⇆ */() {
+      return this.spr_u2031_;
+   }
 
-    public sprrbe cfr_renamed_4657() {
-        return this.cfr_renamed_4;
-    }
+   public boolean spr_u2583__u21C7_/* $VF was: spr▃⇇ */() {
+      return this.spr_u201D_;
+   }
 
-    public boolean cfr_renamed_4658() {
-        return this.cfr_renamed_3;
-    }
+   public static sprike spr_u2531__u201C_/* $VF was: spr┱“ */(Object object) {
+      if (object instanceof sprike) {
+         return (sprike)object;
+      } else if (object instanceof sprcre || spr_u257C__u2019_/* $VF was: spr╼’ */(object, 5)) {
+         return new sprike();
+      } else {
+         return object != null ? new sprike(sprrbe.spr_u2531__u201C_/* $VF was: spr┱“ */(object)) : null;
+      }
+   }
 
-    public static sprike cfr_renamed_23(Object arg0) {
-        if (arg0 instanceof sprike) {
-            return (sprike)arg0;
-        }
-        if (arg0 instanceof sprcre || sprike.cfr_renamed_4659(arg0, 5)) {
-            return new sprike();
-        }
-        if (arg0 != null) {
-            return new sprike(sprrbe.cfr_renamed_23(arg0));
-        }
-        return null;
-    }
-
-    /*
-     * WARNING - void declaration
-     */
-    public sprike(sprrbe sprrbe2) {
-        void arg0;
-        sprike sprike2 = this;
-        sprike2.cfr_renamed_4 = arg0;
-        sprike2.cfr_renamed_3 = false;
-    }
+   public sprike(sprrbe sprrbe) {
+      this.spr_u2031_ = sprrbe;
+      this.spr_u201D_ = false;
+   }
 }
-

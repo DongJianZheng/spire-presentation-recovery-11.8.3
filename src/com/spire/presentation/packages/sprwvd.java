@@ -1,10 +1,5 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprpod;
-import com.spire.presentation.packages.sprsrd;
 import java.util.ArrayList;
 import java.util.Collection;
 import java.util.HashMap;
@@ -13,86 +8,89 @@ import java.util.List;
 import java.util.Map;
 
 public class sprwvd {
-    private Map cfr_renamed_3;
-    private List cfr_renamed_4;
+   private Map spr_u201D_;
+   private List spr_u2031_ = new ArrayList();
 
-    public int cfr_renamed_84() {
-        return this.cfr_renamed_4.size();
-    }
+   public int spr_u2339_/* $VF was: spr⌹ */() {
+      return this.spr_u2031_.size();
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprwvd(Collection collection) {
-        void arg0;
-        Iterator iterator;
-        sprwvd sprwvd2 = this;
-        this.cfr_renamed_4 = new ArrayList();
-        sprwvd2.cfr_renamed_3 = new HashMap();
-        Iterator iterator2 = iterator = collection.iterator();
-        while (iterator2.hasNext()) {
-            sprpod sprpod2 = (sprpod)iterator.next();
-            sprsrd sprsrd2 = sprpod2.cfr_renamed_634();
-            ArrayList<sprpod> arrayList = (ArrayList<sprpod>)this.cfr_renamed_3.get(sprsrd2);
-            if (arrayList == null) {
-                arrayList = new ArrayList<sprpod>(1);
-                this.cfr_renamed_3.put(sprsrd2, arrayList);
-            }
-            arrayList.add(sprpod2);
-            iterator2 = iterator;
-        }
-        this.cfr_renamed_4 = new ArrayList(arg0);
-    }
+   public sprwvd(Collection collection) {
+      this.spr_u201D_ = new HashMap();
 
-    public Collection cfr_renamed_622() {
-        return new ArrayList(this.cfr_renamed_4);
-    }
+      Iterator iterator;
+      for (Iterator iterator1 = iterator = collection.iterator(); iterator1.hasNext(); iterator1 = iterator) {
+         sprpod sprpod;
+         sprsrd sprsrd = (sprpod = (sprpod)iterator.next()).spr_u2546__u201D_/* $VF was: spr╆” */();
+         ArrayList arraylist;
+         if ((arraylist = (ArrayList)this.spr_u201D_.get(sprsrd)) == null) {
+            arraylist = new ArrayList(1);
+            this.spr_u201D_.put(sprsrd, arraylist);
+         }
 
-    public sprpod cfr_renamed_3951(sprsrd arg0) {
-        Collection collection = this.cfr_renamed_3954(arg0);
-        if (collection.size() == 0) {
-            return null;
-        }
-        return (sprpod)collection.iterator().next();
-    }
+         arraylist.add(sprpod);
+      }
 
-    public Collection cfr_renamed_3954(sprsrd arg0) {
-        if (arg0.cfr_renamed_102() != null && arg0.cfr_renamed_3955() != null) {
-            Collection collection;
-            ArrayList arrayList = new ArrayList();
-            Collection collection2 = this.cfr_renamed_3954(new sprsrd(arg0.cfr_renamed_102(), arg0.cfr_renamed_114()));
-            if (collection2 != null) {
-                arrayList.addAll(collection2);
-            }
-            if ((collection = this.cfr_renamed_3954(new sprsrd(arg0.cfr_renamed_3955()))) != null) {
-                arrayList.addAll(collection);
-            }
-            return arrayList;
-        }
-        ArrayList arrayList = (ArrayList)this.cfr_renamed_3.get(arg0);
-        if (arrayList == null) {
-            return new ArrayList();
-        }
-        return new ArrayList(arrayList);
-    }
+      this.spr_u2031_ = new ArrayList(collection);
+   }
 
-    public static String cfr_renamed_9(String s) {
-        int n = s.length();
-        int n2 = n - 1;
-        char[] cArray = new char[n];
-        int n3 = 5 << 3 ^ (3 ^ 5);
-        int cfr_ignored_0 = (2 ^ 5) << 4 ^ 3;
-        int n4 = n2;
-        int n5 = (3 ^ 5) << 4 ^ 1;
-        while (n4 >= 0) {
-            int n6 = n2--;
-            cArray[n6] = (char)(s.charAt(n6) ^ n5);
-            if (n2 < 0) break;
-            int n7 = n2--;
-            cArray[n7] = (char)(s.charAt(n7) ^ n3);
-            n4 = n2;
-        }
-        return new String(cArray);
-    }
+   public Collection spr_u2591__u21A0_/* $VF was: spr░↠ */() {
+      return new ArrayList(this.spr_u2031_);
+   }
+
+   public sprpod spr_u2594__uFEFF__u2014_/* $VF was: spr▔﻿— */(sprsrd sprsrd) {
+      Collection collection;
+      return (collection = this.spr_u2590__u21A0_/* $VF was: spr▐↠ */(sprsrd)).size() == 0 ? null : (sprpod)collection.iterator().next();
+   }
+
+   public Collection spr_u2590__u21A0_/* $VF was: spr▐↠ */(sprsrd sprsrd) {
+      if (sprsrd.spr_u2022_/* $VF was: spr• */() != null && sprsrd.spr_u2509__u21A0_/* $VF was: spr┉↠ */() != null) {
+         ArrayList arraylist1 = new ArrayList();
+         Collection collection;
+         if ((collection = this.spr_u2590__u21A0_/* $VF was: spr▐↠ */(new sprsrd(sprsrd.spr_u2022_/* $VF was: spr• */(), sprsrd.spr_u00AC_/* $VF was: spr¬ */()))) != null) {
+            arraylist1.addAll(collection);
+         }
+
+         Collection collection1;
+         if ((collection1 = this.spr_u2590__u21A0_/* $VF was: spr▐↠ */(new sprsrd(sprsrd.spr_u2509__u21A0_/* $VF was: spr┉↠ */()))) != null) {
+            arraylist1.addAll(collection1);
+         }
+
+         return arraylist1;
+      } else {
+         ArrayList arraylist;
+         return (arraylist = (ArrayList)this.spr_u201D_.get(sprsrd)) == null ? new ArrayList() : new ArrayList(arraylist);
+      }
+   }
+
+   public static String spr_u2156__u201C_/* $VF was: spr⅖“ */(String s) {
+      int j1 = (2 ^ 5) << 4 ^ 3;
+      int k1 = (3 ^ 5) << 4 ^ 1;
+      int l1 = 5 << 3 ^ 3 ^ 5;
+      int i2 = s.length();
+      char[] achar1 = new char[i2];
+      boolean flag = true;
+      int j;
+      int l = j = i2 - 1;
+      char[] achar = achar1;
+      int k = l1;
+      j1 = l;
+      int i = k1;
+
+      while (j1 >= 0) {
+         k1 = j;
+         int i1 = s.charAt(j);
+         j--;
+         achar[k1] = (char)(i1 ^ i);
+         if (j < 0) {
+            break;
+         }
+
+         i1 = j--;
+         achar[i1] = (char)(s.charAt(i1) ^ k);
+         j1 = j;
+      }
+
+      return new String(achar);
+   }
 }
-

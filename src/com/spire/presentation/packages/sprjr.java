@@ -1,69 +1,31 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprccha;
-import com.spire.presentation.packages.sprlem;
-import com.spire.presentation.packages.sprlsa;
-
 public interface sprjr {
-    public static final sprlem cfr_renamed_185;
-    public static final sprlem spr\ufe34;
-    public static final sprlem cfr_renamed_82;
-    public static final sprlem cfr_renamed_126;
-    public static final sprlem cfr_renamed_88;
-    public static final sprlem cfr_renamed_31;
-    public static final sprlem cfr_renamed_272;
-    public static final sprlem cfr_renamed_145;
-    public static final sprlem cfr_renamed_114;
-    public static final sprlem cfr_renamed_96;
-    public static final sprlem cfr_renamed_105;
-    public static final sprlem cfr_renamed_137;
-    public static final sprlem cfr_renamed_79;
-    public static final sprlem cfr_renamed_107;
-    public static final sprlem cfr_renamed_132;
-    public static final sprlem cfr_renamed_102;
-    public static final sprlem cfr_renamed_93;
-    public static final sprlem cfr_renamed_86;
-    public static final sprlem cfr_renamed_152;
-    public static final sprlem cfr_renamed_112;
-    public static final sprlem cfr_renamed_119;
-    public static final sprlem cfr_renamed_91;
-    public static final sprlem cfr_renamed_0;
-    public static final sprlem cfr_renamed_1;
-    public static final sprlem cfr_renamed_2;
-    public static final sprlem cfr_renamed_3;
-    public static final sprlem cfr_renamed_4;
-
-    static {
-        cfr_renamed_82 = new sprlem(sprccha.cfr_renamed_9("cJgJcJbVdJcJd"));
-        cfr_renamed_272 = cfr_renamed_82.cfr_renamed_1436("1.1");
-        cfr_renamed_185 = cfr_renamed_272.cfr_renamed_1436(sprlsa.cfr_renamed_9("vms"));
-        cfr_renamed_114 = cfr_renamed_185.cfr_renamed_1436("1");
-        cfr_renamed_96 = cfr_renamed_185.cfr_renamed_1436(sprccha.cfr_renamed_9("a"));
-        cfr_renamed_126 = cfr_renamed_185.cfr_renamed_1436(sprlsa.cfr_renamed_9("q"));
-        cfr_renamed_105 = cfr_renamed_185.cfr_renamed_1436(sprccha.cfr_renamed_9("g"));
-        cfr_renamed_2 = cfr_renamed_185.cfr_renamed_1436(sprlsa.cfr_renamed_9("w"));
-        cfr_renamed_102 = cfr_renamed_185.cfr_renamed_1436(sprccha.cfr_renamed_9("e"));
-        cfr_renamed_86 = cfr_renamed_185.cfr_renamed_1436(sprlsa.cfr_renamed_9("z"));
-        cfr_renamed_91 = cfr_renamed_185.cfr_renamed_1436(sprccha.cfr_renamed_9("j"));
-        cfr_renamed_93 = cfr_renamed_185.cfr_renamed_1436(sprlsa.cfr_renamed_9("rr"));
-        cfr_renamed_119 = cfr_renamed_185.cfr_renamed_1436(sprccha.cfr_renamed_9("Ub"));
-        cfr_renamed_3 = cfr_renamed_82.cfr_renamed_1436("1");
-        cfr_renamed_145 = cfr_renamed_272.cfr_renamed_1436(sprlsa.cfr_renamed_9("wms"));
-        spr\ufe34 = cfr_renamed_145.cfr_renamed_1436("1");
-        cfr_renamed_152 = spr\ufe34.cfr_renamed_1436("1");
-        cfr_renamed_107 = spr\ufe34.cfr_renamed_1436(sprccha.cfr_renamed_9("a"));
-        cfr_renamed_79 = spr\ufe34.cfr_renamed_1436(sprlsa.cfr_renamed_9("q"));
-        cfr_renamed_1 = spr\ufe34.cfr_renamed_1436(sprccha.cfr_renamed_9("g"));
-        cfr_renamed_4 = spr\ufe34.cfr_renamed_1436(sprlsa.cfr_renamed_9("w"));
-        cfr_renamed_31 = spr\ufe34.cfr_renamed_1436(sprccha.cfr_renamed_9("e"));
-        cfr_renamed_0 = cfr_renamed_145.cfr_renamed_1436(sprlsa.cfr_renamed_9("p"));
-        cfr_renamed_112 = cfr_renamed_0.cfr_renamed_1436("1");
-        cfr_renamed_88 = cfr_renamed_0.cfr_renamed_1436(sprccha.cfr_renamed_9("a"));
-        cfr_renamed_137 = cfr_renamed_0.cfr_renamed_1436(sprlsa.cfr_renamed_9("q"));
-        cfr_renamed_132 = cfr_renamed_0.cfr_renamed_1436(sprccha.cfr_renamed_9("g"));
-    }
+   sprlem spr_u224B_ = sprjr.spr_u2013_.spr_uFE34__u21AE_/* $VF was: spr︴↮ */(sprlsa.spr_u2156__u201C_/* $VF was: spr⅖“ */("vms"));
+   sprlem spr_uFE34_ = sprjr.spr_uFEFF__u2014_.spr_uFE34__u21AE_/* $VF was: spr︴↮ */("1");
+   sprlem spr_u2042_ = new sprlem(sprccha.spr_u2156__u201C_/* $VF was: spr⅖“ */("cJgJcJbVdJcJd"));
+   sprlem spr_u2030_ = spr_u224B_.spr_uFE34__u21AE_/* $VF was: spr︴↮ */(sprlsa.spr_u2156__u201C_/* $VF was: spr⅖“ */("q"));
+   sprlem spr_uFE3C_ = sprjr.spr_u2020_.spr_uFE34__u21AE_/* $VF was: spr︴↮ */(sprccha.spr_u2156__u201C_/* $VF was: spr⅖“ */("a"));
+   sprlem spr_u2023_ = spr_uFE34_.spr_uFE34__u21AE_/* $VF was: spr︴↮ */(sprccha.spr_u2156__u201C_/* $VF was: spr⅖“ */("e"));
+   sprlem spr_u2013_ = spr_u2042_.spr_uFE34__u21AE_/* $VF was: spr︴↮ */("1.1");
+   sprlem spr_uFEFF__u2014_ = spr_u2013_.spr_uFE34__u21AE_/* $VF was: spr︴↮ */(sprlsa.spr_u2156__u201C_/* $VF was: spr⅖“ */("wms"));
+   sprlem spr_u00AC_ = spr_u224B_.spr_uFE34__u21AE_/* $VF was: spr︴↮ */("1");
+   sprlem spr_uFE3B_ = spr_u224B_.spr_uFE34__u21AE_/* $VF was: spr︴↮ */(sprccha.spr_u2156__u201C_/* $VF was: spr⅖“ */("a"));
+   sprlem spr_u203B_ = spr_u224B_.spr_uFE34__u21AE_/* $VF was: spr︴↮ */(sprccha.spr_u2156__u201C_/* $VF was: spr⅖“ */("g"));
+   sprlem spr_u00A7_ = sprjr.spr_u2020_.spr_uFE34__u21AE_/* $VF was: spr︴↮ */(sprlsa.spr_u2156__u201C_/* $VF was: spr⅖“ */("q"));
+   sprlem spr_u2046_ = spr_uFE34_.spr_uFE34__u21AE_/* $VF was: spr︴↮ */(sprlsa.spr_u2156__u201C_/* $VF was: spr⅖“ */("q"));
+   sprlem spr_u2122_ = spr_uFE34_.spr_uFE34__u21AE_/* $VF was: spr︴↮ */(sprccha.spr_u2156__u201C_/* $VF was: spr⅖“ */("a"));
+   sprlem spr_u2021_ = sprjr.spr_u2020_.spr_uFE34__u21AE_/* $VF was: spr︴↮ */(sprccha.spr_u2156__u201C_/* $VF was: spr⅖“ */("g"));
+   sprlem spr_u2022_ = spr_u224B_.spr_uFE34__u21AE_/* $VF was: spr︴↮ */(sprccha.spr_u2156__u201C_/* $VF was: spr⅖“ */("e"));
+   sprlem spr_u00AE_ = spr_u224B_.spr_uFE34__u21AE_/* $VF was: spr︴↮ */(sprlsa.spr_u2156__u201C_/* $VF was: spr⅖“ */("rr"));
+   sprlem spr_u00A9_ = spr_u224B_.spr_uFE34__u21AE_/* $VF was: spr︴↮ */(sprlsa.spr_u2156__u201C_/* $VF was: spr⅖“ */("z"));
+   sprlem spr_u2019_ = spr_uFE34_.spr_uFE34__u21AE_/* $VF was: spr︴↮ */("1");
+   sprlem spr_u00B6_ = sprjr.spr_u2020_.spr_uFE34__u21AE_/* $VF was: spr︴↮ */("1");
+   sprlem spr_u201C_ = spr_u224B_.spr_uFE34__u21AE_/* $VF was: spr︴↮ */(sprccha.spr_u2156__u201C_/* $VF was: spr⅖“ */("Ub"));
+   sprlem spr_u2018_ = spr_u224B_.spr_uFE34__u21AE_/* $VF was: spr︴↮ */(sprccha.spr_u2156__u201C_/* $VF was: spr⅖“ */("j"));
+   sprlem spr_u2020_ = spr_uFEFF__u2014_.spr_uFE34__u21AE_/* $VF was: spr︴↮ */(sprlsa.spr_u2156__u201C_/* $VF was: spr⅖“ */("p"));
+   sprlem spr_u2026_ = spr_uFE34_.spr_uFE34__u21AE_/* $VF was: spr︴↮ */(sprccha.spr_u2156__u201C_/* $VF was: spr⅖“ */("g"));
+   sprlem spr_u203C_ = spr_u224B_.spr_uFE34__u21AE_/* $VF was: spr︴↮ */(sprlsa.spr_u2156__u201C_/* $VF was: spr⅖“ */("w"));
+   sprlem spr_u201D_ = spr_u2042_.spr_uFE34__u21AE_/* $VF was: spr︴↮ */("1");
+   sprlem spr_u2031_ = spr_uFE34_.spr_uFE34__u21AE_/* $VF was: spr︴↮ */(sprlsa.spr_u2156__u201C_/* $VF was: spr⅖“ */("w"));
 }
-

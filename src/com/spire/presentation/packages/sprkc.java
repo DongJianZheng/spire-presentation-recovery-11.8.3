@@ -1,33 +1,23 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprhgb;
-import com.spire.presentation.packages.sprsc;
-import com.spire.presentation.packages.sprta;
-import com.spire.presentation.packages.sprvmd;
-import com.spire.presentation.packages.sprzuc;
-
 public interface sprkc {
-    public sprta cfr_renamed_2424(sprhgb var1);
+   sprta spr_u25A5_/* $VF was: spr▥ */(sprhgb sprhgb);
 
-    public void cfr_renamed_2797(sprsc var1);
+   void spr_u252F_/* $VF was: spr┯ */(sprsc sprsc);
 
-    public boolean cfr_renamed_2806(byte[] var1, sprhgb var2, byte[] var3) throws sprvmd;
+   boolean spr_u00AC__uFEFF__u2014_/* $VF was: spr¬﻿— */(byte[] abyte, sprhgb sprhgb, byte[] abyte1) throws sprvmd;
 
-    public sprta cfr_renamed_2795(sprzuc var1, sprhgb var2);
+   sprta spr_u2019__uFEFF__u2014_/* $VF was: spr’﻿— */(sprzuc sprzuc, sprhgb sprhgb);
 
-    public boolean cfr_renamed_2787(sprhgb var1);
+   boolean spr_u2444__uFEFF__u2014_/* $VF was: spr⑄﻿— */(sprhgb sprhgb);
 
-    public boolean cfr_renamed_2807(sprzuc var1, byte[] var2, sprhgb var3, byte[] var4) throws sprvmd;
+   boolean spr_u252B__uFEFF__u2014_/* $VF was: spr┫﻿— */(sprzuc sprzuc, byte[] abyte, sprhgb sprhgb, byte[] abyte1) throws sprvmd;
 
-    public byte[] cfr_renamed_2808(sprzuc var1, sprhgb var2, byte[] var3) throws sprvmd;
+   byte[] spr_u00A7__uFEFF__u2014_/* $VF was: spr§﻿— */(sprzuc sprzuc, sprhgb sprhgb, byte[] abyte) throws sprvmd;
 
-    public sprta cfr_renamed_2421(sprhgb var1);
+   sprta spr_u2550_/* $VF was: spr═ */(sprhgb sprhgb);
 
-    public sprta cfr_renamed_2809(sprzuc var1, sprhgb var2);
+   sprta spr_u253E_/* $VF was: spr┾ */(sprzuc sprzuc, sprhgb sprhgb);
 
-    public byte[] cfr_renamed_2810(sprhgb var1, byte[] var2) throws sprvmd;
+   byte[] spr_u2476__uFEFF__u2014_/* $VF was: spr⑶﻿— */(sprhgb sprhgb, byte[] abyte) throws sprvmd;
 }
-

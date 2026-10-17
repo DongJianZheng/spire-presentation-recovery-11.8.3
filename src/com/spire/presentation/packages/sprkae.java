@@ -1,72 +1,45 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.spra;
-import com.spire.presentation.packages.sprhse;
-import com.spire.presentation.packages.sprkj;
-import com.spire.presentation.packages.sprkra;
-import com.spire.presentation.packages.sprlqe;
-import com.spire.presentation.packages.spruhe;
-import com.spire.presentation.packages.sprvva;
-import com.spire.presentation.packages.sprxue;
-import com.spire.presentation.packages.spryte;
+public class sprkae extends sprkra implements sprkj {
+   private spra spr_u2031_;
 
-public class sprkae
-extends sprkra
-implements sprkj {
-    private spra cfr_renamed_4;
+   public static sprkae spr_u2531__u201C_/* $VF was: spr┱“ */(Object object) {
+      if (object instanceof sprkae) {
+         return (sprkae)object;
+      } else if (object instanceof sprlqe) {
+         return new sprkae((sprlqe)object);
+      } else if (object instanceof spryte) {
+         spryte spryte;
+         return (spryte = (spryte)object).spr_u2502__uFEFF__u2014_/* $VF was: spr│﻿— */() == 1
+            ? new sprkae(spruhe.spr_u2516__u201C_/* $VF was: spr┖“ */(spryte, true))
+            : new sprkae(sprxue.spr_u2516__u201C_/* $VF was: spr┖“ */(spryte, true));
+      } else {
+         return new sprkae(spruhe.spr_u2531__u201C_/* $VF was: spr┱“ */(object));
+      }
+   }
 
-    public static sprkae cfr_renamed_23(Object arg0) {
-        if (arg0 instanceof sprkae) {
-            return (sprkae)arg0;
-        }
-        if (arg0 instanceof sprlqe) {
-            return new sprkae((sprlqe)arg0);
-        }
-        if (arg0 instanceof spryte) {
-            spryte spryte2 = (spryte)arg0;
-            if (spryte2.cfr_renamed_312() == 1) {
-                return new sprkae(spruhe.cfr_renamed_341(spryte2, true));
-            }
-            return new sprkae(sprxue.cfr_renamed_341(spryte2, true));
-        }
-        return new sprkae(spruhe.cfr_renamed_23(arg0));
-    }
+   public sprkae(spruhe spruhe) {
+      this.spr_u2031_ = spruhe;
+   }
 
-    public sprkae(spruhe spruhe2) {
-        this.cfr_renamed_4 = spruhe2;
-    }
+   public spruhe spr_u232D__uFEFF__u2014_/* $VF was: spr⌭﻿— */() {
+      return this.spr_u2031_ instanceof sprxue ? null : spruhe.spr_u2531__u201C_/* $VF was: spr┱“ */(this.spr_u2031_);
+   }
 
-    public spruhe cfr_renamed_313() {
-        if (this.cfr_renamed_4 instanceof sprxue) {
-            return null;
-        }
-        return spruhe.cfr_renamed_23(this.cfr_renamed_4);
-    }
+   public static sprkae spr_u2516__u201C_/* $VF was: spr┖“ */(spryte spryte, boolean i) {
+      return spr_u2531__u201C_/* $VF was: spr┱“ */(spryte.spr_u2514__u2022_/* $VF was: spr└• */());
+   }
 
-    public static sprkae cfr_renamed_341(spryte arg0, boolean arg1) {
-        return sprkae.cfr_renamed_23(arg0.cfr_renamed_2456());
-    }
+   public sprkae(sprxue sprxue) {
+      this.spr_u2031_ = sprxue;
+   }
 
-    public sprkae(sprxue sprxue2) {
-        this.cfr_renamed_4 = sprxue2;
-    }
+   public byte[] spr_u215C__u21C7_/* $VF was: spr⅜⇇ */() {
+      return this.spr_u2031_ instanceof sprxue ? ((sprxue)this.spr_u2031_).spr_u222D__u21C6_/* $VF was: spr∭⇆ */() : null;
+   }
 
-    public byte[] cfr_renamed_4604() {
-        if (this.cfr_renamed_4 instanceof sprxue) {
-            return ((sprxue)this.cfr_renamed_4).cfr_renamed_186();
-        }
-        return null;
-    }
-
-    @Override
-    public sprvva cfr_renamed_119() {
-        if (this.cfr_renamed_4 instanceof sprxue) {
-            return new sprhse(true, 2, this.cfr_renamed_4);
-        }
-        return new sprhse(1 != 0, 1, this.cfr_renamed_4);
-    }
+   @Override
+   public sprvva spr_u201C_/* $VF was: spr“ */() {
+      return this.spr_u2031_ instanceof sprxue ? new sprhse(true, 2, this.spr_u2031_) : new sprhse(true, 1, this.spr_u2031_);
+   }
 }
-

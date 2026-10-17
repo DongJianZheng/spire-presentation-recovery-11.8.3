@@ -1,121 +1,80 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprcom;
-import com.spire.presentation.packages.sprdwf;
-import com.spire.presentation.packages.sprhcg;
-import com.spire.presentation.packages.spridn;
-import com.spire.presentation.packages.sprkif;
-import com.spire.presentation.packages.sprkoe;
-import com.spire.presentation.packages.sproze;
-import com.spire.presentation.packages.sprpn;
-import com.spire.presentation.packages.sprpuf;
-import com.spire.presentation.packages.sprshl;
-import com.spire.presentation.packages.sprtd;
-import com.spire.presentation.packages.spruxe;
-import com.spire.presentation.packages.sprxbf;
 import java.io.IOException;
-import java.io.ObjectInputStream;
-import java.io.ObjectOutputStream;
 
-public class sprpjf
-implements sprtd {
-    private transient String cfr_renamed_0;
-    private static final long cfr_renamed_1 = 1L;
-    private transient spridn cfr_renamed_2;
-    private transient sprdwf cfr_renamed_3;
-    private transient byte[] cfr_renamed_4;
+public class sprpjf implements sprtd {
+   private transient String spr_u2020_;
+   private static final long spr_u2026_ = 1L;
+   private transient spridn spr_u203C_;
+   private transient sprdwf spr_u201D_;
+   private transient byte[] spr_u2031_;
 
-    @Override
-    public byte[] getEncoded() {
-        if (this.cfr_renamed_4 == null) {
-            this.cfr_renamed_4 = sprxbf.cfr_renamed_5673(this.cfr_renamed_3, this.cfr_renamed_2);
-        }
-        return sproze.cfr_renamed_158(this.cfr_renamed_4);
-    }
+   @Override
+   public byte[] getEncoded() {
+      if (this.spr_u2031_ == null) {
+         this.spr_u2031_ = sprxbf.spr_u251F__u222F_/* $VF was: spr┟∯ */(this.spr_u201D_, this.spr_u203C_);
+      }
 
-    @Override
-    public spruxe cfr_renamed_5682() {
-        return spruxe.cfr_renamed_5644(this.cfr_renamed_3.cfr_renamed_284().cfr_renamed_313());
-    }
+      return sproze.spr_u2592__u201D_/* $VF was: spr▒” */(this.spr_u2031_);
+   }
 
-    @Override
-    public String getFormat() {
-        return sprshl.cfr_renamed_9("\u001e=\r%mN");
-    }
+   @Override
+   public spruxe spr_u2587__uFEFF__u2014_/* $VF was: spr▇﻿— */() {
+      return spruxe.spr_u322B__u20E1__u222F_/* $VF was: spr㈫⃡∯ */(this.spr_u201D_.spr_u25D1_/* $VF was: spr◑ */().spr_u232D__uFEFF__u2014_/* $VF was: spr⌭﻿— */());
+   }
 
-    @Override
-    public final String getAlgorithm() {
-        return this.cfr_renamed_0;
-    }
+   @Override
+   public String getFormat() {
+      return sprshl.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u001e=\r%mN");
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    private /* synthetic */ void cfr_renamed_2291(ObjectOutputStream objectOutputStream) throws IOException {
-        void arg0;
-        void v0 = arg0;
-        v0.defaultWriteObject();
-        v0.writeObject(this.getEncoded());
-    }
+   @Override
+   public final String getAlgorithm() {
+      return this.spr_u2020_;
+   }
 
-    public sprpjf(sprdwf sprdwf2) {
-        sprpjf sprpjf2 = this;
-        sprpjf2.cfr_renamed_5716(sprdwf2, null);
-    }
+   public sprpjf(sprdwf sprdwf) {
+      this.spr_u2544__u222F_/* $VF was: spr╄∯ */(sprdwf, null);
+   }
 
-    private /* synthetic */ void cfr_renamed_2290(ObjectInputStream arg0) throws IOException, ClassNotFoundException {
-        ObjectInputStream objectInputStream = arg0;
-        objectInputStream.defaultReadObject();
-        byte[] byArray = (byte[])objectInputStream.readObject();
-        this.cfr_renamed_5662(sprcom.cfr_renamed_23(byArray));
-    }
+   public sprpjf(sprcom sprcom) throws IOException {
+      this.spr_u2031__u2242_/* $VF was: spr‱≂ */(sprcom);
+   }
 
-    public sprpjf(sprcom sprcom2) throws IOException {
-        sprpjf sprpjf2 = this;
-        sprpjf2.cfr_renamed_5662(sprcom2);
-    }
+   public sprdwf spr_u322D__u20DF__u222E_/* $VF was: spr㈭⃟∮ */() {
+      return this.spr_u201D_;
+   }
 
-    public sprdwf cfr_renamed_5650() {
-        return this.cfr_renamed_3;
-    }
+   @Override
+   public int hashCode() {
+      return sproze.spr_u06E9__u2021_/* $VF was: spr۩‡ */(this.getEncoded());
+   }
 
-    private /* synthetic */ void cfr_renamed_5662(sprcom arg0) throws IOException {
-        this.cfr_renamed_5716((sprdwf)sprhcg.cfr_renamed_5663(arg0), arg0.cfr_renamed_82());
-    }
+   @Override
+   public boolean equals(Object object) {
+      if (object == this) {
+         return true;
+      } else if (object instanceof sprpjf) {
+         sprpjf sprpjf = (sprpjf)object;
+         return sproze.spr_u2520__u201D_/* $VF was: spr┠” */(this.getEncoded(), sprpjf.getEncoded());
+      } else {
+         return false;
+      }
+   }
 
-    public int hashCode() {
-        return sproze.cfr_renamed_95(this.getEncoded());
-    }
+   @Override
+   public sprpn spr_u2157_/* $VF was: spr⅗ */() {
+      return new sprkif(new sprpuf(this.spr_u201D_.spr_u25D1_/* $VF was: spr◑ */(), this.spr_u201D_.spr_u2157_/* $VF was: spr⅗ */()));
+   }
 
-    public boolean equals(Object arg0) {
-        if (arg0 == this) {
-            return true;
-        }
-        if (arg0 instanceof sprpjf) {
-            sprpjf sprpjf2 = (sprpjf)arg0;
-            return sproze.cfr_renamed_92(this.getEncoded(), sprpjf2.getEncoded());
-        }
-        return false;
-    }
+   private void spr_u2031__u2242_(sprcom input) throws IOException {
+         this.spr_u2544__u222F_((sprdwf)sprhcg.spr_u2588__u222F_(input), input.spr_u2042_());
+      }
+   
+      private void spr_u2544__u222F_(sprdwf key, spridn identifier) {
+         this.spr_u203C_ = identifier;
+         this.spr_u201D_ = key;
+         this.spr_u2020_ = sprkoe.spr_u2543__u201D_(key.spr_u25D1_().spr_u232D__uFEFF__u2014_());
+      }
 
-    /*
-     * WARNING - void declaration
-     */
-    private /* synthetic */ void cfr_renamed_5716(sprdwf sprdwf2, spridn spridn2) {
-        void arg0;
-        void arg1;
-        sprpjf sprpjf2 = this;
-        this.cfr_renamed_2 = arg1;
-        sprpjf2.cfr_renamed_3 = arg0;
-        sprpjf2.cfr_renamed_0 = sprkoe.cfr_renamed_116(sprdwf2.cfr_renamed_284().cfr_renamed_313());
-    }
-
-    @Override
-    public sprpn cfr_renamed_1157() {
-        return new sprkif(new sprpuf(this.cfr_renamed_3.cfr_renamed_284(), this.cfr_renamed_3.cfr_renamed_1157()));
-    }
 }
-

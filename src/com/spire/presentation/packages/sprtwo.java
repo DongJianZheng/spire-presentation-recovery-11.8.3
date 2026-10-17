@@ -1,70 +1,61 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
-
-import com.spire.presentation.packages.sprtea;
 
 @sprtea
 public class sprtwo {
-    private String cfr_renamed_0;
-    private int cfr_renamed_1;
-    private String cfr_renamed_2;
-    private static final char cfr_renamed_3 = '-';
-    private boolean cfr_renamed_4;
+   private String spr_u2020_;
+   private int spr_u2026_;
+   private String spr_u203C_;
+   private static final char spr_u201D_ = '-';
+   private boolean spr_u2031_ = false;
 
-    @sprtea
-    public void cfr_renamed_17355(int arg0) {
-        this.cfr_renamed_1 = arg0;
-    }
+   @sprtea
+   public void spr_u2524__u2516_/* $VF was: spr┤┖ */(int i) {
+      this.spr_u2026_ = i;
+   }
 
-    @sprtea
-    public String cfr_renamed_17356() {
-        return new StringBuilder().insert(0, Character.toString('-')).append(" ").toString();
-    }
+   @sprtea
+   public String spr_u257C__u2516_/* $VF was: spr╼┖ */() {
+      return new StringBuilder().insert(0, Character.toString('-')).append(" ").toString();
+   }
 
-    @sprtea
-    public int cfr_renamed_17357() {
-        return this.cfr_renamed_1;
-    }
+   @sprtea
+   public int spr_u2588__u2516_/* $VF was: spr█┖ */() {
+      return this.spr_u2026_;
+   }
 
-    @sprtea
-    public void cfr_renamed_17358(boolean arg0) {
-        this.cfr_renamed_4 = arg0;
-    }
+   @sprtea
+   public void spr_u258C__u2516_/* $VF was: spr▌┖ */(boolean i) {
+      this.spr_u2031_ = (boolean)i;
+   }
 
-    @sprtea
-    public void cfr_renamed_17359(String arg0) {
-        this.cfr_renamed_2 = arg0;
-    }
+   @sprtea
+   public void spr_u258B__u2516_/* $VF was: spr▋┖ */(String s) {
+      this.spr_u203C_ = s;
+   }
 
-    @sprtea
-    public void cfr_renamed_17360(String arg0) {
-        this.cfr_renamed_0 = arg0;
-    }
+   @sprtea
+   public void spr_u2339__u2516_/* $VF was: spr⌹┖ */(String s) {
+      this.spr_u2020_ = s;
+   }
 
-    @sprtea
-    public String cfr_renamed_17347() {
-        return this.cfr_renamed_2;
-    }
+   @sprtea
+   public String spr_u322E__u20DE__u2516_/* $VF was: spr㈮⃞┖ */() {
+      return this.spr_u203C_;
+   }
 
-    @sprtea
-    public boolean cfr_renamed_17361() {
-        return this.cfr_renamed_4;
-    }
+   @sprtea
+   public boolean spr_u252B__u2516_/* $VF was: spr┫┖ */() {
+      return this.spr_u2031_;
+   }
 
-    @sprtea
-    public String cfr_renamed_17362() {
-        return new StringBuilder().insert(0, this.cfr_renamed_0).append(" ").toString();
-    }
+   @sprtea
+   public String spr_u25A8__u2516_/* $VF was: spr▨┖ */() {
+      return new StringBuilder().insert(0, this.spr_u2020_).append(" ").toString();
+   }
 
-    public sprtwo() {
-        sprtwo sprtwo2 = this;
-        sprtwo sprtwo3 = this;
-        sprtwo3.cfr_renamed_4 = false;
-        sprtwo3.cfr_renamed_0 = "1.";
-        sprtwo2.cfr_renamed_2 = "";
-        sprtwo2.cfr_renamed_1 = 0;
-    }
+   public sprtwo() {
+      this.spr_u2020_ = "1.";
+      this.spr_u203C_ = "";
+      this.spr_u2026_ = 0;
+   }
 }
-

@@ -1,25 +1,17 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprlc;
-import com.spire.presentation.packages.sprsc;
+public interface sprgg extends sprlc {
+   sprgg spr_u2535_/* $VF was: spr┵ */();
 
-public interface sprgg
-extends sprlc {
-    public sprgg cfr_renamed_2957();
+   sprlc spr_u258D_/* $VF was: spr▍ */();
 
-    public sprlc cfr_renamed_2942();
+   void spr_u252F_/* $VF was: spr┯ */(sprsc sprsc);
 
-    public void cfr_renamed_2797(sprsc var1);
+   void spr_u25A6__uFEFF__u2014_/* $VF was: spr▦﻿— */(short short1);
 
-    public void cfr_renamed_2691(short var1);
+   void spr_u25A4_/* $VF was: spr▤ */();
 
-    public void cfr_renamed_2883();
+   byte[] spr_u253B_/* $VF was: spr┻ */(short short1);
 
-    public byte[] cfr_renamed_2821(short var1);
-
-    public sprgg cfr_renamed_2958();
+   sprgg spr_u201C__uFEFF__u2014_/* $VF was: spr“﻿— */();
 }
-

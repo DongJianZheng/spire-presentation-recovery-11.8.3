@@ -1,41 +1,32 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
-
-import com.spire.presentation.packages.spralq;
-import com.spire.presentation.packages.sprtea;
-import com.spire.presentation.packages.sprvp;
-import com.spire.presentation.packages.sprvt;
 
 @sprtea
 public interface sprlp {
-    public double cfr_renamed_12485();
+   double spr_u3004__u2013_/* $VF was: spr〄– */();
 
-    public double cfr_renamed_12494();
+   double spr_u322D__u20DF__u2013_/* $VF was: spr㈭⃟– */();
 
-    public byte[] cfr_renamed_81();
+   byte[] spr_u00A7__u00AC_/* $VF was: spr§¬ */();
 
-    public double cfr_renamed_12754();
+   double spr_u258B__u2013_/* $VF was: spr▋– */();
 
-    public sprvp cfr_renamed_12489();
+   sprvp spr_u224C__u2013_/* $VF was: spr≌– */();
 
-    public sprvp cfr_renamed_12661();
+   sprvp spr_u244A__u00AC_/* $VF was: spr⑊¬ */();
 
-    public double cfr_renamed_12495();
+   double spr_u232E__u2013_/* $VF was: spr⌮– */();
 
-    public boolean cfr_renamed_12753();
+   boolean spr_u258F__u2013_/* $VF was: spr▏– */();
 
-    public int cfr_renamed_12752();
+   int spr_u215B__u2013_/* $VF was: spr⅛– */();
 
-    public String cfr_renamed_314();
+   String spr_u2327_/* $VF was: spr⌧ */();
 
-    public int cfr_renamed_12756();
+   int spr_u2539__u2013_/* $VF was: spr┹– */();
 
-    public sprvt cfr_renamed_12560();
+   sprvt spr_u3027__u2013_/* $VF was: spr〧– */();
 
-    public spralq cfr_renamed_12563();
+   spralq spr_u2581__u2013_/* $VF was: spr▁– */();
 
-    public double cfr_renamed_12751();
+   double spr_uFE3B__u2013_/* $VF was: spr︻– */();
 }
-

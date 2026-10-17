@@ -1,30 +1,22 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprkqe;
-import com.spire.presentation.packages.sprrs;
-import com.spire.presentation.packages.sprryk;
-import com.spire.presentation.packages.sprwsk;
-import com.spire.presentation.packages.spryye;
 import java.io.IOException;
 import java.io.InputStream;
 import java.math.BigInteger;
 
-public class sprwpk
-implements sprrs {
-    private sprwsk cfr_renamed_4;
+public class sprwpk implements sprrs {
+   private sprwsk spr_u2031_;
 
-    public sprwpk(sprwsk sprwsk2) {
-        this.cfr_renamed_4 = sprwsk2;
-    }
+   public sprwpk(sprwsk sprwsk) {
+      this.spr_u2031_ = sprwsk;
+   }
 
-    @Override
-    public spryye cfr_renamed_3338(InputStream arg0) throws IOException {
-        byte[] byArray = new byte[(this.cfr_renamed_4.cfr_renamed_1155().bitLength() + 7) / 8];
-        sprkqe.cfr_renamed_473(arg0, byArray, 0, byArray.length);
-        return new sprryk(new BigInteger(1, byArray), this.cfr_renamed_4);
-    }
+   @Override
+   public spryye spr_u2328__uFEFF__u2014_/* $VF was: spr⌨﻿— */(InputStream inputstream) throws IOException {
+      byte[] abyte1 = new byte[(this.spr_u2031_.spr_u2523__u2046_/* $VF was: spr┣⁆ */().bitLength() + 7) / 8];
+      boolean flag = true;
+      byte[] abyte = abyte1;
+      sprkqe.spr_u2542__u201D_/* $VF was: spr╂” */(inputstream, abyte, 0, abyte.length);
+      return new sprryk(new BigInteger(1, abyte), this.spr_u2031_);
+   }
 }
-

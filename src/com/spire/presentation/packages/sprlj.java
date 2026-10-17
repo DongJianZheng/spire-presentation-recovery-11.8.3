@@ -1,13 +1,5 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprddm;
-import com.spire.presentation.packages.sprhjg;
-import com.spire.presentation.packages.sprjj;
-
 public interface sprlj {
-    public sprjj cfr_renamed_5279(sprddm var1) throws sprhjg;
+   sprjj spr_u2013__u00AC_/* $VF was: spr–¬ */(sprddm sprddm) throws sprhjg;
 }
-

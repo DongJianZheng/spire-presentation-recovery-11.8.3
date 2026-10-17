@@ -1,23 +1,15 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprddm;
-import com.spire.presentation.packages.sprymg;
+public abstract class sprghl extends sprymg {
+   public abstract byte[] spr_u2525__u2013_/* $VF was: spr┥– */();
 
-public abstract class sprghl
-extends sprymg {
-    public abstract byte[] cfr_renamed_5684();
+   public sprghl(sprddm sprddm) {
+      super(sprddm);
+   }
 
-    public sprghl(sprddm arg0) {
-        super(arg0);
-    }
+   public abstract sprddm spr_u2595__u246B_/* $VF was: spr▕⑫ */();
 
-    public abstract sprddm cfr_renamed_10690();
+   public abstract int spr_u2517__u246B_/* $VF was: spr┗⑫ */();
 
-    public abstract int cfr_renamed_10689();
-
-    public abstract sprddm cfr_renamed_10688();
+   public abstract sprddm spr_u246B__u246B_/* $VF was: spr⑫⑫ */();
 }
-

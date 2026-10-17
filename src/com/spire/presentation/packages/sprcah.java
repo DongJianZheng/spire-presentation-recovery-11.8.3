@@ -1,30 +1,19 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.spragg;
+public class sprcah extends spragg {
+   private Throwable spr_u2031_;
 
-public class sprcah
-extends spragg {
-    private Throwable cfr_renamed_4;
+   public sprcah(String s, Throwable throwable) {
+      super(s);
+      this.spr_u2031_ = throwable;
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprcah(String string, Throwable throwable) {
-        super((String)arg0);
-        void arg0;
-        this.cfr_renamed_4 = throwable;
-    }
+   public sprcah(String s) {
+      super(s);
+   }
 
-    public sprcah(String arg0) {
-        super(arg0);
-    }
-
-    @Override
-    public Throwable getCause() {
-        return this.cfr_renamed_4;
-    }
+   @Override
+   public Throwable getCause() {
+      return this.spr_u2031_;
+   }
 }
-

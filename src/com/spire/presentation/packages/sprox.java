@@ -1,14 +1,7 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprkfk;
-import com.spire.presentation.packages.sprkt;
-
 public interface sprox {
-    public boolean cfr_renamed_9710();
+   boolean spr_u2019__u2013_/* $VF was: spr’– */();
 
-    public sprkt cfr_renamed_9729() throws sprkfk;
+   sprkt spr_u2026__u2013_/* $VF was: spr…– */() throws sprkfk;
 }
-

@@ -1,179 +1,149 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprbeea;
-import com.spire.presentation.packages.sprdl;
-import com.spire.presentation.packages.sprgf;
-import com.spire.presentation.packages.sprgt;
-import com.spire.presentation.packages.sprkkk;
-import com.spire.presentation.packages.sprkoe;
-import com.spire.presentation.packages.sprlem;
-import com.spire.presentation.packages.sprvhb;
-import com.spire.presentation.packages.sprwr;
 import java.util.HashMap;
 import java.util.HashSet;
 import java.util.Map;
 import java.util.Set;
 
 public class sprtji {
-    private static Set cfr_renamed_79;
-    private static Set cfr_renamed_107;
-    private static Set cfr_renamed_132;
-    private static Set cfr_renamed_102;
-    private static Set cfr_renamed_93;
-    private static Set cfr_renamed_86;
-    private static Set cfr_renamed_152;
-    private static Set cfr_renamed_112;
-    private static Set cfr_renamed_119;
-    private static Set cfr_renamed_91;
-    private static Set cfr_renamed_0;
-    private static Set cfr_renamed_1;
-    private static Set cfr_renamed_2;
-    private static Map cfr_renamed_3;
-    private static Set cfr_renamed_4;
+   private static Set spr_u2046_ = new HashSet();
+   private static Set spr_u2122_ = new HashSet();
+   private static Set spr_u2021_ = new HashSet();
+   private static Set spr_u2022_ = new HashSet();
+   private static Set spr_u00AE_ = new HashSet();
+   private static Set spr_u00A9_ = new HashSet();
+   private static Set spr_u2019_ = new HashSet();
+   private static Set spr_u00B6_ = new HashSet();
+   private static Set spr_u201C_ = new HashSet();
+   private static Set spr_u2018_ = new HashSet();
+   private static Set spr_u2020_ = new HashSet();
+   private static Set spr_u2026_ = new HashSet();
+   private static Set spr_u203C_ = new HashSet();
+   private static Map spr_u201D_ = new HashMap();
+   private static Set spr_u2031_ = new HashSet();
 
-    public static sprgf cfr_renamed_2390(String arg0) {
-        if (cfr_renamed_119.contains(arg0 = sprkoe.cfr_renamed_116(arg0))) {
-            return sprkkk.cfr_renamed_5701();
-        }
-        if (cfr_renamed_1.contains(arg0)) {
-            return sprkkk.cfr_renamed_9216();
-        }
-        if (cfr_renamed_79.contains(arg0)) {
-            return sprkkk.cfr_renamed_5702();
-        }
-        if (cfr_renamed_102.contains(arg0)) {
-            return sprkkk.cfr_renamed_5703();
-        }
-        if (cfr_renamed_152.contains(arg0)) {
-            return sprkkk.cfr_renamed_5704();
-        }
-        if (cfr_renamed_0.contains(arg0)) {
-            return sprkkk.cfr_renamed_5705();
-        }
-        if (cfr_renamed_132.contains(arg0)) {
-            return sprkkk.cfr_renamed_9217();
-        }
-        if (cfr_renamed_2.contains(arg0)) {
-            return sprkkk.cfr_renamed_9218();
-        }
-        if (cfr_renamed_91.contains(arg0)) {
-            return sprkkk.cfr_renamed_9219();
-        }
-        if (cfr_renamed_4.contains(arg0)) {
-            return sprkkk.cfr_renamed_9220();
-        }
-        if (cfr_renamed_107.contains(arg0)) {
-            return sprkkk.cfr_renamed_9221();
-        }
-        if (cfr_renamed_112.contains(arg0)) {
-            return sprkkk.cfr_renamed_9222();
-        }
-        if (cfr_renamed_93.contains(arg0)) {
-            return sprkkk.cfr_renamed_9223();
-        }
-        if (cfr_renamed_86.contains(arg0)) {
-            return sprkkk.cfr_renamed_9224();
-        }
-        return null;
-    }
+   public static sprgf spr_u257B__u2022_/* $VF was: spr╻• */(String s) {
+      s = sprkoe.spr_u2543__u201D_/* $VF was: spr╃” */(s);
+      if (spr_u201C_.contains(s)) {
+         return sprkkk.spr_u2500__u2446_/* $VF was: spr─⑆ */();
+      } else if (spr_u2026_.contains(s)) {
+         return sprkkk.spr_u222B__u2446_/* $VF was: spr∫⑆ */();
+      } else if (spr_u2046_.contains(s)) {
+         return sprkkk.spr_u2594__u2444_/* $VF was: spr▔⑄ */();
+      } else if (spr_u2022_.contains(s)) {
+         return sprkkk.spr_u2532__u2444_/* $VF was: spr┲⑄ */();
+      } else if (spr_u2019_.contains(s)) {
+         return sprkkk.spr_u3181__u2444_/* $VF was: sprㆁ⑄ */();
+      } else if (spr_u2020_.contains(s)) {
+         return sprkkk.spr_u2243__u2446_/* $VF was: spr≃⑆ */();
+      } else if (spr_u2021_.contains(s)) {
+         return sprkkk.spr_u257E__u2444_/* $VF was: spr╾⑄ */();
+      } else if (spr_u203C_.contains(s)) {
+         return sprkkk.spr_u25A5__u2444_/* $VF was: spr▥⑄ */();
+      } else if (spr_u2018_.contains(s)) {
+         return sprkkk.spr_u2556__u2446_/* $VF was: spr╖⑆ */();
+      } else if (spr_u2031_.contains(s)) {
+         return sprkkk.spr_u222D__u2446_/* $VF was: spr∭⑆ */();
+      } else if (spr_u2122_.contains(s)) {
+         return sprkkk.spr_u2540__u2446_/* $VF was: spr╀⑆ */();
+      } else if (spr_u00B6_.contains(s)) {
+         return sprkkk.spr_u2506__u2446_/* $VF was: spr┆⑆ */();
+      } else if (spr_u00AE_.contains(s)) {
+         return sprkkk.spr_u2524__u2446_/* $VF was: spr┤⑆ */();
+      } else {
+         return spr_u00A9_.contains(s) ? sprkkk.spr_u25D0__u2444_/* $VF was: spr◐⑄ */() : null;
+      }
+   }
 
-    public static sprlem cfr_renamed_2103(String arg0) {
-        return (sprlem)cfr_renamed_3.get(arg0);
-    }
+   public static sprlem spr_u215B__u2031_/* $VF was: spr⅛‱ */(String s) {
+      return (sprlem)spr_u201D_.get(s);
+   }
 
-    static {
-        cfr_renamed_1 = new HashSet();
-        cfr_renamed_119 = new HashSet();
-        cfr_renamed_79 = new HashSet();
-        cfr_renamed_102 = new HashSet();
-        cfr_renamed_152 = new HashSet();
-        cfr_renamed_0 = new HashSet();
-        cfr_renamed_132 = new HashSet();
-        cfr_renamed_2 = new HashSet();
-        cfr_renamed_91 = new HashSet();
-        cfr_renamed_4 = new HashSet();
-        cfr_renamed_107 = new HashSet();
-        cfr_renamed_112 = new HashSet();
-        cfr_renamed_93 = new HashSet();
-        cfr_renamed_86 = new HashSet();
-        cfr_renamed_3 = new HashMap();
-        cfr_renamed_1.add("MD5");
-        cfr_renamed_1.add(sprdl.cfr_renamed_1540.cfr_renamed_19());
-        cfr_renamed_119.add("SHA1");
-        cfr_renamed_119.add("SHA-1");
-        cfr_renamed_119.add(sprgt.cfr_renamed_0.cfr_renamed_19());
-        cfr_renamed_79.add(sprvhb.cfr_renamed_9("v*dP\u0017V"));
-        cfr_renamed_79.add("SHA-224");
-        cfr_renamed_79.add(sprwr.cfr_renamed_957.cfr_renamed_19());
-        cfr_renamed_102.add("SHA256");
-        cfr_renamed_102.add("SHA-256");
-        cfr_renamed_102.add(sprwr.cfr_renamed_1226.cfr_renamed_19());
-        cfr_renamed_152.add("SHA384");
-        cfr_renamed_152.add("SHA-384");
-        cfr_renamed_152.add(sprwr.cfr_renamed_112.cfr_renamed_19());
-        cfr_renamed_0.add("SHA512");
-        cfr_renamed_0.add("SHA-512");
-        cfr_renamed_0.add(sprwr.cfr_renamed_272.cfr_renamed_19());
-        cfr_renamed_132.add(sprbeea.cfr_renamed_9("q1cL\u0013K\nK\u0010M\u000b"));
-        cfr_renamed_132.add(sprvhb.cfr_renamed_9("v*dO\u0010S\u0017J\u0017P\u0011K"));
-        cfr_renamed_132.add(sprwr.cfr_renamed_96.cfr_renamed_19());
-        cfr_renamed_2.add(sprbeea.cfr_renamed_9("q1cL\u0013K\nK\u0017O\u000b"));
-        cfr_renamed_2.add(sprvhb.cfr_renamed_9("v*dO\u0010S\u0017J\u0017W\u0013K"));
-        cfr_renamed_2.add(sprwr.cfr_renamed_499.cfr_renamed_19());
-        cfr_renamed_91.add(sprbeea.cfr_renamed_9("*j8\u0011T\u0010K\u0016"));
-        cfr_renamed_91.add(sprwr.cfr_renamed_93.cfr_renamed_19());
-        cfr_renamed_4.add("SHA3-256");
-        cfr_renamed_4.add(sprwr.cfr_renamed_129.cfr_renamed_19());
-        cfr_renamed_107.add(sprvhb.cfr_renamed_9("v*dQ\bQ\u001dV"));
-        cfr_renamed_107.add(sprwr.cfr_renamed_131.cfr_renamed_19());
-        cfr_renamed_112.add(sprbeea.cfr_renamed_9("*j8\u0011T\u0017H\u0010"));
-        cfr_renamed_112.add(sprwr.cfr_renamed_128.cfr_renamed_19());
-        cfr_renamed_93.add("SHAKE128");
-        cfr_renamed_93.add(sprwr.cfr_renamed_1.cfr_renamed_19());
-        cfr_renamed_86.add("SHAKE256");
-        cfr_renamed_86.add(sprwr.spr\ufe34.cfr_renamed_19());
-        cfr_renamed_3.put("MD5", sprdl.cfr_renamed_1540);
-        cfr_renamed_3.put(sprdl.cfr_renamed_1540.cfr_renamed_19(), sprdl.cfr_renamed_1540);
-        cfr_renamed_3.put("SHA1", sprgt.cfr_renamed_0);
-        cfr_renamed_3.put("SHA-1", sprgt.cfr_renamed_0);
-        cfr_renamed_3.put(sprgt.cfr_renamed_0.cfr_renamed_19(), sprgt.cfr_renamed_0);
-        cfr_renamed_3.put(sprvhb.cfr_renamed_9("v*dP\u0017V"), sprwr.cfr_renamed_957);
-        cfr_renamed_3.put("SHA-224", sprwr.cfr_renamed_957);
-        cfr_renamed_3.put(sprwr.cfr_renamed_957.cfr_renamed_19(), sprwr.cfr_renamed_957);
-        cfr_renamed_3.put("SHA256", sprwr.cfr_renamed_1226);
-        cfr_renamed_3.put("SHA-256", sprwr.cfr_renamed_1226);
-        cfr_renamed_3.put(sprwr.cfr_renamed_1226.cfr_renamed_19(), sprwr.cfr_renamed_1226);
-        cfr_renamed_3.put("SHA384", sprwr.cfr_renamed_112);
-        cfr_renamed_3.put("SHA-384", sprwr.cfr_renamed_112);
-        cfr_renamed_3.put(sprwr.cfr_renamed_112.cfr_renamed_19(), sprwr.cfr_renamed_112);
-        cfr_renamed_3.put("SHA512", sprwr.cfr_renamed_272);
-        cfr_renamed_3.put("SHA-512", sprwr.cfr_renamed_272);
-        cfr_renamed_3.put(sprwr.cfr_renamed_272.cfr_renamed_19(), sprwr.cfr_renamed_272);
-        cfr_renamed_3.put(sprbeea.cfr_renamed_9("q1cL\u0013K\nK\u0010M\u000b"), sprwr.cfr_renamed_96);
-        cfr_renamed_3.put(sprvhb.cfr_renamed_9("v*dO\u0010S\u0017J\u0017P\u0011K"), sprwr.cfr_renamed_96);
-        cfr_renamed_3.put(sprwr.cfr_renamed_96.cfr_renamed_19(), sprwr.cfr_renamed_96);
-        cfr_renamed_3.put(sprbeea.cfr_renamed_9("q1cL\u0013K\nK\u0017O\u000b"), sprwr.cfr_renamed_499);
-        cfr_renamed_3.put(sprvhb.cfr_renamed_9("v*dO\u0010S\u0017J\u0017W\u0013K"), sprwr.cfr_renamed_499);
-        cfr_renamed_3.put(sprwr.cfr_renamed_499.cfr_renamed_19(), sprwr.cfr_renamed_499);
-        cfr_renamed_3.put(sprbeea.cfr_renamed_9("*j8\u0011T\u0010K\u0016"), sprwr.cfr_renamed_93);
-        cfr_renamed_3.put(sprwr.cfr_renamed_93.cfr_renamed_19(), sprwr.cfr_renamed_93);
-        cfr_renamed_3.put("SHA3-256", sprwr.cfr_renamed_129);
-        cfr_renamed_3.put(sprwr.cfr_renamed_129.cfr_renamed_19(), sprwr.cfr_renamed_129);
-        cfr_renamed_3.put(sprvhb.cfr_renamed_9("v*dQ\bQ\u001dV"), sprwr.cfr_renamed_131);
-        cfr_renamed_3.put(sprwr.cfr_renamed_131.cfr_renamed_19(), sprwr.cfr_renamed_131);
-        cfr_renamed_3.put(sprbeea.cfr_renamed_9("*j8\u0011T\u0017H\u0010"), sprwr.cfr_renamed_128);
-        cfr_renamed_3.put(sprwr.cfr_renamed_128.cfr_renamed_19(), sprwr.cfr_renamed_128);
-        cfr_renamed_3.put("SHAKE128", sprwr.cfr_renamed_1);
-        cfr_renamed_3.put(sprwr.cfr_renamed_1.cfr_renamed_19(), sprwr.cfr_renamed_1);
-        cfr_renamed_3.put("SHAKE256", sprwr.spr\ufe34);
-        cfr_renamed_3.put(sprwr.spr\ufe34.cfr_renamed_19(), sprwr.spr\ufe34);
-    }
+   static {
+      spr_u2026_.add("MD5");
+      spr_u2026_.add(sprdl.spr_u258F__uFEFF__u2014_.spr_u2539__u2018_/* $VF was: spr┹‘ */());
+      spr_u201C_.add("SHA1");
+      spr_u201C_.add("SHA-1");
+      spr_u201C_.add(sprgt.spr_u2020_.spr_u2539__u2018_/* $VF was: spr┹‘ */());
+      spr_u2046_.add(sprvhb.spr_u2156__u201C_/* $VF was: spr⅖“ */("v*dP\u0017V"));
+      spr_u2046_.add("SHA-224");
+      spr_u2046_.add(sprwr.spr_u2243_.spr_u2539__u2018_/* $VF was: spr┹‘ */());
+      spr_u2022_.add("SHA256");
+      spr_u2022_.add("SHA-256");
+      spr_u2022_.add(sprwr.spr_u233B_.spr_u2539__u2018_/* $VF was: spr┹‘ */());
+      spr_u2019_.add("SHA384");
+      spr_u2019_.add("SHA-384");
+      spr_u2019_.add(sprwr.spr_u00B6_.spr_u2539__u2018_/* $VF was: spr┹‘ */());
+      spr_u2020_.add("SHA512");
+      spr_u2020_.add("SHA-512");
+      spr_u2020_.add(sprwr.spr_u2013_.spr_u2539__u2018_/* $VF was: spr┹‘ */());
+      spr_u2021_.add(sprbeea.spr_u2156__u201C_/* $VF was: spr⅖“ */("q1cL\u0013K\nK\u0010M\u000b"));
+      spr_u2021_.add(sprvhb.spr_u2156__u201C_/* $VF was: spr⅖“ */("v*dO\u0010S\u0017J\u0017P\u0011K"));
+      spr_u2021_.add(sprwr.spr_uFE3B_.spr_u2539__u2018_/* $VF was: spr┹‘ */());
+      spr_u203C_.add(sprbeea.spr_u2156__u201C_/* $VF was: spr⅖“ */("q1cL\u0013K\nK\u0017O\u000b"));
+      spr_u203C_.add(sprvhb.spr_u2156__u201C_/* $VF was: spr⅖“ */("v*dO\u0010S\u0017J\u0017W\u0013K"));
+      spr_u203C_.add(sprwr.spr_u222B_.spr_u2539__u2018_/* $VF was: spr┹‘ */());
+      spr_u2018_.add(sprbeea.spr_u2156__u201C_/* $VF was: spr⅖“ */("*j8\u0011T\u0010K\u0016"));
+      spr_u2018_.add(sprwr.spr_u00AE_.spr_u2539__u2018_/* $VF was: spr┹‘ */());
+      spr_u2031_.add("SHA3-256");
+      spr_u2031_.add(sprwr.spr_u2506_.spr_u2539__u2018_/* $VF was: spr┹‘ */());
+      spr_u2122_.add(sprvhb.spr_u2156__u201C_/* $VF was: spr⅖“ */("v*dQ\bQ\u001dV"));
+      spr_u2122_.add(sprwr.spr_u2247_.spr_u2539__u2018_/* $VF was: spr┹‘ */());
+      spr_u00B6_.add(sprbeea.spr_u2156__u201C_/* $VF was: spr⅖“ */("*j8\u0011T\u0017H\u0010"));
+      spr_u00B6_.add(sprwr.spr_u2326_.spr_u2539__u2018_/* $VF was: spr┹‘ */());
+      spr_u00AE_.add("SHAKE128");
+      spr_u00AE_.add(sprwr.spr_u2026_.spr_u2539__u2018_/* $VF was: spr┹‘ */());
+      spr_u00A9_.add("SHAKE256");
+      spr_u00A9_.add(sprwr.spr_uFE34_.spr_u2539__u2018_/* $VF was: spr┹‘ */());
+      spr_u201D_.put("MD5", sprdl.spr_u258F__uFEFF__u2014_);
+      spr_u201D_.put(sprdl.spr_u258F__uFEFF__u2014_.spr_u2539__u2018_/* $VF was: spr┹‘ */(), sprdl.spr_u258F__uFEFF__u2014_);
+      spr_u201D_.put("SHA1", sprgt.spr_u2020_);
+      spr_u201D_.put("SHA-1", sprgt.spr_u2020_);
+      spr_u201D_.put(sprgt.spr_u2020_.spr_u2539__u2018_/* $VF was: spr┹‘ */(), sprgt.spr_u2020_);
+      spr_u201D_.put(sprvhb.spr_u2156__u201C_/* $VF was: spr⅖“ */("v*dP\u0017V"), sprwr.spr_u2243_);
+      spr_u201D_.put("SHA-224", sprwr.spr_u2243_);
+      spr_u201D_.put(sprwr.spr_u2243_.spr_u2539__u2018_/* $VF was: spr┹‘ */(), sprwr.spr_u2243_);
+      spr_u201D_.put("SHA256", sprwr.spr_u233B_);
+      spr_u201D_.put("SHA-256", sprwr.spr_u233B_);
+      spr_u201D_.put(sprwr.spr_u233B_.spr_u2539__u2018_/* $VF was: spr┹‘ */(), sprwr.spr_u233B_);
+      spr_u201D_.put("SHA384", sprwr.spr_u00B6_);
+      spr_u201D_.put("SHA-384", sprwr.spr_u00B6_);
+      spr_u201D_.put(sprwr.spr_u00B6_.spr_u2539__u2018_/* $VF was: spr┹‘ */(), sprwr.spr_u00B6_);
+      spr_u201D_.put("SHA512", sprwr.spr_u2013_);
+      spr_u201D_.put("SHA-512", sprwr.spr_u2013_);
+      spr_u201D_.put(sprwr.spr_u2013_.spr_u2539__u2018_/* $VF was: spr┹‘ */(), sprwr.spr_u2013_);
+      spr_u201D_.put(sprbeea.spr_u2156__u201C_/* $VF was: spr⅖“ */("q1cL\u0013K\nK\u0010M\u000b"), sprwr.spr_uFE3B_);
+      spr_u201D_.put(sprvhb.spr_u2156__u201C_/* $VF was: spr⅖“ */("v*dO\u0010S\u0017J\u0017P\u0011K"), sprwr.spr_uFE3B_);
+      spr_u201D_.put(sprwr.spr_uFE3B_.spr_u2539__u2018_/* $VF was: spr┹‘ */(), sprwr.spr_uFE3B_);
+      spr_u201D_.put(sprbeea.spr_u2156__u201C_/* $VF was: spr⅖“ */("q1cL\u0013K\nK\u0017O\u000b"), sprwr.spr_u222B_);
+      spr_u201D_.put(sprvhb.spr_u2156__u201C_/* $VF was: spr⅖“ */("v*dO\u0010S\u0017J\u0017W\u0013K"), sprwr.spr_u222B_);
+      spr_u201D_.put(sprwr.spr_u222B_.spr_u2539__u2018_/* $VF was: spr┹‘ */(), sprwr.spr_u222B_);
+      spr_u201D_.put(sprbeea.spr_u2156__u201C_/* $VF was: spr⅖“ */("*j8\u0011T\u0010K\u0016"), sprwr.spr_u00AE_);
+      spr_u201D_.put(sprwr.spr_u00AE_.spr_u2539__u2018_/* $VF was: spr┹‘ */(), sprwr.spr_u00AE_);
+      spr_u201D_.put("SHA3-256", sprwr.spr_u2506_);
+      spr_u201D_.put(sprwr.spr_u2506_.spr_u2539__u2018_/* $VF was: spr┹‘ */(), sprwr.spr_u2506_);
+      spr_u201D_.put(sprvhb.spr_u2156__u201C_/* $VF was: spr⅖“ */("v*dQ\bQ\u001dV"), sprwr.spr_u2247_);
+      spr_u201D_.put(sprwr.spr_u2247_.spr_u2539__u2018_/* $VF was: spr┹‘ */(), sprwr.spr_u2247_);
+      spr_u201D_.put(sprbeea.spr_u2156__u201C_/* $VF was: spr⅖“ */("*j8\u0011T\u0017H\u0010"), sprwr.spr_u2326_);
+      spr_u201D_.put(sprwr.spr_u2326_.spr_u2539__u2018_/* $VF was: spr┹‘ */(), sprwr.spr_u2326_);
+      spr_u201D_.put("SHAKE128", sprwr.spr_u2026_);
+      spr_u201D_.put(sprwr.spr_u2026_.spr_u2539__u2018_/* $VF was: spr┹‘ */(), sprwr.spr_u2026_);
+      spr_u201D_.put("SHAKE256", sprwr.spr_uFE34_);
+      spr_u201D_.put(sprwr.spr_uFE34_.spr_u2539__u2018_/* $VF was: spr┹‘ */(), sprwr.spr_uFE34_);
+   }
 
-    public static boolean cfr_renamed_2389(String arg0, String arg1) {
-        return cfr_renamed_119.contains(arg0) && cfr_renamed_119.contains(arg1) || cfr_renamed_79.contains(arg0) && cfr_renamed_79.contains(arg1) || cfr_renamed_102.contains(arg0) && cfr_renamed_102.contains(arg1) || cfr_renamed_152.contains(arg0) && cfr_renamed_152.contains(arg1) || cfr_renamed_0.contains(arg0) && cfr_renamed_0.contains(arg1) || cfr_renamed_132.contains(arg0) && cfr_renamed_132.contains(arg1) || cfr_renamed_2.contains(arg0) && cfr_renamed_2.contains(arg1) || cfr_renamed_91.contains(arg0) && cfr_renamed_91.contains(arg1) || cfr_renamed_4.contains(arg0) && cfr_renamed_4.contains(arg1) || cfr_renamed_107.contains(arg0) && cfr_renamed_107.contains(arg1) || cfr_renamed_112.contains(arg0) && cfr_renamed_112.contains(arg1) || cfr_renamed_1.contains(arg0) && cfr_renamed_1.contains(arg1);
-    }
+   public static boolean spr_u2532__u2022_/* $VF was: spr┲• */(String s, String s1) {
+      return spr_u201C_.contains(s) && spr_u201C_.contains(s1)
+         || spr_u2046_.contains(s) && spr_u2046_.contains(s1)
+         || spr_u2022_.contains(s) && spr_u2022_.contains(s1)
+         || spr_u2019_.contains(s) && spr_u2019_.contains(s1)
+         || spr_u2020_.contains(s) && spr_u2020_.contains(s1)
+         || spr_u2021_.contains(s) && spr_u2021_.contains(s1)
+         || spr_u203C_.contains(s) && spr_u203C_.contains(s1)
+         || spr_u2018_.contains(s) && spr_u2018_.contains(s1)
+         || spr_u2031_.contains(s) && spr_u2031_.contains(s1)
+         || spr_u2122_.contains(s) && spr_u2122_.contains(s1)
+         || spr_u00B6_.contains(s) && spr_u00B6_.contains(s1)
+         || spr_u2026_.contains(s) && spr_u2026_.contains(s1);
+   }
 }
-

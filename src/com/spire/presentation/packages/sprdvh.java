@@ -1,7 +1,5 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
+
 
 import com.spire.presentation.packages.sprcez;
 import com.spire.presentation.packages.sprduh;
@@ -9,6 +7,7 @@ import com.spire.presentation.packages.spreuh;
 import com.spire.presentation.packages.sprgxh;
 import com.spire.presentation.packages.sprhe;
 import com.spire.presentation.packages.sprjcz;
+import com.spire.presentation.packages.sprpk;
 import com.spire.presentation.packages.sprssh;
 import com.spire.presentation.packages.sprwth;
 import com.spire.presentation.packages.sprxyh;
@@ -16,297 +15,363 @@ import com.spire.presentation.packages.sprzi;
 import java.math.BigInteger;
 
 public abstract class sprdvh {
-    private static final int cfr_renamed_91 = 16;
-    private static final int[] cfr_renamed_0;
-    public static final String cfr_renamed_1 = "bc_wnaf";
-    private static final int[] cfr_renamed_2;
-    private static final spreuh[] cfr_renamed_3;
-    private static final byte[] cfr_renamed_4;
+   private static final int spr_u2018_ = 16;
+   private static final int[] spr_u2020_;
+   public static final String spr_u2026_ = "bc_wnaf";
+   private static final int[] spr_u203C_;
+   private static final spreuh[] spr_u201D_;
+   private static final byte[] spr_u2031_;
 
-    private static /* synthetic */ spreuh[] cfr_renamed_8634(spreuh[] arg0, int arg1) {
-        spreuh[] spreuhArray = new spreuh[arg1];
-        System.arraycopy(arg0, 0, spreuhArray, 0, arg0.length);
-        return spreuhArray;
-    }
+   public static byte[] spr_u3028__u203B_/* $VF was: spr〨※ */(int i, BigInteger biginteger) {
+      if (i == 2) {
+         return spr_u21A1__u203C_/* $VF was: spr↡‼ */(biginteger);
+      }
 
-    public static byte[] cfr_renamed_1809(int arg0, BigInteger arg1) {
-        int n;
-        if (arg0 == 2) {
-            return sprdvh.cfr_renamed_1810(arg1);
-        }
-        if (arg0 < 2 || arg0 > 8) {
-            throw new IllegalArgumentException(sprjcz.cfr_renamed_9("(\u0001f\u0012{\u001e(Vb\u0003|\u0002/\u0014jVf\u0018/\u0002g\u0013/\u0004n\u0018h\u0013/-=Z/NR"));
-        }
-        if (arg1.signum() == 0) {
-            return cfr_renamed_4;
-        }
-        byte[] byArray = new byte[arg1.bitLength() + 1];
-        int n2 = 1 << arg0;
-        int n3 = n2 - 1;
-        int n4 = n2 >>> 1;
-        boolean bl = false;
-        int n5 = 0;
-        int n6 = n = 0;
-        while (n6 <= arg1.bitLength()) {
-            if (arg1.testBit(n) == bl) {
-                n6 = ++n;
-                continue;
-            }
-            arg1 = arg1.shiftRight(n);
-            int n7 = arg1.intValue() & n3;
-            if (bl) {
-                ++n7;
-            }
-            boolean bl2 = bl = (n7 & n4) != 0;
-            if (bl) {
-                n7 -= n2;
-            }
-            int n8 = n5;
-            n5 = n8 + (n8 > 0 ? n - 1 : n);
-            byArray[n5++] = (byte)n7;
-            n6 = arg0;
-        }
-        if (byArray.length > n5) {
-            byArray = sprdvh.cfr_renamed_1793(byArray, n5);
-        }
-        return byArray;
-    }
+      if (i >= 2 && i <= 8) {
+         if (biginteger.signum() == 0) {
+            return spr_u2031_;
+         }
 
-    public static sprssh cfr_renamed_8635(spreuh arg0) {
-        return sprdvh.cfr_renamed_8636(arg0.cfr_renamed_1769().cfr_renamed_8637(arg0, cfr_renamed_1));
-    }
+         byte[] abyte1 = new byte[biginteger.bitLength() + 1];
+         byte b0 = 1;
+         byte[] abyte = abyte1;
+         int j;
+         int k = (j = 1 << i) - 1;
+         int l = j >>> 1;
+         boolean flag = false;
+         int k1 = 0;
+         int i1;
+         int l1 = i1 = 0;
 
-    public static int cfr_renamed_1807(int arg0) {
-        return sprdvh.cfr_renamed_8638(arg0, cfr_renamed_0, 16);
-    }
-
-    public static int cfr_renamed_8639(int arg0, int arg1) {
-        return sprdvh.cfr_renamed_8638(arg0, cfr_renamed_0, arg1);
-    }
-
-    public static /* synthetic */ spreuh[] cfr_renamed_8640(spreuh[] arg0, int arg1) {
-        return sprdvh.cfr_renamed_8634(arg0, arg1);
-    }
-
-    public static void cfr_renamed_8641(spreuh arg0) {
-        sprgxh sprgxh2 = arg0.cfr_renamed_1769();
-        if (null == sprgxh2) {
-            return;
-        }
-        BigInteger bigInteger = sprgxh2.cfr_renamed_1932();
-        int n = null == bigInteger ? sprgxh2.cfr_renamed_1938() + 1 : bigInteger.bitLength();
-        int n2 = Math.min(16, sprdvh.cfr_renamed_1807(n) + 3);
-        sprgxh2.cfr_renamed_8628(arg0, cfr_renamed_1, new sprwth(n2));
-    }
-
-    public static sprssh cfr_renamed_8642(spreuh arg0, int arg1, boolean arg2) {
-        sprgxh sprgxh2 = arg0.cfr_renamed_1769();
-        return (sprssh)sprgxh2.cfr_renamed_8628(arg0, cfr_renamed_1, new sprxyh(arg1, arg2, arg0, sprgxh2));
-    }
-
-    public static int[] cfr_renamed_1811(int arg0, BigInteger arg1) {
-        int n;
-        if (arg0 == 2) {
-            return sprdvh.cfr_renamed_1812(arg1);
-        }
-        if (arg0 < 2 || arg0 > 16) {
-            throw new IllegalArgumentException(sprcez.cfr_renamed_9("-\u0002c\u0011~\u001d-Ug\u0000y\u0001*\u0017oUc\u001b*\u0001b\u0010*\u0007k\u001bm\u0010*.8Y*D<("));
-        }
-        if (arg1.bitLength() >>> 16 != 0) {
-            throw new IllegalArgumentException(sprjcz.cfr_renamed_9("QdQ/\u001bz\u0005{Vg\u0017y\u0013/\u0014f\u0002c\u0013a\u0011{\u001e/J/DQG9"));
-        }
-        if (arg1.signum() == 0) {
-            return cfr_renamed_2;
-        }
-        int[] nArray = new int[arg1.bitLength() / arg0 + 1];
-        int n2 = 1 << arg0;
-        int n3 = n2 - 1;
-        int n4 = n2 >>> 1;
-        boolean bl = false;
-        int n5 = 0;
-        int n6 = n = 0;
-        while (n6 <= arg1.bitLength()) {
-            if (arg1.testBit(n) == bl) {
-                n6 = ++n;
-                continue;
-            }
-            arg1 = arg1.shiftRight(n);
-            int n7 = arg1.intValue() & n3;
-            if (bl) {
-                ++n7;
-            }
-            boolean bl2 = bl = (n7 & n4) != 0;
-            if (bl) {
-                n7 -= n2;
-            }
-            int n8 = n5 > 0 ? n - 1 : n;
-            nArray[n5++] = n7 << 16 | n8;
-            n6 = arg0;
-        }
-        if (nArray.length > n5) {
-            nArray = sprdvh.cfr_renamed_1813(nArray, n5);
-        }
-        return nArray;
-    }
-
-    public static int[] cfr_renamed_1812(BigInteger arg0) {
-        int n;
-        if (arg0.bitLength() >>> 16 != 0) {
-            throw new IllegalArgumentException(sprcez.cfr_renamed_9("-\u001e-Ug\u0000y\u0001*\u001dk\u0003oUh\u001c~\u0019o\u001bm\u0001bU6U8+;C"));
-        }
-        if (arg0.signum() == 0) {
-            return cfr_renamed_2;
-        }
-        BigInteger bigInteger = arg0.shiftLeft(1).add(arg0);
-        int n2 = bigInteger.bitLength();
-        int[] nArray = new int[n2 >> 1];
-        BigInteger bigInteger2 = bigInteger.xor(arg0);
-        int n3 = n2 - 1;
-        int n4 = 0;
-        int n5 = 0;
-        int n6 = n = 1;
-        while (n6 < n3) {
-            if (!bigInteger2.testBit(n)) {
-                ++n5;
+         while (l1 <= biginteger.bitLength()) {
+            if (biginteger.testBit(i1) == flag) {
+               l1 = ++i1;
             } else {
-                int n7 = arg0.testBit(n) ? -1 : 1;
-                int n8 = n4++;
-                ++n;
-                nArray[n8] = n7 << 16 | n5;
-                n5 = 1;
-            }
-            n6 = ++n;
-        }
-        nArray[n4++] = 0x10000 | n5;
-        if (nArray.length > n4) {
-            nArray = sprdvh.cfr_renamed_1813(nArray, n4);
-        }
-        return nArray;
-    }
+               int j1 = (biginteger = biginteger.shiftRight(i1)).intValue() & k;
+               if (flag) {
+                  j1++;
+               }
 
-    private static /* synthetic */ byte[] cfr_renamed_1793(byte[] arg0, int arg1) {
+               flag = (j1 & l) != 0;
+               if (flag) {
+                  j1 -= j;
+               }
+
+               k1 += k1 > 0 ? i1 - 1 : i1;
+               int i2 = k1;
+               b0 = (byte)j1;
+               k1++;
+               abyte[i2] = b0;
+               l1 = i1 = i;
+            }
+         }
+
+         if (abyte.length > k1) {
+            abyte = spr_u215A__u203C_/* $VF was: spr⅚‼ */(abyte, k1);
+         }
+
+         return abyte;
+      } else {
+         throw new IllegalArgumentException(
+            sprjcz.spr_u2156__u201C_/* $VF was: spr⅖“ */("(\u0001f\u0012{\u001e(Vb\u0003|\u0002/\u0014jVf\u0018/\u0002g\u0013/\u0004n\u0018h\u0013/-=Z/NR")
+         );
+      }
+   }
+
+   public static sprssh spr_u2154__u233B_/* $VF was: spr⅔⌻ */(spreuh spreuh) {
+      return spr_u2586__u233B_/* $VF was: spr▆⌻ */(spreuh.spr_u00AC__u203C_/* $VF was: spr¬‼ */().spr_u25CF__u233B_/* $VF was: spr●⌻ */(spreuh, "bc_wnaf"));
+   }
+
+   public static int spr_u322D__u20DF__u203B_/* $VF was: spr㈭⃟※ */(int i) {
+      return spr_u25A1__u233B_/* $VF was: spr□⌻ */(i, spr_u2020_, 16);
+   }
+
+   public static int spr_u2511__u233C_/* $VF was: spr┑⌼ */(int i, int j) {
+      return spr_u25A1__u233B_/* $VF was: spr□⌻ */(i, spr_u2020_, j);
+   }
+
+   public static void spr_u246B__u233C_/* $VF was: spr⑫⌼ */(spreuh spreuh) {
+      sprgxh sprgxh = spreuh.spr_u00AC__u203C_/* $VF was: spr¬‼ */();
+      if (null != sprgxh) {
+         BigInteger biginteger = sprgxh.spr_u252D__u2013_/* $VF was: spr┭– */();
+         int i = null == biginteger ? sprgxh.spr_u2588_/* $VF was: spr█ */() + 1 : biginteger.bitLength();
+         int j = Math.min(16, spr_u322D__u20DF__u203B_/* $VF was: spr㈭⃟※ */(i) + 3);
+         sprgxh.spr_u250B__u233C_/* $VF was: spr┋⌼ */(spreuh, "bc_wnaf", new sprwth(j));
+      }
+   }
+
+   public static sprssh spr_u00AC__u233C_/* $VF was: spr¬⌼ */(spreuh spreuh, int i, boolean j) {
+      sprgxh sprgxh;
+      return (sprssh)(sprgxh = spreuh.spr_u00AC__u203C_/* $VF was: spr¬‼ */()).spr_u250B__u233C_/* $VF was: spr┋⌼ */(spreuh, "bc_wnaf", new sprxyh(i, (boolean)j, spreuh, sprgxh));
+   }
+
+   public static int[] spr_u258C__u203C_/* $VF was: spr▌‼ */(int i, BigInteger biginteger) {
+      if (i == 2) {
+         return spr_u2581__u203C_/* $VF was: spr▁‼ */(biginteger);
+      }
+
+      if (i >= 2 && i <= 16) {
+         if (biginteger.bitLength() >>> 16 != 0) {
+            throw new IllegalArgumentException(sprjcz.spr_u2156__u201C_/* $VF was: spr⅖“ */("QdQ/\u001bz\u0005{Vg\u0017y\u0013/\u0014f\u0002c\u0013a\u0011{\u001e/J/DQG9"));
+         }
+
+         if (biginteger.signum() == 0) {
+            return spr_u203C_;
+         }
+
+         int[] aint1 = new int[biginteger.bitLength() / i + 1];
+         int k2 = 1;
+         int[] aint = aint1;
+         int j;
+         int k = (j = 1 << i) - 1;
+         int l = j >>> 1;
+         boolean flag = false;
+         int i1 = 0;
+         int j1;
+         int i2 = j1 = 0;
+
+         while (i2 <= biginteger.bitLength()) {
+            if (biginteger.testBit(j1) == flag) {
+               i2 = ++j1;
+            } else {
+               int k1 = (biginteger = biginteger.shiftRight(j1)).intValue() & k;
+               if (flag) {
+                  k1++;
+               }
+
+               flag = (k1 & l) != 0;
+               if (flag) {
+                  k1 -= j;
+               }
+
+               int l1 = i1 > 0 ? j1 - 1 : j1;
+               int j2 = i1;
+               k2 = k1 << 16;
+               i1++;
+               aint[j2] = k2 | l1;
+               i2 = j1 = i;
+            }
+         }
+
+         if (aint.length > i1) {
+            aint = spr_u25D0__u203B_/* $VF was: spr◐※ */(aint, i1);
+         }
+
+         return aint;
+      } else {
+         throw new IllegalArgumentException(
+            sprcez.spr_u2156__u201C_/* $VF was: spr⅖“ */("-\u0002c\u0011~\u001d-Ug\u0000y\u0001*\u0017oUc\u001b*\u0001b\u0010*\u0007k\u001bm\u0010*.8Y*D<(")
+         );
+      }
+   }
+
+   public static int[] spr_u2581__u203C_/* $VF was: spr▁‼ */(BigInteger biginteger) {
+      if (biginteger.bitLength() >>> 16 != 0) {
+         throw new IllegalArgumentException(sprcez.spr_u2156__u201C_/* $VF was: spr⅖“ */("-\u001e-Ug\u0000y\u0001*\u001dk\u0003oUh\u001c~\u0019o\u001bm\u0001bU6U8+;C"));
+      }
+
+      if (biginteger.signum() == 0) {
+         return spr_u203C_;
+      }
+
+      BigInteger biginteger2 = biginteger.shiftLeft(1).add(biginteger);
+      int i;
+      int[] aint1 = new int[(i = biginteger2.bitLength()) >> 1];
+      int k2 = 1;
+      int[] aint = aint1;
+      BigInteger biginteger1 = biginteger2.xor(biginteger);
+      int j = i - 1;
+      int k = 0;
+      int l = 0;
+
+      int i1;
+      for (int k1 = i1 = 1; k1 < j; k1 = ++i1) {
+         if (!biginteger1.testBit(i1)) {
+            l++;
+         } else {
+            int j1 = biginteger.testBit(i1) ? -1 : 1;
+            int l1 = k;
+            int j2 = j1 << 16;
+            k++;
+            j2 |= l;
+            i1++;
+            aint[l1] = j2;
+            l = 1;
+         }
+      }
+
+      int i2 = k;
+      k2 = 65536 | l;
+      k++;
+      aint[i2] = k2;
+      if (aint.length > k) {
+         aint = spr_u25D0__u203B_/* $VF was: spr◐※ */(aint, k);
+      }
+
+      return aint;
+   }
+
+   public static byte[] spr_u2527__u203C_/* $VF was: spr┧‼ */(BigInteger biginteger, BigInteger biginteger1) {
+      byte[] abyte1 = new byte[Math.max(biginteger.bitLength(), biginteger1.bitLength()) + 1];
+      boolean flag = true;
+      byte[] abyte = abyte1;
+      BigInteger biginteger2 = biginteger;
+      BigInteger biginteger3 = biginteger1;
+      int i = 0;
+      byte b0 = 0;
+      byte b1 = 0;
+      int j = 0;
+
+      for (byte b2 = b0; (b2 | b1) != 0 || biginteger2.bitLength() > j || biginteger3.bitLength() > j; b2 = b0) {
+         int k = (biginteger2.intValue() >>> j) + b0 & 7;
+         int l = (biginteger3.intValue() >>> j) + b1 & 7;
+         int i1;
+         if ((i1 = k & 1) != 0) {
+            i1 -= k & 2;
+            if (k + i1 == 4 && (l & 3) == 2) {
+               i1 = -i1;
+            }
+         }
+
+         int j1;
+         if ((j1 = l & 1) != 0) {
+            j1 -= l & 2;
+            if (l + j1 == 4 && (k & 3) == 2) {
+               j1 = -j1;
+            }
+         }
+
+         if (b0 << 1 == 1 + i1) {
+            b0 ^= 1;
+         }
+
+         if (b1 << 1 == 1 + j1) {
+            b1 ^= 1;
+         }
+
+         if (++j == 30) {
+            j = 0;
+            biginteger2 = biginteger2.shiftRight(30);
+            biginteger3 = biginteger3.shiftRight(30);
+         }
+
+         int k1 = i;
+         int l1 = i1 << 4;
+         i++;
+         abyte[k1] = (byte)(l1 | j1 & 15);
+      }
+
+      if (abyte.length > i) {
+         abyte = spr_u215A__u203C_/* $VF was: spr⅚‼ */(abyte, i);
+      }
+
+      return abyte;
+   }
+
+   public static byte[] spr_u21A1__u203C_/* $VF was: spr↡‼ */(BigInteger biginteger) {
+      if (biginteger.signum() == 0) {
+         return spr_u2031_;
+      }
+
+      BigInteger biginteger2 = biginteger.shiftLeft(1).add(biginteger);
+      int i;
+      byte[] abyte1 = new byte[i = biginteger2.bitLength() - 1];
+      boolean flag = true;
+      byte[] abyte = abyte1;
+      BigInteger biginteger1 = biginteger2.xor(biginteger);
+
+      int j;
+      for (int k = j = 1; k < i; k = ++j) {
+         if (biginteger1.testBit(j)) {
+            int l = j - 1;
+            byte b0 = (byte)(biginteger.testBit(j) ? -1 : 1);
+            j++;
+            abyte[l] = b0;
+         }
+      }
+
+      abyte[i - 1] = 1;
+      return abyte;
+   }
+
+   public static int spr_u2592__u203B_/* $VF was: spr▒※ */(BigInteger biginteger) {
+      return biginteger.signum() == 0 ? 0 : biginteger.shiftLeft(1).add(biginteger).xor(biginteger).bitCount();
+   }
+
+   public static sprssh spr_u2586__u233B_/* $VF was: spr▆⌻ */(sprzi sprzi) {
+      return sprzi instanceof sprssh ? (sprssh)sprzi : null;
+   }
+
+   public static int spr_u2546__u203C_/* $VF was: spr╆‼ */(int i, int[] aint) {
+      return spr_u25A1__u233B_/* $VF was: spr□⌻ */(i, aint, 16);
+   }
+
+   public static int spr_u25A1__u233B_/* $VF was: spr□⌻ */(int i, int[] aint, int j) {
+      int k;
+      int l = k = 0;
+
+      while (l < aint.length && i >= aint[k]) {
+         l = ++k;
+      }
+
+      return Math.max(2, Math.min(j, k + 2));
+   }
+
+   static {
+      int[] aint1 = new int[6];
+      boolean flag = true;
+      aint1[0] = 13;
+      aint1[1] = 41;
+      aint1[2] = 121;
+      aint1[3] = 337;
+      aint1[4] = 897;
+      aint1[5] = 2305;
+      spr_u2020_ = aint1;
+      byte[] aint = new byte[0];
+      flag = true;
+      spr_u2031_ = (byte[])aint;
+      int[] aint__int_array_735_330 = new int[0];
+      flag = true;
+      spr_u203C_ = aint__int_array_735_330;
+      spreuh[] aspreuh = new spreuh[0];
+      flag = true;
+      spr_u201D_ = aspreuh;
+   }
+
+   public static com.spire.presentation.packages.sprssh spr_u2518__u233C_(com.spire.presentation.packages.spreuh arg0, com.spire.presentation.packages.sprhe arg1, com.spire.presentation.packages.sprssh arg2, boolean arg3) {
+      com.spire.presentation.packages.sprgxh recoveredValue0 = ((com.spire.presentation.packages.spreuh)(arg0)).spr_u00AC__u203C_();
+      java.lang.String recoveredValue1 = "bc_wnaf";
+      com.spire.presentation.packages.sprduh recoveredValue3 = new com.spire.presentation.packages.sprduh((com.spire.presentation.packages.sprssh)(arg2), (boolean)(arg3), (com.spire.presentation.packages.sprhe)(arg1));
+      com.spire.presentation.packages.sprzi recoveredValue4 = ((com.spire.presentation.packages.sprgxh)(recoveredValue0)).spr_u250B__u233C_((com.spire.presentation.packages.spreuh)(arg0), (java.lang.String)(recoveredValue1), (com.spire.presentation.packages.sprpk)(recoveredValue3));
+      com.spire.presentation.packages.sprssh recoveredValue5 = (com.spire.presentation.packages.sprssh)((java.lang.Object)(recoveredValue4));
+      return (com.spire.presentation.packages.sprssh)(recoveredValue5);
+   }
+
+   
+       public static /* synthetic */ spreuh[] spr_u2584__u2022_() {
+           return spr_u201D_;
+       }
+
+   private static /* synthetic */ byte[] spr_u215A__u203C_(byte[] arg0, int arg1) {
         byte[] byArray = new byte[arg1];
         System.arraycopy(arg0, 0, byArray, 0, byArray.length);
         return byArray;
     }
 
-    public static byte[] cfr_renamed_1815(BigInteger arg0, BigInteger arg1) {
-        BigInteger bigInteger = arg0;
-        byte[] byArray = new byte[Math.max(bigInteger.bitLength(), arg1.bitLength()) + 1];
-        BigInteger bigInteger2 = bigInteger;
-        BigInteger bigInteger3 = arg1;
-        int n = 0;
-        int n2 = 0;
-        int n3 = 0;
-        int n4 = 0;
-        int n5 = n2;
-        while (n5 | n3 || bigInteger2.bitLength() > n4 || bigInteger3.bitLength() > n4) {
-            int n6;
-            int n7 = (bigInteger2.intValue() >>> n4) + n2 & 7;
-            int n8 = (bigInteger3.intValue() >>> n4) + n3 & 7;
-            int n9 = n7 & 1;
-            if (n9 != 0 && n7 + (n9 -= n7 & 2) == 4 && (n8 & 3) == 2) {
-                n9 = -n9;
-            }
-            if ((n6 = n8 & 1) != 0 && n8 + (n6 -= n8 & 2) == 4 && (n7 & 3) == 2) {
-                n6 = -n6;
-            }
-            if (n2 << 1 == 1 + n9) {
-                n2 ^= 1;
-            }
-            if (n3 << 1 == 1 + n6) {
-                n3 ^= 1;
-            }
-            if (++n4 == 30) {
-                n4 = 0;
-                bigInteger2 = bigInteger2.shiftRight(30);
-                bigInteger3 = bigInteger3.shiftRight(30);
-            }
-            byArray[n++] = (byte)(n9 << 4 | n6 & 0xF);
-            n5 = n2;
-        }
-        if (byArray.length > n) {
-            byArray = sprdvh.cfr_renamed_1793(byArray, n);
-        }
-        return byArray;
-    }
-
-    public static byte[] cfr_renamed_1810(BigInteger arg0) {
-        int n;
-        if (arg0.signum() == 0) {
-            return cfr_renamed_4;
-        }
-        BigInteger bigInteger = arg0.shiftLeft(1).add(arg0);
-        int n2 = bigInteger.bitLength() - 1;
-        byte[] byArray = new byte[n2];
-        BigInteger bigInteger2 = bigInteger.xor(arg0);
-        int n3 = n = 1;
-        while (n3 < n2) {
-            if (bigInteger2.testBit(n)) {
-                int n4 = n - 1;
-                int n5 = arg0.testBit(n) ? -1 : 1;
-                ++n;
-                byArray[n4] = (byte)n5;
-            }
-            n3 = ++n;
-        }
-        byArray[n2 - 1] = 1;
-        return byArray;
-    }
-
-    public static int cfr_renamed_1794(BigInteger arg0) {
-        if (arg0.signum() == 0) {
-            return 0;
-        }
-        return arg0.shiftLeft(1).add(arg0).xor(arg0).bitCount();
-    }
-
-    public static /* synthetic */ spreuh[] cfr_renamed_2413() {
-        return cfr_renamed_3;
-    }
-
-    public static sprssh cfr_renamed_8636(sprzi arg0) {
-        if (arg0 instanceof sprssh) {
-            return (sprssh)arg0;
-        }
-        return null;
-    }
-
-    public static int cfr_renamed_1808(int arg0, int[] arg1) {
-        return sprdvh.cfr_renamed_8638(arg0, arg1, 16);
-    }
-
-    public static int cfr_renamed_8638(int arg0, int[] arg1, int arg2) {
-        int n;
-        int n2 = n = 0;
-        while (n2 < arg1.length && arg0 >= arg1[n]) {
-            n2 = ++n;
-        }
-        return Math.max(2, Math.min(arg2, n + 2));
-    }
-
-    static {
-        int[] nArray = new int[6];
-        nArray[0] = 13;
-        nArray[1] = 41;
-        nArray[2] = 121;
-        nArray[3] = 337;
-        nArray[4] = 897;
-        nArray[5] = 2305;
-        cfr_renamed_0 = nArray;
-        cfr_renamed_4 = new byte[0];
-        cfr_renamed_2 = new int[0];
-        cfr_renamed_3 = new spreuh[0];
-    }
-
-    private static /* synthetic */ int[] cfr_renamed_1813(int[] arg0, int arg1) {
+   private static /* synthetic */ int[] spr_u25D0__u203B_(int[] arg0, int arg1) {
         int[] nArray = new int[arg1];
         System.arraycopy(arg0, 0, nArray, 0, nArray.length);
         return nArray;
     }
 
-    public static sprssh cfr_renamed_8643(spreuh arg0, sprhe arg1, sprssh arg2, boolean arg3) {
-        return (sprssh)arg0.cfr_renamed_1769().cfr_renamed_8628(arg0, cfr_renamed_1, new sprduh(arg2, arg3, arg1));
+   public static /* synthetic */ spreuh[] spr_u2535__u233C_(spreuh[] arg0, int arg1) {
+        return sprdvh.spr_u2544__u233B_(arg0, arg1);
+    }
+
+
+    private static  spreuh[] spr_u2544__u233B_(spreuh[] arg0, int arg1) {
+        spreuh[] spreuhArray = new spreuh[arg1];
+        System.arraycopy(arg0, 0, spreuhArray, 0, arg0.length);
+        return spreuhArray;
     }
 }
-

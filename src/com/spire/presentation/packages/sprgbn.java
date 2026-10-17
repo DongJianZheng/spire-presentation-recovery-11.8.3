@@ -1,67 +1,50 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
-
-import com.spire.presentation.packages.sprfkba;
-import com.spire.presentation.packages.sprtea;
-import com.spire.presentation.packages.spryoy;
 
 @sprtea
 public final class sprgbn {
-    public static final byte cfr_renamed_1 = 0;
-    public static final int cfr_renamed_2 = 3;
-    public static final byte cfr_renamed_3 = 1;
-    public static final byte cfr_renamed_4 = -1;
+   public static final byte spr_u2026_ = 0;
+   public static final int spr_u203C_ = 3;
+   public static final byte spr_u201D_ = 1;
+   public static final byte spr_u2031_ = -1;
 
-    public static byte[] cfr_renamed_205() {
-        byte[] byArray = new byte[3];
-        byArray[0] = -1;
-        byArray[1] = 0;
-        byArray[2] = 1;
-        return byArray;
-    }
+   public static byte[] spr_u2551__u00AC_/* $VF was: spr║¬ */() {
+      byte[] abyte = new byte[3];
+      boolean flag = true;
+      abyte[0] = -1;
+      abyte[1] = 0;
+      abyte[2] = 1;
+      return abyte;
+   }
 
-    private /* synthetic */ sprgbn() {
-    }
+   public static String spr_u2020__u2503_/* $VF was: spr†┃ */(byte i) {
+      if (-1 == i) {
+         return sprfkba.spr_u2156__u201C_/* $VF was: spr⅖“ */(",-\u0016\u0006\u0007$\u000b,\u0007&");
+      } else if (0 == i) {
+         return "False";
+      } else {
+         return 1 == i ? "True" : spryoy.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u000fg1g5~4)\u0014|6e;k6l\u0018f5ez\u007f;e/lt");
+      }
+   }
 
-    public static String cfr_renamed_12048(byte arg0) {
-        if (-1 == arg0) {
-            return sprfkba.cfr_renamed_9(",-\u0016\u0006\u0007$\u000b,\u0007&");
-        }
-        if (0 == arg0) {
-            return "False";
-        }
-        if (1 == arg0) {
-            return "True";
-        }
-        return spryoy.cfr_renamed_9("\u000fg1g5~4)\u0014|6e;k6l\u0018f5ez\u007f;e/lt");
-    }
+   public static byte spr_u322B__u20E1__u222F_/* $VF was: spr㈫⃡∯ */(String s) {
+      if (sprfkba.spr_u2156__u201C_/* $VF was: spr⅖“ */(",-\u0016\u0006\u0007$\u000b,\u0007&").equals(s)) {
+         return -1;
+      } else if ("False".equals(s)) {
+         return 0;
+      } else if ("True".equals(s)) {
+         return 1;
+      } else {
+         throw new IllegalArgumentException(spryoy.spr_u2156__u201C_/* $VF was: spr⅖“ */("\\4b4f-gzG/e6h8e?K5f6)4h7lt"));
+      }
+   }
 
-    public static byte cfr_renamed_5644(String arg0) {
-        if (sprfkba.cfr_renamed_9(",-\u0016\u0006\u0007$\u000b,\u0007&").equals(arg0)) {
-            return -1;
-        }
-        if ("False".equals(arg0)) {
-            return 0;
-        }
-        if ("True".equals(arg0)) {
-            return 1;
-        }
-        throw new IllegalArgumentException(spryoy.cfr_renamed_9("\\4b4f-gzG/e6h8e?K5f6)4h7lt"));
-    }
-
-    public static String cfr_renamed_12049(byte arg0) {
-        if (-1 == arg0) {
-            return sprfkba.cfr_renamed_9(",-\u0016\u0006\u0007$\u000b,\u0007&");
-        }
-        if (0 == arg0) {
-            return "False";
-        }
-        if (1 == arg0) {
-            return "True";
-        }
-        return spryoy.cfr_renamed_9("\u000fg1g5~4)\u0014|6e;k6l\u0018f5ez\u007f;e/lt");
-    }
+   public static String spr_uFE34__u2503_/* $VF was: spr︴┃ */(byte i) {
+      if (-1 == i) {
+         return sprfkba.spr_u2156__u201C_/* $VF was: spr⅖“ */(",-\u0016\u0006\u0007$\u000b,\u0007&");
+      } else if (0 == i) {
+         return "False";
+      } else {
+         return 1 == i ? "True" : spryoy.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u000fg1g5~4)\u0014|6e;k6l\u0018f5ez\u007f;e/lt");
+      }
+   }
 }
-

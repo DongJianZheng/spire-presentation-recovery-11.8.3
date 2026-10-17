@@ -1,27 +1,5 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprdjk;
-import com.spire.presentation.packages.spreai;
-import com.spire.presentation.packages.sprjcf;
-import com.spire.presentation.packages.sprjgk;
-import com.spire.presentation.packages.sprjmf;
-import com.spire.presentation.packages.sprjnn;
-import com.spire.presentation.packages.sprjpl;
-import com.spire.presentation.packages.sprjs;
-import com.spire.presentation.packages.sprnfl;
-import com.spire.presentation.packages.sprnkj;
-import com.spire.presentation.packages.sprobi;
-import com.spire.presentation.packages.sprov;
-import com.spire.presentation.packages.sprril;
-import com.spire.presentation.packages.sprrnj;
-import com.spire.presentation.packages.sprsfk;
-import com.spire.presentation.packages.spruek;
-import com.spire.presentation.packages.sprwpj;
-import com.spire.presentation.packages.spryye;
-import com.spire.presentation.packages.sprzgl;
 import java.security.InvalidAlgorithmParameterException;
 import java.security.InvalidKeyException;
 import java.security.Key;
@@ -30,119 +8,138 @@ import java.security.PublicKey;
 import java.security.SecureRandom;
 import java.security.spec.AlgorithmParameterSpec;
 
-public class sprnmj
-extends sprjmf {
-    private spreai cfr_renamed_1;
-    private sprov cfr_renamed_2;
-    private byte[] cfr_renamed_3;
+public class sprnmj extends sprjmf {
+   private spreai spr_u2026_;
+   private sprov spr_u203C_;
+   private byte[] spr_u201D_;
 
-    @Override
-    public byte[] cfr_renamed_5696() {
-        return this.cfr_renamed_3;
-    }
+   @Override
+   public byte[] spr_u257D__u222F_/* $VF was: spr╽∯ */() {
+      return this.spr_u201D_;
+   }
 
-    public sprnmj(String arg0) {
-        super(sprjcf.cfr_renamed_5159("com.spire.psmodel.security.emulate.oracle") ? sprjnn.cfr_renamed_9("\"\u001b2") : arg0, null);
-    }
+   public sprnmj(String s) {
+      super(sprjcf.spr_u2042__u222D_/* $VF was: spr⁂∭ */("com.spire.psmodel.security.emulate.oracle") ? sprjnn.spr_u2156__u201C_/* $VF was: spr⅖“ */("\"\u001b2") : s, null);
+   }
 
-    private /* synthetic */ sprov cfr_renamed_9426(String arg0) throws InvalidKeyException {
-        if (!this.cfr_renamed_112.equals(sprjpl.cfr_renamed_9("\u000bI\u001b")) && !this.cfr_renamed_112.startsWith(arg0)) {
-            throw new InvalidKeyException(new StringBuilder().insert(0, sprjnn.cfr_renamed_9("6\u0014>\n/\b0\n-\u0013>\u000e:Z4\u001f&Z9\u0015-Z")).append(this.cfr_renamed_112).toString());
-        }
-        if (this.cfr_renamed_112.indexOf(85) > 0) {
-            if (arg0.startsWith("X448")) {
-                return new sprnfl(new sprril());
-            }
-            return new sprnfl(new sprzgl());
-        }
-        if (arg0.startsWith("X448")) {
-            return new sprril();
-        }
-        return new sprzgl();
-    }
+   @Override
+   public void spr_u2326__u222F_/* $VF was: spr⌦∯ */(Key key, AlgorithmParameterSpec algorithmparameterspec, SecureRandom securerandom) throws InvalidKeyException, InvalidAlgorithmParameterException {
+      if (!(key instanceof PrivateKey)) {
+         throw new InvalidKeyException(sprjpl.spr_u2156__u201C_/* $VF was: spr⅖“ */("}!d%l'hsU\u0017Esf6ts\u007f6|&d!h7"));
+      }
 
-    /*
-     * Enabled force condition propagation
-     * Lifted jumps to return sites
-     */
-    @Override
-    public void cfr_renamed_5691(Key arg0, AlgorithmParameterSpec arg1, SecureRandom arg2) throws InvalidKeyException, InvalidAlgorithmParameterException {
-        sprnmj sprnmj2;
-        sprnmj sprnmj3;
-        if (!(arg0 instanceof PrivateKey)) {
-            throw new InvalidKeyException(sprjpl.cfr_renamed_9("}!d%l'hsU\u0017Esf6ts\u007f6|&d!h7"));
-        }
-        spryye spryye2 = sprnkj.cfr_renamed_1220((PrivateKey)arg0);
-        if (spryye2 instanceof spruek) {
-            sprnmj sprnmj4 = this;
-            sprnmj3 = sprnmj4;
-            sprnmj4.cfr_renamed_2 = sprnmj4.cfr_renamed_9426("X25519");
-        } else {
-            if (!(spryye2 instanceof sprsfk)) throw new IllegalStateException(sprjnn.cfr_renamed_9("*\u0014,\u000f/\n0\b+\u001f;Z/\b6\f>\u000e:Z4\u001f&Z+\u0003/\u001f"));
-            sprnmj sprnmj5 = this;
-            sprnmj3 = sprnmj5;
-            sprnmj5.cfr_renamed_2 = sprnmj5.cfr_renamed_9426("X448");
-        }
-        sprnmj3.cfr_renamed_4 = null;
-        if (arg1 instanceof spreai) {
-            if (this.cfr_renamed_112.indexOf(85) < 0) {
-                throw new InvalidAlgorithmParameterException(sprjpl.cfr_renamed_9("2j!h6`6c'-2a4b!d'e>-=b'-\u0017E\u0006-1l h7"));
-            }
-            this.cfr_renamed_1 = (spreai)arg1;
-            sprnmj sprnmj6 = this;
-            sprnmj6.cfr_renamed_4 = sprnmj6.cfr_renamed_1.cfr_renamed_4032();
-            sprnmj6.cfr_renamed_2.cfr_renamed_5692(new sprdjk(spryye2, ((sprrnj)this.cfr_renamed_1.cfr_renamed_2094()).cfr_renamed_9389(), ((sprwpj)this.cfr_renamed_1.cfr_renamed_2096()).cfr_renamed_9389()));
-            sprnmj2 = this;
-        } else if (arg1 != null) {
-            this.cfr_renamed_2.cfr_renamed_5692(spryye2);
-            if (!(arg1 instanceof sprobi)) throw new InvalidAlgorithmParameterException(sprjpl.cfr_renamed_9("&c8c<z=-\u0003l!l>h'h!^#h0"));
-            if (this.cfr_renamed_91 == null) {
-                throw new InvalidAlgorithmParameterException(sprjnn.cfr_renamed_9("\u00140Z\u0014>\u0019Z,\n:\u00196\u001c6\u001f;Z9\u0015-Z\n\t:\b\u0014\u001f&\u00131\u001d\u0012\u001b+\u001f-\u0013>\u0016\f\n:\u0019"));
-            }
-            this.cfr_renamed_4 = ((sprobi)arg1).cfr_renamed_4032();
-            sprnmj2 = this;
-        } else {
-            sprnmj sprnmj7 = this;
-            sprnmj2 = sprnmj7;
-            sprnmj7.cfr_renamed_2.cfr_renamed_5692(spryye2);
-        }
-        if (sprnmj2.cfr_renamed_91 == null || this.cfr_renamed_4 != null) return;
-        this.cfr_renamed_4 = new byte[0];
-    }
+      spryye spryye;
+      sprnmj sprnmj;
+      if ((spryye = sprnkj.spr_u222B__u2046_/* $VF was: spr∫⁆ */((PrivateKey)key)) instanceof spruek) {
+         sprnmj = this;
+         this.spr_u203C_ = this.spr_u2030__u2444_/* $VF was: spr‰⑄ */("X25519");
+      } else {
+         if (!(spryye instanceof sprsfk)) {
+            throw new IllegalStateException(sprjnn.spr_u2156__u201C_/* $VF was: spr⅖“ */("*\u0014,\u000f/\n0\b+\u001f;Z/\b6\f>\u000e:Z4\u001f&Z+\u0003/\u001f"));
+         }
 
-    @Override
-    public Key engineDoPhase(Key arg0, boolean arg1) throws InvalidKeyException, IllegalStateException {
-        if (!(arg0 instanceof PublicKey)) {
-            throw new InvalidKeyException(sprjnn.cfr_renamed_9("\n*\u00183\u0013<Z\u0007>\u0017Z4\u001f&Z-\u001f.\u000f6\b:\u001e"));
-        }
-        if (this.cfr_renamed_2 == null) {
-            throw new IllegalStateException(new StringBuilder().insert(0, this.cfr_renamed_112).append(sprjpl.cfr_renamed_9("sc<ysd=d'd2a:~6i}")).toString());
-        }
-        if (!arg1) {
-            throw new IllegalStateException(new StringBuilder().insert(0, this.cfr_renamed_112).append(sprjnn.cfr_renamed_9("Z<\u001b1Z0\u00143\u0003\u007f\u0018:Z=\u001f+\r:\u001f1Z+\r0Z/\u001b-\u000e6\u001f,T")).toString());
-        }
-        spryye spryye2 = sprnkj.cfr_renamed_1216((PublicKey)arg0);
-        sprnmj sprnmj2 = this;
-        sprnmj2.cfr_renamed_3 = new byte[sprnmj2.cfr_renamed_2.cfr_renamed_8005()];
-        if (sprnmj2.cfr_renamed_1 != null) {
-            this.cfr_renamed_2.cfr_renamed_8006(new sprjgk(spryye2, ((sprwpj)this.cfr_renamed_1.cfr_renamed_9200()).cfr_renamed_9389()), this.cfr_renamed_3, 0);
-        } else {
-            this.cfr_renamed_2.cfr_renamed_8006(spryye2, this.cfr_renamed_3, 0);
-        }
-        return null;
-    }
+         sprnmj = this;
+         this.spr_u203C_ = this.spr_u2030__u2444_/* $VF was: spr‰⑄ */("X448");
+      }
 
-    public sprnmj(String arg0, sprjs arg1) {
-        sprjs sprjs2;
-        String string;
-        if (sprjcf.cfr_renamed_5159("com.spire.psmodel.security.emulate.oracle")) {
-            string = sprjpl.cfr_renamed_9("\u000bI\u001b");
-            sprjs2 = arg1;
-        } else {
-            string = arg0;
-            sprjs2 = arg1;
-        }
-        super(string, sprjs2);
-    }
+      sprnmj.spr_u2031_ = null;
+      if (algorithmparameterspec instanceof spreai) {
+         if (this.spr_u00B6_.indexOf(85) < 0) {
+            throw new InvalidAlgorithmParameterException(sprjpl.spr_u2156__u201C_/* $VF was: spr⅖“ */("2j!h6`6c'-2a4b!d'e>-=b'-\u0017E\u0006-1l h7"));
+         }
+
+         this.spr_u2026_ = (spreai)algorithmparameterspec;
+         this.spr_u2031_ = this.spr_u2026_.spr_u2578__u222B_/* $VF was: spr╸∫ */();
+         this.spr_u203C_
+            .spr_u2547__u2013_/* $VF was: spr╇– */(
+               new sprdjk(
+                  spryye,
+                  ((sprrnj)this.spr_u2026_.spr_u251D__uFEFF__u2014_/* $VF was: spr┝﻿— */()).spr_u2158__u233C_/* $VF was: spr⅘⌼ */(),
+                  ((sprwpj)this.spr_u2026_.spr_u2541__uFEFF__u2014_/* $VF was: spr╁﻿— */()).spr_u2158__u233C_/* $VF was: spr⅘⌼ */()
+               )
+            );
+         sprnmj = this;
+      } else if (algorithmparameterspec != null) {
+         this.spr_u203C_.spr_u2547__u2013_/* $VF was: spr╇– */(spryye);
+         if (!(algorithmparameterspec instanceof sprobi)) {
+            throw new InvalidAlgorithmParameterException(sprjpl.spr_u2156__u201C_/* $VF was: spr⅖“ */("&c8c<z=-\u0003l!l>h'h!^#h0"));
+         }
+
+         if (this.spr_u2018_ == null) {
+            throw new InvalidAlgorithmParameterException(
+               sprjnn.spr_u2156__u201C_/* $VF was: spr⅖“ */(
+                  "\u00140Z\u0014>\u0019Z,\n:\u00196\u001c6\u001f;Z9\u0015-Z\n\t:\b\u0014\u001f&\u00131\u001d\u0012\u001b+\u001f-\u0013>\u0016\f\n:\u0019"
+               )
+            );
+         }
+
+         this.spr_u2031_ = ((sprobi)algorithmparameterspec).spr_u2578__u222B_/* $VF was: spr╸∫ */();
+         sprnmj = this;
+      } else {
+         sprnmj = this;
+         this.spr_u203C_.spr_u2547__u2013_/* $VF was: spr╇– */(spryye);
+      }
+
+      if (sprnmj.spr_u2018_ != null && this.spr_u2031_ == null) {
+         byte[] abyte = new byte[0];
+         boolean flag = true;
+         this.spr_u2031_ = abyte;
+      }
+   }
+
+   @Override
+   public Key engineDoPhase(Key key, boolean i) throws InvalidKeyException, IllegalStateException {
+      if (!(key instanceof PublicKey)) {
+         throw new InvalidKeyException(sprjnn.spr_u2156__u201C_/* $VF was: spr⅖“ */("\n*\u00183\u0013<Z\u0007>\u0017Z4\u001f&Z-\u001f.\u000f6\b:\u001e"));
+      }
+
+      if (this.spr_u203C_ == null) {
+         throw new IllegalStateException(new StringBuilder().insert(0, this.spr_u00B6_).append(sprjpl.spr_u2156__u201C_/* $VF was: spr⅖“ */("sc<ysd=d'd2a:~6i}")).toString());
+      }
+
+      if (!i) {
+         throw new IllegalStateException(
+            new StringBuilder()
+               .insert(0, this.spr_u00B6_)
+               .append(sprjnn.spr_u2156__u201C_/* $VF was: spr⅖“ */("Z<\u001b1Z0\u00143\u0003\u007f\u0018:Z=\u001f+\r:\u001f1Z+\r0Z/\u001b-\u000e6\u001f,T"))
+               .toString()
+         );
+      }
+
+      spryye spryye = sprnkj.spr_u215A__u2046_/* $VF was: spr⅚⁆ */((PublicKey)key);
+      byte[] abyte = new byte[this.spr_u203C_.spr_u252B__u2013_/* $VF was: spr┫– */()];
+      boolean flag = true;
+      this.spr_u201D_ = abyte;
+      if (this.spr_u2026_ != null) {
+         this.spr_u203C_.spr_u2540__u2013_/* $VF was: spr╀– */(new sprjgk(spryye, ((sprwpj)this.spr_u2026_.spr_u2109__u233C_/* $VF was: spr℉⌼ */()).spr_u2158__u233C_/* $VF was: spr⅘⌼ */()), this.spr_u201D_, 0);
+      } else {
+         this.spr_u203C_.spr_u2540__u2013_/* $VF was: spr╀– */(spryye, this.spr_u201D_, 0);
+      }
+
+      return null;
+   }
+
+   public sprnmj(String s, sprjs sprjs) {
+      String s1;
+      sprjs sprjsx;
+      if (sprjcf.spr_u2042__u222D_/* $VF was: spr⁂∭ */("com.spire.psmodel.security.emulate.oracle")) {
+         s1 = sprjpl.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u000bI\u001b");
+         sprjsx = sprjs;
+      } else {
+         s1 = s;
+         sprjsx = sprjs;
+      }
+
+      super(s1, sprjsx);
+   }
+
+   private sprov spr_u2030__u2444_(String arg0) throws InvalidKeyException {
+      if (!this.spr_u00B6_.equals(sprjpl.spr_u2156__u201C_("\u000bI\u001b")) && !this.spr_u00B6_.startsWith(arg0)) {
+         throw new InvalidKeyException((new StringBuilder()).insert(0, sprjnn.spr_u2156__u201C_("6\u0014>\n/\b0\n-\u0013>\u000e:Z4\u001f&Z9\u0015-Z")).append(this.spr_u00B6_).toString());
+      } else if (this.spr_u00B6_.indexOf(85) > 0) {
+         return arg0.startsWith("X448") ? new sprnfl(new sprril()) : new sprnfl(new sprzgl());
+      } else {
+         return (sprov)(arg0.startsWith("X448") ? new sprril() : new sprzgl());
+      }
+   }
 }
-

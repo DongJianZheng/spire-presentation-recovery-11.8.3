@@ -1,48 +1,39 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprgw;
-import com.spire.presentation.packages.sprhdf;
-import com.spire.presentation.packages.sprsxy;
 import java.math.BigInteger;
 import java.security.SecureRandom;
 
-public class sprxlk
-implements sprgw {
-    private BigInteger cfr_renamed_2;
-    private SecureRandom cfr_renamed_3;
-    private static final BigInteger cfr_renamed_4 = BigInteger.valueOf(0L);
+public class sprxlk implements sprgw {
+   private BigInteger spr_u203C_;
+   private SecureRandom spr_u201D_;
+   private static final BigInteger spr_u2031_ = BigInteger.valueOf(0L);
 
-    @Override
-    public BigInteger cfr_renamed_3208() {
-        BigInteger bigInteger;
-        int n = this.cfr_renamed_2.bitLength();
-        while ((bigInteger = sprhdf.cfr_renamed_5230(n, this.cfr_renamed_3)).equals(cfr_renamed_4) || bigInteger.compareTo(this.cfr_renamed_2) >= 0) {
-        }
-        return bigInteger;
-    }
+   @Override
+   public BigInteger spr_u2556_/* $VF was: spr╖ */() {
+      int i = this.spr_u203C_.bitLength();
 
-    /*
-     * WARNING - void declaration
-     */
-    @Override
-    public void cfr_renamed_3214(BigInteger bigInteger, SecureRandom secureRandom) {
-        void arg0;
-        sprxlk sprxlk2 = this;
-        sprxlk2.cfr_renamed_2 = arg0;
-        sprxlk2.cfr_renamed_3 = secureRandom;
-    }
+      BigInteger biginteger;
+      do {
+         while ((biginteger = sprhdf.spr_u203B__u222D_/* $VF was: spr※∭ */(i, this.spr_u201D_)).equals(spr_u2031_)) {
+         }
+      } while (biginteger.compareTo(this.spr_u203C_) >= 0);
 
-    @Override
-    public void cfr_renamed_2420(BigInteger arg0, BigInteger arg1, byte[] arg2) {
-        throw new IllegalStateException(sprsxy.cfr_renamed_9("pZZX^^VEQ\nQEK\nL_OZPXKO["));
-    }
+      return biginteger;
+   }
 
-    @Override
-    public boolean cfr_renamed_3209() {
-        return false;
-    }
+   @Override
+   public void spr_u2556__uFEFF__u2014_/* $VF was: spr╖﻿— */(BigInteger biginteger, SecureRandom securerandom) {
+      this.spr_u203C_ = biginteger;
+      this.spr_u201D_ = securerandom;
+   }
+
+   @Override
+   public void spr_u2532__uFEFF__u2014_/* $VF was: spr┲﻿— */(BigInteger biginteger, BigInteger biginteger1, byte[] abyte) {
+      throw new IllegalStateException(sprsxy.spr_u2156__u201C_/* $VF was: spr⅖“ */("pZZX^^VEQ\nQEK\nL_OZPXKO["));
+   }
+
+   @Override
+   public boolean spr_u2446__uFEFF__u2014_/* $VF was: spr⑆﻿— */() {
+      return false;
+   }
 }
-

@@ -1,421 +1,321 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
 import com.spire.presentation.charts.entity.ChartRotationThreeD;
-import com.spire.presentation.packages.spragf;
-import com.spire.presentation.packages.sprbhi;
-import com.spire.presentation.packages.sprdcf;
-import com.spire.presentation.packages.sprfcf;
-import com.spire.presentation.packages.sprjef;
-import com.spire.presentation.packages.sprnaf;
-import com.spire.presentation.packages.sprtbf;
-import com.spire.presentation.packages.sprvwe;
 import java.security.SecureRandom;
-import java.util.Random;
 import java.util.Vector;
 
-public class sprbbf
-extends sprtbf {
-    private boolean cfr_renamed_0;
-    private int[] cfr_renamed_1;
-    private int cfr_renamed_2;
-    private boolean cfr_renamed_3;
-    public spragf[] cfr_renamed_4;
+public class sprbbf extends sprtbf {
+   private boolean spr_u2020_;
+   private int[] spr_u2026_;
+   private int spr_u203C_;
+   private boolean spr_u201D_ = false;
+   public spragf[] spr_u2031_;
 
-    public boolean cfr_renamed_1024() {
-        return this.cfr_renamed_3;
-    }
-
-    public int[] cfr_renamed_1033() throws RuntimeException {
-        if (!this.cfr_renamed_0) {
-            throw new RuntimeException();
-        }
-        int[] nArray = new int[3];
-        System.arraycopy(this.cfr_renamed_1, 0, nArray, 0, 3);
-        return nArray;
-    }
-
-    private /* synthetic */ boolean cfr_renamed_1015() {
-        int n;
-        boolean bl = false;
-        int n2 = 0;
-        this.cfr_renamed_1 = (int[])new spragf(this.cfr_renamed_3 + 1);
-        this.cfr_renamed_1.cfr_renamed_949(0);
-        this.cfr_renamed_1.cfr_renamed_949(this.cfr_renamed_3 ? 1 : 0);
-        int n3 = n = 1;
-        while (n3 <= this.cfr_renamed_3 - 3 && !bl) {
-            int n4 = n;
-            this.cfr_renamed_1.cfr_renamed_949(n4);
-            int n5 = n4 + 1;
-            while (n5 <= this.cfr_renamed_3 - 2 && !bl) {
-                int n6;
-                int n7 = n6;
-                this.cfr_renamed_1.cfr_renamed_949(n7);
-                int n8 = n7 + 1;
-                while (n8 <= this.cfr_renamed_3 - 1 && !bl) {
-                    int n9;
-                    boolean bl2;
-                    int n10;
-                    sprbbf sprbbf2 = this;
-                    sprbbf2.cfr_renamed_1.cfr_renamed_949(n10);
-                    if (sprbbf2.cfr_renamed_3 & true) {
-                        bl2 = true;
-                        n9 = n;
-                    } else {
-                        bl2 = false;
-                        n9 = n;
-                    }
-                    if (bl2 | (n9 & 1) != 0 | (n6 & 1) != 0 | (n10 & 1) != 0) {
-                        ++n2;
-                        bl = this.cfr_renamed_1.cfr_renamed_1000();
-                        if (bl) {
-                            sprbbf sprbbf3 = this;
-                            sprbbf3.cfr_renamed_0 = true;
-                            sprbbf3.cfr_renamed_1[0] = n;
-                            sprbbf3.cfr_renamed_1[1] = n6;
-                            sprbbf3.cfr_renamed_1[2] = n10;
-                            return bl;
-                        }
-                    }
-                    this.cfr_renamed_1.cfr_renamed_965(n10++);
-                    n8 = n10;
-                }
-                this.cfr_renamed_1.cfr_renamed_965(n6++);
-                n5 = n6;
-            }
-            this.cfr_renamed_1.cfr_renamed_965(n++);
-            n3 = n;
-        }
-        return bl;
-    }
-
-    public void cfr_renamed_1013() {
-        if (this.cfr_renamed_1014()) {
-            return;
-        }
-        if (this.cfr_renamed_1015()) {
-            return;
-        }
-        this.cfr_renamed_1016();
-    }
-
-    private /* synthetic */ boolean cfr_renamed_1016() {
-        boolean bl = false;
-        sprbbf sprbbf2 = this;
-        this.cfr_renamed_1 = (int[])new spragf(this.cfr_renamed_3 + 1);
-        int n = 0;
-        while (!bl) {
-            sprbbf sprbbf3 = this;
-            ++n;
-            sprbbf3.cfr_renamed_1.cfr_renamed_988();
-            sprbbf sprbbf4 = this;
-            sprbbf3.cfr_renamed_1.cfr_renamed_949(sprbbf4.cfr_renamed_3 ? 1 : 0);
-            sprbbf4.cfr_renamed_1.cfr_renamed_949(0);
-            if (!sprbbf3.cfr_renamed_1.cfr_renamed_1000()) continue;
-            bl = true;
+   private boolean spr_u2595__u2020_/* $VF was: spr▕† */() {
+      super.spr_u2026_ = new spragf(super.spr_u201D_ + 1);
+      int i = 0;
+      while (true) {
+         i++;
+         super.spr_u2026_.spr_u3180__u2020_/* $VF was: sprㆀ† */();
+         super.spr_u2026_.spr_u233A__u2046_/* $VF was: spr⌺⁆ */(super.spr_u201D_);
+         super.spr_u2026_.spr_u233A__u2046_/* $VF was: spr⌺⁆ */(0);
+         if (super.spr_u2026_.spr_u232D__u2042_/* $VF was: spr⌭⁂ */()) {
             return true;
-        }
-        return bl;
-    }
+         }
+      }
+   }
 
-    public spragf cfr_renamed_1034(int arg0) {
-        return new spragf(this.cfr_renamed_4[arg0]);
-    }
+   private boolean spr_u00A9__u2020_/* spr©† */() {
+      boolean found = false;
+      int attempts = 0;
+      super.spr_u2026_ = new spragf(super.spr_u201D_ + 1);
+      super.spr_u2026_.spr_u233A__u2046_(0);
+      super.spr_u2026_.spr_u233A__u2046_(super.spr_u201D_);
+      for (int i = 1; i < super.spr_u201D_ && !found; ++i) {
+         super.spr_u2026_.spr_u233A__u2046_(i);
+         ++attempts;
+         found = super.spr_u2026_.spr_u232D__u2042_();
+         if (found) {
+            this.spr_u201D_ = true;
+            this.spr_u203C_ = i;
+            return found;
+         }
+         super.spr_u2026_.spr_u224B__u2046_(i);
+         found = super.spr_u2026_.spr_u232D__u2042_();
+      }
+      return found;
+   }
 
-    @Override
-    public sprdcf cfr_renamed_5512(spragf arg0) {
-        int n;
-        sprnaf sprnaf2 = new sprnaf(arg0, this);
-        int n2 = n = sprnaf2.cfr_renamed_813();
-        while (n2 > 1) {
-            sprnaf sprnaf3;
-            int n3;
-            do {
-                int n4;
-                sprbbf sprbbf2 = this;
-                sprvwe sprvwe2 = new sprvwe(sprbbf2, (Random)sprbbf2.cfr_renamed_4);
-                sprnaf sprnaf4 = new sprnaf(2, sprvwe.cfr_renamed_5513(this));
-                sprnaf4.cfr_renamed_5514(1, sprvwe2);
-                sprnaf sprnaf5 = new sprnaf(sprnaf4);
-                int n5 = n4 = 1;
-                while (n5 <= this.cfr_renamed_3 - 1) {
-                    sprnaf sprnaf6 = sprnaf5;
-                    sprnaf5 = sprnaf6.cfr_renamed_5515(sprnaf6, sprnaf2);
-                    sprnaf5 = sprnaf5.cfr_renamed_5516(sprnaf4);
-                    n5 = ++n4;
-                }
-                sprnaf3 = sprnaf5.cfr_renamed_5517(sprnaf2);
-                n3 = sprnaf3.cfr_renamed_813();
-                n = sprnaf2.cfr_renamed_813();
-            } while (n3 == 0 || n3 == n);
-            n2 = n = (n3 << 1 > n ? sprnaf2.cfr_renamed_5518(sprnaf3) : new sprnaf(sprnaf3)).cfr_renamed_813();
-        }
-        return sprnaf2.cfr_renamed_1032(0);
-    }
-
-    /*
-     * WARNING - void declaration
-     */
-    public sprbbf(int n, SecureRandom secureRandom) {
-        void arg0;
-        void arg1;
-        sprbbf sprbbf2 = this;
-        super((SecureRandom)arg1);
-        this.cfr_renamed_3 = false;
-        sprbbf2.cfr_renamed_0 = false;
-        sprbbf2.cfr_renamed_1 = new int[3];
-        if (n < 3) {
-            throw new IllegalArgumentException(ChartRotationThreeD.cfr_renamed_9("T\u0007RRLS\u001fEZ\u0007^S\u001fKZFLS\u001f\u0014"));
-        }
-        sprbbf sprbbf3 = this;
-        sprbbf3.cfr_renamed_3 = arg0;
-        sprbbf3.cfr_renamed_1025();
-        sprbbf3.cfr_renamed_809();
-        sprbbf sprbbf4 = this;
-        sprbbf3.cfr_renamed_2 = (int)new Vector();
-        sprbbf3.cfr_renamed_0 = new Vector();
-    }
-
-    /*
-     * WARNING - void declaration
-     */
-    public sprbbf(int n, SecureRandom secureRandom, boolean bl) {
-        sprbbf sprbbf2;
-        void arg2;
-        void arg0;
-        void arg1;
-        sprbbf sprbbf3 = this;
-        super((SecureRandom)arg1);
-        this.cfr_renamed_3 = false;
-        sprbbf3.cfr_renamed_0 = false;
-        sprbbf3.cfr_renamed_1 = new int[3];
-        if (n < 3) {
-            throw new IllegalArgumentException(sprbhi.cfr_renamed_9("l@j\u0015t\u0014'\u0002b@f\u0014'\fb\u0001t\u0014'S"));
-        }
-        this.cfr_renamed_3 = arg0;
-        if (arg2 != false) {
-            sprbbf sprbbf4 = this;
-            sprbbf2 = sprbbf4;
-            sprbbf4.cfr_renamed_1025();
-        } else {
-            sprbbf sprbbf5 = this;
-            sprbbf2 = sprbbf5;
-            sprbbf5.cfr_renamed_1013();
-        }
-        sprbbf2.cfr_renamed_809();
-        sprbbf sprbbf6 = this;
-        sprbbf6.cfr_renamed_2 = (int)new Vector();
-        sprbbf6.cfr_renamed_0 = new Vector();
-    }
-
-    public int cfr_renamed_1018() throws RuntimeException {
-        if (!this.cfr_renamed_3) {
-            throw new RuntimeException();
-        }
-        return this.cfr_renamed_2;
-    }
-
-    @Override
-    public void cfr_renamed_1025() {
-        if (this.cfr_renamed_1014()) {
-            return;
-        }
-        if (this.cfr_renamed_1015()) {
-            return;
-        }
-        this.cfr_renamed_1016();
-    }
-
-    @Override
-    public void cfr_renamed_5519(sprtbf arg0) {
-        sprdcf[] sprdcfArray;
-        sprdcf[] sprdcfArray2;
-        sprdcf sprdcf2;
-        int n;
-        if (this.cfr_renamed_3 != arg0.cfr_renamed_3) {
-            throw new IllegalArgumentException(ChartRotationThreeD.cfr_renamed_9("`y\u0015QwPKFIPJVFSaVBSC\u0011DPJORKB|h}j^SMNG\u001d\u001fe\u000e\u0007WFL\u0007^\u0007[NYAZUZIK\u0007[BXUZB\u001fFQC\u001fSWRL\u0007\\FQIPS\u001fEZ\u0007\\HIBMSZC\u001fSP\u0006"));
-        }
-        if (arg0 instanceof sprjef) {
-            arg0.cfr_renamed_5519(this);
-            return;
-        }
-        spragf[] spragfArray = new spragf[this.cfr_renamed_3];
-        int n2 = n = 0;
-        while (n2 < this.cfr_renamed_3) {
-            spragfArray[n++] = new spragf(this.cfr_renamed_3 ? 1 : 0);
-            n2 = n;
-        }
-        while ((sprdcf2 = arg0.cfr_renamed_5512((spragf)this.cfr_renamed_1)).cfr_renamed_805()) {
-        }
-        sprbbf sprbbf2 = this;
-        if (sprdcf2 instanceof sprfcf) {
-            sprfcf[] sprfcfArray = new sprfcf[sprbbf2.cfr_renamed_3];
-            sprdcfArray2 = sprfcfArray;
-            sprfcfArray[this.cfr_renamed_3 - 1] = sprfcf.cfr_renamed_5520((sprjef)arg0);
-            sprdcfArray = sprdcfArray2;
-        } else {
-            sprvwe[] sprvweArray = new sprvwe[sprbbf2.cfr_renamed_3];
-            sprdcfArray2 = sprvweArray;
-            sprvweArray[this.cfr_renamed_3 - 1] = sprvwe.cfr_renamed_5521((sprbbf)arg0);
-            sprdcfArray = sprdcfArray2;
-        }
-        sprdcfArray[this.cfr_renamed_3 - 2] = sprdcf2;
-        int n3 = n = this.cfr_renamed_3 - 3;
-        while (n3 >= 0) {
-            sprdcfArray2[--n] = (sprdcf)sprdcfArray2[n + 1].cfr_renamed_5494(sprdcf2);
-            n3 = n;
-        }
-        if (arg0 instanceof sprjef) {
-            int n4 = n = 0;
-            while (n4 < this.cfr_renamed_3) {
-                int n5;
-                int n6 = n5 = 0;
-                while (n6 < this.cfr_renamed_3) {
-                    if (sprdcfArray2[n].cfr_renamed_1012(this.cfr_renamed_3 - n5 - 1)) {
-                        spragfArray[this.cfr_renamed_3 - n5 - 1].cfr_renamed_949(this.cfr_renamed_3 - n - 1);
-                    }
-                    n6 = ++n5;
-                }
-                n4 = ++n;
+   private boolean spr_uFE34__u2020_/* spr︴† */() {
+      boolean found = false;
+      int attempts = 0;
+      super.spr_u2026_ = new spragf(super.spr_u201D_ + 1);
+      super.spr_u2026_.spr_u233A__u2046_(0);
+      super.spr_u2026_.spr_u233A__u2046_(super.spr_u201D_);
+      for (int i = 1; i <= super.spr_u201D_ - 3 && !found; ++i) {
+         super.spr_u2026_.spr_u233A__u2046_(i);
+         for (int j = i + 1; j <= super.spr_u201D_ - 2 && !found; ++j) {
+            super.spr_u2026_.spr_u233A__u2046_(j);
+            for (int k = j + 1; k <= super.spr_u201D_ - 1 && !found; ++k) {
+               super.spr_u2026_.spr_u233A__u2046_(k);
+               if (((super.spr_u201D_ & 1) != 0) | ((i & 1) != 0) | ((j & 1) != 0) | ((k & 1) != 0)) {
+                  ++attempts;
+                  found = super.spr_u2026_.spr_u232D__u2042_();
+                  if (found) {
+                     this.spr_u2020_ = true;
+                     this.spr_u2026_[0] = i;
+                     this.spr_u2026_[1] = j;
+                     this.spr_u2026_[2] = k;
+                     return found;
+                  }
+               }
+               super.spr_u2026_.spr_u224B__u2046_(k);
             }
-        } else {
-            int n7 = n = 0;
-            while (n7 < this.cfr_renamed_3) {
-                int n8;
-                int n9 = n8 = 0;
-                while (n9 < this.cfr_renamed_3) {
-                    if (sprdcfArray2[n].cfr_renamed_1012(n8)) {
-                        spragfArray[this.cfr_renamed_3 - n8 - 1].cfr_renamed_949(this.cfr_renamed_3 - n - 1);
-                    }
-                    n9 = ++n8;
-                }
-                n7 = ++n;
-            }
-        }
-        sprbbf sprbbf3 = this;
-        sprbbf3.cfr_renamed_2.addElement(arg0);
-        sprbbf3.cfr_renamed_0.addElement(spragfArray);
-        sprtbf sprtbf2 = arg0;
-        sprtbf2.cfr_renamed_2.addElement(this);
-        sprtbf2.cfr_renamed_0.addElement(this.cfr_renamed_5522(spragfArray));
-    }
+            super.spr_u2026_.spr_u224B__u2046_(j);
+         }
+         super.spr_u2026_.spr_u224B__u2046_(i);
+      }
+      return found;
+   }
 
-    private /* synthetic */ boolean cfr_renamed_1014() {
-        int n;
-        boolean bl = false;
-        int n2 = 0;
-        this.cfr_renamed_1 = (int[])new spragf(this.cfr_renamed_3 + 1);
-        this.cfr_renamed_1.cfr_renamed_949(0);
-        this.cfr_renamed_1.cfr_renamed_949(this.cfr_renamed_3 ? 1 : 0);
-        int n3 = n = 1;
-        while (n3 < this.cfr_renamed_3 && !bl) {
-            sprbbf sprbbf2 = this;
-            sprbbf2.cfr_renamed_1.cfr_renamed_949(n);
-            ++n2;
-            bl = sprbbf2.cfr_renamed_1.cfr_renamed_1000();
-            if (bl) {
-                sprbbf sprbbf3 = this;
-                sprbbf3.cfr_renamed_3 = true;
-                sprbbf3.cfr_renamed_2 = n;
-                return bl;
+   private void spr_u2121__u2021_/* spr℡‡ */() {
+      spragf[] basis = new spragf[super.spr_u201D_ - 1];
+      this.spr_u2031_ = new spragf[super.spr_u201D_];
+      for (int i = 0; i < this.spr_u2031_.length; ++i) {
+         this.spr_u2031_[i] = new spragf(super.spr_u201D_, sprbhi.spr_u2156__u201C_("]%U/"));
+      }
+      for (int i = 0; i < super.spr_u201D_ - 1; ++i) {
+         basis[i] = new spragf(1, ChartRotationThreeD.spr_u2156__u201C_("hqb"))
+            .spr_u252A__u2021_(super.spr_u201D_ + i).spr_u252A__u222D_(super.spr_u2026_);
+      }
+      for (int i = 1; i <= Math.abs(super.spr_u201D_ >> 1); ++i) {
+         for (int j = 1; j <= super.spr_u201D_; ++j) {
+            if (basis[super.spr_u201D_ - (i << 1)].spr_u2444__u2020_(super.spr_u201D_ - j)) {
+               this.spr_u2031_[j - 1].spr_u233A__u2046_(super.spr_u201D_ - i);
             }
-            sprbbf sprbbf4 = this;
-            sprbbf4.cfr_renamed_1.cfr_renamed_965(n);
-            bl = sprbbf4.cfr_renamed_1.cfr_renamed_1000();
-            n3 = ++n;
-        }
-        return bl;
-    }
+         }
+      }
+      for (int i = Math.abs(super.spr_u201D_ >> 1) + 1; i <= super.spr_u201D_; ++i) {
+         this.spr_u2031_[(i << 1) - super.spr_u201D_ - 1].spr_u233A__u2046_(super.spr_u201D_ - i);
+      }
+   }
 
-    public boolean cfr_renamed_1017() {
-        return this.cfr_renamed_0;
-    }
+   public boolean spr_u257A__u2020_/* $VF was: spr╺† */() {
+      return this.spr_u201D_;
+   }
 
-    private /* synthetic */ void cfr_renamed_809() {
-        int n;
-        spragf[] spragfArray = new spragf[this.cfr_renamed_3 - 1];
-        this.cfr_renamed_4 = new spragf[this.cfr_renamed_3];
-        int n2 = n = 0;
-        while (n2 < this.cfr_renamed_4.length) {
-            this.cfr_renamed_4[n++] = new spragf(this.cfr_renamed_3 ? 1 : 0, sprbhi.cfr_renamed_9("]%U/"));
-            n2 = n;
-        }
-        int n3 = n = 0;
-        while (n3 < this.cfr_renamed_3 - 1) {
-            int n4 = n++;
-            spragfArray[n4] = new spragf(1, ChartRotationThreeD.cfr_renamed_9("hqb")).cfr_renamed_979(this.cfr_renamed_3 + n4).cfr_renamed_5497((spragf)this.cfr_renamed_1);
-            n3 = n;
-        }
-        int n5 = n = 1;
-        while (n5 <= Math.abs(this.cfr_renamed_3 >> 1)) {
-            int n6;
-            int n7 = n6 = 1;
-            while (n7 <= this.cfr_renamed_3) {
-                if (spragfArray[this.cfr_renamed_3 - (n << 1)].cfr_renamed_1012(this.cfr_renamed_3 - n6)) {
-                    this.cfr_renamed_4[n6 - 1].cfr_renamed_949(this.cfr_renamed_3 - n);
-                }
-                n7 = ++n6;
+   public int[] spr_u21C7__u2020_/* $VF was: spr⇇† */() throws RuntimeException {
+      if (!this.spr_u2020_) {
+         throw new RuntimeException();
+      }
+
+      int[] aint1 = new int[3];
+      boolean flag = true;
+      int[] aint = aint1;
+      System.arraycopy(this.spr_u2026_, 0, aint, 0, 3);
+      return aint;
+   }
+
+   public void spr_u2328__u2020_/* $VF was: spr⌨† */() {
+      if (!this.spr_u00A9__u2020_/* $VF was: spr©† */()) {
+         if (!this.spr_uFE34__u2020_/* $VF was: spr︴† */()) {
+            this.spr_u2595__u2020_/* $VF was: spr▕† */();
+         }
+      }
+   }
+
+   public spragf spr_u215E__u2021_/* $VF was: spr⅞‡ */(int i) {
+      return new spragf(this.spr_u2031_[i]);
+   }
+
+   @Override
+   public sprdcf spr_u2555__u222E_/* spr╕∮ */(spragf polynomial) {
+      sprnaf source = new sprnaf(polynomial, this);
+      int degree = source.spr_u2528_();
+      while (degree > 1) {
+         sprvwe randomElement = new sprvwe(this, super.spr_u2031_);
+         sprnaf factor = new sprnaf(2, sprvwe.spr_u250A__u222E_(this));
+         factor.spr_u251E__u222E_(1, randomElement);
+         sprnaf power = new sprnaf(factor);
+         for (int count = 1; count <= super.spr_u201D_ - 1; ++count) {
+            power = power.spr_u2579__u222E_(power, source).spr_u253C__u222D_(factor);
+         }
+         sprnaf remainder = power.spr_u251C__u222D_(source);
+         int remainderDegree = remainder.spr_u2528_();
+         degree = source.spr_u2528_();
+         if (remainderDegree == 0 || remainderDegree == degree) continue;
+         source = remainderDegree << 1 > degree ? source.spr_u2556__u222E_(remainder) : new sprnaf(remainder);
+         degree = source.spr_u2528_();
+      }
+      return source.spr_u2517__u2020_(0);
+   }
+
+   public sprbbf(int i, SecureRandom securerandom) {
+      super(securerandom);
+      this.spr_u2020_ = false;
+      int[] aint = new int[3];
+      boolean flag = true;
+      this.spr_u2026_ = aint;
+      if (i < 3) {
+         throw new IllegalArgumentException(ChartRotationThreeD.spr_u2156__u201C_/* $VF was: spr⅖“ */("T\u0007RRLS\u001fEZ\u0007^S\u001fKZFLS\u001f\u0014"));
+      }
+
+      super.spr_u201D_ = i;
+      this.spr_u2546__u2020_/* $VF was: spr╆† */();
+      this.spr_u2121__u2021_/* $VF was: spr℡‡ */();
+      super.spr_u203C_ = new Vector();
+      super.spr_u2020_ = new Vector();
+   }
+
+   public sprbbf(int i, SecureRandom securerandom, boolean j) {
+      super(securerandom);
+      this.spr_u2020_ = false;
+      int[] aint = new int[3];
+      boolean flag = true;
+      this.spr_u2026_ = aint;
+      if (i < 3) {
+         throw new IllegalArgumentException(sprbhi.spr_u2156__u201C_/* $VF was: spr⅖“ */("l@j\u0015t\u0014'\u0002b@f\u0014'\fb\u0001t\u0014'S"));
+      }
+
+      super.spr_u201D_ = i;
+      sprbbf sprbbf;
+      if (j) {
+         sprbbf = this;
+         this.spr_u2546__u2020_/* $VF was: spr╆† */();
+      } else {
+         sprbbf = this;
+         this.spr_u2328__u2020_/* $VF was: spr⌨† */();
+      }
+
+      sprbbf.spr_u2121__u2021_/* $VF was: spr℡‡ */();
+      super.spr_u203C_ = new Vector();
+      super.spr_u2020_ = new Vector();
+   }
+
+   public int spr_u2527__u2020_/* $VF was: spr┧† */() throws RuntimeException {
+      if (!this.spr_u201D_) {
+         throw new RuntimeException();
+      } else {
+         return this.spr_u203C_;
+      }
+   }
+
+   @Override
+   public void spr_u2546__u2020_/* $VF was: spr╆† */() {
+      if (!this.spr_u00A9__u2020_/* $VF was: spr©† */()) {
+         if (!this.spr_uFE34__u2020_/* $VF was: spr︴† */()) {
+            this.spr_u2595__u2020_/* $VF was: spr▕† */();
+         }
+      }
+   }
+
+   @Override
+   public void spr_u252A__u222E_/* $VF was: spr┪∮ */(sprtbf sprtbf) {
+      if (super.spr_u201D_ != sprtbf.spr_u201D_) {
+         throw new IllegalArgumentException(
+            ChartRotationThreeD.spr_u2156__u201C_/* $VF was: spr⅖“ */(
+               "`y\u0015QwPKFIPJVFSaVBSC\u0011DPJORKB|h}j^SMNG\u001d\u001fe\u000e\u0007WFL\u0007^\u0007[NYAZUZIK\u0007[BXUZB\u001fFQC\u001fSWRL\u0007\\FQIPS\u001fEZ\u0007\\HIBMSZC\u001fSP\u0006"
+            )
+         );
+      }
+
+      if (sprtbf instanceof sprjef) {
+         sprtbf.spr_u252A__u222E_(this);
+         return;
+      }
+      int degree = super.spr_u201D_;
+      spragf[] matrix = new spragf[degree];
+      for (int i = 0; i < degree; ++i) matrix[i] = new spragf(degree);
+      sprdcf root;
+      do {
+         root = sprtbf.spr_u2555__u222E_(super.spr_u2026_);
+      } while (root.spr_u21AE_());
+      sprdcf[] powers;
+      if (root instanceof sprfcf) {
+         sprfcf[] concrete = new sprfcf[degree];
+         concrete[degree - 1] = sprfcf.spr_u251F__u222D_((sprjef)sprtbf);
+         powers = concrete;
+      } else {
+         sprvwe[] concrete = new sprvwe[degree];
+         concrete[degree - 1] = sprvwe.spr_u251F__u222E_((sprbbf)sprtbf);
+         powers = concrete;
+      }
+      powers[degree - 2] = root;
+      for (int i = degree - 3; i >= 0; --i) {
+         powers[i] = (sprdcf)powers[i + 1].spr_u2505__uFEFF__u2014_(root);
+      }
+      if (sprtbf instanceof sprjef) {
+         for (int i = 0; i < degree; ++i) {
+            for (int j = 0; j < degree; ++j) {
+               if (powers[i].spr_u2444__u2020_(degree - j - 1)) {
+                  matrix[degree - j - 1].spr_u233A__u2046_(degree - i - 1);
+               }
             }
-            n5 = ++n;
-        }
-        int n8 = n = Math.abs(this.cfr_renamed_3 >> 1) + 1;
-        while (n8 <= this.cfr_renamed_3) {
-            this.cfr_renamed_4[(n << 1) - this.cfr_renamed_3 - 1].cfr_renamed_949(this.cfr_renamed_3 - n++);
-            n8 = n;
-        }
-    }
-
-    /*
-     * WARNING - void declaration
-     */
-    public sprbbf(int n, SecureRandom secureRandom, spragf spragf2) throws RuntimeException {
-        int n2;
-        void arg0;
-        void arg2;
-        void arg1;
-        sprbbf sprbbf2 = this;
-        super((SecureRandom)arg1);
-        this.cfr_renamed_3 = false;
-        sprbbf2.cfr_renamed_0 = false;
-        sprbbf2.cfr_renamed_1 = new int[3];
-        if (n < 3) {
-            throw new IllegalArgumentException(sprbhi.cfr_renamed_9("\u0004b\u0007u\u0005b@j\u0015t\u0014'\u0002b@f\u0014'\fb\u0001t\u0014'S"));
-        }
-        if (arg2.cfr_renamed_806() != arg0 + true) {
-            throw new RuntimeException();
-        }
-        if (!arg2.cfr_renamed_1000()) {
-            throw new RuntimeException();
-        }
-        sprbbf sprbbf3 = this;
-        sprbbf3.cfr_renamed_3 = arg0;
-        sprbbf3.cfr_renamed_1 = arg2;
-        this.cfr_renamed_809();
-        int n3 = 2;
-        int n4 = n2 = 1;
-        while (n4 < this.cfr_renamed_1.cfr_renamed_806() - 1) {
-            if (this.cfr_renamed_1.cfr_renamed_1012(n2)) {
-                if (++n3 == 3) {
-                    this.cfr_renamed_2 = n2;
-                }
-                if (n3 <= 5) {
-                    this.cfr_renamed_1[n3 - 3] = n2;
-                }
+         }
+      } else {
+         for (int i = 0; i < degree; ++i) {
+            for (int j = 0; j < degree; ++j) {
+               if (powers[i].spr_u2444__u2020_(j)) {
+                  matrix[degree - j - 1].spr_u233A__u2046_(degree - i - 1);
+               }
             }
-            n4 = ++n2;
-        }
-        if (n3 == 3) {
-            this.cfr_renamed_3 = true;
-        }
-        if (n3 == 5) {
-            this.cfr_renamed_0 = true;
-        }
-        sprbbf sprbbf4 = this;
-        sprbbf4.cfr_renamed_2 = (int)new Vector();
-        sprbbf sprbbf5 = this;
-        sprbbf4.cfr_renamed_0 = new Vector();
-    }
+         }
+      }
+      super.spr_u203C_.addElement(sprtbf);
+      super.spr_u2020_.addElement(matrix);
+      sprtbf.spr_u203C_.addElement(this);
+      sprtbf.spr_u2020_.addElement(this.spr_u250D__u222E_(matrix));
+   }
+
+   public boolean spr_u2536__u2021_/* $VF was: spr┶‡ */() {
+      return this.spr_u2020_;
+   }
+
+   public sprbbf(int i, SecureRandom securerandom, spragf spragf) throws RuntimeException {
+      super(securerandom);
+      this.spr_u2020_ = false;
+      int[] aint = new int[3];
+      boolean flag = true;
+      this.spr_u2026_ = aint;
+      if (i < 3) {
+         throw new IllegalArgumentException(sprbhi.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u0004b\u0007u\u0005b@j\u0015t\u0014'\u0002b@f\u0014'\fb\u0001t\u0014'S"));
+      }
+
+      if (spragf.spr_u2031__u2013_/* $VF was: spr‱– */() != i + 1) {
+         throw new RuntimeException();
+      }
+
+      if (!spragf.spr_u232D__u2042_/* $VF was: spr⌭⁂ */()) {
+         throw new RuntimeException();
+      }
+
+      super.spr_u201D_ = i;
+      super.spr_u2026_ = spragf;
+      this.spr_u2121__u2021_/* $VF was: spr℡‡ */();
+      int j = 2;
+
+      int k;
+      for (int l = k = 1; l < super.spr_u2026_.spr_u2031__u2013_/* $VF was: spr‱– */() - 1; l = ++k) {
+         if (super.spr_u2026_.spr_u2444__u2020_/* $VF was: spr⑄† */(k)) {
+            if (++j == 3) {
+               this.spr_u203C_ = k;
+            }
+
+            if (j <= 5) {
+               this.spr_u2026_[j - 3] = k;
+            }
+         }
+      }
+
+      if (j == 3) {
+         this.spr_u201D_ = true;
+      }
+
+      if (j == 5) {
+         this.spr_u2020_ = true;
+      }
+
+      super.spr_u203C_ = new Vector();
+      super.spr_u2020_ = new Vector();
+   }
 }
-

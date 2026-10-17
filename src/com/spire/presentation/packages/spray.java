@@ -1,14 +1,8 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
-
-import com.spire.presentation.packages.sprtea;
 
 @sprtea
 public interface spray {
-    public float[] cfr_renamed_12772(float[] var1);
+   float[] spr_u2531__u00A9_/* $VF was: spr┱© */(float[] afloat);
 
-    public int cfr_renamed_12773();
+   int spr_u25CD__u00AC_/* $VF was: spr◍¬ */();
 }
-

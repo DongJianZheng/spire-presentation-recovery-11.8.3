@@ -1,8 +1,7 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
+
+import com.spire.presentation.packages.sprbj;
 import com.spire.presentation.packages.sprekj;
 import com.spire.presentation.packages.spriel;
 import com.spire.presentation.packages.sprjmf;
@@ -26,82 +25,92 @@ import java.security.PublicKey;
 import java.security.SecureRandom;
 import java.security.spec.AlgorithmParameterSpec;
 
-public class spryrj
-extends sprjmf {
-    private spriel cfr_renamed_1;
-    private String cfr_renamed_112;
-    private sprqxk cfr_renamed_2;
-    private byte[] cfr_renamed_3;
+public class spryrj extends sprjmf {
+   private spriel spr_u2026_;
+   private String spr_u00B6_;
+   private sprqxk spr_u203C_;
+   private byte[] spr_u201D_;
 
-    /*
-     * WARNING - void declaration
-     */
-    public spryrj(String string, spriel spriel2, sprjs sprjs2) {
-        void arg2;
-        void arg0;
-        spryrj spryrj2 = this;
-        void v1 = arg0;
-        super((String)v1, (sprjs)arg2);
-        spryrj2.cfr_renamed_112 = v1;
-        spryrj2.cfr_renamed_1 = spriel2;
-    }
+   public spryrj(String s, spriel spriel, sprjs sprjs) {
+      super(s, sprjs);
+      this.spr_u00B6_ = s;
+      this.spr_u2026_ = spriel;
+   }
 
-    /*
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    @Override
-    public Key engineDoPhase(Key arg0, boolean arg1) throws InvalidKeyException, IllegalStateException {
-        if (this.cfr_renamed_2 == null) {
-            throw new IllegalStateException(new StringBuilder().insert(0, this.cfr_renamed_112).append(sprtpia.cfr_renamed_9("\u001fhPr\u001foQoKo^jVuZb\u0011")).toString());
-        }
-        if (!arg1) {
-            throw new IllegalStateException(new StringBuilder().insert(0, this.cfr_renamed_112).append(sprkqa.cfr_renamed_9("FX\u0007UFT\bW\u001f\u001b\u0004^FY\u0003O\u0011^\u0003UFO\u0011TFK\u0007I\u0012R\u0003HH")).toString());
-        }
-        if (!(arg0 instanceof PublicKey)) {
-            throw new InvalidKeyException(new StringBuilder().insert(0, this.cfr_renamed_112).append(sprtpia.cfr_renamed_9("&TcF&^aMcZkZhK&McNsVtZu\u001f")).append(spryrj.cfr_renamed_2498(sprxz.class)).append(sprkqa.cfr_renamed_9("\u001b\u0000T\u0014\u001b\u0002T6S\u0007H\u0003")).toString());
-        }
-        spryye spryye2 = spryrj.cfr_renamed_1216((PublicKey)arg0);
-        try {
-            this.cfr_renamed_3 = this.cfr_renamed_1.cfr_renamed_5695(spryye2);
-            return null;
-        }
-        catch (Exception exception) {
-            throw new sprsnj(this, sprtpia.cfr_renamed_9("e^j\\sSgKoPh\u001f`^oSc[<\u001f") + exception.getMessage(), exception);
-        }
-    }
+   @Override
+   public Key engineDoPhase(Key key, boolean i) throws InvalidKeyException, IllegalStateException {
+      if (this.spr_u203C_ == null) {
+         throw new IllegalStateException(
+            new StringBuilder().insert(0, this.spr_u00B6_).append(sprtpia.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u001fhPr\u001foQoKo^jVuZb\u0011")).toString()
+         );
+      }
 
-    private static /* synthetic */ String cfr_renamed_2498(Class arg0) {
+      if (!i) {
+         throw new IllegalStateException(
+            new StringBuilder()
+               .insert(0, this.spr_u00B6_)
+               .append(sprkqa.spr_u2156__u201C_/* $VF was: spr⅖“ */("FX\u0007UFT\bW\u001f\u001b\u0004^FY\u0003O\u0011^\u0003UFO\u0011TFK\u0007I\u0012R\u0003HH"))
+               .toString()
+         );
+      }
+
+      if (!(key instanceof PublicKey)) {
+         throw new InvalidKeyException(
+            new StringBuilder()
+               .insert(0, this.spr_u00B6_)
+               .append(sprtpia.spr_u2156__u201C_/* $VF was: spr⅖“ */("&TcF&^aMcZkZhK&McNsVtZu\u001f"))
+               .append(spr_u2046__u2022_/* $VF was: spr⁆• */(sprxz.class))
+               .append(sprkqa.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u001b\u0000T\u0014\u001b\u0002T6S\u0007H\u0003"))
+               .toString()
+         );
+      }
+
+      spryye spryye = spr_u215A__u2046_/* $VF was: spr⅚⁆ */((PublicKey)key);
+
+      try {
+         this.spr_u201D_ = this.spr_u2026_.spr_u2531__u2013_/* $VF was: spr┱– */(spryye);
+         return null;
+      } catch (Exception exception) {
+         throw new sprsnj(this, sprtpia.spr_u2156__u201C_/* $VF was: spr⅖“ */("e^j\\sSgKoPh\u001f`^oSc[<\u001f") + exception.getMessage(), exception);
+      }
+   }
+
+   @Override
+   public byte[] spr_u257D__u222F_/* $VF was: spr╽∯ */() {
+      return this.spr_u201D_;
+   }
+
+   @Override
+   public void spr_u2326__u222F_/* $VF was: spr⌦∯ */(Key key, AlgorithmParameterSpec algorithmparameterspec, SecureRandom securerandom) throws InvalidKeyException, InvalidAlgorithmParameterException {
+      if (!(key instanceof PrivateKey)) {
+         throw new InvalidKeyException(
+            new StringBuilder()
+               .insert(0, this.spr_u00B6_)
+               .append(sprkqa.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u001b\r^\u001f\u001b\u0007\\\u0014^\u0003V\u0003U\u0012\u001b\u0014^\u0017N\u000fI\u0003HF"))
+               .append(spr_u2046__u2022_/* $VF was: spr⁆• */(sprxo.class))
+               .append(sprtpia.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u001f`Pt\u001foQoKo^jVu^rViQ"))
+               .toString()
+         );
+      }
+
+      if (algorithmparameterspec != null && !(algorithmparameterspec instanceof sprobi)) {
+         throw new InvalidAlgorithmParameterException(
+            sprkqa.spr_u2156__u201C_/* $VF was: spr⅖“ */("(TFZ\n\\\tI\u000fO\u000eVFK\u0007I\u0007V\u0003O\u0003I\u0015\u001b\u0015N\u0016K\tI\u0012^\u0002")
+         );
+      }
+
+      sprzuk sprzuk = (sprzuk)sprqpj.spr_u222B__u2046_/* $VF was: spr∫⁆ */((PrivateKey)key);
+      this.spr_u203C_ = sprzuk.spr_u25D1_/* $VF was: spr◑ */();
+      this.spr_u2031_ = algorithmparameterspec instanceof sprobi ? ((sprobi)algorithmparameterspec).spr_u2578__u222B_/* $VF was: spr╸∫ */() : null;
+      this.spr_u2026_.spr_u2547__u2013_/* $VF was: spr╇– */(new sprknk(sprzuk, this.spr_u2031_));
+   }
+
+   public static spryye spr_u215A__u2046_/* $VF was: spr⅚⁆ */(PublicKey publickey) throws InvalidKeyException {
+      return publickey instanceof sprekj ? ((sprekj)publickey).spr_u2158__u233C_/* $VF was: spr⅘⌼ */() : sprqpj.spr_u215A__u2046_/* $VF was: spr⅚⁆ */(publickey);
+   }
+
+   private static /* synthetic */ String spr_u2046__u2022_(Class arg0) {
         String string = arg0.getName();
         return string.substring(string.lastIndexOf(46) + 1);
     }
-
-    @Override
-    public byte[] cfr_renamed_5696() {
-        return this.cfr_renamed_3;
-    }
-
-    @Override
-    public void cfr_renamed_5691(Key arg0, AlgorithmParameterSpec arg1, SecureRandom arg2) throws InvalidKeyException, InvalidAlgorithmParameterException {
-        if (!(arg0 instanceof PrivateKey)) {
-            throw new InvalidKeyException(new StringBuilder().insert(0, this.cfr_renamed_112).append(sprkqa.cfr_renamed_9("\u001b\r^\u001f\u001b\u0007\\\u0014^\u0003V\u0003U\u0012\u001b\u0014^\u0017N\u000fI\u0003HF")).append(spryrj.cfr_renamed_2498(sprxo.class)).append(sprtpia.cfr_renamed_9("\u001f`Pt\u001foQoKo^jVu^rViQ")).toString());
-        }
-        if (arg1 != null && !(arg1 instanceof sprobi)) {
-            throw new InvalidAlgorithmParameterException(sprkqa.cfr_renamed_9("(TFZ\n\\\tI\u000fO\u000eVFK\u0007I\u0007V\u0003O\u0003I\u0015\u001b\u0015N\u0016K\tI\u0012^\u0002"));
-        }
-        sprzuk sprzuk2 = (sprzuk)sprqpj.cfr_renamed_1220((PrivateKey)arg0);
-        spryrj spryrj2 = this;
-        spryrj2.cfr_renamed_2 = sprzuk2.cfr_renamed_284();
-        spryrj2.cfr_renamed_4 = arg1 instanceof sprobi ? ((sprobi)arg1).cfr_renamed_4032() : null;
-        this.cfr_renamed_1.cfr_renamed_5692(new sprknk(sprzuk2, this.cfr_renamed_4));
-    }
-
-    public static spryye cfr_renamed_1216(PublicKey arg0) throws InvalidKeyException {
-        if (arg0 instanceof sprekj) {
-            return ((sprekj)arg0).cfr_renamed_9389();
-        }
-        return sprqpj.cfr_renamed_1216(arg0);
-    }
 }
-

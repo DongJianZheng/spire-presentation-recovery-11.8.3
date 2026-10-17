@@ -1,53 +1,54 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
-
-import com.spire.presentation.packages.sprtea;
 
 @sprtea
 public abstract class sprzto {
-    public static final int cfr_renamed_1 = 8;
-    public int cfr_renamed_2;
-    public byte cfr_renamed_3;
-    public boolean cfr_renamed_4;
+   public static final int spr_u2026_ = 8;
+   public int spr_u203C_;
+   public byte spr_u201D_;
+   public boolean spr_u2031_;
 
-    public byte cfr_renamed_17439() {
-        if (this.cfr_renamed_4) {
-            return (byte)(128 >> this.cfr_renamed_2);
-        }
-        return (byte)(1 << this.cfr_renamed_2);
-    }
+   public byte spr_u203C__u2517_/* $VF was: spr‼┗ */() {
+      return this.spr_u2031_ ? (byte)(128 >> this.spr_u203C_) : (byte)(1 << this.spr_u203C_);
+   }
 
-    public sprzto(boolean bl) {
-        sprzto sprzto2 = this;
-        sprzto2.cfr_renamed_4 = bl;
-        sprzto2.cfr_renamed_17441();
-    }
+   public sprzto(boolean i) {
+      this.spr_u2031_ = (boolean)i;
+      this.spr_u258A__u2517_/* $VF was: spr▊┗ */();
+   }
 
-    public static String cfr_renamed_9(String s) {
-        int n = s.length();
-        int n2 = n - 1;
-        char[] cArray = new char[n];
-        int n3 = 5 << 4 ^ 1;
-        int cfr_ignored_0 = (2 ^ 5) << 4 ^ 3 << 1;
-        int n4 = n2;
-        int n5 = 4 << 3 ^ (2 ^ 5);
-        while (n4 >= 0) {
-            int n6 = n2--;
-            cArray[n6] = (char)(s.charAt(n6) ^ n5);
-            if (n2 < 0) break;
-            int n7 = n2--;
-            cArray[n7] = (char)(s.charAt(n7) ^ n3);
-            n4 = n2;
-        }
-        return new String(cArray);
-    }
+   public static String spr_u2156__u201C_/* $VF was: spr⅖“ */(String s) {
+      int j1 = (2 ^ 5) << 4 ^ 3 << 1;
+      int k1 = 4 << 3 ^ 2 ^ 5;
+      int l1 = 5 << 4 ^ 1;
+      int i2 = s.length();
+      char[] achar1 = new char[i2];
+      boolean flag = true;
+      int j;
+      int l = j = i2 - 1;
+      char[] achar = achar1;
+      int k = l1;
+      j1 = l;
+      int i = k1;
 
-    public void cfr_renamed_17441() {
-        sprzto sprzto2 = this;
-        sprzto2.cfr_renamed_3 = 0;
-        sprzto2.cfr_renamed_2 = 0;
-    }
+      while (j1 >= 0) {
+         k1 = j;
+         int i1 = s.charAt(j);
+         j--;
+         achar[k1] = (char)(i1 ^ i);
+         if (j < 0) {
+            break;
+         }
+
+         i1 = j--;
+         achar[i1] = (char)(s.charAt(i1) ^ k);
+         j1 = j;
+      }
+
+      return new String(achar);
+   }
+
+   public void spr_u258A__u2517_/* $VF was: spr▊┗ */() {
+      this.spr_u201D_ = 0;
+      this.spr_u203C_ = 0;
+   }
 }
-

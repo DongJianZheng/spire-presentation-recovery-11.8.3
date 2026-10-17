@@ -1,11 +1,7 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
 import java.security.SecureRandom;
 
 public interface spraw {
-    public void cfr_renamed_1613(SecureRandom var1);
+   void spr_u2509__uFEFF__u2014_/* $VF was: spr┉﻿— */(SecureRandom securerandom);
 }
-

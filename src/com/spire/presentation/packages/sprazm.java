@@ -1,34 +1,23 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprozm;
 import java.io.InputStream;
 
-public abstract class sprazm
-extends InputStream {
-    public final InputStream cfr_renamed_3;
-    private int cfr_renamed_4;
+public abstract class sprazm extends InputStream {
+   public final InputStream spr_u201D_;
+   private int spr_u2031_;
 
-    public int cfr_renamed_4584() {
-        return this.cfr_renamed_4;
-    }
+   public int spr_u2589__u222B_/* $VF was: spr▉∫ */() {
+      return this.spr_u2031_;
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprazm(InputStream inputStream, int n) {
-        void arg0;
-        sprazm sprazm2 = this;
-        sprazm2.cfr_renamed_3 = arg0;
-        sprazm2.cfr_renamed_4 = n;
-    }
+   public sprazm(InputStream inputstream, int i) {
+      this.spr_u201D_ = inputstream;
+      this.spr_u2031_ = i;
+   }
 
-    public void cfr_renamed_4609(boolean arg0) {
-        if (this.cfr_renamed_3 instanceof sprozm) {
-            ((sprozm)this.cfr_renamed_3).cfr_renamed_4610(arg0);
-        }
-    }
+   public void spr_u2582__u21C6_/* $VF was: spr▂⇆ */(boolean i) {
+      if (this.spr_u201D_ instanceof sprozm) {
+         ((sprozm)this.spr_u201D_).spr_u00AC__u222C_/* $VF was: spr¬∬ */((boolean)i);
+      }
+   }
 }
-

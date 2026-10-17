@@ -1,40 +1,29 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.spreu;
-import com.spire.presentation.packages.sprgro;
-import com.spire.presentation.packages.sprrv;
-import com.spire.presentation.packages.sprtea;
-import com.spire.presentation.packages.spruq;
-
 @sprtea
-public class sprguo
-implements spreu {
-    private double cfr_renamed_4;
+public class sprguo implements spreu {
+   private double spr_u2031_;
 
-    public sprguo(double d) {
-        this.cfr_renamed_4 = d;
-    }
+   public sprguo(double d0) {
+      this.spr_u2031_ = d0;
+   }
 
-    @Override
-    public double cfr_renamed_17073(spruq arg0) {
-        return this.cfr_renamed_4;
-    }
+   @Override
+   public double spr_u258C__u00AC_/* $VF was: spr▌¬ */(spruq spruq) {
+      return this.spr_u2031_;
+   }
 
-    @Override
-    public sprrv cfr_renamed_17074(sprrv arg0) {
-        sprgro sprgro2 = new sprgro();
-        sprgro2.cfr_renamed_17058(this.cfr_renamed_4);
-        double d = 0.0;
-        if (arg0.cfr_renamed_16762() != 0.0) {
-            d = sprgro2.cfr_renamed_16762() / arg0.cfr_renamed_16762();
-        }
-        sprgro sprgro3 = sprgro2;
-        sprgro3.cfr_renamed_17055(arg0.cfr_renamed_13490() * d);
-        sprgro3.cfr_renamed_17057(arg0.cfr_renamed_13491() * d);
-        return sprgro2;
-    }
+   @Override
+   public sprrv spr_u00AE__u00A9_/* $VF was: spr®© */(sprrv sprrv) {
+      sprgro sprgro = new sprgro();
+      sprgro.spr_u215A__u2515_/* $VF was: spr⅚┕ */(this.spr_u2031_);
+      double d0 = 0.0;
+      if (sprrv.spr_u2542__u00AC_/* $VF was: spr╂¬ */() != 0.0) {
+         d0 = sprgro.spr_u2542__u00AC_/* $VF was: spr╂¬ */() / sprrv.spr_u2542__u00AC_/* $VF was: spr╂¬ */();
+      }
+
+      sprgro.spr_u2042__u2516_/* $VF was: spr⁂┖ */(sprrv.spr_u252F__u00AC_/* $VF was: spr┯¬ */() * d0);
+      sprgro.spr_u2554__u2519_/* $VF was: spr╔┙ */(sprrv.spr_u258F__u00AC_/* $VF was: spr▏¬ */() * d0);
+      return sprgro;
+   }
 }
-

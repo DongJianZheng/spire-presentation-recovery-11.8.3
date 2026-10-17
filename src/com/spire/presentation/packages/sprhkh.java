@@ -1,9 +1,5 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprfhh;
 import java.io.IOException;
 import java.io.OutputStream;
 import java.util.ArrayList;
@@ -12,28 +8,27 @@ import java.util.List;
 import java.util.Map;
 
 public abstract class sprhkh {
-    public final sprfhh cfr_renamed_4;
+   public final sprfhh spr_u2031_;
 
-    public sprfhh cfr_renamed_479() {
-        return this.cfr_renamed_4;
-    }
+   public sprfhh spr_u2540__u201D_/* $VF was: spr╀” */() {
+      return this.spr_u2031_;
+   }
 
-    public abstract OutputStream cfr_renamed_4004() throws IOException;
+   public abstract OutputStream spr_u232D__u21A0_/* $VF was: spr⌭↠ */() throws IOException;
 
-    public sprhkh(sprfhh sprfhh2) {
-        this.cfr_renamed_4 = sprfhh2;
-    }
+   public sprhkh(sprfhh sprfhh) {
+      this.spr_u2031_ = sprfhh;
+   }
 
-    public static List<String> cfr_renamed_8496(Map<String, String> arg0) {
-        Iterator<String> iterator;
-        ArrayList<String> arrayList = new ArrayList<String>(arg0.size());
-        Iterator<String> iterator2 = iterator = arg0.keySet().iterator();
-        while (iterator2.hasNext()) {
-            String string = iterator.next();
-            arrayList.add(string + ": " + arg0.get(string));
-            iterator2 = iterator;
-        }
-        return arrayList;
-    }
+   public static List<String> spr_u2154__u2339_/* $VF was: spr⅔⌹ */(Map<String, String> map) {
+      ArrayList arraylist = new ArrayList(map.size());
+
+      Iterator iterator;
+      for (Iterator iterator1 = iterator = map.keySet().iterator(); iterator1.hasNext(); iterator1 = iterator) {
+         String s = (String)iterator.next();
+         arraylist.add(s + ": " + (String)map.get(s));
+      }
+
+      return arraylist;
+   }
 }
-

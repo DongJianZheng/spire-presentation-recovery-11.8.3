@@ -1,36 +1,34 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprt;
 import java.security.SecureRandom;
 
-public class spraed
-implements sprt {
-    private SecureRandom cfr_renamed_3;
-    private sprt cfr_renamed_4;
+public class spraed implements sprt {
+   private SecureRandom spr_u201D_;
+   private sprt spr_u2031_;
 
-    public sprt cfr_renamed_284() {
-        return this.cfr_renamed_4;
-    }
+   public sprt spr_u25D1_/* $VF was: spr◑ */() {
+      return this.spr_u2031_;
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public spraed(sprt sprt2, SecureRandom secureRandom) {
-        void arg1;
-        spraed spraed2 = this;
-        spraed2.cfr_renamed_3 = arg1;
-        spraed2.cfr_renamed_4 = sprt2;
-    }
+   
 
-    public spraed(sprt arg0) {
-        this(arg0, new SecureRandom());
-    }
+   
 
-    public SecureRandom cfr_renamed_1295() {
-        return this.cfr_renamed_3;
-    }
+   public SecureRandom spr_u257D__u2046_/* $VF was: spr╽⁆ */() {
+      return this.spr_u201D_;
+   }
+
+
+   public spraed(com.spire.presentation.packages.sprt arg0, java.security.SecureRandom arg1) {
+      super();
+      this.spr_u201D_ = arg1;
+      this.spr_u2031_ = arg0;
+      return;
+   }
+
+   public spraed(com.spire.presentation.packages.sprt arg0) {
+      java.security.SecureRandom recoveredValue1 = new java.security.SecureRandom();
+      this((com.spire.presentation.packages.sprt)(arg0), (java.security.SecureRandom)(recoveredValue1));
+      return;
+   }
 }
-

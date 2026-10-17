@@ -1,14 +1,8 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
-
-import com.spire.presentation.packages.sprtea;
 
 @sprtea
 public interface sprrp {
-    public void cfr_renamed_16437();
+   void spr_u25A2__u00AC_/* $VF was: spr▢¬ */();
 
-    public void cfr_renamed_16423();
+   void spr_u2546__u00AC_/* $VF was: spr╆¬ */();
 }
-

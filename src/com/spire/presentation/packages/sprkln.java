@@ -1,140 +1,220 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
-
-import com.spire.presentation.packages.sprdsp;
-import com.spire.presentation.packages.sprfzo;
-import com.spire.presentation.packages.sprtea;
-import com.spire.presentation.packages.sprvmp;
-import com.spire.presentation.packages.sprvqo;
 
 @sprtea
 public class sprkln {
-    private static sprdsp cfr_renamed_3 = new sprdsp();
-    private sprvqo cfr_renamed_4;
+   private static sprdsp spr_u201D_ = new sprdsp();
+   private sprvqo spr_u2031_;
 
-    private static /* synthetic */ int[] cfr_renamed_13409(int arg0) {
-        return (int[])cfr_renamed_3.cfr_renamed_576(arg0);
-    }
+   @sprtea
+   public sprvqo spr_u06E9__u2508_/* $VF was: spr۩┈ */() {
+      return this.spr_u2031_;
+   }
 
-    private /* synthetic */ void cfr_renamed_12819(int arg0) {
-        int n = this.cfr_renamed_4.cfr_renamed_13308(arg0);
-        int[] nArray = sprkln.cfr_renamed_13409(arg0);
-        if (nArray != null) {
-            int n2;
-            int[] nArray2 = nArray;
-            int n3 = nArray.length;
-            int n4 = n2 = 0;
-            while (n4 < n3) {
-                this.cfr_renamed_13410(nArray2[n2++], n);
-                n4 = n2;
+   @sprtea
+   public sprkln(sprfzo sprfzo) {
+      boolean flag = true;
+      this.spr_u2031_ = sprfzo.spr_u253D__u251D_/* $VF was: spr┽┝ */(false, false, flag);
+   }
+
+   @sprtea
+   public void spr_u2504__u2508_(int arg0, boolean arg1) {
+      if (arg0 != 3635) {
+         if (arg0 != 3763) {
+            if ((arg1 ? 1 : 0) == 0) {
+               int recoveredValue0 = arg0;
+               this.spr_u2554__u00B6_((int)(recoveredValue0));
+               return;
+            } else {
+               if (arg0 > 65535) {
+                  int recoveredValue1 = arg0;
+                  this.spr_u2554__u00B6_((int)(recoveredValue1));
+                  return;
+               } else {
+                  char recoveredValue2 = (char)(arg0);
+                  char recoveredValue3 = com.spire.presentation.packages.sprvmp.spr_u2530__u252A_((char)(recoveredValue2));
+                  char recoveredValue4 = recoveredValue3;
+                  this.spr_u2554__u00B6_((int)(recoveredValue4));
+                  return;
+               }
             }
-        }
-    }
-
-    @sprtea
-    public sprvqo cfr_renamed_13411() {
-        return this.cfr_renamed_4;
-    }
-
-    @sprtea
-    public sprkln(sprfzo sprfzo2) {
-        boolean bl = true;
-        this.cfr_renamed_4 = sprfzo2.cfr_renamed_13412(false, false, bl);
-    }
-
-    private /* synthetic */ void cfr_renamed_13410(int arg0, int arg1) {
-        if (this.cfr_renamed_4.cfr_renamed_13261().cfr_renamed_13027().cfr_renamed_576(arg0) != null) {
-            this.cfr_renamed_4.cfr_renamed_13308(arg0);
+         } else {
+            ((com.spire.presentation.packages.sprkln)(this)).spr_u2504__u2508_((int)(3789), (boolean)(arg1));
+            ((com.spire.presentation.packages.sprkln)(this)).spr_u2504__u2508_((int)(3762), (boolean)(arg1));
+            if ((arg1 ? 1 : 0) == 0) {
+               int recoveredValue5 = arg0;
+               this.spr_u2554__u00B6_((int)(recoveredValue5));
+               return;
+            } else {
+               if (arg0 > 65535) {
+                  int recoveredValue6 = arg0;
+                  this.spr_u2554__u00B6_((int)(recoveredValue6));
+                  return;
+               } else {
+                  char recoveredValue7 = (char)(arg0);
+                  char recoveredValue8 = com.spire.presentation.packages.sprvmp.spr_u2530__u252A_((char)(recoveredValue7));
+                  char recoveredValue9 = recoveredValue8;
+                  this.spr_u2554__u00B6_((int)(recoveredValue9));
+                  return;
+               }
+            }
+         }
+      } else {
+         ((com.spire.presentation.packages.sprkln)(this)).spr_u2504__u2508_((int)(3661), (boolean)(arg1));
+         ((com.spire.presentation.packages.sprkln)(this)).spr_u2504__u2508_((int)(3634), (boolean)(arg1));
+         if ((arg1 ? 1 : 0) == 0) {
+            int recoveredValue10 = arg0;
+            this.spr_u2554__u00B6_((int)(recoveredValue10));
             return;
-        }
-        this.cfr_renamed_4.cfr_renamed_13326(arg0, arg1);
-    }
-
-    @sprtea
-    public void cfr_renamed_13390(int arg0, boolean arg1) {
-        boolean bl;
-        if (arg0 == 3635) {
-            sprkln sprkln2 = this;
-            sprkln2.cfr_renamed_13390(3661, arg1);
-            boolean bl2 = arg1;
-            bl = bl2;
-            sprkln2.cfr_renamed_13390(3634, bl2);
-        } else {
-            if (arg0 == 3763) {
-                sprkln sprkln3 = this;
-                sprkln3.cfr_renamed_13390(3789, arg1);
-                sprkln3.cfr_renamed_13390(3762, arg1);
+         } else {
+            if (arg0 > 65535) {
+               int recoveredValue11 = arg0;
+               this.spr_u2554__u00B6_((int)(recoveredValue11));
+               return;
+            } else {
+               char recoveredValue12 = (char)(arg0);
+               char recoveredValue13 = com.spire.presentation.packages.sprvmp.spr_u2530__u252A_((char)(recoveredValue12));
+               char recoveredValue14 = recoveredValue13;
+               this.spr_u2554__u00B6_((int)(recoveredValue14));
+               return;
             }
-            bl = arg1;
-        }
-        int n = bl && arg0 <= 65535 ? (int)sprvmp.cfr_renamed_13413((char)arg0) : arg0;
-        this.cfr_renamed_12819(n);
-    }
+         }
+      }
+   }
 
-    static {
-        int[] nArray = new int[3];
-        nArray[0] = 63242;
-        nArray[1] = 63237;
-        nArray[2] = 63251;
-        cfr_renamed_3.cfr_renamed_13414(3656, nArray);
-        int[] nArray2 = new int[3];
-        nArray2[0] = 63243;
-        nArray2[1] = 63238;
-        nArray2[2] = 63252;
-        cfr_renamed_3.cfr_renamed_13414(3657, nArray2);
-        int[] nArray3 = new int[3];
-        nArray3[0] = 63244;
-        nArray3[1] = 63239;
-        nArray3[2] = 63253;
-        cfr_renamed_3.cfr_renamed_13414(3658, nArray3);
-        int[] nArray4 = new int[3];
-        nArray4[0] = 63245;
-        nArray4[1] = 63240;
-        nArray4[2] = 63254;
-        cfr_renamed_3.cfr_renamed_13414(3659, nArray4);
-        int[] nArray5 = new int[3];
-        nArray5[0] = 63246;
-        nArray5[1] = 63241;
-        nArray5[2] = 63255;
-        cfr_renamed_3.cfr_renamed_13414(3660, nArray5);
-        int[] nArray6 = new int[1];
-        nArray6[0] = 63248;
-        cfr_renamed_3.cfr_renamed_13414(3633, nArray6);
-        int[] nArray7 = new int[1];
-        nArray7[0] = 63233;
-        cfr_renamed_3.cfr_renamed_13414(3636, nArray7);
-        int[] nArray8 = new int[1];
-        nArray8[0] = 63234;
-        cfr_renamed_3.cfr_renamed_13414(3637, nArray8);
-        int[] nArray9 = new int[1];
-        nArray9[0] = 63235;
-        cfr_renamed_3.cfr_renamed_13414(3638, nArray9);
-        int[] nArray10 = new int[1];
-        nArray10[0] = 63236;
-        cfr_renamed_3.cfr_renamed_13414(3639, nArray10);
-        int[] nArray11 = new int[1];
-        nArray11[0] = 63250;
-        cfr_renamed_3.cfr_renamed_13414(3655, nArray11);
-        int[] nArray12 = new int[1];
-        nArray12[0] = 63249;
-        cfr_renamed_3.cfr_renamed_13414(3661, nArray12);
-        int[] nArray13 = new int[1];
-        nArray13[0] = 63256;
-        cfr_renamed_3.cfr_renamed_13414(3640, nArray13);
-        int[] nArray14 = new int[1];
-        nArray14[0] = 63257;
-        cfr_renamed_3.cfr_renamed_13414(3641, nArray14);
-        int[] nArray15 = new int[1];
-        nArray15[0] = 63258;
-        cfr_renamed_3.cfr_renamed_13414(3642, nArray15);
-        int[] nArray16 = new int[1];
-        nArray16[0] = 63247;
-        cfr_renamed_3.cfr_renamed_13414(3597, nArray16);
-        int[] nArray17 = new int[1];
-        nArray17[0] = 63232;
-        cfr_renamed_3.cfr_renamed_13414(3600, nArray17);
-    }
+   static {
+      int[] aint = new int[3];
+      boolean flag = true;
+      aint[0] = 63242;
+      aint[1] = 63237;
+      aint[2] = 63251;
+      spr_u201D_.spr_u222B__u2514_/* $VF was: spr∫└ */(3656, aint);
+      aint = new int[3];
+      flag = true;
+      aint[0] = 63243;
+      aint[1] = 63238;
+      aint[2] = 63252;
+      spr_u201D_.spr_u222B__u2514_/* $VF was: spr∫└ */(3657, aint);
+      aint = new int[3];
+      flag = true;
+      aint[0] = 63244;
+      aint[1] = 63239;
+      aint[2] = 63253;
+      spr_u201D_.spr_u222B__u2514_/* $VF was: spr∫└ */(3658, aint);
+      aint = new int[3];
+      flag = true;
+      aint[0] = 63245;
+      aint[1] = 63240;
+      aint[2] = 63254;
+      spr_u201D_.spr_u222B__u2514_/* $VF was: spr∫└ */(3659, aint);
+      aint = new int[3];
+      flag = true;
+      aint[0] = 63246;
+      aint[1] = 63241;
+      aint[2] = 63255;
+      spr_u201D_.spr_u222B__u2514_/* $VF was: spr∫└ */(3660, aint);
+      aint = new int[1];
+      flag = true;
+      aint[0] = 63248;
+      spr_u201D_.spr_u222B__u2514_/* $VF was: spr∫└ */(3633, aint);
+      aint = new int[1];
+      flag = true;
+      aint[0] = 63233;
+      spr_u201D_.spr_u222B__u2514_/* $VF was: spr∫└ */(3636, aint);
+      aint = new int[1];
+      flag = true;
+      aint[0] = 63234;
+      spr_u201D_.spr_u222B__u2514_/* $VF was: spr∫└ */(3637, aint);
+      aint = new int[1];
+      flag = true;
+      aint[0] = 63235;
+      spr_u201D_.spr_u222B__u2514_/* $VF was: spr∫└ */(3638, aint);
+      aint = new int[1];
+      flag = true;
+      aint[0] = 63236;
+      spr_u201D_.spr_u222B__u2514_/* $VF was: spr∫└ */(3639, aint);
+      aint = new int[1];
+      flag = true;
+      aint[0] = 63250;
+      spr_u201D_.spr_u222B__u2514_/* $VF was: spr∫└ */(3655, aint);
+      aint = new int[1];
+      flag = true;
+      aint[0] = 63249;
+      spr_u201D_.spr_u222B__u2514_/* $VF was: spr∫└ */(3661, aint);
+      aint = new int[1];
+      flag = true;
+      aint[0] = 63256;
+      spr_u201D_.spr_u222B__u2514_/* $VF was: spr∫└ */(3640, aint);
+      aint = new int[1];
+      flag = true;
+      aint[0] = 63257;
+      spr_u201D_.spr_u222B__u2514_/* $VF was: spr∫└ */(3641, aint);
+      aint = new int[1];
+      flag = true;
+      aint[0] = 63258;
+      spr_u201D_.spr_u222B__u2514_/* $VF was: spr∫└ */(3642, aint);
+      aint = new int[1];
+      flag = true;
+      aint[0] = 63247;
+      spr_u201D_.spr_u222B__u2514_/* $VF was: spr∫└ */(3597, aint);
+      aint = new int[1];
+      flag = true;
+      aint[0] = 63232;
+      spr_u201D_.spr_u222B__u2514_/* $VF was: spr∫└ */(3600, aint);
+   }
+
+   private void spr_u2554__u00B6_(int arg0) {
+      com.spire.presentation.packages.sprvqo recoveredValue0 = ((com.spire.presentation.packages.sprkln)(this)).spr_u2031_;
+      int recoveredValue1 = ((com.spire.presentation.packages.sprvqo)(recoveredValue0)).spr_u3027__u2524_((int)(arg0));
+      int recoveredValue2 = recoveredValue1;
+      int[] recoveredValue3 = com.spire.presentation.packages.sprkln.spr_u2529__u2508_((int)(arg0));
+      int[] recoveredValue4 = recoveredValue3;
+      if (recoveredValue3 == null) {
+         return;
+      } else {
+         int[] recoveredValue5 = recoveredValue4;
+         int recoveredValue6 = recoveredValue4.length;
+         int recoveredValue7 = recoveredValue6;
+         int recoveredValue8 = 0;
+         int recoveredValue9 = (int)(recoveredValue8);
+         int recoveredValue10 = (int)(0);
+         looprecoveredValue11: while (true) {
+            if (recoveredValue10 >= recoveredValue7) {
+               return;
+            } else {
+               int recoveredValue12 = recoveredValue9 + (1);
+               int recoveredValue13 = recoveredValue5[recoveredValue9];
+               this.spr_u250F__u2508_((int)(recoveredValue13), (int)(recoveredValue2));
+               int recoveredValue14 = (int)(recoveredValue12);
+               int recoveredValue15 = (int)(recoveredValue12);
+               recoveredValue9 = recoveredValue14;
+               recoveredValue10 = recoveredValue15;
+               continue looprecoveredValue11;
+            }
+         }
+      }
+   }
+
+   private static int[] spr_u2529__u2508_(int arg0) {
+      com.spire.presentation.packages.sprdsp recoveredValue0 = com.spire.presentation.packages.sprkln.spr_u201D_;
+      java.lang.Object recoveredValue1 = ((com.spire.presentation.packages.sprdsp)(recoveredValue0)).spr_u2534_((int)(arg0));
+      int[] recoveredValue2 = (int[])((java.lang.Object)(recoveredValue1));
+      int[] recoveredValue3 = (int[])((java.lang.Object)(recoveredValue2));
+      return (int[])(recoveredValue3);
+   }
+
+   private void spr_u250F__u2508_(int arg0, int arg1) {
+      com.spire.presentation.packages.sprvqo recoveredValue0 = ((com.spire.presentation.packages.sprkln)(this)).spr_u2031_;
+      com.spire.presentation.packages.sprfzo recoveredValue1 = ((com.spire.presentation.packages.sprvqo)(recoveredValue0)).spr_u251E__u2510_();
+      com.spire.presentation.packages.sprzwo recoveredValue2 = ((com.spire.presentation.packages.sprfzo)(recoveredValue1)).spr_u2440__u2506_();
+      com.spire.presentation.packages.sprivo recoveredValue3 = ((com.spire.presentation.packages.sprzwo)(recoveredValue2)).spr_u2534_((int)(arg0));
+      if (recoveredValue3 == null) {
+         com.spire.presentation.packages.sprvqo recoveredValue4 = ((com.spire.presentation.packages.sprkln)(this)).spr_u2031_;
+         ((com.spire.presentation.packages.sprvqo)(recoveredValue4)).spr_u2327__u251D_((int)(arg0), (int)(arg1));
+         return;
+      } else {
+         com.spire.presentation.packages.sprvqo recoveredValue5 = ((com.spire.presentation.packages.sprkln)(this)).spr_u2031_;
+         int recoveredValue6 = ((com.spire.presentation.packages.sprvqo)(recoveredValue5)).spr_u3027__u2524_((int)(arg0));
+         return;
+      }
+   }
 }
-

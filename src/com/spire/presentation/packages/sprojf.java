@@ -1,47 +1,36 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprirf;
-import com.spire.presentation.packages.sprprca;
-import com.spire.presentation.packages.sprrmo;
-import com.spire.presentation.packages.sprvof;
-
 public final class sprojf {
-    private final byte[][] cfr_renamed_4;
+   private final byte[][] spr_u2031_;
 
-    public byte[][] cfr_renamed_954() {
-        return sprvof.cfr_renamed_5751(this.cfr_renamed_4);
-    }
+   public byte[][] spr_u21C7_/* $VF was: spr⇇ */() {
+      return sprvof.spr_u2013__u2242_/* $VF was: spr–≂ */(this.spr_u2031_);
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprojf(sprirf sprirf2, byte[][] byArray) {
-        int n;
-        void arg0;
-        void arg1;
-        if (sprirf2 == null) {
-            throw new NullPointerException(sprprca.cfr_renamed_9("&U$U;Gv\tk\u00148A:X"));
-        }
-        if (arg1 == null) {
-            throw new NullPointerException(sprrmo.cfr_renamed_9("5\u007f'f,i\u000eo<*x7ed0f)"));
-        }
-        if (sprvof.cfr_renamed_5750((byte[][])arg1)) {
-            throw new NullPointerException(sprprca.cfr_renamed_9("&A4X?W\u001dQ/\u00144M\"QvU$F7Mv\tk\u00148A:X"));
-        }
-        if (((void)arg1).length != arg0.cfr_renamed_5786()) {
-            throw new IllegalArgumentException(sprrmo.cfr_renamed_9("}7e+mez0h)c&A sey,p "));
-        }
-        int n2 = n = 0;
-        while (n2 < ((void)arg1).length) {
-            if (((void)arg1[n]).length != arg0.cfr_renamed_5732()) {
-                throw new IllegalArgumentException(sprprca.cfr_renamed_9("!F9Z1\u0014&A4X?W\u001dQ/\u00140[$Y7@"));
-            }
-            n2 = ++n;
-        }
-        this.cfr_renamed_4 = sprvof.cfr_renamed_5751((byte[][])arg1);
-    }
+   public sprojf(sprirf sprirf, byte[][] abyte) {
+      if (sprirf == null) {
+         throw new NullPointerException(sprprca.spr_u2156__u201C_/* $VF was: spr⅖“ */("&U$U;Gv\tk\u00148A:X"));
+      }
+
+      if (abyte == null) {
+         throw new NullPointerException(sprrmo.spr_u2156__u201C_/* $VF was: spr⅖“ */("5\u007f'f,i\u000eo<*x7ed0f)"));
+      }
+
+      if (sprvof.spr_u00B6__u222F_/* $VF was: spr¶∯ */(abyte)) {
+         throw new NullPointerException(sprprca.spr_u2156__u201C_/* $VF was: spr⅖“ */("&A4X?W\u001dQ/\u00144M\"QvU$F7Mv\tk\u00148A:X"));
+      }
+
+      if (abyte.length != sprirf.spr_u251A__u222F_/* $VF was: spr┚∯ */()) {
+         throw new IllegalArgumentException(sprrmo.spr_u2156__u201C_/* $VF was: spr⅖“ */("}7e+mez0h)c&A sey,p "));
+      }
+
+      int i;
+      for (int j = i = 0; j < abyte.length; j = ++i) {
+         if (abyte[i].length != sprirf.spr_u3027__u222E_/* $VF was: spr〧∮ */()) {
+            throw new IllegalArgumentException(sprprca.spr_u2156__u201C_/* $VF was: spr⅖“ */("!F9Z1\u0014&A4X?W\u001dQ/\u00140[$Y7@"));
+         }
+      }
+
+      this.spr_u2031_ = sprvof.spr_u2013__u2242_/* $VF was: spr–≂ */(abyte);
+   }
 }
-

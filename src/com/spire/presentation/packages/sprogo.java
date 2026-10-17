@@ -1,75 +1,53 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprhrc;
-import com.spire.presentation.packages.sprnco;
-import com.spire.presentation.packages.sprqqr;
-import com.spire.presentation.packages.sprriia;
-import com.spire.presentation.packages.sprrzn;
-import com.spire.presentation.packages.sprsr;
-import com.spire.presentation.packages.sprtea;
-
 @sprtea
-public class sprogo
-extends sprrzn
-implements sprsr {
-    @sprtea
-    public sprogo cfr_renamed_15948(String arg0) {
-        sprogo sprogo2 = this;
-        sprogo2.cfr_renamed_15480(sprhrc.cfr_renamed_9("\u0000^\u001c"), arg0);
-        return sprogo2;
-    }
+public class sprogo extends sprrzn implements sprsr {
+   @sprtea
+   public sprogo spr_u257B__u250F_/* $VF was: spr╻┏ */(String s) {
+      this.spr_u258E__u2511_/* $VF was: spr▎┑ */(sprhrc.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u0000^\u001c"), s);
+      return this;
+   }
 
-    @sprtea
-    public sprogo() {
-        super(sprqqr.cfr_renamed_9("\u001a\u0006\u0006"));
-    }
+   @sprtea
+   public sprogo() {
+      super(sprqqr.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u001a\u0006\u0006"));
+   }
 
-    @sprtea
-    public sprogo cfr_renamed_15949(String arg0) {
-        if (sprriia.cfr_renamed_15321(arg0, null)) {
-            sprogo sprogo2 = this;
-            sprogo2.cfr_renamed_15492(sprhrc.cfr_renamed_9("N4\u007f0"));
-            return sprogo2;
-        }
-        sprogo sprogo3 = this;
-        sprogo3.cfr_renamed_15480(sprqqr.cfr_renamed_9("\u0016.'*"), arg0);
-        return sprogo3;
-    }
+   @sprtea
+   public sprogo spr_u252C__u2513_/* $VF was: spr┬┓ */(String s) {
+      if (sprriia.spr_u250F__u2242__uFEFF__u2014_/* $VF was: spr┏≂﻿— */(s, null)) {
+         this.spr_u2544__u250E_/* $VF was: spr╄┎ */(sprhrc.spr_u2156__u201C_/* $VF was: spr⅖“ */("N4\u007f0"));
+         return this;
+      } else {
+         this.spr_u258E__u2511_/* $VF was: spr▎┑ */(sprqqr.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u0016.'*"), s);
+         return this;
+      }
+   }
 
-    @sprtea
-    public String cfr_renamed_2229() {
-        return this.cfr_renamed_15482(sprhrc.cfr_renamed_9("N4\u007f0"));
-    }
+   @sprtea
+   public String spr_u00A9__u21AE_/* $VF was: spr©↮ */() {
+      return this.spr_u215F__u2511_/* $VF was: spr⅟┑ */(sprhrc.spr_u2156__u201C_/* $VF was: spr⅖“ */("N4\u007f0"));
+   }
 
-    @sprtea
-    public sprogo(String string) {
-        sprogo sprogo2 = this;
-        sprogo2();
-        sprogo2.cfr_renamed_15948(string);
-    }
+   @sprtea
+   public sprogo(String s) {
+      this();
+      this.spr_u257B__u250F_/* $VF was: spr╻┏ */(s);
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    @sprtea
-    public sprogo(String string, String string2) {
-        void arg1;
-        sprogo sprogo2 = this;
-        sprogo2();
-        sprogo2.cfr_renamed_15948(string).cfr_renamed_15949((String)arg1);
-    }
+   @sprtea
+   public sprogo(String s, String s1) {
+      this();
+      this.spr_u257B__u250F_/* $VF was: spr╻┏ */(s).spr_u252C__u2513_/* $VF was: spr┬┓ */(s1);
+   }
 
-    @sprtea
-    public sprogo(sprnco arg0) {
-        super(arg0);
-    }
+   @sprtea
+   public sprogo(sprnco sprnco) {
+      super(sprnco);
+   }
 
-    @sprtea
-    public String cfr_renamed_11062() {
-        return this.cfr_renamed_15482(sprqqr.cfr_renamed_9("\u001a\u0006\u0006"));
-    }
+   @sprtea
+   public String spr_u2155__u2476_/* $VF was: spr⅕⑶ */() {
+      return this.spr_u215F__u2511_/* $VF was: spr⅟┑ */(sprqqr.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u001a\u0006\u0006"));
+   }
 }
-

@@ -1,39 +1,24 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
 import java.security.AlgorithmParameters;
 import java.security.spec.AlgorithmParameterSpec;
 
 public class sprmfi {
-    /*
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    public static AlgorithmParameterSpec cfr_renamed_9238(AlgorithmParameters arg0, Class[] arg1) {
-        try {
-            return arg0.getParameterSpec(AlgorithmParameterSpec.class);
-        }
-        catch (Exception exception) {
-            int n;
-            int n2 = n = 0;
-            while (true) {
-                if (n2 == arg1.length) {
-                    return null;
-                }
-                if (arg1[n] != null) {
-                    try {
-                        return arg0.getParameterSpec(arg1[n]);
-                    }
-                    catch (Exception exception2) {
-                        // empty catch block
-                    }
-                }
-                n2 = ++n;
+   public static AlgorithmParameterSpec spr_u258B__u233C_/* $VF was: spr▋⌼ */(AlgorithmParameters algorithmparameters, Class[] aclass) {
+      try {
+         return algorithmparameters.getParameterSpec(AlgorithmParameterSpec.class);
+      } catch (Exception exception1) {
+         int i;
+         for (int j = i = 0; j != aclass.length; j = ++i) {
+            if (aclass[i] != null) {
+               try {
+                  return algorithmparameters.getParameterSpec(aclass[i]);
+               } catch (Exception exception) {
+               }
             }
-        }
-    }
-}
+         }
 
+         return null;
+      }
+   }
+}

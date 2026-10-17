@@ -1,49 +1,41 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
-
-import com.spire.presentation.packages.sprlsn;
-import com.spire.presentation.packages.sprtea;
-import com.spire.presentation.packages.sprxln;
 
 @sprtea
 public class sprufo {
-    private sprxln cfr_renamed_1;
-    private boolean cfr_renamed_2;
-    private sprlsn cfr_renamed_3;
-    private sprxln cfr_renamed_4;
+   private sprxln spr_u2026_;
+   private boolean spr_u203C_;
+   private sprlsn spr_u201D_;
+   private sprxln spr_u2031_;
 
-    public void cfr_renamed_16320(sprxln arg0) {
-        this.cfr_renamed_1 = arg0;
-    }
+   public void spr_u2541__u2518_/* $VF was: spr╁┘ */(sprxln sprxln) {
+      this.spr_u2026_ = sprxln;
+   }
 
-    public boolean cfr_renamed_16321() {
-        return this.cfr_renamed_2;
-    }
+   public boolean spr_u2242__u2515_/* $VF was: spr≂┕ */() {
+      return this.spr_u203C_;
+   }
 
-    public void cfr_renamed_16322(sprxln arg0) {
-        this.cfr_renamed_4 = arg0;
-    }
+   public void spr_u2578__u2518_/* $VF was: spr╸┘ */(sprxln sprxln) {
+      this.spr_u2031_ = sprxln;
+   }
 
-    public void cfr_renamed_16323(boolean arg0) {
-        this.cfr_renamed_2 = arg0;
-    }
+   public void spr_u2516__u2515_/* $VF was: spr┖┕ */(boolean i) {
+      this.spr_u203C_ = (boolean)i;
+   }
 
-    public sprlsn cfr_renamed_16324() {
-        return this.cfr_renamed_3;
-    }
+   public sprlsn spr_u06E9__u2515_/* $VF was: spr۩┕ */() {
+      return this.spr_u201D_;
+   }
 
-    public sprxln cfr_renamed_16325() {
-        return this.cfr_renamed_4;
-    }
+   public sprxln spr_u2514__u2515_/* $VF was: spr└┕ */() {
+      return this.spr_u2031_;
+   }
 
-    public sprxln cfr_renamed_12669() {
-        return this.cfr_renamed_1;
-    }
+   public sprxln spr_u222F__u00AC_/* $VF was: spr∯¬ */() {
+      return this.spr_u2026_;
+   }
 
-    public void cfr_renamed_16326(sprlsn arg0) {
-        this.cfr_renamed_3 = arg0;
-    }
+   public void spr_u2591__u2518_/* $VF was: spr░┘ */(sprlsn sprlsn) {
+      this.spr_u201D_ = sprlsn;
+   }
 }
-

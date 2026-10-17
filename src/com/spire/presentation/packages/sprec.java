@@ -1,14 +1,10 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
 import java.io.IOException;
 import java.math.BigInteger;
 
 public interface sprec {
-    public BigInteger[] cfr_renamed_496(byte[] var1) throws IOException;
+   BigInteger[] spr_u25A9__uFEFF__u2014_/* $VF was: spr▩﻿— */(byte[] abyte) throws IOException;
 
-    public byte[] cfr_renamed_2473(BigInteger var1, BigInteger var2) throws IOException;
+   byte[] spr_u232C__uFEFF__u2014_/* $VF was: spr⌬﻿— */(BigInteger biginteger, BigInteger biginteger1) throws IOException;
 }
-

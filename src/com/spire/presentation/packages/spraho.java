@@ -1,204 +1,176 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprcp;
-import com.spire.presentation.packages.sprdho;
-import com.spire.presentation.packages.sprdmo;
-import com.spire.presentation.packages.spreu;
-import com.spire.presentation.packages.sprfw;
-import com.spire.presentation.packages.sprghp;
-import com.spire.presentation.packages.sprgso;
-import com.spire.presentation.packages.sprgu;
-import com.spire.presentation.packages.sprhhp;
-import com.spire.presentation.packages.sprms;
-import com.spire.presentation.packages.sprmu;
-import com.spire.presentation.packages.sprovja;
-import com.spire.presentation.packages.sprpln;
-import com.spire.presentation.packages.sprtea;
-import com.spire.presentation.packages.spruq;
-import com.spire.presentation.packages.sprwbp;
-import com.spire.presentation.packages.sprwvn;
-import com.spire.presentation.packages.sprxr;
-
 @sprtea
-public class spraho
-implements sprcp,
-sprxr,
-spruq,
-sprfw,
-sprmu,
-sprms {
-    private String cfr_renamed_91;
-    private sprdho cfr_renamed_0;
-    private sprpln cfr_renamed_1;
-    private sprhhp cfr_renamed_2;
-    private boolean cfr_renamed_3;
-    private sprdmo cfr_renamed_4;
+public class spraho implements sprcp, sprxr, spruq, sprfw, sprmu, sprms {
+   private String spr_u2018_;
+   private sprdho spr_u2020_;
+   private sprpln spr_u2026_;
+   private sprhhp spr_u203C_;
+   private boolean spr_u201D_;
+   private sprdmo spr_u2031_;
 
-    /*
-     * WARNING - void declaration
-     */
-    public spraho(String string, sprdmo sprdmo2, sprpln sprpln2, sprhhp sprhhp2, boolean bl) {
-        void arg3;
-        void arg2;
-        void arg1;
-        void arg0;
-        spraho spraho2 = this;
-        spraho spraho3 = this;
-        this.cfr_renamed_91 = arg0;
-        spraho3.cfr_renamed_4 = arg1;
-        spraho3.cfr_renamed_1 = arg2;
-        spraho2.cfr_renamed_2 = arg3;
-        spraho2.cfr_renamed_3 = bl;
-        spraho spraho4 = this;
-        spraho2.cfr_renamed_0 = new sprdho(arg1.cfr_renamed_16553());
-    }
+   public spraho(String s, sprdmo sprdmo, sprpln sprpln, sprhhp sprhhp, boolean i) {
+      this.spr_u2018_ = s;
+      this.spr_u2031_ = sprdmo;
+      this.spr_u2026_ = sprpln;
+      this.spr_u203C_ = sprhhp;
+      this.spr_u201D_ = (boolean)i;
+      this.spr_u2020_ = new sprdho(sprdmo.spr_u252F__u2514_/* $VF was: spr┯└ */());
+   }
 
-    @Override
-    public int cfr_renamed_16031() {
-        return spraho.cfr_renamed_16753(this.cfr_renamed_4.cfr_renamed_16536());
-    }
+   @Override
+   public int spr_u2526__u00AC_/* $VF was: spr┦¬ */() {
+      return spr_u250D__u2513_/* $VF was: spr┍┓ */(this.spr_u2031_.spr_u2156__u2513_/* $VF was: spr⅖┓ */());
+   }
 
-    @Override
-    public String cfr_renamed_13030() {
-        return this.cfr_renamed_91;
-    }
+   @Override
+   public String spr_u2523__u00AC_/* $VF was: spr┣¬ */() {
+      return this.spr_u2018_;
+   }
 
-    @Override
-    public double cfr_renamed_16754() {
-        return this.cfr_renamed_4.cfr_renamed_16540() * this.cfr_renamed_2.cfr_renamed_13265();
-    }
+   @Override
+   public double spr_u21AE__u00A9_/* $VF was: spr↮© */() {
+      return this.spr_u2031_.spr_u222C__u2514_/* $VF was: spr∬└ */() * this.spr_u203C_.spr_u00AC__u2519_/* $VF was: spr¬┙ */();
+   }
 
-    /*
-     * Enabled aggressive block sorting
-     */
-    private /* synthetic */ int cfr_renamed_16755(int arg0) {
+   @Override
+   public sprhhp spr_u250B__u00AC_/* $VF was: spr┋¬ */() {
+      return this.spr_u203C_;
+   }
+
+   @Override
+   public sprxr spr_u2510__u00AC_/* $VF was: spr┐¬ */() {
+      return this;
+   }
+
+   @Override
+   public spreu spr_u322F__u20E0__u00AC_/* $VF was: spr㈯⃠¬ */() {
+      return new sprgso(0.0);
+   }
+
+   @Override
+   public boolean spr_u2242__u00A9_/* $VF was: spr≂© */() {
+      return this.spr_u201D_;
+   }
+
+   @Override
+   public sprwbp spr_u2507__u00AC_/* $VF was: spr┇¬ */() {
+      return sprwbp.spr_u2508_;
+   }
+
+   @Override
+   public sprfw spr_u2553__u00AC_/* $VF was: spr╓¬ */() {
+      return this;
+   }
+
+   @Override
+   public double spr_u2507__u00A9_/* $VF was: spr┇© */() {
+      return 0.0;
+   }
+
+   @Override
+   public sprwbp spr_u257F__u00AC_/* $VF was: spr╿¬ */() {
+      return this.spr_u2026_ instanceof sprghp ? ((sprghp)this.spr_u2026_).spr_u224C__u00B6_/* $VF was: spr≌¶ */() : sprwbp.spr_u251D_;
+   }
+
+   @Override
+   public sprwvn spr_u00A7__u00A9_/* $VF was: spr§© */() {
+      sprwvn sprwvn = new sprwvn(1);
+      sprovja.spr_u2122__u2446__uFEFF__u2014_/* $VF was: spr™⑆﻿— */(sprwvn, this);
+      return sprwvn;
+   }
+
+   @Override
+   public int spr_u2556__u00AC_() {
+      com.spire.presentation.packages.sprdmo recoveredValue0 = this.spr_u2031_;
+      int recoveredValue1 = ((com.spire.presentation.packages.sprdmo)(recoveredValue0)).spr_u00AE__u2518_();
+      int recoveredValue2 = this.spr_u2510__u2513_((int)(recoveredValue1));
+      return (int)(recoveredValue2);
+   }
+
+   @Override
+   public sprms spr_u25A1__u00AC_/* $VF was: spr□¬ */() {
+      return this;
+   }
+
+   @Override
+   public sprwvn spr_u2247__u00A9_/* $VF was: spr≇© */() {
+      sprwvn sprwvn = new sprwvn(1);
+      sprovja.spr_u2122__u2446__uFEFF__u2014_/* $VF was: spr™⑆﻿— */(sprwvn, this);
+      return sprwvn;
+   }
+
+   @Override
+   public spreu spr_u2542__u00AC_/* $VF was: spr╂¬ */() {
+      return new sprgso(1.0);
+   }
+
+   @Override
+   public sprgu spr_u215B__u00AC_/* $VF was: spr⅛¬ */() {
+      return this.spr_u2020_;
+   }
+
+   @Override
+   public spreu spr_u2508__u00AC_/* $VF was: spr┈¬ */() {
+      return new sprgso(0.0);
+   }
+
+   @Override
+   public double spr_u2534__u00A9_/* $VF was: spr┴© */() {
+      return this.spr_u2031_.spr_u25A1__u2514_/* $VF was: spr□└ */() * this.spr_u203C_.spr_u00AC__u2519_/* $VF was: spr¬┙ */();
+   }
+
+
+    private static  int spr_u250D__u2513_(int arg0) {
         switch (arg0) {
             case 0: {
-                if (this.cfr_renamed_4.cfr_renamed_16556()) {
-                    return 2;
-                }
                 return 0;
             }
             case 1: {
                 return 1;
             }
             case 2: {
-                if (this.cfr_renamed_4.cfr_renamed_16556()) {
-                    return 0;
-                }
                 return 2;
             }
         }
         return 0;
     }
 
-    @Override
-    public sprhhp cfr_renamed_13257() {
-        return this.cfr_renamed_2;
-    }
-
-    @Override
-    public sprxr cfr_renamed_16756() {
-        return this;
-    }
-
-    @Override
-    public spreu cfr_renamed_16757() {
-        return new sprgso(0.0);
-    }
-
-    @Override
-    public boolean cfr_renamed_16709() {
-        return this.cfr_renamed_3;
-    }
-
-    @Override
-    public sprwbp cfr_renamed_13268() {
-        return sprwbp.cfr_renamed_1447;
-    }
-
-    /*
-     * Enabled aggressive block sorting
-     */
-    private static /* synthetic */ int cfr_renamed_16753(int arg0) {
-        switch (arg0) {
-            case 0: {
-                return 0;
+   private int spr_u2510__u2513_(int arg0) {
+      switch (arg0) {
+         case 0: {
+         com.spire.presentation.packages.spraho recoveredValue0 = (com.spire.presentation.packages.spraho)(this);
+         looprecoveredValue1: while (true) {
+            if (0 != 0) {
+               com.spire.presentation.packages.spraho recoveredValue2 = (com.spire.presentation.packages.spraho)(recoveredValue0);
+               recoveredValue0 = recoveredValue2;
+               continue looprecoveredValue1;
+            } else {
+               com.spire.presentation.packages.sprdmo recoveredValue3 = ((com.spire.presentation.packages.spraho)(recoveredValue0)).spr_u2031_;
+               boolean recoveredValue4 = ((com.spire.presentation.packages.sprdmo)(recoveredValue3)).spr_u00A7__u2514_();
+               if ((recoveredValue4 ? 1 : 0) == 0) {
+                  return (int)(0);
+               } else {
+                  return (int)(2);
+               }
             }
-            case 1: {
-                return 1;
-            }
-            case 2: {
-                return 2;
-            }
-        }
-        return 0;
-    }
-
-    @Override
-    public sprfw cfr_renamed_16758() {
-        return this;
-    }
-
-    @Override
-    public double cfr_renamed_16759() {
-        return 0.0;
-    }
-
-    @Override
-    public sprwbp cfr_renamed_13973() {
-        if (this.cfr_renamed_1 instanceof sprghp) {
-            return ((sprghp)this.cfr_renamed_1).cfr_renamed_12553();
-        }
-        return sprwbp.cfr_renamed_1513;
-    }
-
-    @Override
-    public sprwvn cfr_renamed_16760() {
-        sprwvn sprwvn2 = new sprwvn(1);
-        sprovja.cfr_renamed_11658(sprwvn2, this);
-        return sprwvn2;
-    }
-
-    @Override
-    public int cfr_renamed_16761() {
-        spraho spraho2 = this;
-        return spraho2.cfr_renamed_16755(spraho2.cfr_renamed_4.cfr_renamed_16549());
-    }
-
-    @Override
-    public sprms cfr_renamed_16533() {
-        return this;
-    }
-
-    @Override
-    public sprwvn cfr_renamed_12635() {
-        sprwvn sprwvn2 = new sprwvn(1);
-        sprovja.cfr_renamed_11658(sprwvn2, this);
-        return sprwvn2;
-    }
-
-    @Override
-    public spreu cfr_renamed_16762() {
-        return new sprgso(1.0);
-    }
-
-    @Override
-    public sprgu cfr_renamed_16763() {
-        return this.cfr_renamed_0;
-    }
-
-    @Override
-    public spreu cfr_renamed_16764() {
-        return new sprgso(0.0);
-    }
-
-    @Override
-    public double cfr_renamed_16765() {
-        return this.cfr_renamed_4.cfr_renamed_16550() * this.cfr_renamed_2.cfr_renamed_13265();
-    }
+         }
+         }
+         case 1: {
+         return (int)(1);
+         }
+         case 2: {
+         com.spire.presentation.packages.sprdmo recoveredValue5 = ((com.spire.presentation.packages.spraho)(this)).spr_u2031_;
+         boolean recoveredValue6 = ((com.spire.presentation.packages.sprdmo)(recoveredValue5)).spr_u00A7__u2514_();
+         if ((recoveredValue6 ? 1 : 0) == 0) {
+            return (int)(2);
+         } else {
+            return (int)(0);
+         }
+         }
+         default: {
+         return (int)(0);
+         }
+      }
+   }
 }
-

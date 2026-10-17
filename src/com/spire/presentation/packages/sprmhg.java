@@ -1,65 +1,38 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprato;
-import com.spire.presentation.packages.sprbgk;
-import com.spire.presentation.packages.sprbj;
-import com.spire.presentation.packages.sprddm;
-import com.spire.presentation.packages.sprlem;
-import com.spire.presentation.packages.sprnfg;
-import com.spire.presentation.packages.sprqkg;
-import com.spire.presentation.packages.sprull;
-import com.spire.presentation.packages.sprwn;
-import com.spire.presentation.packages.spryhg;
-import com.spire.presentation.packages.sprymg;
-import com.spire.presentation.packages.spryye;
 import java.security.SecureRandom;
 
-public abstract class sprmhg
-extends sprymg {
-    private spryye cfr_renamed_3;
-    private SecureRandom cfr_renamed_4;
+public abstract class sprmhg extends sprymg {
+   private spryye spr_u201D_;
+   private SecureRandom spr_u2031_;
 
-    /*
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    @Override
-    public byte[] cfr_renamed_7424(sprnfg arg0) throws spryhg {
-        sprmhg sprmhg2 = this;
-        sprwn sprwn2 = sprmhg2.cfr_renamed_7485(sprmhg2.cfr_renamed_615().cfr_renamed_593());
-        sprbj sprbj2 = sprmhg2.cfr_renamed_3;
-        if (sprmhg2.cfr_renamed_4 != null) {
-            sprbj2 = new sprbgk(sprbj2, this.cfr_renamed_4);
-        }
-        try {
-            byte[] byArray = sprqkg.cfr_renamed_7480(arg0);
-            sprwn sprwn3 = sprwn2;
-            sprwn3.cfr_renamed_5535(true, sprbj2);
-            return sprwn3.cfr_renamed_1337(byArray, 0, byArray.length);
-        }
-        catch (sprull sprull2) {
-            throw new spryhg(sprato.cfr_renamed_9("o.{\"v%:4u`\u007f.y2c0n`y/t4\u007f.n3:+\u007f9"), sprull2);
-        }
-    }
+   @Override
+   public byte[] spr_u258E__u2013_/* $VF was: spr▎– */(sprnfg sprnfg) throws spryhg {
+      sprwn sprwn = this.spr_u253F__u2326_/* $VF was: spr┿⌦ */(this.spr_u250C_/* $VF was: spr┌ */().spr_u250F_/* $VF was: spr┏ */());
+      sprbj sprbj = this.spr_u201D_;
+      if (this.spr_u2031_ != null) {
+         sprbj = new sprbgk(sprbj, this.spr_u2031_);
+      }
 
-    public sprmhg cfr_renamed_1555(SecureRandom arg0) {
-        this.cfr_renamed_4 = arg0;
-        return this;
-    }
+      try {
+         byte[] abyte;
+         byte[] abyte1 = abyte = sprqkg.spr_u250F__u232B_/* $VF was: spr┏⌫ */(sprnfg);
+         sprwn.spr_u25A8__uFEFF__u2014_/* $VF was: spr▨﻿— */(true, sprbj);
+         return sprwn.spr_u250A_/* $VF was: spr┊ */(abyte1, 0, abyte.length);
+      } catch (sprull sprull) {
+         throw new spryhg(sprato.spr_u2156__u201C_/* $VF was: spr⅖“ */("o.{\"v%:4u`\u007f.y2c0n`y/t4\u007f.n3:+\u007f9"), sprull);
+      }
+   }
 
-    public abstract sprwn cfr_renamed_7485(sprlem var1);
+   public sprmhg spr_u2159__u2042_/* $VF was: spr⅙⁂ */(SecureRandom securerandom) {
+      this.spr_u2031_ = securerandom;
+      return this;
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprmhg(sprddm sprddm2, spryye spryye2) {
-        super((sprddm)arg0);
-        void arg0;
-        this.cfr_renamed_3 = spryye2;
-    }
+   public abstract sprwn spr_u253F__u2326_/* $VF was: spr┿⌦ */(sprlem sprlem);
+
+   public sprmhg(sprddm sprddm, spryye spryye) {
+      super(sprddm);
+      this.spr_u201D_ = spryye;
+   }
 }
-

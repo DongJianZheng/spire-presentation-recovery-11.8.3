@@ -1,24 +1,14 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprnco;
-import com.spire.presentation.packages.sprqog;
-import com.spire.presentation.packages.sprqsn;
-import com.spire.presentation.packages.sprtea;
-
 @sprtea
-public class sprvyn
-extends sprqsn {
-    @sprtea
-    public sprvyn() {
-        super(sprqog.cfr_renamed_9("R\"b)u?S\"|\"b"));
-    }
+public class sprvyn extends sprqsn {
+   @sprtea
+   public sprvyn() {
+      super(sprqog.spr_u2156__u201C_/* $VF was: spr⅖“ */("R\"b)u?S\"|\"b"));
+   }
 
-    @sprtea
-    public sprvyn(sprnco arg0) {
-        super(arg0);
-    }
+   @sprtea
+   public sprvyn(sprnco sprnco) {
+      super(sprnco);
+   }
 }
-

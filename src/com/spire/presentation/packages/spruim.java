@@ -1,45 +1,36 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprjah;
-import com.spire.presentation.packages.sprkqe;
-import com.spire.presentation.packages.sprmam;
-import com.spire.presentation.packages.sproze;
-import com.spire.presentation.packages.sprzcm;
 import java.io.IOException;
 import java.security.SecureRandom;
 
-public class spruim
-extends sprzcm {
-    private final byte[] cfr_renamed_4;
+public class spruim extends sprzcm {
+   private final byte[] spr_u2031_;
 
-    public spruim(int arg0, SecureRandom arg1) {
-        this(spruim.cfr_renamed_11080(arg0, arg1));
-    }
+   public spruim(int i, SecureRandom securerandom) {
+      this(spr_u2509__u2476_/* $VF was: spr┉⑶ */(i, securerandom));
+   }
 
-    @Override
-    public void cfr_renamed_11038(sprjah arg0) throws IOException {
-        arg0.cfr_renamed_11039(21, this.cfr_renamed_4);
-    }
+   @Override
+   public void spr_u2504__u2013_/* $VF was: spr┄– */(sprjah sprjah) throws IOException {
+      sprjah.spr_u2515__u232C_/* $VF was: spr┕⌬ */(21, this.spr_u2031_);
+   }
 
-    public spruim(byte[] byArray) {
-        this.cfr_renamed_4 = byArray;
-    }
+   public spruim(byte[] abyte) {
+      this.spr_u2031_ = abyte;
+   }
 
-    public byte[] cfr_renamed_5888() {
-        return sproze.cfr_renamed_158(this.cfr_renamed_4);
-    }
+   public byte[] spr_u322C__u20DD__u222F_/* $VF was: spr㈬⃝∯ */() {
+      return sproze.spr_u2592__u201D_/* $VF was: spr▒” */(this.spr_u2031_);
+   }
 
-    private static /* synthetic */ byte[] cfr_renamed_11080(int arg0, SecureRandom arg1) {
-        byte[] byArray = new byte[arg0];
-        arg1.nextBytes(byArray);
-        return byArray;
-    }
+   public spruim(sprmam sprmam) throws IOException {
+      this.spr_u2031_ = sprkqe.spr_u203C__u201D_/* $VF was: spr‼” */(sprmam);
+   }
 
-    public spruim(sprmam sprmam2) throws IOException {
-        this.cfr_renamed_4 = sprkqe.cfr_renamed_471(sprmam2);
-    }
+   private static byte[] spr_u2509__u2476_(int arg0, java.security.SecureRandom arg1) {
+      byte[] recoveredValue0 = new byte[arg0];
+      byte[] recoveredValue1 = recoveredValue0;
+      ((java.security.SecureRandom)(arg1)).nextBytes((byte[])(recoveredValue1));
+      return (byte[])(recoveredValue1);
+   }
 }
-

@@ -1,28 +1,17 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprieo;
-import com.spire.presentation.packages.sprioo;
-import com.spire.presentation.packages.sprpip;
-import com.spire.presentation.packages.sprpln;
-import com.spire.presentation.packages.sprtea;
-
 @sprtea
-public class sprzmo
-extends sprieo {
-    private byte[] cfr_renamed_4;
+public class sprzmo extends sprieo {
+   private byte[] spr_u2031_;
 
-    public sprzmo(byte[] byArray) {
-        this.cfr_renamed_4 = byArray;
-    }
+   public sprzmo(byte[] abyte) {
+      this.spr_u2031_ = abyte;
+   }
 
-    @Override
-    public sprpln cfr_renamed_16280(sprioo arg0) {
-        sprpip sprpip2 = new sprpip(this.cfr_renamed_4, 0);
-        sprpip2.cfr_renamed_12643(arg0.cfr_renamed_16286());
-        return sprpip2;
-    }
+   @Override
+   public sprpln spr_u2156__u250F_/* $VF was: spr⅖┏ */(sprioo sprioo) {
+      sprpip sprpip = new sprpip(this.spr_u2031_, 0);
+      sprpip.spr_u2523__u250B_/* $VF was: spr┣┋ */(sprioo.spr_u25A4__u2518_/* $VF was: spr▤┘ */());
+      return sprpip;
+   }
 }
-

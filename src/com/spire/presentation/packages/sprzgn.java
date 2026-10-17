@@ -1,107 +1,97 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
-
-import com.spire.presentation.packages.sprcgo;
-import com.spire.presentation.packages.sprjre;
-import com.spire.presentation.packages.sprtea;
 
 @sprtea
 public final class sprzgn {
-    public static final int cfr_renamed_0 = 3;
-    public static final int cfr_renamed_1 = 1;
-    public static final int cfr_renamed_2 = 4;
-    public static final int cfr_renamed_3 = 2;
-    public static final int cfr_renamed_4 = 0;
+   public static final int spr_u2020_ = 3;
+   public static final int spr_u2026_ = 1;
+   public static final int spr_u203C_ = 4;
+   public static final int spr_u201D_ = 2;
+   public static final int spr_u2031_ = 0;
 
-    public static int[] cfr_renamed_205() {
-        int[] nArray = new int[4];
-        nArray[0] = 0;
-        nArray[1] = 1;
-        nArray[2] = 2;
-        nArray[3] = 3;
-        return nArray;
-    }
+   public static int[] spr_u2551__u00AC_/* $VF was: spr║¬ */() {
+      int[] aint = new int[4];
+      boolean flag = true;
+      aint[0] = 0;
+      aint[1] = 1;
+      aint[2] = 2;
+      aint[3] = 3;
+      return aint;
+   }
 
-    private /* synthetic */ sprzgn() {
-    }
+   public static String spr_u2243_/* $VF was: spr≃ */(int i) {
+      switch (i) {
+         case 0:
 
-    /*
-     * Enabled aggressive block sorting
-     */
-    public static String cfr_renamed_957(int arg0) {
-        switch (arg0) {
-            case 0: {
-                return sprcgo.cfr_renamed_9("B\u007fi~Au~\u007f");
-            }
-            case 1: {
-                return sprjre.cfr_renamed_9("]'p(t\u000fp%z");
-            }
-            case 2: {
-                return sprcgo.cfr_renamed_9("\\eteidIx{~ni~");
-            }
-            case 3: {
-                return sprjre.cfr_renamed_9("\rv%v8w\u000fp%z");
-            }
-        }
-        return sprcgo.cfr_renamed_9("Obqbu{t,X`uoq_nmni:z{`oi4");
-    }
+            return sprcgo.spr_u2156__u201C_/* $VF was: spr⅖“ */("B\u007fi~Au~\u007f");
+         case 1:
+            return sprjre.spr_u2156__u201C_/* $VF was: spr⅖“ */("]'p(t\u000fp%z");
+         case 2:
+            return sprcgo.spr_u2156__u201C_/* $VF was: spr⅖“ */("\\eteidIx{~ni~");
+         case 3:
+            return sprjre.spr_u2156__u201C_/* $VF was: spr⅖“ */("\rv%v8w\u000fp%z");
+         default:
+            return sprcgo.spr_u2156__u201C_/* $VF was: spr⅖“ */("Obqbu{t,X`uoq_nmni:z{`oi4");
+      }
+   }
 
-    public static int cfr_renamed_5644(String arg0) {
-        if (sprjre.cfr_renamed_9("\u0005z.{\u0006p9z").equals(arg0)) {
-            return 0;
-        }
-        if (sprcgo.cfr_renamed_9("X`uoqHub\u007f").equals(arg0)) {
-            return 1;
-        }
-        if (sprjre.cfr_renamed_9("Y\"q\"l#L?~9k.{").equals(arg0)) {
-            return 2;
-        }
-        if (sprcgo.cfr_renamed_9("Jsbs\u007frHub\u007f").equals(arg0)) {
-            return 3;
-        }
-        throw new IllegalArgumentException(sprjre.cfr_renamed_9("\u001eq q$h%?\ts$| L?~?zkq*r.1"));
-    }
+   public static int spr_u322B__u20E1__u222F_/* $VF was: spr㈫⃡∯ */(String s) {
+      if (sprjre.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u0005z.{\u0006p9z").equals(s)) {
+         return 0;
+      } else if (sprcgo.spr_u2156__u201C_/* $VF was: spr⅖“ */("X`uoqHub\u007f").equals(s)) {
+         return 1;
+      } else if (sprjre.spr_u2156__u201C_/* $VF was: spr⅖“ */("Y\"q\"l#L?~9k.{").equals(s)) {
+         return 2;
+      } else if (sprcgo.spr_u2156__u201C_/* $VF was: spr⅖“ */("Jsbs\u007frHub\u007f").equals(s)) {
+         return 3;
+      } else {
+         throw new IllegalArgumentException(sprjre.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u001eq q$h%?\ts$| L?~?zkq*r.1"));
+      }
+   }
 
-    public static String cfr_renamed_9(String s) {
-        int n = s.length();
-        int n2 = n - 1;
-        char[] cArray = new char[n];
-        int n3 = (2 ^ 5) << 3 ^ 1;
-        int cfr_ignored_0 = (2 ^ 5) << 3 ^ 3;
-        int n4 = n2;
-        int n5 = 1 << 3 ^ (2 ^ 5);
-        while (n4 >= 0) {
-            int n6 = n2--;
-            cArray[n6] = (char)(s.charAt(n6) ^ n5);
-            if (n2 < 0) break;
-            int n7 = n2--;
-            cArray[n7] = (char)(s.charAt(n7) ^ n3);
-            n4 = n2;
-        }
-        return new String(cArray);
-    }
+   public static String spr_u2156__u201C_/* $VF was: spr⅖“ */(String s) {
+      int j1 = (2 ^ 5) << 3 ^ 3;
+      int k1 = 1 << 3 ^ 2 ^ 5;
+      int l1 = (2 ^ 5) << 3 ^ 1;
+      int i2 = s.length();
+      char[] achar1 = new char[i2];
+      boolean flag = true;
+      int j;
+      int l = j = i2 - 1;
+      char[] achar = achar1;
+      int k = l1;
+      j1 = l;
+      int i = k1;
 
-    /*
-     * Enabled aggressive block sorting
-     */
-    public static String cfr_renamed_5544(int arg0) {
-        switch (arg0) {
-            case 0: {
-                return sprcgo.cfr_renamed_9("B\u007fi~Au~\u007f");
-            }
-            case 1: {
-                return sprjre.cfr_renamed_9("]'p(t\u000fp%z");
-            }
-            case 2: {
-                return sprcgo.cfr_renamed_9("\\eteidIx{~ni~");
-            }
-            case 3: {
-                return sprjre.cfr_renamed_9("\rv%v8w\u000fp%z");
-            }
-        }
-        return sprcgo.cfr_renamed_9("Obqbu{t,X`uoq_nmni:z{`oi4");
-    }
+      while (j1 >= 0) {
+         k1 = j;
+         int i1 = s.charAt(j);
+         j--;
+         achar[k1] = (char)(i1 ^ i);
+         if (j < 0) {
+            break;
+         }
+
+         i1 = j--;
+         achar[i1] = (char)(s.charAt(i1) ^ k);
+         j1 = j;
+      }
+
+      return new String(achar);
+   }
+
+   public static String spr_u253E__u2019_/* $VF was: spr┾’ */(int i) {
+      switch (i) {
+         case 0:
+
+            return sprcgo.spr_u2156__u201C_/* $VF was: spr⅖“ */("B\u007fi~Au~\u007f");
+         case 1:
+            return sprjre.spr_u2156__u201C_/* $VF was: spr⅖“ */("]'p(t\u000fp%z");
+         case 2:
+            return sprcgo.spr_u2156__u201C_/* $VF was: spr⅖“ */("\\eteidIx{~ni~");
+         case 3:
+            return sprjre.spr_u2156__u201C_/* $VF was: spr⅖“ */("\rv%v8w\u000fp%z");
+         default:
+            return sprcgo.spr_u2156__u201C_/* $VF was: spr⅖“ */("Obqbu{t,X`uoq_nmni:z{`oi4");
+      }
+   }
 }
-

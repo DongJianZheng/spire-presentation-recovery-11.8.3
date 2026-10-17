@@ -1,64 +1,49 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprjej;
-import com.spire.presentation.packages.sprprc;
-
 public final class sprnbn {
-    public static final int cfr_renamed_2 = 2;
-    public static final int cfr_renamed_3 = 0;
-    public static final int cfr_renamed_4 = 1;
+   public static final int spr_u203C_ = 2;
+   public static final int spr_u201D_ = 0;
+   public static final int spr_u2031_ = 1;
 
-    public static int[] cfr_renamed_205() {
-        int[] nArray = new int[2];
-        nArray[0] = 0;
-        nArray[1] = 1;
-        return nArray;
-    }
+   public static int[] spr_u2551__u00AC_/* $VF was: spr║¬ */() {
+      int[] aint = new int[2];
+      boolean flag = true;
+      aint[0] = 0;
+      aint[1] = 1;
+      return aint;
+   }
 
-    /*
-     * Enabled aggressive block sorting
-     */
-    public static String cfr_renamed_957(int arg0) {
-        switch (arg0) {
-            case 0: {
-                return sprjej.cfr_renamed_9("Z;\u007f\u0010u3b");
-            }
-            case 1: {
-                return sprprc.cfr_renamed_9("T`qKgQe`tpp");
-            }
-        }
-        return sprjej.cfr_renamed_9("\nu4u0l1;\u001e\u007f;T-N/\u007f>o:Z<o6t1;)z3n:5");
-    }
+   public static String spr_u2243_/* $VF was: spr≃ */(int i) {
+      switch (i) {
+         case 0:
 
-    /*
-     * Enabled aggressive block sorting
-     */
-    public static String cfr_renamed_5544(int arg0) {
-        switch (arg0) {
-            case 0: {
-                return sprprc.cfr_renamed_9("T`qK{hl");
-            }
-            case 1: {
-                return sprjej.cfr_renamed_9("Z;\u007f\u0010i\nk;z+~");
-            }
-        }
-        return sprprc.cfr_renamed_9("Q{o{kbj5Eq`Zv@tqeaaTgamzj5rth`a;");
-    }
+            return sprjej.spr_u2156__u201C_/* $VF was: spr⅖“ */("Z;\u007f\u0010u3b");
+         case 1:
+            return sprprc.spr_u2156__u201C_/* $VF was: spr⅖“ */("T`qKgQe`tpp");
+         default:
+            return sprjej.spr_u2156__u201C_/* $VF was: spr⅖“ */("\nu4u0l1;\u001e\u007f;T-N/\u007f>o:Z<o6t1;)z3n:5");
+      }
+   }
 
-    public static int cfr_renamed_5644(String arg0) {
-        if (sprjej.cfr_renamed_9("Z;\u007f\u0010u3b").equals(arg0)) {
-            return 0;
-        }
-        if (sprprc.cfr_renamed_9("T`qKgQe`tpp").equals(arg0)) {
-            return 1;
-        }
-        throw new IllegalArgumentException(sprjej.cfr_renamed_9("N1p1t(u\u007fZ;\u007f\u0010i\nk;z+~\u001ex+r0u\u007fu>v:5"));
-    }
+   public static String spr_u253E__u2019_/* $VF was: spr┾’ */(int i) {
+      switch (i) {
+         case 0:
 
-    private /* synthetic */ sprnbn() {
-    }
+            return sprprc.spr_u2156__u201C_/* $VF was: spr⅖“ */("T`qK{hl");
+         case 1:
+            return sprjej.spr_u2156__u201C_/* $VF was: spr⅖“ */("Z;\u007f\u0010i\nk;z+~");
+         default:
+            return sprprc.spr_u2156__u201C_/* $VF was: spr⅖“ */("Q{o{kbj5Eq`Zv@tqeaaTgamzj5rth`a;");
+      }
+   }
+
+   public static int spr_u322B__u20E1__u222F_/* $VF was: spr㈫⃡∯ */(String s) {
+      if (sprjej.spr_u2156__u201C_/* $VF was: spr⅖“ */("Z;\u007f\u0010u3b").equals(s)) {
+         return 0;
+      } else if (sprprc.spr_u2156__u201C_/* $VF was: spr⅖“ */("T`qKgQe`tpp").equals(s)) {
+         return 1;
+      } else {
+         throw new IllegalArgumentException(sprjej.spr_u2156__u201C_/* $VF was: spr⅖“ */("N1p1t(u\u007fZ;\u007f\u0010i\nk;z+~\u001ex+r0u\u007fu>v:5"));
+      }
+   }
 }
-

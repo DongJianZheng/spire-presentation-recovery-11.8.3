@@ -1,41 +1,27 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprcm;
-import com.spire.presentation.packages.sprddm;
-import com.spire.presentation.packages.sprdl;
-import com.spire.presentation.packages.sprgho;
-import com.spire.presentation.packages.sprgt;
-import com.spire.presentation.packages.sprkoe;
-import com.spire.presentation.packages.sprmvr;
-import com.spire.presentation.packages.sprpen;
-import com.spire.presentation.packages.sprwr;
 import java.util.HashMap;
 import java.util.Map;
 
-public class sprmkg
-implements sprcm {
-    private static Map cfr_renamed_4 = new HashMap();
+public class sprmkg implements sprcm {
+   private static Map spr_u2031_ = new HashMap();
 
-    @Override
-    public sprddm cfr_renamed_1494(String arg0) {
-        return (sprddm)cfr_renamed_4.get(sprkoe.cfr_renamed_116(arg0));
-    }
+   @Override
+   public sprddm spr_u2524_/* $VF was: spr┤ */(String s) {
+      return (sprddm)spr_u2031_.get(sprkoe.spr_u2543__u201D_/* $VF was: spr╃” */(s));
+   }
 
-    static {
-        cfr_renamed_4.put("HMACSHA1", new sprddm(sprgt.cfr_renamed_0));
-        cfr_renamed_4.put(sprmvr.cfr_renamed_9("^.W E+WQ$W"), new sprddm(sprdl.cfr_renamed_3240, sprpen.cfr_renamed_4));
-        cfr_renamed_4.put("HMACSHA256", new sprddm(sprdl.cfr_renamed_131, sprpen.cfr_renamed_4));
-        cfr_renamed_4.put("HMACSHA384", new sprddm(sprdl.cfr_renamed_1223, sprpen.cfr_renamed_4));
-        cfr_renamed_4.put("HMACSHA512", new sprddm(sprdl.cfr_renamed_2956, sprpen.cfr_renamed_4));
-        cfr_renamed_4.put(sprgho.cfr_renamed_9("!Y(W:\\(!X&D&[ "), new sprddm(sprdl.cfr_renamed_129, sprpen.cfr_renamed_4));
-        cfr_renamed_4.put(sprmvr.cfr_renamed_9("^.W E+WV'Q;Q#U"), new sprddm(sprdl.cfr_renamed_123, sprpen.cfr_renamed_4));
-        cfr_renamed_4.put(sprgho.cfr_renamed_9("!Y(W:\\('D&[ "), new sprddm(sprwr.cfr_renamed_105));
-        cfr_renamed_4.put(sprmvr.cfr_renamed_9("^.W E+WP;Q#U"), new sprddm(sprwr.cfr_renamed_728));
-        cfr_renamed_4.put(sprgho.cfr_renamed_9("!Y(W:\\('D'Q "), new sprddm(sprwr.cfr_renamed_145));
-        cfr_renamed_4.put(sprmvr.cfr_renamed_9("^.W E+WP;V'Q"), new sprddm(sprwr.cfr_renamed_119));
-    }
+   static {
+      spr_u2031_.put("HMACSHA1", new sprddm(sprgt.spr_u2020_));
+      spr_u2031_.put(sprmvr.spr_u2156__u201C_/* $VF was: spr⅖“ */("^.W E+WQ$W"), new sprddm(sprdl.spr_u250C__uFEFF__u2014_, sprpen.spr_u2031_));
+      spr_u2031_.put("HMACSHA256", new sprddm(sprdl.spr_u2247_, sprpen.spr_u2031_));
+      spr_u2031_.put("HMACSHA384", new sprddm(sprdl.spr_u2503_, sprpen.spr_u2031_));
+      spr_u2031_.put("HMACSHA512", new sprddm(sprdl.spr_u2585_, sprpen.spr_u2031_));
+      spr_u2031_.put(sprgho.spr_u2156__u201C_/* $VF was: spr⅖“ */("!Y(W:\\(!X&D&[ "), new sprddm(sprdl.spr_u2506_, sprpen.spr_u2031_));
+      spr_u2031_.put(sprmvr.spr_u2156__u201C_/* $VF was: spr⅖“ */("^.W E+WV'Q;Q#U"), new sprddm(sprdl.spr_u2521_, sprpen.spr_u2031_));
+      spr_u2031_.put(sprgho.spr_u2156__u201C_/* $VF was: spr⅖“ */("!Y(W:\\('D&[ "), new sprddm(sprwr.spr_u203B_));
+      spr_u2031_.put(sprmvr.spr_u2156__u201C_/* $VF was: spr⅖“ */("^.W E+WP;Q#U"), new sprddm(sprwr.spr_u222C_));
+      spr_u2031_.put(sprgho.spr_u2156__u201C_/* $VF was: spr⅖“ */("!Y(W:\\('D'Q "), new sprddm(sprwr.spr_uFEFF__u2014_));
+      spr_u2031_.put(sprmvr.spr_u2156__u201C_/* $VF was: spr⅖“ */("^.W E+WP;V'Q"), new sprddm(sprwr.spr_u201C_));
+   }
 }
-

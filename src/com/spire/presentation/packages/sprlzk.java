@@ -1,34 +1,20 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprfdl;
-import com.spire.presentation.packages.sprgye;
-import com.spire.presentation.packages.sprii;
-import com.spire.presentation.packages.spriil;
-import com.spire.presentation.packages.sprsil;
-import com.spire.presentation.packages.spruek;
-import com.spire.presentation.packages.sprwgk;
-import com.spire.presentation.packages.sprybl;
-import com.spire.presentation.packages.sprywa;
 import java.security.SecureRandom;
 
-public class sprlzk
-implements sprii {
-    private SecureRandom cfr_renamed_4;
+public class sprlzk implements sprii {
+   private SecureRandom spr_u2031_;
 
-    @Override
-    public sprsil cfr_renamed_1223() {
-        spruek spruek2 = new spruek(this.cfr_renamed_4);
-        sprwgk sprwgk2 = spruek2.cfr_renamed_9432();
-        return new sprsil(sprwgk2, spruek2);
-    }
+   @Override
+   public sprsil spr_u2503_/* $VF was: spr┃ */() {
+      spruek spruek;
+      sprwgk sprwgk = (spruek = new spruek(this.spr_u2031_)).spr_u00A9__u2446_/* $VF was: spr©⑆ */();
+      return new sprsil(sprwgk, spruek);
+   }
 
-    @Override
-    public void cfr_renamed_5536(sprgye arg0) {
-        this.cfr_renamed_4 = arg0.cfr_renamed_1295();
-        sprybl.cfr_renamed_9170(new sprfdl(sprywa.cfr_renamed_9("\u0003%n\"j.\u0010r\"P>y"), 128, null, spriil.cfr_renamed_91));
-    }
+   @Override
+   public void spr_u253A_/* $VF was: spr┺ */(sprgye sprgye) {
+      this.spr_u2031_ = sprgye.spr_u257D__u2046_/* $VF was: spr╽⁆ */();
+      sprybl.spr_u322C__u20DD__u246B_/* $VF was: spr㈬⃝⑫ */(new sprfdl(sprywa.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u0003%n\"j.\u0010r\"P>y"), 128, null, spriil.spr_u2018_));
+   }
 }
-

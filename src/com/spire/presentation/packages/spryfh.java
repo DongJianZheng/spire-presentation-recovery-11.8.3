@@ -1,42 +1,45 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprnrm;
-import com.spire.presentation.packages.sprqqe;
-import com.spire.presentation.packages.sprupm;
-import com.spire.presentation.packages.sprxgf;
+public class spryfh extends sprqqe {
+   private final String spr_u2031_;
 
-public class spryfh
-extends sprqqe {
-    private final String cfr_renamed_4;
+   public String spr_u2547__u232E_/* $VF was: spr╇⌮ */() {
+      return this.spr_u2031_;
+   }
 
-    private /* synthetic */ spryfh(sprupm sprupm2) {
-        this.cfr_renamed_4 = sprupm2.cfr_renamed_314();
-    }
+   @Override
+   public sprxgf spr_u201C_/* $VF was: spr“ */() {
+      return new sprnrm(this.spr_u2031_);
+   }
 
-    public String cfr_renamed_8433() {
-        return this.cfr_renamed_4;
-    }
+   public static com.spire.presentation.packages.spryfh spr_u2531__u201C_(java.lang.Object arg0) {
+      boolean recoveredValue0 = (arg0 instanceof com.spire.presentation.packages.spryfh);
+      if ((recoveredValue0 ? 1 : 0) == 0) {
+         if (arg0 == null) {
+            return (com.spire.presentation.packages.spryfh)(null);
+         } else {
+            com.spire.presentation.packages.spryfh recoveredValue3 = new com.spire.presentation.packages.spryfh((com.spire.presentation.packages.sprupm)((com.spire.presentation.packages.sprupm.spr_u2531__u201C_((java.lang.Object)(arg0)))));
+            return (com.spire.presentation.packages.spryfh)(recoveredValue3);
+         }
+      } else {
+         com.spire.presentation.packages.spryfh recoveredValue4 = (com.spire.presentation.packages.spryfh)(arg0);
+         return (com.spire.presentation.packages.spryfh)(recoveredValue4);
+      }
+   }
 
-    @Override
-    public sprxgf cfr_renamed_119() {
-        return new sprnrm(this.cfr_renamed_4);
-    }
+   
 
-    public static spryfh cfr_renamed_23(Object arg0) {
-        if (arg0 instanceof spryfh) {
-            return (spryfh)arg0;
-        }
-        if (arg0 != null) {
-            return new spryfh(sprupm.cfr_renamed_23(arg0));
-        }
-        return null;
-    }
 
-    public spryfh(String string) {
-        this.cfr_renamed_4 = string;
-    }
+   private spryfh(com.spire.presentation.packages.sprupm arg0) {
+      super();
+      java.lang.String recoveredValue0 = ((com.spire.presentation.packages.sprupm)(arg0)).spr_u2327_();
+      this.spr_u2031_ = recoveredValue0;
+      return;
+   }
+
+   public spryfh(java.lang.String arg0) {
+      super();
+      this.spr_u2031_ = arg0;
+      return;
+   }
 }
-

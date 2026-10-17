@@ -1,0 +1,24 @@
+{
+  "status": "PASS",
+  "sourceRun": "canonical3624JAR-source3616",
+  "renderer": "MuPDF1.26.4 RGB scale1 SVG native coordinates",
+  "rows": [
+    {
+      "route": "SVG_API",
+      "width": 960,
+      "height": 2186,
+      "changedPixels": 0,
+      "originalRgbSha256": "bdfb02ad60ed6868056be6e6efa072e7c3930369d672426a679a35bf572f1f93",
+      "sourceRgbSha256": "bdfb02ad60ed6868056be6e6efa072e7c3930369d672426a679a35bf572f1f93"
+    },
+    {
+      "route": "SVGZ_API",
+      "width": 960,
+      "height": 2186,
+      "changedPixels": 0,
+      "originalRgbSha256": "bdfb02ad60ed6868056be6e6efa072e7c3930369d672426a679a35bf572f1f93",
+      "sourceRgbSha256": "bdfb02ad60ed6868056be6e6efa072e7c3930369d672426a679a35bf572f1f93"
+    }
+  ],
+  "scope": "Rich3page stacked SVG/SVGZ independently rendered MuPDF1.26.4 RGB native scale;otheroverloads separate"
+}

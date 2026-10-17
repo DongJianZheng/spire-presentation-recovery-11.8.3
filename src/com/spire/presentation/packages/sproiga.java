@@ -1,0 +1,62 @@
+package com.spire.presentation.packages;
+
+public final class sproiga extends sprfbq {
+   public sproiga(Class oclass, Class oclass1) {
+      super(oclass, oclass1);
+      this.spr_u232B__u252F_/* $VF was: spr⌫┯ */(sprkto.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u000b8+2"), 0L);
+      this.spr_u232B__u252F_/* $VF was: spr⌫┯ */(sprqlaa.spr_u2156__u201C_/* $VF was: spr⅖“ */("{-W4"), 1L);
+      this.spr_u232B__u252F_/* $VF was: spr⌫┯ */(sprkto.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u000b8!2"), 2L);
+      this.spr_u232B__u252F_/* $VF was: spr⌫┯ */(sprqlaa.spr_u2156__u201C_/* $VF was: spr⅖“ */("v6Q,_<\\-"), 3L);
+      this.spr_u232B__u252F_/* $VF was: spr⌫┯ */(sprkto.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u0012)2(2+#"), 4L);
+      this.spr_u232B__u252F_/* $VF was: spr⌫┯ */(sprqlaa.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u0018F-@0P,F<"), 5L);
+      this.spr_u232B__u252F_/* $VF was: spr⌫┯ */(sprkto.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u0019$: $56&2"), 6L);
+      this.spr_u232B__u252F_/* $VF was: spr⌫┯ */(sprqlaa.spr_u2156__u201C_/* $VF was: spr⅖“ */("\t@6Q<A*[7U\u0010\\*F+G:F0]7"), 7L);
+      this.spr_u232B__u252F_/* $VF was: spr⌫┯ */("Comment", 8L);
+      this.spr_u232B__u252F_/* $VF was: spr⌫┯ */("Text", 9L);
+      this.spr_u232B__u252F_/* $VF was: spr⌫┯ */(sprkto.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u0016+.\u0004#*:,4\u0011.52"), 10L);
+      this.spr_u232B__u252F_/* $VF was: spr⌫┯ */(sprqlaa.spr_u2156__u201C_/* $VF was: spr⅖“ */("\f\\-K)W=s-]4[:"), 11L);
+      this.spr_u232B__u252F_/* $VF was: spr⌫┯ */(sprkto.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u0016#7>+0"), 12L);
+      this.spr_u232B__u252F_/* $VF was: spr⌫┯ */(sprqlaa.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u001b]6^<S7"), 13L);
+      this.spr_u232B__u252F_/* $VF was: spr⌫┯ */(sprkto.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u0013 4,:$;"), 14L);
+      this.spr_u232B__u252F_/* $VF was: spr⌫┯ */(sprqlaa.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u001f^6S-"), 15L);
+      this.spr_u232B__u252F_/* $VF was: spr⌫┯ */(sprkto.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u0001805)2"), 16L);
+      this.spr_u232B__u252F_/* $VF was: spr⌫┯ */(sprqlaa.spr_u2156__u201C_/* $VF was: spr⅖“ */("v,@8F0]7"), 17L);
+      this.spr_u232B__u252F_/* $VF was: spr⌫┯ */(sprkto.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u0001612\u0011>(2"), 18L);
+      this.spr_u232B__u252F_/* $VF was: spr⌫┯ */(sprqlaa.spr_u2156__u201C_/* $VF was: spr⅖“ */("f0_<"), 19L);
+      this.spr_u232B__u252F_/* $VF was: spr⌫┯ */("Date", 20L);
+      this.spr_u232B__u252F_/* $VF was: spr⌫┯ */(sprkto.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u0002\u000e 67\u001a*91?"), 21L);
+      this.spr_u232B__u252F_/* $VF was: spr⌫┯ */(sprqlaa.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u001ek<S+"), 22L);
+      this.spr_u232B__u252F_/* $VF was: spr⌫┯ */(sprkto.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u0010\b8+#-\u0013$."), 23L);
+      this.spr_u232B__u252F_/* $VF was: spr⌫┯ */(sprqlaa.spr_u2156__u201C_/* $VF was: spr⅖“ */("u\u001dS "), 24L);
+      this.spr_u232B__u252F_/* $VF was: spr⌫┯ */(sprkto.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u0002\u001a*91?"), 25L);
+      this.spr_u232B__u252F_/* $VF was: spr⌫┯ */(sprqlaa.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u0011W!p0\\8@ "), 26L);
+      this.spr_u232B__u252F_/* $VF was: spr⌫┯ */(sprkto.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u0007662sc\u0007>+67."), 27L);
+      this.spr_u232B__u252F_/* $VF was: spr⌫┯ */(sprqlaa.spr_u2156__u201C_/* $VF was: spr⅖“ */("s7K\f@0"), 28L);
+      this.spr_u232B__u252F_/* $VF was: spr⌫┯ */(sprkto.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u0006\u000b6(2"), 29L);
+      this.spr_u232B__u252F_/* $VF was: spr⌫┯ */(sprqlaa.spr_u2156__u201C_/* $VF was: spr⅖“ */("|6F8F0]7"), 30L);
+      this.spr_u232B__u252F_/* $VF was: spr⌫┯ */(sprkto.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u000b87:$;,- 3\u0016#7>+0"), 31L);
+      this.spr_u232B__u252F_/* $VF was: spr⌫┯ */(sprqlaa.spr_u2156__u201C_/* $VF was: spr⅖“ */("\r]2W7"), 32L);
+      this.spr_u232B__u252F_/* $VF was: spr⌫┯ */(sprkto.spr_u2156__u201C_/* $VF was: spr⅖“ */("\t6+006\"2"), 33L);
+      this.spr_u232B__u252F_/* $VF was: spr⌫┯ */(sprqlaa.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u0017_\r]2W7"), 34L);
+      this.spr_u232B__u252F_/* $VF was: spr⌫┯ */("Name", 35L);
+      this.spr_u232B__u252F_/* $VF was: spr⌫┯ */(sprkto.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u000b\u0014\u000b6(2"), 36L);
+      this.spr_u232B__u252F_/* $VF was: spr⌫┯ */("Id", 37L);
+      this.spr_u232B__u252F_/* $VF was: spr⌫┯ */(sprqlaa.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u0010V+W?"), 38L);
+      this.spr_u232B__u252F_/* $VF was: spr⌫┯ */(sprkto.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u000091>1."), 39L);
+      this.spr_u232B__u252F_/* $VF was: spr⌫┯ */(sprqlaa.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u0010\\-W>W+"), 40L);
+      this.spr_u232B__u252F_/* $VF was: spr⌫┯ */(sprkto.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u000b8+\u0007*$,#,! \u001e+# 0 %"), 41L);
+      this.spr_u232B__u252F_/* $VF was: spr⌫┯ */(sprqlaa.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u0017W>S-[/W\u0010\\-W>W+"), 42L);
+      this.spr_u232B__u252F_/* $VF was: spr⌫┯ */(sprkto.spr_u2156__u201C_/* $VF was: spr⅖“ */("\t8+0"), 43L);
+      this.spr_u232B__u252F_/* $VF was: spr⌫┯ */(sprqlaa.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u0010\\-"), 44L);
+      this.spr_u232B__u252F_/* $VF was: spr⌫┯ */(sprkto.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u0004-87#"), 45L);
+      this.spr_u232B__u252F_/* $VF was: spr⌫┯ */(sprqlaa.spr_u2156__u201C_/* $VF was: spr⅖“ */("p F<"), 46L);
+      this.spr_u232B__u252F_/* $VF was: spr⌫┯ */(sprkto.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u000b8+\u0019 0$#,! \u001e+# 0 %"), 47L);
+      this.spr_u232B__u252F_/* $VF was: spr⌫┯ */(sprqlaa.spr_u2156__u201C_/* $VF was: spr⅖“ */("g7A0U7W=~6\\>"), 48L);
+      this.spr_u232B__u252F_/* $VF was: spr⌫┯ */(sprkto.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u0002+$,0+2!\u001e+#"), 49L);
+      this.spr_u232B__u252F_/* $VF was: spr⌫┯ */(sprqlaa.spr_u2156__u201C_/* $VF was: spr⅖“ */("\f\\*[>\\<V\nZ6@-"), 50L);
+      this.spr_u232B__u252F_/* $VF was: spr⌫┯ */(sprkto.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u001096>\"9 3\u0007.12"), 51L);
+      this.spr_u232B__u252F_/* $VF was: spr⌫┯ */(sprqlaa.spr_u2156__u201C_/* $VF was: spr⅖“ */("\t]*[-[/W\u0010\\-W>W+"), 52L);
+      this.spr_u232B__u252F_/* $VF was: spr⌫┯ */(sprkto.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u000e 67\u001a*91?\u0001\"761>*9"), 53L);
+      this.spr_u232B__u252F_/* $VF was: spr⌫┯ */(sprqlaa.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u001dS f0_<v,@8F0]7"), 54L);
+   }
+}

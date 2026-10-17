@@ -1,45 +1,41 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprkra;
-import com.spire.presentation.packages.sprlqe;
-import com.spire.presentation.packages.sprrge;
-import com.spire.presentation.packages.sprrlb;
-import com.spire.presentation.packages.sprvva;
-import com.spire.presentation.packages.sprxue;
+public class sprnie extends sprkra {
+   private sprxue spr_u2031_;
 
-public class sprnie
-extends sprkra {
-    private sprxue cfr_renamed_4;
+   @Override
+   public sprvva spr_u201C_/* $VF was: spr“ */() {
+      return this.spr_u2031_;
+   }
 
-    private /* synthetic */ sprnie(sprxue sprxue2) {
-        this.cfr_renamed_4 = sprxue2;
-    }
+   public static com.spire.presentation.packages.sprnie spr_u2531__u201C_(java.lang.Object arg0) {
+      boolean recoveredValue0 = (arg0 instanceof com.spire.presentation.packages.sprnie);
+      if ((recoveredValue0 ? 1 : 0) == 0) {
+         if (arg0 == null) {
+            return (com.spire.presentation.packages.sprnie)(null);
+         } else {
+            com.spire.presentation.packages.sprnie recoveredValue3 = new com.spire.presentation.packages.sprnie((com.spire.presentation.packages.sprxue)((com.spire.presentation.packages.sprxue.spr_u2531__u201C_((java.lang.Object)(arg0)))));
+            return (com.spire.presentation.packages.sprnie)(recoveredValue3);
+         }
+      } else {
+         com.spire.presentation.packages.sprnie recoveredValue4 = (com.spire.presentation.packages.sprnie)(arg0);
+         return (com.spire.presentation.packages.sprnie)(recoveredValue4);
+      }
+   }
 
-    @Override
-    public sprvva cfr_renamed_119() {
-        return this.cfr_renamed_4;
-    }
+   
 
-    public static sprnie cfr_renamed_23(Object arg0) {
-        if (arg0 instanceof sprnie) {
-            return (sprnie)arg0;
-        }
-        if (arg0 != null) {
-            return new sprnie(sprxue.cfr_renamed_23(arg0));
-        }
-        return null;
-    }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprnie(sprrlb sprrlb2) {
-        void arg0;
-        sprnie sprnie2 = this;
-        sprnie2.cfr_renamed_4 = new sprlqe(sprrge.cfr_renamed_2512((sprrlb)arg0));
-    }
+   private sprnie(com.spire.presentation.packages.sprxue arg0) {
+      super();
+      this.spr_u2031_ = arg0;
+      return;
+   }
+
+   public sprnie(com.spire.presentation.packages.sprrlb arg0) {
+      super();
+      com.spire.presentation.packages.sprlqe recoveredValue2 = new com.spire.presentation.packages.sprlqe((byte[])((com.spire.presentation.packages.sprrge.spr_u215E__u21C7_((com.spire.presentation.packages.sprrlb)(arg0)))));
+      this.spr_u2031_ = recoveredValue2;
+      return;
+   }
 }
-

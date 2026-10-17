@@ -1,61 +1,41 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprasn;
-import com.spire.presentation.packages.sprcjn;
-import com.spire.presentation.packages.sprgpo;
-import com.spire.presentation.packages.sprheb;
-import com.spire.presentation.packages.sprhpo;
-import com.spire.presentation.packages.sprsin;
-import com.spire.presentation.packages.sprtea;
-import com.spire.presentation.packages.sprzhn;
 import java.util.Iterator;
 
 @sprtea
-public class sprygo
-extends sprasn {
-    private sprgpo cfr_renamed_4;
+public class sprygo extends sprasn {
+   private sprgpo spr_u2031_;
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprygo(sprgpo sprgpo2) {
-        super((sprcjn)arg0);
-        void arg0;
-        this.cfr_renamed_4 = sprgpo2;
-    }
+   public sprygo(sprgpo sprgpo) {
+      super(sprgpo);
+      this.spr_u2031_ = sprgpo;
+   }
 
-    @Override
-    public sprsin cfr_renamed_13415() {
-        return new sprhpo(this.cfr_renamed_4);
-    }
+   @Override
+   public sprsin spr_u2120__u2509_/* $VF was: spr℠┉ */() {
+      return new sprhpo(this.spr_u2031_);
+   }
 
-    @Override
-    @sprtea
-    public void cfr_renamed_12434() {
-        sprygo sprygo2 = this;
-        sprygo2.cfr_renamed_13380().cfr_renamed_12402(sprheb.cfr_renamed_9("v]\u000e3\t(\u0013,\u000f\\\"\b'\u0010t"));
-        sprygo2.cfr_renamed_13380().cfr_renamed_12423(sprzhn.cfr_renamed_9("\u001a1\u001f)"));
-    }
+   @sprtea
+   @Override
+   public void spr_u215A__u2507_/* $VF was: spr⅚┇ */() {
+      this.spr_u258E__u2507_/* $VF was: spr▎┇ */().spr_u21C6__u00A9_/* $VF was: spr⇆© */(sprheb.spr_u2156__u201C_/* $VF was: spr⅖“ */("v]\u000e3\t(\u0013,\u000f\\\"\b'\u0010t"));
+      this.spr_u258E__u2507_/* $VF was: spr▎┇ */().spr_u2541__u00A9_/* $VF was: spr╁© */(sprzhn.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u001a1\u001f)"));
+   }
 
-    @Override
-    @sprtea
-    public void cfr_renamed_12453() {
-        Iterator iterator;
-        sprygo sprygo2 = this;
-        sprygo2.cfr_renamed_4.cfr_renamed_13434();
-        sprygo2.cfr_renamed_13380().cfr_renamed_12423("body");
-        Iterator iterator2 = iterator = sprygo2.cfr_renamed_2.iterator();
-        while (iterator2.hasNext()) {
-            ((sprsin)iterator.next()).cfr_renamed_13396();
-            iterator2 = iterator;
-        }
-        sprygo sprygo3 = this;
-        sprygo3.cfr_renamed_13380().cfr_renamed_12439();
-        sprygo3.cfr_renamed_13380().cfr_renamed_12439();
-        sprygo3.cfr_renamed_13380().cfr_renamed_2947();
-    }
+   @sprtea
+   @Override
+   public void spr_u322E__u20DE__u00AC_/* $VF was: spr㈮⃞¬ */() {
+      this.spr_u2031_.spr_u2031__u250A_/* $VF was: spr‱┊ */();
+      this.spr_u258E__u2507_/* $VF was: spr▎┇ */().spr_u2541__u00A9_/* $VF was: spr╁© */("body");
+
+      Iterator iterator;
+      for (Iterator iterator1 = iterator = this.spr_u203C_.iterator(); iterator1.hasNext(); iterator1 = iterator) {
+         ((sprsin)iterator.next()).spr_u233A__u2508_/* $VF was: spr⌺┈ */();
+      }
+
+      this.spr_u258E__u2507_/* $VF was: spr▎┇ */().spr_u2109__u00AC_/* $VF was: spr℉¬ */();
+      this.spr_u258E__u2507_/* $VF was: spr▎┇ */().spr_u2109__u00AC_/* $VF was: spr℉¬ */();
+      this.spr_u258E__u2507_/* $VF was: spr▎┇ */().spr_u222D__u00AE_/* $VF was: spr∭® */();
+   }
 }
-

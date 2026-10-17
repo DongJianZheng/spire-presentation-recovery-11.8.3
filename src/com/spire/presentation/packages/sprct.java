@@ -1,27 +1,18 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprdp;
-import com.spire.presentation.packages.sprlhn;
-import com.spire.presentation.packages.sprtea;
-
 @sprtea
-public interface sprct
-extends Iterable {
-    public sprdp cfr_renamed_12944(String var1, sprlhn var2);
+public interface sprct extends Iterable {
+   sprdp spr_u2526__u00A9_/* $VF was: spr┦© */(String s, sprlhn sprlhn);
 
-    public int cfr_renamed_11861();
+   int spr_u2593__u00AC_/* $VF was: spr▓¬ */();
 
-    public sprdp cfr_renamed_1600(String var1);
+   sprdp spr_u251A_/* $VF was: spr┚ */(String s);
 
-    public void cfr_renamed_12148(int var1);
+   void spr_u233B__u00A9_/* $VF was: spr⌻© */(int i);
 
-    public void cfr_renamed_2437(String var1);
+   void spr_u252A__u00A9_/* $VF was: spr┪© */(String s);
 
-    public void clear();
+   void clear();
 
-    public sprdp cfr_renamed_576(int var1);
+   sprdp spr_u2534_/* $VF was: spr┴ */(int i);
 }
-

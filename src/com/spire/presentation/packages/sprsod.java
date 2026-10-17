@@ -1,141 +1,162 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprcyd;
-import com.spire.presentation.packages.spreud;
-import com.spire.presentation.packages.sprjqd;
-import com.spire.presentation.packages.spro;
-import com.spire.presentation.packages.sprwqd;
 import java.security.GeneralSecurityException;
 import java.security.Provider;
-import java.security.cert.CRLException;
 import java.security.cert.CertStore;
-import java.security.cert.CertStoreParameters;
-import java.security.cert.CertificateException;
 import java.security.cert.CollectionCertStoreParameters;
-import java.security.cert.X509Extension;
 import java.util.ArrayList;
-import java.util.Iterator;
 import java.util.List;
 
 public class sprsod {
-    private List cfr_renamed_91;
-    private sprjqd cfr_renamed_0;
-    private Object cfr_renamed_1;
-    private String cfr_renamed_2;
-    private List cfr_renamed_3;
-    private sprwqd cfr_renamed_4;
+   private List spr_u2018_ = new ArrayList();
+   private sprjqd spr_u2020_;
+   private Object spr_u2026_;
+   private String spr_u203C_;
+   private List spr_u201D_ = new ArrayList();
+   private sprwqd spr_u2031_ = new sprwqd();
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprsod cfr_renamed_1499(String string) {
-        void arg0;
-        sprwqd sprwqd2 = this.cfr_renamed_4.cfr_renamed_1499(string);
-        this.cfr_renamed_0.cfr_renamed_1499(string);
-        this.cfr_renamed_1 = arg0;
-        return this;
-    }
+   public sprsod spr_u253B__u2042_/* $VF was: spr┻⁂ */(String s) {
+      this.spr_u2031_.spr_u253B__u2042_/* $VF was: spr┻⁂ */(s);
+      this.spr_u2020_.spr_u253B__u2042_/* $VF was: spr┻⁂ */(s);
+      this.spr_u2026_ = s;
+      return this;
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprsod cfr_renamed_1498(Provider provider) {
-        void arg0;
-        sprwqd sprwqd2 = this.cfr_renamed_4.cfr_renamed_1498(provider);
-        this.cfr_renamed_0.cfr_renamed_1498(provider);
-        this.cfr_renamed_1 = arg0;
-        return this;
-    }
+   public sprsod spr_u3180__u2042_/* $VF was: sprㆀ⁂ */(Provider provider) {
+      this.spr_u2031_.spr_u3180__u2042_/* $VF was: sprㆀ⁂ */(provider);
+      this.spr_u2020_.spr_u3180__u2042_/* $VF was: sprㆀ⁂ */(provider);
+      this.spr_u2026_ = provider;
+      return this;
+   }
 
-    private /* synthetic */ CollectionCertStoreParameters cfr_renamed_4324(sprwqd arg0, sprjqd arg1) throws CertificateException, CRLException {
-        Iterator iterator;
-        ArrayList<X509Extension> arrayList = new ArrayList<X509Extension>(this.cfr_renamed_91.size() + this.cfr_renamed_3.size());
-        Iterator iterator2 = iterator = this.cfr_renamed_91.iterator();
-        while (iterator2.hasNext()) {
-            arrayList.add(arg0.cfr_renamed_4318((sprcyd)iterator.next()));
-            iterator2 = iterator;
-        }
-        iterator = this.cfr_renamed_3.iterator();
-        Iterator iterator3 = iterator;
-        while (iterator3.hasNext()) {
-            arrayList.add(arg1.cfr_renamed_4316((spreud)iterator.next()));
-            iterator3 = iterator;
-        }
-        return new CollectionCertStoreParameters(arrayList);
-    }
+   public sprsod spr_u2515__u21A0_/* $VF was: spr┕↠ */(spreud spreud) {
+      this.spr_u201D_.add(spreud);
+      return this;
+   }
 
-    public sprsod cfr_renamed_4124(spreud arg0) {
-        sprsod sprsod2 = this;
-        sprsod2.cfr_renamed_3.add(arg0);
-        return sprsod2;
-    }
+   public sprsod spr_u2546__u21A0_/* $VF was: spr╆↠ */(sprcyd sprcyd) {
+      this.spr_u2018_.add(sprcyd);
+      return this;
+   }
 
-    public sprsod cfr_renamed_4123(sprcyd arg0) {
-        sprsod sprsod2 = this;
-        sprsod2.cfr_renamed_91.add(arg0);
-        return sprsod2;
-    }
+   public sprsod() {
+      this.spr_u2020_ = new sprjqd();
+      this.spr_u203C_ = "Collection";
+   }
 
-    public sprsod() {
-        sprsod sprsod2 = this;
-        sprsod sprsod3 = this;
-        this.cfr_renamed_91 = new ArrayList();
-        sprsod3.cfr_renamed_3 = new ArrayList();
-        sprsod2.cfr_renamed_4 = new sprwqd();
-        sprsod2.cfr_renamed_0 = new sprjqd();
-        sprsod2.cfr_renamed_2 = "Collection";
-    }
+   public sprsod spr_u2327__u2021_/* $VF was: spr⌧‡ */(spro spro) {
+      this.spr_u2018_.addAll(spro.spr_u2019_/* $VF was: spr’ */(null));
+      return this;
+   }
 
-    public sprsod cfr_renamed_600(spro arg0) {
-        sprsod sprsod2 = this;
-        sprsod2.cfr_renamed_91.addAll(arg0.cfr_renamed_152(null));
-        return sprsod2;
-    }
+   public sprsod spr_u2587__u21AE_/* $VF was: spr▇↮ */(String s) {
+      this.spr_u203C_ = s;
+      return this;
+   }
 
-    public sprsod cfr_renamed_4325(String arg0) {
-        this.cfr_renamed_2 = arg0;
-        return this;
-    }
+   public java.security.cert.CertStore spr_u2535__u2013_() throws java.security.GeneralSecurityException {
+      com.spire.presentation.packages.sprwqd recoveredValue0 = this.spr_u2031_;
+      com.spire.presentation.packages.sprjqd recoveredValue1 = this.spr_u2020_;
+      java.security.cert.CollectionCertStoreParameters recoveredValue2 = this.spr_u250E__u21AE_((com.spire.presentation.packages.sprwqd)(recoveredValue0), (com.spire.presentation.packages.sprjqd)(recoveredValue1));
+      java.security.cert.CollectionCertStoreParameters recoveredValue3 = recoveredValue2;
+      java.lang.Object recoveredValue4 = this.spr_u2026_;
+      boolean recoveredValue5 = (recoveredValue4 instanceof java.lang.String);
+      if ((recoveredValue5 ? 1 : 0) == 0) {
+         java.lang.Object recoveredValue6 = this.spr_u2026_;
+         boolean recoveredValue7 = (recoveredValue6 instanceof java.security.Provider);
+         if ((recoveredValue7 ? 1 : 0) == 0) {
+            java.lang.String recoveredValue8 = this.spr_u203C_;
+            java.security.cert.CertStore recoveredValue9 = java.security.cert.CertStore.getInstance((java.lang.String)(recoveredValue8), (java.security.cert.CertStoreParameters)(recoveredValue3));
+            return (java.security.cert.CertStore)(recoveredValue9);
+         } else {
+            java.lang.String recoveredValue10 = this.spr_u203C_;
+            java.lang.Object recoveredValue11 = this.spr_u2026_;
+            java.security.Provider recoveredValue12 = (java.security.Provider)(recoveredValue11);
+            java.security.cert.CertStore recoveredValue13 = java.security.cert.CertStore.getInstance((java.lang.String)(recoveredValue10), (java.security.cert.CertStoreParameters)(recoveredValue3), (java.security.Provider)(recoveredValue12));
+            return (java.security.cert.CertStore)(recoveredValue13);
+         }
+      } else {
+         java.lang.String recoveredValue14 = this.spr_u203C_;
+         java.lang.Object recoveredValue15 = this.spr_u2026_;
+         java.lang.String recoveredValue16 = (java.lang.String)(recoveredValue15);
+         java.security.cert.CertStore recoveredValue17 = java.security.cert.CertStore.getInstance((java.lang.String)(recoveredValue14), (java.security.cert.CertStoreParameters)(recoveredValue3), (java.lang.String)(recoveredValue16));
+         return (java.security.cert.CertStore)(recoveredValue17);
+      }
+   }
 
-    public CertStore cfr_renamed_1451() throws GeneralSecurityException {
-        sprsod sprsod2 = this;
-        sprsod sprsod3 = this;
-        CollectionCertStoreParameters collectionCertStoreParameters = sprsod2.cfr_renamed_4324(sprsod2.cfr_renamed_4, sprsod3.cfr_renamed_0);
-        if (sprsod3.cfr_renamed_1 instanceof String) {
-            return CertStore.getInstance(this.cfr_renamed_2, (CertStoreParameters)collectionCertStoreParameters, (String)this.cfr_renamed_1);
-        }
-        if (this.cfr_renamed_1 instanceof Provider) {
-            return CertStore.getInstance(this.cfr_renamed_2, (CertStoreParameters)collectionCertStoreParameters, (Provider)this.cfr_renamed_1);
-        }
-        return CertStore.getInstance(this.cfr_renamed_2, collectionCertStoreParameters);
-    }
+   public static String spr_u2156__u201C_/* $VF was: spr⅖“ */(String s) {
+      int l = (2 ^ 5) << 4;
+      int i1 = 5 << 4 ^ 5 << 1;
+      int k1 = s.length();
+      char[] achar1 = new char[k1];
+      boolean flag = true;
+      int j;
+      int j1 = j = k1 - 1;
+      char[] achar = achar1;
+      byte b0 = 2;
+      l = j1;
+      int i = i1;
 
-    public static String cfr_renamed_9(String s) {
-        int n = s.length();
-        int n2 = n - 1;
-        char[] cArray = new char[n];
-        int n3 = 2;
-        int cfr_ignored_0 = (2 ^ 5) << 4;
-        int n4 = n2;
-        int n5 = 5 << 4 ^ 5 << 1;
-        while (n4 >= 0) {
-            int n6 = n2--;
-            cArray[n6] = (char)(s.charAt(n6) ^ n5);
-            if (n2 < 0) break;
-            int n7 = n2--;
-            cArray[n7] = (char)(s.charAt(n7) ^ n3);
-            n4 = n2;
-        }
-        return new String(cArray);
-    }
+      while (l >= 0) {
+         i1 = j;
+         int k = s.charAt(j);
+         j--;
+         achar[i1] = (char)(k ^ i);
+         if (j < 0) {
+            break;
+         }
 
-    public sprsod cfr_renamed_601(spro arg0) {
-        sprsod sprsod2 = this;
-        sprsod2.cfr_renamed_3.addAll(arg0.cfr_renamed_152(null));
-        return sprsod2;
-    }
+         k = j--;
+         achar[k] = (char)(s.charAt(k) ^ b0);
+         l = j;
+      }
+
+      return new String(achar);
+   }
+
+   public sprsod spr_u2519__u2021_/* $VF was: spr┙‡ */(spro spro) {
+      this.spr_u201D_.addAll(spro.spr_u2019_/* $VF was: spr’ */(null));
+      return this;
+   }
+
+   private java.security.cert.CollectionCertStoreParameters spr_u250E__u21AE_(com.spire.presentation.packages.sprwqd arg0, com.spire.presentation.packages.sprjqd arg1) throws java.security.cert.CertificateException, java.security.cert.CRLException {
+      java.util.ArrayList recoveredValue6 = new java.util.ArrayList((int)((((((java.util.List)((((com.spire.presentation.packages.sprsod)(this)).spr_u2018_))).size()) + (((java.util.List)((((com.spire.presentation.packages.sprsod)(this)).spr_u201D_))).size())))));
+      java.util.ArrayList recoveredValue7 = recoveredValue6;
+      java.util.List recoveredValue8 = ((com.spire.presentation.packages.sprsod)(this)).spr_u2018_;
+      java.util.Iterator recoveredValue9 = ((java.util.List)(recoveredValue8)).iterator();
+      java.util.Iterator recoveredValue10 = recoveredValue9;
+      java.util.Iterator recoveredValue11 = (java.util.Iterator)(recoveredValue9);
+      looprecoveredValue12: while (true) {
+         boolean recoveredValue13 = ((java.util.Iterator)(recoveredValue11)).hasNext();
+         if ((recoveredValue13 ? 1 : 0) == 0) {
+            java.util.List recoveredValue14 = ((com.spire.presentation.packages.sprsod)(this)).spr_u201D_;
+            java.util.Iterator recoveredValue15 = ((java.util.List)(recoveredValue14)).iterator();
+            java.util.Iterator recoveredValue16 = recoveredValue15;
+            java.util.Iterator recoveredValue17 = (java.util.Iterator)(recoveredValue15);
+            looprecoveredValue18: while (true) {
+               boolean recoveredValue19 = ((java.util.Iterator)(recoveredValue17)).hasNext();
+               if ((recoveredValue19 ? 1 : 0) == 0) {
+                  java.security.cert.CollectionCertStoreParameters recoveredValue21 = new java.security.cert.CollectionCertStoreParameters((java.util.Collection)(recoveredValue7));
+                  return (java.security.cert.CollectionCertStoreParameters)(recoveredValue21);
+               } else {
+                  java.lang.Object recoveredValue22 = ((java.util.Iterator)(recoveredValue16)).next();
+                  com.spire.presentation.packages.spreud recoveredValue23 = (com.spire.presentation.packages.spreud)(recoveredValue22);
+                  java.security.cert.X509CRL recoveredValue24 = ((com.spire.presentation.packages.sprjqd)(arg1)).spr_u00A7__u21AE_((com.spire.presentation.packages.spreud)(recoveredValue23));
+                  boolean recoveredValue25 = ((java.util.List)(recoveredValue7)).add((java.lang.Object)(recoveredValue24));
+                  java.util.Iterator recoveredValue26 = (java.util.Iterator)(recoveredValue16);
+                  recoveredValue17 = recoveredValue26;
+                  continue looprecoveredValue18;
+               }
+            }
+         } else {
+            java.lang.Object recoveredValue27 = ((java.util.Iterator)(recoveredValue10)).next();
+            com.spire.presentation.packages.sprcyd recoveredValue28 = (com.spire.presentation.packages.sprcyd)(recoveredValue27);
+            java.security.cert.X509Certificate recoveredValue29 = ((com.spire.presentation.packages.sprwqd)(arg0)).spr_u2023__u21AE_((com.spire.presentation.packages.sprcyd)(recoveredValue28));
+            boolean recoveredValue30 = ((java.util.List)(recoveredValue7)).add((java.lang.Object)(recoveredValue29));
+            java.util.Iterator recoveredValue31 = (java.util.Iterator)(recoveredValue10);
+            recoveredValue11 = recoveredValue31;
+            continue looprecoveredValue12;
+         }
+      }
+   }
 }
-

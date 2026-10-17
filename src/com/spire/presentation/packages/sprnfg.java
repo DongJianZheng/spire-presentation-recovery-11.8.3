@@ -1,46 +1,30 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprddm;
-
 public class sprnfg {
-    private Object cfr_renamed_3;
-    private sprddm cfr_renamed_4;
+   private Object spr_u201D_;
+   private sprddm spr_u2031_;
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprnfg(sprddm sprddm2, Object object) {
-        void arg0;
-        sprnfg sprnfg2 = this;
-        sprnfg2.cfr_renamed_4 = arg0;
-        sprnfg2.cfr_renamed_3 = object;
-    }
+   public sprnfg(sprddm sprddm, Object object) {
+      this.spr_u2031_ = sprddm;
+      this.spr_u201D_ = object;
+   }
 
-    public sprnfg(Object object) {
-        sprnfg sprnfg2 = this;
-        sprnfg2.cfr_renamed_4 = null;
-        sprnfg2.cfr_renamed_3 = object;
-    }
+   /** @deprecated */
+   public sprnfg(Object object) {
+      this.spr_u2031_ = null;
+      this.spr_u201D_ = object;
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprnfg(sprddm sprddm2, byte[] byArray) {
-        void arg0;
-        sprnfg sprnfg2 = this;
-        sprnfg2.cfr_renamed_4 = arg0;
-        sprnfg2.cfr_renamed_3 = byArray;
-    }
+   public sprnfg(sprddm sprddm, byte[] abyte) {
+      this.spr_u2031_ = sprddm;
+      this.spr_u201D_ = abyte;
+   }
 
-    public Object cfr_renamed_1536() {
-        return this.cfr_renamed_3;
-    }
+   public Object spr_u2046__u203B_/* $VF was: spr⁆※ */() {
+      return this.spr_u201D_;
+   }
 
-    public sprddm cfr_renamed_615() {
-        return this.cfr_renamed_4;
-    }
+   public sprddm spr_u250C_/* $VF was: spr┌ */() {
+      return this.spr_u2031_;
+   }
 }
-

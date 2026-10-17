@@ -1,33 +1,20 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprlj;
-import com.spire.presentation.packages.sprsh;
+public class sprtih implements sprsh {
+   private final String spr_u201D_;
+   private final sprlj spr_u2031_;
 
-public class sprtih
-implements sprsh {
-    private final String cfr_renamed_3;
-    private final sprlj cfr_renamed_4;
+   @Override
+   public String spr_u25A6__u2013_/* $VF was: spr▦– */() {
+      return this.spr_u201D_;
+   }
 
-    @Override
-    public String cfr_renamed_8508() {
-        return this.cfr_renamed_3;
-    }
+   public sprtih(String s, sprlj sprlj) {
+      this.spr_u201D_ = s;
+      this.spr_u2031_ = sprlj;
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprtih(String string, sprlj sprlj2) {
-        void arg0;
-        sprtih sprtih2 = this;
-        sprtih2.cfr_renamed_3 = arg0;
-        sprtih2.cfr_renamed_4 = sprlj2;
-    }
-
-    public sprlj cfr_renamed_8509() {
-        return this.cfr_renamed_4;
-    }
+   public sprlj spr_u2503__u233A_/* $VF was: spr┃⌺ */() {
+      return this.spr_u2031_;
+   }
 }
-

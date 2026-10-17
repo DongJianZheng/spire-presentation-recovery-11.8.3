@@ -1,11 +1,7 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
 public class sprxwe {
-    public static IllegalStateException cfr_renamed_5315(String arg0, Throwable arg1) {
-        return new IllegalStateException(arg0, arg1);
-    }
+   public static IllegalStateException spr_u2446__u222C_/* $VF was: spr⑆∬ */(String s, Throwable throwable) {
+      return new IllegalStateException(s, throwable);
+   }
 }
-

@@ -1,17 +1,10 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprcge;
-import com.spire.presentation.packages.sprcyd;
 import java.security.cert.CertificateEncodingException;
 import java.security.cert.X509Certificate;
 
-public class spreyd
-extends sprcyd {
-    public spreyd(X509Certificate arg0) throws CertificateEncodingException {
-        super(sprcge.cfr_renamed_23(arg0.getEncoded()));
-    }
+public class spreyd extends sprcyd {
+   public spreyd(X509Certificate x509certificate) throws CertificateEncodingException {
+      super(sprcge.spr_u2531__u201C_/* $VF was: spr┱“ */(x509certificate.getEncoded()));
+   }
 }
-

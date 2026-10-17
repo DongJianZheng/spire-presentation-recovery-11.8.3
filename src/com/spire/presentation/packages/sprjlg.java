@@ -1,22 +1,14 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprddm;
-import com.spire.presentation.packages.sprld;
+public abstract class sprjlg implements sprld {
+   private sprddm spr_u2031_;
 
-public abstract class sprjlg
-implements sprld {
-    private sprddm cfr_renamed_4;
+   public sprjlg(sprddm sprddm) {
+      this.spr_u2031_ = sprddm;
+   }
 
-    public sprjlg(sprddm sprddm2) {
-        this.cfr_renamed_4 = sprddm2;
-    }
-
-    @Override
-    public sprddm cfr_renamed_615() {
-        return this.cfr_renamed_4;
-    }
+   @Override
+   public sprddm spr_u250C_/* $VF was: spr┌ */() {
+      return this.spr_u2031_;
+   }
 }
-

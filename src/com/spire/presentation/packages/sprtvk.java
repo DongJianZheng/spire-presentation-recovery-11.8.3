@@ -1,52 +1,47 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprdvh;
-import com.spire.presentation.packages.sprhdf;
 import java.math.BigInteger;
 import java.security.SecureRandom;
 
 public class sprtvk {
-    private static final BigInteger cfr_renamed_3;
-    private static final BigInteger cfr_renamed_4;
+   private static final BigInteger spr_u201D_ = BigInteger.valueOf(2L);
+   private static final BigInteger spr_u2031_ = BigInteger.valueOf(1L);
 
-    static {
-        cfr_renamed_4 = BigInteger.valueOf(1L);
-        cfr_renamed_3 = BigInteger.valueOf(2L);
-    }
+   public static BigInteger[] spr_u250E__uFE3C_/* $VF was: spr┎︼ */(int i, int j, SecureRandom securerandom) {
+      int k = i - 1;
+      int l = i >>> 2;
+      int i1 = k;
 
-    public static BigInteger[] cfr_renamed_3519(int arg0, int arg1, SecureRandom arg2) {
-        BigInteger bigInteger;
-        BigInteger bigInteger2;
-        int n = arg0 - 1;
-        int n2 = arg0 >>> 2;
-        int n3 = n;
-        while (true) {
-            if (!(bigInteger2 = (bigInteger = sprhdf.cfr_renamed_5236(n3, 2, arg2)).shiftLeft(1).add(cfr_renamed_4)).isProbablePrime(arg1)) {
-                n3 = n;
-                continue;
+      while (true) {
+         BigInteger biginteger;
+         BigInteger biginteger1;
+         while ((biginteger = (biginteger1 = sprhdf.spr_u2158__u222C_/* $VF was: spr⅘∬ */(i1, 2, securerandom)).shiftLeft(1).add(spr_u2031_)).isProbablePrime(j)) {
+            if (j > 2 && !biginteger1.isProbablePrime(j - 2)) {
+               i1 = k;
+            } else {
+               if (sprdvh.spr_u2592__u203B_/* $VF was: spr▒※ */(biginteger) >= l) {
+                  BigInteger[] abiginteger = new BigInteger[2];
+                  boolean flag = true;
+                  abiginteger[0] = biginteger;
+                  abiginteger[1] = biginteger1;
+                  return abiginteger;
+               }
+
+               i1 = k;
             }
-            if (arg1 > 2 && !bigInteger.isProbablePrime(arg1 - 2)) {
-                n3 = n;
-                continue;
-            }
-            if (sprdvh.cfr_renamed_1794(bigInteger2) >= n2) break;
-            n3 = n;
-        }
-        BigInteger[] bigIntegerArray = new BigInteger[2];
-        bigIntegerArray[0] = bigInteger2;
-        bigIntegerArray[1] = bigInteger;
-        return bigIntegerArray;
-    }
+         }
 
-    public static BigInteger cfr_renamed_3520(BigInteger arg0, BigInteger arg1, SecureRandom arg2) {
-        BigInteger bigInteger;
-        BigInteger bigInteger2 = arg0.subtract(cfr_renamed_3);
-        while ((bigInteger = sprhdf.cfr_renamed_513(cfr_renamed_3, bigInteger2, arg2).modPow(cfr_renamed_3, arg0)).equals(cfr_renamed_4)) {
-        }
-        return bigInteger;
-    }
+         i1 = k;
+      }
+   }
+
+   public static BigInteger spr_u2023__uFE3C_/* $VF was: spr‣︼ */(BigInteger biginteger, BigInteger biginteger1, SecureRandom securerandom) {
+      BigInteger biginteger2 = biginteger.subtract(spr_u201D_);
+
+      BigInteger biginteger3;
+      while ((biginteger3 = sprhdf.spr_u2109__u201D_/* $VF was: spr℉” */(spr_u201D_, biginteger2, securerandom).modPow(spr_u201D_, biginteger)).equals(spr_u2031_)) {
+      }
+
+      return biginteger3;
+   }
 }
-

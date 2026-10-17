@@ -1,0 +1,9 @@
+{
+  "status": "PASS_NO_CLASS_INITIALIZATION_LINK_GATE",
+  "exitCode": 0,
+  "expected": 25604,
+  "linked": 25604,
+  "passed": 25604,
+  "failed": [],
+  "scope": "All original business class names resolved and declared field/method/constructor types inspected under a source-only loader. Static initializers are not executed;behavior/output gates remain separate."
+}

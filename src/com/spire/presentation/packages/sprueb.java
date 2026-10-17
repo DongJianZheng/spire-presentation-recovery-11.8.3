@@ -1,32 +1,18 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprdce;
-import com.spire.presentation.packages.sprecb;
-import com.spire.presentation.packages.sprh;
-import com.spire.presentation.packages.sprhcd;
-import com.spire.presentation.packages.sprhgb;
-import com.spire.presentation.packages.sprije;
-import com.spire.presentation.packages.sprpmd;
-import com.spire.presentation.packages.sprtzd;
-import com.spire.presentation.packages.sprxld;
 import java.io.IOException;
 
-public class sprueb
-extends sprecb {
-    public sprueb(sprije arg0, sprhgb arg1) {
-        super(arg0, arg1);
-    }
+public class sprueb extends sprecb {
+   public sprueb(sprije sprije, sprhgb sprhgb) {
+      super(sprije, sprhgb);
+   }
 
-    public sprueb(sprije arg0, sprdce arg1) throws IOException {
-        super(arg0, sprhcd.cfr_renamed_1531(arg1));
-    }
+   public sprueb(sprije sprije, sprdce sprdce) throws IOException {
+      super(sprije, sprhcd.spr_u322B__u20E1__u2023_/* $VF was: spr㈫⃡‣ */(sprdce));
+   }
 
-    @Override
-    public sprh cfr_renamed_1583(sprtzd arg0) {
-        return new sprpmd(new sprxld());
-    }
+   @Override
+   public sprh spr_u2476__u2042_/* $VF was: spr⑶⁂ */(sprtzd sprtzd) {
+      return new sprpmd(new sprxld());
+   }
 }
-

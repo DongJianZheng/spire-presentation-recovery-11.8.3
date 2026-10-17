@@ -1,51 +1,42 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprdx;
-import com.spire.presentation.packages.sprtea;
-import com.spire.presentation.packages.sprvp;
-
 @sprtea
-public interface sprtz
-extends sprdx {
-    public sprvp cfr_renamed_12489();
+public interface sprtz extends sprdx {
+   sprvp spr_u224C__u2013_/* $VF was: spr≌– */();
 
-    public void cfr_renamed_12717(double var1);
+   void spr_u2543__u00A9_/* $VF was: spr╃© */(double d0);
 
-    public double cfr_renamed_12565();
+   double spr_u257D__u00AC_/* $VF was: spr╽¬ */();
 
-    public sprvp cfr_renamed_12661();
+   sprvp spr_u244A__u00AC_/* $VF was: spr⑊¬ */();
 
-    public void cfr_renamed_12718(double var1);
+   void spr_u2579__u00A9_/* $VF was: spr╹© */(double d0);
 
-    public void cfr_renamed_12719(double var1);
+   void spr_u2530__u00AC_/* $VF was: spr┰¬ */(double d0);
 
-    public double cfr_renamed_12720();
+   double spr_u250A__u00A9_/* $VF was: spr┊© */();
 
-    public int cfr_renamed_12682();
+   int spr_u3027__u00AC_/* $VF was: spr〧¬ */();
 
-    public double cfr_renamed_12485();
+   double spr_u3004__u2013_/* $VF was: spr〄– */();
 
-    public void cfr_renamed_12487(double var1);
+   void spr_u2506__u00AC_/* $VF was: spr┆¬ */(double d0);
 
-    public sprvp cfr_renamed_12721(sprvp var1);
+   sprvp spr_u251D__u00AC_/* $VF was: spr┝¬ */(sprvp sprvp);
 
-    public Object cfr_renamed_12722();
+   Object spr_u2023__u00A9_/* $VF was: spr‣© */();
 
-    public double cfr_renamed_12723();
+   double spr_u252C__u00AC_/* $VF was: spr┬¬ */();
 
-    public void cfr_renamed_12724(double var1);
+   void spr_u250E__u00A9_/* $VF was: spr┎© */(double d0);
 
-    public void cfr_renamed_12725(Object var1);
+   void spr_u2021__u00A9_/* $VF was: spr‡© */(Object object);
 
-    public double cfr_renamed_12726();
+   double spr_u252B__u00AC_/* $VF was: spr┫¬ */();
 
-    public void cfr_renamed_12727(int var1);
+   void spr_u2538__u00A9_/* $VF was: spr┸© */(int i);
 
-    public void cfr_renamed_12728(double var1);
+   void spr_u2122__u00A9_/* $VF was: spr™© */(double d0);
 
-    public double cfr_renamed_12729();
+   double spr_u246B__u00A9_/* $VF was: spr⑫© */();
 }
-

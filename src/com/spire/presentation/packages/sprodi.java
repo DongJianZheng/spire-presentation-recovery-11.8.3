@@ -1,12 +1,5 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprjy;
-import com.spire.presentation.packages.sprlem;
-import com.spire.presentation.packages.sprver;
-import com.spire.presentation.packages.sprxnc;
 import java.lang.reflect.Constructor;
 import java.security.InvalidKeyException;
 import java.security.spec.InvalidKeySpecException;
@@ -15,67 +8,70 @@ import javax.crypto.SecretKey;
 import javax.crypto.SecretKeyFactorySpi;
 import javax.crypto.spec.SecretKeySpec;
 
-public class sprodi
-extends SecretKeyFactorySpi
-implements sprjy {
-    public sprlem cfr_renamed_3;
-    public String cfr_renamed_4;
+public class sprodi extends SecretKeyFactorySpi implements sprjy {
+   public sprlem spr_u201D_;
+   public String spr_u2031_;
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprodi(String string, sprlem sprlem2) {
-        void arg0;
-        sprodi sprodi2 = this;
-        sprodi2.cfr_renamed_4 = arg0;
-        sprodi2.cfr_renamed_3 = sprlem2;
-    }
+   public sprodi(String s, sprlem sprlem) {
+      this.spr_u2031_ = s;
+      this.spr_u201D_ = sprlem;
+   }
 
-    @Override
-    public SecretKey engineGenerateSecret(KeySpec arg0) throws InvalidKeySpecException {
-        if (arg0 instanceof SecretKeySpec) {
-            return new SecretKeySpec(((SecretKeySpec)arg0).getEncoded(), this.cfr_renamed_4);
-        }
-        throw new InvalidKeySpecException(sprxnc.cfr_renamed_9("\bM7B-J%\u0003\nF8p1F\""));
-    }
+   @Override
+   public SecretKey engineGenerateSecret(KeySpec keyspec) throws InvalidKeySpecException {
+      if (keyspec instanceof SecretKeySpec) {
+         return new SecretKeySpec(((SecretKeySpec)keyspec).getEncoded(), this.spr_u2031_);
+      } else {
+         throw new InvalidKeySpecException(sprxnc.spr_u2156__u201C_/* $VF was: spr⅖“ */("\bM7B-J%\u0003\nF8p1F\""));
+      }
+   }
 
-    @Override
-    public SecretKey engineTranslateKey(SecretKey arg0) throws InvalidKeyException {
-        if (arg0 == null) {
-            throw new InvalidKeyException(sprver.cfr_renamed_9(";A)\u0004 E\"E=A$A\"\u00049WpJ%H<"));
-        }
-        if (!arg0.getAlgorithm().equalsIgnoreCase(this.cfr_renamed_4)) {
-            throw new InvalidKeyException(new StringBuilder().insert(0, sprxnc.cfr_renamed_9("h$ZaM.WaL'\u00035Z1Fa")).append(this.cfr_renamed_4).append(".").toString());
-        }
-        return new SecretKeySpec(arg0.getEncoded(), this.cfr_renamed_4);
-    }
+   @Override
+   public SecretKey engineTranslateKey(SecretKey secretkey) throws InvalidKeyException {
+      if (secretkey == null) {
+         throw new InvalidKeyException(sprver.spr_u2156__u201C_/* $VF was: spr⅖“ */(";A)\u0004 E\"E=A$A\"\u00049WpJ%H<"));
+      } else if (!secretkey.getAlgorithm().equalsIgnoreCase(this.spr_u2031_)) {
+         throw new InvalidKeyException(
+            new StringBuilder().insert(0, sprxnc.spr_u2156__u201C_/* $VF was: spr⅖“ */("h$ZaM.WaL'\u00035Z1Fa")).append(this.spr_u2031_).append(".").toString()
+         );
+      } else {
+         return new SecretKeySpec(secretkey.getEncoded(), this.spr_u2031_);
+      }
+   }
 
-    /*
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    public KeySpec engineGetKeySpec(SecretKey arg0, Class arg1) throws InvalidKeySpecException {
-        if (arg1 == null) {
-            throw new InvalidKeySpecException(sprver.cfr_renamed_9(";A)w A3\u0004 E\"E=A$A\"\u00049WpJ%H<"));
-        }
-        if (arg0 == null) {
-            throw new InvalidKeySpecException(sprxnc.cfr_renamed_9("*F8\u00031B3B,F5F3\u0003(PaM4O-"));
-        }
-        if (SecretKeySpec.class.isAssignableFrom(arg1)) {
-            return new SecretKeySpec(arg0.getEncoded(), this.cfr_renamed_4);
-        }
-        try {
-            Class[] classArray = new Class[1];
-            classArray[0] = byte[].class;
-            Class[] classArray2 = classArray;
-            Constructor constructor = arg1.getConstructor(classArray2);
-            Object[] objectArray = new Object[]{arg0.getEncoded()};
-            return (KeySpec)constructor.newInstance(objectArray);
-        }
-        catch (Exception exception) {
-            throw new InvalidKeySpecException(exception.toString());
-        }
-    }
+   @Override
+   public java.security.spec.KeySpec engineGetKeySpec(javax.crypto.SecretKey arg0, java.lang.Class arg1) throws java.security.spec.InvalidKeySpecException {
+      if (!(arg1 != null)) {
+         java.security.spec.InvalidKeySpecException recoveredValue3 = new java.security.spec.InvalidKeySpecException((java.lang.String)((com.spire.presentation.packages.sprver.spr_u2156__u201C_((java.lang.String)((";A)w A3\u0004 E\"E=A$A\"\u00049WpJ%H<"))))));
+         throw recoveredValue3;
+      }
+      if (!(arg0 != null)) {
+         java.security.spec.InvalidKeySpecException recoveredValue7 = new java.security.spec.InvalidKeySpecException((java.lang.String)((com.spire.presentation.packages.sprxnc.spr_u2156__u201C_((java.lang.String)(("*F8\u00031B3B,F5F3\u0003(PaM4O-"))))));
+         throw recoveredValue7;
+      }
+      java.lang.Class recoveredValue8 = javax.crypto.spec.SecretKeySpec.class;
+      boolean recoveredValue9 = ((java.lang.Class)(recoveredValue8)).isAssignableFrom((java.lang.Class)(arg1));
+      if (!((recoveredValue9 ? 1 : 0) == 0)) {
+         javax.crypto.spec.SecretKeySpec recoveredValue13 = new javax.crypto.spec.SecretKeySpec((byte[])((((javax.crypto.SecretKey)(arg0)).getEncoded())), (java.lang.String)((((com.spire.presentation.packages.sprodi)(this)).spr_u2031_)));
+         return (java.security.spec.KeySpec)(recoveredValue13);
+      }
+      try {
+         java.lang.Class[] recoveredValue14 = new java.lang.Class[1];
+         java.lang.Class recoveredValue15 = byte[].class;
+         ((java.lang.Object[])(recoveredValue14))[0] = recoveredValue15;
+         java.lang.Class[] recoveredValue16 = recoveredValue14;
+         java.lang.reflect.Constructor recoveredValue17 = ((java.lang.Class)(arg1)).getConstructor((java.lang.Class[])(recoveredValue16));
+         java.lang.reflect.Constructor recoveredValue18 = recoveredValue17;
+         java.lang.Object[] recoveredValue19 = new java.lang.Object[1];
+         java.lang.Object[] recoveredValue20 = recoveredValue19;
+         byte[] recoveredValue21 = ((javax.crypto.SecretKey)(arg0)).getEncoded();
+         ((java.lang.Object[])(recoveredValue20))[0] = recoveredValue21;
+         java.lang.Object recoveredValue22 = ((java.lang.reflect.Constructor)(recoveredValue18)).newInstance((java.lang.Object[])(recoveredValue20));
+         java.security.spec.KeySpec recoveredValue23 = (java.security.spec.KeySpec)((java.lang.Object)(recoveredValue22));
+         return (java.security.spec.KeySpec)(recoveredValue23);
+      } catch (java.lang.Exception recoveredValue24) {
+         java.security.spec.InvalidKeySpecException recoveredValue27 = new java.security.spec.InvalidKeySpecException((java.lang.String)((((java.lang.Exception)(recoveredValue24)).toString())));
+         throw recoveredValue27;
+      }
+   }
 }
-

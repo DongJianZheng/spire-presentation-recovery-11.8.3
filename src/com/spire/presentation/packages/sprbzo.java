@@ -1,114 +1,118 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
-
-import com.spire.presentation.packages.sprbvo;
-import com.spire.presentation.packages.sprpap;
-import com.spire.presentation.packages.sprrpk;
-import com.spire.presentation.packages.sprsuo;
-import com.spire.presentation.packages.sprtea;
-import com.spire.presentation.packages.sprwbp;
-import com.spire.presentation.packages.sprzqh;
 
 @sprtea
 public class sprbzo {
-    private sprpap cfr_renamed_91;
-    private int cfr_renamed_0;
-    private sprbvo cfr_renamed_1;
-    private sprwbp cfr_renamed_2 = sprwbp.cfr_renamed_1447;
-    private byte[] cfr_renamed_3;
-    private sprsuo cfr_renamed_4;
+   private sprpap spr_u2018_;
+   private int spr_u2020_;
+   private sprbvo spr_u2026_;
+   private sprwbp spr_u203C_ = sprwbp.spr_u2508_;
+   private byte[] spr_u201D_;
+   private sprsuo spr_u2031_;
 
-    @sprtea
-    public void cfr_renamed_17594(sprbvo arg0) {
-        if (this.cfr_renamed_17602()) {
-            throw new IllegalArgumentException(sprzqh.cfr_renamed_9("ha_m^aH$\\eXpIvB$OeBjCp\flMrI$|mT@MpM*"));
-        }
-        this.cfr_renamed_1 = arg0;
-    }
+   @sprtea
+   public void spr_u2503__u2517_/* $VF was: spr┃┗ */(sprbvo sprbvo) {
+      if (this.spr_u2593__u2517_/* $VF was: spr▓┗ */()) {
+         throw new IllegalArgumentException(sprzqh.spr_u2156__u201C_/* $VF was: spr⅖“ */("ha_m^aH$\\eXpIvB$OeBjCp\flMrI$|mT@MpM*"));
+      }
 
-    @sprtea
-    public sprbzo(int n) {
-        this.cfr_renamed_0 = n;
-    }
+      this.spr_u2026_ = sprbvo;
+   }
 
-    @sprtea
-    public void cfr_renamed_17603(sprpap arg0) {
-        if (this.cfr_renamed_17602()) {
-            throw new IllegalArgumentException(sprrpk.cfr_renamed_9("C/t#u/cjw+s>b8ijd+i$h>'\"f<bjD%k%u\u001ef(k/)"));
-        }
-        this.cfr_renamed_91 = arg0;
-    }
+   @sprtea
+   public sprbzo(int i) {
+      this.spr_u2020_ = i;
+   }
 
-    @sprtea
-    public boolean cfr_renamed_17602() {
-        return this.cfr_renamed_0 == 2;
-    }
+   @sprtea
+   public void spr_u2590__u2517_/* $VF was: spr▐┗ */(sprpap sprpap) {
+      if (this.spr_u2593__u2517_/* $VF was: spr▓┗ */()) {
+         throw new IllegalArgumentException(sprrpk.spr_u2156__u201C_/* $VF was: spr⅖“ */("C/t#u/cjw+s>b8ijd+i$h>'\"f<bjD%k%u\u001ef(k/)"));
+      }
 
-    public static String cfr_renamed_9(String s) {
-        int n = s.length();
-        int n2 = n - 1;
-        char[] cArray = new char[n];
-        int n3 = (3 ^ 5) << 3 ^ 2;
-        int cfr_ignored_0 = 2 ^ 5;
-        int n4 = n2;
-        int n5 = 1 << 3 ^ 1;
-        while (n4 >= 0) {
-            int n6 = n2--;
-            cArray[n6] = (char)(s.charAt(n6) ^ n5);
-            if (n2 < 0) break;
-            int n7 = n2--;
-            cArray[n7] = (char)(s.charAt(n7) ^ n3);
-            n4 = n2;
-        }
-        return new String(cArray);
-    }
+      this.spr_u2018_ = sprpap;
+   }
 
-    @sprtea
-    public void cfr_renamed_17601(byte[] arg0) {
-        this.cfr_renamed_3 = arg0;
-    }
+   @sprtea
+   public boolean spr_u2593__u2517_/* $VF was: spr▓┗ */() {
+      return this.spr_u2020_ == 2;
+   }
 
-    @sprtea
-    public sprbvo cfr_renamed_17540() {
-        return this.cfr_renamed_1;
-    }
+   public static String spr_u2156__u201C_/* $VF was: spr⅖“ */(String s) {
+      int k1 = 1 << 3 ^ 1;
+      int l1 = 2 ^ 5;
+      int i2 = (3 ^ 5) << 3 ^ 2;
+      int j2 = s.length();
+      char[] achar1 = new char[j2];
+      boolean flag = true;
+      int j;
+      int i1 = j = j2 - 1;
+      char[] achar = achar1;
+      int k = i2;
+      int l = i1;
+      int i = k1;
 
-    @sprtea
-    public void cfr_renamed_17588(sprsuo arg0) {
-        if (this.cfr_renamed_17602()) {
-            throw new IllegalArgumentException(sprzqh.cfr_renamed_9("@IwEvI`\ftMpXa^j\fgMjBkX$DeZa\fTE|ae\\*"));
-        }
-        this.cfr_renamed_4 = arg0;
-    }
+      while (l >= 0) {
+         l1 = j;
+         int j1 = s.charAt(j);
+         j--;
+         achar[l1] = (char)(j1 ^ i);
+         if (j < 0) {
+            break;
+         }
 
-    @sprtea
-    public void cfr_renamed_12554(sprwbp arg0) {
-        if (!this.cfr_renamed_17602()) {
-            throw new IllegalArgumentException(sprrpk.cfr_renamed_9("\u0004h$'.b9n8b.':f>s/u$')f$i%sjo+q/')h&h8)"));
-        }
-        this.cfr_renamed_2 = arg0;
-    }
+         j1 = j--;
+         achar[j1] = (char)(s.charAt(j1) ^ k);
+         l = j;
+      }
 
-    @sprtea
-    public sprwbp cfr_renamed_12553() {
-        return this.cfr_renamed_2;
-    }
+      return new String(achar);
+   }
 
-    @sprtea
-    public sprpap cfr_renamed_14120() {
-        return this.cfr_renamed_91;
-    }
+   @sprtea
+   public void spr_u215B__u251A_/* $VF was: spr⅛┚ */(byte[] abyte) {
+      this.spr_u201D_ = abyte;
+   }
 
-    @sprtea
-    public byte[] cfr_renamed_17621() {
-        return this.cfr_renamed_3;
-    }
+   @sprtea
+   public sprbvo spr_u322B__u20E1__u251A_/* $VF was: spr㈫⃡┚ */() {
+      return this.spr_u2026_;
+   }
 
-    @sprtea
-    public sprsuo cfr_renamed_17596() {
-        return this.cfr_renamed_4;
-    }
+   @sprtea
+   public void spr_u2533__u2517_/* $VF was: spr┳┗ */(sprsuo sprsuo) {
+      if (this.spr_u2593__u2517_/* $VF was: spr▓┗ */()) {
+         throw new IllegalArgumentException(sprzqh.spr_u2156__u201C_/* $VF was: spr⅖“ */("@IwEvI`\ftMpXa^j\fgMjBkX$DeZa\fTE|ae\\*"));
+      }
+
+      this.spr_u2031_ = sprsuo;
+   }
+
+   @sprtea
+   public void spr_u2532__u2509_/* $VF was: spr┲┉ */(sprwbp sprwbp) {
+      if (!this.spr_u2593__u2517_/* $VF was: spr▓┗ */()) {
+         throw new IllegalArgumentException(sprrpk.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u0004h$'.b9n8b.':f>s/u$')f$i%sjo+q/')h&h8)"));
+      }
+
+      this.spr_u203C_ = sprwbp;
+   }
+
+   @sprtea
+   public sprwbp spr_u224C__u00B6_/* $VF was: spr≌¶ */() {
+      return this.spr_u203C_;
+   }
+
+   @sprtea
+   public sprpap spr_u25A4__u250A_/* $VF was: spr▤┊ */() {
+      return this.spr_u2018_;
+   }
+
+   @sprtea
+   public byte[] spr_u2595__u251A_/* $VF was: spr▕┚ */() {
+      return this.spr_u201D_;
+   }
+
+   @sprtea
+   public sprsuo spr_u254B__u2517_/* $VF was: spr╋┗ */() {
+      return this.spr_u2031_;
+   }
 }
-

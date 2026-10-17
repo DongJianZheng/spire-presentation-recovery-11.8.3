@@ -1,87 +1,77 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
-
-import com.spire.presentation.packages.sprckz;
-import com.spire.presentation.packages.sprebp;
-import com.spire.presentation.packages.sprraia;
-import com.spire.presentation.packages.sprtea;
 
 @sprtea
 public class sprlto {
-    private static char[] cfr_renamed_3;
-    private static char[] cfr_renamed_4;
+   private static char[] spr_u201D_;
+   private static char[] spr_u2031_;
 
-    static {
-        char[] cArray = new char[10];
-        cArray[0] = 30002;
-        cArray[1] = 20057;
-        cArray[2] = 19993;
-        cArray[3] = 19969;
-        cArray[4] = 25098;
-        cArray[5] = 24049;
-        cArray[6] = 24218;
-        cArray[7] = 36763;
-        cArray[8] = 22764;
-        cArray[9] = 30328;
-        cfr_renamed_4 = cArray;
-        char[] cArray2 = new char[12];
-        cArray2[0] = 23376;
-        cArray2[1] = 19985;
-        cArray2[2] = 23493;
-        cArray2[3] = 21359;
-        cArray2[4] = 36784;
-        cArray2[5] = 24051;
-        cArray2[6] = 21320;
-        cArray2[7] = 26410;
-        cArray2[8] = 30003;
-        cArray2[9] = 37193;
-        cArray2[10] = 25101;
-        cArray2[11] = 20133;
-        cfr_renamed_3 = cArray2;
-    }
+   static {
+      char[] achar = new char[10];
+      boolean flag = true;
+      achar[0] = 30002;
+      achar[1] = 20057;
+      achar[2] = 19993;
+      achar[3] = 19969;
+      achar[4] = 25098;
+      achar[5] = 24049;
+      achar[6] = 24218;
+      achar[7] = '辛';
+      achar[8] = 22764;
+      achar[9] = 30328;
+      spr_u2031_ = achar;
+      achar = new char[12];
+      flag = true;
+      achar[0] = 23376;
+      achar[1] = 19985;
+      achar[2] = 23493;
+      achar[3] = 21359;
+      achar[4] = '辰';
+      achar[5] = 24051;
+      achar[6] = 21320;
+      achar[7] = 26410;
+      achar[8] = 30003;
+      achar[9] = '酉';
+      achar[10] = 25101;
+      achar[11] = 20133;
+      spr_u201D_ = achar;
+   }
 
-    @sprtea
-    public static String cfr_renamed_17174(int arg0) {
-        if (arg0 > 0 && arg0 < 11) {
-            return Character.toString(cfr_renamed_4[arg0 - 1]);
-        }
-        return sprebp.cfr_renamed_14063(arg0);
-    }
+   @sprtea
+   public static String spr_u2551__u2516_/* $VF was: spr║┖ */(int i) {
+      return i > 0 && i < 11 ? Character.toString(spr_u2031_[i - 1]) : sprebp.spr_u2579__u2521_/* $VF was: spr╹┡ */(i);
+   }
 
-    private /* synthetic */ sprlto() {
-    }
+   @sprtea
+   public static String spr_u2031__u251A_/* $VF was: spr‱┚ */(int i) {
+      if (i < 1) {
+         return sprebp.spr_u2579__u2521_/* $VF was: spr╹┡ */(i);
+      }
 
-    @sprtea
-    public static String cfr_renamed_17175(int arg0) {
-        int n;
-        int n2;
-        if (arg0 < 1) {
-            return sprebp.cfr_renamed_14063(arg0);
-        }
-        int n3 = arg0 % 60;
-        if (n3 == 0) {
-            n3 = 60;
-        }
-        if ((n2 = n3 % 10) == 0) {
-            n2 = 10;
-        }
-        if ((n = n3 % 12) == 0) {
-            n = 12;
-        }
-        Object[] objectArray = new Object[2];
-        objectArray[0] = Character.valueOf(cfr_renamed_4[n2 - 1]);
-        objectArray[1] = Character.valueOf(cfr_renamed_3[n - 1]);
-        return sprraia.cfr_renamed_11562(sprckz.cfr_renamed_9("G\\A\u0017\r\u0011"), objectArray);
-    }
+      int j;
+      if ((j = i % 60) == 0) {
+         j = 60;
+      }
 
-    @sprtea
-    public static String cfr_renamed_17176(int arg0) {
-        if (arg0 > 0 && arg0 < 13) {
-            return Character.toString(cfr_renamed_3[arg0 - 1]);
-        }
-        return sprebp.cfr_renamed_14063(arg0);
-    }
+      int k;
+      if ((k = j % 10) == 0) {
+         k = 10;
+      }
+
+      int l;
+      if ((l = j % 12) == 0) {
+         l = 12;
+      }
+
+      String s = sprckz.spr_u2156__u201C_/* $VF was: spr⅖“ */("G\\A\u0017\r\u0011");
+      Object[] aobject = new Object[2];
+      boolean flag = true;
+      aobject[0] = spr_u2031_[k - 1];
+      aobject[1] = spr_u201D_[l - 1];
+      return sprraia.spr_u215C__u2031__uFEFF__u2014_/* $VF was: spr⅜‱﻿— */(s, aobject);
+   }
+
+   @sprtea
+   public static String spr_u253B__u2516_/* $VF was: spr┻┖ */(int i) {
+      return i > 0 && i < 13 ? Character.toString(spr_u201D_[i - 1]) : sprebp.spr_u2579__u2521_/* $VF was: spr╹┡ */(i);
+   }
 }
-

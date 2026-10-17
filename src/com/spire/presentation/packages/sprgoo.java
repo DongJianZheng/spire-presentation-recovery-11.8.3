@@ -1,218 +1,198 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprgtja;
-import com.spire.presentation.packages.sprlgo;
-import com.spire.presentation.packages.sprmgo;
-import com.spire.presentation.packages.sprmnja;
-import com.spire.presentation.packages.sprnco;
-import com.spire.presentation.packages.sprpkja;
-import com.spire.presentation.packages.sprraia;
-import com.spire.presentation.packages.sprriia;
-import com.spire.presentation.packages.sprrzn;
-import com.spire.presentation.packages.sprtea;
-import com.spire.presentation.packages.sprxmo;
-import com.spire.presentation.packages.spryth;
-
 @sprtea
-public class sprgoo
-extends sprrzn {
-    @sprtea
-    public Double cfr_renamed_2773() {
-        String string = this.cfr_renamed_15482(spryth.cfr_renamed_9("Buky"));
-        if (sprriia.cfr_renamed_15321(string, null) || sprraia.cfr_renamed_12806(string).length() == 0) {
-            return null;
-        }
-        return Double.parseDouble(string);
-    }
+public class sprgoo extends sprrzn {
+   @sprtea
+   public Double spr_u252F__u2013_/* $VF was: spr┯– */() {
+      String s;
+      return !sprriia.spr_u250F__u2242__uFEFF__u2014_/* $VF was: spr┏≂﻿— */(s = this.spr_u215F__u2511_/* $VF was: spr⅟┑ */(spryth.spr_u2156__u201C_/* $VF was: spr⅖“ */("Buky")), null)
+            && sprraia.spr_u2542__u222B__uFEFF__u2014_/* $VF was: spr╂∫﻿— */(s).length() != 0
+         ? Double.parseDouble(s)
+         : null;
+   }
 
-    @sprtea
-    public sprgoo cfr_renamed_15227(sprgtja arg0) {
-        if (arg0 == null) {
-            sprgoo sprgoo2 = this;
-            sprgoo2.cfr_renamed_15492(sprmnja.cfr_renamed_9("\u0015\t<\"9\u0012="));
-            return sprgoo2;
-        }
-        sprgoo sprgoo3 = this;
-        sprgoo3.cfr_renamed_15480(spryth.cfr_renamed_9("Q~xU}ey"), arg0.cfr_renamed_2223(sprxmo.cfr_renamed_112));
-        return sprgoo3;
-    }
+   @sprtea
+   public sprgoo spr_u322E__u20DE__u250F_/* $VF was: spr㈮⃞┏ */(sprgtja sprgtja) {
+      if (sprgtja == null) {
+         this.spr_u2544__u250E_/* $VF was: spr╄┎ */(sprmnja.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u0015\t<\"9\u0012="));
+         return this;
+      } else {
+         this.spr_u258E__u2511_/* $VF was: spr▎┑ */(spryth.spr_u2156__u201C_/* $VF was: spr⅖“ */("Q~xU}ey"), sprgtja.spr_u21C6__u2030_/* $VF was: spr⇆‰ */(sprxmo.spr_u00B6_));
+         return this;
+      }
+   }
 
-    @sprtea
-    public String cfr_renamed_7832() {
-        return this.cfr_renamed_15482(sprmnja.cfr_renamed_9(" 7\u00145\u0007,"));
-    }
+   @sprtea
+   public String spr_u2440__u00AC_/* $VF was: spr⑀¬ */() {
+      return this.spr_u215F__u2511_/* $VF was: spr⅟┑ */(sprmnja.spr_u2156__u201C_/* $VF was: spr⅖“ */(" 7\u00145\u0007,"));
+   }
 
-    @sprtea
-    public sprgoo(sprnco arg0) {
-        super(arg0);
-    }
+   @sprtea
+   public sprgoo(sprnco sprnco) {
+      super(sprnco);
+   }
 
-    @sprtea
-    public sprgoo cfr_renamed_15916(String arg0) {
-        if (sprriia.cfr_renamed_15321(arg0, null) || sprraia.cfr_renamed_12806(arg0).length() == 0) {
-            sprgoo sprgoo2 = this;
-            sprgoo2.cfr_renamed_15492(spryth.cfr_renamed_9("Ib}vy"));
-            return sprgoo2;
-        }
-        sprgoo sprgoo3 = this;
-        sprgoo3.cfr_renamed_15480(sprmnja.cfr_renamed_9("\r\u00159\u0001="), arg0);
-        return sprgoo3;
-    }
+   @sprtea
+   public sprgoo spr_u25A4__u2513_/* $VF was: spr▤┓ */(String s) {
+      if (!sprriia.spr_u250F__u2242__uFEFF__u2014_/* $VF was: spr┏≂﻿— */(s, null) && sprraia.spr_u2542__u222B__uFEFF__u2014_/* $VF was: spr╂∫﻿— */(s).length() != 0) {
+         this.spr_u258E__u2511_/* $VF was: spr▎┑ */(sprmnja.spr_u2156__u201C_/* $VF was: spr⅖“ */("\r\u00159\u0001="), s);
+         return this;
+      } else {
+         this.spr_u2544__u250E_/* $VF was: spr╄┎ */(spryth.spr_u2156__u201C_/* $VF was: spr⅖“ */("Ib}vy"));
+         return this;
+      }
+   }
 
-    @sprtea
-    public sprgoo cfr_renamed_15917(String arg0) {
-        if (sprriia.cfr_renamed_15321(arg0, null) || sprraia.cfr_renamed_12806(arg0).length() == 0) {
-            throw new IllegalArgumentException(spryth.cfr_renamed_9("\u9655\u4eea\u541c\u79ec\uff19Rpqt\uff15\u4e2b\u7a66"));
-        }
-        sprgoo sprgoo2 = this;
-        sprgoo2.cfr_renamed_15480("Name", arg0);
-        return sprgoo2;
-    }
+   @sprtea
+   public sprgoo spr_u257E__u2513_/* $VF was: spr╾┓ */(String s) {
+      if (!sprriia.spr_u250F__u2242__uFEFF__u2014_/* $VF was: spr┏≂﻿— */(s, null) && sprraia.spr_u2542__u222B__uFEFF__u2014_/* $VF was: spr╂∫﻿— */(s).length() != 0) {
+         this.spr_u258E__u2511_/* $VF was: spr▎┑ */("Name", s);
+         return this;
+      } else {
+         throw new IllegalArgumentException(spryth.spr_u2156__u201C_/* $VF was: spr⅖“ */("陕仪吜秬９Rpqt５丫穦"));
+      }
+   }
 
-    @sprtea
-    public sprgtja cfr_renamed_9310() {
-        String string = this.cfr_renamed_15482(sprmnja.cfr_renamed_9("%*\u00039\u00121\t6\"9\u0012="));
-        if (sprriia.cfr_renamed_15321(string, null) || sprraia.cfr_renamed_12806(string).length() == 0) {
-            return sprgtja.cfr_renamed_82;
-        }
-        sprgtja sprgtja2 = sprgtja.cfr_renamed_11979();
-        sprgtja2 = sprgtja.cfr_renamed_15500(string);
-        return sprgtja2;
-    }
+   @sprtea
+   public sprgtja spr_u322B__u20E1__u2501_/* $VF was: spr㈫⃡━ */() {
+      String s;
+      if (!sprriia.spr_u250F__u2242__uFEFF__u2014_/* $VF was: spr┏≂﻿— */(s = this.spr_u215F__u2511_/* $VF was: spr⅟┑ */(sprmnja.spr_u2156__u201C_/* $VF was: spr⅖“ */("%*\u00039\u00121\t6\"9\u0012=")), null)
+         && sprraia.spr_u2542__u222B__uFEFF__u2014_/* $VF was: spr╂∫﻿— */(s).length() != 0) {
+         sprgtja sprgtja = com.spire.presentation.packages.sprgtja.spr_u250E__u2523_/* $VF was: spr┎┣ */();
+         return sprgtja.spr_u251E__u2512_/* $VF was: spr┞┒ */(s);
+      } else {
+         return sprgtja.spr_u2042_;
+      }
+   }
 
-    @sprtea
-    public sprgoo cfr_renamed_15224(sprgtja arg0) {
-        if (arg0 == null) {
-            sprgoo sprgoo2 = this;
-            sprgoo2.cfr_renamed_15492(spryth.cfr_renamed_9("Rnt}eu~rU}ey"));
-            return sprgoo2;
-        }
-        sprgoo sprgoo3 = this;
-        sprgoo3.cfr_renamed_15480(sprmnja.cfr_renamed_9("%*\u00039\u00121\t6\"9\u0012="), arg0.cfr_renamed_2223(sprxmo.cfr_renamed_112));
-        return sprgoo3;
-    }
+   @sprtea
+   public sprgoo spr_u2026__u2512_/* $VF was: spr…┒ */(sprgtja sprgtja) {
+      if (sprgtja == null) {
+         this.spr_u2544__u250E_/* $VF was: spr╄┎ */(spryth.spr_u2156__u201C_/* $VF was: spr⅖“ */("Rnt}eu~rU}ey"));
+         return this;
+      } else {
+         this.spr_u258E__u2511_/* $VF was: spr▎┑ */(sprmnja.spr_u2156__u201C_/* $VF was: spr⅖“ */("%*\u00039\u00121\t6\"9\u0012="), sprgtja.spr_u21C6__u2030_/* $VF was: spr⇆‰ */(sprxmo.spr_u00B6_));
+         return this;
+      }
+   }
 
-    @sprtea
-    public Boolean cfr_renamed_15595() {
-        String string = this.cfr_renamed_15482(spryth.cfr_renamed_9("Jxox~}y"));
-        if (sprriia.cfr_renamed_15321(string, null) || sprraia.cfr_renamed_12806(string).length() == 0) {
-            return true;
-        }
-        return Boolean.parseBoolean(string);
-    }
+   @sprtea
+   public Boolean spr_u06E9__u250F_/* $VF was: spr۩┏ */() {
+      String s;
+      return !sprriia.spr_u250F__u2242__uFEFF__u2014_/* $VF was: spr┏≂﻿— */(s = this.spr_u215F__u2511_/* $VF was: spr⅟┑ */(spryth.spr_u2156__u201C_/* $VF was: spr⅖“ */("Jxox~}y")), null)
+            && sprraia.spr_u2542__u222B__uFEFF__u2014_/* $VF was: spr╂∫﻿— */(s).length() != 0
+         ? Boolean.parseBoolean(s)
+         : true;
+   }
 
-    @sprtea
-    public sprgoo cfr_renamed_15479(String arg0) {
-        if (sprriia.cfr_renamed_15321(arg0, null) || sprraia.cfr_renamed_12806(arg0).length() == 0) {
-            throw new IllegalArgumentException(sprmnja.cfr_renamed_9("\u9622\u4eae\u6861\u8b9e\uff6e\u0011\"\uff51\u4e5c\u7a22"));
-        }
-        sprgoo sprgoo2 = this;
-        sprgoo2.cfr_renamed_15480("ID", arg0);
-        return sprgoo2;
-    }
+   @sprtea
+   public sprgoo spr_u2446__u250E_/* $VF was: spr⑆┎ */(String s) {
+      if (!sprriia.spr_u250F__u2242__uFEFF__u2014_/* $VF was: spr┏≂﻿— */(s, null) && sprraia.spr_u2542__u222B__uFEFF__u2014_/* $VF was: spr╂∫﻿— */(s).length() != 0) {
+         this.spr_u258E__u2511_/* $VF was: spr▎┑ */("ID", s);
+         return this;
+      } else {
+         throw new IllegalArgumentException(sprmnja.spr_u2156__u201C_/* $VF was: spr⅖“ */("阢亮桡讞ｮ\u0011\"ｑ乜稢"));
+      }
+   }
 
-    @sprtea
-    public String cfr_renamed_15918() {
-        String string = this.cfr_renamed_15482("Name");
-        if (sprriia.cfr_renamed_15321(string, null) || sprraia.cfr_renamed_12806(string).length() == 0) {
-            throw new IllegalArgumentException(spryth.cfr_renamed_9("\u9655\u4eea\u541c\u79ec\uff19Rpqt\uff15\u4e2b\u7a66"));
-        }
-        return string;
-    }
+   @sprtea
+   public String spr_u2556__u250F_/* $VF was: spr╖┏ */() {
+      String s;
+      if (!sprriia.spr_u250F__u2242__uFEFF__u2014_/* $VF was: spr┏≂﻿— */(s = this.spr_u215F__u2511_/* $VF was: spr⅟┑ */("Name"), null) && sprraia.spr_u2542__u222B__uFEFF__u2014_/* $VF was: spr╂∫﻿— */(s).length() != 0) {
+         return s;
+      } else {
+         throw new IllegalArgumentException(spryth.spr_u2156__u201C_/* $VF was: spr⅖“ */("陕仪吜秬９Rpqt５丫穦"));
+      }
+   }
 
-    @sprtea
-    public sprgtja cfr_renamed_15844() {
-        String string = this.cfr_renamed_15482(sprmnja.cfr_renamed_9("\u0015\t<\"9\u0012="));
-        if (sprriia.cfr_renamed_15321(string, null) || sprraia.cfr_renamed_12806(string).length() == 0) {
-            return sprgtja.cfr_renamed_82;
-        }
-        sprgtja sprgtja2 = sprgtja.cfr_renamed_11979();
-        sprgtja2 = sprgtja.cfr_renamed_15500(string);
-        return sprgtja2;
-    }
+   @sprtea
+   public sprgtja spr_u00AC__u250F_/* $VF was: spr¬┏ */() {
+      String s;
+      if (!sprriia.spr_u250F__u2242__uFEFF__u2014_/* $VF was: spr┏≂﻿— */(s = this.spr_u215F__u2511_/* $VF was: spr⅟┑ */(sprmnja.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u0015\t<\"9\u0012=")), null)
+         && sprraia.spr_u2542__u222B__uFEFF__u2014_/* $VF was: spr╂∫﻿— */(s).length() != 0) {
+         sprgtja sprgtja = com.spire.presentation.packages.sprgtja.spr_u250E__u2523_/* $VF was: spr┎┣ */();
+         return sprgtja.spr_u251E__u2512_/* $VF was: spr┞┒ */(s);
+      } else {
+         return sprgtja.spr_u2042_;
+      }
+   }
 
-    @sprtea
-    public sprgoo cfr_renamed_15170(Double arg0) {
-        if (arg0 == null) {
-            sprgoo sprgoo2 = this;
-            sprgoo2.cfr_renamed_15492(spryth.cfr_renamed_9("Buky"));
-            return sprgoo2;
-        }
-        sprgoo sprgoo3 = this;
-        sprgoo3.cfr_renamed_15480(sprmnja.cfr_renamed_9("51\u001c="), sprmgo.cfr_renamed_15502(arg0));
-        return sprgoo3;
-    }
+   @sprtea
+   public sprgoo spr_u2551__u2512_/* $VF was: spr║┒ */(Double d0) {
+      if (d0 == null) {
+         this.spr_u2544__u250E_/* $VF was: spr╄┎ */(spryth.spr_u2156__u201C_/* $VF was: spr⅖“ */("Buky"));
+         return this;
+      } else {
+         this.spr_u258E__u2511_/* $VF was: spr▎┑ */(sprmnja.spr_u2156__u201C_/* $VF was: spr⅖“ */("51\u001c="), sprmgo.spr_u222D__u250F_/* $VF was: spr∭┏ */(d0));
+         return this;
+      }
+   }
 
-    @sprtea
-    public sprlgo cfr_renamed_15770() {
-        sprnco sprnco2 = this.cfr_renamed_15494(spryth.cfr_renamed_9("ZxptP~\u007f"));
-        if (sprnco2 == null) {
-            return null;
-        }
-        return sprlgo.cfr_renamed_15562(sprnco2);
-    }
+   @sprtea
+   public sprlgo spr_u2031__u250F_/* $VF was: spr‱┏ */() {
+      sprnco sprnco;
+      return (sprnco = this.spr_u2022__u250E_/* $VF was: spr•┎ */(spryth.spr_u2156__u201C_/* $VF was: spr⅖“ */("ZxptP~\u007f"))) == null
+         ? null
+         : sprlgo.spr_u2503__u2512_/* $VF was: spr┃┒ */(sprnco);
+   }
 
-    @sprtea
-    public sprgoo cfr_renamed_15767(sprlgo arg0) {
-        if (arg0 == null) {
-            String[] stringArray = new String[1];
-            stringArray[0] = sprmnja.cfr_renamed_9("\u001e\u000f4\u0003\u0014\t;");
-            this.cfr_renamed_15546(stringArray);
-            return this;
-        }
-        sprgoo sprgoo2 = this;
-        sprgoo2.cfr_renamed_15538(spryth.cfr_renamed_9("ZxptP~\u007f"), arg0);
-        return sprgoo2;
-    }
+   @sprtea
+   public sprgoo spr_u2519__u2512_/* $VF was: spr┙┒ */(sprlgo sprlgo) {
+      if (sprlgo == null) {
+         String[] astring = new String[1];
+         boolean flag = true;
+         astring[0] = sprmnja.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u001e\u000f4\u0003\u0014\t;");
+         this.spr_u257E__u250E_/* $VF was: spr╾┎ */(astring);
+         return this;
+      } else {
+         this.spr_u258C__u250E_/* $VF was: spr▌┎ */(spryth.spr_u2156__u201C_/* $VF was: spr⅖“ */("ZxptP~\u007f"), sprlgo);
+         return this;
+      }
+   }
 
-    @sprtea
-    public String cfr_renamed_6005() {
-        String string = this.cfr_renamed_15482("ID");
-        if (sprriia.cfr_renamed_15321(string, null) || sprraia.cfr_renamed_12806(string).length() == 0) {
-            throw new IllegalArgumentException(sprmnja.cfr_renamed_9("\u9622\u4eae\u6861\u8b9e\uff6e\u0011\"\uff51\u4e5c\u7a22"));
-        }
-        return string;
-    }
+   @sprtea
+   public String spr_u2544__u00B6_/* $VF was: spr╄¶ */() {
+      String s;
+      if (!sprriia.spr_u250F__u2242__uFEFF__u2014_/* $VF was: spr┏≂﻿— */(s = this.spr_u215F__u2511_/* $VF was: spr⅟┑ */("ID"), null) && sprraia.spr_u2542__u222B__uFEFF__u2014_/* $VF was: spr╂∫﻿— */(s).length() != 0) {
+         return s;
+      } else {
+         throw new IllegalArgumentException(sprmnja.spr_u2156__u201C_/* $VF was: spr⅖“ */("阢亮桡讞ｮ\u0011\"ｑ乜稢"));
+      }
+   }
 
-    @sprtea
-    public sprgoo cfr_renamed_15589(Boolean arg0) {
-        if (arg0 == null) {
-            sprgoo sprgoo2 = this;
-            sprgoo2.cfr_renamed_15492(spryth.cfr_renamed_9("Jxox~}y"));
-            return sprgoo2;
-        }
-        sprgoo sprgoo3 = this;
-        sprgoo3.cfr_renamed_15480(sprmnja.cfr_renamed_9("\u000e\u000f+\u000f:\n="), sprpkja.cfr_renamed_15716(arg0));
-        return sprgoo3;
-    }
+   @sprtea
+   public sprgoo spr_u2504__u250F_/* $VF was: spr┄┏ */(Boolean obool) {
+      if (obool == null) {
+         this.spr_u2544__u250E_/* $VF was: spr╄┎ */(spryth.spr_u2156__u201C_/* $VF was: spr⅖“ */("Jxox~}y"));
+         return this;
+      } else {
+         this.spr_u258E__u2511_/* $VF was: spr▎┑ */(sprmnja.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u000e\u000f+\u000f:\n="), sprpkja.spr_u2030__u2446__uFEFF__u2014_/* $VF was: spr‰⑆﻿— */(obool));
+         return this;
+      }
+   }
 
-    @sprtea
-    public sprgoo() {
-        super(spryth.cfr_renamed_9("Phe}rt|y\u007fh"));
-    }
+   @sprtea
+   public sprgoo() {
+      super(spryth.spr_u2156__u201C_/* $VF was: spr⅖“ */("Phe}rt|y\u007fh"));
+   }
 
-    @sprtea
-    public sprgoo cfr_renamed_15264(String arg0) {
-        if (sprriia.cfr_renamed_15321(arg0, null) || sprraia.cfr_renamed_12806(arg0).length() == 0) {
-            sprgoo sprgoo2 = this;
-            sprgoo2.cfr_renamed_15492(sprmnja.cfr_renamed_9(" 7\u00145\u0007,"));
-            return sprgoo2;
-        }
-        sprgoo sprgoo3 = this;
-        sprgoo3.cfr_renamed_15480(spryth.cfr_renamed_9("Wscqph"), arg0);
-        return sprgoo3;
-    }
+   @sprtea
+   public sprgoo spr_u2242__u00B6_/* $VF was: spr≂¶ */(String s) {
+      if (!sprriia.spr_u250F__u2242__uFEFF__u2014_/* $VF was: spr┏≂﻿— */(s, null) && sprraia.spr_u2542__u222B__uFEFF__u2014_/* $VF was: spr╂∫﻿— */(s).length() != 0) {
+         this.spr_u258E__u2511_/* $VF was: spr▎┑ */(spryth.spr_u2156__u201C_/* $VF was: spr⅖“ */("Wscqph"), s);
+         return this;
+      } else {
+         this.spr_u2544__u250E_/* $VF was: spr╄┎ */(sprmnja.spr_u2156__u201C_/* $VF was: spr⅖“ */(" 7\u00145\u0007,"));
+         return this;
+      }
+   }
 
-    @sprtea
-    public String cfr_renamed_2567() {
-        String string = this.cfr_renamed_15482(sprmnja.cfr_renamed_9("\r\u00159\u0001="));
-        if (sprriia.cfr_renamed_15321(string, null) || sprraia.cfr_renamed_12806(string).length() == 0) {
-            return "none";
-        }
-        return string;
-    }
+   @sprtea
+   public String spr_u2511__u21C6_/* $VF was: spr┑⇆ */() {
+      String s;
+      return !sprriia.spr_u250F__u2242__uFEFF__u2014_/* $VF was: spr┏≂﻿— */(s = this.spr_u215F__u2511_/* $VF was: spr⅟┑ */(sprmnja.spr_u2156__u201C_/* $VF was: spr⅖“ */("\r\u00159\u0001=")), null)
+            && sprraia.spr_u2542__u222B__uFEFF__u2014_/* $VF was: spr╂∫﻿— */(s).length() != 0
+         ? s
+         : "none";
+   }
 }
-

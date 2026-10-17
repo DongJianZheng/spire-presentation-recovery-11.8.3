@@ -1,36 +1,25 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprije;
-import com.spire.presentation.packages.sprn;
-import com.spire.presentation.packages.sprswd;
-import com.spire.presentation.packages.sprtzd;
-import com.spire.presentation.packages.sprzra;
 import java.util.HashMap;
 import java.util.Map;
 
-public class sprgzd
-extends sprswd {
-    public sprn cfr_renamed_3;
-    public sprn cfr_renamed_4;
+public class sprgzd extends sprswd {
+   public sprn spr_u201D_;
+   public sprn spr_u2031_;
 
-    public void cfr_renamed_4192(sprn arg0) {
-        this.cfr_renamed_4 = arg0;
-    }
+   public void spr_u2594__u21A0_/* $VF was: spr▔↠ */(sprn sprn) {
+      this.spr_u2031_ = sprn;
+   }
 
-    public Map cfr_renamed_3989(sprtzd arg0, sprije arg1, byte[] arg2) {
-        HashMap<String, Object> hashMap = new HashMap<String, Object>();
-        sprtzd sprtzd2 = hashMap.put("contentType", arg0);
-        HashMap<String, Object> hashMap2 = hashMap;
-        hashMap.put("digestAlgID", arg1);
-        hashMap2.put("digest", sprzra.cfr_renamed_158(arg2));
-        return hashMap2;
-    }
+   public Map spr_u2538__u21A0_/* $VF was: spr┸↠ */(sprtzd sprtzd, sprije sprije, byte[] abyte) {
+      HashMap hashmap;
+      (hashmap = new HashMap()).put("contentType", sprtzd);
+      hashmap.put("digestAlgID", sprije);
+      hashmap.put("digest", sprzra.spr_u2592__u201D_/* $VF was: spr▒” */(abyte));
+      return hashmap;
+   }
 
-    public void cfr_renamed_4193(sprn arg0) {
-        this.cfr_renamed_3 = arg0;
-    }
+   public void spr_u3027__u21A1_/* $VF was: spr〧↡ */(sprn sprn) {
+      this.spr_u201D_ = sprn;
+   }
 }
-

@@ -1,125 +1,92 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprddm;
-import com.spire.presentation.packages.sprdl;
-import com.spire.presentation.packages.sprfvm;
-import com.spire.presentation.packages.sprjij;
-import com.spire.presentation.packages.sprkik;
-import com.spire.presentation.packages.sprkoe;
-import com.spire.presentation.packages.sprpen;
-import com.spire.presentation.packages.spruua;
-import com.spire.presentation.packages.spruwf;
-import com.spire.presentation.packages.sprvhm;
 import java.io.IOException;
 import java.math.BigInteger;
 import java.security.interfaces.RSAPublicKey;
 import java.security.spec.RSAPublicKeySpec;
 
-public class sprtqh
-implements RSAPublicKey {
-    private BigInteger cfr_renamed_2;
-    private BigInteger cfr_renamed_3;
-    public static final long cfr_renamed_4 = 2675817738516720772L;
+public class sprtqh implements RSAPublicKey {
+   private BigInteger spr_u203C_;
+   private BigInteger spr_u201D_;
+   public static final long spr_u2031_ = 2675817738516720772L;
 
-    @Override
-    public String getFormat() {
-        return spruua.cfr_renamed_9("Kg&y*");
-    }
+   @Override
+   public String getFormat() {
+      return spruua.spr_u2156__u201C_/* $VF was: spr⅖“ */("Kg&y*");
+   }
 
-    public String toString() {
-        StringBuffer stringBuffer = new StringBuffer();
-        String string = sprkoe.cfr_renamed_5114();
-        StringBuffer stringBuffer2 = stringBuffer.append(spruwf.cfr_renamed_9("}\u001fnl\u007f9M F/\u000f\u0007J5")).append(string);
-        StringBuffer stringBuffer3 = stringBuffer;
-        stringBuffer.append(spruua.cfr_renamed_9("3i3i3i3i3i3i~&w<\u007f<`s3")).append(this.getModulus().toString(16)).append(string);
-        stringBuffer3.append(spruwf.cfr_renamed_9("l\u000fl\u000f<Z.C%LlJ4_#A)A8\u0015l")).append(this.getPublicExponent().toString(16)).append(string);
-        return stringBuffer3.toString();
-    }
+   @Override
+   public String toString() {
+      StringBuffer stringbuffer = new StringBuffer();
+      String s = sprkoe.spr_u2508__u222D_/* $VF was: spr┈∭ */();
+      stringbuffer.append(spruwf.spr_u2156__u201C_/* $VF was: spr⅖“ */("}\u001fnl\u007f9M F/\u000f\u0007J5")).append(s);
+      stringbuffer.append(spruua.spr_u2156__u201C_/* $VF was: spr⅖“ */("3i3i3i3i3i3i~&w<\u007f<`s3")).append(this.getModulus().toString(16)).append(s);
+      stringbuffer.append(spruwf.spr_u2156__u201C_/* $VF was: spr⅖“ */("l\u000fl\u000f<Z.C%LlJ4_#A)A8\u0015l")).append(this.getPublicExponent().toString(16)).append(s);
+      return stringbuffer.toString();
+   }
 
-    @Override
-    public BigInteger getModulus() {
-        return this.cfr_renamed_3;
-    }
+   @Override
+   public BigInteger getModulus() {
+      return this.spr_u201D_;
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprtqh(RSAPublicKey rSAPublicKey) {
-        void arg0;
-        sprtqh sprtqh2 = this;
-        sprtqh2.cfr_renamed_3 = arg0.getModulus();
-        sprtqh2.cfr_renamed_2 = rSAPublicKey.getPublicExponent();
-    }
+   public sprtqh(RSAPublicKey rsapublickey) {
+      this.spr_u201D_ = rsapublickey.getModulus();
+      this.spr_u203C_ = rsapublickey.getPublicExponent();
+   }
 
-    @Override
-    public byte[] getEncoded() {
-        return sprjij.cfr_renamed_5679(new sprddm(sprdl.cfr_renamed_1205, sprpen.cfr_renamed_4), new sprfvm(this.getModulus(), this.getPublicExponent()));
-    }
+   @Override
+   public byte[] getEncoded() {
+      return sprjij.spr_u2046__u2242_/* $VF was: spr⁆≂ */(new sprddm(sprdl.spr_u252A_, sprpen.spr_u2031_), new sprfvm(this.getModulus(), this.getPublicExponent()));
+   }
 
-    /*
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    public sprtqh(sprvhm arg0) {
-        try {
-            sprfvm sprfvm2 = sprfvm.cfr_renamed_23(arg0.cfr_renamed_1227());
-            sprtqh sprtqh2 = this;
-            sprtqh2.cfr_renamed_3 = sprfvm2.cfr_renamed_2295();
-            sprtqh2.cfr_renamed_2 = sprfvm2.cfr_renamed_2296();
-            return;
-        }
-        catch (IOException iOException) {
-            throw new IllegalArgumentException(spruua.cfr_renamed_9(" }?r%z-3 }/|i`=a<p=f;viz'3\u001b@\b39f+\u007f pix,j"));
-        }
-    }
+   public sprtqh(sprvhm sprvhm) {
+      try {
+         sprfvm sprfvmx;
+         sprfvm sprfvmx__local46_17 = sprfvmx = sprfvm.spr_u2531__u201C_/* $VF was: spr┱“ */(sprvhm.spr_u2156__u21A0_/* $VF was: spr⅖↠ */());
+         this.spr_u201D_ = sprfvmx__local46_17.spr_u2542__uFE3B_/* $VF was: spr╂︻ */();
+         this.spr_u203C_ = sprfvmx__local46_17.spr_u2157__uFE34_/* $VF was: spr⅗︴ */();
+      } catch (IOException ioexception) {
+         throw new IllegalArgumentException(spruua.spr_u2156__u201C_/* $VF was: spr⅖“ */(" }?r%z-3 }/|i`=a<p=f;viz'3\u001b@\b39f+\u007f pix,j"));
+      }
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprtqh(RSAPublicKeySpec rSAPublicKeySpec) {
-        void arg0;
-        sprtqh sprtqh2 = this;
-        sprtqh2.cfr_renamed_3 = arg0.getModulus();
-        sprtqh2.cfr_renamed_2 = rSAPublicKeySpec.getPublicExponent();
-    }
+   public sprtqh(RSAPublicKeySpec rsapublickeyspec) {
+      this.spr_u201D_ = rsapublickeyspec.getModulus();
+      this.spr_u203C_ = rsapublickeyspec.getPublicExponent();
+   }
 
-    public boolean equals(Object arg0) {
-        if (arg0 == this) {
-            return true;
-        }
-        if (!(arg0 instanceof RSAPublicKey)) {
-            return false;
-        }
-        RSAPublicKey rSAPublicKey = (RSAPublicKey)arg0;
-        return this.getModulus().equals(rSAPublicKey.getModulus()) && this.getPublicExponent().equals(rSAPublicKey.getPublicExponent());
-    }
+   @Override
+   public boolean equals(Object object) {
+      if (object == this) {
+         return true;
+      }
 
-    @Override
-    public String getAlgorithm() {
-        return "RSA";
-    }
+      if (!(object instanceof RSAPublicKey)) {
+         return false;
+      }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprtqh(sprkik sprkik2) {
-        void arg0;
-        sprtqh sprtqh2 = this;
-        sprtqh2.cfr_renamed_3 = arg0.cfr_renamed_2295();
-        sprtqh2.cfr_renamed_2 = sprkik2.cfr_renamed_360();
-    }
+      RSAPublicKey rsapublickey = (RSAPublicKey)object;
+      return this.getModulus().equals(rsapublickey.getModulus()) && this.getPublicExponent().equals(rsapublickey.getPublicExponent());
+   }
 
-    public int hashCode() {
-        return this.getModulus().hashCode() ^ this.getPublicExponent().hashCode();
-    }
+   @Override
+   public String getAlgorithm() {
+      return "RSA";
+   }
 
-    @Override
-    public BigInteger getPublicExponent() {
-        return this.cfr_renamed_2;
-    }
+   public sprtqh(sprkik sprkik) {
+      this.spr_u201D_ = sprkik.spr_u2542__uFE3B_/* $VF was: spr╂︻ */();
+      this.spr_u203C_ = sprkik.spr_u2555__uFE3B_/* $VF was: spr╕︻ */();
+   }
+
+   @Override
+   public int hashCode() {
+      return this.getModulus().hashCode() ^ this.getPublicExponent().hashCode();
+   }
+
+   @Override
+   public BigInteger getPublicExponent() {
+      return this.spr_u203C_;
+   }
 }
-

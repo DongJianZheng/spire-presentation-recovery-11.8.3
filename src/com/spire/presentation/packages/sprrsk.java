@@ -1,58 +1,45 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
 import java.security.SecureRandom;
 
 public class sprrsk {
-    private final int cfr_renamed_119;
-    private final SecureRandom cfr_renamed_91;
-    private final int cfr_renamed_0;
-    private final int cfr_renamed_1;
-    private final int cfr_renamed_2;
-    public static final int cfr_renamed_3 = 2;
-    public static final int cfr_renamed_4 = 1;
+   private final int spr_u201C_;
+   private final SecureRandom spr_u2018_;
+   private final int spr_u2020_;
+   private final int spr_u2026_;
+   private final int spr_u203C_;
+   public static final int spr_u201D_ = 2;
+   public static final int spr_u2031_ = 1;
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprrsk(int n, int n2, int n3, SecureRandom secureRandom, int n4) {
-        void arg4;
-        void arg2;
-        void arg1;
-        void arg0;
-        sprrsk sprrsk2 = this;
-        sprrsk sprrsk3 = this;
-        this.cfr_renamed_119 = arg0;
-        sprrsk3.cfr_renamed_2 = arg1;
-        sprrsk3.cfr_renamed_0 = arg2;
-        sprrsk2.cfr_renamed_1 = arg4;
-        sprrsk2.cfr_renamed_91 = secureRandom;
-    }
+   public sprrsk(int i, int j, int k, SecureRandom securerandom, int l) {
+      this.spr_u201C_ = i;
+      this.spr_u203C_ = j;
+      this.spr_u2020_ = k;
+      this.spr_u2026_ = l;
+      this.spr_u2018_ = securerandom;
+   }
 
-    public SecureRandom cfr_renamed_1295() {
-        return this.cfr_renamed_91;
-    }
+   public SecureRandom spr_u257D__u2046_/* $VF was: spr╽⁆ */() {
+      return this.spr_u2018_;
+   }
 
-    public int cfr_renamed_3341() {
-        return this.cfr_renamed_0;
-    }
+   public int spr_u2328__uFE3B_/* $VF was: spr⌨︻ */() {
+      return this.spr_u2020_;
+   }
 
-    public sprrsk(int arg0, int arg1, int arg2, SecureRandom arg3) {
-        this(arg0, arg1, arg2, arg3, -1);
-    }
+   public sprrsk(int i, int j, int k, SecureRandom securerandom) {
+      this(i, j, k, securerandom, -1);
+   }
 
-    public int cfr_renamed_3375() {
-        return this.cfr_renamed_1;
-    }
+   public int spr_u257D__uFE3C_/* $VF was: spr╽︼ */() {
+      return this.spr_u2026_;
+   }
 
-    public int cfr_renamed_1146() {
-        return this.cfr_renamed_2;
-    }
+   public int spr_u2444__u00AC_/* $VF was: spr⑄¬ */() {
+      return this.spr_u203C_;
+   }
 
-    public int cfr_renamed_2331() {
-        return this.cfr_renamed_119;
-    }
+   public int spr_u2535__uFE3C_/* $VF was: spr┵︼ */() {
+      return this.spr_u201C_;
+   }
 }
-

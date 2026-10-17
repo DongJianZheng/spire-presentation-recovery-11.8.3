@@ -1,21 +1,14 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
-
-import com.spire.presentation.packages.spreen;
-import com.spire.presentation.packages.sprtea;
 
 @sprtea
 public interface sprpt {
-    public byte[] cfr_renamed_15096();
+   byte[] spr_u2519__u00A9_/* $VF was: spr┙© */();
 
-    public int cfr_renamed_18088();
+   int spr_u2581__u00AC_/* $VF was: spr▁¬ */();
 
-    public void cfr_renamed_18083(int var1);
+   void spr_u215E__u00AC_/* $VF was: spr⅞¬ */(int i);
 
-    public void cfr_renamed_15094(String var1, byte[] var2);
+   void spr_u250A__u00AC_/* $VF was: spr┊¬ */(String s, byte[] abyte);
 
-    public void cfr_renamed_18084(spreen var1);
+   void spr_u251F__u00AC_/* $VF was: spr┟¬ */(spreen spreen);
 }
-
