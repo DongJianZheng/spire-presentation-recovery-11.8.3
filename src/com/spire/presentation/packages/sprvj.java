@@ -1,15 +1,11 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
 public interface sprvj {
-    public int cfr_renamed_499(byte[] var1, int var2, int var3, byte[] var4, int var5);
+   int spr_u222B_/* $VF was: spr∫ */(byte[] abyte, int i, int j, byte[] abyte1, int k);
 
-    public int cfr_renamed_2();
+   int spr_u203C_/* $VF was: spr‼ */();
 
-    public int cfr_renamed_4(byte[] var1, int var2, int var3, byte[] var4, int var5);
+   int spr_u2031_/* $VF was: spr‱ */(byte[] abyte, int i, int j, byte[] abyte1, int k);
 
-    public int spr\ufe34();
+   int spr_uFE34_();
 }
-

@@ -1,84 +1,89 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprdwk;
-import com.spire.presentation.packages.sprrfi;
 import java.io.InputStream;
 import java.io.OutputStream;
-import java.security.KeyStore;
+import java.security.KeyStore.LoadStoreParameter;
+import java.security.KeyStore.PasswordProtection;
+import java.security.KeyStore.ProtectionParameter;
 
-public class sprwvj
-implements KeyStore.LoadStoreParameter {
-    private final KeyStore.ProtectionParameter cfr_renamed_2;
-    private final OutputStream cfr_renamed_3;
-    private final InputStream cfr_renamed_4;
+public class sprwvj implements LoadStoreParameter {
+   private final ProtectionParameter spr_u203C_;
+   private final OutputStream spr_u201D_;
+   private final InputStream spr_u2031_;
 
-    public sprwvj(InputStream arg0, char[] arg1) {
-        this(arg0, (KeyStore.ProtectionParameter)new KeyStore.PasswordProtection(arg1));
-    }
+   public sprwvj(InputStream inputstream, char[] achar) {
+      this(inputstream, new PasswordProtection(achar));
+   }
 
-    public sprwvj(OutputStream arg0, char[] arg1) {
-        this(arg0, (KeyStore.ProtectionParameter)new KeyStore.PasswordProtection(arg1));
-    }
+   public sprwvj(OutputStream outputstream, char[] achar) {
+      this(outputstream, new PasswordProtection(achar));
+   }
 
-    public InputStream cfr_renamed_2920() {
-        if (this.cfr_renamed_3 != null) {
-            throw new UnsupportedOperationException(sprdwk.cfr_renamed_9("_P]PBT[T]\u0011L^AWFVZCJU\u000fW@C\u000fB[^]PHT\u000f~ZE_D[b[CJPB\u0011_CJBJ_["));
-        }
-        return this.cfr_renamed_4;
-    }
+   public InputStream spr_u2530__uFEFF__u2014_/* $VF was: spr┰﻿— */() {
+      if (this.spr_u201D_ != null) {
+         throw new UnsupportedOperationException(
+            sprdwk.spr_u2156__u201C_/* $VF was: spr⅖“ */("_P]PBT[T]\u0011L^AWFVZCJU\u000fW@C\u000fB[^]PHT\u000f~ZE_D[b[CJPB\u0011_CJBJ_[")
+         );
+      } else {
+         return this.spr_u2031_;
+      }
+   }
 
-    @Override
-    public KeyStore.ProtectionParameter getProtectionParameter() {
-        return this.cfr_renamed_2;
-    }
+   @Override
+   public ProtectionParameter getProtectionParameter() {
+      return this.spr_u203C_;
+   }
 
-    public sprwvj(InputStream arg0, KeyStore.ProtectionParameter arg1) {
-        this(arg0, null, arg1);
-    }
+   public sprwvj(InputStream inputstream, ProtectionParameter protectionparameter) {
+      this(inputstream, null, protectionparameter);
+   }
 
-    public static String cfr_renamed_9(String s) {
-        int n = s.length();
-        int n2 = n - 1;
-        char[] cArray = new char[n];
-        int n3 = 4 << 4 ^ (3 ^ 5) << 1;
-        int cfr_ignored_0 = 2 << 3 ^ 5;
-        int n4 = n2;
-        int n5 = (3 ^ 5) << 4 ^ (3 << 2 ^ 3);
-        while (n4 >= 0) {
-            int n6 = n2--;
-            cArray[n6] = (char)(s.charAt(n6) ^ n5);
-            if (n2 < 0) break;
-            int n7 = n2--;
-            cArray[n7] = (char)(s.charAt(n7) ^ n3);
-            n4 = n2;
-        }
-        return new String(cArray);
-    }
+   public static String spr_u2156__u201C_/* $VF was: spr⅖“ */(String s) {
+      int k1 = (3 ^ 5) << 4 ^ 3 << 2 ^ 3;
+      int l1 = 2 << 3 ^ 5;
+      int i2 = 4 << 4 ^ (3 ^ 5) << 1;
+      int j2 = s.length();
+      char[] achar1 = new char[j2];
+      boolean flag = true;
+      int j;
+      int i1 = j = j2 - 1;
+      char[] achar = achar1;
+      int k = i2;
+      int l = i1;
+      int i = k1;
 
-    public OutputStream cfr_renamed_470() {
-        if (this.cfr_renamed_3 == null) {
-            throw new UnsupportedOperationException(sprrfi.cfr_renamed_9("esgsxwawg2{}a2v}{t|u``pv5tz`5aa}gsrw5?5|z2Zgab`fFfgwt\u007f"));
-        }
-        return this.cfr_renamed_3;
-    }
+      while (l >= 0) {
+         l1 = j;
+         int j1 = s.charAt(j);
+         j--;
+         achar[l1] = (char)(j1 ^ i);
+         if (j < 0) {
+            break;
+         }
 
-    public sprwvj(OutputStream arg0, KeyStore.ProtectionParameter arg1) {
-        this(null, arg0, arg1);
-    }
+         j1 = j--;
+         achar[j1] = (char)(s.charAt(j1) ^ k);
+         l = j;
+      }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprwvj(InputStream inputStream, OutputStream outputStream, KeyStore.ProtectionParameter protectionParameter) {
-        void arg1;
-        void arg0;
-        sprwvj sprwvj2 = this;
-        this.cfr_renamed_4 = arg0;
-        sprwvj2.cfr_renamed_3 = arg1;
-        sprwvj2.cfr_renamed_2 = protectionParameter;
-    }
+      return new String(achar);
+   }
+
+   public OutputStream spr_u233C_/* $VF was: spr⌼ */() {
+      if (this.spr_u201D_ == null) {
+         throw new UnsupportedOperationException(sprrfi.spr_u2156__u201C_/* $VF was: spr⅖“ */("esgsxwawg2{}a2v}{t|u``pv5tz`5aa}gsrw5?5|z2Zgab`fFfgwt\u007f"));
+      } else {
+         return this.spr_u201D_;
+      }
+   }
+
+   public sprwvj(OutputStream outputstream, ProtectionParameter protectionparameter) {
+      this(null, outputstream, protectionparameter);
+   }
+
+   public sprwvj(InputStream inputstream, OutputStream outputstream, ProtectionParameter protectionparameter) {
+      this.spr_u2031_ = inputstream;
+      this.spr_u201D_ = outputstream;
+      this.spr_u203C_ = protectionparameter;
+   }
 }
-

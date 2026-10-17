@@ -1,23 +1,44 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
 public class sprgoa {
-    private String cfr_renamed_3;
-    private String cfr_renamed_4;
+   private String spr_u201D_;
+   private String spr_u2031_;
 
-    public int hashCode() {
-        sprgoa sprgoa2 = this;
-        sprgoa sprgoa3 = this;
-        return sprgoa2.cfr_renamed_490(sprgoa2.cfr_renamed_3) + 31 * sprgoa3.cfr_renamed_490(sprgoa3.cfr_renamed_4);
+   @Override
+   public int hashCode() {
+      return this.spr_u3028__u201D_/* $VF was: spr〨” */(this.spr_u201D_) + 31 * this.spr_u3028__u201D_/* $VF was: spr〨” */(this.spr_u2031_);
+   }
+
+   public String spr_u232D__uFEFF__u2014_/* $VF was: spr⌭﻿— */() {
+      return this.spr_u201D_;
+   }
+
+   @Override
+   public boolean equals(Object object) {
+      sprgoa sprgoa;
+      return !(object instanceof sprgoa)
+         ? false
+         : (sprgoa = (sprgoa)object) == this
+            || this.spr_u250C__u201D_/* $VF was: spr┌” */(this.spr_u201D_, sprgoa.spr_u201D_) && this.spr_u250C__u201D_/* $VF was: spr┌” */(this.spr_u2031_, sprgoa.spr_u2031_);
+   }
+
+   public String spr_u2540_/* $VF was: spr╀ */() {
+      return this.spr_u2031_;
+   }
+
+   public sprgoa(String s, String s1) {
+      this.spr_u201D_ = s;
+      this.spr_u2031_ = s1;
+   }
+
+   private /* synthetic */ int spr_u3028__u201D_(String arg0) {
+        if (arg0 == null) {
+            return 1;
+        }
+        return arg0.hashCode();
     }
 
-    public String cfr_renamed_313() {
-        return this.cfr_renamed_3;
-    }
-
-    private /* synthetic */ boolean cfr_renamed_491(String arg0, String arg1) {
+   private /* synthetic */ boolean spr_u250C__u201D_(String arg0, String arg1) {
         if (arg0 == null && arg1 == null) {
             return true;
         }
@@ -26,44 +47,4 @@ public class sprgoa {
         }
         return arg0.equals(arg1);
     }
-
-    public boolean equals(Object arg0) {
-        block5: {
-            block4: {
-                if (!(arg0 instanceof sprgoa)) {
-                    return false;
-                }
-                sprgoa sprgoa2 = (sprgoa)arg0;
-                if (sprgoa2 == this) break block4;
-                sprgoa sprgoa3 = this;
-                if (!sprgoa3.cfr_renamed_491(sprgoa3.cfr_renamed_3, sprgoa2.cfr_renamed_3)) break block5;
-                sprgoa sprgoa4 = this;
-                if (!sprgoa4.cfr_renamed_491(sprgoa4.cfr_renamed_4, sprgoa2.cfr_renamed_4)) break block5;
-            }
-            return true;
-        }
-        return false;
-    }
-
-    public String cfr_renamed_97() {
-        return this.cfr_renamed_4;
-    }
-
-    private /* synthetic */ int cfr_renamed_490(String arg0) {
-        if (arg0 == null) {
-            return 1;
-        }
-        return arg0.hashCode();
-    }
-
-    /*
-     * WARNING - void declaration
-     */
-    public sprgoa(String string, String string2) {
-        void arg0;
-        sprgoa sprgoa2 = this;
-        sprgoa2.cfr_renamed_3 = arg0;
-        sprgoa2.cfr_renamed_4 = string2;
-    }
 }
-

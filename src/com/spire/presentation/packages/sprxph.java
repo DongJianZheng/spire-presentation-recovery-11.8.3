@@ -1,16 +1,10 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprgqh;
+/** @deprecated */
+public class sprxph extends sprgqh {
+   private String spr_u2031_;
 
-public class sprxph
-extends sprgqh {
-    private String cfr_renamed_4;
-
-    public sprxph(String arg0) {
-        super(arg0);
-    }
+   public sprxph(String s) {
+      super(s);
+   }
 }
-

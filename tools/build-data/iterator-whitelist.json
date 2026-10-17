@@ -1,0 +1,568 @@
+{
+  "classes": {
+    "com/spire/presentation/packages/sprabka": [
+      {
+        "name": "iterator",
+        "descriptor": "()Lcom/spire/presentation/packages/sprugka;",
+        "sourceAccess": 1,
+        "sourceClassSha256": "05a27de251b53711c7691762c0a7dbe9cd03d1edc49e996a0cd0b4a18366b115",
+        "codeSha256": "bc1fe74c71d098f534274e8b81d92207e200f6d3f76b34cdb85bf72f38aaf9c9",
+        "purpose": "source-iterator-compile-wrapper",
+        "retainedOriginalBridgeAliases": [
+          {
+            "name": "recoveryBridge$0c5be8d1fb2b",
+            "descriptor": "()Lcom/spire/presentation/packages/sprtca;"
+          },
+          {
+            "name": "recoveryBridge$c05f04ef118d",
+            "descriptor": "()Ljava/util/Iterator;"
+          }
+        ]
+      },
+      {
+        "name": "iterator",
+        "descriptor": "()Lcom/spire/presentation/packages/sprtca;",
+        "sourceAccess": 4161,
+        "sourceClassSha256": "05a27de251b53711c7691762c0a7dbe9cd03d1edc49e996a0cd0b4a18366b115",
+        "codeSha256": "0b37f7cf0f57fe357c611188336e4c84ff7882a212f7069a748f41556c6ba29f",
+        "purpose": "source-iterator-compile-wrapper",
+        "retainedOriginalBridgeAliases": [
+          {
+            "name": "recoveryBridge$0c5be8d1fb2b",
+            "descriptor": "()Lcom/spire/presentation/packages/sprtca;"
+          },
+          {
+            "name": "recoveryBridge$c05f04ef118d",
+            "descriptor": "()Ljava/util/Iterator;"
+          }
+        ]
+      },
+      {
+        "name": "iterator",
+        "descriptor": "()Ljava/util/Iterator;",
+        "sourceAccess": 4161,
+        "sourceClassSha256": "05a27de251b53711c7691762c0a7dbe9cd03d1edc49e996a0cd0b4a18366b115",
+        "codeSha256": "0b37f7cf0f57fe357c611188336e4c84ff7882a212f7069a748f41556c6ba29f",
+        "purpose": "source-iterator-compile-wrapper",
+        "retainedOriginalBridgeAliases": [
+          {
+            "name": "recoveryBridge$0c5be8d1fb2b",
+            "descriptor": "()Lcom/spire/presentation/packages/sprtca;"
+          },
+          {
+            "name": "recoveryBridge$c05f04ef118d",
+            "descriptor": "()Ljava/util/Iterator;"
+          }
+        ]
+      }
+    ],
+    "com/spire/presentation/packages/sprbaka": [
+      {
+        "name": "iterator",
+        "descriptor": "()Lcom/spire/presentation/packages/sprtca;",
+        "sourceAccess": 1,
+        "sourceClassSha256": "ac12d3a25286cba1b50320ece43ed250c206dcdc2b30222cb441a677b9008abb",
+        "codeSha256": "bd6e2e557822723dc2a3ada0a1fd27a179ed921f0760a36c065aab151fb6008f",
+        "purpose": "source-iterator-compile-wrapper",
+        "retainedOriginalBridgeAliases": [
+          {
+            "name": "recoveryBridge$c05f04ef118d",
+            "descriptor": "()Ljava/util/Iterator;"
+          },
+          {
+            "name": "recoveryBridge$0c5be8d1fb2b",
+            "descriptor": "()Lcom/spire/presentation/packages/sprtca;"
+          }
+        ]
+      },
+      {
+        "name": "iterator",
+        "descriptor": "()Ljava/util/Iterator;",
+        "sourceAccess": 4161,
+        "sourceClassSha256": "ac12d3a25286cba1b50320ece43ed250c206dcdc2b30222cb441a677b9008abb",
+        "codeSha256": "0e7d386453862311646fee0a80a3a328d45f4325051aeaa0009f1162622ff286",
+        "purpose": "source-iterator-compile-wrapper",
+        "retainedOriginalBridgeAliases": [
+          {
+            "name": "recoveryBridge$c05f04ef118d",
+            "descriptor": "()Ljava/util/Iterator;"
+          },
+          {
+            "name": "recoveryBridge$0c5be8d1fb2b",
+            "descriptor": "()Lcom/spire/presentation/packages/sprtca;"
+          }
+        ]
+      }
+    ],
+    "com/spire/presentation/packages/sprbnaa": [
+      {
+        "name": "iterator",
+        "descriptor": "()Lcom/spire/presentation/packages/sprtca;",
+        "sourceAccess": 1,
+        "sourceClassSha256": "1d6140674221772d5c0216d962850129e75c261dae7888a438f36f6149e762bd",
+        "codeSha256": "9db8b46b950d2670e7b6c3e5197ebe9dd47d49ae7f131673904c43d02f7485b2",
+        "purpose": "source-iterator-compile-wrapper",
+        "retainedOriginalBridgeAliases": [
+          {
+            "name": "recoveryBridge$c05f04ef118d",
+            "descriptor": "()Ljava/util/Iterator;"
+          },
+          {
+            "name": "recoveryBridge$0c5be8d1fb2b",
+            "descriptor": "()Lcom/spire/presentation/packages/sprtca;"
+          }
+        ]
+      },
+      {
+        "name": "iterator",
+        "descriptor": "()Ljava/util/Iterator;",
+        "sourceAccess": 4161,
+        "sourceClassSha256": "1d6140674221772d5c0216d962850129e75c261dae7888a438f36f6149e762bd",
+        "codeSha256": "67cf550533d61530978d134d186fa6df01686bfe820ffec9365b074a6732e5b5",
+        "purpose": "source-iterator-compile-wrapper",
+        "retainedOriginalBridgeAliases": [
+          {
+            "name": "recoveryBridge$c05f04ef118d",
+            "descriptor": "()Ljava/util/Iterator;"
+          },
+          {
+            "name": "recoveryBridge$0c5be8d1fb2b",
+            "descriptor": "()Lcom/spire/presentation/packages/sprtca;"
+          }
+        ]
+      }
+    ],
+    "com/spire/presentation/packages/sprbpga": [
+      {
+        "name": "iterator",
+        "descriptor": "()Lcom/spire/presentation/packages/sprtca;",
+        "sourceAccess": 1,
+        "sourceClassSha256": "dc6884ae28d4acbd0cbd9346c60b3eec9f1b8e94f177eac986268526b80bb0e2",
+        "codeSha256": "eb4c868ee64c201d014461c77ca0df6b1956e73e5b9c9519553b4a36b55525a2",
+        "purpose": "source-iterator-compile-wrapper",
+        "retainedOriginalBridgeAliases": [
+          {
+            "name": "recoveryBridge$c05f04ef118d",
+            "descriptor": "()Ljava/util/Iterator;"
+          },
+          {
+            "name": "recoveryBridge$0c5be8d1fb2b",
+            "descriptor": "()Lcom/spire/presentation/packages/sprtca;"
+          }
+        ]
+      },
+      {
+        "name": "iterator",
+        "descriptor": "()Ljava/util/Iterator;",
+        "sourceAccess": 4161,
+        "sourceClassSha256": "dc6884ae28d4acbd0cbd9346c60b3eec9f1b8e94f177eac986268526b80bb0e2",
+        "codeSha256": "49433fa05ef9b3b5c1c4b926a936fe93da1c516272d825373d2104f1a570420a",
+        "purpose": "source-iterator-compile-wrapper",
+        "retainedOriginalBridgeAliases": [
+          {
+            "name": "recoveryBridge$c05f04ef118d",
+            "descriptor": "()Ljava/util/Iterator;"
+          },
+          {
+            "name": "recoveryBridge$0c5be8d1fb2b",
+            "descriptor": "()Lcom/spire/presentation/packages/sprtca;"
+          }
+        ]
+      }
+    ],
+    "com/spire/presentation/packages/sprbsn": [
+      {
+        "name": "iterator",
+        "descriptor": "()Lcom/spire/presentation/packages/sprmba;",
+        "sourceAccess": 1,
+        "sourceClassSha256": "4e4e64f7763e7d65dd415b9580f456d1bc597d528268cda87f5205c7e2b31826",
+        "codeSha256": "357c0a0f666a06c0c01ab38ef1433ebf8a85b4b83f63163f8f6e3ead92ae0168",
+        "purpose": "source-iterator-compile-wrapper",
+        "retainedOriginalBridgeAliases": [
+          {
+            "name": "recoveryBridge$0c5be8d1fb2b",
+            "descriptor": "()Lcom/spire/presentation/packages/sprtca;"
+          },
+          {
+            "name": "recoveryBridge$c05f04ef118d",
+            "descriptor": "()Ljava/util/Iterator;"
+          }
+        ]
+      },
+      {
+        "name": "iterator",
+        "descriptor": "()Lcom/spire/presentation/packages/sprtca;",
+        "sourceAccess": 4161,
+        "sourceClassSha256": "4e4e64f7763e7d65dd415b9580f456d1bc597d528268cda87f5205c7e2b31826",
+        "codeSha256": "a82bb74d96d078c2ee2bc8b221878bcf3f036825b8ccdee4d57469ce04e85da1",
+        "purpose": "source-iterator-compile-wrapper",
+        "retainedOriginalBridgeAliases": [
+          {
+            "name": "recoveryBridge$0c5be8d1fb2b",
+            "descriptor": "()Lcom/spire/presentation/packages/sprtca;"
+          },
+          {
+            "name": "recoveryBridge$c05f04ef118d",
+            "descriptor": "()Ljava/util/Iterator;"
+          }
+        ]
+      },
+      {
+        "name": "iterator",
+        "descriptor": "()Ljava/util/Iterator;",
+        "sourceAccess": 4161,
+        "sourceClassSha256": "4e4e64f7763e7d65dd415b9580f456d1bc597d528268cda87f5205c7e2b31826",
+        "codeSha256": "a82bb74d96d078c2ee2bc8b221878bcf3f036825b8ccdee4d57469ce04e85da1",
+        "purpose": "source-iterator-compile-wrapper",
+        "retainedOriginalBridgeAliases": [
+          {
+            "name": "recoveryBridge$0c5be8d1fb2b",
+            "descriptor": "()Lcom/spire/presentation/packages/sprtca;"
+          },
+          {
+            "name": "recoveryBridge$c05f04ef118d",
+            "descriptor": "()Ljava/util/Iterator;"
+          }
+        ]
+      }
+    ],
+    "com/spire/presentation/packages/sprceka": [
+      {
+        "name": "iterator",
+        "descriptor": "()Lcom/spire/presentation/packages/sprtca;",
+        "sourceAccess": 1,
+        "sourceClassSha256": "48c88da592d5a65415d0016f42e78549190c234080e499188a7f3ae1034a3f27",
+        "codeSha256": "a86281e9f593831ed3f0eb79d9e63886398c2fdc2619e972def56686a1450724",
+        "purpose": "source-iterator-compile-wrapper",
+        "retainedOriginalBridgeAliases": [
+          {
+            "name": "recoveryBridge$c05f04ef118d",
+            "descriptor": "()Ljava/util/Iterator;"
+          },
+          {
+            "name": "recoveryBridge$0c5be8d1fb2b",
+            "descriptor": "()Lcom/spire/presentation/packages/sprtca;"
+          }
+        ]
+      },
+      {
+        "name": "iterator",
+        "descriptor": "()Ljava/util/Iterator;",
+        "sourceAccess": 4161,
+        "sourceClassSha256": "48c88da592d5a65415d0016f42e78549190c234080e499188a7f3ae1034a3f27",
+        "codeSha256": "d71b99326e5562f8caea1589b3e0cc79c54f75a753909c6edb66c95294dcda70",
+        "purpose": "source-iterator-compile-wrapper",
+        "retainedOriginalBridgeAliases": [
+          {
+            "name": "recoveryBridge$c05f04ef118d",
+            "descriptor": "()Ljava/util/Iterator;"
+          },
+          {
+            "name": "recoveryBridge$0c5be8d1fb2b",
+            "descriptor": "()Lcom/spire/presentation/packages/sprtca;"
+          }
+        ]
+      }
+    ],
+    "com/spire/presentation/packages/sprcyja": [
+      {
+        "name": "iterator",
+        "descriptor": "()Lcom/spire/presentation/packages/sprtca;",
+        "sourceAccess": 1,
+        "sourceClassSha256": "296d5b96467be13a8beeb73d84f3952910638c36023043978b6cbaf2c3d5a3f7",
+        "codeSha256": "80ab6953c0f4237040f49d1822f79a8c08faed7725aa04f5d3d64315aa6c180c",
+        "purpose": "source-iterator-compile-wrapper",
+        "retainedOriginalBridgeAliases": [
+          {
+            "name": "recoveryBridge$c05f04ef118d",
+            "descriptor": "()Ljava/util/Iterator;"
+          },
+          {
+            "name": "recoveryBridge$0c5be8d1fb2b",
+            "descriptor": "()Lcom/spire/presentation/packages/sprtca;"
+          }
+        ]
+      },
+      {
+        "name": "iterator",
+        "descriptor": "()Ljava/util/Iterator;",
+        "sourceAccess": 4161,
+        "sourceClassSha256": "296d5b96467be13a8beeb73d84f3952910638c36023043978b6cbaf2c3d5a3f7",
+        "codeSha256": "b478108b6b5364c6dd6109681e29550640d051cb7645630380fd6b99419e2eaa",
+        "purpose": "source-iterator-compile-wrapper",
+        "retainedOriginalBridgeAliases": [
+          {
+            "name": "recoveryBridge$c05f04ef118d",
+            "descriptor": "()Ljava/util/Iterator;"
+          },
+          {
+            "name": "recoveryBridge$0c5be8d1fb2b",
+            "descriptor": "()Lcom/spire/presentation/packages/sprtca;"
+          }
+        ]
+      }
+    ],
+    "com/spire/presentation/packages/spreeba": [
+      {
+        "name": "iterator",
+        "descriptor": "()Ljava/util/Iterator;",
+        "sourceAccess": 4161,
+        "sourceClassSha256": "efff7e322826aa96568973237b7c05532d2df32f560eef7dfa0860702c1482f3",
+        "codeSha256": "c7bf6b0d3bffa3d6e342e788123e9802a860bd91d5d46026ab74b80f7c88fb30",
+        "purpose": "source-iterator-compile-wrapper",
+        "retainedOriginalBridgeAliases": [
+          {
+            "name": "recoveryBridge$0c5be8d1fb2b",
+            "descriptor": "()Lcom/spire/presentation/packages/sprtca;"
+          },
+          {
+            "name": "recoveryBridge$c05f04ef118d",
+            "descriptor": "()Ljava/util/Iterator;"
+          }
+        ]
+      }
+    ],
+    "com/spire/presentation/packages/sprefka": [
+      {
+        "name": "iterator",
+        "descriptor": "()Ljava/util/Iterator;",
+        "sourceAccess": 4161,
+        "sourceClassSha256": "857076ed72c3f476e69d3fe666d9655965a34612217378cb5657d09ddcd17e6b",
+        "codeSha256": "eb1b65f7efd784614843f7b230e5c0bb54990c7917186bc23dca0bcd57a73378",
+        "purpose": "source-iterator-compile-wrapper",
+        "retainedOriginalBridgeAliases": [
+          {
+            "name": "recoveryBridge$c05f04ef118d",
+            "descriptor": "()Ljava/util/Iterator;"
+          }
+        ]
+      }
+    ],
+    "com/spire/presentation/packages/sprjdka": [
+      {
+        "name": "iterator",
+        "descriptor": "()Lcom/spire/presentation/packages/sprtca;",
+        "sourceAccess": 1,
+        "sourceClassSha256": "d32508988bd32bff09926d5acbb9333384596bf7a53023ca3d941319f82e8f4b",
+        "codeSha256": "09065dcfff3ceb394cc11ed6136f6379e435cc42e429bf9f2380b71f5f6c3963",
+        "purpose": "source-iterator-compile-wrapper",
+        "retainedOriginalBridgeAliases": [
+          {
+            "name": "recoveryBridge$c05f04ef118d",
+            "descriptor": "()Ljava/util/Iterator;"
+          }
+        ]
+      },
+      {
+        "name": "iterator",
+        "descriptor": "()Ljava/util/Iterator;",
+        "sourceAccess": 4161,
+        "sourceClassSha256": "d32508988bd32bff09926d5acbb9333384596bf7a53023ca3d941319f82e8f4b",
+        "codeSha256": "9a78ffdec077eb7a36107dd0f1bcd3dfd0bff7db367eb8dadcbf7fd93108d1b5",
+        "purpose": "source-iterator-compile-wrapper",
+        "retainedOriginalBridgeAliases": [
+          {
+            "name": "recoveryBridge$c05f04ef118d",
+            "descriptor": "()Ljava/util/Iterator;"
+          }
+        ]
+      }
+    ],
+    "com/spire/presentation/packages/sprqyja": [
+      {
+        "name": "iterator",
+        "descriptor": "()Lcom/spire/presentation/packages/sprtca;",
+        "sourceAccess": 1,
+        "sourceClassSha256": "7b73ca49d225af1b28f5d8df31bd1798091fc6968fa0571f7b079017a9fd32c3",
+        "codeSha256": "0705a3a290deb08dca34db09be1a85bf4964d539096c02f618122cf419a639d5",
+        "purpose": "source-iterator-compile-wrapper",
+        "retainedOriginalBridgeAliases": [
+          {
+            "name": "recoveryBridge$c05f04ef118d",
+            "descriptor": "()Ljava/util/Iterator;"
+          },
+          {
+            "name": "recoveryBridge$0c5be8d1fb2b",
+            "descriptor": "()Lcom/spire/presentation/packages/sprtca;"
+          }
+        ]
+      },
+      {
+        "name": "iterator",
+        "descriptor": "()Ljava/util/Iterator;",
+        "sourceAccess": 4161,
+        "sourceClassSha256": "7b73ca49d225af1b28f5d8df31bd1798091fc6968fa0571f7b079017a9fd32c3",
+        "codeSha256": "ac984ecbb82b9317f17a0d14e8c22cdecf14313c48b93ac472ddbaf11543ed3b",
+        "purpose": "source-iterator-compile-wrapper",
+        "retainedOriginalBridgeAliases": [
+          {
+            "name": "recoveryBridge$c05f04ef118d",
+            "descriptor": "()Ljava/util/Iterator;"
+          },
+          {
+            "name": "recoveryBridge$0c5be8d1fb2b",
+            "descriptor": "()Lcom/spire/presentation/packages/sprtca;"
+          }
+        ]
+      }
+    ],
+    "com/spire/presentation/packages/sprtyo": [
+      {
+        "name": "iterator",
+        "descriptor": "()Ljava/util/Iterator;",
+        "sourceAccess": 4161,
+        "sourceClassSha256": "a5b323a012d42a2dd0631eb28eec94a99d6104c773c14f38fefdc95a877ed701",
+        "codeSha256": "321a61fb3688364e4e1ed1621739cc475fe52b9ebddfdf49f614f92b2195d85a",
+        "purpose": "source-iterator-compile-wrapper",
+        "retainedOriginalBridgeAliases": [
+          {
+            "name": "recoveryBridge$c05f04ef118d",
+            "descriptor": "()Ljava/util/Iterator;"
+          }
+        ]
+      }
+    ],
+    "com/spire/presentation/packages/sprtzga": [
+      {
+        "name": "iterator",
+        "descriptor": "()Lcom/spire/presentation/packages/sprtca;",
+        "sourceAccess": 1,
+        "sourceClassSha256": "6d92add3a695d5779938f6eb53b1b497e0b0cd89c77dce4f243b42334ccd3c8d",
+        "codeSha256": "e3a30ce274d395b78a19c851b23091f6203fff1ec08d479f813f74fcc56c1a5e",
+        "purpose": "source-iterator-compile-wrapper",
+        "retainedOriginalBridgeAliases": [
+          {
+            "name": "recoveryBridge$c05f04ef118d",
+            "descriptor": "()Ljava/util/Iterator;"
+          },
+          {
+            "name": "recoveryBridge$0c5be8d1fb2b",
+            "descriptor": "()Lcom/spire/presentation/packages/sprtca;"
+          }
+        ]
+      },
+      {
+        "name": "iterator",
+        "descriptor": "()Ljava/util/Iterator;",
+        "sourceAccess": 4161,
+        "sourceClassSha256": "6d92add3a695d5779938f6eb53b1b497e0b0cd89c77dce4f243b42334ccd3c8d",
+        "codeSha256": "f19b793f91e99184a72f13963fbe5d15f8ce7ea2efa70773a38c18b4d22e1b7b",
+        "purpose": "source-iterator-compile-wrapper",
+        "retainedOriginalBridgeAliases": [
+          {
+            "name": "recoveryBridge$c05f04ef118d",
+            "descriptor": "()Ljava/util/Iterator;"
+          },
+          {
+            "name": "recoveryBridge$0c5be8d1fb2b",
+            "descriptor": "()Lcom/spire/presentation/packages/sprtca;"
+          }
+        ]
+      }
+    ],
+    "com/spire/presentation/packages/sprvdga": [
+      {
+        "name": "iterator",
+        "descriptor": "()Lcom/spire/presentation/packages/sprtca;",
+        "sourceAccess": 1,
+        "sourceClassSha256": "59e2dc5681d7946205293898122fb2666f4406570f02f89ecdc340b9ab414a9a",
+        "codeSha256": "25ab679a381292ec415f5d5e6261fd359e509fa2f1656a3b0d94e8a8db16bb55",
+        "purpose": "source-iterator-compile-wrapper",
+        "retainedOriginalBridgeAliases": [
+          {
+            "name": "recoveryBridge$c05f04ef118d",
+            "descriptor": "()Ljava/util/Iterator;"
+          },
+          {
+            "name": "recoveryBridge$0c5be8d1fb2b",
+            "descriptor": "()Lcom/spire/presentation/packages/sprtca;"
+          }
+        ]
+      },
+      {
+        "name": "iterator",
+        "descriptor": "()Ljava/util/Iterator;",
+        "sourceAccess": 4161,
+        "sourceClassSha256": "59e2dc5681d7946205293898122fb2666f4406570f02f89ecdc340b9ab414a9a",
+        "codeSha256": "1f0dc8ae5140e94e62d6b0dec93197812e29bd58aa344bf10a40fefae4c15499",
+        "purpose": "source-iterator-compile-wrapper",
+        "retainedOriginalBridgeAliases": [
+          {
+            "name": "recoveryBridge$c05f04ef118d",
+            "descriptor": "()Ljava/util/Iterator;"
+          },
+          {
+            "name": "recoveryBridge$0c5be8d1fb2b",
+            "descriptor": "()Lcom/spire/presentation/packages/sprtca;"
+          }
+        ]
+      }
+    ],
+    "com/spire/presentation/packages/sprzuca": [
+      {
+        "name": "iterator",
+        "descriptor": "()Lcom/spire/presentation/packages/sprtca;",
+        "sourceAccess": 1,
+        "sourceClassSha256": "982acb63e676bad9d75fca60bf51da560c2417c0525801af7966de11627bdb80",
+        "codeSha256": "b9c87a7f23274da27505c0fbfbf75bb9c14b19ba322268f227e33656615cbcba",
+        "purpose": "source-iterator-compile-wrapper",
+        "retainedOriginalBridgeAliases": [
+          {
+            "name": "recoveryBridge$c05f04ef118d",
+            "descriptor": "()Ljava/util/Iterator;"
+          },
+          {
+            "name": "recoveryBridge$0c5be8d1fb2b",
+            "descriptor": "()Lcom/spire/presentation/packages/sprtca;"
+          }
+        ]
+      },
+      {
+        "name": "iterator",
+        "descriptor": "()Ljava/util/Iterator;",
+        "sourceAccess": 4161,
+        "sourceClassSha256": "982acb63e676bad9d75fca60bf51da560c2417c0525801af7966de11627bdb80",
+        "codeSha256": "3e794269a49b0bb902ff2d3e24e9ee36513afbee0ca0b6268f60341d7ad0e41b",
+        "purpose": "source-iterator-compile-wrapper",
+        "retainedOriginalBridgeAliases": [
+          {
+            "name": "recoveryBridge$c05f04ef118d",
+            "descriptor": "()Ljava/util/Iterator;"
+          },
+          {
+            "name": "recoveryBridge$0c5be8d1fb2b",
+            "descriptor": "()Lcom/spire/presentation/packages/sprtca;"
+          }
+        ]
+      }
+    ]
+  },
+  "referenceMembers": [
+    {
+      "kind": "method",
+      "owner": "com/spire/presentation/packages/sprabka",
+      "sourceName": "iterator",
+      "descriptor": "()Lcom/spire/presentation/packages/sprugka;",
+      "jvmName": "spr\u222d\u00ac",
+      "proofOriginalFactoryReference": [
+        "com/spire/presentation/packages/sprabka",
+        "spr\u222d\u00ac",
+        "()Lcom/spire/presentation/packages/sprugka;"
+      ]
+    },
+    {
+      "kind": "method",
+      "owner": "com/spire/presentation/packages/sprbsn",
+      "sourceName": "iterator",
+      "descriptor": "()Lcom/spire/presentation/packages/sprmba;",
+      "jvmName": "spr\u222d\u00ac",
+      "proofOriginalFactoryReference": [
+        "com/spire/presentation/packages/sprbsn",
+        "spr\u222d\u00ac",
+        "()Lcom/spire/presentation/packages/sprmba;"
+      ]
+    }
+  ],
+  "sourceRun": "full-flow-r3355",
+  "originalBridgeSourceProof": "analysis/accessor-closure-source-audit-r3357/verification.json"
+}

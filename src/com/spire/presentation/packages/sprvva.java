@@ -1,62 +1,44 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.spra;
-import com.spire.presentation.packages.sprgle;
-import com.spire.presentation.packages.sprkra;
-import com.spire.presentation.packages.sprope;
-import com.spire.presentation.packages.sprtny;
 import java.io.IOException;
 
-public abstract class sprvva
-extends sprkra {
-    public abstract void cfr_renamed_4613(sprope var1) throws IOException;
+public abstract class sprvva extends sprkra {
+   public abstract void spr_u2588__u201D_/* $VF was: spr█” */(sprope sprope) throws IOException;
 
-    public sprvva cfr_renamed_4615() {
-        return this;
-    }
+   public sprvva spr_u253C__u201D_/* $VF was: spr┼” */() {
+      return this;
+   }
 
-    public abstract boolean cfr_renamed_4575();
+   public abstract boolean spr_u252F__u201D_/* $VF was: spr┯” */();
 
-    public abstract int cfr_renamed_4616() throws IOException;
+   public abstract int spr_u201D__u2021_/* $VF was: spr”‡ */() throws IOException;
 
-    /*
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    public static sprvva cfr_renamed_184(byte[] arg0) throws IOException {
-        sprgle sprgle2 = new sprgle(arg0);
-        try {
-            return sprgle2.cfr_renamed_24();
-        }
-        catch (ClassCastException classCastException) {
-            throw new IOException(sprtny.cfr_renamed_9("udxkyq6wsfybxle`6jtosfb%\u007fk6vbwsd{"));
-        }
-    }
+   public static sprvva spr_u25D1__u2019_/* $VF was: spr◑’ */(byte[] abyte) throws IOException {
+      sprgle sprgle = new sprgle(abyte);
 
-    @Override
-    public sprvva cfr_renamed_119() {
-        return this;
-    }
+      try {
+         return sprgle.spr_u2500__uFEFF__u2014_/* $VF was: spr─﻿— */();
+      } catch (ClassCastException classcastexception) {
+         throw new IOException(sprtny.spr_u2156__u201C_/* $VF was: spr⅖“ */("udxkyq6wsfybxle`6jtosfb%\u007fk6vbwsd{"));
+      }
+   }
 
-    public sprvva cfr_renamed_4612() {
-        return this;
-    }
+   @Override
+   public sprvva spr_u201C_/* $VF was: spr“ */() {
+      return this;
+   }
 
-    public abstract boolean cfr_renamed_4788(sprvva var1);
+   public sprvva spr_u06E9__u201D_/* $VF was: spr۩” */() {
+      return this;
+   }
 
-    @Override
-    public final boolean equals(Object arg0) {
-        if (this == arg0) {
-            return true;
-        }
-        return arg0 instanceof spra && this.cfr_renamed_4788(((spra)arg0).cfr_renamed_119());
-    }
+   public abstract boolean spr_u2502__u2021_/* $VF was: spr│‡ */(sprvva sprvva);
 
-    @Override
-    public abstract int hashCode();
+   @Override
+   public final boolean equals(Object object) {
+      return this == object ? true : object instanceof spra && this.spr_u2502__u2021_/* $VF was: spr│‡ */(((spra)object).spr_u201C_/* $VF was: spr“ */());
+   }
+
+   @Override
+   public abstract int hashCode();
 }
-

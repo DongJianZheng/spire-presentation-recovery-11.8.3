@@ -1,26 +1,5 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprarl;
-import com.spire.presentation.packages.sprbr;
-import com.spire.presentation.packages.sprco;
-import com.spire.presentation.packages.sprcsl;
-import com.spire.presentation.packages.sprddm;
-import com.spire.presentation.packages.sprdl;
-import com.spire.presentation.packages.sprgt;
-import com.spire.presentation.packages.sprkgs;
-import com.spire.presentation.packages.sprlem;
-import com.spire.presentation.packages.sprnbi;
-import com.spire.presentation.packages.sprns;
-import com.spire.presentation.packages.sprpen;
-import com.spire.presentation.packages.sprpsl;
-import com.spire.presentation.packages.sprrr;
-import com.spire.presentation.packages.sprtar;
-import com.spire.presentation.packages.sprvhm;
-import com.spire.presentation.packages.sprwr;
-import com.spire.presentation.packages.spryu;
 import java.io.IOException;
 import java.security.AlgorithmParameterGenerator;
 import java.security.AlgorithmParameters;
@@ -46,300 +25,263 @@ import javax.crypto.SecretKey;
 import javax.crypto.spec.RC2ParameterSpec;
 
 public class sprpvl {
-    private sprrr cfr_renamed_91;
-    public static final Map cfr_renamed_0 = new HashMap();
-    public static final Map cfr_renamed_1 = new HashMap();
-    public static final Map cfr_renamed_2;
-    public static final Map cfr_renamed_3;
-    public static final Map cfr_renamed_4;
+   private sprrr spr_u2018_;
+   public static final Map spr_u2020_ = new HashMap();
+   public static final Map spr_u2026_ = new HashMap();
+   public static final Map spr_u203C_ = new HashMap();
+   public static final Map spr_u201D_ = new HashMap();
+   public static final Map spr_u2031_ = new HashMap();
 
-    public Cipher cfr_renamed_10701(Key arg0, sprddm arg1) throws sprcsl {
-        return (Cipher)sprpvl.cfr_renamed_10968(new sprarl(this, arg1, arg0));
-    }
+   public Cipher spr_u2553__u246B_/* $VF was: spr╓⑫ */(Key key, sprddm sprddm) throws sprcsl {
+      return (Cipher)spr_u2242__u2476_/* $VF was: spr≂⑶ */(new sprarl(this, sprddm, key));
+   }
 
-    /*
-     * Exception decompiling
-     */
-    public MessageDigest cfr_renamed_6520(sprlem arg0) throws sprcsl {
-        /*
-         * This method has failed to decompile.  When submitting a bug report, please provide this stack trace, and (if you hold appropriate legal rights) the relevant class file.
-         * 
-         * org.benf.cfr.reader.util.ConfusedCFRException: non catch before exception catch block
-         *     at org.benf.cfr.reader.bytecode.analysis.opgraph.Op02WithProcessedDataAndRefs.insertExceptionBlocks(Op02WithProcessedDataAndRefs.java:2354)
-         *     at org.benf.cfr.reader.bytecode.CodeAnalyser.getAnalysisInner(CodeAnalyser.java:415)
-         *     at org.benf.cfr.reader.bytecode.CodeAnalyser.getAnalysisOrWrapFail(CodeAnalyser.java:278)
-         *     at org.benf.cfr.reader.bytecode.CodeAnalyser.getAnalysis(CodeAnalyser.java:201)
-         *     at org.benf.cfr.reader.entities.attributes.AttributeCode.analyse(AttributeCode.java:94)
-         *     at org.benf.cfr.reader.entities.Method.analyse(Method.java:531)
-         *     at org.benf.cfr.reader.entities.ClassFile.analyseMid(ClassFile.java:1055)
-         *     at org.benf.cfr.reader.entities.ClassFile.analyseTop(ClassFile.java:942)
-         *     at org.benf.cfr.reader.Driver.doJarVersionTypes(Driver.java:257)
-         *     at org.benf.cfr.reader.Driver.doJar(Driver.java:139)
-         *     at org.benf.cfr.reader.CfrDriverImpl.analyse(CfrDriverImpl.java:76)
-         *     at org.benf.cfr.reader.Main.main(Main.java:54)
-         */
-        throw new IllegalStateException("Decompilation failed");
-    }
-
-    /*
-     * Exception decompiling
-     */
-    public Mac cfr_renamed_10743(sprlem arg0) throws sprcsl {
-        /*
-         * This method has failed to decompile.  When submitting a bug report, please provide this stack trace, and (if you hold appropriate legal rights) the relevant class file.
-         * 
-         * org.benf.cfr.reader.util.ConfusedCFRException: non catch before exception catch block
-         *     at org.benf.cfr.reader.bytecode.analysis.opgraph.Op02WithProcessedDataAndRefs.insertExceptionBlocks(Op02WithProcessedDataAndRefs.java:2354)
-         *     at org.benf.cfr.reader.bytecode.CodeAnalyser.getAnalysisInner(CodeAnalyser.java:415)
-         *     at org.benf.cfr.reader.bytecode.CodeAnalyser.getAnalysisOrWrapFail(CodeAnalyser.java:278)
-         *     at org.benf.cfr.reader.bytecode.CodeAnalyser.getAnalysis(CodeAnalyser.java:201)
-         *     at org.benf.cfr.reader.entities.attributes.AttributeCode.analyse(AttributeCode.java:94)
-         *     at org.benf.cfr.reader.entities.Method.analyse(Method.java:531)
-         *     at org.benf.cfr.reader.entities.ClassFile.analyseMid(ClassFile.java:1055)
-         *     at org.benf.cfr.reader.entities.ClassFile.analyseTop(ClassFile.java:942)
-         *     at org.benf.cfr.reader.Driver.doJarVersionTypes(Driver.java:257)
-         *     at org.benf.cfr.reader.Driver.doJar(Driver.java:139)
-         *     at org.benf.cfr.reader.CfrDriverImpl.analyse(CfrDriverImpl.java:76)
-         *     at org.benf.cfr.reader.Main.main(Main.java:54)
-         */
-        throw new IllegalStateException("Decompilation failed");
-    }
-
-    /*
-     * Exception decompiling
-     */
-    public KeyFactory cfr_renamed_10710(sprlem arg0) throws sprcsl {
-        /*
-         * This method has failed to decompile.  When submitting a bug report, please provide this stack trace, and (if you hold appropriate legal rights) the relevant class file.
-         * 
-         * org.benf.cfr.reader.util.ConfusedCFRException: non catch before exception catch block
-         *     at org.benf.cfr.reader.bytecode.analysis.opgraph.Op02WithProcessedDataAndRefs.insertExceptionBlocks(Op02WithProcessedDataAndRefs.java:2354)
-         *     at org.benf.cfr.reader.bytecode.CodeAnalyser.getAnalysisInner(CodeAnalyser.java:415)
-         *     at org.benf.cfr.reader.bytecode.CodeAnalyser.getAnalysisOrWrapFail(CodeAnalyser.java:278)
-         *     at org.benf.cfr.reader.bytecode.CodeAnalyser.getAnalysis(CodeAnalyser.java:201)
-         *     at org.benf.cfr.reader.entities.attributes.AttributeCode.analyse(AttributeCode.java:94)
-         *     at org.benf.cfr.reader.entities.Method.analyse(Method.java:531)
-         *     at org.benf.cfr.reader.entities.ClassFile.analyseMid(ClassFile.java:1055)
-         *     at org.benf.cfr.reader.entities.ClassFile.analyseTop(ClassFile.java:942)
-         *     at org.benf.cfr.reader.Driver.doJarVersionTypes(Driver.java:257)
-         *     at org.benf.cfr.reader.Driver.doJar(Driver.java:139)
-         *     at org.benf.cfr.reader.CfrDriverImpl.analyse(CfrDriverImpl.java:76)
-         *     at org.benf.cfr.reader.Main.main(Main.java:54)
-         */
-        throw new IllegalStateException("Decompilation failed");
-    }
-
-    /*
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    public AlgorithmParameters cfr_renamed_10719(sprlem arg0) throws NoSuchAlgorithmException, NoSuchProviderException {
-        String string = (String)cfr_renamed_0.get(arg0);
-        if (string != null) {
+   public MessageDigest spr_u2157__u224B_/* $VF was: spr⅗≋ */(sprlem sprlem) throws sprcsl {
+      try {
+         String s;
+         if ((s = (String)spr_u201D_.get(sprlem)) != null) {
             try {
-                return this.cfr_renamed_91.cfr_renamed_1540(string);
+               return this.spr_u2018_.spr_u25A8__u2013_/* $VF was: spr▨– */(s);
+            } catch (NoSuchAlgorithmException nosuchalgorithmexception) {
             }
-            catch (NoSuchAlgorithmException noSuchAlgorithmException) {
-                // empty catch block
-            }
-        }
-        return this.cfr_renamed_91.cfr_renamed_1540(arg0.cfr_renamed_19());
-    }
+         }
 
-    static {
-        cfr_renamed_3 = new HashMap();
-        cfr_renamed_2 = new HashMap();
-        cfr_renamed_4 = new HashMap();
-        cfr_renamed_0.put(sprdl.cfr_renamed_2797, sprkgs.cfr_renamed_9("NPYPNP"));
-        cfr_renamed_0.put(sprwr.cfr_renamed_88, sprtar.cfr_renamed_9("Ne\\"));
-        cfr_renamed_0.put(sprwr.cfr_renamed_1223, sprkgs.cfr_renamed_9("TOF"));
-        cfr_renamed_0.put(sprwr.cfr_renamed_724, sprtar.cfr_renamed_9("Ne\\"));
-        cfr_renamed_1.put(sprpsl.cfr_renamed_1222, sprkgs.cfr_renamed_9("QOFOQO:IWI:Z^IF?Ekqn|dr"));
-        cfr_renamed_1.put(sprpsl.cfr_renamed_272, sprtar.cfr_renamed_9("aJs cMc pDc\\\u0015_AkDfNh"));
-        cfr_renamed_1.put(sprpsl.cfr_renamed_723, sprkgs.cfr_renamed_9("KPY:IWI:Z^IF?Ekqn|dr"));
-        cfr_renamed_1.put(sprpsl.cfr_renamed_102, sprtar.cfr_renamed_9("aJs cMc pDc\\\u0015_AkDfNh"));
-        cfr_renamed_1.put(new sprlem(sprdl.cfr_renamed_1205.cfr_renamed_19()), sprkgs.cfr_renamed_9("XFK:OVH:Z^IF;Ekqn|dr"));
-        cfr_renamed_3.put(sprgt.cfr_renamed_0, "SHA1");
-        cfr_renamed_3.put(sprwr.cfr_renamed_957, sprtar.cfr_renamed_9("sGa=\u0012;"));
-        cfr_renamed_3.put(sprwr.cfr_renamed_1226, "SHA256");
-        cfr_renamed_3.put(sprwr.cfr_renamed_112, "SHA384");
-        cfr_renamed_3.put(sprwr.cfr_renamed_272, "SHA512");
-        cfr_renamed_4.put(sprns.cfr_renamed_4, "HMACSHA1");
-        cfr_renamed_4.put(sprdl.cfr_renamed_1763, "HMACSHA1");
-        cfr_renamed_4.put(sprdl.cfr_renamed_3240, sprkgs.cfr_renamed_9("BXKVY]K'8!"));
-        cfr_renamed_4.put(sprdl.cfr_renamed_131, "HMACSHA256");
-        cfr_renamed_4.put(sprdl.cfr_renamed_1223, "HMACSHA384");
-        cfr_renamed_4.put(sprdl.cfr_renamed_2956, "HMACSHA512");
-        cfr_renamed_2.put(sprdl.cfr_renamed_1205, "RSA");
-        cfr_renamed_2.put(sprbr.cfr_renamed_84, "DSA");
-    }
+         return this.spr_u2018_.spr_u25A8__u2013_/* $VF was: spr▨– */(sprlem.spr_u2539__u2018_/* $VF was: spr┹‘ */());
+      } catch (GeneralSecurityException generalsecurityexception) {
+         throw new sprcsl(
+            new StringBuilder()
+               .insert(0, sprtar.spr_u2156__u201C_/* $VF was: spr⅖“ */("CnNaO{\u0000lRjA{E/CfPgE}\u001a/"))
+               .append(generalsecurityexception.getMessage())
+               .toString(),
+            generalsecurityexception
+         );
+      }
+   }
 
-    /*
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    public static Object cfr_renamed_10968(spryu arg0) throws sprcsl {
-        try {
-            return arg0.cfr_renamed_4091();
-        }
-        catch (NoSuchAlgorithmException noSuchAlgorithmException) {
-            throw new sprcsl(sprtar.cfr_renamed_9("lAa\u0007{\u0000iIaD/AcG`RfTgM!"), noSuchAlgorithmException);
-        }
-        catch (InvalidKeyException invalidKeyException) {
-            throw new sprcsl(sprkgs.cfr_renamed_9("~ol*|dckycq*|d5gpyfkro;"), invalidKeyException);
-        }
-        catch (NoSuchProviderException noSuchProviderException) {
-            throw new sprcsl(sprtar.cfr_renamed_9("CnN(T/FfNk\u0000\u007fR`VfDjR!"), noSuchProviderException);
-        }
-        catch (NoSuchPaddingException noSuchPaddingException) {
-            throw new sprcsl(sprkgs.cfr_renamed_9("god\u007f|xpn5ztnqc{m5dz~5y`zeeg~pn;"), noSuchPaddingException);
-        }
-        catch (InvalidAlgorithmParameterException invalidAlgorithmParameterException) {
-            throw new sprcsl(sprtar.cfr_renamed_9("nLhO}I{Hb\u0000\u007fA}AbE{E}S/IaVnLfD!"), invalidAlgorithmParameterException);
-        }
-        catch (InvalidParameterSpecException invalidParameterSpecException) {
-            throw new sprcsl(sprkgs.cfr_renamed_9("XKV*tfregcabx*ekgkxoaog*fzpi5c{|tf|n;"), invalidParameterSpecException);
-        }
-    }
-
-    /*
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    public AlgorithmParameterGenerator cfr_renamed_10748(sprlem arg0) throws GeneralSecurityException {
-        String string = (String)cfr_renamed_0.get(arg0);
-        if (string != null) {
+   public Mac spr_u2582__u246B_/* $VF was: spr▂⑫ */(sprlem sprlem) throws sprcsl {
+      try {
+         String s;
+         if ((s = (String)spr_u2031_.get(sprlem)) != null) {
             try {
-                return this.cfr_renamed_91.cfr_renamed_107(string);
+               return this.spr_u2018_.spr_u2516__uFEFF__u2014_/* $VF was: spr┖﻿— */(s);
+            } catch (NoSuchAlgorithmException nosuchalgorithmexception) {
             }
-            catch (NoSuchAlgorithmException noSuchAlgorithmException) {
-                // empty catch block
-            }
-        }
-        return this.cfr_renamed_91.cfr_renamed_107(arg0.cfr_renamed_19());
-    }
+         }
 
-    /*
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    public sprddm cfr_renamed_7474(sprlem arg0, AlgorithmParameters arg1) throws sprcsl {
-        sprco sprco2;
-        if (arg1 == null) {
-            sprco2 = sprpen.cfr_renamed_4;
-            return new sprddm(arg0, sprco2);
-        }
-        try {
-            sprco2 = sprnbi.cfr_renamed_2383(arg1);
-            return new sprddm(arg0, sprco2);
-        }
-        catch (IOException iOException) {
-            throw new sprcsl(new StringBuilder().insert(0, sprtar.cfr_renamed_9("CnNaO{\u0000jNlOkE/PnRnMjTjR|\u001a/")).append(iOException.getMessage()).toString(), iOException);
-        }
-    }
+         return this.spr_u2018_.spr_u2516__uFEFF__u2014_/* $VF was: spr┖﻿— */(sprlem.spr_u2539__u2018_/* $VF was: spr┹‘ */());
+      } catch (GeneralSecurityException generalsecurityexception) {
+         throw new sprcsl(
+            new StringBuilder().insert(0, sprkgs.spr_u2156__u201C_/* $VF was: spr⅖“ */("vk{dz~5igot~p*xkv05")).append(generalsecurityexception.getMessage()).toString(),
+            generalsecurityexception
+         );
+      }
+   }
 
-    public sprpvl(sprrr sprrr2) {
-        this.cfr_renamed_91 = sprrr2;
-    }
-
-    /*
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    public AlgorithmParameters cfr_renamed_10747(sprlem arg0, SecretKey arg1, SecureRandom arg2) throws sprcsl {
-        try {
-            AlgorithmParameterGenerator algorithmParameterGenerator;
-            AlgorithmParameterGenerator algorithmParameterGenerator2 = this.cfr_renamed_10748(arg0);
-            if (!arg0.cfr_renamed_5078(sprpsl.cfr_renamed_3)) {
-                algorithmParameterGenerator = algorithmParameterGenerator2;
-                return algorithmParameterGenerator.generateParameters();
-            }
-            byte[] byArray = new byte[8];
-            arg2.nextBytes(byArray);
+   public KeyFactory spr_u2158__u246B_/* $VF was: spr⅘⑫ */(sprlem sprlem) throws sprcsl {
+      try {
+         String s;
+         if ((s = (String)spr_u203C_.get(sprlem)) != null) {
             try {
-                algorithmParameterGenerator2.init(new RC2ParameterSpec(arg1.getEncoded().length * 8, byArray), arg2);
-                algorithmParameterGenerator = algorithmParameterGenerator2;
-                return algorithmParameterGenerator.generateParameters();
+               return this.spr_u2018_.spr_u2158_/* $VF was: spr⅘ */(s);
+            } catch (NoSuchAlgorithmException nosuchalgorithmexception) {
             }
-            catch (InvalidAlgorithmParameterException invalidAlgorithmParameterException) {
-                throw new sprcsl(new StringBuilder().insert(0, sprkgs.cfr_renamed_9("ekgkxoaogy5mpdpxt~|e{*pxgeg05")).append(invalidAlgorithmParameterException).toString(), invalidAlgorithmParameterException);
+         }
+
+         return this.spr_u2018_.spr_u2158_/* $VF was: spr⅘ */(sprlem.spr_u2539__u2018_/* $VF was: spr┹‘ */());
+      } catch (GeneralSecurityException generalsecurityexception) {
+         throw new sprcsl(
+            new StringBuilder()
+               .insert(0, sprtar.spr_u2156__u201C_/* $VF was: spr⅖“ */("CnNaO{\u0000lRjA{E/CfPgE}\u001a/"))
+               .append(generalsecurityexception.getMessage())
+               .toString(),
+            generalsecurityexception
+         );
+      }
+   }
+
+   public AlgorithmParameters spr_u2545__u246B_/* $VF was: spr╅⑫ */(sprlem sprlem) throws NoSuchAlgorithmException, NoSuchProviderException {
+      String s;
+      if ((s = (String)spr_u2020_.get(sprlem)) != null) {
+         try {
+            return this.spr_u2018_.spr_u258F__uFEFF__u2014_/* $VF was: spr▏﻿— */(s);
+         } catch (NoSuchAlgorithmException nosuchalgorithmexception) {
+         }
+      }
+
+      return this.spr_u2018_.spr_u258F__uFEFF__u2014_/* $VF was: spr▏﻿— */(sprlem.spr_u2539__u2018_/* $VF was: spr┹‘ */());
+   }
+
+   static {
+      spr_u2020_.put(sprdl.spr_u252F_, sprkgs.spr_u2156__u201C_/* $VF was: spr⅖“ */("NPYPNP"));
+      spr_u2020_.put(sprwr.spr_uFE3C_, sprtar.spr_u2156__u201C_/* $VF was: spr⅖“ */("Ne\\"));
+      spr_u2020_.put(sprwr.spr_u2503_, sprkgs.spr_u2156__u201C_/* $VF was: spr⅖“ */("TOF"));
+      spr_u2020_.put(sprwr.spr_u232D_, sprtar.spr_u2156__u201C_/* $VF was: spr⅖“ */("Ne\\"));
+      spr_u2026_.put(sprpsl.spr_u250D_, sprkgs.spr_u2156__u201C_/* $VF was: spr⅖“ */("QOFOQO:IWI:Z^IF?Ekqn|dr"));
+      spr_u2026_.put(sprpsl.spr_u2013_, sprtar.spr_u2156__u201C_/* $VF was: spr⅖“ */("aJs cMc pDc\\\u0015_AkDfNh"));
+      spr_u2026_.put(sprpsl.spr_u21A0_, sprkgs.spr_u2156__u201C_/* $VF was: spr⅖“ */("KPY:IWI:Z^IF?Ekqn|dr"));
+      spr_u2026_.put(sprpsl.spr_u2022_, sprtar.spr_u2156__u201C_/* $VF was: spr⅖“ */("aJs cMc pDc\\\u0015_AkDfNh"));
+      spr_u2026_.put(new sprlem(sprdl.spr_u252A_.spr_u2539__u2018_/* $VF was: spr┹‘ */()), sprkgs.spr_u2156__u201C_/* $VF was: spr⅖“ */("XFK:OVH:Z^IF;Ekqn|dr"));
+      spr_u201D_.put(sprgt.spr_u2020_, "SHA1");
+      spr_u201D_.put(sprwr.spr_u2243_, sprtar.spr_u2156__u201C_/* $VF was: spr⅖“ */("sGa=\u0012;"));
+      spr_u201D_.put(sprwr.spr_u233B_, "SHA256");
+      spr_u201D_.put(sprwr.spr_u00B6_, "SHA384");
+      spr_u201D_.put(sprwr.spr_u2013_, "SHA512");
+      spr_u2031_.put(sprns.spr_u2031_, "HMACSHA1");
+      spr_u2031_.put(sprdl.spr_u2526_, "HMACSHA1");
+      spr_u2031_.put(sprdl.spr_u250C__uFEFF__u2014_, sprkgs.spr_u2156__u201C_/* $VF was: spr⅖“ */("BXKVY]K'8!"));
+      spr_u2031_.put(sprdl.spr_u2247_, "HMACSHA256");
+      spr_u2031_.put(sprdl.spr_u2503_, "HMACSHA384");
+      spr_u2031_.put(sprdl.spr_u2585_, "HMACSHA512");
+      spr_u203C_.put(sprdl.spr_u252A_, "RSA");
+      spr_u203C_.put(sprbr.spr_u2339_, "DSA");
+   }
+
+   public static Object spr_u2242__u2476_/* $VF was: spr≂⑶ */(spryu spryu) throws sprcsl {
+      try {
+         return spryu.spr_u2586__uFEFF__u2014_/* $VF was: spr▆﻿— */();
+      } catch (NoSuchAlgorithmException nosuchalgorithmexception) {
+         throw new sprcsl(sprtar.spr_u2156__u201C_/* $VF was: spr⅖“ */("lAa\u0007{\u0000iIaD/AcG`RfTgM!"), nosuchalgorithmexception);
+      } catch (InvalidKeyException invalidkeyexception) {
+         throw new sprcsl(sprkgs.spr_u2156__u201C_/* $VF was: spr⅖“ */("~ol*|dckycq*|d5gpyfkro;"), invalidkeyexception);
+      } catch (NoSuchProviderException nosuchproviderexception) {
+         throw new sprcsl(sprtar.spr_u2156__u201C_/* $VF was: spr⅖“ */("CnN(T/FfNk\u0000\u007fR`VfDjR!"), nosuchproviderexception);
+      } catch (NoSuchPaddingException nosuchpaddingexception) {
+         throw new sprcsl(sprkgs.spr_u2156__u201C_/* $VF was: spr⅖“ */("god\u007f|xpn5ztnqc{m5dz~5y`zeeg~pn;"), nosuchpaddingexception);
+      } catch (InvalidAlgorithmParameterException invalidalgorithmparameterexception) {
+         throw new sprcsl(sprtar.spr_u2156__u201C_/* $VF was: spr⅖“ */("nLhO}I{Hb\u0000\u007fA}AbE{E}S/IaVnLfD!"), invalidalgorithmparameterexception);
+      } catch (InvalidParameterSpecException invalidparameterspecexception) {
+         throw new sprcsl(sprkgs.spr_u2156__u201C_/* $VF was: spr⅖“ */("XKV*tfregcabx*ekgkxoaog*fzpi5c{|tf|n;"), invalidparameterspecexception);
+      }
+   }
+
+   public AlgorithmParameterGenerator spr_u2502__u246B_/* $VF was: spr│⑫ */(sprlem sprlem) throws GeneralSecurityException {
+      String s;
+      if ((s = (String)spr_u2020_.get(sprlem)) != null) {
+         try {
+            return this.spr_u2018_.spr_u2122_/* $VF was: spr™ */(s);
+         } catch (NoSuchAlgorithmException nosuchalgorithmexception) {
+         }
+      }
+
+      return this.spr_u2018_.spr_u2122_/* $VF was: spr™ */(sprlem.spr_u2539__u2018_/* $VF was: spr┹‘ */());
+   }
+
+   public sprddm spr_u224C__u232B_/* $VF was: spr≌⌫ */(sprlem sprlem, AlgorithmParameters algorithmparameters) throws sprcsl {
+      sprco sprco;
+      if (algorithmparameters != null) {
+         try {
+            sprco = sprnbi.spr_u25A2__u2031_/* $VF was: spr▢‱ */(algorithmparameters);
+         } catch (IOException ioexception) {
+            throw new sprcsl(
+               new StringBuilder()
+                  .insert(0, sprtar.spr_u2156__u201C_/* $VF was: spr⅖“ */("CnNaO{\u0000jNlOkE/PnRnMjTjR|\u001a/"))
+                  .append(ioexception.getMessage())
+                  .toString(),
+               ioexception
+            );
+         }
+      } else {
+         sprco = sprpen.spr_u2031_;
+      }
+
+      return new sprddm(sprlem, sprco);
+   }
+
+   public sprpvl(sprrr sprrr) {
+      this.spr_u2018_ = sprrr;
+   }
+
+   public AlgorithmParameters spr_u250B__u246B_/* $VF was: spr┋⑫ */(sprlem sprlem, SecretKey secretkey, SecureRandom securerandom) throws sprcsl {
+      try {
+         AlgorithmParameterGenerator algorithmparametergenerator = this.spr_u2502__u246B_/* $VF was: spr│⑫ */(sprlem);
+         AlgorithmParameterGenerator algorithmparametergenerator1;
+         if (sprlem.spr_u2327__u222E_/* $VF was: spr⌧∮ */(sprpsl.spr_u201D_)) {
+            byte[] abyte1 = new byte[8];
+            boolean flag = true;
+            byte[] abyte = abyte1;
+            securerandom.nextBytes(abyte);
+
+            try {
+               algorithmparametergenerator.init(new RC2ParameterSpec(secretkey.getEncoded().length * 8, abyte), securerandom);
+            } catch (InvalidAlgorithmParameterException invalidalgorithmparameterexception) {
+               throw new sprcsl(
+                  new StringBuilder()
+                     .insert(0, sprkgs.spr_u2156__u201C_/* $VF was: spr⅖“ */("ekgkxoaogy5mpdpxt~|e{*pxgeg05"))
+                     .append(invalidalgorithmparameterexception)
+                     .toString(),
+                  invalidalgorithmparameterexception
+               );
             }
-        }
-        catch (NoSuchAlgorithmException noSuchAlgorithmException) {
-            return null;
-        }
-        catch (GeneralSecurityException generalSecurityException) {
-            throw new sprcsl(new StringBuilder().insert(0, sprtar.cfr_renamed_9("EwCjP{I`N/C}EnTfNh\u0000nLhO}I{Hb\u0000\u007fA}AbE{E}\u0000hEaE}A{O}\u001a/")).append(generalSecurityException).toString(), generalSecurityException);
-        }
-    }
 
-    /*
-     * Exception decompiling
-     */
-    public KeyGenerator cfr_renamed_10745(sprlem arg0) throws sprcsl {
-        /*
-         * This method has failed to decompile.  When submitting a bug report, please provide this stack trace, and (if you hold appropriate legal rights) the relevant class file.
-         * 
-         * org.benf.cfr.reader.util.ConfusedCFRException: non catch before exception catch block
-         *     at org.benf.cfr.reader.bytecode.analysis.opgraph.Op02WithProcessedDataAndRefs.insertExceptionBlocks(Op02WithProcessedDataAndRefs.java:2354)
-         *     at org.benf.cfr.reader.bytecode.CodeAnalyser.getAnalysisInner(CodeAnalyser.java:415)
-         *     at org.benf.cfr.reader.bytecode.CodeAnalyser.getAnalysisOrWrapFail(CodeAnalyser.java:278)
-         *     at org.benf.cfr.reader.bytecode.CodeAnalyser.getAnalysis(CodeAnalyser.java:201)
-         *     at org.benf.cfr.reader.entities.attributes.AttributeCode.analyse(AttributeCode.java:94)
-         *     at org.benf.cfr.reader.entities.Method.analyse(Method.java:531)
-         *     at org.benf.cfr.reader.entities.ClassFile.analyseMid(ClassFile.java:1055)
-         *     at org.benf.cfr.reader.entities.ClassFile.analyseTop(ClassFile.java:942)
-         *     at org.benf.cfr.reader.Driver.doJarVersionTypes(Driver.java:257)
-         *     at org.benf.cfr.reader.Driver.doJar(Driver.java:139)
-         *     at org.benf.cfr.reader.CfrDriverImpl.analyse(CfrDriverImpl.java:76)
-         *     at org.benf.cfr.reader.Main.main(Main.java:54)
-         */
-        throw new IllegalStateException("Decompilation failed");
-    }
+            algorithmparametergenerator1 = algorithmparametergenerator;
+         } else {
+            algorithmparametergenerator1 = algorithmparametergenerator;
+         }
 
-    /*
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    public PublicKey cfr_renamed_10966(sprvhm arg0) throws sprcsl {
-        try {
-            X509EncodedKeySpec x509EncodedKeySpec = new X509EncodedKeySpec(arg0.cfr_renamed_91());
-            sprddm sprddm2 = arg0.cfr_renamed_593();
-            return this.cfr_renamed_10710(sprddm2.cfr_renamed_593()).generatePublic(x509EncodedKeySpec);
-        }
-        catch (Exception exception) {
-            throw new sprcsl(new StringBuilder().insert(0, sprtar.cfr_renamed_9("fNyAcIk\u0000dEv\u001a/")).append(exception.getMessage()).toString(), exception);
-        }
-    }
+         return algorithmparametergenerator1.generateParameters();
+      } catch (NoSuchAlgorithmException nosuchalgorithmexception) {
+         return null;
+      } catch (GeneralSecurityException generalsecurityexception) {
+         throw new sprcsl(
+            new StringBuilder()
+               .insert(0, sprtar.spr_u2156__u201C_/* $VF was: spr⅖“ */("EwCjP{I`N/C}EnTfNh\u0000nLhO}I{Hb\u0000\u007fA}AbE{E}\u0000hEaE}A{O}\u001a/"))
+               .append(generalsecurityexception)
+               .toString(),
+            generalsecurityexception
+         );
+      }
+   }
 
-    /*
-     * Exception decompiling
-     */
-    public Cipher cfr_renamed_7430(sprlem arg0) throws sprcsl {
-        /*
-         * This method has failed to decompile.  When submitting a bug report, please provide this stack trace, and (if you hold appropriate legal rights) the relevant class file.
-         * 
-         * org.benf.cfr.reader.util.ConfusedCFRException: non catch before exception catch block
-         *     at org.benf.cfr.reader.bytecode.analysis.opgraph.Op02WithProcessedDataAndRefs.insertExceptionBlocks(Op02WithProcessedDataAndRefs.java:2354)
-         *     at org.benf.cfr.reader.bytecode.CodeAnalyser.getAnalysisInner(CodeAnalyser.java:415)
-         *     at org.benf.cfr.reader.bytecode.CodeAnalyser.getAnalysisOrWrapFail(CodeAnalyser.java:278)
-         *     at org.benf.cfr.reader.bytecode.CodeAnalyser.getAnalysis(CodeAnalyser.java:201)
-         *     at org.benf.cfr.reader.entities.attributes.AttributeCode.analyse(AttributeCode.java:94)
-         *     at org.benf.cfr.reader.entities.Method.analyse(Method.java:531)
-         *     at org.benf.cfr.reader.entities.ClassFile.analyseMid(ClassFile.java:1055)
-         *     at org.benf.cfr.reader.entities.ClassFile.analyseTop(ClassFile.java:942)
-         *     at org.benf.cfr.reader.Driver.doJarVersionTypes(Driver.java:257)
-         *     at org.benf.cfr.reader.Driver.doJar(Driver.java:139)
-         *     at org.benf.cfr.reader.CfrDriverImpl.analyse(CfrDriverImpl.java:76)
-         *     at org.benf.cfr.reader.Main.main(Main.java:54)
-         */
-        throw new IllegalStateException("Decompilation failed");
-    }
+   public KeyGenerator spr_u2018__u246B_/* $VF was: spr‘⑫ */(sprlem sprlem) throws sprcsl {
+      try {
+         String s;
+         if ((s = (String)spr_u2020_.get(sprlem)) != null) {
+            try {
+               return this.spr_u2018_.spr_u3181__uFEFF__u2014_/* $VF was: sprㆁ﻿— */(s);
+            } catch (NoSuchAlgorithmException nosuchalgorithmexception) {
+            }
+         }
+
+         return this.spr_u2018_.spr_u3181__uFEFF__u2014_/* $VF was: sprㆁ﻿— */(sprlem.spr_u2539__u2018_/* $VF was: spr┹‘ */());
+      } catch (GeneralSecurityException generalsecurityexception) {
+         throw new sprcsl(
+            new StringBuilder()
+               .insert(0, sprkgs.spr_u2156__u201C_/* $VF was: spr⅖“ */("vk{dz~5igot~p*~ol*ro{ogkaeg05"))
+               .append(generalsecurityexception.getMessage())
+               .toString(),
+            generalsecurityexception
+         );
+      }
+   }
+
+   public PublicKey spr_u215E__u2476_/* $VF was: spr⅞⑶ */(sprvhm sprvhm) throws sprcsl {
+      try {
+         X509EncodedKeySpec x509encodedkeyspec = new X509EncodedKeySpec(sprvhm.spr_u2018_/* $VF was: spr‘ */());
+         sprddm sprddm = sprvhm.spr_u250F_/* $VF was: spr┏ */();
+         return this.spr_u2158__u246B_/* $VF was: spr⅘⑫ */(sprddm.spr_u250F_/* $VF was: spr┏ */()).generatePublic(x509encodedkeyspec);
+      } catch (Exception exception) {
+         throw new sprcsl(
+            new StringBuilder().insert(0, sprtar.spr_u2156__u201C_/* $VF was: spr⅖“ */("fNyAcIk\u0000dEv\u001a/")).append(exception.getMessage()).toString(), exception
+         );
+      }
+   }
+
+   public Cipher spr_u253C__u2327_/* $VF was: spr┼⌧ */(sprlem sprlem) throws sprcsl {
+      try {
+         String s;
+         if ((s = (String)spr_u2026_.get(sprlem)) != null) {
+            try {
+               return this.spr_u2018_.spr_u2121_/* $VF was: spr℡ */(s);
+            } catch (NoSuchAlgorithmException nosuchalgorithmexception) {
+            }
+         }
+
+         return this.spr_u2018_.spr_u2121_/* $VF was: spr℡ */(sprlem.spr_u2539__u2018_/* $VF was: spr┹‘ */());
+      } catch (GeneralSecurityException generalsecurityexception) {
+         throw new sprcsl(
+            new StringBuilder().insert(0, sprkgs.spr_u2156__u201C_/* $VF was: spr⅖“ */("itd{ea*vxpkao5i|z}og05")).append(generalsecurityexception.getMessage()).toString(),
+            generalsecurityexception
+         );
+      }
+   }
 }
-

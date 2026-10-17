@@ -1,86 +1,76 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprdfo;
-import com.spire.presentation.packages.spreen;
-import com.spire.presentation.packages.sprhio;
-import com.spire.presentation.packages.sprlio;
-import com.spire.presentation.packages.sprlmo;
-import com.spire.presentation.packages.sprmrn;
-import com.spire.presentation.packages.sprtea;
-import com.spire.presentation.packages.sprxko;
-
 @sprtea
-public abstract class sprkoo
-extends sprlio {
-    public sprhio cfr_renamed_3;
-    public sprxko cfr_renamed_4;
+public abstract class sprkoo extends sprlio {
+   public sprhio spr_u201D_;
+   public sprxko spr_u2031_;
 
-    public abstract void cfr_renamed_16237();
+   public abstract void spr_u2503__u2514_/* $VF was: spr┃└ */();
 
-    public sprkoo(sprdfo arg0, sprlmo arg1) {
-        super(arg0, arg1);
-    }
+   public sprkoo(sprdfo sprdfo, sprlmo sprlmo) {
+      super(sprdfo, sprlmo);
+   }
 
-    public abstract sprmrn cfr_renamed_5112();
+   public abstract sprmrn spr_u251A__u222D_/* $VF was: spr┚∭ */();
 
-    public abstract void cfr_renamed_16240();
+   public abstract void spr_u21AE__u2518_/* $VF was: spr↮┘ */();
 
-    public void cfr_renamed_16239() {
-    }
+   public void spr_u215E__u2513_/* $VF was: spr⅞┓ */() {
+   }
 
-    /*
-     * WARNING - Removed try catching itself - possible behaviour change.
-     */
-    @Override
-    public sprmrn cfr_renamed_16202() {
-        sprkoo sprkoo2 = this;
-        spreen spreen2 = sprkoo2.cfr_renamed_16190().cfr_renamed_13232();
-        spreen2.cfr_renamed_11548(this.cfr_renamed_16190().cfr_renamed_16191());
-        sprkoo sprkoo3 = this;
-        sprkoo2.cfr_renamed_3 = new sprhio(spreen2);
-        this.cfr_renamed_4 = new sprxko(this.cfr_renamed_3);
-        sprkoo2.cfr_renamed_16240();
-        try {
-            sprkoo sprkoo4;
-            block8: {
-                spreen spreen3 = spreen2;
-                while (spreen3.cfr_renamed_3274() < spreen2.cfr_renamed_806()) {
-                    if (this.cfr_renamed_16192().cfr_renamed_16193() && this.cfr_renamed_16194()) {
-                        sprkoo4 = this;
-                        break block8;
-                    }
-                    int n = 8;
-                    if (spreen2.cfr_renamed_3274() + (long)n > spreen2.cfr_renamed_806()) {
-                        sprkoo4 = this;
-                        break block8;
-                    }
-                    sprkoo sprkoo5 = this;
-                    sprkoo5.cfr_renamed_4.cfr_renamed_2933();
-                    if (sprkoo5.cfr_renamed_4.cfr_renamed_2773() < (long)n) {
-                        sprkoo4 = this;
-                        break block8;
-                    }
-                    if (this.cfr_renamed_4.cfr_renamed_324() == 0) break;
-                    if (this.cfr_renamed_4.cfr_renamed_324() == 14) {
-                        sprkoo4 = this;
-                        break block8;
-                    }
-                    sprkoo sprkoo6 = this;
-                    sprkoo6.cfr_renamed_16237();
-                    sprkoo6.cfr_renamed_4.cfr_renamed_16059();
-                    spreen3 = spreen2;
-                }
-                sprkoo4 = this;
+   // $VF: Could not inline inconsistent finally blocks
+   // Please report this to the Vineflower issue tracker, at https://github.com/Vineflower/vineflower/issues with a copy of the class file (if you have the rights to distribute it!)
+   @Override
+   public sprmrn spr_u2328__u2514_/* $VF was: spr⌨└ */() {
+      spreen spreenx;
+      (spreenx = this.spr_u3028__u2514_/* $VF was: spr〨└ */().spr_u25D1__u250D_/* $VF was: spr◑┍ */())
+         .spr_u25CF__u2501_/* $VF was: spr●━ */(this.spr_u3028__u2514_/* $VF was: spr〨└ */().spr_u3028__u2519_/* $VF was: spr〨┙ */());
+      this.spr_u201D_ = new sprhio(spreenx);
+      this.spr_u2031_ = new sprxko(this.spr_u201D_);
+      this.spr_u21AE__u2518_/* $VF was: spr↮┘ */();
+
+      sprmrn sprmrn;
+      try {
+         spreen spreenx__local34_17 = spreenx;
+
+         while (true) {
+            if (spreenx__local34_17.spr_u25A6_/* $VF was: spr▦ */() < spreenx__local34_17.spr_u2031__u2013_/* $VF was: spr‱– */()) {
+               if (this.spr_u2154__u2513_/* $VF was: spr⅔┓ */().spr_u258B__u2518_/* $VF was: spr▋┘ */() && this.spr_u2528__u2514_/* $VF was: spr┨└ */()) {
+                  break;
+               }
+
+               byte b0 = 8;
+               if (spreenx__local34_17.spr_u25A6_/* $VF was: spr▦ */() + b0 > spreenx__local34_17.spr_u2031__u2013_/* $VF was: spr‱– */()) {
+                  break;
+               }
+
+               this.spr_u2031_.spr_u222E__uFE3B_/* $VF was: spr∮︻ */();
+               if (this.spr_u2031_.spr_u252F__u2013_/* $VF was: spr┯– */() < b0) {
+                  break;
+               }
+
+               if (this.spr_u2031_.spr_u2583_/* $VF was: spr▃ */() != 0) {
+                  if (this.spr_u2031_.spr_u2583_/* $VF was: spr▃ */() == 14) {
+                     break;
+                  }
+
+                  this.spr_u2503__u2514_/* $VF was: spr┃└ */();
+                  this.spr_u2031_.spr_u3028__u2513_/* $VF was: spr〨┓ */();
+                  spreenx__local34_17 = spreenx__local34_17;
+                  continue;
+               }
             }
-            sprmrn sprmrn2 = sprkoo4.cfr_renamed_5112();
-            return sprmrn2;
-        }
-        finally {
-            this.cfr_renamed_16239();
-        }
-    }
-}
 
+            break;
+         }
+
+         sprmrn = this.spr_u251A__u222D_/* $VF was: spr┚∭ */();
+      } catch (Throwable throwable) {
+         this.spr_u215E__u2513_/* $VF was: spr⅞┓ */();
+         throw throwable;
+      }
+
+      this.spr_u215E__u2513_/* $VF was: spr⅞┓ */();
+      return sprmrn;
+   }
+}

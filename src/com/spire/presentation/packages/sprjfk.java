@@ -1,39 +1,27 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprgo;
-import com.spire.presentation.packages.sprqkk;
-import com.spire.presentation.packages.sprwj;
 import java.security.SecureRandom;
 
-public class sprjfk
-implements sprgo {
-    private final SecureRandom cfr_renamed_3;
-    private final boolean cfr_renamed_4;
+public class sprjfk implements sprgo {
+   private final SecureRandom spr_u201D_;
+   private final boolean spr_u2031_;
 
-    public static /* synthetic */ boolean cfr_renamed_9969(sprjfk arg0) {
-        return arg0.cfr_renamed_4;
-    }
+   public sprjfk(SecureRandom securerandom, boolean i) {
+      this.spr_u201D_ = securerandom;
+      this.spr_u2031_ = (boolean)i;
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprjfk(SecureRandom secureRandom, boolean bl) {
-        void arg0;
-        sprjfk sprjfk2 = this;
-        sprjfk2.cfr_renamed_3 = arg0;
-        sprjfk2.cfr_renamed_4 = bl;
-    }
+   @Override
+   public sprwj spr_u2534_/* $VF was: spr┴ */(int i) {
+      return new sprqkk(this, i);
+   }
 
-    @Override
-    public sprwj cfr_renamed_576(int arg0) {
-        return new sprqkk(this, arg0);
-    }
+   public static SecureRandom spr_u2545__u2446_(sprjfk arg0) {
+      return arg0.spr_u201D_;
+   }
 
-    public static /* synthetic */ SecureRandom cfr_renamed_9970(sprjfk arg0) {
-        return arg0.cfr_renamed_3;
-    }
+   public static boolean spr_u251D__u2446_(com.spire.presentation.packages.sprjfk arg0) {
+      boolean recoveredValue0 = arg0.spr_u2031_;
+      return recoveredValue0;
+   }
 }
-

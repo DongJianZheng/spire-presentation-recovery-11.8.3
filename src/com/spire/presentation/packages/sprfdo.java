@@ -1,41 +1,27 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
-
-import com.spire.presentation.packages.spreen;
-import com.spire.presentation.packages.sprraia;
-import com.spire.presentation.packages.sprtea;
 
 @sprtea
 public class sprfdo {
-    private spreen cfr_renamed_2;
-    private String cfr_renamed_3;
-    private String cfr_renamed_4;
+   private spreen spr_u203C_;
+   private String spr_u201D_;
+   private String spr_u2031_;
 
-    public spreen cfr_renamed_13232() {
-        return this.cfr_renamed_2;
-    }
+   public spreen spr_u25D1__u250D_/* $VF was: spr◑┍ */() {
+      return this.spr_u203C_;
+   }
 
-    public String cfr_renamed_313() {
-        this.cfr_renamed_3 = sprraia.cfr_renamed_434(this.cfr_renamed_4, '/')[sprraia.cfr_renamed_434(this.cfr_renamed_4, '/').length - 1];
-        return this.cfr_renamed_3;
-    }
+   public String spr_u232D__uFEFF__u2014_/* $VF was: spr⌭﻿— */() {
+      this.spr_u201D_ = sprraia.spr_u224C__u201D_/* $VF was: spr≌” */(this.spr_u2031_, '/')[sprraia.spr_u224C__u201D_/* $VF was: spr≌” */(this.spr_u2031_, '/').length - 1];
+      return this.spr_u201D_;
+   }
 
-    public String cfr_renamed_8433() {
-        return this.cfr_renamed_4;
-    }
+   public String spr_u2547__u232E_/* $VF was: spr╇⌮ */() {
+      return this.spr_u2031_;
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprfdo(spreen spreen2, String string) {
-        void arg1;
-        void arg0;
-        spreen2.cfr_renamed_11547(0L, 0);
-        sprfdo sprfdo2 = this;
-        sprfdo2.cfr_renamed_2 = arg0;
-        sprfdo2.cfr_renamed_4 = arg1;
-    }
+   public sprfdo(spreen spreen, String s) {
+      spreen.spr_u2509__u2502_/* $VF was: spr┉│ */(0L, 0);
+      this.spr_u203C_ = spreen;
+      this.spr_u2031_ = s;
+   }
 }
-

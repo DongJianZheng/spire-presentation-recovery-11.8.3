@@ -1,43 +1,45 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.spraen;
-import com.spire.presentation.packages.sprkgn;
-import com.spire.presentation.packages.sprml;
-import com.spire.presentation.packages.sprqqe;
-import com.spire.presentation.packages.sprxgf;
+public class sprteh extends sprqqe {
+   private final String spr_u2031_;
 
-public class sprteh
-extends sprqqe {
-    private final String cfr_renamed_4;
+   
 
-    public sprteh(String string) {
-        this.cfr_renamed_4 = string;
-    }
+   public String spr_u2122__uFE3B_/* $VF was: spr™︻ */() {
+      return this.spr_u2031_;
+   }
 
-    public String cfr_renamed_3075() {
-        return this.cfr_renamed_4;
-    }
+   @Override
+   public sprxgf spr_u201C_/* $VF was: spr“ */() {
+      return new spraen(this.spr_u2031_);
+   }
 
-    private /* synthetic */ sprteh(sprml sprml2) {
-        this.cfr_renamed_4 = sprml2.cfr_renamed_314();
-    }
+   public static com.spire.presentation.packages.sprteh spr_u2531__u201C_(java.lang.Object arg0) {
+      boolean recoveredValue0 = (arg0 instanceof com.spire.presentation.packages.sprteh);
+      if ((recoveredValue0 ? 1 : 0) == 0) {
+         if (arg0 == null) {
+            return (com.spire.presentation.packages.sprteh)(null);
+         } else {
+            com.spire.presentation.packages.sprteh recoveredValue3 = new com.spire.presentation.packages.sprteh((com.spire.presentation.packages.sprml)((com.spire.presentation.packages.sprkgn.spr_u2531__u201C_((java.lang.Object)(arg0)))));
+            return (com.spire.presentation.packages.sprteh)(recoveredValue3);
+         }
+      } else {
+         com.spire.presentation.packages.sprteh recoveredValue4 = (com.spire.presentation.packages.sprteh)(arg0);
+         return (com.spire.presentation.packages.sprteh)(recoveredValue4);
+      }
+   }
 
-    @Override
-    public sprxgf cfr_renamed_119() {
-        return new spraen(this.cfr_renamed_4);
-    }
 
-    public static sprteh cfr_renamed_23(Object arg0) {
-        if (arg0 instanceof sprteh) {
-            return (sprteh)arg0;
-        }
-        if (arg0 != null) {
-            return new sprteh(sprkgn.cfr_renamed_23(arg0));
-        }
-        return null;
-    }
+   public sprteh(java.lang.String arg0) {
+      super();
+      this.spr_u2031_ = arg0;
+      return;
+   }
+
+   private sprteh(com.spire.presentation.packages.sprml arg0) {
+      super();
+      java.lang.String recoveredValue0 = ((com.spire.presentation.packages.sprml)(arg0)).spr_u2327_();
+      this.spr_u2031_ = recoveredValue0;
+      return;
+   }
 }
-

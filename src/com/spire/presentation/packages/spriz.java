@@ -1,12 +1,5 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprwj;
-
-public interface spriz
-extends sprwj {
-    public byte[] cfr_renamed_9319(long var1) throws InterruptedException;
+public interface spriz extends sprwj {
+   byte[] spr_u2530__u2013_/* $VF was: spr┰– */(long i) throws InterruptedException;
 }
-

@@ -1,14 +1,14 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
+
 
 import com.spire.presentation.packages.spralm;
 import com.spire.presentation.packages.sprbr;
 import com.spire.presentation.packages.sprcgm;
+import com.spire.presentation.packages.sprco;
 import com.spire.presentation.packages.sprddm;
 import com.spire.presentation.packages.spreph;
 import com.spire.presentation.packages.spreuh;
+import com.spire.presentation.packages.sprfan;
 import com.spire.presentation.packages.sprfim;
 import com.spire.presentation.packages.sprfvg;
 import com.spire.presentation.packages.sprgbf;
@@ -28,7 +28,6 @@ import com.spire.presentation.packages.sprqgo;
 import com.spire.presentation.packages.sprqjm;
 import com.spire.presentation.packages.sprqo;
 import com.spire.presentation.packages.sprqpj;
-import com.spire.presentation.packages.sprqqe;
 import com.spire.presentation.packages.sprqxk;
 import com.spire.presentation.packages.sprrxh;
 import com.spire.presentation.packages.sprsci;
@@ -38,9 +37,9 @@ import com.spire.presentation.packages.sprxum;
 import com.spire.presentation.packages.sprxvh;
 import com.spire.presentation.packages.sprxz;
 import com.spire.presentation.packages.sprzfi;
-import java.io.IOException;
 import java.io.ObjectInputStream;
 import java.io.ObjectOutputStream;
+import java.io.IOException;
 import java.math.BigInteger;
 import java.security.interfaces.ECPublicKey;
 import java.security.spec.ECParameterSpec;
@@ -48,343 +47,240 @@ import java.security.spec.ECPoint;
 import java.security.spec.ECPublicKeySpec;
 import java.security.spec.EllipticCurve;
 
-public class sprboh
-implements ECPublicKey,
-sprxz,
-sprjq {
-    private spreuh cfr_renamed_0;
-    private boolean cfr_renamed_1;
-    private sprxum cfr_renamed_2;
-    private ECParameterSpec cfr_renamed_3;
-    private String cfr_renamed_4;
+public class sprboh implements ECPublicKey, sprxz, sprjq {
+   private spreuh spr_u2020_;
+   private boolean spr_u2026_;
+   private sprxum spr_u203C_;
+   private ECParameterSpec spr_u201D_;
+   private String spr_u2031_ = "EC";
 
-    public int hashCode() {
-        return this.cfr_renamed_2307().hashCode() ^ this.cfr_renamed_2308().hashCode();
-    }
+   @Override
+   public int hashCode() {
+      return this.spr_u2020__u2030_/* $VF was: spr†‰ */().hashCode() ^ this.spr_u21C7__u2031_/* $VF was: spr⇇‱ */().hashCode();
+   }
 
-    public sprrxh cfr_renamed_2308() {
-        if (this.cfr_renamed_3 != null) {
-            return sprnlj.cfr_renamed_9150(this.cfr_renamed_3);
-        }
-        return sprsci.cfr_renamed_105.cfr_renamed_2312();
-    }
+   public sprrxh spr_u21C7__u2031_/* $VF was: spr⇇‱ */() {
+      return this.spr_u201D_ != null ? sprnlj.spr_u2580__u233C_/* $VF was: spr▀⌼ */(this.spr_u201D_) : sprsci.spr_u203B_.spr_u2515__uFEFF__u2014_/* $VF was: spr┕﻿— */();
+   }
 
-    @Override
-    public String getAlgorithm() {
-        return this.cfr_renamed_4;
-    }
+   @Override
+   public String getAlgorithm() {
+      return this.spr_u2031_;
+   }
 
-    public boolean equals(Object arg0) {
-        if (!(arg0 instanceof sprboh)) {
-            return false;
-        }
-        sprboh sprboh2 = (sprboh)arg0;
-        return this.cfr_renamed_2307().cfr_renamed_8927(sprboh2.cfr_renamed_2307()) && this.cfr_renamed_2308().equals(sprboh2.cfr_renamed_2308());
-    }
+   @Override
+   public boolean equals(Object object) {
+      if (!(object instanceof sprboh)) {
+         return false;
+      }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprboh(String string, sprnzk sprnzk2) {
-        void arg1;
-        void arg0;
-        sprboh sprboh2 = this;
-        sprboh sprboh3 = this;
-        sprboh3.cfr_renamed_4 = "EC";
-        sprboh3.cfr_renamed_4 = arg0;
-        sprboh2.cfr_renamed_0 = arg1.cfr_renamed_1604();
-        sprboh2.cfr_renamed_3 = null;
-    }
+      sprboh sprboh = (sprboh)object;
+      return this.spr_u2020__u2030_/* $VF was: spr†‰ */().spr_u250A__u233B_/* $VF was: spr┊⌻ */(sprboh.spr_u2020__u2030_/* $VF was: spr†‰ */())
+         && this.spr_u21C7__u2031_/* $VF was: spr⇇‱ */().equals(sprboh.spr_u21C7__u2031_/* $VF was: spr⇇‱ */());
+   }
 
-    @Override
-    public sprrxh cfr_renamed_284() {
-        if (this.cfr_renamed_3 == null) {
+   public sprboh(String s, sprnzk sprnzk) {
+      this.spr_u2031_ = s;
+      this.spr_u2020_ = sprnzk.spr_u322C__u20DD_/* $VF was: spr㈬⃝ */();
+      this.spr_u201D_ = null;
+   }
+
+   @Override
+   public sprrxh spr_u25D1_/* $VF was: spr◑ */() {
+      return this.spr_u201D_ == null ? null : sprnlj.spr_u2580__u233C_/* $VF was: spr▀⌼ */(this.spr_u201D_);
+   }
+
+   @Override
+   public String getFormat() {
+      return sprqgo.spr_u2156__u201C_/* $VF was: spr⅖“ */(":6W([");
+   }
+
+   public sprboh(String s, sprnzk sprnzk, ECParameterSpec ecparameterspec) {
+      sprqxk sprqxk = sprnzk.spr_u25D1_/* $VF was: spr◑ */();
+      this.spr_u2031_ = s;
+      this.spr_u2020_ = sprnzk.spr_u322C__u20DD_/* $VF was: spr㈬⃝ */();
+      if (ecparameterspec == null) {
+         EllipticCurve ellipticcurve = sprnlj.spr_u2588__u233B_/* $VF was: spr█⌻ */(sprqxk.spr_u00AC__u203C_/* $VF was: spr¬‼ */(), sprqxk.spr_u222E__u2031_/* $VF was: spr∮‱ */());
+         this.spr_u201D_ = this.spr_u2018__u233E_/* $VF was: spr‘⌾ */(ellipticcurve, sprqxk);
+      } else {
+         this.spr_u201D_ = ecparameterspec;
+      }
+   }
+
+   @Override
+   public String toString() {
+      StringBuffer stringbuffer = new StringBuffer();
+      String s = sprkoe.spr_u2508__u222D_/* $VF was: spr┈∭ */();
+      stringbuffer.append(sprnvc.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u001ba~r+@2K=\u0002\u0015G'")).append(s);
+      stringbuffer.append(sprqgo.spr_u2156__u201C_/* $VF was: spr⅖“ */("B8B8B8B8B8B8:\"B"))
+         .append(this.spr_u2020_.spr_u25A8__u203B_/* $VF was: spr▨※ */().spr_u2158__u203C_/* $VF was: spr⅘‼ */().toString(16))
+         .append(s);
+      stringbuffer.append(sprnvc.spr_u2156__u201C_/* $VF was: spr⅖“ */("~\u0002~\u0002~\u0002~\u0002~\u0002~\u0002\u0007\u0018~"))
+         .append(this.spr_u2020_.spr_u2578__u203C_/* $VF was: spr╸‼ */().spr_u2158__u203C_/* $VF was: spr⅘‼ */().toString(16))
+         .append(s);
+      return stringbuffer.toString();
+   }
+
+   public sprboh(String s, sprnsh sprnsh) {
+      this.spr_u2031_ = s;
+      this.spr_u2020_ = sprnsh.spr_u322C__u20DD_/* $VF was: spr㈬⃝ */();
+      if (sprnsh.spr_u253E__u2013_/* $VF was: spr┾– */() != null) {
+         EllipticCurve ellipticcurve = sprnlj.spr_u2588__u233B_/* $VF was: spr█⌻ */(
+            sprnsh.spr_u253E__u2013_/* $VF was: spr┾– */().spr_u00AC__u203C_/* $VF was: spr¬‼ */(), sprnsh.spr_u253E__u2013_/* $VF was: spr┾– */().spr_u222E__u2031_/* $VF was: spr∮‱ */()
+         );
+         this.spr_u201D_ = sprnlj.spr_u2506__u233E_/* $VF was: spr┆⌾ */(ellipticcurve, sprnsh.spr_u253E__u2013_/* $VF was: spr┾– */());
+      } else {
+         if (this.spr_u2020_.spr_u00AC__u203C_/* $VF was: spr¬‼ */() == null) {
+            this.spr_u2020_ = sprsci.spr_u203B_
+               .spr_u2515__uFEFF__u2014_/* $VF was: spr┕﻿— */()
+               .spr_u00AC__u203C_/* $VF was: spr¬‼ */()
+               .spr_u2595__u203B_/* $VF was: spr▕※ */(
+                  this.spr_u2020_.spr_u25A8__u203B_/* $VF was: spr▨※ */().spr_u2158__u203C_/* $VF was: spr⅘‼ */(), this.spr_u2020_.spr_u2578__u203C_/* $VF was: spr╸‼ */().spr_u2158__u203C_/* $VF was: spr⅘‼ */()
+               );
+         }
+
+         this.spr_u201D_ = null;
+      }
+   }
+
+   public sprboh(String s, sprboh sprboh) {
+      this.spr_u2031_ = s;
+      this.spr_u2020_ = sprboh.spr_u2020_;
+      this.spr_u201D_ = sprboh.spr_u201D_;
+      this.spr_u2026_ = sprboh.spr_u2026_;
+      this.spr_u203C_ = sprboh.spr_u203C_;
+   }
+
+   public sprboh(String s, sprnzk sprnzk, sprrxh sprrxh) {
+      sprqxk sprqxk = sprnzk.spr_u25D1_/* $VF was: spr◑ */();
+      this.spr_u2031_ = s;
+      this.spr_u2020_ = sprnzk.spr_u322C__u20DD_/* $VF was: spr㈬⃝ */();
+      if (sprrxh == null) {
+         EllipticCurve ellipticcurve1 = sprnlj.spr_u2588__u233B_/* $VF was: spr█⌻ */(sprqxk.spr_u00AC__u203C_/* $VF was: spr¬‼ */(), sprqxk.spr_u222E__u2031_/* $VF was: spr∮‱ */());
+         this.spr_u201D_ = this.spr_u2018__u233E_/* $VF was: spr‘⌾ */(ellipticcurve1, sprqxk);
+      } else {
+         EllipticCurve ellipticcurve = sprnlj.spr_u2588__u233B_/* $VF was: spr█⌻ */(sprrxh.spr_u00AC__u203C_/* $VF was: spr¬‼ */(), sprrxh.spr_u222E__u2031_/* $VF was: spr∮‱ */());
+         this.spr_u201D_ = sprnlj.spr_u2506__u233E_/* $VF was: spr┆⌾ */(ellipticcurve, sprrxh);
+      }
+   }
+
+   public sprboh(sprvhm sprvhm) {
+      this.spr_u2546__u233C_/* $VF was: spr╆⌼ */(sprvhm);
+   }
+
+   @Override
+   public byte[] getEncoded() {
+      sprvhm sprvhm;
+      if (this.spr_u2031_.equals("ECGOST3410")) {
+         sprqqe sprqqe;
+         sprboh sprbohx;
+         if (this.spr_u203C_ != null) {
+            sprbohx = this;
+            sprqqe = this.spr_u203C_;
+         } else if (this.spr_u201D_ instanceof sprxvh) {
+            sprqqe = new sprxum(spralm.spr_u215B__u2031_/* $VF was: spr⅛‱ */(((sprxvh)this.spr_u201D_).spr_u232D__uFEFF__u2014_/* $VF was: spr⌭﻿— */()), sprqo.spr_u232C_);
+            sprbohx = this;
+         } else {
+            sprbohx = this;
+            sprgxh sprgxhx = sprnlj.spr_u25A1__u2031_/* $VF was: spr□‱ */(this.spr_u201D_.getCurve());
+            sprhfm sprhfmx = new sprhfm(
+               sprgxhx,
+               new sprfim(sprnlj.spr_u06E9__u233E_/* $VF was: spr۩⌾ */(sprgxhx, this.spr_u201D_.getGenerator()), this.spr_u2026_),
+               this.spr_u201D_.getOrder(),
+               BigInteger.valueOf(this.spr_u201D_.getCofactor()),
+               this.spr_u201D_.getCurve().getSeed()
+            );
+            sprqqe = new sprcgm(sprhfmx);
+         }
+
+         BigInteger biginteger = sprbohx.spr_u2020_.spr_u25A8__u203B_/* $VF was: spr▨※ */().spr_u2158__u203C_/* $VF was: spr⅘‼ */();
+         BigInteger biginteger1 = this.spr_u2020_.spr_u2578__u203C_/* $VF was: spr╸‼ */().spr_u2158__u203C_/* $VF was: spr⅘‼ */();
+         byte[] abyte2 = new byte[64];
+         boolean flag = true;
+         byte[] abyte = abyte2;
+         this.spr_u253F__u2030_/* $VF was: spr┿‰ */(abyte2, 0, biginteger);
+         this.spr_u253F__u2030_/* $VF was: spr┿‰ */(abyte, 32, biginteger1);
+
+         try {
+            sprvhm = new sprvhm(new sprddm(sprqo.spr_u00AE_, sprqqe), new sprfvg(abyte));
+         } catch (IOException ioexception) {
             return null;
-        }
-        return sprnlj.cfr_renamed_9150(this.cfr_renamed_3);
-    }
-
-    @Override
-    public String getFormat() {
-        return sprqgo.cfr_renamed_9(":6W([");
-    }
-
-    private /* synthetic */ ECParameterSpec cfr_renamed_9151(EllipticCurve arg0, sprqxk arg1) {
-        return new ECParameterSpec(arg0, sprnlj.cfr_renamed_9053(arg1.cfr_renamed_1145()), arg1.cfr_renamed_1146(), arg1.cfr_renamed_1153().intValue());
-    }
-
-    /*
-     * WARNING - void declaration
-     */
-    public sprboh(String string, sprnzk sprnzk2, ECParameterSpec eCParameterSpec) {
-        void arg2;
-        void arg1;
-        void arg0;
-        sprboh sprboh2 = this;
-        sprboh2.cfr_renamed_4 = "EC";
-        sprqxk sprqxk2 = sprnzk2.cfr_renamed_284();
-        sprboh2.cfr_renamed_4 = arg0;
-        sprboh2.cfr_renamed_0 = arg1.cfr_renamed_1604();
-        if (arg2 == null) {
-            EllipticCurve ellipticCurve = sprnlj.cfr_renamed_9052(sprqxk2.cfr_renamed_1769(), sprqxk2.cfr_renamed_2113());
-            this.cfr_renamed_3 = this.cfr_renamed_9151(ellipticCurve, sprqxk2);
-            return;
-        }
-        this.cfr_renamed_3 = arg2;
-    }
-
-    public String toString() {
-        StringBuffer stringBuffer = new StringBuffer();
-        String string = sprkoe.cfr_renamed_5114();
-        StringBuffer stringBuffer2 = stringBuffer.append(sprnvc.cfr_renamed_9("\u001ba~r+@2K=\u0002\u0015G'")).append(string);
-        StringBuffer stringBuffer3 = stringBuffer;
-        stringBuffer.append(sprqgo.cfr_renamed_9("B8B8B8B8B8B8:\"B")).append(this.cfr_renamed_0.cfr_renamed_1969().cfr_renamed_1779().toString(16)).append(string);
-        stringBuffer3.append(sprnvc.cfr_renamed_9("~\u0002~\u0002~\u0002~\u0002~\u0002~\u0002\u0007\u0018~")).append(this.cfr_renamed_0.cfr_renamed_1973().cfr_renamed_1779().toString(16)).append(string);
-        return stringBuffer3.toString();
-    }
-
-    private /* synthetic */ void cfr_renamed_2290(ObjectInputStream arg0) throws IOException, ClassNotFoundException {
-        byte[] byArray = (byte[])arg0.readObject();
-        this.cfr_renamed_9152(sprvhm.cfr_renamed_23(sprxgf.cfr_renamed_184(byArray)));
-        this.cfr_renamed_4 = (String)arg0.readObject();
-        this.cfr_renamed_1 = arg0.readBoolean();
-    }
-
-    public sprboh(String arg0, sprnsh arg1) {
-        sprnsh sprnsh2 = arg1;
-        sprboh sprboh2 = this;
-        sprboh2.cfr_renamed_4 = "EC";
-        sprboh2.cfr_renamed_4 = arg0;
-        this.cfr_renamed_0 = sprnsh2.cfr_renamed_1604();
-        if (sprnsh2.cfr_renamed_2110() != null) {
-            sprgxh sprgxh2 = arg1.cfr_renamed_2110().cfr_renamed_1769();
-            EllipticCurve ellipticCurve = sprnlj.cfr_renamed_9052(sprgxh2, arg1.cfr_renamed_2110().cfr_renamed_2113());
-            this.cfr_renamed_3 = sprnlj.cfr_renamed_9153(ellipticCurve, arg1.cfr_renamed_2110());
-            return;
-        }
-        if (this.cfr_renamed_0.cfr_renamed_1769() == null) {
-            sprrxh sprrxh2 = sprsci.cfr_renamed_105.cfr_renamed_2312();
-            this.cfr_renamed_0 = sprrxh2.cfr_renamed_1769().cfr_renamed_1996(this.cfr_renamed_0.cfr_renamed_1969().cfr_renamed_1779(), this.cfr_renamed_0.cfr_renamed_1973().cfr_renamed_1779());
-        }
-        this.cfr_renamed_3 = null;
-    }
-
-    /*
-     * WARNING - void declaration
-     */
-    public sprboh(String string, sprboh sprboh2) {
-        void arg0;
-        void arg1;
-        sprboh sprboh3 = this;
-        void v1 = arg1;
-        sprboh sprboh4 = this;
-        this.cfr_renamed_4 = "EC";
-        sprboh4.cfr_renamed_4 = arg0;
-        sprboh4.cfr_renamed_0 = arg1.cfr_renamed_0;
-        this.cfr_renamed_3 = v1.cfr_renamed_3;
-        sprboh3.cfr_renamed_1 = v1.cfr_renamed_1;
-        sprboh3.cfr_renamed_2 = sprboh2.cfr_renamed_2;
-    }
-
-    /*
-     * WARNING - void declaration
-     */
-    public sprboh(String string, sprnzk sprnzk2, sprrxh sprrxh2) {
-        void arg2;
-        void arg1;
-        void arg0;
-        sprboh sprboh2 = this;
-        sprboh2.cfr_renamed_4 = "EC";
-        sprqxk sprqxk2 = sprnzk2.cfr_renamed_284();
-        sprboh2.cfr_renamed_4 = arg0;
-        sprboh2.cfr_renamed_0 = arg1.cfr_renamed_1604();
-        if (arg2 == null) {
-            EllipticCurve ellipticCurve = sprnlj.cfr_renamed_9052(sprqxk2.cfr_renamed_1769(), sprqxk2.cfr_renamed_2113());
-            this.cfr_renamed_3 = this.cfr_renamed_9151(ellipticCurve, sprqxk2);
-            return;
-        }
-        EllipticCurve ellipticCurve = sprnlj.cfr_renamed_9052(arg2.cfr_renamed_1769(), arg2.cfr_renamed_2113());
-        this.cfr_renamed_3 = sprnlj.cfr_renamed_9153(ellipticCurve, (sprrxh)arg2);
-    }
-
-    public sprboh(sprvhm sprvhm2) {
-        this.cfr_renamed_4 = "EC";
-        this.cfr_renamed_9152(sprvhm2);
-    }
-
-    /*
-     * WARNING - void declaration
-     */
-    private /* synthetic */ void cfr_renamed_2291(ObjectOutputStream objectOutputStream) throws IOException {
-        void arg0;
-        void v0 = arg0;
-        sprboh sprboh2 = this;
-        arg0.writeObject(sprboh2.getEncoded());
-        v0.writeObject(sprboh2.cfr_renamed_4);
-        v0.writeBoolean(this.cfr_renamed_1);
-    }
-
-    @Override
-    public byte[] getEncoded() {
-        sprvhm sprvhm2;
-        if (this.cfr_renamed_4.equals("ECGOST3410")) {
-            Object object;
-            Object object2;
-            sprqqe sprqqe2;
-            sprboh sprboh2;
-            if (this.cfr_renamed_2 != null) {
-                sprboh sprboh3 = this;
-                sprboh2 = sprboh3;
-                sprqqe2 = sprboh3.cfr_renamed_2;
-            } else if (this.cfr_renamed_3 instanceof sprxvh) {
-                sprqqe2 = new sprxum(spralm.cfr_renamed_2103(((sprxvh)this.cfr_renamed_3).cfr_renamed_313()), sprqo.cfr_renamed_133);
-                sprboh2 = this;
-            } else {
-                sprboh sprboh4 = this;
-                sprboh2 = sprboh4;
-                Object object3 = object2 = sprnlj.cfr_renamed_2323(sprboh4.cfr_renamed_3.getCurve());
-                Object object4 = object2;
-                object = new sprhfm((sprgxh)object4, new sprfim(sprnlj.cfr_renamed_9154((sprgxh)object4, this.cfr_renamed_3.getGenerator()), this.cfr_renamed_1), this.cfr_renamed_3.getOrder(), BigInteger.valueOf(this.cfr_renamed_3.getCofactor()), this.cfr_renamed_3.getCurve().getSeed());
-                sprqqe2 = new sprcgm((sprhfm)object);
+         }
+      } else {
+         sprcgm sprcgm;
+         sprboh sprboh;
+         if (this.spr_u201D_ instanceof sprxvh) {
+            sprlem sprlem;
+            if ((sprlem = sprqpj.spr_u2522__u2022_/* $VF was: spr┢• */(((sprxvh)this.spr_u201D_).spr_u232D__uFEFF__u2014_/* $VF was: spr⌭﻿— */())) == null) {
+               sprlem = new sprlem(((sprxvh)this.spr_u201D_).spr_u232D__uFEFF__u2014_/* $VF was: spr⌭﻿— */());
             }
-            object2 = sprboh2.cfr_renamed_0.cfr_renamed_1969().cfr_renamed_1779();
-            sprboh sprboh5 = this;
-            object = sprboh5.cfr_renamed_0.cfr_renamed_1973().cfr_renamed_1779();
-            byte[] byArray = new byte[64];
-            sprboh5.cfr_renamed_2325(byArray, 0, (BigInteger)object2);
-            sprboh5.cfr_renamed_2325(byArray, 32, (BigInteger)object);
-            try {
-                sprvhm2 = new sprvhm(new sprddm(sprqo.cfr_renamed_93, sprqqe2), new sprfvg(byArray));
-            }
-            catch (IOException iOException) {
-                return null;
-            }
-        } else {
-            sprboh sprboh6;
-            sprcgm sprcgm2;
-            Object object;
-            if (this.cfr_renamed_3 instanceof sprxvh) {
-                object = sprqpj.cfr_renamed_2326(((sprxvh)this.cfr_renamed_3).cfr_renamed_313());
-                if (object == null) {
-                    object = new sprlem(((sprxvh)this.cfr_renamed_3).cfr_renamed_313());
-                }
-                sprcgm2 = new sprcgm((sprlem)object);
-                sprboh6 = this;
-            } else if (this.cfr_renamed_3 == null) {
-                sprcgm2 = new sprcgm(sprpen.cfr_renamed_4);
-                sprboh6 = this;
-            } else {
-                sprboh sprboh7 = this;
-                sprboh6 = sprboh7;
-                Object object5 = object = sprnlj.cfr_renamed_2323(sprboh7.cfr_renamed_3.getCurve());
-                sprhfm sprhfm2 = new sprhfm((sprgxh)object5, new sprfim(sprnlj.cfr_renamed_9154((sprgxh)object5, this.cfr_renamed_3.getGenerator()), this.cfr_renamed_1), this.cfr_renamed_3.getOrder(), BigInteger.valueOf(this.cfr_renamed_3.getCofactor()), this.cfr_renamed_3.getCurve().getSeed());
-                sprcgm2 = new sprcgm(sprhfm2);
-            }
-            object = sprboh6.cfr_renamed_1604().cfr_renamed_1972(this.cfr_renamed_1);
-            sprvhm2 = new sprvhm(new sprddm(sprbr.cfr_renamed_135, sprcgm2), (byte[])object);
-        }
-        return sprjij.cfr_renamed_5675(sprvhm2);
+
+            sprcgm = new sprcgm(sprlem);
+            sprboh = this;
+         } else if (this.spr_u201D_ == null) {
+            sprcgm = new sprcgm(sprpen.spr_u2031_);
+            sprboh = this;
+         } else {
+            sprboh = this;
+            sprgxh sprgxh = sprnlj.spr_u25A1__u2031_/* $VF was: spr□‱ */(this.spr_u201D_.getCurve());
+            sprhfm sprhfm = new sprhfm(
+               sprgxh,
+               new sprfim(sprnlj.spr_u06E9__u233E_/* $VF was: spr۩⌾ */(sprgxh, this.spr_u201D_.getGenerator()), this.spr_u2026_),
+               this.spr_u201D_.getOrder(),
+               BigInteger.valueOf(this.spr_u201D_.getCofactor()),
+               this.spr_u201D_.getCurve().getSeed()
+            );
+            sprcgm = new sprcgm(sprhfm);
+         }
+
+         byte[] abyte1 = sprboh.spr_u322C__u20DD_/* $VF was: spr㈬⃝ */().spr_u2593__u203B_/* $VF was: spr▓※ */(this.spr_u2026_);
+         sprvhm = new sprvhm(new sprddm(sprbr.spr_u21C6_, sprcgm), abyte1);
+      }
+
+      return sprjij.spr_u2504__u222F_/* $VF was: spr┄∯ */(sprvhm);
+   }
+
+   public sprboh(ECPublicKey ecpublickey) {
+      this.spr_u2031_ = ecpublickey.getAlgorithm();
+      this.spr_u201D_ = ecpublickey.getParams();
+      this.spr_u2020_ = sprnlj.spr_u322D__u20DF__u233E_/* $VF was: spr㈭⃟⌾ */(this.spr_u201D_, ecpublickey.getW());
+   }
+
+   public spreuh spr_u2020__u2030_/* $VF was: spr†‰ */() {
+      return this.spr_u2020_;
+   }
+
+   @Override
+   public ECPoint getW() {
+      return sprnlj.spr_u252E__u233E_/* $VF was: spr┮⌾ */(this.spr_u2020_);
+   }
+
+   @Override
+   public void spr_u25A0__uFEFF__u2014_/* $VF was: spr■﻿— */(String s) {
+      this.spr_u2026_ = !sprqgo.spr_u2156__u201C_/* $VF was: spr⅖“ */("M,[-U2J'K1]&").equalsIgnoreCase(s);
+   }
+
+   @Override
+   public ECParameterSpec getParams() {
+      return this.spr_u201D_;
+   }
+
+   public sprboh(String s, ECPublicKeySpec ecpublickeyspec) {
+      this.spr_u2031_ = s;
+      this.spr_u201D_ = ecpublickeyspec.getParams();
+      this.spr_u2020_ = sprnlj.spr_u322D__u20DF__u233E_/* $VF was: spr㈭⃟⌾ */(this.spr_u201D_, ecpublickeyspec.getW());
+   }
+
+   @Override
+   public spreuh spr_u322C__u20DD_/* $VF was: spr㈬⃝ */() {
+      return this.spr_u201D_ == null ? this.spr_u2020_.spr_u2511__u203C_/* $VF was: spr┑‼ */() : this.spr_u2020_;
+   }
+
+   private /* synthetic */ ECParameterSpec spr_u2018__u233E_(EllipticCurve arg0, sprqxk arg1) {
+        return new ECParameterSpec(arg0, sprnlj.spr_u252E__u233E_((spreuh)arg1.spr_u2584__u2020_()), arg1.spr_u2444__u00AC_(), arg1.spr_u2507__u2046_().intValue());
     }
 
-    public sprboh(ECPublicKey arg0) {
-        sprboh sprboh2 = this;
-        this.cfr_renamed_4 = "EC";
-        this.cfr_renamed_4 = arg0.getAlgorithm();
-        sprboh2.cfr_renamed_3 = arg0.getParams();
-        sprboh2.cfr_renamed_0 = sprnlj.cfr_renamed_9155(this.cfr_renamed_3, arg0.getW());
-    }
-
-    public spreuh cfr_renamed_2307() {
-        return this.cfr_renamed_0;
-    }
-
-    @Override
-    public ECPoint getW() {
-        return sprnlj.cfr_renamed_9053(this.cfr_renamed_0);
-    }
-
-    /*
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    private /* synthetic */ void cfr_renamed_9152(sprvhm arg0) {
-        int n;
-        sprvhm sprvhm2;
-        sprgxh sprgxh2;
-        Object object;
-        sprqqe sprqqe2;
-        sprcgm sprcgm2;
-        sprddm sprddm2 = arg0.cfr_renamed_593();
-        if (sprddm2.cfr_renamed_593().cfr_renamed_5078(sprqo.cfr_renamed_93)) {
-            int n2;
-            sproug sproug2;
-            sprgbf sprgbf2 = arg0.cfr_renamed_2314();
-            this.cfr_renamed_4 = "ECGOST3410";
-            try {
-                sproug2 = (sproug)sprxgf.cfr_renamed_184(sprgbf2.cfr_renamed_81());
-            }
-            catch (IOException iOException) {
-                throw new IllegalArgumentException(sprqgo.cfr_renamed_9("\u0007j\u0010w\u00108\u0010}\u0001w\u0014}\u0010q\f\u007fBh\u0017z\u000eq\u00018\t}\u001b"));
-            }
-            byte[] byArray = sproug2.cfr_renamed_186();
-            byte[] byArray2 = new byte[65];
-            byArray2[0] = 4;
-            int n3 = n2 = 1;
-            while (true) {
-                if (n3 > 32) {
-                    this.cfr_renamed_2 = sprxum.cfr_renamed_23(sprddm2.cfr_renamed_284());
-                    spreph spreph2 = sprzfi.cfr_renamed_2315(spralm.cfr_renamed_7555(this.cfr_renamed_2.cfr_renamed_2106()));
-                    sprgxh sprgxh3 = spreph2.cfr_renamed_1769();
-                    EllipticCurve ellipticCurve = sprnlj.cfr_renamed_9052(sprgxh3, spreph2.cfr_renamed_2113());
-                    this.cfr_renamed_0 = sprgxh3.cfr_renamed_2002(byArray2);
-                    sprboh sprboh2 = this;
-                    this.cfr_renamed_3 = new sprxvh(spralm.cfr_renamed_7555(this.cfr_renamed_2.cfr_renamed_2106()), ellipticCurve, sprnlj.cfr_renamed_9053(spreph2.cfr_renamed_1145()), spreph2.cfr_renamed_1146(), spreph2.cfr_renamed_1153());
-                    return;
-                }
-                int n4 = n2;
-                byArray2[n4] = byArray[32 - n4];
-                int n5 = n2 + 32;
-                byte by = byArray[64 - n2];
-                byArray2[n5] = by;
-                n3 = ++n2;
-            }
-        }
-        sprcgm sprcgm3 = sprcgm2 = sprcgm.cfr_renamed_23(sprddm2.cfr_renamed_284());
-        if (sprcgm2.cfr_renamed_2317()) {
-            sprqqe2 = (sprlem)sprcgm3.cfr_renamed_284();
-            object = sprqpj.cfr_renamed_9156((sprlem)sprqqe2);
-            sprgxh2 = ((sprhfm)object).cfr_renamed_1769();
-            EllipticCurve ellipticCurve = sprnlj.cfr_renamed_9052(sprgxh2, ((sprhfm)object).cfr_renamed_2113());
-            sprvhm2 = arg0;
-            this.cfr_renamed_3 = new sprxvh(sprqpj.cfr_renamed_7554((sprlem)sprqqe2), ellipticCurve, sprnlj.cfr_renamed_9053(((sprhfm)object).cfr_renamed_1145()), ((sprhfm)object).cfr_renamed_1146(), ((sprhfm)object).cfr_renamed_1153());
-        } else if (sprcgm3.cfr_renamed_2320()) {
-            this.cfr_renamed_3 = null;
-            sprgxh2 = sprsci.cfr_renamed_105.cfr_renamed_2312().cfr_renamed_1769();
-            sprvhm2 = arg0;
-        } else {
-            sprqqe2 = sprhfm.cfr_renamed_23(sprcgm2.cfr_renamed_284());
-            sprgxh2 = ((sprhfm)sprqqe2).cfr_renamed_1769();
-            EllipticCurve ellipticCurve = sprnlj.cfr_renamed_9052(sprgxh2, ((sprhfm)sprqqe2).cfr_renamed_2113());
-            sprvhm2 = arg0;
-            this.cfr_renamed_3 = new ECParameterSpec(ellipticCurve, sprnlj.cfr_renamed_9053(((sprhfm)sprqqe2).cfr_renamed_1145()), ((sprhfm)sprqqe2).cfr_renamed_1146(), ((sprhfm)sprqqe2).cfr_renamed_1153().intValue());
-        }
-        sprqqe2 = sprvhm2.cfr_renamed_2314();
-        object = ((sprgbf)sprqqe2).cfr_renamed_81();
-        sproug sproug3 = new sprfvg((byte[])object);
-        if (object[0] == 4 && object[1] == ((Object)object).length - 2 && (object[2] == 2 || object[2] == 3) && (n = new sprqjm().cfr_renamed_9157(sprgxh2)) >= ((Object)object).length - 3) {
-            try {
-                sproug3 = (sproug)sprxgf.cfr_renamed_184((byte[])object);
-            }
-            catch (IOException iOException) {
-                throw new IllegalArgumentException(sprnvc.cfr_renamed_9(";P,M,\u0002,G=M(G,K0E~R+@2K=\u00025G'"));
-            }
-        }
-        sprfim sprfim2 = new sprfim(sprgxh2, sproug3);
-        this.cfr_renamed_0 = sprfim2.cfr_renamed_2322();
-    }
-
-    private /* synthetic */ void cfr_renamed_2325(byte[] arg0, int arg1, BigInteger arg2) {
+   private /* synthetic */ void spr_u253F__u2030_(byte[] arg0, int arg1, BigInteger arg2) {
         int n;
         byte[] byArray = arg2.toByteArray();
         if (byArray.length < 32) {
@@ -401,30 +297,211 @@ sprjq {
         }
     }
 
-    @Override
-    public void cfr_renamed_2327(String arg0) {
-        this.cfr_renamed_1 = !sprqgo.cfr_renamed_9("M,[-U2J'K1]&").equalsIgnoreCase(arg0);
-    }
-
-    @Override
-    public ECParameterSpec getParams() {
-        return this.cfr_renamed_3;
-    }
-
-    public sprboh(String arg0, ECPublicKeySpec arg1) {
-        sprboh sprboh2 = this;
-        this.cfr_renamed_4 = "EC";
-        this.cfr_renamed_4 = arg0;
-        sprboh2.cfr_renamed_3 = arg1.getParams();
-        sprboh2.cfr_renamed_0 = sprnlj.cfr_renamed_9155(this.cfr_renamed_3, arg1.getW());
-    }
-
-    @Override
-    public spreuh cfr_renamed_1604() {
-        if (this.cfr_renamed_3 == null) {
-            return this.cfr_renamed_0.cfr_renamed_1976();
-        }
-        return this.cfr_renamed_0;
-    }
+   private void spr_u2546__u233C_(com.spire.presentation.packages.sprvhm arg0) {
+      com.spire.presentation.packages.sprddm recoveredValue0 = ((com.spire.presentation.packages.sprvhm)(arg0)).spr_u250F_();
+      com.spire.presentation.packages.sprddm recoveredValue1 = recoveredValue0;
+      com.spire.presentation.packages.sprlem recoveredValue2 = ((com.spire.presentation.packages.sprddm)(recoveredValue0)).spr_u250F_();
+      com.spire.presentation.packages.sprlem recoveredValue3 = com.spire.presentation.packages.sprqo.spr_u00AE_;
+      boolean recoveredValue4 = ((com.spire.presentation.packages.sprlem)(recoveredValue2)).spr_u2327__u222E_((com.spire.presentation.packages.sprxgf)(recoveredValue3));
+      if ((recoveredValue4 ? 1 : 0) == 0) {
+         com.spire.presentation.packages.sprco recoveredValue5 = ((com.spire.presentation.packages.sprddm)(recoveredValue1)).spr_u25D1_();
+         com.spire.presentation.packages.sprcgm recoveredValue6 = com.spire.presentation.packages.sprcgm.spr_u2531__u201C_((java.lang.Object)(recoveredValue5));
+         com.spire.presentation.packages.sprcgm recoveredValue7 = recoveredValue6;
+         boolean recoveredValue8 = ((com.spire.presentation.packages.sprcgm)(recoveredValue6)).spr_u258C__u21AE_();
+         com.spire.presentation.packages.sprgxh recoveredValue50;
+         joinrecoveredValue9: {
+   if ((recoveredValue8 ? 1 : 0) == 0) {
+            boolean recoveredValue10 = ((com.spire.presentation.packages.sprcgm)(recoveredValue7)).spr_u2544__u21AE_();
+            if ((recoveredValue10 ? 1 : 0) == 0) {
+               com.spire.presentation.packages.sprxgf recoveredValue11 = ((com.spire.presentation.packages.sprcgm)(recoveredValue7)).spr_u25D1_();
+               com.spire.presentation.packages.sprhfm recoveredValue12 = com.spire.presentation.packages.sprhfm.spr_u2531__u201C_((java.lang.Object)(recoveredValue11));
+               com.spire.presentation.packages.sprhfm recoveredValue13 = recoveredValue12;
+               com.spire.presentation.packages.sprgxh recoveredValue14 = ((com.spire.presentation.packages.sprhfm)(recoveredValue12)).spr_u00AC__u203C_();
+               com.spire.presentation.packages.sprgxh recoveredValue15 = recoveredValue14;
+               byte[] recoveredValue16 = ((com.spire.presentation.packages.sprhfm)(recoveredValue13)).spr_u222E__u2031_();
+               java.security.spec.EllipticCurve recoveredValue17 = com.spire.presentation.packages.sprnlj.spr_u2588__u233B_((com.spire.presentation.packages.sprgxh)(recoveredValue14), (byte[])(recoveredValue16));
+               java.security.spec.EllipticCurve recoveredValue18 = recoveredValue17;
+               java.security.spec.ECParameterSpec recoveredValue25 = new java.security.spec.ECParameterSpec((java.security.spec.EllipticCurve)(recoveredValue18), (java.security.spec.ECPoint)((com.spire.presentation.packages.sprnlj.spr_u252E__u233E_((com.spire.presentation.packages.spreuh)((((com.spire.presentation.packages.sprhfm)(recoveredValue13)).spr_u2584__u2020_()))))), (java.math.BigInteger)((((com.spire.presentation.packages.sprhfm)(recoveredValue13)).spr_u2444__u00AC_())), (int)((((java.math.BigInteger)((((com.spire.presentation.packages.sprhfm)(recoveredValue13)).spr_u2507__u2046_()))).intValue())));
+               ((com.spire.presentation.packages.sprboh)(this)).spr_u201D_ = recoveredValue25;
+               recoveredValue50 = (com.spire.presentation.packages.sprgxh)(recoveredValue15);
+               break joinrecoveredValue9;
+            } else {
+               ((com.spire.presentation.packages.sprboh)(this)).spr_u201D_ = null;
+               com.spire.presentation.packages.sprqw recoveredValue27 = com.spire.presentation.packages.sprsci.spr_u203B_;
+               com.spire.presentation.packages.sprrxh recoveredValue28 = ((com.spire.presentation.packages.sprqw)(recoveredValue27)).spr_u2515__uFEFF__u2014_();
+               com.spire.presentation.packages.sprgxh recoveredValue29 = ((com.spire.presentation.packages.sprrxh)(recoveredValue28)).spr_u00AC__u203C_();
+               com.spire.presentation.packages.sprgxh recoveredValue30 = recoveredValue29;
+               recoveredValue50 = (com.spire.presentation.packages.sprgxh)(recoveredValue30);
+               break joinrecoveredValue9;
+            }
+         } else {
+            com.spire.presentation.packages.sprxgf recoveredValue32 = ((com.spire.presentation.packages.sprcgm)(recoveredValue7)).spr_u25D1_();
+            com.spire.presentation.packages.sprlem recoveredValue33 = (com.spire.presentation.packages.sprlem)((java.lang.Object)(recoveredValue32));
+            com.spire.presentation.packages.sprlem recoveredValue34 = recoveredValue33;
+            com.spire.presentation.packages.sprhfm recoveredValue35 = com.spire.presentation.packages.sprqpj.spr_u2542__u233E_((com.spire.presentation.packages.sprlem)(recoveredValue33));
+            com.spire.presentation.packages.sprhfm recoveredValue36 = recoveredValue35;
+            com.spire.presentation.packages.sprgxh recoveredValue37 = ((com.spire.presentation.packages.sprhfm)(recoveredValue35)).spr_u00AC__u203C_();
+            com.spire.presentation.packages.sprgxh recoveredValue38 = recoveredValue37;
+            byte[] recoveredValue39 = ((com.spire.presentation.packages.sprhfm)(recoveredValue36)).spr_u222E__u2031_();
+            java.security.spec.EllipticCurve recoveredValue40 = com.spire.presentation.packages.sprnlj.spr_u2588__u233B_((com.spire.presentation.packages.sprgxh)(recoveredValue37), (byte[])(recoveredValue39));
+            java.security.spec.EllipticCurve recoveredValue41 = recoveredValue40;
+            com.spire.presentation.packages.sprxvh recoveredValue48 = new com.spire.presentation.packages.sprxvh((java.lang.String)((com.spire.presentation.packages.sprqpj.spr_u250E__u232B_((com.spire.presentation.packages.sprlem)(recoveredValue34)))), (java.security.spec.EllipticCurve)(recoveredValue41), (java.security.spec.ECPoint)((com.spire.presentation.packages.sprnlj.spr_u252E__u233E_((com.spire.presentation.packages.spreuh)((((com.spire.presentation.packages.sprhfm)(recoveredValue36)).spr_u2584__u2020_()))))), (java.math.BigInteger)((((com.spire.presentation.packages.sprhfm)(recoveredValue36)).spr_u2444__u00AC_())), (java.math.BigInteger)((((com.spire.presentation.packages.sprhfm)(recoveredValue36)).spr_u2507__u2046_())));
+            ((com.spire.presentation.packages.sprboh)(this)).spr_u201D_ = recoveredValue48;
+            recoveredValue50 = (com.spire.presentation.packages.sprgxh)(recoveredValue38);
+            break joinrecoveredValue9;
+         }
+         }
+         com.spire.presentation.packages.sprgbf recoveredValue51 = ((com.spire.presentation.packages.sprvhm)(arg0)).spr_u2153__u21A0_();
+         com.spire.presentation.packages.sprgbf recoveredValue52 = recoveredValue51;
+         byte[] recoveredValue53 = ((com.spire.presentation.packages.sprgbf)(recoveredValue51)).spr_u00A7__u00AC_();
+         byte[] recoveredValue54 = recoveredValue53;
+         com.spire.presentation.packages.sprfvg recoveredValue56 = new com.spire.presentation.packages.sprfvg((byte[])(recoveredValue54));
+         com.spire.presentation.packages.sprfvg recoveredValue57 = recoveredValue56;
+         byte recoveredValue58 = recoveredValue54[0];
+         com.spire.presentation.packages.sproug recoveredValue106;
+         joinrecoveredValue59: {
+   if (recoveredValue58 != 4) {
+            recoveredValue106 = (com.spire.presentation.packages.sproug)(recoveredValue57);
+            break joinrecoveredValue59;
+         } else {
+            byte recoveredValue61 = recoveredValue54[1];
+            int recoveredValue62 = recoveredValue54.length;
+            int recoveredValue63 = (recoveredValue62 - 2);
+            if (recoveredValue61 != recoveredValue63) {
+               recoveredValue106 = (com.spire.presentation.packages.sproug)(recoveredValue57);
+               break joinrecoveredValue59;
+            } else {
+               byte recoveredValue65 = recoveredValue54[2];
+               if (recoveredValue65 == 2) {
+                  com.spire.presentation.packages.sprqjm recoveredValue67 = new com.spire.presentation.packages.sprqjm();
+                  int recoveredValue68 = ((com.spire.presentation.packages.sprqjm)(recoveredValue67)).spr_u254B__u2500_((com.spire.presentation.packages.sprgxh)(recoveredValue50));
+                  int recoveredValue69 = recoveredValue68;
+                  int recoveredValue70 = recoveredValue54.length;
+                  int recoveredValue71 = (recoveredValue70 - 3);
+                  if (recoveredValue68 < recoveredValue71) {
+                     recoveredValue106 = (com.spire.presentation.packages.sproug)(recoveredValue57);
+                     break joinrecoveredValue59;
+                  } else {
+                     com.spire.presentation.packages.sproug recoveredValue83;
+                     tryExitrecoveredValue73: {
+               try {
+                        com.spire.presentation.packages.sprxgf recoveredValue74 = com.spire.presentation.packages.sprxgf.spr_u25D1__u2019_((byte[])(recoveredValue54));
+                        com.spire.presentation.packages.sproug recoveredValue75 = (com.spire.presentation.packages.sproug)((java.lang.Object)(recoveredValue74));
+                        com.spire.presentation.packages.sproug recoveredValue76 = recoveredValue75;
+                        recoveredValue83 = (com.spire.presentation.packages.sproug)(recoveredValue76);
+                        break tryExitrecoveredValue73;
+                     } catch (java.io.IOException recoveredValue78) {
+                        java.lang.IllegalArgumentException recoveredValue82 = new java.lang.IllegalArgumentException((java.lang.String)((com.spire.presentation.packages.sprnvc.spr_u2156__u201C_((java.lang.String)((";P,M,\u0002,G=M(G,K0E~R+@2K=\u00025G'"))))));
+                        throw recoveredValue82;
+                     }
+                     }
+                     recoveredValue106 = (com.spire.presentation.packages.sproug)(recoveredValue83);
+                     break joinrecoveredValue59;
+                  }
+               } else {
+                  byte recoveredValue85 = recoveredValue54[2];
+                  if (recoveredValue85 != 3) {
+                     recoveredValue106 = (com.spire.presentation.packages.sproug)(recoveredValue57);
+                     break joinrecoveredValue59;
+                  } else {
+                     com.spire.presentation.packages.sprqjm recoveredValue88 = new com.spire.presentation.packages.sprqjm();
+                     int recoveredValue89 = ((com.spire.presentation.packages.sprqjm)(recoveredValue88)).spr_u254B__u2500_((com.spire.presentation.packages.sprgxh)(recoveredValue50));
+                     int recoveredValue90 = recoveredValue89;
+                     int recoveredValue91 = recoveredValue54.length;
+                     int recoveredValue92 = (recoveredValue91 - 3);
+                     if (recoveredValue89 < recoveredValue92) {
+                        recoveredValue106 = (com.spire.presentation.packages.sproug)(recoveredValue57);
+                        break joinrecoveredValue59;
+                     } else {
+                        com.spire.presentation.packages.sproug recoveredValue104;
+                        tryExitrecoveredValue94: {
+                  try {
+                           com.spire.presentation.packages.sprxgf recoveredValue95 = com.spire.presentation.packages.sprxgf.spr_u25D1__u2019_((byte[])(recoveredValue54));
+                           com.spire.presentation.packages.sproug recoveredValue96 = (com.spire.presentation.packages.sproug)((java.lang.Object)(recoveredValue95));
+                           com.spire.presentation.packages.sproug recoveredValue97 = recoveredValue96;
+                           recoveredValue104 = (com.spire.presentation.packages.sproug)(recoveredValue97);
+                           break tryExitrecoveredValue94;
+                        } catch (java.io.IOException recoveredValue99) {
+                           java.lang.IllegalArgumentException recoveredValue103 = new java.lang.IllegalArgumentException((java.lang.String)((com.spire.presentation.packages.sprnvc.spr_u2156__u201C_((java.lang.String)((";P,M,\u0002,G=M(G,K0E~R+@2K=\u00025G'"))))));
+                           throw recoveredValue103;
+                        }
+                        }
+                        recoveredValue106 = (com.spire.presentation.packages.sproug)(recoveredValue104);
+                        break joinrecoveredValue59;
+                     }
+                  }
+               }
+            }
+         }
+         }
+         com.spire.presentation.packages.sprfim recoveredValue108 = new com.spire.presentation.packages.sprfim((com.spire.presentation.packages.sprgxh)(recoveredValue50), (com.spire.presentation.packages.sproug)(recoveredValue106));
+         com.spire.presentation.packages.sprfim recoveredValue109 = recoveredValue108;
+         com.spire.presentation.packages.spreuh recoveredValue110 = ((com.spire.presentation.packages.sprfim)(recoveredValue109)).spr_u25A8__u21A0_();
+         ((com.spire.presentation.packages.sprboh)(this)).spr_u2020_ = recoveredValue110;
+         return;
+      } else {
+         com.spire.presentation.packages.sprgbf recoveredValue111 = ((com.spire.presentation.packages.sprvhm)(arg0)).spr_u2153__u21A0_();
+         com.spire.presentation.packages.sprgbf recoveredValue112 = recoveredValue111;
+         java.lang.String recoveredValue113 = "ECGOST3410";
+         ((com.spire.presentation.packages.sprboh)(this)).spr_u2031_ = recoveredValue113;
+         com.spire.presentation.packages.sproug recoveredValue125;
+         tryExitrecoveredValue114: {
+   try {
+            byte[] recoveredValue115 = ((com.spire.presentation.packages.sprgbf)(recoveredValue112)).spr_u00A7__u00AC_();
+            com.spire.presentation.packages.sprxgf recoveredValue116 = com.spire.presentation.packages.sprxgf.spr_u25D1__u2019_((byte[])(recoveredValue115));
+            com.spire.presentation.packages.sproug recoveredValue117 = (com.spire.presentation.packages.sproug)((java.lang.Object)(recoveredValue116));
+            com.spire.presentation.packages.sproug recoveredValue118 = recoveredValue117;
+            recoveredValue125 = (com.spire.presentation.packages.sproug)(recoveredValue118);
+            break tryExitrecoveredValue114;
+         } catch (java.io.IOException recoveredValue120) {
+            java.lang.IllegalArgumentException recoveredValue124 = new java.lang.IllegalArgumentException((java.lang.String)((com.spire.presentation.packages.sprqgo.spr_u2156__u201C_((java.lang.String)(("\u0007j\u0010w\u00108\u0010}\u0001w\u0014}\u0010q\f\u007fBh\u0017z\u000eq\u00018\t}\u001b"))))));
+            throw recoveredValue124;
+         }
+         }
+         byte[] recoveredValue126 = ((com.spire.presentation.packages.sproug)(recoveredValue125)).spr_u222D__u21C6_();
+         byte[] recoveredValue127 = recoveredValue126;
+         byte[] recoveredValue128 = new byte[65];
+         byte[] recoveredValue129 = recoveredValue128;
+         recoveredValue129[0] = (byte)(4);
+         int recoveredValue130 = 1;
+         int recoveredValue131 = (int)(recoveredValue130);
+         int recoveredValue132 = (int)(1);
+         looprecoveredValue133: while (true) {
+            if (recoveredValue132 > 32) {
+               com.spire.presentation.packages.sprco recoveredValue134 = ((com.spire.presentation.packages.sprddm)(recoveredValue1)).spr_u25D1_();
+               com.spire.presentation.packages.sprxum recoveredValue135 = com.spire.presentation.packages.sprxum.spr_u2531__u201C_((java.lang.Object)(recoveredValue134));
+               ((com.spire.presentation.packages.sprboh)(this)).spr_u203C_ = recoveredValue135;
+               com.spire.presentation.packages.sprxum recoveredValue136 = ((com.spire.presentation.packages.sprboh)(this)).spr_u203C_;
+               com.spire.presentation.packages.sprlem recoveredValue137 = ((com.spire.presentation.packages.sprxum)(recoveredValue136)).spr_u25D1__u222B_();
+               java.lang.String recoveredValue138 = com.spire.presentation.packages.spralm.spr_u251E__u233C_((com.spire.presentation.packages.sprlem)(recoveredValue137));
+               com.spire.presentation.packages.spreph recoveredValue139 = com.spire.presentation.packages.sprzfi.spr_u2550__u2031_((java.lang.String)(recoveredValue138));
+               com.spire.presentation.packages.spreph recoveredValue140 = recoveredValue139;
+               com.spire.presentation.packages.sprgxh recoveredValue141 = ((com.spire.presentation.packages.spreph)(recoveredValue139)).spr_u00AC__u203C_();
+               com.spire.presentation.packages.sprgxh recoveredValue142 = recoveredValue141;
+               byte[] recoveredValue143 = ((com.spire.presentation.packages.spreph)(recoveredValue140)).spr_u222E__u2031_();
+               java.security.spec.EllipticCurve recoveredValue144 = com.spire.presentation.packages.sprnlj.spr_u2588__u233B_((com.spire.presentation.packages.sprgxh)(recoveredValue141), (byte[])(recoveredValue143));
+               java.security.spec.EllipticCurve recoveredValue145 = recoveredValue144;
+               com.spire.presentation.packages.spreuh recoveredValue146 = ((com.spire.presentation.packages.sprgxh)(recoveredValue141)).spr_u322B__u20E1__u203C_((byte[])(recoveredValue129));
+               ((com.spire.presentation.packages.sprboh)(this)).spr_u2020_ = recoveredValue146;
+               com.spire.presentation.packages.sprxvh recoveredValue155 = new com.spire.presentation.packages.sprxvh((java.lang.String)((com.spire.presentation.packages.spralm.spr_u251E__u233C_((com.spire.presentation.packages.sprlem)((((com.spire.presentation.packages.sprxum)((((com.spire.presentation.packages.sprboh)(this)).spr_u203C_))).spr_u25D1__u222B_()))))), (java.security.spec.EllipticCurve)(recoveredValue145), (java.security.spec.ECPoint)((com.spire.presentation.packages.sprnlj.spr_u252E__u233E_((com.spire.presentation.packages.spreuh)((((com.spire.presentation.packages.spreph)(recoveredValue140)).spr_u2584__u2020_()))))), (java.math.BigInteger)((((com.spire.presentation.packages.spreph)(recoveredValue140)).spr_u2444__u00AC_())), (java.math.BigInteger)((((com.spire.presentation.packages.spreph)(recoveredValue140)).spr_u2507__u2046_())));
+               ((com.spire.presentation.packages.sprboh)(this)).spr_u201D_ = recoveredValue155;
+               return;
+            } else {
+               int recoveredValue156 = (32 - recoveredValue131);
+               byte recoveredValue157 = recoveredValue127[recoveredValue156];
+               recoveredValue129[recoveredValue131] = recoveredValue157;
+               int recoveredValue158 = (recoveredValue131 + 32);
+               int recoveredValue159 = (64 - recoveredValue131);
+               byte recoveredValue160 = recoveredValue127[recoveredValue159];
+               int recoveredValue161 = recoveredValue131 + (1);
+               recoveredValue129[recoveredValue158] = recoveredValue160;
+               int recoveredValue162 = (int)(recoveredValue161);
+               int recoveredValue163 = (int)(recoveredValue161);
+               recoveredValue131 = recoveredValue162;
+               recoveredValue132 = recoveredValue163;
+               continue looprecoveredValue133;
+            }
+         }
+      }
+   }
 }
-

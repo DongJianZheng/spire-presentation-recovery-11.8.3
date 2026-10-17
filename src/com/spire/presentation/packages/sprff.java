@@ -1,20 +1,13 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprjkd;
-import com.spire.presentation.packages.sprt;
-
 public interface sprff {
-    public void cfr_renamed_41();
+   void spr_u2504_/* $VF was: spr┄ */();
 
-    public int cfr_renamed_3064(byte[] var1, int var2, byte[] var3, int var4) throws sprjkd, IllegalStateException;
+   int spr_u2543_/* $VF was: spr╃ */(byte[] abyte, int i, byte[] abyte1, int j) throws sprjkd, IllegalStateException;
 
-    public void cfr_renamed_1217(boolean var1, sprt var2) throws IllegalArgumentException;
+   void spr_u2510_/* $VF was: spr┐ */(boolean flag, sprt sprt) throws IllegalArgumentException;
 
-    public int cfr_renamed_1195();
+   int spr_u257C_/* $VF was: spr╼ */();
 
-    public String cfr_renamed_1315();
+   String spr_u2589_/* $VF was: spr▉ */();
 }
-

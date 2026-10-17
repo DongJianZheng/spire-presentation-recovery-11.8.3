@@ -1,90 +1,74 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.spreen;
-import com.spire.presentation.packages.sprqzm;
-import com.spire.presentation.packages.sprtea;
-
 @sprtea
-public class sprbzm
-extends spreen {
-    private sprqzm cfr_renamed_4;
+public class sprbzm extends spreen {
+   private sprqzm spr_u2031_;
 
-    @Override
-    public int cfr_renamed_11556(byte[] arg0, int arg1, int arg2) {
-        throw new UnsupportedOperationException();
-    }
+   @Override
+   public int spr_u2586__u00AC_/* $VF was: spr▆¬ */(byte[] abyte, int i, int j) {
+      throw new UnsupportedOperationException();
+   }
 
-    @Override
-    public void cfr_renamed_11548(long arg0) {
-        throw new UnsupportedOperationException();
-    }
+   @Override
+   public void spr_u25CF__u2501_/* $VF was: spr●━ */(long i) {
+      throw new UnsupportedOperationException();
+   }
 
-    @Override
-    public void cfr_renamed_11561(long arg0) {
-        throw new UnsupportedOperationException();
-    }
+   @Override
+   public void spr_u215C__u2501_/* $VF was: spr⅜━ */(long i) {
+      throw new UnsupportedOperationException();
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprbzm(int n, spreen spreen2) {
-        void arg0;
-        void arg1;
-        sprbzm sprbzm2 = this;
-        sprbzm2.cfr_renamed_4 = new sprqzm((spreen)arg1, true, (int)arg0, false);
-    }
+   public sprbzm(int i, spreen spreen) {
+      this.spr_u2031_ = new sprqzm(spreen, true, i, false);
+   }
 
-    @Override
-    public long cfr_renamed_3274() {
-        throw new UnsupportedOperationException();
-    }
+   @Override
+   public long spr_u25A6_/* $VF was: spr▦ */() {
+      throw new UnsupportedOperationException();
+   }
 
-    @Override
-    public void cfr_renamed_2637() {
-        sprbzm sprbzm2 = this;
-        sprbzm2.cfr_renamed_4.cfr_renamed_2637();
-        super.cfr_renamed_2637();
-    }
+   @Override
+   public void spr_u222C__uFEFF__u2014_/* $VF was: spr∬﻿— */() {
+      this.spr_u2031_.spr_u222C__uFEFF__u2014_/* $VF was: spr∬﻿— */();
+      super.spr_u222C__uFEFF__u2014_/* $VF was: spr∬﻿— */();
+   }
 
-    public void cfr_renamed_12192(byte[] arg0, int arg1, boolean arg2) {
-        this.cfr_renamed_4.cfr_renamed_12193(arg0, 0, arg1, arg2);
-    }
+   public void spr_u233E__u2504_/* $VF was: spr⌾┄ */(byte[] abyte, int i, boolean j) {
+      this.spr_u2031_.spr_u251A__u2504_/* $VF was: spr┚┄ */(abyte, 0, i, (boolean)j);
+   }
 
-    @Override
-    public long cfr_renamed_806() {
-        throw new UnsupportedOperationException();
-    }
+   @Override
+   public long spr_u2031__u2013_/* $VF was: spr‱– */() {
+      throw new UnsupportedOperationException();
+   }
 
-    @Override
-    public boolean cfr_renamed_11557() {
-        return false;
-    }
+   @Override
+   public boolean spr_u2046__u2502_/* $VF was: spr⁆│ */() {
+      return false;
+   }
 
-    @Override
-    public void cfr_renamed_2947() {
-    }
+   @Override
+   public void spr_u222D__u00AE_/* $VF was: spr∭® */() {
+   }
 
-    @Override
-    public boolean cfr_renamed_11552() {
-        return false;
-    }
+   @Override
+   public boolean spr_u251D__u2502_/* $VF was: spr┝│ */() {
+      return false;
+   }
 
-    @Override
-    public long cfr_renamed_11547(long arg0, int arg1) {
-        throw new UnsupportedOperationException();
-    }
+   @Override
+   public long spr_u2509__u2502_/* $VF was: spr┉│ */(long i, int j) {
+      throw new UnsupportedOperationException();
+   }
 
-    @Override
-    public void cfr_renamed_4924(byte[] arg0, int arg1, int arg2) {
-        this.cfr_renamed_4.cfr_renamed_12193(arg0, arg1, arg2, false);
-    }
+   @Override
+   public void spr_u215F__u00A9_/* $VF was: spr⅟© */(byte[] abyte, int i, int j) {
+      this.spr_u2031_.spr_u251A__u2504_/* $VF was: spr┚┄ */(abyte, i, j, false);
+   }
 
-    @Override
-    public boolean cfr_renamed_11560() {
-        return true;
-    }
+   @Override
+   public boolean spr_u201D__u2502_/* $VF was: spr”│ */() {
+      return true;
+   }
 }
-

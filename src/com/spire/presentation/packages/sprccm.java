@@ -1,64 +1,42 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprco;
-import com.spire.presentation.packages.sprddm;
-import com.spire.presentation.packages.sprhgm;
-import com.spire.presentation.packages.sprlem;
-import com.spire.presentation.packages.sprnvm;
-import com.spire.presentation.packages.sprqqe;
-import com.spire.presentation.packages.sprrdm;
-import com.spire.presentation.packages.sprxgf;
+public class sprccm extends sprqqe {
+   private final sprddm spr_u2031_;
 
-public class sprccm
-extends sprqqe {
-    private final sprddm cfr_renamed_4;
+   public sprddm spr_u250F_/* $VF was: spr┏ */() {
+      return this.spr_u2031_;
+   }
 
-    public sprddm cfr_renamed_593() {
-        return this.cfr_renamed_4;
-    }
+   public sprccm(sprddm sprddm) {
+      this.spr_u2031_ = sprddm;
+   }
 
-    public sprccm(sprddm sprddm2) {
-        this.cfr_renamed_4 = sprddm2;
-    }
+   public static sprccm spr_u2531__u201C_/* $VF was: spr┱“ */(Object object) {
+      if (object instanceof sprccm) {
+         return (sprccm)object;
+      } else {
+         return object != null ? new sprccm(sprddm.spr_u2531__u201C_/* $VF was: spr┱“ */(object)) : null;
+      }
+   }
 
-    public static sprccm cfr_renamed_23(Object arg0) {
-        if (arg0 instanceof sprccm) {
-            return (sprccm)arg0;
-        }
-        if (arg0 != null) {
-            return new sprccm(sprddm.cfr_renamed_23(arg0));
-        }
-        return null;
-    }
+   public sprccm(sprlem sprlem) {
+      this(sprlem, null);
+   }
 
-    public sprccm(sprlem arg0) {
-        this(arg0, null);
-    }
+   public static sprccm spr_u250B__u222D_/* $VF was: spr┋∭ */(sprnvm sprnvm, boolean i) {
+      return spr_u2531__u201C_/* $VF was: spr┱“ */(sprddm.spr_u250B__u222D_/* $VF was: spr┋∭ */(sprnvm, (boolean)i));
+   }
 
-    public static sprccm cfr_renamed_5085(sprnvm arg0, boolean arg1) {
-        return sprccm.cfr_renamed_23(sprddm.cfr_renamed_5085(arg0, arg1));
-    }
+   public sprccm(sprlem sprlem, sprco sprco) {
+      this.spr_u2031_ = new sprddm(sprlem, sprco);
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprccm(sprlem sprlem2, sprco sprco2) {
-        void arg1;
-        void arg0;
-        sprccm sprccm2 = this;
-        sprccm2.cfr_renamed_4 = new sprddm((sprlem)arg0, (sprco)arg1);
-    }
+   public static sprccm spr_u2122__u222C_/* $VF was: spr™∬ */(sprhgm sprhgm) {
+      return spr_u2531__u201C_/* $VF was: spr┱“ */(sprhgm.spr_u2440__u2501_/* $VF was: spr⑀━ */(sprhgm, sprrdm.spr_u2021_));
+   }
 
-    public static sprccm cfr_renamed_5322(sprhgm arg0) {
-        return sprccm.cfr_renamed_23(sprhgm.cfr_renamed_11135(arg0, sprrdm.cfr_renamed_132));
-    }
-
-    @Override
-    public sprxgf cfr_renamed_119() {
-        return this.cfr_renamed_4.cfr_renamed_119();
-    }
+   @Override
+   public sprxgf spr_u201C_/* $VF was: spr“ */() {
+      return this.spr_u2031_.spr_u201C_/* $VF was: spr“ */();
+   }
 }
-

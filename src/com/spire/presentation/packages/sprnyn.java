@@ -1,223 +1,194 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprazy;
-import com.spire.presentation.packages.sprljaa;
-import com.spire.presentation.packages.sprtea;
 import java.util.HashSet;
 import java.util.Iterator;
 import java.util.Set;
 
 @sprtea
 public final class sprnyn {
-    public static final int cfr_renamed_93 = 16;
-    public static final int cfr_renamed_86 = 2;
-    public static final int cfr_renamed_152 = 1;
-    public static final int cfr_renamed_112 = 10;
-    public static final int cfr_renamed_119 = 32;
-    public static final int cfr_renamed_91 = 64;
-    public static final int cfr_renamed_0 = 8;
-    public static final int cfr_renamed_1 = 128;
-    public static final int cfr_renamed_2 = 4;
-    public static final int cfr_renamed_3 = 512;
-    public static final int cfr_renamed_4 = 256;
+   public static final int spr_u00AE_ = 16;
+   public static final int spr_u00A9_ = 2;
+   public static final int spr_u2019_ = 1;
+   public static final int spr_u00B6_ = 10;
+   public static final int spr_u201C_ = 32;
+   public static final int spr_u2018_ = 64;
+   public static final int spr_u2020_ = 8;
+   public static final int spr_u2026_ = 128;
+   public static final int spr_u203C_ = 4;
+   public static final int spr_u201D_ = 512;
+   public static final int spr_u2031_ = 256;
 
-    public static String cfr_renamed_9(String s) {
-        int n = s.length();
-        int n2 = n - 1;
-        char[] cArray = new char[n];
-        int n3 = (3 ^ 5) << 4 ^ (2 ^ 5) << 1;
-        int cfr_ignored_0 = 4 << 3 ^ 1;
-        int n4 = n2;
-        int n5 = 1 << 3 ^ 4;
-        while (n4 >= 0) {
-            int n6 = n2--;
-            cArray[n6] = (char)(s.charAt(n6) ^ n5);
-            if (n2 < 0) break;
-            int n7 = n2--;
-            cArray[n7] = (char)(s.charAt(n7) ^ n3);
-            n4 = n2;
-        }
-        return new String(cArray);
-    }
+   public static String spr_u2156__u201C_/* $VF was: spr⅖“ */(String s) {
+      int k1 = 1 << 3 ^ 4;
+      int l1 = 4 << 3 ^ 1;
+      int i2 = (3 ^ 5) << 4 ^ (2 ^ 5) << 1;
+      int j2 = s.length();
+      char[] achar1 = new char[j2];
+      boolean flag = true;
+      int j;
+      int i1 = j = j2 - 1;
+      char[] achar = achar1;
+      int k = i2;
+      int l = i1;
+      int i = k1;
 
-    public static int cfr_renamed_5644(String arg0) {
-        if (sprljaa.cfr_renamed_9("}\rB\nG\nV\u000fQ").equals(arg0)) {
-            return 1;
-        }
-        if ("Hidden".equals(arg0)) {
-            return 2;
-        }
-        if (sprazy.cfr_renamed_9("\bn1r,").equals(arg0)) {
-            return 4;
-        }
-        if (sprljaa.cfr_renamed_9("-[9[\fY").equals(arg0)) {
-            return 8;
-        }
-        if (sprazy.cfr_renamed_9("R7N7h9h=").equals(arg0)) {
-            return 16;
-        }
-        if (sprljaa.cfr_renamed_9("-[5]\u0006C").equals(arg0)) {
-            return 32;
-        }
-        if (sprazy.cfr_renamed_9("N=}<S6p!").equals(arg0)) {
-            return 64;
-        }
-        if (sprljaa.cfr_renamed_9("/[\u0000_\u0006P").equals(arg0)) {
-            return 128;
-        }
-        if (sprazy.cfr_renamed_9("H7{?p=R7J1y/").equals(arg0)) {
-            return 256;
-        }
-        if (sprljaa.cfr_renamed_9("x\fW\bQ\u0007w\fZ\u0017Q\r@").equals(arg0)) {
-            return 512;
-        }
-        throw new IllegalArgumentException(sprazy.cfr_renamed_9("I6w6s/rxL<z\u0019r6s,},u7r\u001ep9{+<6}5yv"));
-    }
+      while (l >= 0) {
+         l1 = j;
+         int j1 = s.charAt(j);
+         j--;
+         achar[l1] = (char)(j1 ^ i);
+         if (j < 0) {
+            break;
+         }
 
-    /*
-     * Enabled aggressive block sorting
-     */
-    public static String cfr_renamed_5544(int arg0) {
-        switch (arg0) {
-            case 1: {
-                return sprljaa.cfr_renamed_9("}\rB\nG\nV\u000fQ");
-            }
-            case 2: {
-                return "Hidden";
-            }
-            case 4: {
-                return sprazy.cfr_renamed_9("\bn1r,");
-            }
-            case 8: {
-                return sprljaa.cfr_renamed_9("-[9[\fY");
-            }
-            case 16: {
-                return sprazy.cfr_renamed_9("R7N7h9h=");
-            }
-            case 32: {
-                return sprljaa.cfr_renamed_9("-[5]\u0006C");
-            }
-            case 64: {
-                return sprazy.cfr_renamed_9("N=}<S6p!");
-            }
-            case 128: {
-                return sprljaa.cfr_renamed_9("/[\u0000_\u0006P");
-            }
-            case 256: {
-                return sprazy.cfr_renamed_9("H7{?p=R7J1y/");
-            }
-            case 512: {
-                return sprljaa.cfr_renamed_9("x\fW\bQ\u0007w\fZ\u0017Q\r@");
-            }
-        }
-        return sprazy.cfr_renamed_9("\rr3r7k6<\bx>]6r7h9h1s6Z4}?oxj9p-yv");
-    }
+         j1 = j--;
+         achar[j1] = (char)(s.charAt(j1) ^ k);
+         l = j;
+      }
 
-    public static Set<String> cfr_renamed_12047(int arg0) {
-        HashSet<String> hashSet = new HashSet<String>();
-        if ((1 & arg0) == 1) {
-            hashSet.add(sprljaa.cfr_renamed_9("}\rB\nG\nV\u000fQ"));
-        }
-        if ((2 & arg0) == 2) {
-            hashSet.add("Hidden");
-        }
-        if ((4 & arg0) == 4) {
-            hashSet.add(sprazy.cfr_renamed_9("\bn1r,"));
-        }
-        if ((8 & arg0) == 8) {
-            hashSet.add(sprljaa.cfr_renamed_9("-[9[\fY"));
-        }
-        if ((0x10 & arg0) == 16) {
-            hashSet.add(sprazy.cfr_renamed_9("R7N7h9h="));
-        }
-        if ((0x20 & arg0) == 32) {
-            hashSet.add(sprljaa.cfr_renamed_9("-[5]\u0006C"));
-        }
-        if ((0x40 & arg0) == 64) {
-            hashSet.add(sprazy.cfr_renamed_9("N=}<S6p!"));
-        }
-        if ((0x80 & arg0) == 128) {
-            hashSet.add(sprljaa.cfr_renamed_9("/[\u0000_\u0006P"));
-        }
-        if ((0x100 & arg0) == 256) {
-            hashSet.add(sprazy.cfr_renamed_9("H7{?p=R7J1y/"));
-        }
-        if ((0x200 & arg0) == 512) {
-            hashSet.add(sprljaa.cfr_renamed_9("x\fW\bQ\u0007w\fZ\u0017Q\r@"));
-        }
-        return hashSet;
-    }
+      return new String(achar);
+   }
 
-    /*
-     * Enabled aggressive block sorting
-     */
-    public static String cfr_renamed_957(int arg0) {
-        switch (arg0) {
-            case 1: {
-                return sprazy.cfr_renamed_9("\u0011r.u+u:p=");
-            }
-            case 2: {
-                return "Hidden";
-            }
-            case 4: {
-                return sprljaa.cfr_renamed_9("d\u0011]\r@");
-            }
-            case 8: {
-                return sprazy.cfr_renamed_9("R7F7s5");
-            }
-            case 16: {
-                return sprljaa.cfr_renamed_9("-[1[\u0017U\u0017Q");
-            }
-            case 32: {
-                return sprazy.cfr_renamed_9("R7J1y/");
-            }
-            case 64: {
-                return sprljaa.cfr_renamed_9("1Q\u0002P,Z\u000fM");
-            }
-            case 128: {
-                return sprazy.cfr_renamed_9("P7\u007f3y<");
-            }
-            case 256: {
-                return sprljaa.cfr_renamed_9("7[\u0004S\u000fQ-[5]\u0006C");
-            }
-            case 512: {
-                return sprazy.cfr_renamed_9("\u0014s;w=x\u001bs6h=r,");
-            }
-        }
-        return sprljaa.cfr_renamed_9("a\r_\r[\u0014ZCd\u0007R\"Z\r[\u0017U\u0017]\fZ%X\u0002S\u0010\u0014\u0015U\u000fA\u0006\u001a");
-    }
+   public static int spr_u322B__u20E1__u222F_/* $VF was: spr㈫⃡∯ */(String s) {
+      if (sprljaa.spr_u2156__u201C_/* $VF was: spr⅖“ */("}\rB\nG\nV\u000fQ").equals(s)) {
+         return 1;
+      } else if ("Hidden".equals(s)) {
+         return 2;
+      } else if (sprazy.spr_u2156__u201C_/* $VF was: spr⅖“ */("\bn1r,").equals(s)) {
+         return 4;
+      } else if (sprljaa.spr_u2156__u201C_/* $VF was: spr⅖“ */("-[9[\fY").equals(s)) {
+         return 8;
+      } else if (sprazy.spr_u2156__u201C_/* $VF was: spr⅖“ */("R7N7h9h=").equals(s)) {
+         return 16;
+      } else if (sprljaa.spr_u2156__u201C_/* $VF was: spr⅖“ */("-[5]\u0006C").equals(s)) {
+         return 32;
+      } else if (sprazy.spr_u2156__u201C_/* $VF was: spr⅖“ */("N=}<S6p!").equals(s)) {
+         return 64;
+      } else if (sprljaa.spr_u2156__u201C_/* $VF was: spr⅖“ */("/[\u0000_\u0006P").equals(s)) {
+         return 128;
+      } else if (sprazy.spr_u2156__u201C_/* $VF was: spr⅖“ */("H7{?p=R7J1y/").equals(s)) {
+         return 256;
+      } else if (sprljaa.spr_u2156__u201C_/* $VF was: spr⅖“ */("x\fW\bQ\u0007w\fZ\u0017Q\r@").equals(s)) {
+         return 512;
+      } else {
+         throw new IllegalArgumentException(sprazy.spr_u2156__u201C_/* $VF was: spr⅖“ */("I6w6s/rxL<z\u0019r6s,},u7r\u001ep9{+<6}5yv"));
+      }
+   }
 
-    private /* synthetic */ sprnyn() {
-    }
+   public static String spr_u253E__u2019_/* $VF was: spr┾’ */(int i) {
+      switch (i) {
+         case 1:
 
-    public static int cfr_renamed_12046(Set<String> arg0) {
-        Iterator<String> iterator;
-        int n = 0;
-        Iterator<String> iterator2 = iterator = arg0.iterator();
-        while (iterator2.hasNext()) {
-            String string = iterator.next();
-            n |= sprnyn.cfr_renamed_5644(string);
-            iterator2 = iterator;
-        }
-        return n;
-    }
+            return sprljaa.spr_u2156__u201C_/* $VF was: spr⅖“ */("}\rB\nG\nV\u000fQ");
+         case 2:
+            return "Hidden";
+         case 4:
+            return sprazy.spr_u2156__u201C_/* $VF was: spr⅖“ */("\bn1r,");
+         case 8:
+            return sprljaa.spr_u2156__u201C_/* $VF was: spr⅖“ */("-[9[\fY");
+         case 16:
+            return sprazy.spr_u2156__u201C_/* $VF was: spr⅖“ */("R7N7h9h=");
+         case 32:
+            return sprljaa.spr_u2156__u201C_/* $VF was: spr⅖“ */("-[5]\u0006C");
+         case 64:
+            return sprazy.spr_u2156__u201C_/* $VF was: spr⅖“ */("N=}<S6p!");
+         case 128:
+            return sprljaa.spr_u2156__u201C_/* $VF was: spr⅖“ */("/[\u0000_\u0006P");
+         case 256:
+            return sprazy.spr_u2156__u201C_/* $VF was: spr⅖“ */("H7{?p=R7J1y/");
+         case 512:
+            return sprljaa.spr_u2156__u201C_/* $VF was: spr⅖“ */("x\fW\bQ\u0007w\fZ\u0017Q\r@");
+         default:
+            return sprazy.spr_u2156__u201C_/* $VF was: spr⅖“ */("\rr3r7k6<\bx>]6r7h9h1s6Z4}?oxj9p-yv");
+      }
+   }
 
-    public static int[] cfr_renamed_205() {
-        int[] nArray = new int[10];
-        nArray[0] = 1;
-        nArray[1] = 2;
-        nArray[2] = 4;
-        nArray[3] = 8;
-        nArray[4] = 16;
-        nArray[5] = 32;
-        nArray[6] = 64;
-        nArray[7] = 128;
-        nArray[8] = 256;
-        nArray[9] = 512;
-        return nArray;
-    }
+   public static Set<String> spr_u00A7__u2503_/* $VF was: spr§┃ */(int i) {
+      HashSet hashset = new HashSet();
+      if ((1 & i) == 1) {
+         hashset.add(sprljaa.spr_u2156__u201C_/* $VF was: spr⅖“ */("}\rB\nG\nV\u000fQ"));
+      }
+
+      if ((2 & i) == 2) {
+         hashset.add("Hidden");
+      }
+
+      if ((4 & i) == 4) {
+         hashset.add(sprazy.spr_u2156__u201C_/* $VF was: spr⅖“ */("\bn1r,"));
+      }
+
+      if ((8 & i) == 8) {
+         hashset.add(sprljaa.spr_u2156__u201C_/* $VF was: spr⅖“ */("-[9[\fY"));
+      }
+
+      if ((16 & i) == 16) {
+         hashset.add(sprazy.spr_u2156__u201C_/* $VF was: spr⅖“ */("R7N7h9h="));
+      }
+
+      if ((32 & i) == 32) {
+         hashset.add(sprljaa.spr_u2156__u201C_/* $VF was: spr⅖“ */("-[5]\u0006C"));
+      }
+
+      if ((64 & i) == 64) {
+         hashset.add(sprazy.spr_u2156__u201C_/* $VF was: spr⅖“ */("N=}<S6p!"));
+      }
+
+      if ((128 & i) == 128) {
+         hashset.add(sprljaa.spr_u2156__u201C_/* $VF was: spr⅖“ */("/[\u0000_\u0006P"));
+      }
+
+      if ((256 & i) == 256) {
+         hashset.add(sprazy.spr_u2156__u201C_/* $VF was: spr⅖“ */("H7{?p=R7J1y/"));
+      }
+
+      if ((512 & i) == 512) {
+         hashset.add(sprljaa.spr_u2156__u201C_/* $VF was: spr⅖“ */("x\fW\bQ\u0007w\fZ\u0017Q\r@"));
+      }
+
+      return hashset;
+   }
+
+   public static String spr_u2243_/* $VF was: spr≃ */(int i) {
+      switch (i) {
+         case 1:
+
+            return sprazy.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u0011r.u+u:p=");
+         case 2:
+            return "Hidden";
+         case 4:
+            return sprljaa.spr_u2156__u201C_/* $VF was: spr⅖“ */("d\u0011]\r@");
+         case 8:
+            return sprazy.spr_u2156__u201C_/* $VF was: spr⅖“ */("R7F7s5");
+         case 16:
+            return sprljaa.spr_u2156__u201C_/* $VF was: spr⅖“ */("-[1[\u0017U\u0017Q");
+         case 32:
+            return sprazy.spr_u2156__u201C_/* $VF was: spr⅖“ */("R7J1y/");
+         case 64:
+            return sprljaa.spr_u2156__u201C_/* $VF was: spr⅖“ */("1Q\u0002P,Z\u000fM");
+         case 128:
+            return sprazy.spr_u2156__u201C_/* $VF was: spr⅖“ */("P7\u007f3y<");
+         case 256:
+            return sprljaa.spr_u2156__u201C_/* $VF was: spr⅖“ */("7[\u0004S\u000fQ-[5]\u0006C");
+         case 512:
+            return sprazy.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u0014s;w=x\u001bs6h=r,");
+         default:
+            return sprljaa.spr_u2156__u201C_/* $VF was: spr⅖“ */("a\r_\r[\u0014ZCd\u0007R\"Z\r[\u0017U\u0017]\fZ%X\u0002S\u0010\u0014\u0015U\u000fA\u0006\u001a");
+      }
+   }
+
+   public static int spr_u3027__u2501_/* $VF was: spr〧━ */(Set<String> set) {
+      int i = 0;
+
+      Iterator iterator;
+      for (Iterator iterator1 = iterator = set.iterator(); iterator1.hasNext(); iterator1 = iterator) {
+         String s = (String)iterator.next();
+         i |= spr_u322B__u20E1__u222F_/* $VF was: spr㈫⃡∯ */(s);
+      }
+
+      return i;
+   }
+
+   public static int[] spr_u2551__u00AC_/* $VF was: spr║¬ */() {
+      return new int[]{1, 2, 4, 8, 16, 32, 64, 128, 256, 512};
+   }
 }
-

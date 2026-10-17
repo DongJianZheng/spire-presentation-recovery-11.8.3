@@ -1,21 +1,5 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprbjj;
-import com.spire.presentation.packages.sprddm;
-import com.spire.presentation.packages.sprdfq;
-import com.spire.presentation.packages.sprdl;
-import com.spire.presentation.packages.sprfsj;
-import com.spire.presentation.packages.sprkhk;
-import com.spire.presentation.packages.sprkik;
-import com.spire.presentation.packages.sprlnj;
-import com.spire.presentation.packages.sprlwk;
-import com.spire.presentation.packages.sprpen;
-import com.spire.presentation.packages.sprsil;
-import com.spire.presentation.packages.sprybl;
-import com.spire.presentation.packages.sprzlk;
 import java.math.BigInteger;
 import java.security.InvalidAlgorithmParameterException;
 import java.security.KeyPair;
@@ -24,66 +8,59 @@ import java.security.SecureRandom;
 import java.security.spec.AlgorithmParameterSpec;
 import java.security.spec.RSAKeyGenParameterSpec;
 
-public class sprbkj
-extends KeyPairGenerator {
-    public sprddm cfr_renamed_91;
-    public sprlwk cfr_renamed_0;
-    public sprzlk cfr_renamed_1;
-    private static final sprddm cfr_renamed_2;
-    private static final sprddm cfr_renamed_3;
-    public static final BigInteger cfr_renamed_4;
+public class sprbkj extends KeyPairGenerator {
+   public sprddm spr_u2018_;
+   public sprlwk spr_u2020_;
+   public sprzlk spr_u2026_;
+   private static final sprddm spr_u203C_ = new sprddm(sprdl.spr_u2545_);
+   private static final sprddm spr_u201D_ = new sprddm(sprdl.spr_u252A_, sprpen.spr_u2031_);
+   public static final BigInteger spr_u2031_ = BigInteger.valueOf(65537L);
 
-    static {
-        cfr_renamed_3 = new sprddm(sprdl.cfr_renamed_1205, sprpen.cfr_renamed_4);
-        cfr_renamed_2 = new sprddm(sprdl.cfr_renamed_3250);
-        cfr_renamed_4 = BigInteger.valueOf(65537L);
-    }
+   @Override
+   public void initialize(int i, SecureRandom securerandom) {
+      this.spr_u2026_ = new sprzlk(spr_u2031_, securerandom, i, sprfsj.spr_u2031__u233E_/* $VF was: spr‱⌾ */(i));
+      this.spr_u2020_.spr_u253A_/* $VF was: spr┺ */(this.spr_u2026_);
+   }
 
-    public static /* synthetic */ sprddm cfr_renamed_2413() {
-        return cfr_renamed_2;
-    }
+   @Override
+   public void initialize(AlgorithmParameterSpec algorithmparameterspec, SecureRandom securerandom) throws InvalidAlgorithmParameterException {
+      if (!(algorithmparameterspec instanceof RSAKeyGenParameterSpec)) {
+         throw new InvalidAlgorithmParameterException(
+            sprdfq.spr_u2156__u201C_/* $VF was: spr⅖“ */(
+               "a\u000fc\u000f|\u000be\u000bcN~\f{\u000br\u001a1\u0000~\u001a1\u000f1<B/Z\u000bh)t\u0000A\u000fc\u000f|\u000be\u000bc=a\u000br"
+            )
+         );
+      }
 
-    /*
-     * WARNING - void declaration
-     */
-    @Override
-    public void initialize(int n, SecureRandom secureRandom) {
-        void arg1;
-        void arg0;
-        void v0 = arg0;
-        this.cfr_renamed_1 = new sprzlk(cfr_renamed_4, (SecureRandom)arg1, (int)v0, sprfsj.cfr_renamed_9372((int)v0));
-        this.cfr_renamed_0.cfr_renamed_5536(this.cfr_renamed_1);
-    }
+      RSAKeyGenParameterSpec rsakeygenparameterspec = (RSAKeyGenParameterSpec)algorithmparameterspec;
+      this.spr_u2026_ = new sprzlk(
+         rsakeygenparameterspec.getPublicExponent(), securerandom, rsakeygenparameterspec.getKeysize(), sprfsj.spr_u2031__u233E_/* $VF was: spr‱⌾ */(2048)
+      );
+      this.spr_u2020_.spr_u253A_/* $VF was: spr┺ */(this.spr_u2026_);
+   }
 
-    @Override
-    public void initialize(AlgorithmParameterSpec arg0, SecureRandom arg1) throws InvalidAlgorithmParameterException {
-        if (!(arg0 instanceof RSAKeyGenParameterSpec)) {
-            throw new InvalidAlgorithmParameterException(sprdfq.cfr_renamed_9("a\u000fc\u000f|\u000be\u000bcN~\f{\u000br\u001a1\u0000~\u001a1\u000f1<B/Z\u000bh)t\u0000A\u000fc\u000f|\u000be\u000bc=a\u000br"));
-        }
-        RSAKeyGenParameterSpec rSAKeyGenParameterSpec = (RSAKeyGenParameterSpec)arg0;
-        this.cfr_renamed_1 = new sprzlk(rSAKeyGenParameterSpec.getPublicExponent(), arg1, rSAKeyGenParameterSpec.getKeysize(), sprfsj.cfr_renamed_9372(2048));
-        this.cfr_renamed_0.cfr_renamed_5536(this.cfr_renamed_1);
-    }
+   public sprbkj() {
+      this("RSA", spr_u201D_);
+   }
 
-    public sprbkj() {
-        this("RSA", cfr_renamed_3);
-    }
+   @Override
+   public KeyPair generateKeyPair() {
+      sprsil sprsil;
+      sprkik sprkik = (sprkik)(sprsil = this.spr_u2020_.spr_u2503_/* $VF was: spr┃ */()).spr_u2155_/* $VF was: spr⅕ */();
+      sprkhk sprkhk = (sprkhk)sprsil.spr_u252B_/* $VF was: spr┫ */();
+      return new KeyPair(new sprbjj(this.spr_u2018_, sprkik), new sprlnj(this.spr_u2018_, sprkhk));
+   }
 
-    @Override
-    public KeyPair generateKeyPair() {
-        sprsil sprsil2 = this.cfr_renamed_0.cfr_renamed_1223();
-        sprkik sprkik2 = (sprkik)sprsil2.cfr_renamed_1224();
-        sprkhk sprkhk2 = (sprkhk)sprsil2.cfr_renamed_1225();
-        return new KeyPair(new sprbjj(this.cfr_renamed_91, sprkik2), new sprlnj(this.cfr_renamed_91, sprkhk2));
-    }
+   public sprbkj(String s, sprddm sprddm) {
+      super(s);
+      this.spr_u2018_ = sprddm;
+      this.spr_u2020_ = new sprlwk();
+      this.spr_u2026_ = new sprzlk(spr_u2031_, sprybl.spr_u21C6__uFEFF__u2014_/* $VF was: spr⇆﻿— */(), 2048, sprfsj.spr_u2031__u233E_/* $VF was: spr‱⌾ */(2048));
+      this.spr_u2020_.spr_u253A_/* $VF was: spr┺ */(this.spr_u2026_);
+   }
 
-    public sprbkj(String arg0, sprddm arg1) {
-        super(arg0);
-        this.cfr_renamed_91 = arg1;
-        sprbkj sprbkj2 = this;
-        this.cfr_renamed_0 = new sprlwk();
-        sprbkj2.cfr_renamed_1 = new sprzlk(cfr_renamed_4, sprybl.cfr_renamed_2794(), 2048, sprfsj.cfr_renamed_9372(2048));
-        this.cfr_renamed_0.cfr_renamed_5536(this.cfr_renamed_1);
-    }
+   
+       public static /* synthetic */ sprddm spr_u2584__u2022_() {
+           return spr_u203C_;
+       }
 }
-

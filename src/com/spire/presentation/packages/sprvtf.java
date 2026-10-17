@@ -1,37 +1,31 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprkpk;
-import com.spire.presentation.packages.sprkyf;
-import com.spire.presentation.packages.sprptf;
-import com.spire.presentation.packages.sprpxe;
-import com.spire.presentation.packages.sprtpk;
-import com.spire.presentation.packages.sprwfl;
-
 public class sprvtf {
-    public static void cfr_renamed_6046(byte[] arg0, int arg1, long arg2, byte[] arg3, int arg4) {
-        sprwfl sprwfl2;
-        byte[] byArray = new byte[8];
-        sprwfl sprwfl3 = sprwfl2 = new sprwfl(12);
-        sprwfl3.cfr_renamed_5535(true, new sprkpk(new sprtpk(arg3, arg4, 32), byArray));
-        sprwfl3.cfr_renamed_505(arg0, arg1, (int)arg2, arg0, arg1);
-    }
+   public static void spr_u257F__u2242_/* $VF was: spr╿≂ */(byte[] abyte, int i, long j, byte[] abyte1, int k) {
+      byte[] abyte3 = new byte[8];
+      boolean flag = true;
+      byte[] abyte2 = abyte3;
+      sprwfl sprwfl = new sprwfl(12);
+      boolean flag1 = true;
+      sprwfl.spr_u25A8__uFEFF__u2014_/* $VF was: spr▨﻿— */(true, new sprkpk(new sprtpk(abyte1, k, 32), abyte2));
+      sprwfl.spr_u257E__uFEFF__u2014_/* $VF was: spr╾﻿— */(abyte, i, (int)j, abyte, i);
+   }
 
-    public static void cfr_renamed_6056(sprptf arg0, byte[] arg1, int arg2, byte[] arg3, sprkyf arg4) {
-        int n;
-        byte[] byArray = new byte[40];
-        int n2 = n = 0;
-        while (n2 < 32) {
-            int n3 = n++;
-            byArray[n3] = arg3[n3];
-            n2 = n;
-        }
-        long l = arg4.cfr_renamed_2;
-        l |= arg4.cfr_renamed_3 << 4;
-        sprpxe.cfr_renamed_444(l |= arg4.cfr_renamed_4 << 59, byArray, 32);
-        arg0.cfr_renamed_6064(arg1, arg2, byArray, byArray.length);
-    }
+   public static void spr_uFE3C__u2243_/* $VF was: spr︼≃ */(sprptf sprptf, byte[] abyte, int i, byte[] abyte1, sprkyf sprkyf) {
+      byte[] abyte3 = new byte[40];
+      byte b0 = 1;
+      byte[] abyte2 = abyte3;
+
+      int k;
+      for (int l = k = 0; l < 32; l = k) {
+         int i1 = k;
+         b0 = abyte1[k];
+         k++;
+         abyte2[i1] = b0;
+      }
+
+      long j;
+      sprpxe.spr_u233E__u2021_/* $VF was: spr⌾‡ */((j = sprkyf.spr_u203C_) | sprkyf.spr_u201D_ << 4 | sprkyf.spr_u2031_ << 59, abyte2, 32);
+      sprptf.spr_u2591__u2242_/* $VF was: spr░≂ */(abyte, i, abyte2, abyte2.length);
+   }
 }
-

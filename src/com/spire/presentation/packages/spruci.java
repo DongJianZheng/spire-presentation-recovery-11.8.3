@@ -1,46 +1,53 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprgji;
 import java.security.AccessController;
 
 public class spruci {
-    public static String cfr_renamed_9(String s) {
-        int n = s.length();
-        int n2 = n - 1;
-        char[] cArray = new char[n];
-        int n3 = 5 << 4 ^ 3 << 1;
-        int cfr_ignored_0 = 4 << 3 ^ 3;
-        int n4 = n2;
-        int n5 = 3 ^ 5;
-        while (n4 >= 0) {
-            int n6 = n2--;
-            cArray[n6] = (char)(s.charAt(n6) ^ n5);
-            if (n2 < 0) break;
-            int n7 = n2--;
-            cArray[n7] = (char)(s.charAt(n7) ^ n3);
-            n4 = n2;
-        }
-        return new String(cArray);
-    }
+   public static String spr_u2156__u201C_/* $VF was: spr⅖“ */(String s) {
+      int j1 = 4 << 3 ^ 3;
+      int k1 = 3 ^ 5;
+      int l1 = 5 << 4 ^ 3 << 1;
+      int i2 = s.length();
+      char[] achar1 = new char[i2];
+      boolean flag = true;
+      int j;
+      int l = j = i2 - 1;
+      char[] achar = achar1;
+      int k = l1;
+      j1 = l;
+      int i = k1;
 
-    /*
-     * WARNING - Removed back jump from a try to a catch block - possible behaviour change.
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    public static Class cfr_renamed_5727(Class arg0, String arg1) {
-        try {
-            ClassLoader classLoader = arg0.getClassLoader();
-            if (classLoader == null) return (Class)AccessController.doPrivileged(new sprgji(arg1));
-            return classLoader.loadClass(arg1);
-        }
-        catch (ClassNotFoundException classNotFoundException) {
-            return null;
-        }
-    }
+      while (j1 >= 0) {
+         k1 = j;
+         int i1 = s.charAt(j);
+         j--;
+         achar[k1] = (char)(i1 ^ i);
+         if (j < 0) {
+            break;
+         }
+
+         i1 = j--;
+         achar[i1] = (char)(s.charAt(i1) ^ k);
+         j1 = j;
+      }
+
+      return new String(achar);
+   }
+
+   public static java.lang.Class spr_u2023__u222F_(java.lang.Class arg0, java.lang.String arg1) {
+      try {
+         java.lang.ClassLoader recoveredValue0 = ((java.lang.Class)(arg0)).getClassLoader();
+         java.lang.ClassLoader recoveredValue1 = recoveredValue0;
+         if (!(recoveredValue0 == null)) {
+            java.lang.Class recoveredValue2 = ((java.lang.ClassLoader)(recoveredValue1)).loadClass((java.lang.String)(arg1));
+            return (java.lang.Class)(recoveredValue2);
+         }
+         com.spire.presentation.packages.sprgji recoveredValue4 = new com.spire.presentation.packages.sprgji((java.lang.String)(arg1));
+         java.lang.Object recoveredValue5 = java.security.AccessController.doPrivileged((java.security.PrivilegedAction)(recoveredValue4));
+         java.lang.Class recoveredValue6 = (java.lang.Class)((java.lang.Object)(recoveredValue5));
+         return (java.lang.Class)(recoveredValue6);
+      } catch (java.lang.ClassNotFoundException recoveredValue7) {
+         return (java.lang.Class)(null);
+      }
+   }
 }
-

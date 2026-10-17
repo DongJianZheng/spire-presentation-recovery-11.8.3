@@ -1,25 +1,20 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
 import java.security.spec.AlgorithmParameterSpec;
 
-public class spryma
-implements AlgorithmParameterSpec {
-    public static final String cfr_renamed_3 = "SHA256";
-    private String cfr_renamed_4;
+public class spryma implements AlgorithmParameterSpec {
+   public static final String spr_u201D_ = "SHA256";
+   private String spr_u2031_;
 
-    public String cfr_renamed_1156() {
-        return this.cfr_renamed_4;
-    }
+   public String spr_u2518__u2046_/* $VF was: spr┘⁆ */() {
+      return this.spr_u2031_;
+   }
 
-    public spryma() {
-        this(cfr_renamed_3);
-    }
+   public spryma() {
+      this("SHA256");
+   }
 
-    public spryma(String string) {
-        this.cfr_renamed_4 = string;
-    }
+   public spryma(String s) {
+      this.spr_u2031_ = s;
+   }
 }
-

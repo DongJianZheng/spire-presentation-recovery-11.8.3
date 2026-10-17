@@ -1,29 +1,25 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
 public abstract class sprlog {
-    public abstract short cfr_renamed_7147(short var1, short var2);
+   public abstract short spr_u3020__u2247_/* $VF was: spr〠≇ */(short short1, short short2);
 
-    public abstract int cfr_renamed_7143(short var1);
+   public abstract int spr_u257F__u2247_/* $VF was: spr╿≇ */(short short1);
 
-    public abstract short cfr_renamed_7146(short var1);
+   public abstract short spr_u2540__u2247_/* $VF was: spr╀≇ */(short short1);
 
-    public final short cfr_renamed_7149(short arg0) {
-        return (short)(arg0 - 1 >> 31);
-    }
+   public final short spr_u2517__u2247_/* $VF was: spr┗≇ */(short i) {
+      return (short)(i - 1 >> 31);
+   }
 
-    public abstract void cfr_renamed_7139(int var1, int[] var2, short[] var3, short[] var4, short[] var5, int[] var6);
+   public abstract void spr_u2535__u2328_/* $VF was: spr┵⌨ */(int i, int[] aint, short[] ashort, short[] ashort1, short[] ashort2, int[] aint1);
 
-    public abstract short cfr_renamed_7135(short var1, short var2);
+   public abstract short spr_u2444__u2328_/* $VF was: spr⑄⌨ */(short short1, short short2);
 
-    public abstract short cfr_renamed_7148(short var1);
+   public abstract short spr_u2529__u2328_/* $VF was: spr┩⌨ */(short short1);
 
-    public abstract short cfr_renamed_7142(int var1);
+   public abstract short spr_u2524__u2247_/* $VF was: spr┤≇ */(int i);
 
-    public abstract int cfr_renamed_7140(short var1, short var2);
+   public abstract int spr_u00A7__u2328_/* $VF was: spr§⌨ */(short short1, short short2);
 
-    public abstract void cfr_renamed_7145(int var1, int[] var2, short[] var3, short[] var4, int[] var5);
+   public abstract void spr_u2440__u2328_/* $VF was: spr⑀⌨ */(int i, int[] aint, short[] ashort, short[] ashort1, int[] aint1);
 }
-

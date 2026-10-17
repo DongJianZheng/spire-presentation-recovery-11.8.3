@@ -1,160 +1,145 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprhd;
-import com.spire.presentation.packages.sprktm;
-import com.spire.presentation.packages.sproze;
-import com.spire.presentation.packages.sprpwz;
-import com.spire.presentation.packages.sprrdm;
-import com.spire.presentation.packages.sprrvl;
 import java.io.IOException;
 import java.math.BigInteger;
 import java.security.cert.CRL;
 import java.security.cert.X509CRL;
 import java.security.cert.X509CRLSelector;
 
-public class sprwng
-extends X509CRLSelector
-implements sprhd {
-    private boolean cfr_renamed_0;
-    private boolean cfr_renamed_1;
-    private byte[] cfr_renamed_2;
-    private BigInteger cfr_renamed_3;
-    private boolean cfr_renamed_4;
+public class sprwng extends X509CRLSelector implements sprhd {
+   private boolean spr_u2020_;
+   private boolean spr_u2026_ = false;
+   private byte[] spr_u203C_;
+   private BigInteger spr_u201D_;
+   private boolean spr_u2031_;
 
-    public void cfr_renamed_166(boolean arg0) {
-        this.cfr_renamed_4 = arg0;
-    }
+   public void spr_u25A2__u201C_/* $VF was: spr▢“ */(boolean i) {
+      this.spr_u2031_ = (boolean)i;
+   }
 
-    public boolean cfr_renamed_170() {
-        return this.cfr_renamed_4;
-    }
+   public boolean spr_u06E9__u201C_/* $VF was: spr۩“ */() {
+      return this.spr_u2031_;
+   }
 
-    /*
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    public static sprwng cfr_renamed_168(X509CRLSelector arg0) {
-        sprwng sprwng2;
-        if (arg0 == null) {
-            throw new IllegalArgumentException(sprpwz.cfr_renamed_9(">\u00023\r2\u0017}\u0000/\u0006<\u00178C;\u00112\u000e}\r(\u000f1C.\u00061\u0006>\u00172\u0011"));
-        }
-        sprwng sprwng3 = sprwng2 = new sprwng();
-        sprwng3.setCertificateChecking(arg0.getCertificateChecking());
-        sprwng3.setDateAndTime(arg0.getDateAndTime());
-        try {
-            sprwng2.setIssuerNames(arg0.getIssuerNames());
-        }
-        catch (IOException iOException) {
-            throw new IllegalArgumentException(iOException.getMessage());
-        }
-        sprwng2.setIssuers(arg0.getIssuers());
-        sprwng sprwng4 = sprwng2;
-        sprwng4.setMaxCRLNumber(arg0.getMaxCRL());
-        sprwng4.setMinCRLNumber(arg0.getMinCRL());
-        return sprwng4;
-    }
+   public static sprwng spr_u2553__u201C_/* $VF was: spr╓“ */(X509CRLSelector x509crlselector) {
+      if (x509crlselector == null) {
+         throw new IllegalArgumentException(
+            sprpwz.spr_u2156__u201C_/* $VF was: spr⅖“ */(">\u00023\r2\u0017}\u0000/\u0006<\u00178C;\u00112\u000e}\r(\u000f1C.\u00061\u0006>\u00172\u0011")
+         );
+      }
 
-    public sprwng() {
-        sprwng sprwng2 = this;
-        sprwng sprwng3 = this;
-        this.cfr_renamed_1 = false;
-        sprwng3.cfr_renamed_0 = false;
-        sprwng3.cfr_renamed_3 = null;
-        sprwng2.cfr_renamed_2 = null;
-        sprwng2.cfr_renamed_4 = false;
-    }
+      sprwng sprwng = new sprwng();
+      sprwng.setCertificateChecking(x509crlselector.getCertificateChecking());
+      sprwng.setDateAndTime(x509crlselector.getDateAndTime());
 
-    public void cfr_renamed_167(boolean arg0) {
-        this.cfr_renamed_0 = arg0;
-    }
+      try {
+         sprwng.setIssuerNames(x509crlselector.getIssuerNames());
+      } catch (IOException ioexception) {
+         throw new IllegalArgumentException(ioexception.getMessage());
+      }
 
-    @Override
-    public Object clone() {
-        sprwng sprwng2 = sprwng.cfr_renamed_168(this);
-        sprwng sprwng3 = this;
-        sprwng sprwng4 = sprwng2;
-        sprwng4.cfr_renamed_1 = this.cfr_renamed_1;
-        sprwng4.cfr_renamed_0 = this.cfr_renamed_0;
-        sprwng2.cfr_renamed_3 = sprwng3.cfr_renamed_3;
-        sprwng2.cfr_renamed_4 = sprwng3.cfr_renamed_4;
-        sprwng2.cfr_renamed_2 = sproze.cfr_renamed_158(this.cfr_renamed_2);
-        return sprwng2;
-    }
+      sprwng.setIssuers(x509crlselector.getIssuers());
+      sprwng.setMaxCRLNumber(x509crlselector.getMaxCRL());
+      sprwng.setMinCRLNumber(x509crlselector.getMinCRL());
+      return sprwng;
+   }
 
-    public void cfr_renamed_169(boolean arg0) {
-        this.cfr_renamed_1 = arg0;
-    }
+   public sprwng() {
+      this.spr_u2020_ = false;
+      this.spr_u201D_ = null;
+      this.spr_u203C_ = null;
+      this.spr_u2031_ = false;
+   }
 
-    public BigInteger cfr_renamed_165() {
-        return this.cfr_renamed_3;
-    }
+   public void spr_u2524__u201C_/* $VF was: spr┤“ */(boolean i) {
+      this.spr_u2020_ = (boolean)i;
+   }
 
-    public boolean cfr_renamed_161() {
-        return this.cfr_renamed_0;
-    }
+   @Override
+   public Object clone() {
+      sprwng sprwng = spr_u2553__u201C_/* $VF was: spr╓“ */(this);
+      sprwng.spr_u2026_ = this.spr_u2026_;
+      sprwng.spr_u2020_ = this.spr_u2020_;
+      sprwng.spr_u201D_ = this.spr_u201D_;
+      sprwng.spr_u2031_ = this.spr_u2031_;
+      sprwng.spr_u203C_ = sproze.spr_u2592__u201D_/* $VF was: spr▒” */(this.spr_u203C_);
+      return sprwng;
+   }
 
-    public byte[] cfr_renamed_171() {
-        return sproze.cfr_renamed_158(this.cfr_renamed_2);
-    }
+   public void spr_u2013__u201C_/* $VF was: spr–“ */(boolean i) {
+      this.spr_u2026_ = (boolean)i;
+   }
 
-    public boolean cfr_renamed_159() {
-        return this.cfr_renamed_1;
-    }
+   public BigInteger spr_u3004__u201C_/* $VF was: spr〄“ */() {
+      return this.spr_u201D_;
+   }
 
-    /*
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    public boolean cfr_renamed_132(Object arg0) {
-        byte[] byArray;
-        if (!(arg0 instanceof X509CRL)) {
-            return false;
-        }
-        X509CRL x509CRL = (X509CRL)arg0;
-        sprktm sprktm2 = null;
-        try {
-            byArray = x509CRL.getExtensionValue(sprrdm.cfr_renamed_4.cfr_renamed_19());
-            if (byArray != null) {
-                sprktm2 = sprktm.cfr_renamed_23(sprrvl.cfr_renamed_7291(byArray));
+   public boolean spr_u25A8__u201C_/* $VF was: spr▨“ */() {
+      return this.spr_u2020_;
+   }
+
+   public byte[] spr_u201D__u201D_/* $VF was: spr”” */() {
+      return sproze.spr_u2592__u201D_/* $VF was: spr▒” */(this.spr_u203C_);
+   }
+
+   public boolean spr_u2583__u201C_/* $VF was: spr▃“ */() {
+      return this.spr_u2026_;
+   }
+
+   @Override
+   public boolean spr_u2021_/* $VF was: spr‡ */(Object object) {
+      if (!(object instanceof X509CRL)) {
+         return false;
+      }
+
+      X509CRL x509crl = (X509CRL)object;
+      sprktm sprktm = null;
+
+      try {
+         byte[] abyte;
+         if ((abyte = x509crl.getExtensionValue(sprrdm.spr_u2031_.spr_u2539__u2018_/* $VF was: spr┹‘ */())) != null) {
+            sprktm = sprktm.spr_u2531__u201C_/* $VF was: spr┱“ */(sprrvl.spr_u222D__u2476_/* $VF was: spr∭⑶ */(abyte));
+         }
+      } catch (Exception exception) {
+         return false;
+      }
+
+      if (this.spr_u2583__u201C_/* $VF was: spr▃“ */() && sprktm == null) {
+         return false;
+      }
+
+      if (this.spr_u25A8__u201C_/* $VF was: spr▨“ */() && sprktm != null) {
+         return false;
+      }
+
+      if (sprktm != null && this.spr_u201D_ != null && sprktm.spr_u322C__u20DD__u21C6_/* $VF was: spr㈬⃝⇆ */().compareTo(this.spr_u201D_) == 1) {
+         return false;
+      }
+
+      if (this.spr_u2031_) {
+         byte[] abyte1 = x509crl.getExtensionValue(sprrdm.spr_uFE3B_.spr_u2539__u2018_/* $VF was: spr┹‘ */());
+         if (this.spr_u203C_ == null) {
+            if (abyte1 != null) {
+               return false;
             }
-        }
-        catch (Exception exception) {
+         } else if (!sproze.spr_u2520__u201D_/* $VF was: spr┠” */(abyte1, this.spr_u203C_)) {
             return false;
-        }
-        if (this.cfr_renamed_159() && sprktm2 == null) {
-            return false;
-        }
-        if (this.cfr_renamed_161() && sprktm2 != null) {
-            return false;
-        }
-        if (sprktm2 != null && this.cfr_renamed_3 != null && sprktm2.cfr_renamed_162().compareTo(this.cfr_renamed_3) == 1) {
-            return false;
-        }
-        if (this.cfr_renamed_4) {
-            byArray = x509CRL.getExtensionValue(sprrdm.cfr_renamed_96.cfr_renamed_19());
-            if (this.cfr_renamed_2 == null ? byArray != null : !sproze.cfr_renamed_92(byArray, this.cfr_renamed_2)) {
-                return false;
-            }
-        }
-        return super.match((X509CRL)arg0);
-    }
+         }
+      }
 
-    public void cfr_renamed_164(BigInteger arg0) {
-        this.cfr_renamed_3 = arg0;
-    }
+      return super.match((X509CRL)object);
+   }
 
-    @Override
-    public boolean match(CRL arg0) {
-        return this.cfr_renamed_132(arg0);
-    }
+   public void spr_u250A__u201C_/* $VF was: spr┊“ */(BigInteger biginteger) {
+      this.spr_u201D_ = biginteger;
+   }
 
-    public void cfr_renamed_157(byte[] arg0) {
-        this.cfr_renamed_2 = sproze.cfr_renamed_158(arg0);
-    }
+   @Override
+   public boolean match(CRL crl) {
+      return this.spr_u2021_/* $VF was: spr‡ */(crl);
+   }
+
+   public void spr_u201D__u201C_/* $VF was: spr”“ */(byte[] abyte) {
+      this.spr_u203C_ = sproze.spr_u2592__u201D_/* $VF was: spr▒” */(abyte);
+   }
 }
-

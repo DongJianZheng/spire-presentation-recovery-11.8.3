@@ -1,27 +1,18 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprfhh;
-import com.spire.presentation.packages.spril;
-import com.spire.presentation.packages.sprkg;
 import java.io.IOException;
 import java.io.InputStream;
 
-public class sprygh
-implements spril,
-sprkg {
-    public static final sprygh cfr_renamed_4 = new sprygh();
+public class sprygh implements spril, sprkg {
+   public static final sprygh spr_u2031_ = new sprygh();
 
-    @Override
-    public spril cfr_renamed_8510(int arg0) throws IOException {
-        return this;
-    }
+   @Override
+   public spril spr_u215E__uFEFF__u2014_/* $VF was: spr⅞﻿— */(int i) throws IOException {
+      return this;
+   }
 
-    @Override
-    public InputStream cfr_renamed_8512(sprfhh arg0, InputStream arg1) throws IOException {
-        return arg1;
-    }
+   @Override
+   public InputStream spr_u2018__u00AC_/* $VF was: spr‘¬ */(sprfhh sprfhh, InputStream inputstream) throws IOException {
+      return inputstream;
+   }
 }
-

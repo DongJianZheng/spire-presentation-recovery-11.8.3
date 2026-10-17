@@ -1,53 +1,50 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprmal;
-import com.spire.presentation.packages.sprot;
+public class sprark implements sprot {
+   private long[][] spr_u2031_;
 
-public class sprark
-implements sprot {
-    private long[][] cfr_renamed_4;
+   @Override
+   public void spr_u2157__u2013_/* $VF was: spr⅗– */(long[] along) {
+      long[] along1;
+      if (this.spr_u2031_ == null) {
+         this.spr_u2031_ = new long[256][8];
+         along1 = along;
+      } else {
+         if (sprmal.spr_u2516__u2447_/* $VF was: spr┖⑇ */(along, this.spr_u2031_[1])) {
+            return;
+         }
 
-    @Override
-    public void cfr_renamed_10014(long[] arg0) {
-        int n;
-        long[] lArray;
-        if (this.cfr_renamed_4 == null) {
-            this.cfr_renamed_4 = new long[256][8];
-            lArray = arg0;
-        } else {
-            if (sprmal.cfr_renamed_10021(arg0, this.cfr_renamed_4[1])) {
-                return;
-            }
-            lArray = arg0;
-        }
-        sprmal.cfr_renamed_7203(lArray, this.cfr_renamed_4[1]);
-        int n2 = n = 2;
-        while (n2 < 256) {
-            sprark sprark2 = this;
-            sprmal.cfr_renamed_10022(this.cfr_renamed_4[n >> 1], sprark2.cfr_renamed_4[n]);
-            long[] lArray2 = sprark2.cfr_renamed_4[n];
-            int n3 = n + 1;
-            sprmal.cfr_renamed_7206(lArray2, this.cfr_renamed_4[1], this.cfr_renamed_4[n3]);
-            n2 = n += 2;
-        }
-    }
+         along1 = along;
+      }
 
-    @Override
-    public void cfr_renamed_10019(long[] arg0) {
-        int n;
-        long[] lArray = new long[8];
-        sprmal.cfr_renamed_7203(this.cfr_renamed_4[(int)(arg0[7] >>> 56) & 0xFF], lArray);
-        int n2 = n = 62;
-        while (n2 >= 0) {
-            sprmal.cfr_renamed_10020(lArray, lArray);
-            long[] lArray2 = this.cfr_renamed_4[(int)(arg0[n >>> 3] >>> ((n & 7) << 3)) & 0xFF];
-            sprmal.cfr_renamed_7206(lArray2, lArray, lArray);
-            n2 = --n;
-        }
-        sprmal.cfr_renamed_7203(lArray, arg0);
-    }
+      sprmal.spr_u2046__u2326_/* $VF was: spr⁆⌦ */(along1, this.spr_u2031_[1]);
+
+      byte b0;
+      for (byte b1 = b0 = 2; b1 < 256; b1 = b0) {
+         sprmal.spr_u2042__u2449_/* $VF was: spr⁂⑉ */(this.spr_u2031_[b0 >> 1], this.spr_u2031_[b0]);
+         along1 = this.spr_u2031_[b0];
+         long[] along2 = this.spr_u2031_[1];
+         int i = b0 + 1;
+         b0 += 2;
+         sprmal.spr_u258B__u2327_/* $VF was: spr▋⌧ */(along1, along2, this.spr_u2031_[i]);
+      }
+   }
+
+   @Override
+   public void spr_u00B6__u00AC_/* $VF was: spr¶¬ */(long[] along) {
+      long[] along2 = new long[8];
+      boolean flag = true;
+      long[] along1 = along2;
+      int j = 62;
+      sprmal.spr_u2046__u2326_/* $VF was: spr⁆⌦ */(this.spr_u2031_[(int)(along[7] >>> 56) & 0xFF], along1);
+
+      for (int i = 62; j >= 0; j = i) {
+         sprmal.spr_u2582__u2447_/* $VF was: spr▂⑇ */(along1, along1);
+         along2 = this.spr_u2031_[(int)(along[i >>> 3] >>> ((i & 7) << 3)) & 0xFF];
+         i--;
+         sprmal.spr_u258B__u2327_/* $VF was: spr▋⌧ */(along2, along1, along1);
+      }
+
+      sprmal.spr_u2046__u2326_/* $VF was: spr⁆⌦ */(along1, along);
+   }
 }
-

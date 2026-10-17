@@ -1,55 +1,36 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprae;
-import com.spire.presentation.packages.sprba;
-import com.spire.presentation.packages.sprdg;
-import com.spire.presentation.packages.sprije;
-import com.spire.presentation.packages.spriwa;
-import com.spire.presentation.packages.sprji;
-import com.spire.presentation.packages.sprm;
-import com.spire.presentation.packages.sprtzd;
 import java.util.Collections;
 import java.util.HashMap;
 import java.util.Map;
 
-public class sprsya
-implements sprba {
-    public static final sprba cfr_renamed_3 = new sprsya();
-    private static final Map cfr_renamed_4;
+public class sprsya implements sprba {
+   public static final sprba spr_u201D_ = new sprsya();
+   private static final Map spr_u2031_;
 
-    @Override
-    public int cfr_renamed_1513(sprtzd arg0) {
-        Integer n = (Integer)cfr_renamed_4.get(arg0);
-        if (n != null) {
-            return n;
-        }
-        return -1;
-    }
+   @Override
+   public int spr_u251D_/* $VF was: spr┝ */(sprtzd sprtzd) {
+      Integer integer;
+      return (integer = (Integer)spr_u2031_.get(sprtzd)) != null ? integer : -1;
+   }
 
-    @Override
-    public int cfr_renamed_1497(sprije arg0) {
-        int n = this.cfr_renamed_1513(arg0.cfr_renamed_593());
-        if (n > 0) {
-            return n;
-        }
-        return -1;
-    }
+   @Override
+   public int spr_u250E_/* $VF was: spr┎ */(sprije sprije) {
+      int i;
+      return (i = this.spr_u251D_/* $VF was: spr┝ */(sprije.spr_u250F_/* $VF was: spr┏ */())) > 0 ? i : -1;
+   }
 
-    static {
-        HashMap<sprtzd, Integer> hashMap = new HashMap<sprtzd, Integer>();
-        hashMap.put(new sprtzd("1.2.840.113533.7.66.10"), spriwa.cfr_renamed_279(128));
-        hashMap.put(sprm.cfr_renamed_1262, spriwa.cfr_renamed_279(192));
-        hashMap.put(sprdg.cfr_renamed_287, spriwa.cfr_renamed_279(128));
-        hashMap.put(sprdg.cfr_renamed_152, spriwa.cfr_renamed_279(192));
-        hashMap.put(sprdg.cfr_renamed_102, spriwa.cfr_renamed_279(256));
-        hashMap.put(sprae.cfr_renamed_3, spriwa.cfr_renamed_279(128));
-        hashMap.put(sprae.cfr_renamed_1, spriwa.cfr_renamed_279(192));
-        hashMap.put(sprae.cfr_renamed_2, spriwa.cfr_renamed_279(256));
-        hashMap.put(sprji.cfr_renamed_112, spriwa.cfr_renamed_279(256));
-        cfr_renamed_4 = Collections.unmodifiableMap(hashMap);
-    }
+   static {
+      HashMap hashmap = new HashMap();
+      hashmap.put(new sprtzd("1.2.840.113533.7.66.10"), spriwa.spr_u2449__u201D_/* $VF was: spr⑉” */(128));
+      hashmap.put(sprm.spr_u246B_, spriwa.spr_u2449__u201D_/* $VF was: spr⑉” */(192));
+      hashmap.put(sprdg.spr_u224C_, spriwa.spr_u2449__u201D_/* $VF was: spr⑉” */(128));
+      hashmap.put(sprdg.spr_u2019_, spriwa.spr_u2449__u201D_/* $VF was: spr⑉” */(192));
+      hashmap.put(sprdg.spr_u2022_, spriwa.spr_u2449__u201D_/* $VF was: spr⑉” */(256));
+      hashmap.put(sprae.spr_u201D_, spriwa.spr_u2449__u201D_/* $VF was: spr⑉” */(128));
+      hashmap.put(sprae.spr_u2026_, spriwa.spr_u2449__u201D_/* $VF was: spr⑉” */(192));
+      hashmap.put(sprae.spr_u203C_, spriwa.spr_u2449__u201D_/* $VF was: spr⑉” */(256));
+      hashmap.put(sprji.spr_u00B6_, spriwa.spr_u2449__u201D_/* $VF was: spr⑉” */(256));
+      spr_u2031_ = Collections.unmodifiableMap(hashmap);
+   }
 }
-

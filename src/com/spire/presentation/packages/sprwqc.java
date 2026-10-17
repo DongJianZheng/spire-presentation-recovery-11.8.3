@@ -1,15 +1,5 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.spremc;
-import com.spire.presentation.packages.sprh;
-import com.spire.presentation.packages.sprhsd;
-import com.spire.presentation.packages.sprlc;
-import com.spire.presentation.packages.sprmtc;
-import com.spire.presentation.packages.sprwzc;
-import com.spire.presentation.packages.sprzofa;
 import java.security.InvalidKeyException;
 import java.security.PrivateKey;
 import java.security.PublicKey;
@@ -19,94 +9,96 @@ import java.security.interfaces.RSAPrivateKey;
 import java.security.interfaces.RSAPublicKey;
 import java.security.spec.AlgorithmParameterSpec;
 
-public class sprwqc
-extends SignatureSpi {
-    private sprwzc cfr_renamed_4;
+public class sprwqc extends SignatureSpi {
+   private sprwzc spr_u2031_;
 
-    @Override
-    public void engineInitSign(PrivateKey arg0) throws InvalidKeyException {
-        sprmtc sprmtc2 = spremc.cfr_renamed_2477((RSAPrivateKey)arg0);
-        this.cfr_renamed_4.cfr_renamed_1217(true, sprmtc2);
-    }
+   @Override
+   public void engineInitSign(PrivateKey privatekey) throws InvalidKeyException {
+      sprmtc sprmtc = spremc.spr_u25D1__u2031_/* $VF was: spr◑‱ */((RSAPrivateKey)privatekey);
+      this.spr_u2031_.spr_u2510_/* $VF was: spr┐ */(true, sprmtc);
+   }
 
-    @Override
-    public void engineUpdate(byte[] arg0, int arg1, int arg2) throws SignatureException {
-        this.cfr_renamed_4.cfr_renamed_1197(arg0, arg1, arg2);
-    }
+   @Override
+   public void engineUpdate(byte[] abyte, int i, int j) throws SignatureException {
+      this.spr_u2031_.spr_u2449_/* $VF was: spr⑉ */(abyte, i, j);
+   }
 
-    @Override
-    public void engineSetParameter(String arg0, Object arg1) {
-        throw new UnsupportedOperationException(sprhsd.cfr_renamed_9("98;?23\u000f3(\u0006=$=;9\"9$|#2%)&,9.\"92"));
-    }
+   /** @deprecated */
+   @Override
+   public void engineSetParameter(String s, Object object) {
+      throw new UnsupportedOperationException(sprhsd.spr_u2156__u201C_/* $VF was: spr⅖“ */("98;?23\u000f3(\u0006=$=;9\"9$|#2%)&,9.\"92"));
+   }
 
-    @Override
-    public Object engineGetParameter(String arg0) {
-        throw new UnsupportedOperationException(sprzofa.cfr_renamed_9("\u0017\u007f\u0015x\u001ct!t\u0006A\u0013c\u0013|\u0017e\u0017cRd\u001cb\u0007a\u0002~\u0000e\u0017u"));
-    }
+   /** @deprecated */
+   @Override
+   public Object engineGetParameter(String s) {
+      throw new UnsupportedOperationException(
+         sprzofa.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u0017\u007f\u0015x\u001ct!t\u0006A\u0013c\u0013|\u0017e\u0017cRd\u001cb\u0007a\u0002~\u0000e\u0017u")
+      );
+   }
 
-    /*
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    @Override
-    public byte[] engineSign() throws SignatureException {
-        try {
-            return this.cfr_renamed_4.cfr_renamed_1329();
-        }
-        catch (Exception exception) {
-            throw new SignatureException(exception.toString());
-        }
-    }
+   @Override
+   public byte[] engineSign() throws SignatureException {
+      try {
+         return this.spr_u2031_.spr_u2511_/* $VF was: spr┑ */();
+      } catch (Exception exception) {
+         throw new SignatureException(exception.toString());
+      }
+   }
 
-    @Override
-    public void engineInitVerify(PublicKey arg0) throws InvalidKeyException {
-        sprmtc sprmtc2 = spremc.cfr_renamed_2476((RSAPublicKey)arg0);
-        this.cfr_renamed_4.cfr_renamed_1217(false, sprmtc2);
-    }
+   @Override
+   public void engineInitVerify(PublicKey publickey) throws InvalidKeyException {
+      sprmtc sprmtc = spremc.spr_u233A__u2022_/* $VF was: spr⌺• */((RSAPublicKey)publickey);
+      this.spr_u2031_.spr_u2510_/* $VF was: spr┐ */(false, sprmtc);
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprwqc(sprlc sprlc2, sprh sprh2) {
-        void arg0;
-        void arg1;
-        sprwqc sprwqc2 = this;
-        sprwqc2.cfr_renamed_4 = new sprwzc((sprh)arg1, (sprlc)arg0, true);
-    }
+   public sprwqc(sprlc sprlc, sprh sprh) {
+      this.spr_u2031_ = new sprwzc(sprh, sprlc, true);
+   }
 
-    @Override
-    public void engineSetParameter(AlgorithmParameterSpec arg0) {
-        throw new UnsupportedOperationException(sprhsd.cfr_renamed_9("98;?23\u000f3(\u0006=$=;9\"9$|#2%)&,9.\"92"));
-    }
+   @Override
+   public void engineSetParameter(AlgorithmParameterSpec algorithmparameterspec) {
+      throw new UnsupportedOperationException(sprhsd.spr_u2156__u201C_/* $VF was: spr⅖“ */("98;?23\u000f3(\u0006=$=;9\"9$|#2%)&,9.\"92"));
+   }
 
-    @Override
-    public boolean engineVerify(byte[] arg0) throws SignatureException {
-        return this.cfr_renamed_4.cfr_renamed_1328(arg0);
-    }
+   @Override
+   public boolean engineVerify(byte[] abyte) throws SignatureException {
+      return this.spr_u2031_.spr_u2505_/* $VF was: spr┅ */(abyte);
+   }
 
-    @Override
-    public void engineUpdate(byte arg0) throws SignatureException {
-        this.cfr_renamed_4.cfr_renamed_1221(arg0);
-    }
+   @Override
+   public void engineUpdate(byte i) throws SignatureException {
+      this.spr_u2031_.spr_u244A_/* $VF was: spr⑊ */((byte)i);
+   }
 
-    public static String cfr_renamed_9(String s) {
-        int n = s.length();
-        int n2 = n - 1;
-        char[] cArray = new char[n];
-        int n3 = 5 << 3 ^ 1;
-        int cfr_ignored_0 = (2 ^ 5) << 4 ^ 3 << 1;
-        int n4 = n2;
-        int n5 = 3 ^ 5;
-        while (n4 >= 0) {
-            int n6 = n2--;
-            cArray[n6] = (char)(s.charAt(n6) ^ n5);
-            if (n2 < 0) break;
-            int n7 = n2--;
-            cArray[n7] = (char)(s.charAt(n7) ^ n3);
-            n4 = n2;
-        }
-        return new String(cArray);
-    }
+   public static String spr_u2156__u201C_/* $VF was: spr⅖“ */(String s) {
+      int k1 = 3 ^ 5;
+      int l1 = (2 ^ 5) << 4 ^ 3 << 1;
+      int i2 = 5 << 3 ^ 1;
+      int j2 = s.length();
+      char[] achar1 = new char[j2];
+      boolean flag = true;
+      int j;
+      int i1 = j = j2 - 1;
+      char[] achar = achar1;
+      int k = i2;
+      int l = i1;
+      int i = k1;
+
+      while (l >= 0) {
+         l1 = j;
+         int j1 = s.charAt(j);
+         j--;
+         achar[l1] = (char)(j1 ^ i);
+         if (j < 0) {
+            break;
+         }
+
+         j1 = j--;
+         achar[j1] = (char)(s.charAt(j1) ^ k);
+         l = j;
+      }
+
+      return new String(achar);
+   }
 }
-

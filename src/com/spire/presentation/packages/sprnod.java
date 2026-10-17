@@ -1,21 +1,13 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprsrd;
-import com.spire.presentation.packages.sprvvd;
-import com.spire.presentation.packages.sprzud;
 import java.security.cert.X509CertSelector;
 
-public class sprnod
-extends sprvvd {
-    public X509CertSelector cfr_renamed_4069(sprzud arg0) {
-        return this.cfr_renamed_4070(arg0.cfr_renamed_102(), arg0.cfr_renamed_114(), arg0.cfr_renamed_3955());
-    }
+public class sprnod extends sprvvd {
+   public X509CertSelector spr_u2511__u21A0_/* $VF was: spr┑↠ */(sprzud sprzud) {
+      return this.spr_u2553__u21A0_/* $VF was: spr╓↠ */(sprzud.spr_u2022_/* $VF was: spr• */(), sprzud.spr_u00AC_/* $VF was: spr¬ */(), sprzud.spr_u2509__u21A0_/* $VF was: spr┉↠ */());
+   }
 
-    public X509CertSelector cfr_renamed_4071(sprsrd arg0) {
-        return this.cfr_renamed_4070(arg0.cfr_renamed_102(), arg0.cfr_renamed_114(), arg0.cfr_renamed_3955());
-    }
+   public X509CertSelector spr_u2595__u21A1_/* $VF was: spr▕↡ */(sprsrd sprsrd) {
+      return this.spr_u2553__u21A0_/* $VF was: spr╓↠ */(sprsrd.spr_u2022_/* $VF was: spr• */(), sprsrd.spr_u00AC_/* $VF was: spr¬ */(), sprsrd.spr_u2509__u21A0_/* $VF was: spr┉↠ */());
+   }
 }
-

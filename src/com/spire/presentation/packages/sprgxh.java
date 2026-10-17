@@ -1,434 +1,483 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.spreoh;
-import com.spire.presentation.packages.spreuh;
-import com.spire.presentation.packages.sprexh;
-import com.spire.presentation.packages.sprfe;
-import com.spire.presentation.packages.sprfk;
-import com.spire.presentation.packages.sprhdf;
-import com.spire.presentation.packages.sprjd;
-import com.spire.presentation.packages.sprlsh;
-import com.spire.presentation.packages.sprmip;
-import com.spire.presentation.packages.sprmvh;
-import com.spire.presentation.packages.spropo;
-import com.spire.presentation.packages.sprpg;
-import com.spire.presentation.packages.sprpk;
-import com.spire.presentation.packages.sprqwh;
-import com.spire.presentation.packages.sprtnh;
-import com.spire.presentation.packages.spruaf;
-import com.spire.presentation.packages.sprzh;
-import com.spire.presentation.packages.sprzi;
 import java.math.BigInteger;
 import java.security.SecureRandom;
 import java.util.Hashtable;
 
 public abstract class sprgxh {
-    public static final int cfr_renamed_137 = 7;
-    public sprlsh cfr_renamed_79;
-    public BigInteger cfr_renamed_107;
-    public static final int cfr_renamed_132 = 6;
-    public static final int cfr_renamed_102 = 5;
-    public sprlsh cfr_renamed_93;
-    public static final int cfr_renamed_86 = 4;
-    public int cfr_renamed_152;
-    public static final int cfr_renamed_112 = 3;
-    public sprjd cfr_renamed_119;
-    public sprpg cfr_renamed_91;
-    public sprfe cfr_renamed_0;
-    public static final int cfr_renamed_1 = 1;
-    public static final int cfr_renamed_2 = 2;
-    public static final int cfr_renamed_3 = 0;
-    public BigInteger cfr_renamed_4;
+   public static final int spr_u00A7_ = 7;
+   public sprlsh spr_u2046_;
+   public BigInteger spr_u2122_;
+   public static final int spr_u2021_ = 6;
+   public static final int spr_u2022_ = 5;
+   public sprlsh spr_u00AE_;
+   public static final int spr_u00A9_ = 4;
+   public int spr_u2019_ = 0;
+   public static final int spr_u00B6_ = 3;
+   public sprjd spr_u201C_;
+   public sprpg spr_u2018_ = null;
+   public sprfe spr_u2020_ = null;
+   public static final int spr_u2026_ = 1;
+   public static final int spr_u203C_ = 2;
+   public static final int spr_u201D_ = 0;
+   public BigInteger spr_u2031_;
 
-    public int cfr_renamed_1874() {
-        return this.cfr_renamed_152;
-    }
+   public int spr_u257C__u203C_/* $VF was: spr╼‼ */() {
+      return this.spr_u2019_;
+   }
 
-    /*
-     * Enabled aggressive block sorting
-     */
-    public void cfr_renamed_8937(spreuh[] arg0, int arg1, int arg2, sprlsh arg3) {
-        int n;
-        sprgxh sprgxh2 = this;
-        sprgxh2.cfr_renamed_8938(arg0, arg1, arg2);
-        switch (sprgxh2.cfr_renamed_1874()) {
-            case 0: 
-            case 5: {
-                if (arg3 != null) {
-                    throw new IllegalArgumentException(spropo.cfr_renamed_9("0-d+0dy+cda%{-sdq+edv\"q-y!7'x+e ~*v0r7"));
-                }
-                return;
+   public void spr_u250E__u233C_/* $VF was: spr┎⌼ */(spreuh[] aspreuh, int i, int j, sprlsh sprlsh) {
+      this.spr_u2013__u233C_/* $VF was: spr–⌼ */(aspreuh, i, j);
+      switch (this.spr_u257C__u203C_/* $VF was: spr╼‼ */()) {
+         case 0:
+         case 5:
+
+            if (sprlsh != null) {
+               throw new IllegalArgumentException(spropo.spr_u2156__u201C_/* $VF was: spr⅖“ */("0-d+0dy+cda%{-sdq+edv\"q-y!7'x+e ~*v0r7"));
             }
-        }
-        sprlsh[] sprlshArray = new sprlsh[arg2];
-        int[] nArray = new int[arg2];
-        int n2 = 0;
-        int n3 = n = 0;
-        while (n3 < arg2) {
-            spreuh spreuh2 = arg0[arg1 + n];
-            if (!(null == spreuh2 || arg3 == null && spreuh2.cfr_renamed_1957())) {
-                sprlshArray[n2] = spreuh2.cfr_renamed_1964(0);
-                nArray[n2++] = arg1 + n;
-            }
-            n3 = ++n;
-        }
-        if (n2 == 0) {
+
             return;
-        }
-        sprmvh.cfr_renamed_8939(sprlshArray, 0, n2, arg3);
-        int n4 = n = 0;
-        while (n4 < n2) {
-            int n5 = nArray[n];
-            spreuh spreuh3 = arg0[n5].cfr_renamed_8925(sprlshArray[n]);
-            arg0[n5] = spreuh3;
-            n4 = ++n;
-        }
-        return;
-    }
+         default:
+            sprlsh[] asprlsh1 = new sprlsh[j];
+            int j2 = 1;
+            sprlsh[] asprlsh = asprlsh1;
+            int[] aint1 = new int[j];
+            j2 = 1;
+            int[] aint = aint1;
+            int k = 0;
+            int l;
+            int j1 = l = 0;
 
-    public sprpg cfr_renamed_1993() {
-        return this.cfr_renamed_91;
-    }
-
-    public BigInteger cfr_renamed_1932() {
-        return this.cfr_renamed_4;
-    }
-
-    private static /* synthetic */ int cfr_renamed_7259(int arg0, int arg1) {
-        if (arg0 >= 1536) {
-            if (arg1 <= 100) {
-                return 3;
+            for (; j1 < j; j1 = ++l) {
+               spreuh spreuhx = aspreuh[i + l];
+               if (null != spreuhx && (sprlsh != null || !spreuhx.spr_u2019__u203C_/* $VF was: spr’‼ */())) {
+                  asprlsh[k] = spreuhx.spr_u2533__u203C_/* $VF was: spr┳‼ */(0);
+                  int i2 = k;
+                  j2 = i + l;
+                  k++;
+                  aint[i2] = j2;
+               }
             }
-            if (arg1 <= 128) {
-                return 4;
+
+            if (k != 0) {
+               sprmvh.spr_u2444__u233B_/* $VF was: spr⑄⌻ */(asprlsh, 0, k, sprlsh);
+
+               for (int k1 = l = 0; k1 < k; k1 = l) {
+                  int i1;
+                  int l1 = i1 = aint[l];
+                  spreuh spreuh = aspreuh[i1].spr_u253D__u233C_/* $VF was: spr┽⌼ */(asprlsh[l]);
+                  l++;
+                  aspreuh[l1] = spreuh;
+               }
             }
-            return 4 + (arg1 - 128 + 1) / 2;
-        }
-        if (arg0 >= 1024) {
-            if (arg1 <= 100) {
-                return 4;
+      }
+   }
+
+   public sprpg spr_u257D__u203B_/* $VF was: spr╽※ */() {
+      return this.spr_u2018_;
+   }
+
+   public BigInteger spr_u252D__u2013_/* $VF was: spr┭– */() {
+      return this.spr_u2031_;
+   }
+
+   public abstract spreuh spr_u2509__u233B_/* $VF was: spr┉⌻ */(sprlsh sprlsh, sprlsh sprlsh2, sprlsh[] asprlsh);
+
+   public spreuh spr_u2103__u203B_/* $VF was: spr℃※ */(BigInteger biginteger, BigInteger biginteger1) {
+      spreuh spreuh;
+      if (!(spreuh = this.spr_u2595__u203B_/* $VF was: spr▕※ */(biginteger, biginteger1)).spr_u2046__u2026_/* $VF was: spr⁆… */()) {
+         throw new IllegalArgumentException(sprmip.spr_u2156__u201C_/* $VF was: spr⅖“ */("(?\u00170\r8\u0005q\u0011>\b?\u0015q\u0002>\u000e#\u00058\u000f0\u00154\u0012"));
+      } else {
+         return spreuh;
+      }
+   }
+
+   public sprgxh(sprjd sprjd) {
+      this.spr_u201C_ = sprjd;
+   }
+
+   public void spr_u2013__u233C_/* $VF was: spr–⌼ */(spreuh[] aspreuh, int i, int j) {
+      if (aspreuh == null) {
+         throw new IllegalArgumentException(spropo.spr_u2156__u201C_/* $VF was: spr⅖“ */("cg+~*c70dt%y*x07&rdy1{("));
+      }
+
+      if (i >= 0 && j >= 0 && i <= aspreuh.length - j) {
+         int k;
+         for (int l = k = 0; l < j; l = ++k) {
+            spreuh spreuh = aspreuh[i + k];
+            if (null != spreuh && this != spreuh.spr_u00AC__u203C_/* $VF was: spr¬‼ */()) {
+               throw new IllegalArgumentException(spropo.spr_u2156__u201C_/* $VF was: spr⅖“ */("04x-y0dc7!y0e-r77)b7cdu!7*b({dx67+ydc,~77'b6a!"));
             }
-            if (arg1 <= 112) {
-                return 5;
+         }
+      } else {
+         throw new IllegalArgumentException(
+            sprmip.spr_u2156__u201C_/* $VF was: spr⅖“ */("8\u000f'\u0000=\b5A#\u0000?\u00064A\"\u00114\u00028\u00078\u00045A7\u000e#Av\u0011>\b?\u0015\"F")
+         );
+      }
+   }
+
+   public sprfe spr_u251D__u203C_/* $VF was: spr┝‼ */() {
+      return this.spr_u2018_ instanceof sprzh ? new spreoh(this, (sprzh)this.spr_u2018_) : new sprexh();
+   }
+
+   public sprzi spr_u25CF__u233B_/* $VF was: spr●⌻ */(spreuh spreuh, String s) {
+      this.spr_u2533__u233B_/* $VF was: spr┳⌻ */(spreuh);
+      Hashtable hashtable;
+      synchronized (spreuh) {
+         hashtable = spreuh.spr_u203C_;
+      }
+
+      if (null == hashtable) {
+         return null;
+      }
+
+      synchronized (hashtable) {
+         return (sprzi)hashtable.get(s);
+      }
+   }
+
+   public void spr_u2120__u233B_/* $VF was: spr℠⌻ */(spreuh[] aspreuh) {
+      this.spr_u250E__u233C_/* $VF was: spr┎⌼ */(aspreuh, 0, aspreuh.length, null);
+   }
+
+   @Override
+   public boolean equals(Object object) {
+      return this == object || object instanceof sprgxh && this.spr_u232C__u233C_/* $VF was: spr⌬⌼ */((sprgxh)object);
+   }
+
+   public sprlsh spr_u2026__u00A9_/* $VF was: spr…© */() {
+      return this.spr_u2046_;
+   }
+
+   public spreuh spr_u322B__u20E1__u203C_/* $VF was: spr㈫⃡‼ */(byte[] abyte) {
+      spreuh spreuh = null;
+      int i = (this.spr_u2588_/* $VF was: spr█ */() + 7) / 8;
+      byte b0;
+      byte b1;
+      switch (b0 = abyte[0]) {
+         case 0:
+
+            if (abyte.length != 1) {
+               throw new IllegalArgumentException(
+                  sprmip.spr_u2156__u201C_/* $VF was: spr⅖“ */(
+                     "\u0018\u000f2\u000e#\u00134\u0002%A=\u0004?\u0006%\tq\u0007>\u0013q\b?\u00078\u000f8\u0015(A4\u000f2\u000e5\b?\u0006"
+                  )
+               );
             }
-            return 5 + (arg1 - 112 + 1) / 2;
-        }
-        if (arg0 >= 512) {
-            if (arg1 <= 80) {
-                return 5;
+
+            spreuh = this.spr_u252D__u203C_/* $VF was: spr┭‼ */();
+            b1 = b0;
+            break;
+         case 1:
+         case 5:
+         default:
+            throw new IllegalArgumentException(
+               new StringBuilder()
+                  .insert(0, sprmip.spr_u2156__u201C_/* $VF was: spr⅖“ */("(?\u00170\r8\u0005q\u0011>\b?\u0015q\u0004?\u0002>\u00058\u000f6Aa\u0019"))
+                  .append(Integer.toString(b0, 16))
+                  .toString()
+            );
+         case 2:
+         case 3:
+            if (abyte.length != i + 1) {
+               throw new IllegalArgumentException(spropo.spr_u2156__u201C_/* $VF was: spr⅖“ */("^*t+e6r'cd{!y#c,7\"x67'x)g6r7d!sdr*t+s-y#"));
             }
-            if (arg1 <= 100) {
-                return 7;
+
+            int j = b0 & 1;
+            BigInteger biginteger4 = sprhdf.spr_u250B__u2021_/* $VF was: spr┋‡ */(abyte, 1, i);
+            if (!(spreuh = this.spr_u250D__u203C_/* $VF was: spr┍‼ */(j, biginteger4)).spr_u2538__u233B_/* $VF was: spr┸⌻ */(true, true)) {
+               throw new IllegalArgumentException(sprmip.spr_u2156__u201C_/* $VF was: spr⅖“ */("(?\u00170\r8\u0005q\u0011>\b?\u0015"));
             }
-            return 7 + (arg1 - 100 + 1) / 2;
-        }
-        if (arg1 <= 80) {
-            return 40;
-        }
-        return 40 + (arg1 - 80 + 1) / 2;
-    }
 
-    public abstract spreuh cfr_renamed_8917(sprlsh var1, sprlsh var2, sprlsh[] var3);
-
-    public spreuh cfr_renamed_1995(BigInteger arg0, BigInteger arg1) {
-        spreuh spreuh2 = this.cfr_renamed_1996(arg0, arg1);
-        if (!spreuh2.cfr_renamed_1974()) {
-            throw new IllegalArgumentException(sprmip.cfr_renamed_9("(?\u00170\r8\u0005q\u0011>\b?\u0015q\u0002>\u000e#\u00058\u000f0\u00154\u0012"));
-        }
-        return spreuh2;
-    }
-
-    public sprgxh(sprjd sprjd2) {
-        sprgxh sprgxh2 = this;
-        sprgxh sprgxh3 = this;
-        sprgxh3.cfr_renamed_152 = 0;
-        sprgxh3.cfr_renamed_91 = null;
-        sprgxh2.cfr_renamed_0 = null;
-        sprgxh2.cfr_renamed_119 = sprjd2;
-    }
-
-    public void cfr_renamed_8938(spreuh[] arg0, int arg1, int arg2) {
-        int n;
-        if (arg0 == null) {
-            throw new IllegalArgumentException(spropo.cfr_renamed_9("cg+~*c70dt%y*x07&rdy1{("));
-        }
-        if (arg1 < 0 || arg2 < 0 || arg1 > arg0.length - arg2) {
-            throw new IllegalArgumentException(sprmip.cfr_renamed_9("8\u000f'\u0000=\b5A#\u0000?\u00064A\"\u00114\u00028\u00078\u00045A7\u000e#Av\u0011>\b?\u0015\"F"));
-        }
-        int n2 = n = 0;
-        while (n2 < arg2) {
-            spreuh spreuh2 = arg0[arg1 + n];
-            if (null != spreuh2 && this != spreuh2.cfr_renamed_1769()) {
-                throw new IllegalArgumentException(spropo.cfr_renamed_9("04x-y0dc7!y0e-r77)b7cdu!7*b({dx67+ydc,~77'b6a!"));
+            b1 = b0;
+            break;
+         case 4:
+            if (abyte.length != 2 * i + 1) {
+               throw new IllegalArgumentException(spropo.spr_u2156__u201C_/* $VF was: spr⅖“ */("^*t+e6r'cd{!y#c,7\"x671y'x)g6r7d!sdr*t+s-y#"));
             }
-            n2 = ++n;
-        }
-    }
 
-    public sprfe cfr_renamed_1994() {
-        if (this.cfr_renamed_91 instanceof sprzh) {
-            sprgxh sprgxh2 = this;
-            return new spreoh(sprgxh2, (sprzh)sprgxh2.cfr_renamed_91);
-        }
-        return new sprexh();
-    }
-
-    /*
-     * WARNING - Removed try catching itself - possible behaviour change.
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     * Converted monitor instructions to comments
-     * Lifted jumps to return sites
-     */
-    public sprzi cfr_renamed_8637(spreuh arg0, String arg1) {
-        spreuh spreuh2 = arg0;
-        this.cfr_renamed_8940(spreuh2);
-        Object object = spreuh2;
-        // MONITORENTER : spreuh2
-        Hashtable hashtable = arg0.cfr_renamed_2;
-        // MONITOREXIT : object
-        if (null == hashtable) {
-            return null;
-        }
-        object = hashtable;
-        // MONITORENTER : object
-        // MONITOREXIT : object
-        return (sprzi)hashtable.get(arg1);
-    }
-
-    public static /* synthetic */ int cfr_renamed_8941(int arg0, int arg1) {
-        return sprgxh.cfr_renamed_7259(arg0, arg1);
-    }
-
-    public void cfr_renamed_8691(spreuh[] arg0) {
-        this.cfr_renamed_8937(arg0, 0, arg0.length, null);
-    }
-
-    public boolean equals(Object arg0) {
-        return this == arg0 || arg0 instanceof sprgxh && this.cfr_renamed_8896((sprgxh)arg0);
-    }
-
-    public sprlsh cfr_renamed_1778() {
-        return this.cfr_renamed_79;
-    }
-
-    /*
-     * Enabled aggressive block sorting
-     */
-    public spreuh cfr_renamed_2002(byte[] arg0) {
-        byte by;
-        spreuh spreuh2;
-        block12: {
-            spreuh2 = null;
-            int n = (this.cfr_renamed_1938() + 7) / 8;
-            byte by2 = arg0[0];
-            switch (by2) {
-                case 0: {
-                    if (arg0.length != 1) {
-                        throw new IllegalArgumentException(sprmip.cfr_renamed_9("\u0018\u000f2\u000e#\u00134\u0002%A=\u0004?\u0006%\tq\u0007>\u0013q\b?\u00078\u000f8\u0015(A4\u000f2\u000e5\b?\u0006"));
-                    }
-                    spreuh2 = this.cfr_renamed_1770();
-                    by = by2;
-                    break block12;
-                }
-                case 2: 
-                case 3: {
-                    if (arg0.length != n + 1) {
-                        throw new IllegalArgumentException(spropo.cfr_renamed_9("^*t+e6r'cd{!y#c,7\"x67'x)g6r7d!sdr*t+s-y#"));
-                    }
-                    int n2 = by2 & 1;
-                    BigInteger bigInteger = sprhdf.cfr_renamed_511(arg0, 1, n);
-                    spreuh2 = this.cfr_renamed_1990(n2, bigInteger);
-                    if (spreuh2.cfr_renamed_8918(true, true)) break;
-                    throw new IllegalArgumentException(sprmip.cfr_renamed_9("(?\u00170\r8\u0005q\u0011>\b?\u0015"));
-                }
-                case 4: {
-                    if (arg0.length != 2 * n + 1) {
-                        throw new IllegalArgumentException(spropo.cfr_renamed_9("^*t+e6r'cd{!y#c,7\"x671y'x)g6r7d!sdr*t+s-y#"));
-                    }
-                    BigInteger bigInteger = sprhdf.cfr_renamed_511(arg0, 1, n);
-                    BigInteger bigInteger2 = sprhdf.cfr_renamed_511(arg0, 1 + n, n);
-                    spreuh2 = this.cfr_renamed_1995(bigInteger, bigInteger2);
-                    by = by2;
-                    break block12;
-                }
-                case 6: 
-                case 7: {
-                    if (arg0.length != 2 * n + 1) {
-                        throw new IllegalArgumentException(sprmip.cfr_renamed_9("\u0018\u000f2\u000e#\u00134\u0002%A=\u0004?\u0006%\tq\u0007>\u0013q\t(\u0003#\b5A4\u000f2\u000e5\b?\u0006"));
-                    }
-                    BigInteger bigInteger = sprhdf.cfr_renamed_511(arg0, 1, n);
-                    BigInteger bigInteger3 = sprhdf.cfr_renamed_511(arg0, 1 + n, n);
-                    if (bigInteger3.testBit(0) != (by2 == 7)) {
-                        throw new IllegalArgumentException(spropo.cfr_renamed_9("^*t+y7~7c!y07\u001d7'x+e ~*v0rd~*7,n&e-sdr*t+s-y#"));
-                    }
-                    spreuh2 = this.cfr_renamed_1995(bigInteger, bigInteger3);
-                    by = by2;
-                    break block12;
-                }
-                default: {
-                    throw new IllegalArgumentException(new StringBuilder().insert(0, sprmip.cfr_renamed_9("(?\u00170\r8\u0005q\u0011>\b?\u0015q\u0004?\u0002>\u00058\u000f6Aa\u0019")).append(Integer.toString(by2, 16)).toString());
-                }
+            BigInteger biginteger2 = sprhdf.spr_u250B__u2021_/* $VF was: spr┋‡ */(abyte, 1, i);
+            BigInteger biginteger3 = sprhdf.spr_u250B__u2021_/* $VF was: spr┋‡ */(abyte, 1 + i, i);
+            spreuh = this.spr_u2103__u203B_/* $VF was: spr℃※ */(biginteger2, biginteger3);
+            b1 = b0;
+            break;
+         case 6:
+         case 7:
+            if (abyte.length != 2 * i + 1) {
+               throw new IllegalArgumentException(
+                  sprmip.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u0018\u000f2\u000e#\u00134\u0002%A=\u0004?\u0006%\tq\u0007>\u0013q\t(\u0003#\b5A4\u000f2\u000e5\b?\u0006")
+               );
             }
-            by = by2;
-        }
-        if (by != 0 && spreuh2.cfr_renamed_1952()) {
-            throw new IllegalArgumentException(spropo.cfr_renamed_9("\ry2v(~ 7-y\"~*~0ndr*t+s-y#"));
-        }
-        return spreuh2;
-    }
 
-    public abstract sprlsh cfr_renamed_8942(SecureRandom var1);
-
-    public sprjd cfr_renamed_845() {
-        return this.cfr_renamed_119;
-    }
-
-    public boolean cfr_renamed_1875(int arg0) {
-        return arg0 == 0;
-    }
-
-    /*
-     * WARNING - void declaration
-     */
-    public spreuh cfr_renamed_1996(BigInteger bigInteger, BigInteger bigInteger2) {
-        void arg1;
-        sprgxh sprgxh2 = this;
-        return sprgxh2.cfr_renamed_8923(this.cfr_renamed_1652(bigInteger), sprgxh2.cfr_renamed_1652((BigInteger)arg1));
-    }
-
-    public int hashCode() {
-        return this.cfr_renamed_845().hashCode() ^ spruaf.cfr_renamed_494(this.cfr_renamed_1778().cfr_renamed_1779().hashCode(), 8) ^ spruaf.cfr_renamed_494(this.cfr_renamed_1997().cfr_renamed_1779().hashCode(), 16);
-    }
-
-    public abstract sprgxh cfr_renamed_2001();
-
-    public abstract boolean cfr_renamed_8943(BigInteger var1);
-
-    public abstract int cfr_renamed_1938();
-
-    public abstract sprlsh cfr_renamed_1652(BigInteger var1);
-
-    public abstract sprlsh cfr_renamed_8924(SecureRandom var1);
-
-    public synchronized sprqwh cfr_renamed_1876() {
-        sprgxh sprgxh2 = this;
-        sprgxh sprgxh3 = this;
-        return new sprqwh(sprgxh3, sprgxh2.cfr_renamed_152, sprgxh2.cfr_renamed_91, sprgxh3.cfr_renamed_0);
-    }
-
-    public abstract spreuh cfr_renamed_1990(int var1, BigInteger var2);
-
-    public BigInteger cfr_renamed_1843() {
-        return this.cfr_renamed_107;
-    }
-
-    public boolean cfr_renamed_8896(sprgxh arg0) {
-        return this == arg0 || null != arg0 && this.cfr_renamed_845().equals(arg0.cfr_renamed_845()) && this.cfr_renamed_1778().cfr_renamed_1779().equals(arg0.cfr_renamed_1778().cfr_renamed_1779()) && this.cfr_renamed_1997().cfr_renamed_1779().equals(arg0.cfr_renamed_1997().cfr_renamed_1779());
-    }
-
-    public void cfr_renamed_8944(spreuh[] arg0) {
-        this.cfr_renamed_8938(arg0, 0, arg0.length);
-    }
-
-    public void cfr_renamed_8940(spreuh arg0) {
-        if (null == arg0 || this != arg0.cfr_renamed_1769()) {
-            throw new IllegalArgumentException(sprmip.cfr_renamed_9("v\u0011>\b?\u0015vA<\u0014\"\u0015q\u00034A?\u000e?L?\u0014=\rq\u0000?\u0005q\u000e?A%\t8\u0012q\u0002$\u0013'\u0004"));
-        }
-    }
-
-    public static int[] cfr_renamed_2003() {
-        int[] nArray = new int[8];
-        nArray[0] = 0;
-        nArray[1] = 1;
-        nArray[2] = 2;
-        nArray[3] = 3;
-        nArray[4] = 4;
-        nArray[5] = 5;
-        nArray[6] = 6;
-        nArray[7] = 7;
-        return nArray;
-    }
-
-    public sprfe cfr_renamed_1967() {
-        if (this.cfr_renamed_0 == null) {
-            this.cfr_renamed_0 = this.cfr_renamed_1994();
-        }
-        return this.cfr_renamed_0;
-    }
-
-    public sprfk cfr_renamed_8945(spreuh[] arg0, int arg1, int arg2) {
-        int n;
-        int n2 = this.cfr_renamed_1938() + 7 >>> 3;
-        byte[] byArray = new byte[arg2 * n2 * 2];
-        int n3 = 0;
-        int n4 = n = 0;
-        while (n4 < arg2) {
-            spreuh spreuh2 = arg0[arg1 + n];
-            byte[] byArray2 = spreuh2.cfr_renamed_1953().cfr_renamed_1779().toByteArray();
-            byte[] byArray3 = spreuh2.cfr_renamed_1954().cfr_renamed_1779().toByteArray();
-            int n5 = byArray2.length > n2 ? 1 : 0;
-            int n6 = byArray2.length - n5;
-            int n7 = byArray3.length > n2 ? 1 : 0;
-            int n8 = byArray3.length - n7;
-            System.arraycopy(byArray2, n5, byArray, n3 + n2 - n6, n6);
-            System.arraycopy(byArray3, n7, byArray, (n3 += n2) + n2 - n8, n8);
-            n3 += n2;
-            n4 = ++n;
-        }
-        return new sprtnh(this, arg2, n2, byArray);
-    }
-
-    /*
-     * WARNING - Removed try catching itself - possible behaviour change.
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    public sprzi cfr_renamed_8628(spreuh arg0, String arg1, sprpk arg2) {
-        spreuh spreuh2 = arg0;
-        this.cfr_renamed_8940(spreuh2);
-        Object object = spreuh2;
-        synchronized (spreuh2) {
-            Hashtable<String, sprzi> hashtable = arg0.cfr_renamed_2;
-            if (null == hashtable) {
-                spreuh spreuh3 = arg0;
-                spreuh3.cfr_renamed_2 = hashtable = new Hashtable<String, sprzi>(4);
+            BigInteger biginteger = sprhdf.spr_u250B__u2021_/* $VF was: spr┋‡ */(abyte, 1, i);
+            BigInteger biginteger1;
+            if ((biginteger1 = sprhdf.spr_u250B__u2021_/* $VF was: spr┋‡ */(abyte, 1 + i, i)).testBit(0) != (b0 == 7)) {
+               throw new IllegalArgumentException(spropo.spr_u2156__u201C_/* $VF was: spr⅖“ */("^*t+y7~7c!y07\u001d7'x+e ~*v0rd~*7,n&e-sdr*t+s-y#"));
             }
-            // ** MonitorExit[var5_4] (shouldn't be in output)
-            object = hashtable;
-            synchronized (object) {
-                sprzi sprzi2 = (sprzi)hashtable.get(arg1);
-                sprzi sprzi3 = arg2.cfr_renamed_8888(sprzi2);
-                if (sprzi3 != sprzi2) {
-                    hashtable.put(arg1, sprzi3);
-                }
-                return sprzi3;
+
+            spreuh = this.spr_u2103__u203B_/* $VF was: spr℃※ */(biginteger, biginteger1);
+            b1 = b0;
+      }
+
+      if (b1 != 0 && spreuh.spr_uFE3C__u203C_/* $VF was: spr︼‼ */()) {
+         throw new IllegalArgumentException(spropo.spr_u2156__u201C_/* $VF was: spr⅖“ */("\ry2v(~ 7-y\"~*~0ndr*t+s-y#"));
+      } else {
+         return spreuh;
+      }
+   }
+
+   public abstract sprlsh spr_u250F__u233B_/* $VF was: spr┏⌻ */(SecureRandom securerandom);
+
+   public sprjd spr_u2580__u2020_/* $VF was: spr▀† */() {
+      return this.spr_u201C_;
+   }
+
+   public boolean spr_u244A__u203C_/* $VF was: spr⑊‼ */(int i) {
+      return i == 0;
+   }
+
+   public spreuh spr_u2595__u203B_/* $VF was: spr▕※ */(BigInteger biginteger, BigInteger biginteger1) {
+      return this.spr_u253B__u233B_/* $VF was: spr┻⌻ */(this.spr_u2158__u2042_/* $VF was: spr⅘⁂ */(biginteger), this.spr_u2158__u2042_/* $VF was: spr⅘⁂ */(biginteger1));
+   }
+
+   @Override
+   public int hashCode() {
+      return this.spr_u2580__u2020_/* $VF was: spr▀† */().hashCode()
+         ^ spruaf.spr_u00AE__u2021_/* $VF was: spr®‡ */(this.spr_u2026__u00A9_/* $VF was: spr…© */().spr_u2158__u203C_/* $VF was: spr⅘‼ */().hashCode(), 8)
+         ^ spruaf.spr_u00AE__u2021_/* $VF was: spr®‡ */(this.spr_u2512__u00AC_/* $VF was: spr┒¬ */().spr_u2158__u203C_/* $VF was: spr⅘‼ */().hashCode(), 16);
+   }
+
+   public abstract sprgxh spr_u232C__u203C_/* $VF was: spr⌬‼ */();
+
+   public abstract boolean spr_u2506__u233C_/* $VF was: spr┆⌼ */(BigInteger biginteger);
+
+   public abstract int spr_u2588_/* $VF was: spr█ */();
+
+   public abstract sprlsh spr_u2158__u2042_/* $VF was: spr⅘⁂ */(BigInteger biginteger);
+
+   public abstract sprlsh spr_u2505__u233C_/* $VF was: spr┅⌼ */(SecureRandom securerandom);
+
+   public synchronized sprqwh spr_u2042__u203C_/* $VF was: spr⁂‼ */() {
+      return new sprqwh(this, this.spr_u2019_, this.spr_u2018_, this.spr_u2020_);
+   }
+
+   public abstract spreuh spr_u250D__u203C_/* $VF was: spr┍‼ */(int i, BigInteger biginteger);
+
+   public BigInteger spr_u322D__u20DF__u203C_/* $VF was: spr㈭⃟‼ */() {
+      return this.spr_u2122_;
+   }
+
+   public boolean spr_u232C__u233C_/* $VF was: spr⌬⌼ */(sprgxh sprgxh) {
+      return this == sprgxh
+         || null != sprgxh
+            && this.spr_u2580__u2020_/* $VF was: spr▀† */().equals(sprgxh.spr_u2580__u2020_/* $VF was: spr▀† */())
+            && this.spr_u2026__u00A9_/* $VF was: spr…© */().spr_u2158__u203C_/* $VF was: spr⅘‼ */().equals(sprgxh.spr_u2026__u00A9_/* $VF was: spr…© */().spr_u2158__u203C_/* $VF was: spr⅘‼ */())
+            && this.spr_u2512__u00AC_/* $VF was: spr┒¬ */().spr_u2158__u203C_/* $VF was: spr⅘‼ */().equals(sprgxh.spr_u2512__u00AC_/* $VF was: spr┒¬ */().spr_u2158__u203C_/* $VF was: spr⅘‼ */());
+   }
+
+   public void spr_u257B__u233B_/* $VF was: spr╻⌻ */(spreuh[] aspreuh) {
+      this.spr_u2013__u233C_/* $VF was: spr–⌼ */(aspreuh, 0, aspreuh.length);
+   }
+
+   public void spr_u2533__u233B_/* $VF was: spr┳⌻ */(spreuh spreuh) {
+      if (null == spreuh || this != spreuh.spr_u00AC__u203C_/* $VF was: spr¬‼ */()) {
+         throw new IllegalArgumentException(
+            sprmip.spr_u2156__u201C_/* $VF was: spr⅖“ */(
+               "v\u0011>\b?\u0015vA<\u0014\"\u0015q\u00034A?\u000e?L?\u0014=\rq\u0000?\u0005q\u000e?A%\t8\u0012q\u0002$\u0013'\u0004"
+            )
+         );
+      }
+   }
+
+   public static int[] spr_u2580__u203B_/* $VF was: spr▀※ */() {
+      int[] aint = new int[8];
+      boolean flag = true;
+      aint[0] = 0;
+      aint[1] = 1;
+      aint[2] = 2;
+      aint[3] = 3;
+      aint[4] = 4;
+      aint[5] = 5;
+      aint[6] = 6;
+      aint[7] = 7;
+      return aint;
+   }
+
+   public sprfe spr_u25CF__u203C_/* $VF was: spr●‼ */() {
+      if (this.spr_u2020_ == null) {
+         this.spr_u2020_ = this.spr_u251D__u203C_/* $VF was: spr┝‼ */();
+      }
+
+      return this.spr_u2020_;
+   }
+
+   public sprfk spr_u2247__u233C_/* $VF was: spr≇⌼ */(spreuh[] aspreuh, int i, int j) {
+      int k = this.spr_u2588_/* $VF was: spr█ */() + 7 >>> 3;
+      byte[] abyte3 = new byte[j * k * 2];
+      boolean flag = true;
+      byte[] abyte = abyte3;
+      int l = 0;
+
+      int i1;
+      for (int j2 = i1 = 0; j2 < j; j2 = i1) {
+         byte[] abyte1 = aspreuh[i + i1].spr_u258B__u203B_/* $VF was: spr▋※ */().spr_u2158__u203C_/* $VF was: spr⅘‼ */().toByteArray();
+         byte[] abyte2 = aspreuh[i + i1].spr_u2524__u203C_/* $VF was: spr┤‼ */().spr_u2158__u203C_/* $VF was: spr⅘‼ */().toByteArray();
+         int j1 = abyte1.length > k ? 1 : 0;
+         int k1 = abyte1.length - j1;
+         int l1 = abyte2.length > k ? 1 : 0;
+         int i2 = abyte2.length - l1;
+         System.arraycopy(abyte1, j1, abyte, l + k - k1, k1);
+         l += k;
+         System.arraycopy(abyte2, l1, abyte, l + k - i2, i2);
+         i1++;
+         l += k;
+      }
+
+      return new sprtnh(this, j, k, abyte);
+   }
+
+   public com.spire.presentation.packages.sprzi spr_u250B__u233C_(com.spire.presentation.packages.spreuh arg0, java.lang.String arg1, com.spire.presentation.packages.sprpk arg2) {
+      ((com.spire.presentation.packages.sprgxh)(this)).spr_u2533__u233B_((com.spire.presentation.packages.spreuh)(arg0));
+      com.spire.presentation.packages.spreuh recoveredValue0 = arg0;
+      java.util.Hashtable recoveredValue12;
+      monitorExitrecoveredValue1: {
+synchronized ((java.lang.Object)(arg0)) {
+      java.util.Hashtable recoveredValue2 = ((com.spire.presentation.packages.spreuh)(arg0)).spr_u203C_;
+      java.util.Hashtable recoveredValue3 = recoveredValue2;
+      java.util.Hashtable recoveredValue10;
+      joinrecoveredValue4: {
+if (((java.lang.Object)(null)) != ((java.lang.Object)(recoveredValue3))) {
+         recoveredValue10 = (java.util.Hashtable)(recoveredValue3);
+         break joinrecoveredValue4;
+      } else {
+         java.util.Hashtable recoveredValue7 = new java.util.Hashtable((int)(4));
+         java.util.Hashtable recoveredValue8 = recoveredValue7;
+         ((com.spire.presentation.packages.spreuh)(arg0)).spr_u203C_ = recoveredValue7;
+         recoveredValue10 = (java.util.Hashtable)(recoveredValue8);
+         break joinrecoveredValue4;
+      }
+      }
+      recoveredValue12 = (java.util.Hashtable)(recoveredValue10);
+      break monitorExitrecoveredValue1;
+
+      }
+      }
+      java.util.Hashtable recoveredValue13 = recoveredValue12;
+      com.spire.presentation.packages.sprzi recoveredValue25;
+      com.spire.presentation.packages.sprzi recoveredValue26;
+      com.spire.presentation.packages.sprzi recoveredValue27;
+      monitorExitrecoveredValue14: {
+synchronized ((java.lang.Object)(recoveredValue12)) {
+      java.lang.Object recoveredValue15 = ((java.util.Hashtable)(recoveredValue12)).get((java.lang.Object)(arg1));
+      com.spire.presentation.packages.sprzi recoveredValue16 = (com.spire.presentation.packages.sprzi)((java.lang.Object)(recoveredValue15));
+      com.spire.presentation.packages.sprzi recoveredValue17 = recoveredValue16;
+      com.spire.presentation.packages.sprzi recoveredValue18 = ((com.spire.presentation.packages.sprpk)(arg2)).spr_u2521__u2013_((com.spire.presentation.packages.sprzi)(recoveredValue17));
+      com.spire.presentation.packages.sprzi recoveredValue19 = recoveredValue18;
+      joinrecoveredValue20: {
+if (((java.lang.Object)(recoveredValue18)) == ((java.lang.Object)(recoveredValue17))) {
+         
+         break joinrecoveredValue20;
+      } else {
+         java.lang.Object recoveredValue22 = ((java.util.Hashtable)(recoveredValue12)).put((java.lang.Object)(arg1), (java.lang.Object)(recoveredValue19));
+         
+         break joinrecoveredValue20;
+      }
+      }
+      recoveredValue25 = (com.spire.presentation.packages.sprzi)(recoveredValue17);
+recoveredValue26 = (com.spire.presentation.packages.sprzi)(recoveredValue19);
+recoveredValue27 = (com.spire.presentation.packages.sprzi)(recoveredValue19);
+      break monitorExitrecoveredValue14;
+
+      }
+      }
+      return (com.spire.presentation.packages.sprzi)(recoveredValue27);
+   }
+
+   public abstract spreuh spr_u252D__u203C_/* $VF was: spr┭‼ */();
+
+   public spreuh spr_u2529__u233C_/* $VF was: spr┩⌼ */(spreuh spreuh) {
+      if (this == spreuh.spr_u00AC__u203C_/* $VF was: spr¬‼ */()) {
+         return spreuh;
+      }
+
+      if (spreuh.spr_uFE3C__u203C_/* $VF was: spr︼‼ */()) {
+         return this.spr_u252D__u203C_/* $VF was: spr┭‼ */();
+      }
+
+      spreuh = spreuh.spr_u253D__u203C_/* $VF was: spr┽‼ */();
+      return this.spr_u2595__u203B_/* $VF was: spr▕※ */(
+         spreuh.spr_u2018__u2030_/* $VF was: spr‘‰ */().spr_u2158__u203C_/* $VF was: spr⅘‼ */(), spreuh.spr_u253C__u203C_/* $VF was: spr┼‼ */().spr_u2158__u203C_/* $VF was: spr⅘‼ */()
+      );
+   }
+
+   public sprlsh spr_u2512__u00AC_/* $VF was: spr┒¬ */() {
+      return this.spr_u00AE_;
+   }
+
+   public abstract spreuh spr_u253B__u233B_/* $VF was: spr┻⌻ */(sprlsh sprlsh, sprlsh sprlsh2);
+
+   public static int spr_u2526__u233B_(int arg0, int arg1) {
+      int recoveredValue0 = com.spire.presentation.packages.sprgxh.spr_u2013__u2327_((int)(arg0), (int)(arg1));
+      return recoveredValue0;
+   }
+
+   private static int spr_u2013__u2327_(int arg0, int arg1) {
+      if (arg0 < 1536) {
+         if (arg0 < 1024) {
+            if (arg0 < 512) {
+               if (arg1 > 80) {
+                  int recoveredValue0 = (arg1 - 80);
+                  int recoveredValue1 = (recoveredValue0 + 1);
+                  int recoveredValue2 = (recoveredValue1 / 2);
+                  int recoveredValue3 = (40 + recoveredValue2);
+                  return (int)(recoveredValue3);
+               } else {
+                  return (int)(40);
+               }
+            } else {
+               if (arg1 > 80) {
+                  if (arg1 > 100) {
+                     int recoveredValue4 = (arg1 - 100);
+                     int recoveredValue5 = (recoveredValue4 + 1);
+                     int recoveredValue6 = (recoveredValue5 / 2);
+                     int recoveredValue7 = (7 + recoveredValue6);
+                     return (int)(recoveredValue7);
+                  } else {
+                     return (int)(7);
+                  }
+               } else {
+                  return (int)(5);
+               }
             }
-        }
-    }
-
-    public abstract spreuh cfr_renamed_1770();
-
-    public spreuh cfr_renamed_8928(spreuh arg0) {
-        if (this == arg0.cfr_renamed_1769()) {
-            return arg0;
-        }
-        if (arg0.cfr_renamed_1952()) {
-            return this.cfr_renamed_1770();
-        }
-        arg0 = arg0.cfr_renamed_1775();
-        return this.cfr_renamed_1996(arg0.cfr_renamed_1832().cfr_renamed_1779(), arg0.cfr_renamed_1831().cfr_renamed_1779());
-    }
-
-    public sprlsh cfr_renamed_1997() {
-        return this.cfr_renamed_93;
-    }
-
-    public abstract spreuh cfr_renamed_8923(sprlsh var1, sprlsh var2);
+         } else {
+            if (arg1 > 100) {
+               if (arg1 > 112) {
+                  int recoveredValue8 = (arg1 - 112);
+                  int recoveredValue9 = (recoveredValue8 + 1);
+                  int recoveredValue10 = (recoveredValue9 / 2);
+                  int recoveredValue11 = (5 + recoveredValue10);
+                  return (int)(recoveredValue11);
+               } else {
+                  return (int)(5);
+               }
+            } else {
+               return (int)(4);
+            }
+         }
+      } else {
+         if (arg1 > 100) {
+            if (arg1 > 128) {
+               int recoveredValue12 = (arg1 - 128);
+               int recoveredValue13 = (recoveredValue12 + 1);
+               int recoveredValue14 = (recoveredValue13 / 2);
+               int recoveredValue15 = (4 + recoveredValue14);
+               return (int)(recoveredValue15);
+            } else {
+               return (int)(4);
+            }
+         } else {
+            return (int)(3);
+         }
+      }
+   }
 }
-

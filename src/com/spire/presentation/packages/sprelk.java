@@ -1,119 +1,83 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprbmk;
-import com.spire.presentation.packages.sprenk;
-import com.spire.presentation.packages.sprgnz;
-import com.spire.presentation.packages.sprlmk;
-import com.spire.presentation.packages.sprpwk;
-import com.spire.presentation.packages.sprqik;
-import com.spire.presentation.packages.sprqok;
-import com.spire.presentation.packages.sprrk;
-import com.spire.presentation.packages.sprtbh;
-import com.spire.presentation.packages.sprux;
-import com.spire.presentation.packages.sprvok;
 import java.io.IOException;
 import java.util.ArrayList;
-import java.util.List;
 
-public class sprelk
-extends sprlmk {
-    private final sprrk cfr_renamed_4;
+public class sprelk extends sprlmk {
+   private final sprrk spr_u2031_;
 
-    public static sprenk cfr_renamed_9661(int arg0, long arg1, sprvok arg2, int arg3, sprqik arg4, sprrk arg5, sprux arg6) throws IOException {
-        int n;
-        sprelk.cfr_renamed_9662(arg0, arg1, arg4, arg6);
-        sprqik sprqik2 = arg4;
-        int n2 = sprqik2.cfr_renamed_9656();
-        long l = sprqik2.cfr_renamed_9655();
-        long l2 = sprqik2.cfr_renamed_9655();
-        int n3 = sprqik2.cfr_renamed_9656();
-        int n4 = sprqik2.cfr_renamed_9656();
-        ArrayList<sprqok> arrayList = new ArrayList<sprqok>();
-        int n5 = n = n3 - 1;
-        while (n5 >= 0) {
-            arrayList.add(sprqok.cfr_renamed_9663(arg4, n4, arg0));
-            n5 = --n;
-        }
-        sprqik sprqik3 = arg4;
-        n = sprqik3.cfr_renamed_9656();
-        byte[] byArray = sprqik3.cfr_renamed_9664(n);
-        int n6 = sprqik3.cfr_renamed_9656();
-        sprqik3.cfr_renamed_9656();
-        ArrayList<sprbmk> arrayList2 = new ArrayList<sprbmk>();
-        int n7 = n6 - 1;
-        int n8 = n7;
-        while (n8 >= 0) {
-            arrayList2.add(sprbmk.cfr_renamed_6501(arg4, arg0));
-            n8 = --n7;
-        }
-        sprqik sprqik4 = arg4;
-        n7 = sprqik4.cfr_renamed_9656();
-        sprqik4.cfr_renamed_9656();
-        ArrayList<Long> arrayList3 = new ArrayList<Long>();
-        int n9 = n7 - 1;
-        int n10 = n9;
-        while (n10 >= 0) {
-            arrayList3.add(arg4.cfr_renamed_9655());
-            n10 = --n9;
-        }
-        sprqik sprqik5 = arg4;
-        n9 = sprqik5.cfr_renamed_9657();
-        int n11 = sprqik5.cfr_renamed_9657();
-        sprqik5.cfr_renamed_9656();
-        sprqik sprqik6 = arg4;
-        long l3 = sprqik6.cfr_renamed_9655();
-        long l4 = sprqik6.cfr_renamed_9655();
-        long l5 = sprqik6.cfr_renamed_9655();
-        long l6 = sprqik6.cfr_renamed_9655();
-        if (l6 > (long)arg4.cfr_renamed_9665()) {
-            throw new IllegalStateException(sprpwk.cfr_renamed_9("D\u0014M\u0018x\u001be\u0018D\u0018E\u000bR\u0019d\rV\u001eR]R\u0005T\u0018R\u0019D]T\u0012Y\tR\u0013C]E\u0018Z\u001c^\u0013^\u0013P]^\u0013\u0017\u001fB\u001bQ\u0018E"));
-        }
-        sprqik sprqik7 = arg4;
-        byte[] byArray2 = sprqik7.cfr_renamed_9664((int)l6);
-        byte[] byArray3 = sprqik7.cfr_renamed_9658((int)((long)arg0 + l), (int)((long)arg0 + l + l2));
-        sprqik sprqik8 = arg4;
-        byte[] byArray4 = sprqik8.cfr_renamed_9664((int)(arg1 - (long)(sprqik8.cfr_renamed_9666() - arg0) - 20L));
-        byte[] byArray5 = sprqik7.cfr_renamed_9658((int)((long)arg0 + arg1 - 20L), (int)((long)arg0 + arg1));
-        sprqik7.cfr_renamed_9667(byArray5.length);
-        return new sprelk(arg0, arg1, arg2, arg3, n2, n3, arrayList, byArray, n6, arrayList2, n7, arrayList3, n9, n11, l3, l4, l5, byArray3, byArray2, byArray5, arg5);
-    }
+   public static sprenk spr_u232C__u2440_/* $VF was: spr⌬⑀ */(int i, long j, sprvok sprvok, int k, sprqik sprqik, sprrk sprrk, sprux sprux) throws IOException {
+      spr_u232E__u2444_/* $VF was: spr⌮⑄ */(i, j, sprqik, sprux);
+      int l = sprqik.spr_u251F__u2440_/* $VF was: spr┟⑀ */();
+      long i1 = sprqik.spr_u2339__u2440_/* $VF was: spr⌹⑀ */();
+      long j1 = sprqik.spr_u2339__u2440_/* $VF was: spr⌹⑀ */();
+      int k1 = sprqik.spr_u251F__u2440_/* $VF was: spr┟⑀ */();
+      int l1 = sprqik.spr_u251F__u2440_/* $VF was: spr┟⑀ */();
+      ArrayList arraylist = new ArrayList();
 
-    public sprtbh cfr_renamed_9668() throws IOException {
-        if (this.cfr_renamed_4 == sprvok.cfr_renamed_1) {
-            return new sprtbh(this.cfr_renamed_9287(), this.cfr_renamed_4);
-        }
-        throw new IllegalStateException(new StringBuilder().insert(0, sprgnz.cfr_renamed_9("8\u0010\u0015\u001eZ\u0015\t\\\u0014\u0013\u000e\\*;*\\\u0018\u0010\u0015\u001eV\\\u0013\bZ\u0015\t\\")).append(((Enum)((Object)this.cfr_renamed_4)).name()).toString());
-    }
+      int i2;
+      for (int l4 = i2 = k1 - 1; l4 >= 0; l4 = i2) {
+         i2--;
+         arraylist.add(sprqok.spr_u322C__u20DD__u2440_/* $VF was: spr㈬⃝⑀ */(sprqik, l1, i));
+      }
 
-    /*
-     * WARNING - void declaration
-     */
-    private /* synthetic */ sprelk(int n, long l, sprvok sprvok2, int n2, int n3, int n4, List<sprqok> list, byte[] byArray, int n5, List<sprbmk> list2, int n6, List<Long> list3, int n7, int n8, long l2, long l3, long l4, byte[] byArray2, byte[] byArray3, byte[] byArray4, sprrk sprrk2) {
-        super((int)arg0, (long)arg1, (sprvok)arg2, (int)arg3, (int)arg4, (int)arg5, (List<sprqok>)arg6, (byte[])arg7, (int)arg8, (List<sprbmk>)arg9, (int)arg10, (List<Long>)arg11, (int)arg12, (int)arg13, (long)arg14, (long)arg15, (long)arg16, (byte[])arg17, (byte[])arg18, (byte[])arg19);
-        void arg19;
-        void arg18;
-        void arg17;
-        void arg16;
-        void arg15;
-        void arg14;
-        void arg13;
-        void arg12;
-        void arg11;
-        void arg10;
-        void arg9;
-        void arg8;
-        void arg7;
-        void arg6;
-        void arg5;
-        void arg4;
-        void arg3;
-        void arg2;
-        void arg1;
-        void arg0;
-        this.cfr_renamed_4 = sprrk2;
-    }
+      byte[] abyte = sprqik.spr_u257D__u2440_/* $VF was: spr╽⑀ */(sprqik.spr_u251F__u2440_/* $VF was: spr┟⑀ */());
+      int j2 = sprqik.spr_u251F__u2440_/* $VF was: spr┟⑀ */();
+      sprqik.spr_u251F__u2440_/* $VF was: spr┟⑀ */();
+      ArrayList arraylist1 = new ArrayList();
+      int k2 = j2 - 1;
+
+      for (int j4 = k2; j4 >= 0; j4 = k2) {
+         k2--;
+         arraylist1.add(sprbmk.spr_u233E__u224B_/* $VF was: spr⌾≋ */(sprqik, i));
+      }
+
+      k2 = sprqik.spr_u251F__u2440_/* $VF was: spr┟⑀ */();
+      sprqik.spr_u251F__u2440_/* $VF was: spr┟⑀ */();
+      ArrayList arraylist2 = new ArrayList();
+      int l2 = k2 - 1;
+
+      for (int k4 = l2; k4 >= 0; k4 = l2) {
+         l2--;
+         arraylist2.add(sprqik.spr_u2339__u2440_/* $VF was: spr⌹⑀ */());
+      }
+
+      l2 = sprqik.spr_u2103__u2440_/* $VF was: spr℃⑀ */();
+      int i3 = sprqik.spr_u2103__u2440_/* $VF was: spr℃⑀ */();
+      sprqik.spr_u251F__u2440_/* $VF was: spr┟⑀ */();
+      long j3 = sprqik.spr_u2339__u2440_/* $VF was: spr⌹⑀ */();
+      long k3 = sprqik.spr_u2339__u2440_/* $VF was: spr⌹⑀ */();
+      long l3 = sprqik.spr_u2339__u2440_/* $VF was: spr⌹⑀ */();
+      long i4 = sprqik.spr_u2339__u2440_/* $VF was: spr⌹⑀ */();
+      if (i4 > sprqik.spr_u2120__u233E_/* $VF was: spr℠⌾ */()) {
+         throw new IllegalStateException(
+            sprpwk.spr_u2156__u201C_/* $VF was: spr⅖“ */(
+               "D\u0014M\u0018x\u001be\u0018D\u0018E\u000bR\u0019d\rV\u001eR]R\u0005T\u0018R\u0019D]T\u0012Y\tR\u0013C]E\u0018Z\u001c^\u0013^\u0013P]^\u0013\u0017\u001fB\u001bQ\u0018E"
+            )
+         );
+      }
+
+      byte[] abyte1 = sprqik.spr_u257D__u2440_/* $VF was: spr╽⑀ */((int)i4);
+      byte[] abyte2 = sprqik.spr_u2449__u2444_/* $VF was: spr⑉⑄ */((int)(i + i1), (int)(i + i1 + j1));
+      byte[] abyte3 = sprqik.spr_u257D__u2440_/* $VF was: spr╽⑀ */((int)(j - (sprqik.spr_u2021__u2440_/* $VF was: spr‡⑀ */() - i) - 20L));
+      byte[] abyte4;
+      sprqik.spr_u2550__u2440_/* $VF was: spr═⑀ */((abyte4 = sprqik.spr_u2449__u2444_/* $VF was: spr⑉⑄ */((int)(i + j - 20L), (int)(i + j))).length);
+      return new sprelk(i, j, sprvok, k, l, k1, arraylist, abyte, j2, arraylist1, k2, arraylist2, l2, i3, j3, k3, l3, abyte2, abyte1, abyte4, sprrk);
+   }
+
+   public com.spire.presentation.packages.sprtbh spr_u2578__u2440_() throws java.io.IOException {
+      com.spire.presentation.packages.sprvok recoveredValue0 = ((com.spire.presentation.packages.sprenk)(this)).spr_u2031_;
+      com.spire.presentation.packages.sprvok recoveredValue1 = com.spire.presentation.packages.sprvok.spr_u2026_;
+      if (!(((java.lang.Object)(recoveredValue0)) != ((java.lang.Object)(recoveredValue1)))) {
+         com.spire.presentation.packages.sprtbh recoveredValue5 = new com.spire.presentation.packages.sprtbh((byte[])((((com.spire.presentation.packages.sprelk)(this)).spr_uFE3B__u2444_())), (com.spire.presentation.packages.sprrk)((((com.spire.presentation.packages.sprelk)(this)).spr_u2031_)));
+         return (com.spire.presentation.packages.sprtbh)(recoveredValue5);
+      }
+      java.lang.IllegalStateException recoveredValue16 = new java.lang.IllegalStateException((java.lang.String)((((java.lang.StringBuilder)((((java.lang.StringBuilder)((((java.lang.StringBuilder)((new java.lang.StringBuilder()))).insert((int)(0), (java.lang.String)((com.spire.presentation.packages.sprgnz.spr_u2156__u201C_((java.lang.String)(("8\u0010\u0015\u001eZ\u0015\t\\\u0014\u0013\u000e\\*;*\\\u0018\u0010\u0015\u001eV\\\u0013\bZ\u0015\t\\"))))))))).append((java.lang.String)((((com.spire.presentation.packages.sprvok)((((com.spire.presentation.packages.sprenk)(this)).spr_u2031_))).name())))))).toString())));
+      throw recoveredValue16;
+   }
+
+   private sprelk(int arg0, long arg1, com.spire.presentation.packages.sprvok arg2, int arg3, int arg4, int arg5, java.util.List arg6, byte[] arg7, int arg8, java.util.List arg9, int arg10, java.util.List arg11, int arg12, int arg13, long arg14, long arg15, long arg16, byte[] arg17, byte[] arg18, byte[] arg19, com.spire.presentation.packages.sprrk arg20) {
+      super((int)(arg0), (long)(arg1), (com.spire.presentation.packages.sprvok)(arg2), (int)(arg3), (int)(arg4), (int)(arg5), (java.util.List)(arg6), (byte[])(arg7), (int)(arg8), (java.util.List)(arg9), (int)(arg10), (java.util.List)(arg11), (int)(arg12), (int)(arg13), (long)(arg14), (long)(arg15), (long)(arg16), (byte[])(arg17), (byte[])(arg18), (byte[])(arg19));
+      this.spr_u2031_ = arg20;
+   }
 }
-

@@ -1,85 +1,79 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
-
-import com.spire.presentation.packages.sprawc;
-import com.spire.presentation.packages.sprtea;
-import com.spire.presentation.packages.sprygn;
 
 @sprtea
 public final class sprcvo {
-    public static final int cfr_renamed_2 = 2;
-    public static final int cfr_renamed_3 = 2;
-    public static final int cfr_renamed_4 = 1;
+   public static final int spr_u203C_ = 2;
+   public static final int spr_u201D_ = 2;
+   public static final int spr_u2031_ = 1;
 
-    public static String cfr_renamed_9(String s) {
-        int n = s.length();
-        int n2 = n - 1;
-        char[] cArray = new char[n];
-        int n3 = (3 ^ 5) << 3 ^ 1;
-        int cfr_ignored_0 = (3 ^ 5) << 3 ^ (2 ^ 5);
-        int n4 = n2;
-        int n5 = 2 << 3 ^ 1;
-        while (n4 >= 0) {
-            int n6 = n2--;
-            cArray[n6] = (char)(s.charAt(n6) ^ n5);
-            if (n2 < 0) break;
-            int n7 = n2--;
-            cArray[n7] = (char)(s.charAt(n7) ^ n3);
-            n4 = n2;
-        }
-        return new String(cArray);
-    }
+   public static String spr_u2156__u201C_/* $VF was: spr⅖“ */(String s) {
+      int k1 = 2 << 3 ^ 1;
+      int l1 = (3 ^ 5) << 3 ^ 2 ^ 5;
+      int i2 = (3 ^ 5) << 3 ^ 1;
+      int j2 = s.length();
+      char[] achar1 = new char[j2];
+      boolean flag = true;
+      int j;
+      int i1 = j = j2 - 1;
+      char[] achar = achar1;
+      int k = i2;
+      int l = i1;
+      int i = k1;
 
-    /*
-     * Enabled aggressive block sorting
-     */
-    public static String cfr_renamed_957(int arg0) {
-        switch (arg0) {
-            case 1: {
-                return sprygn.cfr_renamed_9("\t\u001a3\u001c");
-            }
-            case 2: {
-                return sprawc.cfr_renamed_9("OLu`lZj");
-            }
-        }
-        return sprygn.cfr_renamed_9("\"$\u001c$\u0018=\u0019j##\u0011,>$\u001c\u0019\u0012>4%\u0005/W<\u0016&\u0002/Y");
-    }
+      while (l >= 0) {
+         l1 = j;
+         int j1 = s.charAt(j);
+         j--;
+         achar[l1] = (char)(j1 ^ i);
+         if (j < 0) {
+            break;
+         }
 
-    /*
-     * Enabled aggressive block sorting
-     */
-    public static String cfr_renamed_5544(int arg0) {
-        switch (arg0) {
-            case 1: {
-                return sprawc.cfr_renamed_9("`lZj");
-            }
-            case 2: {
-                return sprygn.cfr_renamed_9("9%\u0003\t\u001a3\u001c");
-            }
-        }
-        return sprawc.cfr_renamed_9("TMjMnTo\u0003UJgEHMjpdWBLsF!U`OtF/");
-    }
+         j1 = j--;
+         achar[j1] = (char)(s.charAt(j1) ^ k);
+         l = j;
+      }
 
-    public static int[] cfr_renamed_205() {
-        int[] nArray = new int[2];
-        nArray[0] = 1;
-        nArray[1] = 2;
-        return nArray;
-    }
+      return new String(achar);
+   }
 
-    public static int cfr_renamed_5644(String arg0) {
-        if (sprygn.cfr_renamed_9("\t\u001a3\u001c").equals(arg0)) {
-            return 1;
-        }
-        if (sprawc.cfr_renamed_9("OLu`lZj").equals(arg0)) {
-            return 2;
-        }
-        throw new IllegalArgumentException(sprygn.cfr_renamed_9("\u001f\u0019!\u0019%\u0000$W\u001e\u001e,\u0011\u0003\u0019!$/\u0003\t\u00188\u0012j\u0019+\u001a/Y"));
-    }
+   public static String spr_u2243_/* $VF was: spr≃ */(int i) {
+      switch (i) {
+         case 1:
 
-    private /* synthetic */ sprcvo() {
-    }
+            return sprygn.spr_u2156__u201C_/* $VF was: spr⅖“ */("\t\u001a3\u001c");
+         case 2:
+            return sprawc.spr_u2156__u201C_/* $VF was: spr⅖“ */("OLu`lZj");
+         default:
+            return sprygn.spr_u2156__u201C_/* $VF was: spr⅖“ */("\"$\u001c$\u0018=\u0019j##\u0011,>$\u001c\u0019\u0012>4%\u0005/W<\u0016&\u0002/Y");
+      }
+   }
+
+   public static String spr_u253E__u2019_/* $VF was: spr┾’ */(int i) {
+      switch (i) {
+         case 1:
+
+            return sprawc.spr_u2156__u201C_/* $VF was: spr⅖“ */("`lZj");
+         case 2:
+            return sprygn.spr_u2156__u201C_/* $VF was: spr⅖“ */("9%\u0003\t\u001a3\u001c");
+         default:
+            return sprawc.spr_u2156__u201C_/* $VF was: spr⅖“ */("TMjMnTo\u0003UJgEHMjpdWBLsF!U`OtF/");
+      }
+   }
+
+   public static int[] spr_u2551__u00AC_/* $VF was: spr║¬ */() {
+      return new int[]{1, 2};
+   }
+
+   public static int spr_u322B__u20E1__u222F_/* $VF was: spr㈫⃡∯ */(String s) {
+      if (sprygn.spr_u2156__u201C_/* $VF was: spr⅖“ */("\t\u001a3\u001c").equals(s)) {
+         return 1;
+      } else if (sprawc.spr_u2156__u201C_/* $VF was: spr⅖“ */("OLu`lZj").equals(s)) {
+         return 2;
+      } else {
+         throw new IllegalArgumentException(
+            sprygn.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u001f\u0019!\u0019%\u0000$W\u001e\u001e,\u0011\u0003\u0019!$/\u0003\t\u00188\u0012j\u0019+\u001a/Y")
+         );
+      }
+   }
 }
-

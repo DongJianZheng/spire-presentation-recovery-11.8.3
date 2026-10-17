@@ -1,124 +1,94 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.spravp;
-import com.spire.presentation.packages.sprdto;
-import com.spire.presentation.packages.sprnyja;
-import com.spire.presentation.packages.sprqyo;
-import com.spire.presentation.packages.sprtea;
-import com.spire.presentation.packages.sprusca;
-import com.spire.presentation.packages.sprwin;
 import java.util.Iterator;
 
 @sprtea
 public class sprxzo {
-    private static final sprusca cfr_renamed_4;
+   private static final sprusca spr_u2031_;
 
-    /*
-     * WARNING - void declaration
-     */
-    private static /* synthetic */ void cfr_renamed_17172(String string, String string2, sprwin sprwin2) {
-        void arg1;
-        String arg0;
-        void arg2;
-        void v0 = arg2;
-        arg2.cfr_renamed_12423("Override");
-        v0.cfr_renamed_12405("PartName", arg0);
-        v0.cfr_renamed_12405("ContentType", (String)arg1);
-        v0.cfr_renamed_12439();
-    }
+   static {
+      String[] astring = new String[12];
+      boolean flag = true;
+      astring[0] = "application/vnd.openxmlformats-package.relationships+xml";
+      astring[1] = "image/bmp";
+      astring[2] = "image/x-emf";
+      astring[3] = "image/gif";
+      astring[4] = "image/jpeg";
+      astring[5] = "image/x-pcz";
+      astring[6] = "image/png";
+      astring[7] = "image/x-wmf";
+      astring[8] = "application/vnd.openxmlformats-officedocument.obfuscatedFont";
+      astring[9] = "application/vnd.openxmlformats-package.digital-signature-origin";
+      astring[10] = "application/vnd.openxmlformats-package.digital-signature-certificate";
+      astring[11] = "image/svg+xml";
+      spr_u2031_ = new sprusca(astring);
+   }
 
-    static {
-        String[] stringArray = new String[12];
-        stringArray[0] = "application/vnd.openxmlformats-package.relationships+xml";
-        stringArray[1] = "image/bmp";
-        stringArray[2] = "image/x-emf";
-        stringArray[3] = "image/gif";
-        stringArray[4] = "image/jpeg";
-        stringArray[5] = "image/x-pcz";
-        stringArray[6] = "image/png";
-        stringArray[7] = "image/x-wmf";
-        stringArray[8] = "application/vnd.openxmlformats-officedocument.obfuscatedFont";
-        stringArray[9] = "application/vnd.openxmlformats-package.digital-signature-origin";
-        stringArray[10] = "application/vnd.openxmlformats-package.digital-signature-certificate";
-        stringArray[11] = "image/svg+xml";
-        cfr_renamed_4 = new sprusca(stringArray);
-    }
+   public static void spr_u2511__u2516_/* $VF was: spr┑┖ */(sprdto sprdto, boolean i) {
+      spravp spravpx = new spravp();
+      spravp spravpx__local29_14 = new spravp();
 
-    /*
-     * WARNING - void declaration
-     */
-    private static /* synthetic */ void cfr_renamed_17173(String string, String string2, sprwin sprwin2) {
-        void arg1;
-        String arg0;
-        void arg2;
-        void v0 = arg2;
-        arg2.cfr_renamed_12423("Default");
-        v0.cfr_renamed_12405("Extension", arg0);
-        v0.cfr_renamed_12405("ContentType", (String)arg1);
-        v0.cfr_renamed_12439();
-    }
+      for (Object __recoveredObject31 : sprdto.spr_u257D__u2516_/* $VF was: spr╽┖ */()) { sprqyo sprqyox = (sprqyo)__recoveredObject31;
+         switch (spr_u2031_.spr_u2327__u2157_/* $VF was: spr⌧⅗ */(sprqyox.spr_u322C__u20DD__uFEFF__u2014_/* $VF was: spr㈬⃝﻿— */())) {
+            case 0:
+               break;
+            case 1:
+            case 2:
+            case 3:
+            case 4:
+            case 5:
+            case 6:
+            case 7:
+            case 8:
+            case 9:
+            case 10:
+            case 11:
 
-    /*
-     * Enabled aggressive block sorting
-     */
-    public static void cfr_renamed_13286(sprdto arg0, boolean arg1) {
-        sprnyja sprnyja2;
-        Iterator iterator;
-        Object object2;
-        spravp spravp2 = new spravp();
-        spravp spravp3 = new spravp();
-        block4: for (Object object2 : arg0.cfr_renamed_13274()) {
-            switch (cfr_renamed_4.cfr_renamed_12854(((sprqyo)object2).cfr_renamed_696())) {
-                case 0: {
-                    continue block4;
-                }
-                case 1: 
-                case 2: 
-                case 3: 
-                case 4: 
-                case 5: 
-                case 6: 
-                case 7: 
-                case 8: 
-                case 9: 
-                case 10: 
-                case 11: {
-                    spravp2.cfr_renamed_13301(((sprqyo)object2).cfr_renamed_4780(), ((sprqyo)object2).cfr_renamed_696());
-                    continue block4;
-                }
-            }
-            spravp3.cfr_renamed_12160(((sprqyo)object2).cfr_renamed_313(), ((sprqyo)object2).cfr_renamed_696());
-        }
-        sprqyo sprqyo2 = new sprqyo("/[Content_Types].xml", "");
-        arg0.cfr_renamed_13274().cfr_renamed_13275(sprqyo2);
-        Object object3 = object2 = new sprwin(sprqyo2.cfr_renamed_13232(), arg1);
-        ((sprwin)object3).cfr_renamed_12458("Types");
-        ((sprwin)object3).cfr_renamed_12405("xmlns", "http://schemas.openxmlformats.org/package/2006/content-types");
-        Iterator iterator2 = iterator = spravp2.iterator();
-        while (iterator2.hasNext()) {
-            sprnyja2 = (sprnyja)iterator.next();
-            sprxzo.cfr_renamed_17173((String)sprnyja2.getKey(), (String)sprnyja2.getValue(), (sprwin)object2);
-            iterator2 = iterator;
-        }
-        sprxzo.cfr_renamed_17173("rels", "application/vnd.openxmlformats-package.relationships+xml", (sprwin)object2);
-        sprxzo.cfr_renamed_17173("xml", "application/xml", (sprwin)object2);
-        iterator = spravp3.iterator();
-        Iterator iterator3 = iterator;
-        while (true) {
-            if (!iterator3.hasNext()) {
-                ((sprwin)object2).cfr_renamed_12453();
-                return;
-            }
-            sprnyja2 = (sprnyja)iterator.next();
-            sprxzo.cfr_renamed_17172((String)sprnyja2.getKey(), (String)sprnyja2.getValue(), (sprwin)object2);
-            iterator3 = iterator;
-        }
-    }
+               spravpx__local29_14.spr_u257A__u00AC_/* $VF was: spr╺¬ */(sprqyox.spr_u222D__u222B_/* $VF was: spr∭∫ */(), sprqyox.spr_u322C__u20DD__uFEFF__u2014_/* $VF was: spr㈬⃝﻿— */());
+               break;
+            default:
+               spravpx__local29_14.spr_u2545__u00AC_/* $VF was: spr╅¬ */(sprqyox.spr_u232D__uFEFF__u2014_/* $VF was: spr⌭﻿— */(), sprqyox.spr_u322C__u20DD__uFEFF__u2014_/* $VF was: spr㈬⃝﻿— */());
+         }
+      }
 
-    private /* synthetic */ sprxzo() {
-    }
+      sprqyo sprqyo = new sprqyo("/[Content_Types].xml", "");
+      sprdto.spr_u257D__u2516_/* $VF was: spr╽┖ */().spr_u2154__u2516_/* $VF was: spr⅔┖ */(sprqyo);
+      sprwin sprwin = new sprwin(sprqyo.spr_u25D1__u250D_/* $VF was: spr◑┍ */(), (boolean)i);
+      sprwin.spr_u2594__u00AC_/* $VF was: spr▔¬ */("Types");
+      sprwin.spr_u253B__u00A9_/* $VF was: spr┻© */("xmlns", "http://schemas.openxmlformats.org/package/2006/content-types");
+
+      Iterator iterator;
+      for (Iterator iterator2 = iterator = spravpx__local29_14.iterator(); iterator2.hasNext(); iterator2 = iterator) {
+         sprnyja sprnyjax;
+         spr_u2528__u251A_/* $VF was: spr┨┚ */((String)(sprnyjax = (sprnyja)iterator.next()).getKey(), (String)sprnyjax.getValue(), sprwin);
+      }
+
+      spr_u2528__u251A_/* $VF was: spr┨┚ */("rels", "application/vnd.openxmlformats-package.relationships+xml", sprwin);
+      spr_u2528__u251A_/* $VF was: spr┨┚ */("xml", "application/xml", sprwin);
+
+      for (Iterator iterator1 = iterator = spravpx__local29_14.iterator(); iterator1.hasNext(); iterator1 = iterator) {
+         sprnyja sprnyja;
+         spr_u232E__u251A_/* $VF was: spr⌮┚ */((String)(sprnyja = (sprnyja)iterator.next()).getKey(), (String)sprnyja.getValue(), sprwin);
+      }
+
+      sprwin.spr_u322E__u20DE__u00AC_/* $VF was: spr㈮⃞¬ */();
+   }
+
+   private static void spr_u2528__u251A_(String arg0, String arg1, sprwin arg2) {
+      arg2.spr_u2541__u00A9_("Default");
+      arg2.spr_u253B__u00A9_("Extension", arg0);
+      arg2.spr_u253B__u00A9_("ContentType", arg1);
+      arg2.spr_u2109__u00AC_();
+   }
+
+   private static void spr_u232E__u251A_(java.lang.String arg0, java.lang.String arg1, com.spire.presentation.packages.sprwin arg2) {
+      java.lang.String recoveredValue0 = "ContentType";
+      java.lang.String recoveredValue1 = "PartName";
+      java.lang.String recoveredValue2 = "Override";
+      ((com.spire.presentation.packages.sprwin)(arg2)).spr_u2541__u00A9_((java.lang.String)(recoveredValue2));
+      ((com.spire.presentation.packages.sprwin)(arg2)).spr_u253B__u00A9_((java.lang.String)(recoveredValue1), (java.lang.String)(arg0));
+      ((com.spire.presentation.packages.sprwin)(arg2)).spr_u253B__u00A9_((java.lang.String)(recoveredValue0), (java.lang.String)(arg1));
+      ((com.spire.presentation.packages.sprwin)(arg2)).spr_u2109__u00AC_();
+      return;
+   }
 }
-

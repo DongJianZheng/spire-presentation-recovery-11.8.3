@@ -1,21 +1,15 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprlvh;
 import java.security.spec.KeySpec;
 
-public class sprqnh
-implements KeySpec {
-    private sprlvh cfr_renamed_4;
+public class sprqnh implements KeySpec {
+   private sprlvh spr_u2031_;
 
-    public sprlvh cfr_renamed_2110() {
-        return this.cfr_renamed_4;
-    }
+   public sprlvh spr_u253E__u2013_/* $VF was: spr┾– */() {
+      return this.spr_u2031_;
+   }
 
-    public sprqnh(sprlvh sprlvh2) {
-        this.cfr_renamed_4 = sprlvh2;
-    }
+   public sprqnh(sprlvh sprlvh) {
+      this.spr_u2031_ = sprlvh;
+   }
 }
-

@@ -1,138 +1,130 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprrgf;
-import com.spire.presentation.packages.sprvse;
-import com.spire.presentation.packages.spryky;
 import java.security.spec.AlgorithmParameterSpec;
 
-public class sprzef
-implements AlgorithmParameterSpec {
-    private final int cfr_renamed_102;
-    private final int cfr_renamed_93;
-    public static final String cfr_renamed_86 = "SHA-1";
-    public static final String cfr_renamed_152 = "SHA-384";
-    public static final int cfr_renamed_112 = 50;
-    public static final String cfr_renamed_119 = "SHA-224";
-    public static final int cfr_renamed_91 = 11;
-    public static final String cfr_renamed_0 = "SHA-256";
-    private final String cfr_renamed_1;
-    public static final String cfr_renamed_2 = "SHA-512";
-    private final int cfr_renamed_3;
-    private int cfr_renamed_4;
+public class sprzef implements AlgorithmParameterSpec {
+   private final int spr_u2022_;
+   private final int spr_u00AE_;
+   public static final String spr_u00A9_ = "SHA-1";
+   public static final String spr_u2019_ = "SHA-384";
+   public static final int spr_u00B6_ = 50;
+   public static final String spr_u201C_ = "SHA-224";
+   public static final int spr_u2018_ = 11;
+   public static final String spr_u2020_ = "SHA-256";
+   private final String spr_u2026_;
+   public static final String spr_u203C_ = "SHA-512";
+   private final int spr_u201D_;
+   private int spr_u2031_;
 
-    public int cfr_renamed_1186() {
-        return this.cfr_renamed_3;
-    }
+   public int spr_u21AE__u2042_/* $VF was: spr↮⁂ */() {
+      return this.spr_u201D_;
+   }
 
-    public sprzef(int arg0, int arg1) {
-        this(arg0, arg1, cfr_renamed_0);
-    }
+   public sprzef(int i, int j) {
+      this(i, j, "SHA-256");
+   }
 
-    public String cfr_renamed_580() {
-        return this.cfr_renamed_1;
-    }
+   public String spr_u2525_/* $VF was: spr┥ */() {
+      return this.spr_u2026_;
+   }
 
-    public sprzef(int arg0) {
-        this(arg0, cfr_renamed_0);
-    }
+   public sprzef(int i) {
+      this(i, "SHA-256");
+   }
 
-    public sprzef() {
-        this(11, 50, cfr_renamed_0);
-    }
+   public sprzef() {
+      this(11, 50, "SHA-256");
+   }
 
-    public int cfr_renamed_1144() {
-        return this.cfr_renamed_93;
-    }
+   public int spr_u2449__u2046_/* $VF was: spr⑉⁆ */() {
+      return this.spr_u00AE_;
+   }
 
-    public sprzef(int arg0, int arg1, int arg2) {
-        this(arg0, arg1, arg2, cfr_renamed_0);
-    }
+   public sprzef(int i, int j, int k) {
+      this(i, j, k, "SHA-256");
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprzef(int n, int n2, String string) {
-        void arg2;
-        void arg1;
-        void arg0;
-        if (n < 1) {
-            throw new IllegalArgumentException(sprvse.cfr_renamed_9("@;@n^o\ryH;]t^rYr[~"));
-        }
-        if (arg0 > 32) {
-            throw new IllegalArgumentException(spryky.cfr_renamed_9("\u0010r\u0014!]&\u0012=]>\u001c \u001a7"));
-        }
-        this.cfr_renamed_3 = arg0;
-        this.cfr_renamed_102 = 1 << arg0;
-        if (arg1 < 0) {
-            throw new IllegalArgumentException(sprvse.cfr_renamed_9("Y;@n^o\ryH;]t^rYr[~"));
-        }
-        if (arg1 > this.cfr_renamed_102) {
-            throw new IllegalArgumentException(spryky.cfr_renamed_9("&]?\b!\tr\u001f7]>\u0018!\u000er\t:\u001c<]<]o]`#?"));
-        }
-        sprzef sprzef2 = this;
-        sprzef2.cfr_renamed_93 = arg1;
-        sprzef2.cfr_renamed_4 = sprrgf.cfr_renamed_826((int)arg0);
-        this.cfr_renamed_1 = arg2;
-    }
+   public sprzef(int i, int j, String s) {
+      if (i < 1) {
+         throw new IllegalArgumentException(sprvse.spr_u2156__u201C_/* $VF was: spr⅖“ */("@;@n^o\ryH;]t^rYr[~"));
+      }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprzef(int n, String string) {
-        void arg1;
-        void arg0;
-        int n2;
-        if (n < 1) {
-            throw new IllegalArgumentException(sprvse.cfr_renamed_9("pHb\rhDaH;@n^o\ryH;]t^rYr[~"));
-        }
-        int n3 = 0;
-        int n4 = n2 = 1;
-        while (n4 < arg0) {
-            ++n3;
-            n4 = n2 <<= 1;
-        }
-        sprzef sprzef2 = this;
-        sprzef sprzef3 = this;
-        sprzef3.cfr_renamed_93 = (n2 >>> 1) / n3;
-        sprzef3.cfr_renamed_3 = n3;
-        sprzef2.cfr_renamed_102 = n2;
-        sprzef2.cfr_renamed_4 = sprrgf.cfr_renamed_826(n3);
-        this.cfr_renamed_1 = arg1;
-    }
+      if (i > 32) {
+         throw new IllegalArgumentException(spryky.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u0010r\u0014!]&\u0012=]>\u001c \u001a7"));
+      }
 
-    public sprzef(int arg0, int arg1, int arg2, String arg3) {
-        this.cfr_renamed_3 = arg0;
-        if (this.cfr_renamed_3 < 1) {
-            throw new IllegalArgumentException(spryky.cfr_renamed_9("\u0010r\u0010'\u000e&]0\u0018r\r=\u000e;\t;\u000b7"));
-        }
-        if (arg0 > 32) {
-            throw new IllegalArgumentException(sprvse.cfr_renamed_9(";@;Dh\roBt\rwLiJ~"));
-        }
-        this.cfr_renamed_102 = 1 << arg0;
-        this.cfr_renamed_93 = arg1;
-        if (arg1 < 0) {
-            throw new IllegalArgumentException(spryky.cfr_renamed_9("\tr\u0010'\u000e&]0\u0018r\r=\u000e;\t;\u000b7"));
-        }
-        if (arg1 > this.cfr_renamed_102) {
-            throw new IllegalArgumentException(sprvse.cfr_renamed_9("o\rvXhY;O~\rwHh^;YsLu\ru\r&\r)sv"));
-        }
-        if (sprrgf.cfr_renamed_824(arg2) != arg0 || !sprrgf.cfr_renamed_827(arg2)) {
-            throw new IllegalArgumentException(spryky.cfr_renamed_9("\r=\u0011+\u0013=\u0010;\u001c>];\u000er\u0013=\tr\u001cr\u001b;\u0018>\u0019r\r=\u0011+\u0013=\u0010;\u001c>]4\u0012 ]\u0015;zO\f\u0010{"));
-        }
-        sprzef sprzef2 = this;
-        sprzef2.cfr_renamed_4 = arg2;
-        sprzef2.cfr_renamed_1 = arg3;
-    }
+      this.spr_u201D_ = i;
+      this.spr_u2022_ = 1 << i;
+      if (j < 0) {
+         throw new IllegalArgumentException(sprvse.spr_u2156__u201C_/* $VF was: spr⅖“ */("Y;@n^o\ryH;]t^rYr[~"));
+      }
 
-    public int cfr_renamed_1185() {
-        return this.cfr_renamed_4;
-    }
+      if (j > this.spr_u2022_) {
+         throw new IllegalArgumentException(spryky.spr_u2156__u201C_/* $VF was: spr⅖“ */("&]?\b!\tr\u001f7]>\u0018!\u000er\t:\u001c<]<]o]`#?"));
+      }
 
-    public int cfr_renamed_1146() {
-        return this.cfr_renamed_102;
-    }
+      this.spr_u00AE_ = j;
+      this.spr_u2031_ = sprrgf.spr_u2026__u2020_/* $VF was: spr…† */(i);
+      this.spr_u2026_ = s;
+   }
+
+   public sprzef(int i, String s) {
+      if (i < 1) {
+         throw new IllegalArgumentException(sprvse.spr_u2156__u201C_/* $VF was: spr⅖“ */("pHb\rhDaH;@n^o\ryH;]t^rYr[~"));
+      }
+
+      int j = 0;
+
+      byte b0;
+      for (byte b1 = b0 = 1; b1 < i; b1 = b0) {
+         j++;
+         b0 <<= 1;
+      }
+
+      this.spr_u00AE_ = (b0 >>> 1) / j;
+      this.spr_u201D_ = j;
+      this.spr_u2022_ = b0;
+      this.spr_u2031_ = sprrgf.spr_u2026__u2020_/* $VF was: spr…† */(j);
+      this.spr_u2026_ = s;
+   }
+
+   public sprzef(int i, int j, int k, String s) {
+      this.spr_u201D_ = i;
+      if (i < 1) {
+         throw new IllegalArgumentException(spryky.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u0010r\u0010'\u000e&]0\u0018r\r=\u000e;\t;\u000b7"));
+      }
+
+      if (i > 32) {
+         throw new IllegalArgumentException(sprvse.spr_u2156__u201C_/* $VF was: spr⅖“ */(";@;Dh\roBt\rwLiJ~"));
+      }
+
+      this.spr_u2022_ = 1 << i;
+      this.spr_u00AE_ = j;
+      if (j < 0) {
+         throw new IllegalArgumentException(spryky.spr_u2156__u201C_/* $VF was: spr⅖“ */("\tr\u0010'\u000e&]0\u0018r\r=\u000e;\t;\u000b7"));
+      }
+
+      if (j > this.spr_u2022_) {
+         throw new IllegalArgumentException(sprvse.spr_u2156__u201C_/* $VF was: spr⅖“ */("o\rvXhY;O~\rwHh^;YsLu\ru\r&\r)sv"));
+      }
+
+      if (sprrgf.spr_u252F__u2021_/* $VF was: spr┯‡ */(k) == i && sprrgf.spr_u203B__u2020_/* $VF was: spr※† */(k)) {
+         this.spr_u2031_ = k;
+         this.spr_u2026_ = s;
+      } else {
+         throw new IllegalArgumentException(
+            spryky.spr_u2156__u201C_/* $VF was: spr⅖“ */(
+               "\r=\u0011+\u0013=\u0010;\u001c>];\u000er\u0013=\tr\u001cr\u001b;\u0018>\u0019r\r=\u0011+\u0013=\u0010;\u001c>]4\u0012 ]\u0015;zO\f\u0010{"
+            )
+         );
+      }
+   }
+
+   public int spr_u2103__u2020_/* $VF was: spr℃† */() {
+      return this.spr_u2031_;
+   }
+
+   public int spr_u2444__u00AC_/* $VF was: spr⑄¬ */() {
+      return this.spr_u2022_;
+   }
 }
-

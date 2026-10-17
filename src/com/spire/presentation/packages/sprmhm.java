@@ -1,46 +1,37 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprjah;
-import com.spire.presentation.packages.sprmam;
-import com.spire.presentation.packages.sprzcm;
 import java.io.ByteArrayOutputStream;
 import java.io.IOException;
 
-public class sprmhm
-extends sprzcm {
-    public byte[] cfr_renamed_4;
+public class sprmhm extends sprzcm {
+   public byte[] spr_u2031_;
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprmhm(int n) {
-        void arg0;
-        sprmhm sprmhm2 = this;
-        sprmhm2.cfr_renamed_4 = new byte[1];
-        sprmhm2.cfr_renamed_4[0] = (byte)arg0;
-    }
+   public sprmhm(int i) {
+      byte[] abyte = new byte[1];
+      boolean flag = true;
+      this.spr_u2031_ = abyte;
+      this.spr_u2031_[0] = (byte)i;
+   }
 
-    public byte[] cfr_renamed_7794() {
-        return this.cfr_renamed_4;
-    }
+   public byte[] spr_uFE3C__u2500_/* $VF was: spr︼─ */() {
+      return this.spr_u2031_;
+   }
 
-    public sprmhm(sprmam arg0) throws IOException {
-        int n;
-        ByteArrayOutputStream byteArrayOutputStream = new ByteArrayOutputStream();
-        sprmam sprmam2 = arg0;
-        while ((n = sprmam2.read()) >= 0) {
-            sprmam2 = arg0;
-            byteArrayOutputStream.write(n);
-        }
-        this.cfr_renamed_4 = byteArrayOutputStream.toByteArray();
-    }
+   public sprmhm(sprmam sprmam) throws IOException {
+      ByteArrayOutputStream bytearrayoutputstream = new ByteArrayOutputStream();
+      sprmam sprmamx = sprmam;
 
-    @Override
-    public void cfr_renamed_11038(sprjah arg0) throws IOException {
-        arg0.cfr_renamed_11039(12, this.cfr_renamed_4);
-    }
+      int i;
+      while ((i = sprmamx.read()) >= 0) {
+         sprmamx = sprmam;
+         bytearrayoutputstream.write(i);
+      }
+
+      this.spr_u2031_ = bytearrayoutputstream.toByteArray();
+   }
+
+   @Override
+   public void spr_u2504__u2013_/* $VF was: spr┄– */(sprjah sprjah) throws IOException {
+      sprjah.spr_u2515__u232C_/* $VF was: spr┕⌬ */(12, this.spr_u2031_);
+   }
 }
-

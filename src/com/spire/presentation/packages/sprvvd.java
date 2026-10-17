@@ -1,54 +1,52 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprksz;
-import com.spire.presentation.packages.sprlqe;
-import com.spire.presentation.packages.sprntd;
-import com.spire.presentation.packages.spruhe;
-import com.spire.presentation.packages.spruqr;
 import java.io.IOException;
 import java.math.BigInteger;
 import java.security.cert.X509CertSelector;
 
 public class sprvvd {
-    public X509CertSelector cfr_renamed_4243(sprntd arg0) {
-        return this.cfr_renamed_4070(arg0.cfr_renamed_102(), arg0.cfr_renamed_114(), arg0.cfr_renamed_3955());
-    }
+   public X509CertSelector spr_u257A__u21A1_/* $VF was: spr╺↡ */(sprntd sprntd) {
+      return this.spr_u2553__u21A0_/* $VF was: spr╓↠ */(sprntd.spr_u2022_/* $VF was: spr• */(), sprntd.spr_u00AC_/* $VF was: spr¬ */(), sprntd.spr_u2509__u21A0_/* $VF was: spr┉↠ */());
+   }
 
-    /*
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    public X509CertSelector cfr_renamed_4070(spruhe arg0, BigInteger arg1, byte[] arg2) {
-        BigInteger bigInteger;
-        X509CertSelector x509CertSelector = new X509CertSelector();
-        if (arg0 != null) {
-            try {
-                x509CertSelector.setIssuer(arg0.cfr_renamed_91());
-                bigInteger = arg1;
-            }
-            catch (IOException iOException) {
-                throw new IllegalArgumentException(new StringBuilder().insert(0, spruqr.cfr_renamed_9("\u007f\u001fk\u0013f\u0014*\u0005eQi\u001ed\u0007o\u0003~Qc\u0002y\u0004o\u00030Q")).append(iOException.getMessage()).toString());
-            }
-        } else {
-            bigInteger = arg1;
-        }
-        if (bigInteger != null) {
-            x509CertSelector.setSerialNumber(arg1);
-        }
-        if (arg2 == null) {
-            return x509CertSelector;
-        }
-        try {
-            x509CertSelector.setSubjectKeyIdentifier(new sprlqe(arg2).cfr_renamed_91());
-            return x509CertSelector;
-        }
-        catch (IOException iOException) {
-            throw new IllegalArgumentException(new StringBuilder().insert(0, sprksz.cfr_renamed_9("NpZ|W{\u001bjT>XqUh^lO>RmHk^l\u0001>")).append(iOException.getMessage()).toString());
-        }
-    }
+   public X509CertSelector spr_u2553__u21A0_/* $VF was: spr╓↠ */(spruhe spruhe, BigInteger biginteger, byte[] abyte) {
+      X509CertSelector x509certselector = new X509CertSelector();
+      BigInteger biginteger1;
+      if (spruhe != null) {
+         try {
+            x509certselector.setIssuer(spruhe.spr_u2018_/* $VF was: spr‘ */());
+         } catch (IOException ioexception1) {
+            throw new IllegalArgumentException(
+               new StringBuilder()
+                  .insert(0, spruqr.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u007f\u001fk\u0013f\u0014*\u0005eQi\u001ed\u0007o\u0003~Qc\u0002y\u0004o\u00030Q"))
+                  .append(ioexception1.getMessage())
+                  .toString()
+            );
+         }
+
+         biginteger1 = biginteger;
+      } else {
+         biginteger1 = biginteger;
+      }
+
+      if (biginteger1 != null) {
+         x509certselector.setSerialNumber(biginteger);
+      }
+
+      if (abyte != null) {
+         try {
+            x509certselector.setSubjectKeyIdentifier(new sprlqe(abyte).spr_u2018_/* $VF was: spr‘ */());
+            return x509certselector;
+         } catch (IOException ioexception) {
+            throw new IllegalArgumentException(
+               new StringBuilder()
+                  .insert(0, sprksz.spr_u2156__u201C_/* $VF was: spr⅖“ */("NpZ|W{\u001bjT>XqUh^lO>RmHk^l\u0001>"))
+                  .append(ioexception.getMessage())
+                  .toString()
+            );
+         }
+      } else {
+         return x509certselector;
+      }
+   }
 }
-

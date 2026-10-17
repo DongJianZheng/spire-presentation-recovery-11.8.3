@@ -1,14 +1,9 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprddm;
 import java.io.InputStream;
 
 public interface sprfj {
-    public InputStream cfr_renamed_1447(InputStream var1);
+   InputStream spr_u2508_/* $VF was: spr┈ */(InputStream inputstream);
 
-    public sprddm cfr_renamed_615();
+   sprddm spr_u250C_/* $VF was: spr┌ */();
 }
-

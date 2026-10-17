@@ -11,31 +11,34 @@ import java.util.Collections;
 import java.util.HashMap;
 import java.util.Map;
 
+/*
+ * Illegal identifiers - consider using --renameillegalidents true
+ */
 public class sprezh
 implements AlgorithmParameterSpec {
-    public static final int cfr_renamed_152 = 20;
-    public static final int cfr_renamed_112 = 0;
-    public static final int cfr_renamed_119 = 16;
-    public static final int cfr_renamed_91 = 8;
-    private Map cfr_renamed_0;
-    public static final int cfr_renamed_1 = 12;
-    public static final int cfr_renamed_2 = 4;
-    public static final int cfr_renamed_3 = 63;
-    public static final int cfr_renamed_4 = 48;
+    public static final int spr_u2019_ = 20;
+    public static final int spr_u00B6_ = 0;
+    public static final int spr_u201C_ = 16;
+    public static final int spr_u2018_ = 8;
+    private Map spr_u2020_;
+    public static final int spr_u2026_ = 12;
+    public static final int spr_u203C_ = 4;
+    public static final int spr_u201D_ = 63;
+    public static final int spr_u2031_ = 48;
 
-    public byte[] cfr_renamed_1521() {
-        return sproze.cfr_renamed_158((byte[])this.cfr_renamed_0.get(spruaf.cfr_renamed_279(0)));
+    public byte[] spr_u2447_() {
+        return sproze.spr_u2592__u201D_((byte[])((byte[])this.spr_u2020_.get(spruaf.spr_u2449__u201D_((int)0))));
     }
 
-    public byte[] cfr_renamed_327() {
-        return sproze.cfr_renamed_158((byte[])this.cfr_renamed_0.get(spruaf.cfr_renamed_279(16)));
+    public byte[] spr_u2589__u201C_() {
+        return sproze.spr_u2592__u201D_((byte[])((byte[])this.spr_u2020_.get(spruaf.spr_u2449__u201D_((int)16))));
     }
 
-    public byte[] cfr_renamed_2384() {
-        return sproze.cfr_renamed_158((byte[])this.cfr_renamed_0.get(spruaf.cfr_renamed_279(8)));
+    public byte[] spr_u257C__u2031_() {
+        return sproze.spr_u2592__u201D_((byte[])((byte[])this.spr_u2020_.get(spruaf.spr_u2449__u201D_((int)8))));
     }
 
-    public static String cfr_renamed_9(String s) {
+    public static String spr_u2156__u201C_(String s) {
         int n = s.length();
         int n2 = n - 1;
         char[] cArray = new char[n];
@@ -53,8 +56,8 @@ implements AlgorithmParameterSpec {
         return new String(cArray);
     }
 
-    public byte[] cfr_renamed_1157() {
-        return sproze.cfr_renamed_158((byte[])this.cfr_renamed_0.get(spruaf.cfr_renamed_279(12)));
+    public byte[] spr_u2157_() {
+        return sproze.spr_u2592__u201D_((byte[])((byte[])this.spr_u2020_.get(spruaf.spr_u2449__u201D_((int)12))));
     }
 
     public sprezh() {
@@ -62,23 +65,23 @@ implements AlgorithmParameterSpec {
     }
 
     private /* synthetic */ sprezh(Map map) {
-        this.cfr_renamed_0 = Collections.unmodifiableMap(map);
+        this.spr_u2020_ = Collections.unmodifiableMap(map);
     }
 
     public /* synthetic */ sprezh(Map arg0, sprigi arg1) {
         this(arg0);
     }
 
-    public static /* synthetic */ Map cfr_renamed_9199(sprezh arg0) {
-        return arg0.cfr_renamed_0;
+    public static /* synthetic */ Map spr_u2595__u233C_(sprezh arg0) {
+        return arg0.spr_u2020_;
     }
 
-    public byte[] cfr_renamed_596() {
-        return sproze.cfr_renamed_158((byte[])this.cfr_renamed_0.get(spruaf.cfr_renamed_279(20)));
+    public byte[] spr_u2587__u2013_() {
+        return sproze.spr_u2592__u201D_((byte[])((byte[])this.spr_u2020_.get(spruaf.spr_u2449__u201D_((int)20))));
     }
 
-    public Map cfr_renamed_284() {
-        return this.cfr_renamed_0;
+    public Map spr_u25D1_() {
+        return this.spr_u2020_;
     }
 }
 

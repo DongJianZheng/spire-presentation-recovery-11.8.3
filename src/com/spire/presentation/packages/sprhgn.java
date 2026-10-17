@@ -1,28 +1,20 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprpv;
-import com.spire.presentation.packages.sprraia;
-import com.spire.presentation.packages.sprtea;
-
 @sprtea
-public class sprhgn
-implements sprpv {
-    private String cfr_renamed_4;
+public class sprhgn implements sprpv {
+   private String spr_u2031_;
 
-    @Override
-    public String cfr_renamed_12172(String arg0) {
-        String string = arg0;
-        if (this.cfr_renamed_4 != null && arg0.startsWith(this.cfr_renamed_4)) {
-            string = sprraia.cfr_renamed_12269(arg0, 0, this.cfr_renamed_4.length());
-        }
-        return string;
-    }
+   @Override
+   public String spr_u2327__u00AC_/* $VF was: spr⌧¬ */(String s) {
+      String s1 = s;
+      if (this.spr_u2031_ != null && s.startsWith(this.spr_u2031_)) {
+         s1 = sprraia.spr_u00A7__u222B__uFEFF__u2014_/* $VF was: spr§∫﻿— */(s, 0, this.spr_u2031_.length());
+      }
 
-    public sprhgn(String string) {
-        this.cfr_renamed_4 = string;
-    }
+      return s1;
+   }
+
+   public sprhgn(String s) {
+      this.spr_u2031_ = s;
+   }
 }
-

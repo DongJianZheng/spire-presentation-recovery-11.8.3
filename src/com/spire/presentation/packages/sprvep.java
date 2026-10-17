@@ -1,129 +1,114 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.spreen;
-import com.spire.presentation.packages.sprjgga;
-import com.spire.presentation.packages.sprtea;
-import com.spire.presentation.packages.sprtzja;
-import com.spire.presentation.packages.sprujo;
-import com.spire.presentation.packages.sprxrja;
-
 @sprtea
-public class sprvep
-extends sprujo {
-    public byte[] cfr_renamed_4 = new byte[8];
+public class sprvep extends sprujo {
+   public byte[] spr_u2031_;
 
-    @Override
-    public float cfr_renamed_16457() {
-        throw new UnsupportedOperationException();
-    }
+   @Override
+   public float spr_u2591__u2514_/* $VF was: spr░└ */() {
+      throw new UnsupportedOperationException();
+   }
 
-    @Override
-    public long cfr_renamed_13220() {
-        return sprtzja.cfr_renamed_12136(this.cfr_renamed_18932(4), 4);
-    }
+   @Override
+   public long spr_u00AC__u2518_/* $VF was: spr¬┘ */() {
+      return sprtzja.spr_u2589__u2447__uFEFF__u2014_/* $VF was: spr▉⑇﻿— */(this.spr_u2517__u2525_/* $VF was: spr┗┥ */(4), 4);
+   }
 
-    @Override
-    public String cfr_renamed_9857() {
-        throw new UnsupportedOperationException();
-    }
+   @Override
+   public String spr_u251F__u2446_/* $VF was: spr┟⑆ */() {
+      throw new UnsupportedOperationException();
+   }
 
-    private /* synthetic */ byte[] cfr_renamed_18932(int n) {
-        sprvep sprvep2 = this;
-        sprvep sprvep3 = this;
-        super.cfr_renamed_11556(sprvep2.cfr_renamed_4, 0, n);
-        sprjgga.cfr_renamed_537(sprvep3.cfr_renamed_4);
-        return sprvep3.cfr_renamed_4;
-    }
+   @Override
+   public double spr_u252D__u2514_/* $VF was: spr┭└ */() {
+      return sprtzja.spr_u2545__u2447__uFEFF__u2014_/* $VF was: spr╅⑇﻿— */(this.spr_u2517__u2525_/* $VF was: spr┗┥ */(8), 0);
+   }
 
-    @Override
-    public double cfr_renamed_18933() {
-        return sprtzja.cfr_renamed_18934(this.cfr_renamed_18932(8), 0);
-    }
+   @Override
+   public short spr_u2592__u2503_/* $VF was: spr▒┃ */() {
+      return (short)sprtzja.spr_u258C__u2446__uFEFF__u2014_/* $VF was: spr▌⑆﻿— */(this.spr_u2517__u2525_/* $VF was: spr┗┥ */(2), 6);
+   }
 
-    @Override
-    public short cfr_renamed_12254() {
-        return (short)sprtzja.cfr_renamed_12176(this.cfr_renamed_18932(2), 6);
-    }
+   @Override
+   public int spr_u2247__u2514_/* $VF was: spr≇└ */() {
+      throw new UnsupportedOperationException();
+   }
 
-    @Override
-    public int cfr_renamed_18935() {
-        throw new UnsupportedOperationException();
-    }
+   @Override
+   public boolean spr_u253D__u2514_/* $VF was: spr┽└ */() {
+      throw new UnsupportedOperationException();
+   }
 
-    @Override
-    public boolean cfr_renamed_16259() {
-        throw new UnsupportedOperationException();
-    }
+   @Override
+   public char[] spr_u25A7__u2514_/* $VF was: spr▧└ */(int i) {
+      throw new UnsupportedOperationException();
+   }
 
-    @Override
-    public char[] cfr_renamed_17523(int arg0) {
-        throw new UnsupportedOperationException();
-    }
+   @Override
+   public int spr_u00A7_/* $VF was: spr§ */() {
+      throw new UnsupportedOperationException();
+   }
 
-    @Override
-    public int cfr_renamed_137() {
-        throw new UnsupportedOperationException();
-    }
+   @Override
+   public int spr_u2586__u00AC_/* $VF was: spr▆¬ */(byte[] abyte, int i, int j) {
+      return super.spr_u2586__u00AC_/* $VF was: spr▆¬ */(abyte, i, j);
+   }
 
-    @Override
-    public int cfr_renamed_11556(byte[] arg0, int arg1, int arg2) {
-        return super.cfr_renamed_11556(arg0, arg1, arg2);
-    }
+   @Override
+   public int spr_u232C__u2503_/* $VF was: spr⌬┃ */() {
+      return sprtzja.spr_u2538__u2447__uFEFF__u2014_/* $VF was: spr┸⑇﻿— */(this.spr_u2517__u2525_/* $VF was: spr┗┥ */(4), 4);
+   }
 
-    @Override
-    public int cfr_renamed_12261() {
-        return sprtzja.cfr_renamed_11604(this.cfr_renamed_18932(4), 4);
-    }
+   public sprvep(spreen spreen) {
+      super(spreen);
+      byte[] abyte = new byte[8];
+      boolean flag = true;
+      this.spr_u2031_ = abyte;
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprvep(spreen spreen2) {
-        super((spreen)arg0);
-        void arg0;
-    }
+   @Override
+   public long spr_u2514__u2514_/* $VF was: spr└└ */() {
+      return sprtzja.spr_u25A1__u2447__uFEFF__u2014_/* $VF was: spr□⑇﻿— */(this.spr_u2517__u2525_/* $VF was: spr┗┥ */(8), 0);
+   }
 
-    @Override
-    public long cfr_renamed_18936() {
-        return sprtzja.cfr_renamed_18937(this.cfr_renamed_18932(8), 0);
-    }
+   @Override
+   public void spr_u257A__u2502_/* $VF was: spr╺│ */(boolean i) {
+      super.spr_u257A__u2502_/* $VF was: spr╺│ */((boolean)i);
+   }
 
-    @Override
-    public void cfr_renamed_11540(boolean arg0) {
-        super.cfr_renamed_11540(arg0);
-    }
+   @Override
+   public int spr_u201C__u2514_/* $VF was: spr“└ */() {
+      return sprtzja.spr_u233C__u2447__uFEFF__u2014_/* $VF was: spr⌼⑇﻿— */(this.spr_u2517__u2525_/* $VF was: spr┗┥ */(2), 6);
+   }
 
-    @Override
-    public int cfr_renamed_13218() {
-        return sprtzja.cfr_renamed_12169(this.cfr_renamed_18932(2), 6);
-    }
+   @Override
+   public sprxrja spr_u2031__u2514_/* $VF was: spr‱└ */() {
+      throw new UnsupportedOperationException();
+   }
 
-    @Override
-    public sprxrja cfr_renamed_18938() {
-        throw new UnsupportedOperationException();
-    }
+   @Override
+   public char spr_u257E__u2514_/* $VF was: spr╾└ */() {
+      throw new UnsupportedOperationException();
+   }
 
-    @Override
-    public char cfr_renamed_18939() {
-        throw new UnsupportedOperationException();
-    }
+   @Override
+   public byte spr_u253B__u2514_/* $VF was: spr┻└ */() {
+      throw new UnsupportedOperationException();
+   }
 
-    @Override
-    public byte cfr_renamed_17455() {
-        throw new UnsupportedOperationException();
-    }
+   @Override
+   public long spr_u2019__u2518_/* $VF was: spr’┘ */() {
+      throw new UnsupportedOperationException();
+   }
 
-    @Override
-    public long cfr_renamed_17453() {
-        throw new UnsupportedOperationException();
-    }
+   @Override
+   public int spr_u2532__u2514_/* $VF was: spr┲└ */(char[] achar, int i, int j) {
+      throw new UnsupportedOperationException();
+   }
 
-    @Override
-    public int cfr_renamed_12003(char[] arg0, int arg1, int arg2) {
-        throw new UnsupportedOperationException();
-    }
+   private byte[] spr_u2517__u2525_(int arg0) {
+      super.spr_u2586__u00AC_(this.spr_u2031_, 0, arg0);
+      sprjgga.spr_u222D__u201D_(this.spr_u2031_);
+      return this.spr_u2031_;
+   }
 }
-

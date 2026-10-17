@@ -1,15 +1,11 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
 public class sprjdg {
-    public final byte[] cfr_renamed_3;
-    public final byte[] cfr_renamed_4;
+   public final byte[] spr_u201D_;
+   public final byte[] spr_u2031_;
 
-    public sprjdg(byte[] byArray, byte[] byArray2) {
-        this.cfr_renamed_3 = byArray;
-        this.cfr_renamed_4 = byArray2;
-    }
+   public sprjdg(byte[] abyte, byte[] abyte1) {
+      this.spr_u201D_ = abyte;
+      this.spr_u2031_ = abyte1;
+   }
 }
-

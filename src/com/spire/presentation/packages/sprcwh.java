@@ -1,31 +1,22 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.spreuh;
-import com.spire.presentation.packages.sprpg;
-import com.spire.presentation.packages.sprzi;
+public class sprcwh implements sprzi {
+   public spreuh spr_u201D_;
+   public sprpg spr_u2031_;
 
-public class sprcwh
-implements sprzi {
-    public spreuh cfr_renamed_3;
-    public sprpg cfr_renamed_4;
+   public void spr_u251F__u233B_/* $VF was: spr┟⌻ */(spreuh spreuh) {
+      this.spr_u201D_ = spreuh;
+   }
 
-    public void cfr_renamed_8915(spreuh arg0) {
-        this.cfr_renamed_3 = arg0;
-    }
+   public sprpg spr_u257D__u203B_/* $VF was: spr╽※ */() {
+      return this.spr_u2031_;
+   }
 
-    public sprpg cfr_renamed_1993() {
-        return this.cfr_renamed_4;
-    }
+   public spreuh spr_u2523__u233C_/* $VF was: spr┣⌼ */() {
+      return this.spr_u201D_;
+   }
 
-    public spreuh cfr_renamed_8914() {
-        return this.cfr_renamed_3;
-    }
-
-    public void cfr_renamed_8916(sprpg arg0) {
-        this.cfr_renamed_4 = arg0;
-    }
+   public void spr_u233E__u233B_/* $VF was: spr⌾⌻ */(sprpg sprpg) {
+      this.spr_u2031_ = sprpg;
+   }
 }
-

@@ -1,21 +1,13 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprdkb;
-import com.spire.presentation.packages.sprtb;
+public class sprsqb implements sprtb {
+   public sprdkb[] spr_u2031_ = null;
 
-public class sprsqb
-implements sprtb {
-    public sprdkb[] cfr_renamed_4 = null;
+   public void spr_u215E__u203C_/* $VF was: spr⅞‼ */(sprdkb[] asprdkb) {
+      this.spr_u2031_ = asprdkb;
+   }
 
-    public void cfr_renamed_1776(sprdkb[] arg0) {
-        this.cfr_renamed_4 = arg0;
-    }
-
-    public sprdkb[] cfr_renamed_1777() {
-        return this.cfr_renamed_4;
-    }
+   public sprdkb[] spr_u2023__u203C_/* $VF was: spr‣‼ */() {
+      return this.spr_u2031_;
+   }
 }
-

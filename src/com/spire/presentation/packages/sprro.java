@@ -1,19 +1,12 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
-
-import com.spire.presentation.packages.sprtea;
-import com.spire.presentation.packages.sprwo;
 
 @sprtea
 public interface sprro {
-    public int cfr_renamed_12589();
+   int spr_u215A__uFEFF__u2014_/* $VF was: spr⅚﻿— */();
 
-    public void cfr_renamed_12764(sprwo var1);
+   void spr_u257A__u2013_/* $VF was: spr╺– */(sprwo sprwo);
 
-    public boolean cfr_renamed_12765(Class var1);
+   boolean spr_u246B__u2013_/* $VF was: spr⑫– */(Class oclass);
 
-    public sprwo cfr_renamed_12690(Class var1);
+   sprwo spr_u2328__u2013_/* $VF was: spr⌨– */(Class oclass);
 }
-

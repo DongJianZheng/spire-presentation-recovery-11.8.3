@@ -1,93 +1,131 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
 import java.io.UnsupportedEncodingException;
 
 public class sprobe {
-    private String cfr_renamed_0;
-    private String cfr_renamed_1;
-    private String cfr_renamed_2;
-    private static long cfr_renamed_3 = System.currentTimeMillis();
-    private static final String cfr_renamed_4 = "ISO-8859-1";
+   private String spr_u2020_;
+   private String spr_u2026_;
+   private String spr_u203C_;
+   private static long spr_u201D_ = System.currentTimeMillis();
+   private static final String spr_u2031_ = "ISO-8859-1";
 
-    public String cfr_renamed_4728() {
-        return this.cfr_renamed_2;
-    }
+   public String spr_u251D__u21C6_/* $VF was: spr┝⇆ */() {
+      return this.spr_u203C_;
+   }
 
-    /*
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    public byte[] cfr_renamed_91() {
-        String string = new StringBuilder().insert(0, this.cfr_renamed_1).append(this.cfr_renamed_2).append(this.cfr_renamed_0).toString();
-        try {
-            return string.getBytes(cfr_renamed_4);
-        }
-        catch (UnsupportedEncodingException unsupportedEncodingException) {
-            throw new IllegalStateException(unsupportedEncodingException.toString());
-        }
-    }
+   public byte[] spr_u2018_/* $VF was: spr‘ */() {
+      String s = new StringBuilder().insert(0, this.spr_u2026_).append(this.spr_u203C_).append(this.spr_u2020_).toString();
 
-    public String cfr_renamed_4729() {
-        return this.cfr_renamed_1;
-    }
+      try {
+         return s.getBytes("ISO-8859-1");
+      } catch (UnsupportedEncodingException unsupportedencodingexception) {
+         throw new IllegalStateException(unsupportedencodingexception.toString());
+      }
+   }
 
-    private /* synthetic */ void cfr_renamed_4730() {
-        int n;
-        long l = cfr_renamed_3;
-        double d = Math.sin(l) * Math.cos(l);
-        String string = new StringBuilder().insert(0, "BypassHeuristic").append(l).toString();
-        if (d > 2.0) {
-            System.out.println(new StringBuilder().insert(0, "Error code: ").append(string.hashCode()).toString());
-        }
-        int n2 = 0;
-        int n3 = n = 0;
-        while (n3 < 5) {
-            n2 += n++ ^ 0x7B;
-            n3 = n;
-        }
-        cfr_renamed_3 = (long)n2 + l;
-    }
+   public String spr_u233A__u21C7_/* $VF was: spr⌺⇇ */() {
+      return this.spr_u2026_;
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprobe(String string, String string2, String string3) {
-        void arg1;
-        void arg0;
-        sprobe sprobe2 = this;
-        sprobe sprobe3 = this;
-        sprobe3.cfr_renamed_4730();
-        sprobe3.cfr_renamed_1 = arg0;
-        sprobe2.cfr_renamed_2 = arg1;
-        sprobe2.cfr_renamed_0 = string3;
-    }
+   public sprobe(String s, String s1, String s2) {
+      this.spr_u2513__u21C6_/* $VF was: spr┓⇆ */();
+      this.spr_u2026_ = s;
+      this.spr_u203C_ = s1;
+      this.spr_u2020_ = s2;
+   }
 
-    public String cfr_renamed_4731() {
-        return this.cfr_renamed_0;
-    }
+   public String spr_u2102__u21C7_/* $VF was: sprℂ⇇ */() {
+      return this.spr_u2020_;
+   }
 
-    /*
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    public sprobe(byte[] arg0) {
-        try {
-            String string = new String(arg0, cfr_renamed_4);
-            sprobe sprobe2 = this;
-            String string2 = string;
-            this.cfr_renamed_1 = string2.substring(0, 2);
-            sprobe2.cfr_renamed_2 = string2.substring(2, string.length() - 5);
-            sprobe2.cfr_renamed_0 = string.substring(string.length() - 5);
-            return;
-        }
-        catch (UnsupportedEncodingException unsupportedEncodingException) {
-            throw new IllegalStateException(unsupportedEncodingException.toString());
-        }
-    }
+   public sprobe(byte[] abyte) {
+      try {
+         String s;
+         String s1 = s = new String(abyte, "ISO-8859-1");
+         this.spr_u2026_ = s.substring(0, 2);
+         this.spr_u203C_ = s.substring(2, s.length() - 5);
+         this.spr_u2020_ = s1.substring(s1.length() - 5);
+      } catch (UnsupportedEncodingException unsupportedencodingexception) {
+         throw new IllegalStateException(unsupportedencodingexception.toString());
+      }
+   }
+
+   private void spr_u2513__u21C6_() {
+      long recoveredValue0 = com.spire.presentation.packages.sprobe.spr_u201D_;
+      long recoveredValue1 = recoveredValue0;
+      double recoveredValue2 = (double)(recoveredValue0);
+      double recoveredValue3 = java.lang.Math.sin((double)(recoveredValue2));
+      double recoveredValue4 = (double)(recoveredValue1);
+      double recoveredValue5 = java.lang.Math.cos((double)(recoveredValue4));
+      double recoveredValue6 = (recoveredValue3 * recoveredValue5);
+      double recoveredValue7 = recoveredValue6;
+      java.lang.StringBuilder recoveredValue9 = new java.lang.StringBuilder();
+      java.lang.String recoveredValue10 = "BypassHeuristic";
+      java.lang.StringBuilder recoveredValue11 = ((java.lang.StringBuilder)(recoveredValue9)).insert((int)(0), (java.lang.String)(recoveredValue10));
+      java.lang.StringBuilder recoveredValue12 = ((java.lang.StringBuilder)(recoveredValue11)).append((long)(recoveredValue1));
+      java.lang.String recoveredValue13 = ((java.lang.StringBuilder)(recoveredValue12)).toString();
+      java.lang.String recoveredValue14 = recoveredValue13;
+      int recoveredValue15 = (recoveredValue7 > 2.0D ? 1 : recoveredValue7 == 2.0D ? 0 : -1);
+      if (recoveredValue15 <= 0) {
+         int recoveredValue16 = 0;
+         int recoveredValue17 = 0;
+         int recoveredValue18 = (int)(recoveredValue16);
+         int recoveredValue19 = (int)(recoveredValue17);
+         int recoveredValue20 = (int)(0);
+         looprecoveredValue21: while (true) {
+            if (recoveredValue20 >= 5) {
+               long recoveredValue22 = (long)(recoveredValue18);
+               long recoveredValue23 = (recoveredValue22 + recoveredValue1);
+               com.spire.presentation.packages.sprobe.spr_u201D_ = recoveredValue23;
+               return;
+            } else {
+               int recoveredValue24 = recoveredValue19 + (1);
+               int recoveredValue25 = (recoveredValue19 ^ 123);
+               int recoveredValue26 = (recoveredValue18 + recoveredValue25);
+               int recoveredValue27 = recoveredValue26;
+               int recoveredValue28 = (int)(recoveredValue27);
+               int recoveredValue29 = (int)(recoveredValue24);
+               int recoveredValue30 = (int)(recoveredValue24);
+               recoveredValue18 = recoveredValue28;
+               recoveredValue19 = recoveredValue29;
+               recoveredValue20 = recoveredValue30;
+               continue looprecoveredValue21;
+            }
+         }
+      } else {
+         java.io.PrintStream recoveredValue31 = java.lang.System.out;
+         java.lang.StringBuilder recoveredValue33 = new java.lang.StringBuilder();
+         java.lang.String recoveredValue34 = "Error code: ";
+         java.lang.StringBuilder recoveredValue35 = ((java.lang.StringBuilder)(recoveredValue33)).insert((int)(0), (java.lang.String)(recoveredValue34));
+         int recoveredValue36 = ((java.lang.String)(recoveredValue14)).hashCode();
+         java.lang.StringBuilder recoveredValue37 = ((java.lang.StringBuilder)(recoveredValue35)).append((int)(recoveredValue36));
+         java.lang.String recoveredValue38 = ((java.lang.StringBuilder)(recoveredValue37)).toString();
+         ((java.io.PrintStream)(recoveredValue31)).println((java.lang.String)(recoveredValue38));
+         int recoveredValue39 = 0;
+         int recoveredValue40 = 0;
+         int recoveredValue41 = (int)(recoveredValue39);
+         int recoveredValue42 = (int)(recoveredValue40);
+         int recoveredValue43 = (int)(0);
+         looprecoveredValue44: while (true) {
+            if (recoveredValue43 >= 5) {
+               long recoveredValue45 = (long)(recoveredValue41);
+               long recoveredValue46 = (recoveredValue45 + recoveredValue1);
+               com.spire.presentation.packages.sprobe.spr_u201D_ = recoveredValue46;
+               return;
+            } else {
+               int recoveredValue47 = recoveredValue42 + (1);
+               int recoveredValue48 = (recoveredValue42 ^ 123);
+               int recoveredValue49 = (recoveredValue41 + recoveredValue48);
+               int recoveredValue50 = recoveredValue49;
+               int recoveredValue51 = (int)(recoveredValue50);
+               int recoveredValue52 = (int)(recoveredValue47);
+               int recoveredValue53 = (int)(recoveredValue47);
+               recoveredValue41 = recoveredValue51;
+               recoveredValue42 = recoveredValue52;
+               recoveredValue43 = recoveredValue53;
+               continue looprecoveredValue44;
+            }
+         }
+      }
+   }
 }
-

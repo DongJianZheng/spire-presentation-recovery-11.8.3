@@ -1,53 +1,38 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprfo;
 import java.math.BigInteger;
 
-public class sprlxh
-implements sprfo<BigInteger> {
-    private final int cfr_renamed_3;
-    private final BigInteger cfr_renamed_4;
+public class sprlxh implements sprfo<BigInteger> {
+   private final int spr_u201D_;
+   private final BigInteger spr_u2031_;
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprlxh(int n, BigInteger bigInteger) {
-        void arg0;
-        sprlxh sprlxh2 = this;
-        sprlxh2.cfr_renamed_3 = arg0;
-        sprlxh2.cfr_renamed_4 = bigInteger;
-    }
+   public sprlxh(int i, BigInteger biginteger) {
+      this.spr_u201D_ = i;
+      this.spr_u2031_ = biginteger;
+   }
 
-    @Override
-    public byte cfr_renamed_324() {
-        return 4;
-    }
+   @Override
+   public byte spr_u2583_/* $VF was: spr▃ */() {
+      return 4;
+   }
 
-    @Override
-    public long cfr_renamed_806() {
-        int n = this.cfr_renamed_4.toByteArray().length;
-        if (n % 8 == 0) {
-            return n;
-        }
-        return n + (8 - n % 8);
-    }
+   @Override
+   public long spr_u2031__u2013_/* $VF was: spr‱– */() {
+      int i;
+      return (i = this.spr_u2031_.toByteArray().length) % 8 == 0 ? i : i + (8 - i % 8);
+   }
 
-    @Override
-    public sprfo cfr_renamed_9004() {
-        return this;
-    }
+   @Override
+   public sprfo spr_u2242__u2013_/* $VF was: spr≂– */() {
+      return this;
+   }
 
-    @Override
-    public int cfr_renamed_8159() {
-        return this.cfr_renamed_3;
-    }
+   @Override
+   public int spr_u232E__u00AC_/* $VF was: spr⌮¬ */() {
+      return this.spr_u201D_;
+   }
 
-    @Override
-    public BigInteger cfr_renamed_97() {
-        return this.cfr_renamed_4;
-    }
+   public BigInteger spr_u2540_/* $VF was: spr╀ */() {
+      return this.spr_u2031_;
+   }
 }
-

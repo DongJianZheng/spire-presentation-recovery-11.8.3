@@ -1,80 +1,70 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprqbm;
-import com.spire.presentation.packages.spryez;
-import java.io.ByteArrayOutputStream;
-import java.io.IOException;
+public class sprqcm extends sprqbm {
+   private static final byte[] spr_u201C_;
+   private byte[] spr_u2018_;
+   private int spr_u2020_;
+   private int spr_u2026_;
+   private int spr_u203C_;
+   public static final int spr_u2031_ = 1;
 
-public class sprqcm
-extends sprqbm {
-    private static final byte[] cfr_renamed_119 = new byte[12];
-    private byte[] cfr_renamed_91;
-    private int cfr_renamed_0;
-    private int cfr_renamed_1;
-    private int cfr_renamed_2;
-    public static final int cfr_renamed_4 = 1;
+   public byte[] spr_u257B__u2476_/* $VF was: spr╻⑶ */() {
+      return this.spr_u2018_;
+   }
 
-    public byte[] cfr_renamed_11094() {
-        return this.cfr_renamed_91;
-    }
+   public int spr_u2513__u2018_/* $VF was: spr┓‘ */() {
+      return this.spr_u2026_;
+   }
 
-    public int cfr_renamed_11095() {
-        return this.cfr_renamed_1;
-    }
+   static {
+      byte[] abyte = new byte[12];
+      boolean flag = true;
+      spr_u201C_ = abyte;
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprqcm(boolean bl, byte[] byArray) {
-        void arg0;
-        void arg1;
-        sprqcm sprqcm2 = this;
-        void v1 = arg1;
-        super(1, (boolean)arg0, (byte[])arg1);
-        this.cfr_renamed_2 = (arg1[1] & 0xFF) << 8 | arg1[0] & 0xFF;
-        this.cfr_renamed_1 = v1[2] & 0xFF;
-        sprqcm2.cfr_renamed_0 = v1[3] & 0xFF;
-        sprqcm2.cfr_renamed_91 = new byte[byArray.length - this.cfr_renamed_2];
-        sprqcm sprqcm3 = this;
-        System.arraycopy(arg1, sprqcm3.cfr_renamed_2, sprqcm3.cfr_renamed_91, 0, this.cfr_renamed_91.length);
-    }
+   public sprqcm(boolean i, byte[] abyte) {
+      super(1, (boolean)i, abyte);
+      this.spr_u203C_ = (abyte[1] & 255) << 8 | abyte[0] & 255;
+      this.spr_u2026_ = abyte[2] & 255;
+      this.spr_u2020_ = abyte[3] & 255;
+      byte[] abyte1 = new byte[abyte.length - this.spr_u203C_];
+      boolean flag = true;
+      this.spr_u2018_ = abyte1;
+      System.arraycopy(abyte, this.spr_u203C_, this.spr_u2018_, 0, this.spr_u2018_.length);
+   }
 
-    public sprqcm(int arg0, byte[] arg1) {
-        this(sprqcm.cfr_renamed_11096(arg0, arg1));
-    }
+   public sprqcm(int i, byte[] abyte) {
+      this(spr_u2447__u2476_/* $VF was: spr⑇⑶ */(i, abyte));
+   }
 
-    public int cfr_renamed_4572() {
-        return this.cfr_renamed_0;
-    }
+   public int spr_u2122__u00AE_/* $VF was: spr™® */() {
+      return this.spr_u2020_;
+   }
 
-    /*
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    private static /* synthetic */ byte[] cfr_renamed_11096(int arg0, byte[] arg1) {
-        ByteArrayOutputStream byteArrayOutputStream = new ByteArrayOutputStream();
-        try {
-            ByteArrayOutputStream byteArrayOutputStream2 = byteArrayOutputStream;
-            ByteArrayOutputStream byteArrayOutputStream3 = byteArrayOutputStream;
-            byteArrayOutputStream3.write(16);
-            byteArrayOutputStream3.write(0);
-            byteArrayOutputStream2.write(1);
-            byteArrayOutputStream2.write(arg0);
-            byteArrayOutputStream2.write(cfr_renamed_119);
-            byteArrayOutputStream.write(arg1);
-            return byteArrayOutputStream.toByteArray();
-        }
-        catch (IOException iOException) {
-            throw new RuntimeException(spryez.cfr_renamed_9("aSu_xX4I{\u001dqSwRpX4I{\u001dvD`X4\\fOuD5"));
-        }
-    }
+   public sprqcm(byte[] abyte) {
+      this(false, abyte);
+   }
 
-    public sprqcm(byte[] arg0) {
-        this(false, arg0);
-    }
+   private static byte[] spr_u2447__u2476_(int arg0, byte[] arg1) {
+      java.io.ByteArrayOutputStream recoveredValue1 = new java.io.ByteArrayOutputStream();
+      java.io.ByteArrayOutputStream recoveredValue2 = recoveredValue1;
+      tryExitrecoveredValue3: {
+try {
+         ((java.io.ByteArrayOutputStream)(recoveredValue2)).write((int)(16));
+         ((java.io.ByteArrayOutputStream)(recoveredValue2)).write((int)(0));
+         ((java.io.ByteArrayOutputStream)(recoveredValue2)).write((int)(1));
+         ((java.io.ByteArrayOutputStream)(recoveredValue2)).write((int)(arg0));
+         byte[] recoveredValue4 = com.spire.presentation.packages.sprqcm.spr_u201C_;
+         ((java.io.ByteArrayOutputStream)(recoveredValue2)).write((byte[])(recoveredValue4));
+         ((java.io.ByteArrayOutputStream)(recoveredValue2)).write((byte[])(arg1));
+         
+         break tryExitrecoveredValue3;
+      } catch (java.io.IOException recoveredValue6) {
+         java.lang.RuntimeException recoveredValue10 = new java.lang.RuntimeException((java.lang.String)((com.spire.presentation.packages.spryez.spr_u2156__u201C_((java.lang.String)(("aSu_xX4I{\u001dqSwRpX4I{\u001dvD`X4\\fOuD5"))))));
+         throw recoveredValue10;
+      }
+      }
+      byte[] recoveredValue11 = ((java.io.ByteArrayOutputStream)(recoveredValue2)).toByteArray();
+      return (byte[])(recoveredValue11);
+   }
 }
-

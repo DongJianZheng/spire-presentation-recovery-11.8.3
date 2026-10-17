@@ -1,24 +1,12 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprapm;
-import com.spire.presentation.packages.sprirm;
-import com.spire.presentation.packages.sprngk;
-import com.spire.presentation.packages.sprvgk;
-import com.spire.presentation.packages.sprwum;
-import com.spire.presentation.packages.sprzmk;
+public class sprpkk extends sprngk {
+   public sprzmk spr_u2542__u2013_/* $VF was: spr╂– */(byte[] abyte) throws sprvgk {
+      sprirm sprirm = new sprirm(abyte);
+      return this.spr_u258D__u2446_/* $VF was: spr▍⑆ */(sprirm);
+   }
 
-public class sprpkk
-extends sprngk {
-    public sprzmk cfr_renamed_2588(byte[] arg0) throws sprvgk {
-        sprirm sprirm2 = new sprirm(arg0);
-        return this.cfr_renamed_9831(sprirm2);
-    }
-
-    public sprpkk() {
-        super(new sprapm(sprwum.cfr_renamed_1));
-    }
+   public sprpkk() {
+      super(new sprapm(sprwum.spr_u2026_));
+   }
 }
-

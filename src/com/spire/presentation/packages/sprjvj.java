@@ -1,19 +1,13 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprywg;
-
 public class sprjvj {
-    public final sprywg cfr_renamed_4;
+   public final sprywg spr_u2031_;
 
-    public sprjvj(sprywg sprywg2) {
-        this.cfr_renamed_4 = sprywg2;
-    }
+   public sprjvj(sprywg sprywg) {
+      this.spr_u2031_ = sprywg;
+   }
 
-    public sprywg cfr_renamed_568() {
-        return this.cfr_renamed_4;
-    }
+   public sprywg spr_u2509__u201D_/* $VF was: spr┉” */() {
+      return this.spr_u2031_;
+   }
 }
-

@@ -1,7 +1,5 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
+
 
 import com.spire.presentation.packages.sprdbl;
 import com.spire.presentation.packages.sprft;
@@ -17,336 +15,314 @@ import java.io.FilterInputStream;
 import java.io.IOException;
 import java.io.InputStream;
 
-public class sprfzk
-extends FilterInputStream {
-    private sprzu cfr_renamed_132;
-    private int cfr_renamed_102;
-    private boolean cfr_renamed_93;
-    private sprft cfr_renamed_86;
-    private int cfr_renamed_152;
-    private sprvv cfr_renamed_112;
-    private byte[] cfr_renamed_119;
-    private sprirk cfr_renamed_91;
-    private static final int cfr_renamed_0 = 2048;
-    private int cfr_renamed_1;
-    private byte[] cfr_renamed_2;
-    private byte[] cfr_renamed_3;
-    private long cfr_renamed_4;
+public class sprfzk extends FilterInputStream {
+   private sprzu spr_u2021_;
+   private int spr_u2022_;
+   private boolean spr_u00AE_;
+   private sprft spr_u00A9_;
+   private int spr_u2019_;
+   private sprvv spr_u00B6_;
+   private byte[] spr_u201C_;
+   private sprirk spr_u2018_;
+   private static final int spr_u2020_ = 2048;
+   private int spr_u2026_;
+   private byte[] spr_u203C_;
+   private byte[] spr_u201D_;
+   private long spr_u2031_;
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprfzk(InputStream inputStream, sprirk sprirk2, int n) {
-        void arg2;
-        void arg1;
-        void arg0;
-        sprfzk sprfzk2 = this;
-        super((InputStream)arg0);
-        this.cfr_renamed_91 = arg1;
-        sprfzk2.cfr_renamed_3 = new byte[arg2];
-        sprfzk2.cfr_renamed_86 = sprirk2 instanceof sprft ? (sprft)arg1 : null;
-    }
+   public sprfzk(InputStream inputstream, sprirk sprirk, int i) {
+      super(inputstream);
+      this.spr_u2018_ = sprirk;
+      byte[] abyte = new byte[i];
+      boolean flag = true;
+      this.spr_u201D_ = abyte;
+      this.spr_u00A9_ = sprirk instanceof sprft ? (sprft)sprirk : null;
+   }
 
-    private /* synthetic */ void cfr_renamed_2519() throws IOException {
-        try {
-            this.cfr_renamed_93 = true;
-            this.cfr_renamed_3490(0, true);
-            if (this.cfr_renamed_91 != null) {
-                this.cfr_renamed_102 = this.cfr_renamed_91.cfr_renamed_1219(this.cfr_renamed_119, 0);
-                return;
+   @Override
+   public int read() throws IOException {
+      return this.spr_u2019_ >= this.spr_u2022_ && this.spr_u2444__u2022_/* $VF was: spr⑄• */() < 0 ? -1 : this.spr_u201C_[this.spr_u2019_++] & 0xFF;
+   }
+
+   public sprfzk(InputStream inputstream, sprvv sprvv) {
+      this(inputstream, sprvv, 2048);
+   }
+
+   @Override
+   public int available() throws IOException {
+      return this.spr_u2022_ - this.spr_u2019_;
+   }
+
+   @Override
+   public int read(byte[] abyte) throws IOException {
+      return this.read(abyte, 0, abyte.length);
+   }
+
+   @Override
+   public void reset() throws IOException {
+      if (this.spr_u00A9_ == null) {
+         throw new IOException(
+            sprxhj.spr_u2156__u201C_/* $VF was: spr⅖“ */(
+               ",\u001b?\u001a*\u0000o\u001f:\u0001;R&\u001f?\u001e*\u001f*\u001c;R\u001c\u0019&\u0002?\u001b!\u0015\f\u001b?\u001a*\u0000o\u0006 R-\u0017o\u0007<\u0017+R8\u001b;\u001ao\u0000*\u0001*\u0006g["
+            )
+         );
+      }
+
+      this.in.reset();
+      this.spr_u00A9_.spr_u2156_/* $VF was: spr⅖ */(this.spr_u2031_);
+      if (this.spr_u203C_ != null) {
+         this.spr_u201C_ = this.spr_u203C_;
+      }
+
+      this.spr_u2019_ = this.spr_u2026_;
+   }
+
+   // $VF: Could not verify finally blocks. A semaphore variable has been added to preserve control flow.
+   // Please report this to the Vineflower issue tracker, at https://github.com/Vineflower/vineflower/issues with a copy of the class file (if you have the rights to distribute it!)
+   @Override
+   public void close() throws IOException {
+      boolean flag = false /* VF: Semaphore variable */;
+
+      try {
+         flag = true;
+         this.in.close();
+         flag = false;
+      } finally {
+         if (flag) {
+            if (!this.spr_u00AE_) {
+               this.spr_u2588__u2031_/* $VF was: spr█‱ */();
             }
-            if (this.cfr_renamed_132 != null) {
-                this.cfr_renamed_102 = this.cfr_renamed_132.cfr_renamed_1219(this.cfr_renamed_119, 0);
-                return;
-            }
-            this.cfr_renamed_102 = 0;
-            return;
-        }
-        catch (sprull sprull2) {
-            throw new sprdbl(sprxhj.cfr_renamed_9("7=\u0000 \u0000o\u0014&\u001c.\u001e&\u0001&\u001c(R,\u001b?\u001a*\u0000"), sprull2);
-        }
-        catch (Exception exception) {
-            throw new IOException(new StringBuilder().insert(0, sprosc.cfr_renamed_9("&X\u0011E\u0011\n\u0005C\rK\u000fC\u0010C\rMCI\nZ\u000bO\u0011\n")).append(exception).toString());
-        }
-    }
+         }
+      }
 
-    @Override
-    public int read() throws IOException {
-        sprfzk sprfzk2 = this;
-        if (sprfzk2.cfr_renamed_152 >= sprfzk2.cfr_renamed_102 && this.cfr_renamed_2518() < 0) {
-            return -1;
-        }
-        return this.cfr_renamed_119[this.cfr_renamed_152++] & 0xFF;
-    }
+      sprfzk sprfzk;
+      if (!this.spr_u00AE_) {
+         sprfzk = this;
+         this.spr_u2588__u2031_/* $VF was: spr█‱ */();
+      } else {
+         sprfzk = this;
+      }
 
-    public sprfzk(InputStream arg0, sprvv arg1) {
-        this(arg0, arg1, 2048);
-    }
+      sprfzk.spr_u2022_ = this.spr_u2019_ = 0;
+      this.spr_u2026_ = 0;
+      this.spr_u2031_ = 0L;
+      if (this.spr_u203C_ != null) {
+         sproze.spr_u21C7__u2021_/* $VF was: spr⇇‡ */(this.spr_u203C_, (byte)0);
+         this.spr_u203C_ = null;
+      }
 
-    @Override
-    public int available() throws IOException {
-        sprfzk sprfzk2 = this;
-        return sprfzk2.cfr_renamed_102 - sprfzk2.cfr_renamed_152;
-    }
+      if (this.spr_u201C_ != null) {
+         sproze.spr_u21C7__u2021_/* $VF was: spr⇇‡ */(this.spr_u201C_, (byte)0);
+         this.spr_u201C_ = null;
+      }
 
-    @Override
-    public int read(byte[] arg0) throws IOException {
-        return this.read(arg0, 0, arg0.length);
-    }
+      sproze.spr_u21C7__u2021_/* $VF was: spr⇇‡ */(this.spr_u201D_, (byte)0);
+   }
 
-    @Override
-    public void reset() throws IOException {
-        if (this.cfr_renamed_86 == null) {
-            throw new IOException(sprxhj.cfr_renamed_9(",\u001b?\u001a*\u0000o\u001f:\u0001;R&\u001f?\u001e*\u001f*\u001c;R\u001c\u0019&\u0002?\u001b!\u0015\f\u001b?\u001a*\u0000o\u0006 R-\u0017o\u0007<\u0017+R8\u001b;\u001ao\u0000*\u0001*\u0006g["));
-        }
-        sprfzk sprfzk2 = this;
-        sprfzk2.in.reset();
-        sprfzk2.cfr_renamed_86.cfr_renamed_3275(this.cfr_renamed_4);
-        if (sprfzk2.cfr_renamed_2 != null) {
-            this.cfr_renamed_119 = this.cfr_renamed_2;
-        }
-        this.cfr_renamed_152 = this.cfr_renamed_1;
-    }
+   @Override
+   public boolean markSupported() {
+      return this.spr_u00A9_ != null ? this.in.markSupported() : false;
+   }
 
-    /*
-     * WARNING - Removed try catching itself - possible behaviour change.
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    @Override
-    public void close() throws IOException {
-        block6: {
-            sprfzk sprfzk2;
-            block5: {
-                sprfzk sprfzk3;
-                try {
-                    this.in.close();
-                    if (this.cfr_renamed_93) break block5;
-                    sprfzk3 = this;
-                }
-                catch (Throwable throwable) {
-                    if (!this.cfr_renamed_93) {
-                        this.cfr_renamed_2519();
-                    }
-                    throw throwable;
-                }
-                sprfzk2 = sprfzk3;
-                sprfzk3.cfr_renamed_2519();
-                break block6;
-            }
-            sprfzk2 = this;
-        }
-        this.cfr_renamed_152 = 0;
-        sprfzk2.cfr_renamed_102 = 0;
-        this.cfr_renamed_1 = 0;
-        this.cfr_renamed_4 = 0L;
-        if (this.cfr_renamed_2 != null) {
-            sproze.cfr_renamed_492(this.cfr_renamed_2, (byte)0);
-            this.cfr_renamed_2 = null;
-        }
-        if (this.cfr_renamed_119 != null) {
-            sproze.cfr_renamed_492(this.cfr_renamed_119, (byte)0);
-            this.cfr_renamed_119 = null;
-        }
-        sproze.cfr_renamed_492(this.cfr_renamed_3, (byte)0);
-    }
+   public sprfzk(InputStream inputstream, sprvv sprvv, int i) {
+      super(inputstream);
+      this.spr_u00B6_ = sprvv;
+      byte[] abyte = new byte[i];
+      boolean flag = true;
+      this.spr_u201D_ = abyte;
+      this.spr_u00A9_ = sprvv instanceof sprft ? (sprft)sprvv : null;
+   }
 
-    /*
-     * Unable to fully structure code
-     */
-    private /* synthetic */ void cfr_renamed_3490(int arg0, boolean arg1) {
-        block6: {
-            block4: {
-                block5: {
-                    var3_3 = arg0;
-                    if (!arg1) break block4;
-                    if (this.cfr_renamed_91 == null) break block5;
-                    v0 = this;
-                    v1 = v0;
-                    var3_3 = v0.cfr_renamed_91.cfr_renamed_1202(arg0);
-                    break block6;
-                }
-                if (this.cfr_renamed_132 == null) ** GOTO lbl22
-                v2 = this;
-                v1 = v2;
-                var3_3 = v2.cfr_renamed_132.cfr_renamed_1202(arg0);
-                break block6;
-            }
-            v3 = this;
-            if (this.cfr_renamed_91 != null) {
-                var3_3 = v3.cfr_renamed_91.cfr_renamed_2345(arg0);
-                v1 = this;
+   public static String spr_u2156__u201C_/* $VF was: spr⅖“ */(String s) {
+      int k1 = (3 ^ 5) << 4 ^ 5;
+      int l1 = (3 ^ 5) << 3 ^ 3;
+      int i2 = 4 << 4 ^ 2 << 2 ^ 1;
+      int j2 = s.length();
+      char[] achar1 = new char[j2];
+      boolean flag = true;
+      int j;
+      int i1 = j = j2 - 1;
+      char[] achar = achar1;
+      int k = i2;
+      int l = i1;
+      int i = k1;
+
+      while (l >= 0) {
+         l1 = j;
+         int j1 = s.charAt(j);
+         j--;
+         achar[l1] = (char)(j1 ^ i);
+         if (j < 0) {
+            break;
+         }
+
+         j1 = j--;
+         achar[j1] = (char)(s.charAt(j1) ^ k);
+         l = j;
+      }
+
+      return new String(achar);
+   }
+
+   @Override
+   public void mark(int i) {
+      this.in.mark(i);
+      if (this.spr_u00A9_ != null) {
+         this.spr_u2031_ = this.spr_u00A9_.spr_u25A6_/* $VF was: spr▦ */();
+      }
+
+      if (this.spr_u201C_ != null) {
+         byte[] abyte = new byte[this.spr_u201C_.length];
+         boolean flag = true;
+         this.spr_u203C_ = abyte;
+         System.arraycopy(this.spr_u201C_, 0, this.spr_u203C_, 0, this.spr_u201C_.length);
+      }
+
+      this.spr_u2026_ = this.spr_u2019_;
+   }
+
+   public sprfzk(InputStream inputstream, sprirk sprirk) {
+      this(inputstream, sprirk, 2048);
+   }
+
+   @Override
+   public long skip(long i) throws IOException {
+      if (i <= 0L) {
+         return 0L;
+      }
+
+      if (this.spr_u00A9_ != null) {
+         int i1 = this.available();
+         if (i <= i1) {
+            this.spr_u2019_ = (int)(this.spr_u2019_ + i);
+            return i;
+         } else {
+            this.spr_u2019_ = this.spr_u2022_;
+            long k = this.in.skip(i - i1);
+            long l = this.spr_u00A9_.spr_u21A1__uFEFF__u2014_/* $VF was: spr↡﻿— */(k);
+            if (k != l) {
+               throw new IOException(
+                  new StringBuilder()
+                     .insert(0, sprosc.spr_u2156__u201C_/* $VF was: spr⅖“ */("6D\u0002H\u000fOC^\f\n\u0010A\nZCI\nZ\u000bO\u0011\n"))
+                     .append(k)
+                     .append(sprxhj.spr_u2156__u201C_/* $VF was: spr⅖“ */("R-\u000b;\u0017<\\"))
+                     .toString()
+               );
             } else {
-                if (v3.cfr_renamed_132 != null) {
-                    var3_3 = this.cfr_renamed_132.cfr_renamed_2345(arg0);
-                }
-lbl22:
-                // 4 sources
-
-                v1 = this;
+               return k + i1;
             }
-        }
-        if (v1.cfr_renamed_119 == null || this.cfr_renamed_119.length < var3_3) {
-            this.cfr_renamed_119 = new byte[var3_3];
-        }
-    }
+         }
+      } else {
+         int j = (int)Math.min(i, this.available());
+         this.spr_u2019_ += j;
+         return j;
+      }
+   }
 
-    @Override
-    public boolean markSupported() {
-        if (this.cfr_renamed_86 != null) {
-            return this.in.markSupported();
-        }
-        return false;
-    }
+   public sprfzk(InputStream inputstream, sprzu sprzu, int i) {
+      super(inputstream);
+      this.spr_u2021_ = sprzu;
+      byte[] abyte = new byte[i];
+      boolean flag = true;
+      this.spr_u201D_ = abyte;
+      this.spr_u00A9_ = sprzu instanceof sprft ? (sprft)sprzu : null;
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprfzk(InputStream inputStream, sprvv sprvv2, int n) {
-        void arg2;
-        void arg1;
-        void arg0;
-        sprfzk sprfzk2 = this;
-        super((InputStream)arg0);
-        this.cfr_renamed_112 = arg1;
-        sprfzk2.cfr_renamed_3 = new byte[arg2];
-        sprfzk2.cfr_renamed_86 = sprvv2 instanceof sprft ? (sprft)arg1 : null;
-    }
+   @Override
+   public int read(byte[] abyte, int i, int j) throws IOException {
+      if (this.spr_u2019_ >= this.spr_u2022_ && this.spr_u2444__u2022_/* $VF was: spr⑄• */() < 0) {
+         return -1;
+      }
 
-    public static String cfr_renamed_9(String s) {
-        int n = s.length();
-        int n2 = n - 1;
-        char[] cArray = new char[n];
-        int n3 = 4 << 4 ^ (2 << 2 ^ 1);
-        int cfr_ignored_0 = (3 ^ 5) << 3 ^ 3;
-        int n4 = n2;
-        int n5 = (3 ^ 5) << 4 ^ 5;
-        while (n4 >= 0) {
-            int n6 = n2--;
-            cArray[n6] = (char)(s.charAt(n6) ^ n5);
-            if (n2 < 0) break;
-            int n7 = n2--;
-            cArray[n7] = (char)(s.charAt(n7) ^ n3);
-            n4 = n2;
-        }
-        return new String(cArray);
-    }
+      int k = Math.min(j, this.available());
+      System.arraycopy(this.spr_u201C_, this.spr_u2019_, abyte, i, k);
+      this.spr_u2019_ += k;
+      return k;
+   }
 
-    @Override
-    public void mark(int arg0) {
-        sprfzk sprfzk2 = this;
-        sprfzk2.in.mark(arg0);
-        if (sprfzk2.cfr_renamed_86 != null) {
-            this.cfr_renamed_4 = this.cfr_renamed_86.cfr_renamed_3274();
-        }
-        if (this.cfr_renamed_119 != null) {
-            this.cfr_renamed_2 = new byte[this.cfr_renamed_119.length];
-            System.arraycopy(this.cfr_renamed_119, 0, this.cfr_renamed_2, 0, this.cfr_renamed_119.length);
-        }
-        this.cfr_renamed_1 = this.cfr_renamed_152;
-    }
+   public sprfzk(InputStream inputstream, sprzu sprzu) {
+      this(inputstream, sprzu, 2048);
+   }
 
-    public sprfzk(InputStream arg0, sprirk arg1) {
-        this(arg0, arg1, 2048);
-    }
-
-    @Override
-    public long skip(long arg0) throws IOException {
-        int n;
-        if (arg0 <= 0L) {
-            return 0L;
-        }
-        if (this.cfr_renamed_86 != null) {
-            long l;
-            int n2 = this.available();
-            if (arg0 <= (long)n2) {
-                this.cfr_renamed_152 = (int)((long)this.cfr_renamed_152 + arg0);
-                return arg0;
-            }
-            sprfzk sprfzk2 = this;
-            sprfzk2.cfr_renamed_152 = sprfzk2.cfr_renamed_102;
-            long l2 = sprfzk2.in.skip(arg0 - (long)n2);
-            if (l2 != (l = sprfzk2.cfr_renamed_86.cfr_renamed_3273(l2))) {
-                throw new IOException(new StringBuilder().insert(0, sprosc.cfr_renamed_9("6D\u0002H\u000fOC^\f\n\u0010A\nZCI\nZ\u000bO\u0011\n")).append(l2).append(sprxhj.cfr_renamed_9("R-\u000b;\u0017<\\")).toString());
-            }
-            return l2 + (long)n2;
-        }
-        int n3 = n = (int)Math.min(arg0, (long)this.available());
-        this.cfr_renamed_152 += n3;
-        return n3;
-    }
-
-    /*
-     * WARNING - void declaration
-     */
-    public sprfzk(InputStream inputStream, sprzu sprzu2, int n) {
-        void arg2;
-        void arg1;
-        void arg0;
-        sprfzk sprfzk2 = this;
-        super((InputStream)arg0);
-        this.cfr_renamed_132 = arg1;
-        sprfzk2.cfr_renamed_3 = new byte[arg2];
-        sprfzk2.cfr_renamed_86 = sprzu2 instanceof sprft ? (sprft)arg1 : null;
-    }
-
-    private /* synthetic */ int cfr_renamed_2518() throws IOException {
-        if (this.cfr_renamed_93) {
+   private /* synthetic */ int spr_u2444__u2022_() throws IOException {
+        if (this.spr_u00AE_) {
             return -1;
         }
-        this.cfr_renamed_152 = 0;
-        this.cfr_renamed_102 = 0;
-        while (this.cfr_renamed_102 == 0) {
+        this.spr_u2019_ = 0;
+        this.spr_u2022_ = 0;
+        while (this.spr_u2022_ == 0) {
             sprfzk sprfzk2 = this;
-            int n = sprfzk2.in.read(sprfzk2.cfr_renamed_3);
+            int n = sprfzk2.in.read(sprfzk2.spr_u201D_);
             if (n == -1) {
                 sprfzk sprfzk3 = this;
-                sprfzk3.cfr_renamed_2519();
-                if (sprfzk3.cfr_renamed_102 == 0) {
+                sprfzk3.spr_u2588__u2031_();
+                if (sprfzk3.spr_u2022_ == 0) {
                     return -1;
                 }
-                return this.cfr_renamed_102;
+                return this.spr_u2022_;
             }
             try {
                 sprfzk sprfzk4 = this;
-                sprfzk4.cfr_renamed_3490(n, false);
-                if (sprfzk4.cfr_renamed_91 != null) {
+                sprfzk4.spr_u2542__uFE3C_(n, false);
+                if (sprfzk4.spr_u2018_ != null) {
                     sprfzk sprfzk5 = this;
-                    this.cfr_renamed_102 = sprfzk5.cfr_renamed_91.cfr_renamed_505(sprfzk5.cfr_renamed_3, 0, n, this.cfr_renamed_119, 0);
+                    this.spr_u2022_ = sprfzk5.spr_u2018_.spr_u257E__uFEFF__u2014_(sprfzk5.spr_u201D_, 0, n, this.spr_u201C_, 0);
                     continue;
                 }
-                if (this.cfr_renamed_132 != null) {
+                if (this.spr_u2021_ != null) {
                     sprfzk sprfzk6 = this;
-                    this.cfr_renamed_102 = sprfzk6.cfr_renamed_132.cfr_renamed_505(sprfzk6.cfr_renamed_3, 0, n, this.cfr_renamed_119, 0);
+                    this.spr_u2022_ = sprfzk6.spr_u2021_.spr_u257E__uFEFF__u2014_(sprfzk6.spr_u201D_, 0, n, this.spr_u201C_, 0);
                     continue;
                 }
-                this.cfr_renamed_112.cfr_renamed_505(this.cfr_renamed_3, 0, n, this.cfr_renamed_119, 0);
-                this.cfr_renamed_102 = n;
+                this.spr_u00B6_.spr_u257E__uFEFF__u2014_(this.spr_u201D_, 0, n, this.spr_u201C_, 0);
+                this.spr_u2022_ = n;
             }
             catch (Exception exception) {
-                throw new sprwzk(sprosc.cfr_renamed_9("&X\u0011E\u0011\n\u0013X\fI\u0006Y\u0010C\rMCY\u0017X\u0006K\u000e\n"), exception);
+                throw new sprwzk(sprosc.spr_u2156__u201C_((String)"&X\u0011E\u0011\n\u0013X\fI\u0006Y\u0010C\rMCY\u0017X\u0006K\u000e\n"), (Throwable)exception);
             }
         }
-        return this.cfr_renamed_102;
+        return this.spr_u2022_;
     }
 
-    @Override
-    public int read(byte[] arg0, int arg1, int arg2) throws IOException {
-        sprfzk sprfzk2 = this;
-        if (sprfzk2.cfr_renamed_152 >= sprfzk2.cfr_renamed_102 && this.cfr_renamed_2518() < 0) {
-            return -1;
+   private /* synthetic */ void spr_u2588__u2031_() throws IOException {
+        try {
+            this.spr_u00AE_ = true;
+            this.spr_u2542__uFE3C_(0, true);
+            if (this.spr_u2018_ != null) {
+                this.spr_u2022_ = this.spr_u2018_.spr_u257E_(this.spr_u201C_, 0);
+                return;
+            }
+            if (this.spr_u2021_ != null) {
+                this.spr_u2022_ = this.spr_u2021_.spr_u257E_(this.spr_u201C_, 0);
+                return;
+            }
+            this.spr_u2022_ = 0;
+            return;
         }
-        int n = Math.min(arg2, this.available());
-        sprfzk sprfzk3 = this;
-        System.arraycopy(sprfzk3.cfr_renamed_119, sprfzk3.cfr_renamed_152, arg0, arg1, n);
-        int n2 = n;
-        sprfzk3.cfr_renamed_152 += n2;
-        return n2;
+        catch (sprull sprull2) {
+            throw new sprdbl(sprxhj.spr_u2156__u201C_((String)"7=\u0000 \u0000o\u0014&\u001c.\u001e&\u0001&\u001c(R,\u001b?\u001a*\u0000"), (Throwable)sprull2);
+        }
+        catch (Exception exception) {
+            throw new IOException(new StringBuilder().insert(0, sprosc.spr_u2156__u201C_((String)"&X\u0011E\u0011\n\u0005C\rK\u000fC\u0010C\rMCI\nZ\u000bO\u0011\n")).append(exception).toString());
+        }
     }
 
-    public sprfzk(InputStream arg0, sprzu arg1) {
-        this(arg0, arg1, 2048);
-    }
+
+   private /* synthetic */ void spr_u2542__uFE3C_(int arg0, boolean arg1) {
+      int size = arg0;
+      if (arg1) {
+         if (this.spr_u2018_ != null) {
+            size = this.spr_u2018_.spr_u2584__uFEFF__u2014_(arg0);
+         } else if (this.spr_u2021_ != null) {
+            size = this.spr_u2021_.spr_u2584__uFEFF__u2014_(arg0);
+         }
+      } else if (this.spr_u2018_ != null) {
+         size = this.spr_u2018_.spr_u2538__uFEFF__u2014_(arg0);
+      } else if (this.spr_u2021_ != null) {
+         size = this.spr_u2021_.spr_u2538__uFEFF__u2014_(arg0);
+      }
+      if (this.spr_u201C_ == null || this.spr_u201C_.length < size) {
+         this.spr_u201C_ = new byte[size];
+      }
+   }
 }
-

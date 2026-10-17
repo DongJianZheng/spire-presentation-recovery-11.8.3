@@ -1,112 +1,127 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
 import com.spire.presentation.collections.CommentList;
-import com.spire.presentation.packages.sprrol;
+import java.io.PrintStream;
 
 public class sprqbb {
-    public void cfr_renamed_1372(String arg0, byte[][] arg1) {
-        int n;
-        System.out.println(arg0);
-        int n2 = 0;
-        int n3 = n = 0;
-        while (n3 < arg1.length) {
-            int n4;
-            int n5 = n4 = 0;
-            while (n5 < arg1[0].length) {
-                StringBuilder stringBuilder = new StringBuilder().append(n2).append(CommentList.cfr_renamed_9("Yn"));
-                ++n2;
-                System.out.println(stringBuilder.append(arg1[n][n4]).toString());
-                n5 = ++n4;
-            }
-            n3 = ++n;
-        }
-    }
+   public void spr_u2583__u2042_/* $VF was: spr▃⁂ */(String s, byte[][] abyte) {
+      System.out.println(s);
+      int i = 0;
 
-    public int cfr_renamed_1373(byte[] arg0) {
-        return arg0[0] & 0xFF | (arg0[1] & 0xFF) << 8 | (arg0[2] & 0xFF) << 16 | (arg0[3] & 0xFF) << 24;
-    }
+      int j;
+      int k;
+      for (int i1 = j = 0; i1 < abyte.length; i1 = ++j) {
+         for (int l = k = 0; l < abyte[0].length; l = ++k) {
+            PrintStream printstream = System.out;
+            StringBuilder stringbuilder = new StringBuilder().append(i).append(CommentList.spr_u2156__u201C_/* $VF was: spr⅖“ */("Yn"));
+            byte b0 = abyte[j][k];
+            i++;
+            printstream.println(stringbuilder.append(b0).toString());
+         }
+      }
+   }
 
-    public boolean cfr_renamed_1374(int arg0) {
-        int n;
-        int n2 = n = 1;
-        while (n2 < arg0) {
-            n2 = n << 1;
-        }
-        return arg0 == n;
-    }
+   public int spr_u2444__u2042_/* $VF was: spr⑄⁂ */(byte[] abyte) {
+      return abyte[0] & 0xFF | (abyte[1] & 0xFF) << 8 | (abyte[2] & 0xFF) << 16 | (abyte[3] & 0xFF) << 24;
+   }
 
-    public int cfr_renamed_1366(int arg0) {
-        int n;
-        int n2 = 1;
-        int n3 = n = 2;
-        while (n3 < arg0) {
-            ++n2;
-            n3 = n <<= 1;
-        }
-        return n2;
-    }
+   public boolean spr_u2440__u2042_/* $VF was: spr⑀⁂ */(int i) {
+      byte b0;
+      byte b1 = b0 = 1;
 
-    public byte[] cfr_renamed_1375(byte[][] arg0) {
-        int n;
-        byte[] byArray = new byte[arg0.length * arg0[0].length];
-        int n2 = 0;
-        int n3 = n = 0;
-        while (n3 < arg0.length) {
-            System.arraycopy(arg0[n], 0, byArray, n2, arg0[n].length);
-            byte[] byArray2 = arg0[n];
-            n2 += byArray2.length;
-            n3 = ++n;
-        }
-        return byArray;
-    }
+      while (b1 < i) {
+         b1 = b0 <<= 1;
+      }
 
-    public void cfr_renamed_1376(String arg0, byte[] arg1) {
-        int n;
-        System.out.println(arg0);
-        int n2 = 0;
-        int n3 = n = 0;
-        while (n3 < arg1.length) {
-            StringBuilder stringBuilder = new StringBuilder().append(n2).append(sprrol.cfr_renamed_9("4)"));
-            ++n2;
-            System.out.println(stringBuilder.append(arg1[n]).toString());
-            n3 = ++n;
-        }
-    }
+      return i == b0;
+   }
 
-    public byte[] cfr_renamed_1377(int arg0) {
-        byte[] byArray;
-        byte[] byArray2 = byArray = new byte[4];
-        byArray[0] = (byte)(arg0 & 0xFF);
-        byArray[1] = (byte)(arg0 >> 8 & 0xFF);
-        byArray2[2] = (byte)(arg0 >> 16 & 0xFF);
-        byArray[3] = (byte)(arg0 >> 24 & 0xFF);
-        return byArray2;
-    }
+   public int spr_u2539__u203B_/* $VF was: spr┹※ */(int i) {
+      int j = 1;
 
-    public int cfr_renamed_1378(byte[] arg0, int arg1) {
-        return arg0[arg1] & 0xFF | (arg0[++arg1] & 0xFF) << 8 | (arg0[++arg1] & 0xFF) << 16 | (arg0[++arg1] & 0xFF) << 24;
-    }
+      byte b0;
+      for (byte b1 = b0 = 2; b1 < i; b1 = b0) {
+         j++;
+         b0 <<= 1;
+      }
 
-    public static String cfr_renamed_9(String s) {
-        int n = s.length();
-        int n2 = n - 1;
-        char[] cArray = new char[n];
-        int n3 = 1 << 3 ^ 5;
-        int cfr_ignored_0 = (3 ^ 5) << 4 ^ 3 << 1;
-        int n4 = n2;
-        int n5 = (3 ^ 5) << 4 ^ 4 << 1;
-        while (n4 >= 0) {
-            int n6 = n2--;
-            cArray[n6] = (char)(s.charAt(n6) ^ n5);
-            if (n2 < 0) break;
-            int n7 = n2--;
-            cArray[n7] = (char)(s.charAt(n7) ^ n3);
-            n4 = n2;
-        }
-        return new String(cArray);
-    }
+      return j;
+   }
+
+   public byte[] spr_u2556__u2042_/* $VF was: spr╖⁂ */(byte[][] abyte) {
+      byte[] abyte2 = new byte[abyte.length * abyte[0].length];
+      boolean flag = true;
+      byte[] abyte1 = abyte2;
+      int i = 0;
+
+      int j;
+      for (int k = j = 0; k < abyte.length; k = j) {
+         System.arraycopy(abyte[j], 0, abyte1, i, abyte[j].length);
+         byte[] abyte3 = abyte[j];
+         j++;
+         i += abyte3.length;
+      }
+
+      return abyte1;
+   }
+
+   public void spr_u215F__u2042_/* $VF was: spr⅟⁂ */(String s, byte[] abyte) {
+      System.out.println(s);
+      int i = 0;
+
+      int j;
+      for (int k = j = 0; k < abyte.length; k = ++j) {
+         PrintStream printstream = System.out;
+         StringBuilder stringbuilder = new StringBuilder().append(i).append(sprrol.spr_u2156__u201C_/* $VF was: spr⅖“ */("4)"));
+         byte b0 = abyte[j];
+         i++;
+         printstream.println(stringbuilder.append(b0).toString());
+      }
+   }
+
+   public byte[] spr_u222D__u203B_/* $VF was: spr∭※ */(int i) {
+      byte[] abyte1 = new byte[4];
+      boolean flag = true;
+      byte[] abyte = abyte1;
+      abyte[0] = (byte)(i & 0xFF);
+      abyte[1] = (byte)(i >> 8 & 0xFF);
+      abyte[2] = (byte)(i >> 16 & 0xFF);
+      abyte[3] = (byte)(i >> 24 & 0xFF);
+      return abyte;
+   }
+
+   public int spr_u25A5__u2042_/* $VF was: spr▥⁂ */(byte[] abyte, int i) {
+      return abyte[i] & 0xFF | (abyte[++i] & 0xFF) << 8 | (abyte[++i] & 0xFF) << 16 | (abyte[++i] & 0xFF) << 24;
+   }
+
+   public static String spr_u2156__u201C_/* $VF was: spr⅖“ */(String s) {
+      int k1 = (3 ^ 5) << 4 ^ 4 << 1;
+      int l1 = (3 ^ 5) << 4 ^ 3 << 1;
+      int i2 = 1 << 3 ^ 5;
+      int j2 = s.length();
+      char[] achar1 = new char[j2];
+      boolean flag = true;
+      int j;
+      int i1 = j = j2 - 1;
+      char[] achar = achar1;
+      int k = i2;
+      int l = i1;
+      int i = k1;
+
+      while (l >= 0) {
+         l1 = j;
+         int j1 = s.charAt(j);
+         j--;
+         achar[l1] = (char)(j1 ^ i);
+         if (j < 0) {
+            break;
+         }
+
+         j1 = j--;
+         achar[j1] = (char)(s.charAt(j1) ^ k);
+         l = j;
+      }
+
+      return new String(achar);
+   }
 }
-

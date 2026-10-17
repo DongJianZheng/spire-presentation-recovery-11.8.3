@@ -1,40 +1,26 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprcuk;
-import com.spire.presentation.packages.sprjtk;
 import java.math.BigInteger;
 
-public class sprssk
-extends sprjtk {
-    private BigInteger cfr_renamed_4;
+public class sprssk extends sprjtk {
+   private BigInteger spr_u2031_;
 
-    public BigInteger spr\u3181() {
-        return this.cfr_renamed_4;
-    }
+   public BigInteger spr_u3181_() {
+      return this.spr_u2031_;
+   }
 
-    @Override
-    public boolean equals(Object arg0) {
-        if (!(arg0 instanceof sprssk)) {
-            return false;
-        }
-        return ((sprssk)arg0).spr\u3181().equals(this.cfr_renamed_4) && super.equals(arg0);
-    }
+   @Override
+   public boolean equals(Object object) {
+      return !(object instanceof sprssk) ? false : ((sprssk)object).spr_u3181_().equals(this.spr_u2031_) && super.equals(object);
+   }
 
-    @Override
-    public int hashCode() {
-        return this.cfr_renamed_4.hashCode() ^ super.hashCode();
-    }
+   @Override
+   public int hashCode() {
+      return this.spr_u2031_.hashCode() ^ super.hashCode();
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprssk(BigInteger bigInteger, sprcuk sprcuk2) {
-        super(false, (sprcuk)arg1);
-        void arg1;
-        this.cfr_renamed_4 = bigInteger;
-    }
+   public sprssk(BigInteger biginteger, sprcuk sprcuk) {
+      super(false, sprcuk);
+      this.spr_u2031_ = biginteger;
+   }
 }
-

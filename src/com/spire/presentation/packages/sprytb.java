@@ -1,42 +1,40 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprbb;
 import java.math.BigInteger;
 
-public class sprytb
-implements sprbb {
-    public final BigInteger cfr_renamed_4;
+public class sprytb implements sprbb {
+   public final BigInteger spr_u2031_;
 
-    public int hashCode() {
-        return this.cfr_renamed_4.hashCode();
-    }
+   @Override
+   public int hashCode() {
+      return this.spr_u2031_.hashCode();
+   }
 
-    @Override
-    public BigInteger cfr_renamed_1762() {
-        return this.cfr_renamed_4;
-    }
+   @Override
+   public BigInteger spr_u2518_/* $VF was: spr┘ */() {
+      return this.spr_u2031_;
+   }
 
-    @Override
-    public int cfr_renamed_1763() {
-        return 1;
-    }
+   @Override
+   public int spr_u2526_/* $VF was: spr┦ */() {
+      return 1;
+   }
 
-    public boolean equals(Object arg0) {
-        if (this == arg0) {
-            return true;
-        }
-        if (!(arg0 instanceof sprytb)) {
-            return false;
-        }
-        sprytb sprytb2 = (sprytb)arg0;
-        return this.cfr_renamed_4.equals(sprytb2.cfr_renamed_4);
-    }
+   @Override
+   public boolean equals(Object object) {
+      if (this == object) {
+         return true;
+      }
 
-    public sprytb(BigInteger bigInteger) {
-        this.cfr_renamed_4 = bigInteger;
-    }
+      if (!(object instanceof sprytb)) {
+         return false;
+      }
+
+      sprytb sprytb = (sprytb)object;
+      return this.spr_u2031_.equals(sprytb.spr_u2031_);
+   }
+
+   public sprytb(BigInteger biginteger) {
+      this.spr_u2031_ = biginteger;
+   }
 }
-

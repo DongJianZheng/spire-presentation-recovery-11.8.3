@@ -1,28 +1,19 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
 public class spruvg {
-    private final String cfr_renamed_3;
-    private final String cfr_renamed_4;
+   private final String spr_u201D_;
+   private final String spr_u2031_;
 
-    public String cfr_renamed_313() {
-        return this.cfr_renamed_4;
-    }
+   public String spr_u232D__uFEFF__u2014_/* $VF was: spr⌭﻿— */() {
+      return this.spr_u2031_;
+   }
 
-    public String cfr_renamed_97() {
-        return this.cfr_renamed_3;
-    }
+   public String spr_u2540_/* $VF was: spr╀ */() {
+      return this.spr_u201D_;
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public spruvg(String string, String string2) {
-        void arg0;
-        spruvg spruvg2 = this;
-        spruvg2.cfr_renamed_4 = arg0;
-        spruvg2.cfr_renamed_3 = string2;
-    }
+   public spruvg(String s, String s1) {
+      this.spr_u2031_ = s;
+      this.spr_u201D_ = s1;
+   }
 }
-

@@ -1,72 +1,55 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.spraqy;
-import com.spire.presentation.packages.sprar;
-import com.spire.presentation.packages.sprjah;
-import com.spire.presentation.packages.sprjre;
-import com.spire.presentation.packages.sprklk;
-import com.spire.presentation.packages.sprmam;
-import com.spire.presentation.packages.sproze;
 import java.io.IOException;
 
-public abstract class sprfhm
-extends sprklk
-implements sprar {
-    private final byte[] cfr_renamed_4;
+public abstract class sprfhm extends sprklk implements sprar {
+   private final byte[] spr_u2031_;
 
-    @Override
-    public void cfr_renamed_11038(sprjah arg0) throws IOException {
-        arg0.write(this.cfr_renamed_4);
-    }
+   @Override
+   public void spr_u2504__u2013_/* $VF was: spr┄– */(sprjah sprjah) throws IOException {
+      sprjah.write(this.spr_u2031_);
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprfhm(int n, byte[] byArray) {
-        void arg1;
-        void arg0;
-        if (byArray.length != arg0) {
-            throw new IllegalArgumentException(new StringBuilder().insert(0, spraqy.cfr_renamed_9("&W6A#\\0M6]sR6@s\\=Z<]:W4\u0019?\\=^'Qi\u00196A#\\0M6]s")).append((int)arg0).append(sprjre.cfr_renamed_9("k}2k.lg?,p??")).append(((void)arg1).length).toString());
-        }
-        this.cfr_renamed_4 = new byte[arg0];
-        System.arraycopy(arg1, 0, this.cfr_renamed_4, 0, (int)arg0);
-    }
+   public sprfhm(int i, byte[] abyte) {
+      if (abyte.length != i) {
+         throw new IllegalArgumentException(
+            new StringBuilder()
+               .insert(0, spraqy.spr_u2156__u201C_/* $VF was: spr⅖“ */("&W6A#\\0M6]sR6@s\\=Z<]:W4\u0019?\\=^'Qi\u00196A#\\0M6]s"))
+               .append(i)
+               .append(sprjre.spr_u2156__u201C_/* $VF was: spr⅖“ */("k}2k.lg?,p??"))
+               .append(abyte.length)
+               .toString()
+         );
+      }
 
-    /*
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    @Override
-    public byte[] cfr_renamed_91() {
-        try {
-            return super.cfr_renamed_91();
-        }
-        catch (IOException iOException) {
-            return null;
-        }
-    }
+      byte[] abyte1 = new byte[i];
+      boolean flag = true;
+      this.spr_u2031_ = abyte1;
+      System.arraycopy(abyte, 0, this.spr_u2031_, 0, i);
+   }
 
-    @Override
-    public String cfr_renamed_7832() {
-        return spraqy.cfr_renamed_9("\u0003~\u0003");
-    }
+   @Override
+   public byte[] spr_u2018_/* $VF was: spr‘ */() {
+      try {
+         return super.spr_u2018_/* $VF was: spr‘ */();
+      } catch (IOException ioexception) {
+         return null;
+      }
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprfhm(int n, sprmam sprmam2) throws IOException {
-        void arg0;
-        sprfhm sprfhm2 = this;
-        sprfhm2.cfr_renamed_4 = new byte[arg0];
-        sprmam2.cfr_renamed_4932(sprfhm2.cfr_renamed_4);
-    }
+   @Override
+   public String spr_u2440__u00AC_/* $VF was: spr⑀¬ */() {
+      return spraqy.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u0003~\u0003");
+   }
 
-    public byte[] cfr_renamed_1521() {
-        return sproze.cfr_renamed_158(this.cfr_renamed_4);
-    }
+   public sprfhm(int i, sprmam sprmam) throws IOException {
+      byte[] abyte = new byte[i];
+      boolean flag = true;
+      this.spr_u2031_ = abyte;
+      sprmam.spr_u21A0__u00A9_/* $VF was: spr↠© */(this.spr_u2031_);
+   }
+
+   public byte[] spr_u2447_/* $VF was: spr⑇ */() {
+      return sproze.spr_u2592__u201D_/* $VF was: spr▒” */(this.spr_u2031_);
+   }
 }
-

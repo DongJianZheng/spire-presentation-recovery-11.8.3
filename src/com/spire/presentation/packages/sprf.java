@@ -1,14 +1,9 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprnqa;
 import java.util.Collection;
 
 public interface sprf {
-    public Object cfr_renamed_137() throws sprnqa;
+   Object spr_u00A7_/* $VF was: spr§ */() throws sprnqa;
 
-    public Collection cfr_renamed_145() throws sprnqa;
+   Collection spr_uFEFF__u2014_/* $VF was: spr﻿— */() throws sprnqa;
 }
-

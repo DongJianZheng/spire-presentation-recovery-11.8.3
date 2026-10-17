@@ -1,32 +1,23 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-public class sprcol
-extends RuntimeException {
-    public Exception cfr_renamed_4;
+public class sprcol extends RuntimeException {
+   public Exception spr_u2031_;
 
-    public Exception cfr_renamed_584() {
-        return this.cfr_renamed_4;
-    }
+   public Exception spr_u251F__u201D_/* $VF was: spr┟” */() {
+      return this.spr_u2031_;
+   }
 
-    public sprcol(String arg0) {
-        super(arg0);
-    }
+   public sprcol(String s) {
+      super(s);
+   }
 
-    @Override
-    public Throwable getCause() {
-        return this.cfr_renamed_4;
-    }
+   @Override
+   public Throwable getCause() {
+      return this.spr_u2031_;
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprcol(String string, Exception exception) {
-        super((String)arg0);
-        void arg0;
-        this.cfr_renamed_4 = exception;
-    }
+   public sprcol(String s, Exception exception) {
+      super(s);
+      this.spr_u2031_ = exception;
+   }
 }
-

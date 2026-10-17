@@ -1,116 +1,90 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprbe;
-import com.spire.presentation.packages.spref;
-import com.spire.presentation.packages.sprxn;
 import java.security.SecureRandom;
 
-public class sprqad
-extends SecureRandom {
-    private final boolean cfr_renamed_0;
-    private spref cfr_renamed_1;
-    private final sprbe cfr_renamed_2;
-    private final SecureRandom cfr_renamed_3;
-    private final sprxn cfr_renamed_4;
+public class sprqad extends SecureRandom {
+   private final boolean spr_u2020_;
+   private spref spr_u2026_;
+   private final sprbe spr_u203C_;
+   private final SecureRandom spr_u201D_;
+   private final sprxn spr_u2031_;
 
-    public static String cfr_renamed_9(String s) {
-        int n = s.length();
-        int n2 = n - 1;
-        char[] cArray = new char[n];
-        int n3 = 4 << 3 ^ 4;
-        int cfr_ignored_0 = (3 ^ 5) << 4 ^ (2 << 2 ^ 1);
-        int n4 = n2;
-        int n5 = (3 ^ 5) << 4 ^ (2 ^ 5);
-        while (n4 >= 0) {
-            int n6 = n2--;
-            cArray[n6] = (char)(s.charAt(n6) ^ n5);
-            if (n2 < 0) break;
-            int n7 = n2--;
-            cArray[n7] = (char)(s.charAt(n7) ^ n3);
-            n4 = n2;
-        }
-        return new String(cArray);
-    }
+   public static String spr_u2156__u201C_/* $VF was: spr⅖“ */(String s) {
+      int j1 = (3 ^ 5) << 4 ^ 2 << 2 ^ 1;
+      int k1 = (3 ^ 5) << 4 ^ 2 ^ 5;
+      int l1 = 4 << 3 ^ 4;
+      int i2 = s.length();
+      char[] achar1 = new char[i2];
+      boolean flag = true;
+      int j;
+      int l = j = i2 - 1;
+      char[] achar = achar1;
+      int k = l1;
+      j1 = l;
+      int i = k1;
 
-    /*
-     * WARNING - Removed try catching itself - possible behaviour change.
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    @Override
-    public void nextBytes(byte[] arg0) {
-        sprqad sprqad2 = this;
-        synchronized (sprqad2) {
-            if (this.cfr_renamed_1 == null) {
-                this.cfr_renamed_1 = this.cfr_renamed_4.cfr_renamed_2423(this.cfr_renamed_2);
-            }
-            if (this.cfr_renamed_1.cfr_renamed_3298(arg0, null, this.cfr_renamed_0) < 0) {
-                sprqad sprqad3 = this;
-                this.cfr_renamed_1.cfr_renamed_3299(sprqad3.cfr_renamed_2.cfr_renamed_3300());
-                sprqad3.cfr_renamed_1.cfr_renamed_3298(arg0, null, this.cfr_renamed_0);
-            }
-            return;
-        }
-    }
+      while (j1 >= 0) {
+         k1 = j;
+         int i1 = s.charAt(j);
+         j--;
+         achar[k1] = (char)(i1 ^ i);
+         if (j < 0) {
+            break;
+         }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprqad(SecureRandom secureRandom, sprbe sprbe2, sprxn sprxn2, boolean bl) {
-        void arg2;
-        void arg1;
-        void arg0;
-        sprqad sprqad2 = this;
-        sprqad sprqad3 = this;
-        sprqad3.cfr_renamed_3 = arg0;
-        sprqad3.cfr_renamed_2 = arg1;
-        sprqad2.cfr_renamed_4 = arg2;
-        sprqad2.cfr_renamed_0 = bl;
-    }
+         i1 = j--;
+         achar[i1] = (char)(s.charAt(i1) ^ k);
+         j1 = j;
+      }
 
-    /*
-     * WARNING - Removed try catching itself - possible behaviour change.
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    @Override
-    public void setSeed(byte[] arg0) {
-        sprqad sprqad2 = this;
-        synchronized (sprqad2) {
-            if (this.cfr_renamed_3 != null) {
-                this.cfr_renamed_3.setSeed(arg0);
-            }
-            return;
-        }
-    }
+      return new String(achar);
+   }
 
-    @Override
-    public byte[] generateSeed(int arg0) {
-        byte[] byArray = new byte[arg0];
-        this.nextBytes(byArray);
-        return byArray;
-    }
+   @Override
+   public void nextBytes(byte[] abyte) {
+      synchronized (this) {
+         if (this.spr_u2026_ == null) {
+            this.spr_u2026_ = this.spr_u2031_.spr_u06E9__uFEFF__u2014_/* $VF was: spr۩﻿— */(this.spr_u203C_);
+         }
 
-    /*
-     * WARNING - Removed try catching itself - possible behaviour change.
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    @Override
-    public void setSeed(long arg0) {
-        sprqad sprqad2 = this;
-        synchronized (sprqad2) {
-            if (this.cfr_renamed_3 != null) {
-                this.cfr_renamed_3.setSeed(arg0);
-            }
-            return;
-        }
-    }
+         if (this.spr_u2026_.spr_u2554_/* $VF was: spr╔ */(abyte, null, this.spr_u2020_) < 0) {
+            this.spr_u2026_.spr_u233C__uFEFF__u2014_/* $VF was: spr⌼﻿— */(this.spr_u203C_.spr_u2557_/* $VF was: spr╗ */());
+            this.spr_u2026_.spr_u2554_/* $VF was: spr╔ */(abyte, null, this.spr_u2020_);
+         }
+      }
+   }
+
+   public sprqad(SecureRandom securerandom, sprbe sprbe, sprxn sprxn, boolean i) {
+      this.spr_u201D_ = securerandom;
+      this.spr_u203C_ = sprbe;
+      this.spr_u2031_ = sprxn;
+      this.spr_u2020_ = (boolean)i;
+   }
+
+   @Override
+   public void setSeed(byte[] abyte) {
+      synchronized (this) {
+         if (this.spr_u201D_ != null) {
+            this.spr_u201D_.setSeed(abyte);
+         }
+      }
+   }
+
+   @Override
+   public byte[] generateSeed(int i) {
+      byte[] abyte1 = new byte[i];
+      boolean flag = true;
+      byte[] abyte = abyte1;
+      this.nextBytes(abyte);
+      return abyte;
+   }
+
+   @Override
+   public void setSeed(long i) {
+      synchronized (this) {
+         if (this.spr_u201D_ != null) {
+            this.spr_u201D_.setSeed(i);
+         }
+      }
+   }
 }
-

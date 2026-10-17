@@ -1,19 +1,15 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
 public interface sprph {
-    public static final int cfr_renamed_93 = 50;
-    public static final int cfr_renamed_86 = 1;
-    public static final int cfr_renamed_152 = 6;
-    public static final int cfr_renamed_112 = 258;
-    public static final int cfr_renamed_119 = 100000;
-    public static final int cfr_renamed_91 = 4;
-    public static final int cfr_renamed_0 = 17;
-    public static final int cfr_renamed_1 = 0;
-    public static final int cfr_renamed_2 = 18002;
-    public static final int cfr_renamed_3 = 20;
-    public static final int cfr_renamed_4 = 20;
+   int spr_u00AE_ = 50;
+   int spr_u00A9_ = 1;
+   int spr_u2019_ = 6;
+   int spr_u00B6_ = 258;
+   int spr_u201C_ = 100000;
+   int spr_u2018_ = 4;
+   int spr_u2020_ = 17;
+   int spr_u2026_ = 0;
+   int spr_u203C_ = 18002;
+   int spr_u201D_ = 20;
+   int spr_u2031_ = 20;
 }
-

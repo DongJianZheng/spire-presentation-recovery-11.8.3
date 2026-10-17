@@ -1,91 +1,83 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.spreen;
-import com.spire.presentation.packages.sprtea;
-
 @sprtea
-public class sprjun
-extends spreen {
-    private spreen cfr_renamed_4;
+public class sprjun extends spreen {
+   private spreen spr_u2031_;
 
-    @Override
-    public void cfr_renamed_2637() {
-    }
+   @Override
+   public void spr_u222C__uFEFF__u2014_/* $VF was: spr∬﻿— */() {
+   }
 
-    @Override
-    public boolean cfr_renamed_11557() {
-        return false;
-    }
+   @Override
+   public boolean spr_u2046__u2502_/* $VF was: spr⁆│ */() {
+      return false;
+   }
 
-    @Override
-    public int cfr_renamed_12137() {
-        throw new IllegalStateException();
-    }
+   @Override
+   public int spr_u2501__u00A9_/* $VF was: spr━© */() {
+      throw new IllegalStateException();
+   }
 
-    @Override
-    public void cfr_renamed_11548(long arg0) {
-        throw new IllegalStateException();
-    }
+   @Override
+   public void spr_u25CF__u2501_/* $VF was: spr●━ */(long i) {
+      throw new IllegalStateException();
+   }
 
-    @Override
-    public void cfr_renamed_11561(long arg0) {
-        throw new IllegalStateException();
-    }
+   @Override
+   public void spr_u215C__u2501_/* $VF was: spr⅜━ */(long i) {
+      throw new IllegalStateException();
+   }
 
-    public spreen cfr_renamed_470() {
-        return this.cfr_renamed_4;
-    }
+   public spreen spr_u233C_/* $VF was: spr⌼ */() {
+      return this.spr_u2031_;
+   }
 
-    @Override
-    public void cfr_renamed_2947() {
-    }
+   @Override
+   public void spr_u222D__u00AE_/* $VF was: spr∭® */() {
+   }
 
-    @Override
-    public int cfr_renamed_11556(byte[] arg0, int arg1, int arg2) {
-        throw new IllegalStateException();
-    }
+   @Override
+   public int spr_u2586__u00AC_/* $VF was: spr▆¬ */(byte[] abyte, int i, int j) {
+      throw new IllegalStateException();
+   }
 
-    @Override
-    public long cfr_renamed_806() {
-        return this.cfr_renamed_4.cfr_renamed_806();
-    }
+   @Override
+   public long spr_u2031__u2013_/* $VF was: spr‱– */() {
+      return this.spr_u2031_.spr_u2031__u2013_/* $VF was: spr‱– */();
+   }
 
-    @Override
-    public void cfr_renamed_4924(byte[] arg0, int arg1, int arg2) {
-        this.cfr_renamed_4.cfr_renamed_4924(arg0, arg1, arg2);
-    }
+   @Override
+   public void spr_u215F__u00A9_/* $VF was: spr⅟© */(byte[] abyte, int i, int j) {
+      this.spr_u2031_.spr_u215F__u00A9_/* $VF was: spr⅟© */(abyte, i, j);
+   }
 
-    @Override
-    public void cfr_renamed_11594(byte arg0) {
-        throw new IllegalStateException();
-    }
+   @Override
+   public void spr_u00AE__u2503_/* $VF was: spr®┃ */(byte i) {
+      throw new IllegalStateException();
+   }
 
-    @Override
-    public boolean cfr_renamed_11552() {
-        return false;
-    }
+   @Override
+   public boolean spr_u251D__u2502_/* $VF was: spr┝│ */() {
+      return false;
+   }
 
-    @Override
-    public boolean cfr_renamed_11560() {
-        return true;
-    }
+   @Override
+   public boolean spr_u201D__u2502_/* $VF was: spr”│ */() {
+      return true;
+   }
 
-    @Override
-    public long cfr_renamed_3274() {
-        return this.cfr_renamed_4.cfr_renamed_3274();
-    }
+   @Override
+   public long spr_u25A6_/* $VF was: spr▦ */() {
+      return this.spr_u2031_.spr_u25A6_/* $VF was: spr▦ */();
+   }
 
-    @Override
-    public long cfr_renamed_11547(long arg0, int arg1) {
-        throw new IllegalStateException();
-    }
+   @Override
+   public long spr_u2509__u2502_/* $VF was: spr┉│ */(long i, int j) {
+      throw new IllegalStateException();
+   }
 
-    @sprtea
-    public sprjun(spreen spreen2) {
-        this.cfr_renamed_4 = spreen2;
-    }
+   @sprtea
+   public sprjun(spreen spreen) {
+      this.spr_u2031_ = spreen;
+   }
 }
-

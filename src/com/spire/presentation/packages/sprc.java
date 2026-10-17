@@ -1,15 +1,9 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprt;
-
 public interface sprc {
-    public void cfr_renamed_1217(boolean var1, sprt var2);
+   void spr_u2510_/* $VF was: spr┐ */(boolean flag, sprt sprt);
 
-    public byte[] cfr_renamed_136(byte[] var1) throws Exception;
+   byte[] spr_u250B_/* $VF was: spr┋ */(byte[] abyte) throws Exception;
 
-    public byte[] cfr_renamed_1214(byte[] var1) throws Exception;
+   byte[] spr_u2509_/* $VF was: spr┉ */(byte[] abyte) throws Exception;
 }
-

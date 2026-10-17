@@ -1,30 +1,18 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprtea;
-import com.spire.presentation.packages.sprwvn;
-import com.spire.presentation.packages.spryjn;
-
 @sprtea
-public class spritn
-extends sprwvn {
-    /*
-     * WARNING - void declaration
-     */
-    @sprtea
-    public void cfr_renamed_14441(spryjn spryjn2) {
-        int n;
-        void arg0;
-        arg0.cfr_renamed_11835("[");
-        int n2 = n = 0;
-        while (n2 < super.size()) {
-            arg0.cfr_renamed_11835((String)this.get(n));
-            arg0.cfr_renamed_11835(" ");
-            n2 = ++n;
-        }
-        arg0.cfr_renamed_11835("]");
-    }
-}
+public class spritn extends sprwvn {
+   @sprtea
+   public void spr_u2518__u2510_/* $VF was: spr┘┐ */(spryjn spryjn) {
+      int j = 0;
+      spryjn.spr_u251D__u250B_/* $VF was: spr┝┋ */("[");
 
+      for (int i = 0; j < super.size(); j = i) {
+         spryjn.spr_u251D__u250B_/* $VF was: spr┝┋ */((String)this.get(i));
+         i++;
+         spryjn.spr_u251D__u250B_/* $VF was: spr┝┋ */(" ");
+      }
+
+      spryjn.spr_u251D__u250B_/* $VF was: spr┝┋ */("]");
+   }
+}

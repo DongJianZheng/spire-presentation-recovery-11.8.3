@@ -1,46 +1,34 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprzsc;
 import java.io.IOException;
 import java.io.InputStream;
 import java.io.OutputStream;
 
 public class sprbuc {
-    public long cfr_renamed_3;
-    public byte[] cfr_renamed_4;
+   public long spr_u201D_;
+   public byte[] spr_u2031_;
 
-    public long cfr_renamed_3092() {
-        return this.cfr_renamed_3;
-    }
+   public long spr_u251C__uFE3B_/* $VF was: spr├︻ */() {
+      return this.spr_u201D_;
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprbuc(long l, byte[] byArray) {
-        void arg0;
-        sprbuc sprbuc2 = this;
-        sprbuc2.cfr_renamed_3 = arg0;
-        sprbuc2.cfr_renamed_4 = byArray;
-    }
+   public sprbuc(long i, byte[] abyte) {
+      this.spr_u201D_ = i;
+      this.spr_u2031_ = abyte;
+   }
 
-    public byte[] cfr_renamed_3093() {
-        return this.cfr_renamed_4;
-    }
+   public byte[] spr_u25A1__uFE34_/* $VF was: spr□︴ */() {
+      return this.spr_u2031_;
+   }
 
-    public static sprbuc cfr_renamed_2661(InputStream arg0) throws IOException {
-        InputStream inputStream = arg0;
-        long l = sprzsc.cfr_renamed_2731(inputStream);
-        byte[] byArray = sprzsc.cfr_renamed_2629(inputStream);
-        return new sprbuc(l, byArray);
-    }
+   public static sprbuc spr_u2592__uFE34_/* $VF was: spr▒︴ */(InputStream inputstream) throws IOException {
+      long i = sprzsc.spr_u253E__u2023_/* $VF was: spr┾‣ */(inputstream);
+      byte[] abyte = sprzsc.spr_u2122__u2023_/* $VF was: spr™‣ */(inputstream);
+      return new sprbuc(i, abyte);
+   }
 
-    public void cfr_renamed_2623(OutputStream arg0) throws IOException {
-        sprbuc sprbuc2 = this;
-        sprzsc.cfr_renamed_2735(sprbuc2.cfr_renamed_3, arg0);
-        sprzsc.cfr_renamed_2624(sprbuc2.cfr_renamed_4, arg0);
-    }
+   public void spr_u251C__u2023_/* $VF was: spr├‣ */(OutputStream outputstream) throws IOException {
+      sprzsc.spr_u2505__u2023_/* $VF was: spr┅‣ */(this.spr_u201D_, outputstream);
+      sprzsc.spr_u2440__u2023_/* $VF was: spr⑀‣ */(this.spr_u2031_, outputstream);
+   }
 }
-

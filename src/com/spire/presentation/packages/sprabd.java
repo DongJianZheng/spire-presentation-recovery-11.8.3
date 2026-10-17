@@ -1,12 +1,5 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.spreuc;
-import com.spire.presentation.packages.sprnrj;
-import com.spire.presentation.packages.spryad;
-import com.spire.presentation.packages.sprzsc;
 import java.io.ByteArrayInputStream;
 import java.io.ByteArrayOutputStream;
 import java.io.IOException;
@@ -15,55 +8,56 @@ import java.io.OutputStream;
 import java.util.Vector;
 
 public class sprabd {
-    public Vector cfr_renamed_4;
+   public Vector spr_u2031_;
 
-    public Vector cfr_renamed_3073() {
-        return this.cfr_renamed_4;
-    }
+   public Vector spr_u257C__uFE34_/* $VF was: spr╼︴ */() {
+      return this.spr_u2031_;
+   }
 
-    public static sprabd cfr_renamed_2661(InputStream arg0) throws IOException {
-        int n = sprzsc.cfr_renamed_2660(arg0);
-        if (n < 1) {
-            throw new spryad(50);
-        }
-        byte[] byArray = sprzsc.cfr_renamed_2632(n, arg0);
-        ByteArrayInputStream byteArrayInputStream = new ByteArrayInputStream(byArray);
-        Vector<spreuc> vector = new Vector<spreuc>();
-        ByteArrayInputStream byteArrayInputStream2 = byteArrayInputStream;
-        while (byteArrayInputStream2.available() > 0) {
-            ByteArrayInputStream byteArrayInputStream3 = byteArrayInputStream;
-            byteArrayInputStream2 = byteArrayInputStream3;
-            spreuc spreuc2 = spreuc.cfr_renamed_2661(byteArrayInputStream3);
-            vector.addElement(spreuc2);
-        }
-        return new sprabd(vector);
-    }
+   public static sprabd spr_u2592__uFE34_/* $VF was: spr▒︴ */(InputStream inputstream) throws IOException {
+      int i;
+      if ((i = sprzsc.spr_u2339__uFE34_/* $VF was: spr⌹︴ */(inputstream)) < 1) {
+         throw new spryad((short)50);
+      }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprabd(Vector vector) {
-        void arg0;
-        if (vector == null || arg0.isEmpty()) {
-            throw new IllegalArgumentException(sprnrj.cfr_renamed_9("\r\u0001O\u0000\\\u0017X<K\u001fO>C\u0001^U\n\u001f_\u0001^RD\u001d^RH\u0017\n\u001c_\u001eFRE\u0000\n\u0017G\u0002^\u000b"));
-        }
-        this.cfr_renamed_4 = arg0;
-    }
+      byte[] abyte = sprzsc.spr_u2511__u2023_/* $VF was: spr┑‣ */(i, inputstream);
+      ByteArrayInputStream bytearrayinputstream = new ByteArrayInputStream(abyte);
+      Vector vector = new Vector();
+      ByteArrayInputStream bytearrayinputstream1 = bytearrayinputstream;
 
-    public void cfr_renamed_2623(OutputStream arg0) throws IOException {
-        int n;
-        ByteArrayOutputStream byteArrayOutputStream = new ByteArrayOutputStream();
-        int n2 = n = 0;
-        while (n2 < this.cfr_renamed_4.size()) {
-            Object e = this.cfr_renamed_4.elementAt(n);
-            ((spreuc)e).cfr_renamed_2623(byteArrayOutputStream);
-            n2 = ++n;
-        }
-        ByteArrayOutputStream byteArrayOutputStream2 = byteArrayOutputStream;
-        sprzsc.cfr_renamed_2647(byteArrayOutputStream2.size());
-        OutputStream outputStream = arg0;
-        sprzsc.cfr_renamed_2648(byteArrayOutputStream2.size(), outputStream);
-        byteArrayOutputStream2.writeTo(outputStream);
-    }
+      while (bytearrayinputstream1.available() > 0) {
+         bytearrayinputstream1 = bytearrayinputstream;
+         spreuc spreuc = com.spire.presentation.packages.spreuc.spr_u2592__uFE34_/* $VF was: spr▒︴ */(bytearrayinputstream);
+         vector.addElement(spreuc);
+      }
+
+      return new sprabd(vector);
+   }
+
+   public sprabd(Vector vector) {
+      if (vector != null && !vector.isEmpty()) {
+         this.spr_u2031_ = vector;
+      } else {
+         throw new IllegalArgumentException(
+            sprnrj.spr_u2156__u201C_/* $VF was: spr⅖“ */(
+               "\r\u0001O\u0000\\\u0017X<K\u001fO>C\u0001^U\n\u001f_\u0001^RD\u001d^RH\u0017\n\u001c_\u001eFRE\u0000\n\u0017G\u0002^\u000b"
+            )
+         );
+      }
+   }
+
+   public void spr_u251C__u2023_/* $VF was: spr├‣ */(OutputStream outputstream) throws IOException {
+      ByteArrayOutputStream bytearrayoutputstream = new ByteArrayOutputStream();
+
+      int i;
+      for (int j = i = 0; j < this.spr_u2031_.size(); j = i) {
+         Object object = this.spr_u2031_.elementAt(i);
+         i++;
+         ((spreuc)object).spr_u251C__u2023_/* $VF was: spr├‣ */(bytearrayoutputstream);
+      }
+
+      sprzsc.spr_u253C__u2023_/* $VF was: spr┼‣ */(bytearrayoutputstream.size());
+      sprzsc.spr_u232E__u2023_/* $VF was: spr⌮‣ */(bytearrayoutputstream.size(), outputstream);
+      bytearrayoutputstream.writeTo(outputstream);
+   }
 }
-

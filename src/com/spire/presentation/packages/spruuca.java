@@ -1,37 +1,32 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.spreed;
-import com.spire.presentation.packages.sproqr;
-import com.spire.presentation.packages.sprrlb;
-import com.spire.presentation.packages.sprt;
-import com.spire.presentation.packages.sprwmd;
-import com.spire.presentation.packages.sprzf;
 import java.math.BigInteger;
 
-public class spruuca
-implements sprzf {
-    private spreed cfr_renamed_4;
+public class spruuca implements sprzf {
+   private spreed spr_u2031_;
 
-    @Override
-    public int cfr_renamed_1938() {
-        return (this.cfr_renamed_4.cfr_renamed_284().cfr_renamed_1769().cfr_renamed_1938() + 7) / 8;
-    }
+   @Override
+   public int spr_u2588_/* $VF was: spr█ */() {
+      return (this.spr_u2031_.spr_u25D1_/* $VF was: spr◑ */().spr_u00AC__u203C_/* $VF was: spr¬‼ */().spr_u2588_/* $VF was: spr█ */() + 7) / 8;
+   }
 
-    @Override
-    public BigInteger cfr_renamed_2501(sprt arg0) {
-        sprrlb sprrlb2 = ((sprwmd)arg0).cfr_renamed_1604().cfr_renamed_1830(this.cfr_renamed_4.cfr_renamed_2112()).cfr_renamed_1775();
-        if (sprrlb2.cfr_renamed_1952()) {
-            throw new IllegalStateException(sproqr.cfr_renamed_9("&\u000b\t\f\u0001\f\u001b\u001cO\f\u001cE\u0001\n\u001bE\u000eE\u0019\u0004\u0003\f\u000bE\u000e\u0002\u001d\u0000\n\b\n\u000b\u001bE\u0019\u0004\u0003\u0010\nE\t\n\u001dE*&+-"));
-        }
-        return sprrlb2.cfr_renamed_1969().cfr_renamed_1779();
-    }
+   @Override
+   public BigInteger spr_u253C__uFEFF__u2014_/* $VF was: spr┼﻿— */(sprt sprt) {
+      sprrlb sprrlb;
+      if ((sprrlb = ((sprwmd)sprt).spr_u322C__u20DD_/* $VF was: spr㈬⃝ */().spr_u3180__u203C_/* $VF was: sprㆀ‼ */(this.spr_u2031_.spr_u2026__uFEFF__u2014_/* $VF was: spr…﻿— */()).spr_u253D__u203C_/* $VF was: spr┽‼ */())
+         .spr_uFE3C__u203C_/* $VF was: spr︼‼ */()) {
+         throw new IllegalStateException(
+            sproqr.spr_u2156__u201C_/* $VF was: spr⅖“ */(
+               "&\u000b\t\f\u0001\f\u001b\u001cO\f\u001cE\u0001\n\u001bE\u000eE\u0019\u0004\u0003\f\u000bE\u000e\u0002\u001d\u0000\n\b\n\u000b\u001bE\u0019\u0004\u0003\u0010\nE\t\n\u001dE*&+-"
+            )
+         );
+      } else {
+         return sprrlb.spr_u25A8__u203B_/* $VF was: spr▨※ */().spr_u2158__u203C_/* $VF was: spr⅘‼ */();
+      }
+   }
 
-    @Override
-    public void cfr_renamed_1524(sprt arg0) {
-        this.cfr_renamed_4 = (spreed)arg0;
-    }
+   @Override
+   public void spr_u25A2__uFEFF__u2014_/* $VF was: spr▢﻿— */(sprt sprt) {
+      this.spr_u2031_ = (spreed)sprt;
+   }
 }
-

@@ -1,35 +1,20 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprgye;
-import com.spire.presentation.packages.sprwsk;
 import java.security.SecureRandom;
 
-public class sprpqk
-extends sprgye {
-    private sprwsk cfr_renamed_4;
+public class sprpqk extends sprgye {
+   private sprwsk spr_u2031_;
 
-    public static int cfr_renamed_9991(sprwsk arg0) {
-        if (arg0.cfr_renamed_2331() != 0) {
-            return arg0.cfr_renamed_2331();
-        }
-        return arg0.cfr_renamed_1155().bitLength();
-    }
+   public static int spr_u21AE__u2446_/* $VF was: spr↮⑆ */(sprwsk sprwsk) {
+      return sprwsk.spr_u2535__uFE3C_/* $VF was: spr┵︼ */() != 0 ? sprwsk.spr_u2535__uFE3C_/* $VF was: spr┵︼ */() : sprwsk.spr_u2523__u2046_/* $VF was: spr┣⁆ */().bitLength();
+   }
 
-    public sprwsk cfr_renamed_284() {
-        return this.cfr_renamed_4;
-    }
+   public sprwsk spr_u25D1_/* $VF was: spr◑ */() {
+      return this.spr_u2031_;
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprpqk(SecureRandom secureRandom, sprwsk sprwsk2) {
-        super((SecureRandom)arg0, sprpqk.cfr_renamed_9991((sprwsk)arg1));
-        void arg1;
-        void arg0;
-        this.cfr_renamed_4 = sprwsk2;
-    }
+   public sprpqk(SecureRandom securerandom, sprwsk sprwsk) {
+      super(securerandom, spr_u21AE__u2446_/* $VF was: spr↮⑆ */(sprwsk));
+      this.spr_u2031_ = sprwsk;
+   }
 }
-

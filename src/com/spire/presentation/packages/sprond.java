@@ -1,32 +1,19 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.spric;
-import com.spire.presentation.packages.sprwnd;
-
 public class sprond {
-    private sprwnd cfr_renamed_3;
-    private spric cfr_renamed_4;
+   private sprwnd spr_u201D_;
+   private spric spr_u2031_;
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprond(sprwnd sprwnd2, spric spric2) {
-        void arg0;
-        sprond sprond2 = this;
-        sprond2.cfr_renamed_3 = arg0;
-        sprond2.cfr_renamed_4 = spric2;
-    }
+   public sprond(sprwnd sprwnd, spric spric) {
+      this.spr_u201D_ = sprwnd;
+      this.spr_u2031_ = spric;
+   }
 
-    public byte[] cfr_renamed_3536() {
-        sprond sprond2 = this;
-        return sprond2.cfr_renamed_4.cfr_renamed_3484(sprond2.cfr_renamed_3.cfr_renamed_1224());
-    }
+   public byte[] spr_u3020__u21A1_/* $VF was: spr〠↡ */() {
+      return this.spr_u2031_.spr_u2153_/* $VF was: spr⅓ */(this.spr_u201D_.spr_u2155_/* $VF was: spr⅕ */());
+   }
 
-    public sprwnd cfr_renamed_3537() {
-        return this.cfr_renamed_3;
-    }
+   public sprwnd spr_u2542__u21A1_/* $VF was: spr╂↡ */() {
+      return this.spr_u201D_;
+   }
 }
-

@@ -1,12 +1,5 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprlc;
-
-public interface sprko
-extends sprlc {
-    public int cfr_renamed_3248();
+public interface sprko extends sprlc {
+   int spr_u258D__uFEFF__u2014_/* $VF was: spr▍﻿— */();
 }
-

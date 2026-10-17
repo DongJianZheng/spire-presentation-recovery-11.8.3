@@ -1,17 +1,5 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprddh;
-import com.spire.presentation.packages.sprddm;
-import com.spire.presentation.packages.sprdxba;
-import com.spire.presentation.packages.sprkhi;
-import com.spire.presentation.packages.sprlum;
-import com.spire.presentation.packages.sprrr;
-import com.spire.presentation.packages.sprrul;
-import com.spire.presentation.packages.sprvhm;
-import com.spire.presentation.packages.sprxil;
 import java.security.InvalidKeyException;
 import java.security.NoSuchAlgorithmException;
 import java.security.NoSuchProviderException;
@@ -19,51 +7,56 @@ import java.security.Provider;
 import java.security.PublicKey;
 import java.security.spec.X509EncodedKeySpec;
 
-public class sprrgh
-extends sprddh {
-    public sprrr cfr_renamed_4;
+public class sprrgh extends sprddh {
+   public sprrr spr_u2031_ ;
 
-    /*
-     * WARNING - void declaration
-     */
-    private /* synthetic */ sprrgh(sprlum sprlum2, sprrr sprrr2) {
-        super((sprlum)arg0);
-        void arg0;
-        sprrgh sprrgh2 = this;
-        this.cfr_renamed_4 = new sprrul();
-        this.cfr_renamed_4 = sprrr2;
-    }
+   public java.security.PublicKey spr_u2157_() throws java.security.NoSuchAlgorithmException, java.security.NoSuchProviderException, java.security.InvalidKeyException {
+      try {
+         com.spire.presentation.packages.sprlum recoveredValue0 = ((com.spire.presentation.packages.sprddh)(this)).spr_u2031_;
+         com.spire.presentation.packages.sprfom recoveredValue1 = ((com.spire.presentation.packages.sprlum)(recoveredValue0)).spr_u251D__u203B_();
+         com.spire.presentation.packages.sprvhm recoveredValue2 = ((com.spire.presentation.packages.sprfom)(recoveredValue1)).spr_u2503__u203B_();
+         com.spire.presentation.packages.sprvhm recoveredValue3 = recoveredValue2;
+         java.security.spec.X509EncodedKeySpec recoveredValue6 = new java.security.spec.X509EncodedKeySpec((byte[])((((com.spire.presentation.packages.sprvhm)(recoveredValue3)).spr_u2018_())));
+         java.security.spec.X509EncodedKeySpec recoveredValue7 = recoveredValue6;
+         com.spire.presentation.packages.sprddm recoveredValue8 = ((com.spire.presentation.packages.sprvhm)(recoveredValue3)).spr_u250F_();
+         com.spire.presentation.packages.sprddm recoveredValue9 = recoveredValue8;
+         com.spire.presentation.packages.sprrr recoveredValue10 = ((com.spire.presentation.packages.sprrgh)(this)).spr_u2031_;
+         com.spire.presentation.packages.sprlem recoveredValue11 = ((com.spire.presentation.packages.sprddm)(recoveredValue9)).spr_u250F_();
+         java.lang.String recoveredValue12 = ((com.spire.presentation.packages.sprlem)(recoveredValue11)).spr_u2539__u2018_();
+         java.security.KeyFactory recoveredValue13 = ((com.spire.presentation.packages.sprrr)(recoveredValue10)).spr_u2158_((java.lang.String)(recoveredValue12));
+         java.security.PublicKey recoveredValue14 = ((java.security.KeyFactory)(recoveredValue13)).generatePublic((java.security.spec.KeySpec)(recoveredValue7));
+         return (java.security.PublicKey)(recoveredValue14);
+      } catch (java.lang.Exception recoveredValue15) {
+         java.security.InvalidKeyException recoveredValue19 = new java.security.InvalidKeyException((java.lang.String)((com.spire.presentation.packages.sprdxba.spr_u2156__u201C_((java.lang.String)(("\bB\u001f_\u001f\u0010\b^\u000e_\tY\u0003WM@\u0018R\u0001Y\u000e\u0010\u0006U\u0014"))))));
+         throw recoveredValue19;
+      }
+   }
 
-    /*
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    public PublicKey cfr_renamed_1157() throws NoSuchAlgorithmException, NoSuchProviderException, InvalidKeyException {
-        try {
-            sprrgh sprrgh2 = this;
-            sprvhm sprvhm2 = ((sprlum)((Object)sprrgh2.cfr_renamed_4)).cfr_renamed_1622().cfr_renamed_1489();
-            X509EncodedKeySpec x509EncodedKeySpec = new X509EncodedKeySpec(sprvhm2.cfr_renamed_91());
-            sprddm sprddm2 = sprvhm2.cfr_renamed_593();
-            return sprrgh2.cfr_renamed_4.cfr_renamed_1511(sprddm2.cfr_renamed_593().cfr_renamed_19()).generatePublic(x509EncodedKeySpec);
-        }
-        catch (Exception exception) {
-            throw new InvalidKeyException(sprdxba.cfr_renamed_9("\bB\u001f_\u001f\u0010\b^\u000e_\tY\u0003WM@\u0018R\u0001Y\u000e\u0010\u0006U\u0014"));
-        }
-    }
+   public com.spire.presentation.packages.sprrgh spr_u253B__u2042_(java.lang.String arg0) {
+      com.spire.presentation.packages.sprrgh recoveredValue4 = new com.spire.presentation.packages.sprrgh((com.spire.presentation.packages.sprlum)((((com.spire.presentation.packages.sprddh)(this)).spr_u2031_)), (com.spire.presentation.packages.sprrr)((new com.spire.presentation.packages.sprxil((java.lang.String)(arg0)))));
+      return (com.spire.presentation.packages.sprrgh)(recoveredValue4);
+   }
 
-    public sprrgh cfr_renamed_1499(String arg0) {
-        return new sprrgh((sprlum)((Object)this.cfr_renamed_4), new sprxil(arg0));
-    }
+   
 
-    public sprrgh(byte[] byArray) {
-        super(byArray);
-        sprrgh sprrgh2 = this;
-        sprrgh2.cfr_renamed_4 = new sprrul();
-    }
+   public com.spire.presentation.packages.sprrgh spr_u3180__u2042_(java.security.Provider arg0) {
+      com.spire.presentation.packages.sprrgh recoveredValue4 = new com.spire.presentation.packages.sprrgh((com.spire.presentation.packages.sprlum)((((com.spire.presentation.packages.sprddh)(this)).spr_u2031_)), (com.spire.presentation.packages.sprrr)((new com.spire.presentation.packages.sprkhi((java.security.Provider)(arg0)))));
+      return (com.spire.presentation.packages.sprrgh)(recoveredValue4);
+   }
 
-    public sprrgh cfr_renamed_1498(Provider arg0) {
-        return new sprrgh((sprlum)((Object)this.cfr_renamed_4), new sprkhi(arg0));
-    }
+
+   private sprrgh(com.spire.presentation.packages.sprlum arg0, com.spire.presentation.packages.sprrr arg1) {
+      super((com.spire.presentation.packages.sprlum)(arg0));
+      com.spire.presentation.packages.sprrul recoveredValue1 = new com.spire.presentation.packages.sprrul();
+      this.spr_u2031_ = recoveredValue1;
+      this.spr_u2031_ = arg1;
+      return;
+   }
+
+   public sprrgh(byte[] arg0) {
+      super((byte[])(arg0));
+      com.spire.presentation.packages.sprrul recoveredValue1 = new com.spire.presentation.packages.sprrul();
+      this.spr_u2031_ = recoveredValue1;
+      return;
+   }
 }
-

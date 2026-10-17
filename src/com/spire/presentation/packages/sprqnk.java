@@ -1,36 +1,25 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprdpk;
-import com.spire.presentation.packages.sprfvg;
-import com.spire.presentation.packages.sprhur;
-import com.spire.presentation.packages.sproug;
-import com.spire.presentation.packages.sproze;
-import com.spire.presentation.packages.sprxgf;
 import java.io.IOException;
 
 public class sprqnk {
-    /*
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    public static byte[] cfr_renamed_9901(sprxgf arg0) {
-        try {
-            return arg0.cfr_renamed_91();
-        }
-        catch (IOException iOException) {
-            throw new sprdpk(new StringBuilder().insert(0, sprhur.cfr_renamed_9("O1b>c$,7i$,5b3c4e>kj,")).append(iOException.getMessage()).toString(), iOException);
-        }
-    }
+   public static byte[] spr_u203C__u2446_/* $VF was: spr‼⑆ */(sprxgf sprxgf) {
+      try {
+         return sprxgf.spr_u2018_/* $VF was: spr‘ */();
+      } catch (IOException ioexception) {
+         throw new sprdpk(
+            new StringBuilder().insert(0, sprhur.spr_u2156__u201C_/* $VF was: spr⅖“ */("O1b>c$,7i$,5b3c4e>kj,")).append(ioexception.getMessage()).toString(), ioexception
+         );
+      }
+   }
 
-    public static sproug cfr_renamed_9902(byte[] arg0) {
-        if (arg0 == null) {
-            return new sprfvg(new byte[0]);
-        }
-        return new sprfvg(sproze.cfr_renamed_158(arg0));
-    }
+   public static sproug spr_u215E__u2444_/* $VF was: spr⅞⑄ */(byte[] abyte) {
+      if (abyte == null) {
+         byte[] abyte1 = new byte[0];
+         boolean flag = true;
+         return new sprfvg(abyte1);
+      } else {
+         return new sprfvg(sproze.spr_u2592__u201D_/* $VF was: spr▒” */(abyte));
+      }
+   }
 }
-

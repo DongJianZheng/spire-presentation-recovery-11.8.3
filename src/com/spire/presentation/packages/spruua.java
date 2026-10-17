@@ -1,65 +1,60 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprao;
-import com.spire.presentation.packages.sprgre;
-import com.spire.presentation.packages.sprkro;
-import com.spire.presentation.packages.sprkwe;
-import com.spire.presentation.packages.sprlqd;
-import com.spire.presentation.packages.sprvzb;
 import java.io.IOException;
 import java.io.InputStream;
 
 public class spruua {
-    public InputStream cfr_renamed_3;
-    public sprgre cfr_renamed_4;
+   public InputStream spr_u201D_;
+   public sprgre spr_u2031_;
 
-    /*
-     * WARNING - void declaration
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    public spruua(InputStream inputStream) throws sprlqd {
-        this.cfr_renamed_3 = inputStream;
-        try {
-            void arg0;
-            sprkwe sprkwe2 = new sprkwe((InputStream)arg0);
-            spruua spruua2 = this;
-            spruua2.cfr_renamed_4 = new sprgre((sprao)sprkwe2.cfr_renamed_24());
-            return;
-        }
-        catch (IOException iOException) {
-            throw new sprlqd(sprkro.cfr_renamed_9("ile[CFPWILN\u0003RFAGIMG\u0003CLNWEMT\r"), iOException);
-        }
-        catch (ClassCastException classCastException) {
-            throw new sprlqd(sprvzb.cfr_renamed_9("-c\u001du\bh\u001by\u001diXb\u001ag\u001dn\f-\nh\u0019i\u0011c\u001f-\u001bb\u0016y\u001dc\f#"), classCastException);
-        }
-    }
+   public spruua(InputStream inputstream) throws sprlqd {
+      this.spr_u201D_ = inputstream;
 
-    public void cfr_renamed_2637() throws IOException {
-        this.cfr_renamed_3.close();
-    }
+      try {
+         sprkwe sprkwe = new sprkwe(inputstream);
+         this.spr_u2031_ = new sprgre((sprao)sprkwe.spr_u2500__uFEFF__u2014_/* $VF was: spr─﻿— */());
+      } catch (IOException ioexception) {
+         throw new sprlqd(sprkro.spr_u2156__u201C_/* $VF was: spr⅖“ */("ile[CFPWILN\u0003RFAGIMG\u0003CLNWEMT\r"), ioexception);
+      } catch (ClassCastException classcastexception) {
+         throw new sprlqd(
+            sprvzb.spr_u2156__u201C_/* $VF was: spr⅖“ */("-c\u001du\bh\u001by\u001diXb\u001ag\u001dn\f-\nh\u0019i\u0011c\u001f-\u001bb\u0016y\u001dc\f#"),
+            classcastexception
+         );
+      }
+   }
 
-    public static String cfr_renamed_9(String s) {
-        int n = s.length();
-        int n2 = n - 1;
-        char[] cArray = new char[n];
-        int n3 = 4 << 4 ^ (2 << 2 ^ 1);
-        int cfr_ignored_0 = (3 ^ 5) << 4 ^ (2 << 2 ^ 1);
-        int n4 = n2;
-        int n5 = 2 << 3 ^ 3;
-        while (n4 >= 0) {
-            int n6 = n2--;
-            cArray[n6] = (char)(s.charAt(n6) ^ n5);
-            if (n2 < 0) break;
-            int n7 = n2--;
-            cArray[n7] = (char)(s.charAt(n7) ^ n3);
-            n4 = n2;
-        }
-        return new String(cArray);
-    }
+   public void spr_u222C__uFEFF__u2014_/* $VF was: spr∬﻿— */() throws IOException {
+      this.spr_u201D_.close();
+   }
+
+   public static String spr_u2156__u201C_/* $VF was: spr⅖“ */(String s) {
+      int j1 = (3 ^ 5) << 4 ^ 2 << 2 ^ 1;
+      int k1 = 2 << 3 ^ 3;
+      int l1 = 4 << 4 ^ 2 << 2 ^ 1;
+      int i2 = s.length();
+      char[] achar1 = new char[i2];
+      boolean flag = true;
+      int j;
+      int l = j = i2 - 1;
+      char[] achar = achar1;
+      int k = l1;
+      j1 = l;
+      int i = k1;
+
+      while (j1 >= 0) {
+         k1 = j;
+         int i1 = s.charAt(j);
+         j--;
+         achar[k1] = (char)(i1 ^ i);
+         if (j < 0) {
+            break;
+         }
+
+         i1 = j--;
+         achar[i1] = (char)(s.charAt(i1) ^ k);
+         j1 = j;
+      }
+
+      return new String(achar);
+   }
 }
-

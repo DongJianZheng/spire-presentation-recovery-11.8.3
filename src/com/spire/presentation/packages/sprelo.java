@@ -1,60 +1,48 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprdz;
-import com.spire.presentation.packages.sprhq;
-import com.spire.presentation.packages.sprlbo;
-import com.spire.presentation.packages.sprnco;
-import com.spire.presentation.packages.sprrya;
-import com.spire.presentation.packages.sprrzn;
-import com.spire.presentation.packages.sprtea;
-import com.spire.presentation.packages.sprvrx;
-import com.spire.presentation.packages.sprwgaa;
 import java.util.Iterator;
 
 @sprtea
-public class sprelo
-extends sprrzn
-implements sprhq {
-    @sprtea
-    public sprdz cfr_renamed_15191() {
-        Iterator iterator;
-        sprdz sprdz2 = this.cfr_renamed_15477(sprrya.cfr_renamed_9(">\\\u0016G"));
-        sprvrx<sprlbo> sprvrx2 = new sprvrx<sprlbo>(sprdz2.size());
-        sprlbo sprlbo2 = null;
-        Iterator iterator2 = iterator = sprdz2.iterator();
-        while (iterator2.hasNext()) {
-            sprnco sprnco2 = (sprnco)iterator.next();
-            sprlbo2 = new sprlbo(sprnco2);
-            iterator2 = iterator;
-            sprvrx2.cfr_renamed_12808(sprlbo2);
-        }
-        return sprvrx2;
-    }
+public class sprelo extends sprrzn implements sprhq {
+   @sprtea
+   public sprdz spr_u251C__u250D_/* $VF was: spr├┍ */() {
+      sprdz sprdz = this.spr_u21A1__u250E_/* $VF was: spr↡┎ */(sprrya.spr_u2156__u201C_/* $VF was: spr⅖“ */(">\\\u0016G"));
+      sprvrx sprvrx = new sprvrx(sprdz.size());
+      Object object = null;
+      Iterator iterator;
+      Iterator iterator1 = iterator = sprdz.iterator();
 
-    @sprtea
-    public sprelo(sprnco arg0) {
-        super(arg0);
-    }
+      while (iterator1.hasNext()) {
+         sprnco sprnco = (sprnco)iterator.next();
+         object = new sprlbo(sprnco);
+         iterator1 = iterator;
+         sprvrx.spr_u3028__u00AC_/* $VF was: spr〨¬ */(object);
+      }
 
-    @sprtea
-    public sprelo cfr_renamed_15192(sprlbo arg0) {
-        if (arg0 == null) {
-            return this;
-        }
-        if (arg0.cfr_renamed_6005() == null) {
-            throw new IllegalArgumentException(sprwgaa.cfr_renamed_9("\u5b5d\u5f37\u63c5\u8fa5C\u0011\u4e07\u80a8\u4e30\u7a2f"));
-        }
-        sprelo sprelo2 = this;
-        sprelo2.cfr_renamed_15271(arg0);
-        return sprelo2;
-    }
+      return sprvrx;
+   }
 
-    @sprtea
-    public sprelo() {
-        super(sprrya.cfr_renamed_9("u\u0017]\f@"));
-    }
+   @sprtea
+   public sprelo(sprnco sprnco) {
+      super(sprnco);
+   }
+
+   @sprtea
+   public sprelo spr_u2529__u250F_/* $VF was: spr┩┏ */(sprlbo sprlbo) {
+      if (sprlbo == null) {
+         return this;
+      }
+
+      if (sprlbo.spr_u2544__u00B6_/* $VF was: spr╄¶ */() == null) {
+         throw new IllegalArgumentException(sprwgaa.spr_u2156__u201C_/* $VF was: spr⅖“ */("孝強揅辥C\u0011万肨丰稯"));
+      }
+
+      this.spr_u224B__u250E_/* $VF was: spr≋┎ */(sprlbo);
+      return this;
+   }
+
+   @sprtea
+   public sprelo() {
+      super(sprrya.spr_u2156__u201C_/* $VF was: spr⅖“ */("u\u0017]\f@"));
+   }
 }
-

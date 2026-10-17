@@ -1,95 +1,58 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprcen;
-import com.spire.presentation.packages.sprddm;
-import com.spire.presentation.packages.sprdye;
-import com.spire.presentation.packages.sprgbf;
-import com.spire.presentation.packages.sprlqm;
-import com.spire.presentation.packages.sprqqe;
-import com.spire.presentation.packages.sprrvm;
-import com.spire.presentation.packages.sprszm;
-import com.spire.presentation.packages.sprxgf;
+public class sprmzh extends sprqqe {
+   public sprddm spr_u203C_;
+   public sprlqm spr_u201D_ = null;
+   public sprgbf spr_u2031_;
 
-public class sprmzh
-extends sprqqe {
-    public sprddm cfr_renamed_2;
-    public sprlqm cfr_renamed_3;
-    public sprgbf cfr_renamed_4;
+   public sprmzh() {
+      this.spr_u203C_ = null;
+      this.spr_u2031_ = null;
+   }
 
-    public sprmzh() {
-        sprmzh sprmzh2 = this;
-        this.cfr_renamed_3 = null;
-        sprmzh2.cfr_renamed_2 = null;
-        sprmzh2.cfr_renamed_4 = null;
-    }
+   public sprlqm spr_u2153__u2031_/* $VF was: spr⅓‱ */() {
+      return this.spr_u201D_;
+   }
 
-    public sprlqm cfr_renamed_1486() {
-        return this.cfr_renamed_3;
-    }
+   public sprddm spr_u2518__u203B_/* $VF was: spr┘※ */() {
+      return this.spr_u203C_;
+   }
 
-    public sprddm cfr_renamed_89() {
-        return this.cfr_renamed_2;
-    }
+   public sprmzh(sprlqm sprlqm, sprddm sprddm, sprgbf sprgbf) {
+      this.spr_u203C_ = null;
+      this.spr_u2031_ = null;
+      this.spr_u201D_ = sprlqm;
+      this.spr_u203C_ = sprddm;
+      this.spr_u2031_ = sprgbf;
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprmzh(sprlqm sprlqm2, sprddm sprddm2, sprgbf sprgbf2) {
-        void arg1;
-        void arg0;
-        sprmzh sprmzh2 = this;
-        sprmzh sprmzh3 = this;
-        sprmzh sprmzh4 = this;
-        sprmzh4.cfr_renamed_3 = null;
-        sprmzh4.cfr_renamed_2 = null;
-        sprmzh3.cfr_renamed_4 = null;
-        sprmzh3.cfr_renamed_3 = arg0;
-        sprmzh2.cfr_renamed_2 = arg1;
-        sprmzh2.cfr_renamed_4 = sprgbf2;
-    }
+   @Override
+   public sprxgf spr_u201C_/* $VF was: spr“ */() {
+      sprrvm sprrvm = new sprrvm(3);
+      sprrvm.spr_u2153__u2502_/* $VF was: spr⅓│ */(this.spr_u201D_);
+      sprrvm.spr_u2153__u2502_/* $VF was: spr⅓│ */(this.spr_u203C_);
+      sprrvm.spr_u2153__u2502_/* $VF was: spr⅓│ */(this.spr_u2031_);
+      return new sprcen(sprrvm);
+   }
 
-    @Override
-    public sprxgf cfr_renamed_119() {
-        sprrvm sprrvm2;
-        sprrvm sprrvm3 = sprrvm2 = new sprrvm(3);
-        sprmzh sprmzh2 = this;
-        sprrvm2.cfr_renamed_5004(sprmzh2.cfr_renamed_3);
-        sprrvm3.cfr_renamed_5004(sprmzh2.cfr_renamed_2);
-        sprrvm3.cfr_renamed_5004(this.cfr_renamed_4);
-        return new sprcen(sprrvm2);
-    }
+   public sprgbf spr_u2046_/* $VF was: spr⁆ */() {
+      return this.spr_u2031_;
+   }
 
-    public sprgbf cfr_renamed_79() {
-        return this.cfr_renamed_4;
-    }
+   /** @deprecated */
+   public sprmzh(sprszm sprszm) {
+      this.spr_u203C_ = null;
+      this.spr_u2031_ = null;
+      this.spr_u201D_ = sprlqm.spr_u2531__u201C_/* $VF was: spr┱“ */(sprszm.spr_u2026__u222B_/* $VF was: spr…∫ */(0));
+      this.spr_u203C_ = sprddm.spr_u2531__u201C_/* $VF was: spr┱“ */(sprszm.spr_u2026__u222B_/* $VF was: spr…∫ */(1));
+      this.spr_u2031_ = (sprdye)sprszm.spr_u2026__u222B_/* $VF was: spr…∫ */(2);
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprmzh(sprszm sprszm2) {
-        void arg0;
-        sprmzh sprmzh2 = this;
-        void v1 = arg0;
-        sprmzh sprmzh3 = this;
-        this.cfr_renamed_3 = null;
-        sprmzh3.cfr_renamed_2 = null;
-        sprmzh3.cfr_renamed_4 = null;
-        this.cfr_renamed_3 = sprlqm.cfr_renamed_23(v1.cfr_renamed_85(0));
-        sprmzh2.cfr_renamed_2 = sprddm.cfr_renamed_23(v1.cfr_renamed_85(1));
-        sprmzh2.cfr_renamed_4 = (sprdye)sprszm2.cfr_renamed_85(2);
-    }
-
-    public static sprmzh cfr_renamed_23(Object arg0) {
-        if (arg0 instanceof sprmzh) {
-            return (sprmzh)arg0;
-        }
-        if (arg0 != null) {
-            return new sprmzh(sprszm.cfr_renamed_23(arg0));
-        }
-        return null;
-    }
+   public static sprmzh spr_u2531__u201C_/* $VF was: spr┱“ */(Object object) {
+      if (object instanceof sprmzh) {
+         return (sprmzh)object;
+      } else {
+         return object != null ? new sprmzh(sprszm.spr_u2531__u201C_/* $VF was: spr┱“ */(object)) : null;
+      }
+   }
 }
-

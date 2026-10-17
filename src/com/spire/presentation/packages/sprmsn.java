@@ -1,47 +1,27 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprkmn;
-import com.spire.presentation.packages.sprsmn;
-import com.spire.presentation.packages.sprtea;
-
 @sprtea
-public class sprmsn
-extends sprkmn {
-    private int cfr_renamed_3;
-    private String cfr_renamed_4;
+public class sprmsn extends sprkmn {
+   private int spr_u201D_;
+   private String spr_u2031_;
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprmsn(String string, int n) {
-        void arg0;
-        sprmsn sprmsn2 = this;
-        sprmsn2.cfr_renamed_4 = arg0;
-        sprmsn2.cfr_renamed_3 = n;
-    }
+   public sprmsn(String s, int i) {
+      this.spr_u2031_ = s;
+      this.spr_u201D_ = i;
+   }
 
-    public int cfr_renamed_19() {
-        return this.cfr_renamed_3;
-    }
+   public int spr_u2539__u2018_/* $VF was: spr┹‘ */() {
+      return this.spr_u201D_;
+   }
 
-    public String cfr_renamed_13895() {
-        return this.cfr_renamed_4;
-    }
+   public String spr_u2589__u2509_/* $VF was: spr▉┉ */() {
+      return this.spr_u2031_;
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    @Override
-    public void cfr_renamed_13121(sprsmn sprsmn2) {
-        void arg0;
-        sprmsn sprmsn2 = this;
-        void v1 = arg0;
-        v1.cfr_renamed_13685(this);
-        super.cfr_renamed_13121((sprsmn)arg0);
-        v1.cfr_renamed_13673(sprmsn2);
-    }
+   @Override
+   public void spr_u2591__u2509_/* $VF was: spr░┉ */(sprsmn sprsmn) {
+      sprsmn.spr_u00AE__u2508_/* $VF was: spr®┈ */(this);
+      super.spr_u2591__u2509_/* $VF was: spr░┉ */(sprsmn);
+      sprsmn.spr_u2509__u2508_/* $VF was: spr┉┈ */(this);
+   }
 }
-

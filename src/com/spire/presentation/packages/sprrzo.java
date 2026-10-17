@@ -1,107 +1,116 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
-
-import com.spire.presentation.packages.sprjgga;
-import com.spire.presentation.packages.sprszca;
-import com.spire.presentation.packages.sprtea;
-import com.spire.presentation.packages.sprtzja;
-import com.spire.presentation.packages.sprujo;
-import com.spire.presentation.packages.sprvso;
 
 @sprtea
 public class sprrzo {
-    public static void cfr_renamed_18367(String arg0, Object ... arg1) {
-    }
+   public static void spr_u322C__u20DD__u251D_/* $VF was: spr㈬⃝┝ */(String s, Object... aobject) {
+   }
 
-    public static Object[] cfr_renamed_18289(Object[] arg0, Object[] arg1) {
-        Object[] objectArray = new Object[arg0.length + arg1.length];
-        System.arraycopy(arg0, 0, objectArray, 0, arg0.length);
-        System.arraycopy(arg1, 0, objectArray, arg0.length, arg1.length);
-        return objectArray;
-    }
+   public static Object[] spr_u25CD__u2524_/* $VF was: spr◍┤ */(Object[] aobject, Object[] aobject1) {
+      Object[] aobject3 = new Object[aobject.length + aobject1.length];
+      boolean flag = true;
+      Object[] aobject2 = aobject3;
+      System.arraycopy(aobject, 0, aobject2, 0, aobject.length);
+      System.arraycopy(aobject1, 0, aobject2, aobject.length, aobject1.length);
+      return aobject2;
+   }
 
-    public static long[] cfr_renamed_18656(sprujo arg0, int arg1) {
-        int n;
-        long[] lArray = new long[arg1];
-        int n2 = n = 0;
-        while (n2 < lArray.length) {
-            lArray[n++] = arg0.cfr_renamed_13220();
-            n2 = n;
-        }
-        return lArray;
-    }
+   public static long[] spr_u232B__u251D_/* $VF was: spr⌫┝ */(sprujo sprujo, int i) {
+      long[] along1 = new long[i];
+      boolean flag = true;
+      long[] along = along1;
 
-    public static int cfr_renamed_18657(sprujo arg0) {
-        return (arg0.cfr_renamed_12137() & 0xFF) << 16 | arg0.cfr_renamed_13218() & 0xFFFF;
-    }
+      int j;
+      for (int k = j = 0; k < along.length; k = j) {
+         int i1 = j;
+         long l = sprujo.spr_u00AC__u2518_/* $VF was: spr¬┘ */();
+         j++;
+         along[i1] = l;
+      }
 
-    public static String cfr_renamed_18658(long arg0) {
-        byte[] byArray = sprtzja.cfr_renamed_11787(arg0);
-        sprjgga.cfr_renamed_537(byArray);
-        return sprszca.cfr_renamed_11605().cfr_renamed_11595(byArray, 0, byArray.length);
-    }
+      return along;
+   }
 
-    public static float cfr_renamed_18659(sprujo arg0) {
-        return (float)arg0.cfr_renamed_12254() / 16384.0f;
-    }
+   public static int spr_u2595__u2524_/* $VF was: spr▕┤ */(sprujo sprujo) {
+      return (sprujo.spr_u2501__u00A9_/* $VF was: spr━© */() & 0xFF) << 16 | sprujo.spr_u201C__u2514_/* $VF was: spr“└ */() & 65535;
+   }
 
-    @sprtea
-    public static void cfr_renamed_18268(String arg0) {
-    }
+   public static String spr_u215E__u251D_/* $VF was: spr⅞┝ */(long i) {
+      byte[] abyte;
+      sprjgga.spr_u222D__u201D_/* $VF was: spr∭” */(abyte = sprtzja.spr_u2243__u2447__uFEFF__u2014_/* $VF was: spr≃⑇﻿— */(i));
+      return sprszca.spr_u2517__u2536_/* $VF was: spr┗┶ */().spr_u252C__u215B_/* $VF was: spr┬⅛ */(abyte, 0, abyte.length);
+   }
 
-    public static Object[] cfr_renamed_18660(Object[] arg0, int arg1) {
-        int n = arg0.length;
-        Object[] objectArray = new Object[n + arg1];
-        System.arraycopy(arg0, 0, objectArray, 0, n);
-        return objectArray;
-    }
+   public static float spr_u2522__u251D_/* $VF was: spr┢┝ */(sprujo sprujo) {
+      return sprujo.spr_u2592__u2503_/* $VF was: spr▒┃ */() / 16384.0F;
+   }
 
-    public static int[] cfr_renamed_18661(sprujo arg0, int arg1) {
-        int n;
-        int[] nArray = new int[arg1];
-        int n2 = n = 0;
-        while (n2 < nArray.length) {
-            nArray[n++] = arg0.cfr_renamed_13218();
-            n2 = n;
-        }
-        return nArray;
-    }
+   @sprtea
+   public static void spr_u2122__u2524_/* $VF was: spr™┤ */(String s) {
+   }
 
-    public static sprvso cfr_renamed_18662(sprujo arg0) {
-        return new sprvso(arg0.cfr_renamed_12254(), arg0.cfr_renamed_12254(), arg0.cfr_renamed_12254(), arg0.cfr_renamed_12254());
-    }
+   public static Object[] spr_u215A__u2524_/* $VF was: spr⅚┤ */(Object[] aobject, int i) {
+      int j;
+      Object[] aobject2 = new Object[(j = aobject.length) + i];
+      boolean flag = true;
+      Object[] aobject1 = aobject2;
+      System.arraycopy(aobject, 0, aobject1, 0, j);
+      return aobject1;
+   }
 
-    public static int[] cfr_renamed_18291(int[] arg0, int[] arg1) {
-        int[] nArray = new int[arg0.length + arg1.length];
-        System.arraycopy(arg0, 0, nArray, 0, arg0.length);
-        System.arraycopy(arg1, 0, nArray, arg0.length, arg1.length);
-        return nArray;
-    }
+   public static int[] spr_u00AC__u251D_/* $VF was: spr¬┝ */(sprujo sprujo, int i) {
+      int[] aint1 = new int[i];
+      int i1 = 1;
+      int[] aint = aint1;
 
-    public static long[] cfr_renamed_18663(sprujo arg0, int arg1) {
-        int n;
-        long[] lArray = new long[arg1];
-        int n2 = n = 0;
-        while (n2 < lArray.length) {
-            lArray[n++] = arg0.cfr_renamed_13218() & 0xFFFF;
-            n2 = n;
-        }
-        return lArray;
-    }
+      int j;
+      for (int k = j = 0; k < aint.length; k = j) {
+         int l = j;
+         i1 = sprujo.spr_u201C__u2514_/* $VF was: spr“└ */();
+         j++;
+         aint[l] = i1;
+      }
 
-    private /* synthetic */ sprrzo() {
-    }
+      return aint;
+   }
 
-    public static long cfr_renamed_18664(String arg0) {
-        byte[] byArray = sprszca.cfr_renamed_11605().cfr_renamed_11606(arg0);
-        sprjgga.cfr_renamed_537(byArray);
-        return sprtzja.cfr_renamed_12136(byArray, 0);
-    }
+   public static sprvso spr_u322D__u20DF__u251D_/* $VF was: spr㈭⃟┝ */(sprujo sprujo) {
+      return new sprvso(
+         sprujo.spr_u2592__u2503_/* $VF was: spr▒┃ */(), sprujo.spr_u2592__u2503_/* $VF was: spr▒┃ */(), sprujo.spr_u2592__u2503_/* $VF was: spr▒┃ */(), sprujo.spr_u2592__u2503_/* $VF was: spr▒┃ */()
+      );
+   }
 
-    public static float cfr_renamed_18665(sprujo arg0) {
-        return (float)(arg0.cfr_renamed_13220() & 0xFFFFFFFFL) / 65536.0f;
-    }
+   public static int[] spr_u25A9__u2524_/* $VF was: spr▩┤ */(int[] aint, int[] aint1) {
+      int[] aint3 = new int[aint.length + aint1.length];
+      boolean flag = true;
+      int[] aint2 = aint3;
+      System.arraycopy(aint, 0, aint2, 0, aint.length);
+      System.arraycopy(aint1, 0, aint2, aint.length, aint1.length);
+      return aint2;
+   }
+
+   public static long[] spr_u2109__u2524_/* $VF was: spr℉┤ */(sprujo sprujo, int i) {
+      long[] along1 = new long[i];
+      boolean flag = true;
+      long[] along = along1;
+
+      int j;
+      for (int k = j = 0; k < along.length; k = j) {
+         int i1 = j;
+         long l = sprujo.spr_u201C__u2514_/* $VF was: spr“└ */() & 65535;
+         j++;
+         along[i1] = l;
+      }
+
+      return along;
+   }
+
+   public static long spr_u2530__u251D_/* $VF was: spr┰┝ */(String s) {
+      byte[] abyte = sprszca.spr_u2517__u2536_/* $VF was: spr┗┶ */().spr_u2557__u2513_/* $VF was: spr╗┓ */(s);
+      sprjgga.spr_u222D__u201D_/* $VF was: spr∭” */(abyte);
+      return sprtzja.spr_u2589__u2447__uFEFF__u2014_/* $VF was: spr▉⑇﻿— */(abyte, 0);
+   }
+
+   public static float spr_u2446__u251D_/* $VF was: spr⑆┝ */(sprujo sprujo) {
+      return (float)(sprujo.spr_u00AC__u2518_/* $VF was: spr¬┘ */() & 4294967295L) / 65536.0F;
+   }
 }
-

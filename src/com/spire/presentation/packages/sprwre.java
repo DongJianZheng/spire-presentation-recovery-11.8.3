@@ -1,23 +1,18 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprooe;
 import java.math.BigInteger;
 
-public class sprwre
-extends sprooe {
-    public sprwre(byte[] arg0) {
-        super(arg0, true);
-    }
+/** @deprecated */
+public class sprwre extends sprooe {
+   public sprwre(byte[] abyte) {
+      super(abyte, true);
+   }
 
-    public sprwre(BigInteger arg0) {
-        super(arg0);
-    }
+   public sprwre(BigInteger biginteger) {
+      super(biginteger);
+   }
 
-    public sprwre(long arg0) {
-        super(arg0);
-    }
+   public sprwre(long i) {
+      super(i);
+   }
 }
-

@@ -1,81 +1,67 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprjdda;
-import com.spire.presentation.packages.sprmgo;
-import com.spire.presentation.packages.sprraia;
-import com.spire.presentation.packages.sprriia;
-import com.spire.presentation.packages.sprtea;
-import com.spire.presentation.packages.sprzjo;
-
 @sprtea
-public class sprkjo
-extends sprmgo {
-    private Long cfr_renamed_4;
+public class sprkjo extends sprmgo {
+   private Long spr_u2031_ = 0L;
 
-    /*
-     * WARNING - void declaration
-     */
-    @sprtea
-    public sprkjo(long l) {
-        void arg0;
-        this.cfr_renamed_4 = 0L;
-        if (l <= 0L) {
-            throw new NumberFormatException(sprjdda.cfr_renamed_9("Y70\u5fb6\u986b\u5954\u4e9eS "));
-        }
-        this.cfr_renamed_4 = (long)arg0;
-    }
+   @sprtea
+   public sprkjo(long i) {
+      if (i <= 0L) {
+         throw new NumberFormatException(sprjdda.spr_u2156__u201C_/* $VF was: spr⅖“ */("Y70徶顫奔亞S "));
+      }
 
-    @sprtea
-    public sprkjo cfr_renamed_15782(Long arg0) {
-        this.cfr_renamed_4 = arg0;
-        return this;
-    }
+      this.spr_u2031_ = i;
+   }
 
-    @sprtea
-    public Long cfr_renamed_19() {
-        return this.cfr_renamed_4;
-    }
+   @sprtea
+   public sprkjo spr_u2516__u250F_/* $VF was: spr┖┏ */(Long olong) {
+      this.spr_u2031_ = olong;
+      return this;
+   }
 
-    @sprtea
-    public static sprkjo cfr_renamed_141(String arg0) {
-        if (sprriia.cfr_renamed_15321(arg0, null) || sprraia.cfr_renamed_12806(arg0).length() == 0) {
-            return null;
-        }
-        return new sprkjo(sprraia.cfr_renamed_12806(arg0));
-    }
+   @sprtea
+   public Long spr_u2539__u2018_/* $VF was: spr┹‘ */() {
+      return this.spr_u2031_;
+   }
 
-    public boolean equals(Object arg0) {
-        if (this == arg0) {
-            return true;
-        }
-        if (!(arg0 instanceof sprkjo)) {
-            return false;
-        }
-        sprkjo sprkjo2 = (sprkjo)arg0;
-        return sprriia.cfr_renamed_2253(this.cfr_renamed_19(), sprkjo2.cfr_renamed_19());
-    }
+   @sprtea
+   public static sprkjo spr_u2544__u201C_/* $VF was: spr╄“ */(String s) {
+      return !sprriia.spr_u250F__u2242__uFEFF__u2014_/* $VF was: spr┏≂﻿— */(s, null) && sprraia.spr_u2542__u222B__uFEFF__u2014_/* $VF was: spr╂∫﻿— */(s).length() != 0
+         ? new sprkjo(sprraia.spr_u2542__u222B__uFEFF__u2014_/* $VF was: spr╂∫﻿— */(s))
+         : null;
+   }
 
-    public int hashCode() {
-        return this.hashCode();
-    }
+   @Override
+   public boolean equals(Object object) {
+      if (this == object) {
+         return true;
+      }
 
-    @sprtea
-    public sprkjo(String string) {
-        sprkjo sprkjo2 = this;
-        sprkjo2.cfr_renamed_4 = 0L;
-        sprkjo2.cfr_renamed_4 = Long.parseLong(string);
-    }
+      if (!(object instanceof sprkjo)) {
+         return false;
+      }
 
-    @sprtea
-    public sprzjo cfr_renamed_15175() {
-        return new sprzjo(this);
-    }
+      sprkjo sprkjo = (sprkjo)object;
+      return sprriia.spr_u2533__u2019_/* $VF was: spr┳’ */(this.spr_u2539__u2018_/* $VF was: spr┹‘ */(), sprkjo.spr_u2539__u2018_/* $VF was: spr┹‘ */());
+   }
 
-    public String toString() {
-        return this.cfr_renamed_4.toString();
-    }
+   @Override
+   public int hashCode() {
+      return this.hashCode();
+   }
+
+   @sprtea
+   public sprkjo(String s) {
+      this.spr_u2031_ = Long.parseLong(s);
+   }
+
+   @sprtea
+   public sprzjo spr_u2121__u2512_/* $VF was: spr℡┒ */() {
+      return new sprzjo(this);
+   }
+
+   @Override
+   public String toString() {
+      return this.spr_u2031_.toString();
+   }
 }
-

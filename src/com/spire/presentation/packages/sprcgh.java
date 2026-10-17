@@ -1,131 +1,133 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprmeh;
-
 public abstract class sprcgh {
-    private static final long cfr_renamed_4 = 0xFFFFFFFFL;
+   private static final long spr_u2031_ = 4294967295L;
 
-    public static void cfr_renamed_1751(int[] arg0, int[] arg1) {
-        int n;
-        int n2 = n = 0;
-        while (n2 < 8) {
-            int n3;
-            long l;
-            long l2 = l = (long)arg0[0] & 0xFFFFFFFFL;
-            int n4 = n3 = 1;
-            while (n4 < 8) {
-                long l3 = l2 += l * ((long)arg1[n3] & 0xFFFFFFFFL) + ((long)arg0[n3] & 0xFFFFFFFFL);
-                arg0[n3 - 1] = (int)l3;
-                l2 = l3 >>> 32;
-                n4 = ++n3;
-            }
-            arg0[7] = (int)l2;
-            n2 = ++n;
-        }
-        if (sprmeh.cfr_renamed_1649(arg0, arg1)) {
-            sprmeh.cfr_renamed_1641(arg0, arg1, arg0);
-        }
-    }
+   public static void spr_u2583__u203B_/* $VF was: spr▃※ */(int[] aint, int[] aint1) {
+      int i;
+      for (int j1 = i = 0; j1 < 8; j1 = i) {
+         long j;
+         long k = j = aint[0] & 4294967295L;
 
-    public static void cfr_renamed_1750(int[] arg0, int[] arg1, int[] arg2, int[] arg3) {
-        int n;
-        int n2 = 0;
-        long l = (long)arg1[0] & 0xFFFFFFFFL;
-        int n3 = n = 0;
-        while (n3 < 8) {
-            int n4;
-            long l2 = (long)arg0[n] & 0xFFFFFFFFL;
-            long l3 = l2 * l + ((long)arg2[0] & 0xFFFFFFFFL);
-            long l4 = l3 & 0xFFFFFFFFL;
-            l3 = (l3 >>> 32) + l4;
-            int n5 = n4 = 1;
-            while (n5 < 8) {
-                long l5 = l2 * ((long)arg1[n4] & 0xFFFFFFFFL);
-                long l6 = l4 * ((long)arg3[n4] & 0xFFFFFFFFL);
-                long l7 = l3 += (l5 & 0xFFFFFFFFL) + (l6 & 0xFFFFFFFFL) + ((long)arg2[n4] & 0xFFFFFFFFL);
-                arg2[n4 - 1] = (int)l7;
-                l3 = (l7 >>> 32) + (l5 >>> 32) + (l6 >>> 32);
-                n5 = ++n4;
-            }
-            long l8 = l3 += (long)n2 & 0xFFFFFFFFL;
-            arg2[7] = (int)l8;
-            n2 = (int)(l8 >>> 32);
-            n3 = ++n;
-        }
-        if (n2 != 0 || sprmeh.cfr_renamed_1649(arg2, arg3)) {
-            sprmeh.cfr_renamed_1641(arg2, arg3, arg2);
-        }
-    }
+         int l;
+         for (int i1 = l = 1; i1 < 8; i1 = l) {
+            k += j * (aint1[l] & 4294967295L) + (aint[l] & 4294967295L);
+            aint[l - 1] = (int)k;
+            l++;
+            k >>>= 32;
+         }
 
-    public static void cfr_renamed_1752(int[] arg0, int[] arg1, int[] arg2, int[] arg3, int arg4) {
-        int n;
-        int n2 = 0;
-        long l = (long)arg1[0] & 0xFFFFFFFFL;
-        int n3 = n = 0;
-        while (n3 < 8) {
-            int n4;
-            long l2 = (long)arg2[0] & 0xFFFFFFFFL;
-            long l3 = (long)arg0[n] & 0xFFFFFFFFL;
-            long l4 = l3 * l;
-            long l5 = (l4 & 0xFFFFFFFFL) + l2;
-            long l6 = (long)((int)l5 * arg4) & 0xFFFFFFFFL;
-            long l7 = l6 * ((long)arg3[0] & 0xFFFFFFFFL);
-            l5 += l7 & 0xFFFFFFFFL;
-            l5 = (l5 >>> 32) + (l4 >>> 32) + (l7 >>> 32);
-            int n5 = n4 = 1;
-            while (n5 < 8) {
-                l4 = l3 * ((long)arg1[n4] & 0xFFFFFFFFL);
-                l7 = l6 * ((long)arg3[n4] & 0xFFFFFFFFL);
-                long l8 = l5 += (l4 & 0xFFFFFFFFL) + (l7 & 0xFFFFFFFFL) + ((long)arg2[n4] & 0xFFFFFFFFL);
-                arg2[n4 - 1] = (int)l8;
-                l5 = (l8 >>> 32) + (l4 >>> 32) + (l7 >>> 32);
-                n5 = ++n4;
-            }
-            long l9 = l5 += (long)n2 & 0xFFFFFFFFL;
-            arg2[7] = (int)l9;
-            n2 = (int)(l9 >>> 32);
-            n3 = ++n;
-        }
-        if (n2 != 0 || sprmeh.cfr_renamed_1649(arg2, arg3)) {
-            sprmeh.cfr_renamed_1641(arg2, arg3, arg2);
-        }
-    }
+         int k1 = (int)k;
+         i++;
+         aint[7] = k1;
+      }
 
-    public static int cfr_renamed_1753(int arg0) {
-        int n;
-        int n2 = n = arg0;
-        int n3 = n = n2 * (2 - arg0 * n2);
-        int n4 = n = n3 * (2 - arg0 * n3);
-        int n5 = n = n4 * (2 - arg0 * n4);
-        n = n5 * (2 - arg0 * n5);
-        return n;
-    }
+      if (sprmeh.spr_uFE3B__u203B_/* $VF was: spr︻※ */(aint, aint1)) {
+         sprmeh.spr_u2555__u2042_/* $VF was: spr╕⁂ */(aint, aint1, aint);
+      }
+   }
 
-    public static void cfr_renamed_1754(int[] arg0, int[] arg1, int arg2) {
-        int n;
-        int n2 = n = 0;
-        while (n2 < 8) {
-            int n3;
-            int n4 = arg0[0];
-            long l = (long)(n4 * arg2) & 0xFFFFFFFFL;
-            long l2 = l * ((long)arg1[0] & 0xFFFFFFFFL) + ((long)n4 & 0xFFFFFFFFL);
-            l2 >>>= 32;
-            int n5 = n3 = 1;
-            while (n5 < 8) {
-                long l3 = l2 += l * ((long)arg1[n3] & 0xFFFFFFFFL) + ((long)arg0[n3] & 0xFFFFFFFFL);
-                arg0[n3 - 1] = (int)l3;
-                l2 = l3 >>> 32;
-                n5 = ++n3;
-            }
-            arg0[7] = (int)l2;
-            n2 = ++n;
-        }
-        if (sprmeh.cfr_renamed_1649(arg0, arg1)) {
-            sprmeh.cfr_renamed_1641(arg0, arg1, arg0);
-        }
-    }
+   public static void spr_u203B__u203C_/* $VF was: spr※‼ */(int[] aint, int[] aint1, int[] aint2, int[] aint3) {
+      int i = 0;
+      long j = aint1[0] & 4294967295L;
+
+      int k;
+      for (int l2 = k = 0; l2 < 8; l2 = k) {
+         long l;
+         long i1;
+         long j1 = (i1 = (l = aint[k] & 4294967295L) * j + (aint2[0] & 4294967295L)) & 4294967295L;
+         i1 = (i1 >>> 32) + j1;
+
+         int k1;
+         for (int j2 = k1 = 1; j2 < 8; j2 = k1) {
+            long l1 = l * (aint1[k1] & 4294967295L);
+            long i2 = j1 * (aint3[k1] & 4294967295L);
+            i1 += (l1 & 4294967295L) + (i2 & 4294967295L) + (aint2[k1] & 4294967295L);
+            aint2[k1 - 1] = (int)i1;
+            long k2 = (i1 >>> 32) + (l1 >>> 32);
+            k1++;
+            i1 = k2 + (i2 >>> 32);
+         }
+
+         i1 += i & 4294967295L;
+         aint2[7] = (int)i1;
+         k++;
+         i = (int)(i1 >>> 32);
+      }
+
+      if (i != 0 || sprmeh.spr_uFE3B__u203B_/* $VF was: spr︻※ */(aint2, aint3)) {
+         sprmeh.spr_u2555__u2042_/* $VF was: spr╕⁂ */(aint2, aint3, aint2);
+      }
+   }
+
+   public static void spr_u258F__u203C_/* $VF was: spr▏‼ */(int[] aint, int[] aint1, int[] aint2, int[] aint3, int i) {
+      int j = 0;
+      long k = aint1[0] & 4294967295L;
+
+      int l;
+      for (int k3 = l = 0; k3 < 8; k3 = l) {
+         long i1 = aint2[0] & 4294967295L;
+         long j1;
+         long k1;
+         long l1;
+         long i2;
+         long j2 = (i2 = (int)(l1 = ((k1 = (j1 = aint[l] & 4294967295L) * k) & 4294967295L) + i1) * i & 4294967295L) * (aint3[0] & 4294967295L);
+         long l2;
+         l1 = ((l2 = l1 + (j2 & 4294967295L)) >>> 32) + (k1 >>> 32) + (j2 >>> 32);
+
+         int k2;
+         for (int i3 = k2 = 1; i3 < 8; i3 = k2) {
+            k1 = j1 * (aint1[k2] & 4294967295L);
+            j2 = i2 * (aint3[k2] & 4294967295L);
+            l1 += (k1 & 4294967295L) + (j2 & 4294967295L) + (aint2[k2] & 4294967295L);
+            aint2[k2 - 1] = (int)l1;
+            long j3 = (l1 >>> 32) + (k1 >>> 32);
+            k2++;
+            l1 = j3 + (j2 >>> 32);
+         }
+
+         l1 += j & 4294967295L;
+         aint2[7] = (int)l1;
+         l++;
+         j = (int)(l1 >>> 32);
+      }
+
+      if (j != 0 || sprmeh.spr_uFE3B__u203B_/* $VF was: spr︻※ */(aint2, aint3)) {
+         sprmeh.spr_u2555__u2042_/* $VF was: spr╕⁂ */(aint2, aint3, aint2);
+      }
+   }
+
+   public static int spr_u2595__u203C_/* $VF was: spr▕‼ */(int i) {
+      int j = i;
+      j *= 2 - i * j;
+      j *= 2 - i * j;
+      j *= 2 - i * j;
+      int k;
+      return k = j * (2 - i * j);
+   }
+
+   public static void spr_u258F__u203B_/* $VF was: spr▏※ */(int[] aint, int[] aint1, int i) {
+      int j;
+      for (int l1 = j = 0; l1 < 8; l1 = j) {
+         int k;
+         long l;
+         long i1 = (l = (k = aint[0]) * i & 4294967295L) * (aint1[0] & 4294967295L) + (k & 4294967295L) >>> 32;
+
+         int j1;
+         for (int k1 = j1 = 1; k1 < 8; k1 = j1) {
+            i1 += l * (aint1[j1] & 4294967295L) + (aint[j1] & 4294967295L);
+            aint[j1 - 1] = (int)i1;
+            j1++;
+            i1 >>>= 32;
+         }
+
+         int i2 = (int)i1;
+         j++;
+         aint[7] = i2;
+      }
+
+      if (sprmeh.spr_uFE3B__u203B_/* $VF was: spr︻※ */(aint, aint1)) {
+         sprmeh.spr_u2555__u2042_/* $VF was: spr╕⁂ */(aint, aint1, aint);
+      }
+   }
 }
-

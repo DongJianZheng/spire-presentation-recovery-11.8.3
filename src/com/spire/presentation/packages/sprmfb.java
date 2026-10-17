@@ -1,28 +1,19 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-public class sprmfb
-extends Exception {
-    private Throwable cfr_renamed_4;
+public class sprmfb extends Exception {
+   private Throwable spr_u2031_;
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprmfb(String string, Throwable throwable) {
-        super((String)arg0);
-        void arg0;
-        this.cfr_renamed_4 = throwable;
-    }
+   public sprmfb(String s, Throwable throwable) {
+      super(s);
+      this.spr_u2031_ = throwable;
+   }
 
-    public sprmfb(String arg0) {
-        super(arg0);
-    }
+   public sprmfb(String s) {
+      super(s);
+   }
 
-    @Override
-    public Throwable getCause() {
-        return this.cfr_renamed_4;
-    }
+   @Override
+   public Throwable getCause() {
+      return this.spr_u2031_;
+   }
 }
-

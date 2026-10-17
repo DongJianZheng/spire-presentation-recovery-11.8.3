@@ -1,72 +1,70 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprkik;
-import com.spire.presentation.packages.sprtea;
 import java.math.BigInteger;
 
 @sprtea
-public class sprkhk
-extends sprkik {
-    private BigInteger cfr_renamed_91;
-    private BigInteger cfr_renamed_0;
-    private BigInteger cfr_renamed_1;
-    private BigInteger cfr_renamed_2;
-    private BigInteger cfr_renamed_3;
-    private BigInteger cfr_renamed_4;
+public class sprkhk extends sprkik {
+   private BigInteger spr_u2018_;
+   private BigInteger spr_u2020_;
+   private BigInteger spr_u2026_;
+   private BigInteger spr_u203C_;
+   private BigInteger spr_u201D_;
+   private BigInteger spr_u2031_;
 
-    public BigInteger cfr_renamed_2306() {
-        return this.cfr_renamed_2;
-    }
+   public BigInteger spr_u2023__uFE3B_/* $VF was: spr‣︻ */() {
+      return this.spr_u203C_;
+   }
 
-    public BigInteger cfr_renamed_1604() {
-        return this.cfr_renamed_4;
-    }
+   public BigInteger spr_u322C__u20DD_/* $VF was: spr㈬⃝ */() {
+      return this.spr_u2031_;
+   }
 
-    public BigInteger cfr_renamed_1155() {
-        return this.cfr_renamed_1;
-    }
+   public BigInteger spr_u2523__u2046_/* $VF was: spr┣⁆ */() {
+      return this.spr_u2026_;
+   }
 
-    public BigInteger cfr_renamed_2296() {
-        return this.cfr_renamed_0;
-    }
+   public BigInteger spr_u2157__uFE34_/* $VF was: spr⅗︴ */() {
+      return this.spr_u2020_;
+   }
 
-    public BigInteger cfr_renamed_1148() {
-        return this.cfr_renamed_91;
-    }
+   public BigInteger spr_u2542__u2046_/* $VF was: spr╂⁆ */() {
+      return this.spr_u2018_;
+   }
 
-    public sprkhk(BigInteger arg0, BigInteger arg1, BigInteger arg2, BigInteger arg3, BigInteger arg4, BigInteger arg5, BigInteger arg6, BigInteger arg7) {
-        this(arg0, arg1, arg2, arg3, arg4, arg5, arg6, arg7, false);
-    }
+   public sprkhk(
+      BigInteger biginteger,
+      BigInteger biginteger1,
+      BigInteger biginteger2,
+      BigInteger biginteger3,
+      BigInteger biginteger4,
+      BigInteger biginteger5,
+      BigInteger biginteger6,
+      BigInteger biginteger7
+   ) {
+      this(biginteger, biginteger1, biginteger2, biginteger3, biginteger4, biginteger5, biginteger6, biginteger7, false);
+   }
 
-    public BigInteger cfr_renamed_2305() {
-        return this.cfr_renamed_3;
-    }
+   public BigInteger spr_u2327__uFE3B_/* $VF was: spr⌧︻ */() {
+      return this.spr_u201D_;
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprkhk(BigInteger bigInteger, BigInteger bigInteger2, BigInteger bigInteger3, BigInteger bigInteger4, BigInteger bigInteger5, BigInteger bigInteger6, BigInteger bigInteger7, BigInteger bigInteger8, boolean bl) {
-        void arg6;
-        void arg5;
-        void arg4;
-        void arg3;
-        void arg1;
-        void arg8;
-        void arg2;
-        void arg0;
-        sprkhk sprkhk2 = this;
-        sprkhk sprkhk3 = this;
-        sprkhk sprkhk4 = this;
-        super(true, (BigInteger)arg0, (BigInteger)arg2, (boolean)arg8);
-        sprkhk4.cfr_renamed_0 = arg1;
-        sprkhk4.cfr_renamed_1 = arg3;
-        sprkhk3.cfr_renamed_4 = arg4;
-        sprkhk3.cfr_renamed_3 = arg5;
-        sprkhk2.cfr_renamed_2 = arg6;
-        sprkhk2.cfr_renamed_91 = bigInteger8;
-    }
+   public sprkhk(
+      BigInteger biginteger,
+      BigInteger biginteger1,
+      BigInteger biginteger2,
+      BigInteger biginteger3,
+      BigInteger biginteger4,
+      BigInteger biginteger5,
+      BigInteger biginteger6,
+      BigInteger biginteger7,
+      boolean i
+   ) {
+      super(true, biginteger, biginteger2, (boolean)i);
+      this.spr_u2020_ = biginteger1;
+      this.spr_u2026_ = biginteger3;
+      this.spr_u2031_ = biginteger4;
+      this.spr_u201D_ = biginteger5;
+      this.spr_u203C_ = biginteger6;
+      this.spr_u2018_ = biginteger7;
+   }
 }
-

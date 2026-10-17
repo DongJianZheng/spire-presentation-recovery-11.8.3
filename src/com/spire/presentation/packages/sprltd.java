@@ -1,37 +1,29 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprb;
-import com.spire.presentation.packages.spro;
 import java.util.ArrayList;
 import java.util.Collection;
 
-public class sprltd
-implements spro {
-    private Collection cfr_renamed_4;
+public class sprltd implements spro {
+   private Collection spr_u2031_;
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprltd(Collection collection) {
-        void arg0;
-        sprltd sprltd2 = this;
-        sprltd2.cfr_renamed_4 = new ArrayList(arg0);
-    }
+   public sprltd(Collection collection) {
+      this.spr_u2031_ = new ArrayList(collection);
+   }
 
-    @Override
-    public Collection cfr_renamed_152(sprb arg0) {
-        if (arg0 == null) {
-            return new ArrayList(this.cfr_renamed_4);
-        }
-        ArrayList arrayList = new ArrayList();
-        for (Object e : this.cfr_renamed_4) {
-            if (!arg0.cfr_renamed_132(e)) continue;
-            arrayList.add(e);
-        }
-        return arrayList;
-    }
+   @Override
+   public Collection spr_u2019_/* $VF was: spr’ */(sprb sprb) {
+      if (sprb == null) {
+         return new ArrayList(this.spr_u2031_);
+      }
+
+      ArrayList arraylist = new ArrayList();
+
+      for (Object object : this.spr_u2031_) {
+         if (sprb.spr_u2021_/* $VF was: spr‡ */(object)) {
+            arraylist.add(object);
+         }
+      }
+
+      return arraylist;
+   }
 }
-

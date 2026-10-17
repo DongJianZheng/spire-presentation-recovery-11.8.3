@@ -1,62 +1,60 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprakg;
-import com.spire.presentation.packages.sprbao;
-import com.spire.presentation.packages.sprcom;
-import com.spire.presentation.packages.sprllm;
-import com.spire.presentation.packages.sprmh;
 import java.io.ByteArrayOutputStream;
 import java.io.IOException;
 import java.io.OutputStream;
 
 public class sprclg {
-    private sprcom cfr_renamed_4;
+   private sprcom spr_u2031_;
 
-    public static String cfr_renamed_9(String s) {
-        int n = s.length();
-        int n2 = n - 1;
-        char[] cArray = new char[n];
-        int n3 = (2 ^ 5) << 4 ^ 3 << 1;
-        int n4 = n2;
-        int n5 = 4 << 4 ^ (2 << 2 ^ 1);
-        while (n4 >= 0) {
-            int n6 = n2--;
-            cArray[n6] = (char)(s.charAt(n6) ^ n5);
-            if (n2 < 0) break;
-            int n7 = n2--;
-            cArray[n7] = (char)(s.charAt(n7) ^ n3);
-            n4 = n2;
-        }
-        return new String(cArray);
-    }
+   public static String spr_u2156__u201C_/* $VF was: spr⅖“ */(String s) {
+      int l1 = 4 << 4 ^ 2 << 2 ^ 1;
+      int i2 = (2 ^ 5) << 4 ^ 3 << 1;
+      int j2 = s.length();
+      char[] achar1 = new char[j2];
+      boolean flag = true;
+      int j;
+      int j1 = j = j2 - 1;
+      char[] achar = achar1;
+      int k = i2;
+      int k1 = 5;
+      int l = j1;
+      int i = l1;
 
-    public sprclg(byte[] arg0) {
-        this(sprcom.cfr_renamed_23(arg0));
-    }
+      while (l >= 0) {
+         int i1 = j;
+         char c0 = s.charAt(j);
+         j--;
+         achar[i1] = (char)(c0 ^ i);
+         if (j < 0) {
+            break;
+         }
 
-    /*
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    public sprakg cfr_renamed_7357(sprmh arg0) {
-        try {
-            ByteArrayOutputStream byteArrayOutputStream = new ByteArrayOutputStream();
-            OutputStream outputStream = arg0.cfr_renamed_1442(byteArrayOutputStream);
-            outputStream.write(this.cfr_renamed_4.cfr_renamed_91());
-            outputStream.close();
-            return new sprakg(new sprllm(arg0.cfr_renamed_615(), byteArrayOutputStream.toByteArray()));
-        }
-        catch (IOException iOException) {
-            throw new IllegalStateException(sprbao.cfr_renamed_9("e\u001ch\u0013i\t&\u0018h\u001ei\u0019c]v\u000fo\u000bg\tc6c\u0004O\u0013`\u0012"));
-        }
-    }
+         k1 = j--;
+         achar[k1] = (char)(s.charAt(k1) ^ k);
+         l = j;
+      }
 
-    public sprclg(sprcom sprcom2) {
-        this.cfr_renamed_4 = sprcom2;
-    }
+      return new String(achar);
+   }
+
+   public sprclg(byte[] abyte) {
+      this(sprcom.spr_u2531__u201C_/* $VF was: spr┱“ */(abyte));
+   }
+
+   public sprakg spr_u2542__u2327_/* $VF was: spr╂⌧ */(sprmh sprmh) {
+      try {
+         ByteArrayOutputStream bytearrayoutputstream = new ByteArrayOutputStream();
+         OutputStream outputstream = sprmh.spr_u2440_/* $VF was: spr⑀ */(bytearrayoutputstream);
+         outputstream.write(this.spr_u2031_.spr_u2018_/* $VF was: spr‘ */());
+         outputstream.close();
+         return new sprakg(new sprllm(sprmh.spr_u250C_/* $VF was: spr┌ */(), bytearrayoutputstream.toByteArray()));
+      } catch (IOException ioexception) {
+         throw new IllegalStateException(sprbao.spr_u2156__u201C_/* $VF was: spr⅖“ */("e\u001ch\u0013i\t&\u0018h\u001ei\u0019c]v\u000fo\u000bg\tc6c\u0004O\u0013`\u0012"));
+      }
+   }
+
+   public sprclg(sprcom sprcom) {
+      this.spr_u2031_ = sprcom;
+   }
 }
-

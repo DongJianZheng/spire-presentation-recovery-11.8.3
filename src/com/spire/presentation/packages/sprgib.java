@@ -1,19 +1,14 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.spreya;
-import com.spire.presentation.packages.sprije;
 import java.security.Key;
 
-public class sprgib
-extends spreya {
-    public sprgib(sprije arg0, Key arg1) {
-        super(arg0, sprgib.cfr_renamed_1556(arg1));
-    }
+public class sprgib extends spreya {
+   public sprgib(sprije sprije, Key key) {
+      super(sprije, spr_u322D__u20DF__u2042_/* $VF was: spr㈭⃟⁂ */(key));
+   }
 
-    private static /* synthetic */ Object cfr_renamed_1556(Key arg0) {
+
+    private static  Object spr_u322D__u20DF__u2042_(Key arg0) {
         byte[] byArray = arg0.getEncoded();
         if (byArray != null) {
             return byArray;
@@ -21,4 +16,3 @@ extends spreya {
         return arg0;
     }
 }
-

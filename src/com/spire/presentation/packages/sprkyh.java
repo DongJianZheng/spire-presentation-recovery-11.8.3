@@ -1,72 +1,59 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprewi;
-import com.spire.presentation.packages.sprke;
-import com.spire.presentation.packages.sprlhi;
-import com.spire.presentation.packages.sprmuh;
-import com.spire.presentation.packages.sprrr;
-import com.spire.presentation.packages.sprwzj;
 import java.security.cert.CertPathValidatorException;
 import java.security.cert.Certificate;
 import java.security.cert.X509Certificate;
 import java.util.Date;
 
-public class sprkyh
-implements sprke {
-    private final sprrr cfr_renamed_2;
-    private Date cfr_renamed_3;
-    private sprwzj cfr_renamed_4;
+public class sprkyh implements sprke {
+   private final sprrr spr_u203C_;
+   private Date spr_u201D_ = null;
+   private sprwzj spr_u2031_;
 
-    public void cfr_renamed_9102(boolean arg0) throws CertPathValidatorException {
-        if (arg0) {
-            throw new CertPathValidatorException(sprewi.cfr_renamed_9("|2h*{/~}y5\u007f>q4t::3u):.o-j2h)\u007f9"));
-        }
-        sprkyh sprkyh2 = this;
-        sprkyh2.cfr_renamed_4 = null;
-        sprkyh sprkyh3 = this;
-        sprkyh2.cfr_renamed_3 = new Date();
-    }
+   public void spr_u2504__u233E_/* $VF was: spr┄⌾ */(boolean i) throws CertPathValidatorException {
+      if (i) {
+         throw new CertPathValidatorException(sprewi.spr_u2156__u201C_/* $VF was: spr⅖“ */("|2h*{/~}y5\u007f>q4t::3u):.o-j2h)\u007f9"));
+      }
 
-    public sprkyh(sprrr sprrr2) {
-        sprkyh sprkyh2 = this;
-        sprkyh2.cfr_renamed_3 = null;
-        sprkyh2.cfr_renamed_2 = sprrr2;
-    }
+      this.spr_u2031_ = null;
+      this.spr_u201D_ = new Date();
+   }
 
-    @Override
-    public void cfr_renamed_9066(sprwzj sprwzj2) {
-        this.cfr_renamed_4 = sprwzj2;
-        sprkyh sprkyh2 = this;
-        sprkyh2.cfr_renamed_3 = new Date();
-    }
+   public sprkyh(sprrr sprrr) {
+      this.spr_u203C_ = sprrr;
+   }
 
-    @Override
-    public void cfr_renamed_1262(String arg0, Object arg1) {
-    }
+   @Override
+   public void spr_u2522__u2013_/* $VF was: spr┢– */(sprwzj sprwzj) {
+      this.spr_u2031_ = sprwzj;
+      this.spr_u201D_ = new Date();
+   }
 
-    /*
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    @Override
-    public void check(Certificate arg0) throws CertPathValidatorException {
-        try {
-            sprkyh sprkyh2 = this;
-            sprkyh sprkyh3 = this;
-            sprmuh.cfr_renamed_9100(sprkyh2.cfr_renamed_4, sprkyh2.cfr_renamed_4.cfr_renamed_9115(), sprkyh3.cfr_renamed_3, sprkyh3.cfr_renamed_4.cfr_renamed_9110(), (X509Certificate)arg0, this.cfr_renamed_4.cfr_renamed_9113(), this.cfr_renamed_4.cfr_renamed_9116(), this.cfr_renamed_4.cfr_renamed_315().getCertificates(), this.cfr_renamed_2);
-            return;
-        }
-        catch (sprlhi sprlhi2) {
-            Throwable throwable = sprlhi2;
-            if (null != sprlhi2.getCause()) {
-                throwable = sprlhi2.getCause();
-            }
-            throw new CertPathValidatorException(sprlhi2.getMessage(), throwable, this.cfr_renamed_4.cfr_renamed_315(), this.cfr_renamed_4.cfr_renamed_320());
-        }
-    }
+   @Override
+   public void spr_u246B_/* $VF was: spr⑫ */(String s, Object object) {
+   }
+
+   @Override
+   public void check(Certificate certificate) throws CertPathValidatorException {
+      try {
+         sprmuh.spr_u2046__u233C_/* $VF was: spr⁆⌼ */(
+            this.spr_u2031_,
+            this.spr_u2031_.spr_u2019__u2444_/* $VF was: spr’⑄ */(),
+            this.spr_u201D_,
+            this.spr_u2031_.spr_u232D__u2444_/* $VF was: spr⌭⑄ */(),
+            (X509Certificate)certificate,
+            this.spr_u2031_.spr_u2120__u2440_/* $VF was: spr℠⑀ */(),
+            this.spr_u2031_.spr_u2013__u2444_/* $VF was: spr–⑄ */(),
+            this.spr_u2031_.spr_u3027__u2019_/* $VF was: spr〧’ */().getCertificates(),
+            this.spr_u203C_
+         );
+      } catch (sprlhi sprlhi) {
+         Throwable throwable = sprlhi;
+         if (null != sprlhi.getCause()) {
+            throwable = sprlhi.getCause();
+         }
+
+         throw new CertPathValidatorException(sprlhi.getMessage(), throwable, this.spr_u2031_.spr_u3027__u2019_/* $VF was: spr〧’ */(), this.spr_u2031_.spr_u250D__uFEFF__u2014_/* $VF was: spr┍﻿— */());
+      }
+   }
 }
-

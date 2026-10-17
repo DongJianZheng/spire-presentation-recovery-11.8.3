@@ -1,55 +1,45 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprbvh;
-import com.spire.presentation.packages.sprsc;
-import com.spire.presentation.packages.sprzsc;
-import com.spire.presentation.packages.sprzuc;
 import java.io.IOException;
 import java.io.InputStream;
 import java.io.OutputStream;
 
 public class sprpbd {
-    public sprzuc cfr_renamed_3;
-    public byte[] cfr_renamed_4;
+   public sprzuc spr_u201D_;
+   public byte[] spr_u2031_;
 
-    public sprzuc cfr_renamed_593() {
-        return this.cfr_renamed_3;
-    }
+   public sprzuc spr_u250F_/* $VF was: spr┏ */() {
+      return this.spr_u201D_;
+   }
 
-    public byte[] cfr_renamed_79() {
-        return this.cfr_renamed_4;
-    }
+   public byte[] spr_u2046_/* $VF was: spr⁆ */() {
+      return this.spr_u2031_;
+   }
 
-    public static sprpbd cfr_renamed_2628(sprsc arg0, InputStream arg1) throws IOException {
-        sprzuc sprzuc2 = null;
-        if (sprzsc.cfr_renamed_2631(arg0)) {
-            sprzuc2 = sprzuc.cfr_renamed_2661(arg1);
-        }
-        byte[] byArray = sprzsc.cfr_renamed_2629(arg1);
-        return new sprpbd(sprzuc2, byArray);
-    }
+   public static sprpbd spr_u232B__uFE34_/* $VF was: spr⌫︴ */(sprsc sprsc, InputStream inputstream) throws IOException {
+      sprzuc sprzuc = null;
+      if (sprzsc.spr_u2553__u2023_/* $VF was: spr╓‣ */(sprsc)) {
+         sprzuc = sprzuc.spr_u2592__uFE34_/* $VF was: spr▒︴ */(inputstream);
+      }
 
-    public void cfr_renamed_2623(OutputStream arg0) throws IOException {
-        if (this.cfr_renamed_3 != null) {
-            this.cfr_renamed_3.cfr_renamed_2623(arg0);
-        }
-        sprzsc.cfr_renamed_2624(this.cfr_renamed_4, arg0);
-    }
+      byte[] abyte = sprzsc.spr_u2122__u2023_/* $VF was: spr™‣ */(inputstream);
+      return new sprpbd(sprzuc, abyte);
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprpbd(sprzuc sprzuc2, byte[] byArray) {
-        void arg1;
-        void arg0;
-        if (byArray == null) {
-            throw new IllegalArgumentException(sprbvh.cfr_renamed_9("t&:2=4' !0tu04=;<!s76u= ?9"));
-        }
-        this.cfr_renamed_3 = arg0;
-        this.cfr_renamed_4 = arg1;
-    }
+   public void spr_u251C__u2023_/* $VF was: spr├‣ */(OutputStream outputstream) throws IOException {
+      if (this.spr_u201D_ != null) {
+         this.spr_u201D_.spr_u251C__u2023_/* $VF was: spr├‣ */(outputstream);
+      }
+
+      sprzsc.spr_u2440__u2023_/* $VF was: spr⑀‣ */(this.spr_u2031_, outputstream);
+   }
+
+   public sprpbd(sprzuc sprzuc, byte[] abyte) {
+      if (abyte == null) {
+         throw new IllegalArgumentException(sprbvh.spr_u2156__u201C_/* $VF was: spr⅖“ */("t&:2=4' !0tu04=;<!s76u= ?9"));
+      }
+
+      this.spr_u201D_ = sprzuc;
+      this.spr_u2031_ = abyte;
+   }
 }
-

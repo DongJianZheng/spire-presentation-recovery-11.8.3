@@ -1,149 +1,155 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.spradf;
-import com.spire.presentation.packages.sproef;
-import com.spire.presentation.packages.sprqvca;
-import com.spire.presentation.packages.sprrgf;
-import com.spire.presentation.packages.sprtze;
 import java.math.BigInteger;
 
 public final class sprdhf {
-    private static final BigInteger cfr_renamed_3;
-    private static final BigInteger cfr_renamed_4;
+   private static final BigInteger spr_u201D_ = BigInteger.valueOf(1L);
+   private static final BigInteger spr_u2031_ = BigInteger.valueOf(0L);
 
-    public static byte[] cfr_renamed_1365(int arg0, int arg1, byte[] arg2) {
-        int n;
-        int n2;
-        int n3;
-        byte[] byArray;
-        if (arg0 < arg1) {
-            throw new IllegalArgumentException(sprqvca.cfr_renamed_9("!EsE;"));
-        }
-        BigInteger bigInteger = sproef.cfr_renamed_920(arg0, arg1);
-        int n4 = bigInteger.bitLength() - 1;
-        int n5 = n4 >> 3;
-        int n6 = n4 & 7;
-        if (n6 == 0) {
-            n6 = 8;
-            --n5;
-        }
-        int n7 = arg0 >> 3;
-        int n8 = arg0 & 7;
-        if (n8 == 0) {
-            n8 = 8;
-            --n7;
-        }
-        if (arg2.length < (byArray = new byte[n7 + 1]).length) {
-            System.arraycopy(arg2, 0, byArray, 0, arg2.length);
-            int n9 = n3 = arg2.length;
-            while (n9 < byArray.length) {
-                byArray[n3++] = 0;
-                n9 = n3;
-            }
-        } else {
-            System.arraycopy(arg2, 0, byArray, 0, n7);
-            n3 = (1 << n8) - 1;
-            int n10 = n7;
-            byArray[n10] = (byte)(n3 & arg2[n10]);
-        }
-        BigInteger bigInteger2 = cfr_renamed_4;
-        int n11 = arg0;
-        int n12 = arg1;
-        int n13 = n2 = 0;
-        while (n13 < arg0) {
-            BigInteger bigInteger3 = new BigInteger(Integer.toString(n11 - n12));
-            String string = Integer.toString(n11);
-            --n11;
-            bigInteger = bigInteger.multiply(bigInteger3).divide(new BigInteger(string));
-            int n14 = n2 >>> 3;
-            n = n2 & 7;
-            if ((byte)((n = 1 << n) & byArray[n14]) != 0) {
-                bigInteger2 = bigInteger2.add(bigInteger);
-                bigInteger = n11 == --n12 ? cfr_renamed_3 : bigInteger.multiply(new BigInteger(Integer.toString(n12 + 1))).divide(new BigInteger(Integer.toString(n11 - n12)));
-            }
-            n13 = ++n2;
-        }
-        byte[] byArray2 = new byte[n5 + 1];
-        byte[] byArray3 = bigInteger2.toByteArray();
-        if (byArray3.length < byArray2.length) {
-            System.arraycopy(byArray3, 0, byArray2, 0, byArray3.length);
-            int n15 = n = byArray3.length;
-            while (n15 < byArray2.length) {
-                byArray2[n++] = 0;
-                n15 = n;
-            }
-        } else {
-            System.arraycopy(byArray3, 0, byArray2, 0, n5);
-            int n16 = n5;
-            byArray2[n16] = (byte)((1 << n6) - 1 & byArray3[n16]);
-        }
-        return byArray2;
-    }
+   public static byte[] spr_u233C__u203B_/* $VF was: spr⌼※ */(int i, int j, byte[] abyte) {
+      if (i < j) {
+         throw new IllegalArgumentException(sprqvca.spr_u2156__u201C_/* $VF was: spr⅖“ */("!EsE;"));
+      }
 
-    static {
-        cfr_renamed_4 = BigInteger.valueOf(0L);
-        cfr_renamed_3 = BigInteger.valueOf(1L);
-    }
+      BigInteger biginteger;
+      int k;
+      int l = (k = (biginteger = sproef.spr_u2327__u2020_/* $VF was: spr⌧† */(i, j)).bitLength() - 1) >> 3;
+      int i1;
+      if ((i1 = k & 7) == 0) {
+         i1 = 8;
+         l--;
+      }
 
-    public static spradf cfr_renamed_1355(int arg0, int arg1, byte[] arg2) {
-        int n;
-        if (arg0 < arg1) {
-            throw new IllegalArgumentException(sprrgf.cfr_renamed_9("os=su"));
-        }
-        BigInteger bigInteger = new BigInteger(1, arg2);
-        BigInteger bigInteger2 = sproef.cfr_renamed_920(arg0, arg1);
-        if (bigInteger.compareTo(bigInteger2) >= 0) {
-            throw new IllegalArgumentException(sprqvca.cfr_renamed_9("\n\u000b,\n+\u0000+E!\u0010\"\u0007*\u0017o\u0011 \no\t.\u0017(\u0000a"));
-        }
-        spradf spradf2 = new spradf(arg0);
-        int n2 = arg0;
-        int n3 = arg1;
-        int n4 = n = 0;
-        while (n4 < arg0) {
-            BigInteger bigInteger3 = bigInteger2.multiply(BigInteger.valueOf(n2 - n3));
-            long l = n2;
-            --n2;
-            bigInteger2 = bigInteger3.divide(BigInteger.valueOf(l));
-            if (bigInteger2.compareTo(bigInteger) <= 0) {
-                spradf2.cfr_renamed_949(n);
-                bigInteger = bigInteger.subtract(bigInteger2);
-                bigInteger2 = n2 == --n3 ? cfr_renamed_3 : bigInteger2.multiply(BigInteger.valueOf(n3 + 1)).divide(BigInteger.valueOf(n2 - n3));
+      int j1 = i >> 3;
+      int k1;
+      if ((k1 = i & 7) == 0) {
+         k1 = 8;
+         j1--;
+      }
+
+      byte[] abyte4 = new byte[j1 + 1];
+      boolean flag = true;
+      byte[] abyte1 = abyte4;
+      if (abyte.length < abyte1.length) {
+         System.arraycopy(abyte, 0, abyte1, 0, abyte.length);
+
+         int l1;
+         for (int l3 = l1 = abyte.length; l3 < abyte1.length; l3 = l1) {
+            abyte1[l1++] = 0;
+         }
+      } else {
+         System.arraycopy(abyte, 0, abyte1, 0, j1);
+         int j3 = (1 << k1) - 1;
+         abyte1[j1] = (byte)(j3 & abyte[j1]);
+      }
+
+      BigInteger biginteger1 = spr_u2031_;
+      int i2 = i;
+      int j2 = j;
+
+      int k2;
+      for (int i4 = k2 = 0; i4 < i; i4 = ++k2) {
+         BigInteger biginteger2 = biginteger.multiply(new BigInteger(Integer.toString(i2 - j2)));
+         String s = Integer.toString(i2);
+         i2--;
+         biginteger = biginteger2.divide(new BigInteger(s));
+         int l2 = k2 >>> 3;
+         int i3 = k2 & 7;
+         if ((byte)((i3 = 1 << i3) & abyte1[l2]) != 0) {
+            j2--;
+            biginteger1 = biginteger1.add(biginteger);
+            if (i2 == j2) {
+               biginteger = spr_u201D_;
+            } else {
+               biginteger = biginteger.multiply(new BigInteger(Integer.toString(j2 + 1))).divide(new BigInteger(Integer.toString(i2 - j2)));
             }
-            n4 = ++n;
-        }
-        return spradf2;
-    }
+         }
+      }
 
-    private /* synthetic */ sprdhf() {
-    }
+      abyte4 = new byte[l + 1];
+      flag = true;
+      byte[] abyte2 = abyte4;
+      byte[] abyte3;
+      if ((abyte3 = biginteger1.toByteArray()).length < abyte2.length) {
+         System.arraycopy(abyte3, 0, abyte2, 0, abyte3.length);
 
-    public static byte[] cfr_renamed_5629(int arg0, int arg1, spradf arg2) {
-        int n;
-        if (arg2.cfr_renamed_806() != arg0 || arg2.cfr_renamed_961() != arg1) {
-            throw new IllegalArgumentException(sprrgf.cfr_renamed_9("w6b'n!!;` !$s<o4!?d=f'isn!!;`>l:o4!$d:f;u"));
-        }
-        int[] nArray = arg2.cfr_renamed_959();
-        BigInteger bigInteger = sproef.cfr_renamed_920(arg0, arg1);
-        BigInteger bigInteger2 = cfr_renamed_4;
-        int n2 = arg0;
-        int n3 = arg1;
-        int n4 = n = 0;
-        while (n4 < arg0) {
-            BigInteger bigInteger3 = bigInteger.multiply(BigInteger.valueOf(n2 - n3));
-            long l = n2;
-            --n2;
-            bigInteger = bigInteger3.divide(BigInteger.valueOf(l));
-            int n5 = n >> 5;
-            if ((nArray[n5] & 1 << (n & 0x1F)) != 0) {
-                bigInteger2 = bigInteger2.add(bigInteger);
-                bigInteger = n2 == --n3 ? cfr_renamed_3 : bigInteger.multiply(BigInteger.valueOf(n3 + 1)).divide(BigInteger.valueOf(n2 - n3));
+         int k3;
+         for (int j4 = k3 = abyte3.length; j4 < abyte2.length; j4 = k3) {
+            abyte2[k3++] = 0;
+         }
+      } else {
+         System.arraycopy(abyte3, 0, abyte2, 0, l);
+         abyte2[l] = (byte)((1 << i1) - 1 & abyte3[l]);
+      }
+
+      return abyte2;
+   }
+
+   public static spradf spr_u3181__u2042_/* $VF was: sprㆁ⁂ */(int i, int j, byte[] abyte) {
+      if (i < j) {
+         throw new IllegalArgumentException(sprrgf.spr_u2156__u201C_/* $VF was: spr⅖“ */("os=su"));
+      }
+
+      BigInteger biginteger = sproef.spr_u2327__u2020_/* $VF was: spr⌧† */(i, j);
+      BigInteger biginteger1;
+      if ((biginteger1 = new BigInteger(1, abyte)).compareTo(biginteger) >= 0) {
+         throw new IllegalArgumentException(sprqvca.spr_u2156__u201C_/* $VF was: spr⅖“ */("\n\u000b,\n+\u0000+E!\u0010\"\u0007*\u0017o\u0011 \no\t.\u0017(\u0000a"));
+      }
+
+      spradf spradf = new spradf(i);
+      int k = i;
+      int l = j;
+
+      int i1;
+      for (int j1 = i1 = 0; j1 < i; j1 = ++i1) {
+         BigInteger biginteger2 = biginteger.multiply(BigInteger.valueOf(k - l));
+         long k1 = k;
+         k--;
+         biginteger = biginteger2.divide(BigInteger.valueOf(k1));
+         if (biginteger.compareTo(biginteger1) <= 0) {
+            l--;
+            spradf.spr_u233A__u2046_/* $VF was: spr⌺⁆ */(i1);
+            biginteger1 = biginteger1.subtract(biginteger);
+            if (k == l) {
+               biginteger = spr_u201D_;
+            } else {
+               biginteger = biginteger.multiply(BigInteger.valueOf(l + 1)).divide(BigInteger.valueOf(k - l));
             }
-            n4 = ++n;
-        }
-        return sprtze.cfr_renamed_1126(bigInteger2);
-    }
+         }
+      }
+
+      return spradf;
+   }
+
+   public static byte[] spr_u00AE__u222E_/* $VF was: spr®∮ */(int i, int j, spradf spradf) {
+      if (spradf.spr_u2031__u2013_/* $VF was: spr‱– */() == i && spradf.spr_u2595__u2046_/* $VF was: spr▕⁆ */() == j) {
+         int[] aint = spradf.spr_u252D__u2046_/* $VF was: spr┭⁆ */();
+         BigInteger biginteger = sproef.spr_u2327__u2020_/* $VF was: spr⌧† */(i, j);
+         BigInteger biginteger1 = spr_u2031_;
+         int k = i;
+         int l = j;
+
+         int i1;
+         for (int k1 = i1 = 0; k1 < i; k1 = ++i1) {
+            BigInteger biginteger2 = biginteger.multiply(BigInteger.valueOf(k - l));
+            long l1 = k;
+            k--;
+            biginteger = biginteger2.divide(BigInteger.valueOf(l1));
+            int j1 = i1 >> 5;
+            if ((aint[j1] & 1 << (i1 & 31)) != 0) {
+               l--;
+               biginteger1 = biginteger1.add(biginteger);
+               if (k == l) {
+                  biginteger = spr_u201D_;
+               } else {
+                  biginteger = biginteger.multiply(BigInteger.valueOf(l + 1)).divide(BigInteger.valueOf(k - l));
+               }
+            }
+         }
+
+         return sprtze.spr_u2513__u2046_/* $VF was: spr┓⁆ */(biginteger1);
+      } else {
+         throw new IllegalArgumentException(sprrgf.spr_u2156__u201C_/* $VF was: spr⅖“ */("w6b'n!!;` !$s<o4!?d=f'isn!!;`>l:o4!$d:f;u"));
+      }
+   }
 }
-

@@ -1,13 +1,5 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprco;
-import com.spire.presentation.packages.sprlem;
-import com.spire.presentation.packages.sproen;
-import com.spire.presentation.packages.sprof;
-import com.spire.presentation.packages.sprrzm;
 import java.io.ByteArrayOutputStream;
 import java.io.IOException;
 import java.io.ObjectInputStream;
@@ -16,93 +8,84 @@ import java.util.Enumeration;
 import java.util.Hashtable;
 import java.util.Vector;
 
-public class sprtlj
-implements sprof {
-    private Hashtable cfr_renamed_3;
-    private Vector cfr_renamed_4;
+public class sprtlj implements sprof {
+   private Hashtable spr_u201D_;
+   private Vector spr_u2031_;
 
-    public void cfr_renamed_2290(ObjectInputStream arg0) throws IOException, ClassNotFoundException {
-        sprlem sprlem2;
-        sprrzm sprrzm2;
-        Object object = arg0.readObject();
-        if (object instanceof Hashtable) {
-            this.cfr_renamed_3 = (Hashtable)object;
-            this.cfr_renamed_4 = (Vector)arg0.readObject();
-            return;
-        }
-        sprrzm sprrzm3 = sprrzm2 = new sprrzm((byte[])object);
-        while ((sprlem2 = (sprlem)sprrzm3.cfr_renamed_24()) != null) {
-            sprrzm sprrzm4 = sprrzm2;
-            sprrzm3 = sprrzm4;
-            this.cfr_renamed_9065(sprlem2, sprrzm4.cfr_renamed_24());
-        }
-    }
+   public void spr_u2031__u2030_/* $VF was: spr‱‰ */(ObjectInputStream objectinputstream) throws IOException, ClassNotFoundException {
+      Object object;
+      if ((object = objectinputstream.readObject()) instanceof Hashtable) {
+         this.spr_u201D_ = (Hashtable)object;
+         this.spr_u2031_ = (Vector)objectinputstream.readObject();
+      } else {
+         sprrzm sprrzmx;
+         sprrzm sprrzmx__local22_17 = sprrzmx = new sprrzm((byte[])object);
 
-    public sprtlj() {
-        this(new Hashtable(), new Vector());
-    }
+         sprlem sprlem;
+         while ((sprlem = (sprlem)sprrzmx__local22_17.spr_u2500__uFEFF__u2014_/* $VF was: spr─﻿— */()) != null) {
+            sprrzmx__local22_17 = sprrzmx__local22_17;
+            this.spr_u215F__uFEFF__u2014_/* $VF was: spr⅟﻿— */(sprlem, sprrzmx__local22_17.spr_u2500__uFEFF__u2014_/* $VF was: spr─﻿— */());
+         }
+      }
+   }
 
-    @Override
-    public void cfr_renamed_9065(sprlem arg0, sprco arg1) {
-        if (this.cfr_renamed_3.containsKey(arg0)) {
-            this.cfr_renamed_3.put(arg0, arg1);
-            return;
-        }
-        this.cfr_renamed_3.put(arg0, arg1);
-        this.cfr_renamed_4.addElement(arg0);
-    }
+   public sprtlj() {
+      this(new Hashtable(), new Vector());
+   }
 
-    @Override
-    public Enumeration cfr_renamed_2158() {
-        return this.cfr_renamed_4.elements();
-    }
+   @Override
+   public void spr_u215F__uFEFF__u2014_/* $VF was: spr⅟﻿— */(sprlem sprlem, sprco sprco) {
+      if (this.spr_u201D_.containsKey(sprlem)) {
+         this.spr_u201D_.put(sprlem, sprco);
+      } else {
+         this.spr_u201D_.put(sprlem, sprco);
+         this.spr_u2031_.addElement(sprlem);
+      }
+   }
 
-    public Vector cfr_renamed_586() {
-        return this.cfr_renamed_4;
-    }
+   @Override
+   public Enumeration spr_u2109_/* $VF was: spr℉ */() {
+      return this.spr_u2031_.elements();
+   }
 
-    public Hashtable cfr_renamed_82() {
-        return this.cfr_renamed_3;
-    }
+   public Vector spr_u21C6__u2022_/* $VF was: spr⇆• */() {
+      return this.spr_u2031_;
+   }
 
-    public int cfr_renamed_84() {
-        return this.cfr_renamed_4.size();
-    }
+   public Hashtable spr_u2042_/* $VF was: spr⁂ */() {
+      return this.spr_u201D_;
+   }
 
-    @Override
-    public sprco cfr_renamed_9064(sprlem arg0) {
-        return (sprco)this.cfr_renamed_3.get(arg0);
-    }
+   public int spr_u2339_/* $VF was: spr⌹ */() {
+      return this.spr_u2031_.size();
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprtlj(Hashtable hashtable, Vector vector) {
-        void arg0;
-        sprtlj sprtlj2 = this;
-        sprtlj2.cfr_renamed_3 = arg0;
-        sprtlj2.cfr_renamed_4 = vector;
-    }
+   @Override
+   public sprco spr_u25CD__u2013_/* $VF was: spr◍– */(sprlem sprlem) {
+      return (sprco)this.spr_u201D_.get(sprlem);
+   }
 
-    public void cfr_renamed_2291(ObjectOutputStream arg0) throws IOException {
-        Enumeration enumeration;
-        if (this.cfr_renamed_4.size() == 0) {
-            ObjectOutputStream objectOutputStream = arg0;
-            objectOutputStream.writeObject(new Hashtable());
-            objectOutputStream.writeObject(new Vector());
-            return;
-        }
-        ByteArrayOutputStream byteArrayOutputStream = new ByteArrayOutputStream();
-        sproen sproen2 = sproen.cfr_renamed_5101(byteArrayOutputStream);
-        Enumeration enumeration2 = enumeration = this.cfr_renamed_2158();
-        while (enumeration2.hasMoreElements()) {
-            sprlem sprlem2 = sprlem.cfr_renamed_23(enumeration.nextElement());
-            sproen sproen3 = sproen2;
-            sproen3.cfr_renamed_9373(sprlem2);
-            sproen3.cfr_renamed_5102((sprco)this.cfr_renamed_3.get(sprlem2));
-            enumeration2 = enumeration;
-        }
-        arg0.writeObject(byteArrayOutputStream.toByteArray());
-    }
+   public sprtlj(Hashtable hashtable, Vector vector) {
+      this.spr_u201D_ = hashtable;
+      this.spr_u2031_ = vector;
+   }
+
+   public void spr_u2579__u2030_/* $VF was: spr╹‰ */(ObjectOutputStream objectoutputstream) throws IOException {
+      if (this.spr_u2031_.size() == 0) {
+         objectoutputstream.writeObject(new Hashtable());
+         objectoutputstream.writeObject(new Vector());
+      } else {
+         ByteArrayOutputStream bytearrayoutputstream;
+         sproen sproen = com.spire.presentation.packages.sproen.spr_u25D0__u2501_/* $VF was: spr◐━ */(bytearrayoutputstream = new ByteArrayOutputStream());
+
+         Enumeration enumeration;
+         for (Enumeration enumeration1 = enumeration = this.spr_u2109_/* $VF was: spr℉ */(); enumeration1.hasMoreElements(); enumeration1 = enumeration) {
+            sprlem sprlem = com.spire.presentation.packages.sprlem.spr_u2531__u201C_/* $VF was: spr┱“ */(enumeration.nextElement());
+            sproen.spr_u2339__u2502_/* $VF was: spr⌹│ */(sprlem);
+            sproen.spr_u2156__u2501_/* $VF was: spr⅖━ */((sprco)this.spr_u201D_.get(sprlem));
+         }
+
+         objectoutputstream.writeObject(bytearrayoutputstream.toByteArray());
+      }
+   }
 }
-

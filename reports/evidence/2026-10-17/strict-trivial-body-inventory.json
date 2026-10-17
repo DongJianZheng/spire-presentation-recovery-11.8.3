@@ -1,0 +1,12 @@
+{
+  "sourceRun": "/Users/lifengyuan/Documents/ai/spire-pptx/recovery-work/runs/full-flow-r3616",
+  "classes": 25604,
+  "methods": 136931,
+  "candidates": 0,
+  "kinds": {},
+  "smallAtMost512": 0,
+  "zeroArgument": 0,
+  "errors": [],
+  "seconds": 45,
+  "methodsToRecover": []
+}

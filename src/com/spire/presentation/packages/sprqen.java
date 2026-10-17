@@ -1,28 +1,14 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprqcn;
-import com.spire.presentation.packages.sprrvm;
-import com.spire.presentation.packages.sprufn;
-
 public class sprqen {
-    public static final sprqcn cfr_renamed_3 = new sprqcn();
-    public static final sprufn cfr_renamed_4 = new sprufn();
+   public static final sprqcn spr_u201D_ = new sprqcn();
+   public static final sprufn spr_u2031_ = new sprufn();
 
-    public static sprqcn cfr_renamed_11287(sprrvm arg0) {
-        if (arg0.cfr_renamed_84() < 1) {
-            return cfr_renamed_3;
-        }
-        return new sprqcn(arg0);
-    }
+   public static sprqcn spr_u2018__u2503_/* $VF was: spr‘┃ */(sprrvm sprrvm) {
+      return sprrvm.spr_u2339_/* $VF was: spr⌹ */() < 1 ? spr_u201D_ : new sprqcn(sprrvm);
+   }
 
-    public static sprufn cfr_renamed_11283(sprrvm arg0) {
-        if (arg0.cfr_renamed_84() < 1) {
-            return cfr_renamed_4;
-        }
-        return new sprufn(arg0);
-    }
+   public static sprufn spr_u2595__u2502_/* $VF was: spr▕│ */(sprrvm sprrvm) {
+      return sprrvm.spr_u2339_/* $VF was: spr⌹ */() < 1 ? spr_u2031_ : new sprufn(sprrvm);
+   }
 }
-

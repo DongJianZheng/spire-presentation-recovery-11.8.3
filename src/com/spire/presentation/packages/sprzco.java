@@ -1,72 +1,53 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.spriai;
-import com.spire.presentation.packages.sprspga;
-import com.spire.presentation.packages.sprtea;
-import com.spire.presentation.packages.sprwbo;
-import com.spire.presentation.packages.sprxik;
-import com.spire.presentation.packages.spryjn;
-
 @sprtea
-public class sprzco
-extends sprwbo {
-    private boolean cfr_renamed_3;
-    private String cfr_renamed_4;
+public class sprzco extends sprwbo {
+   private boolean spr_u201D_;
+   private String spr_u2031_;
 
-    @Override
-    @sprtea
-    public void cfr_renamed_14944(spryjn arg0) {
-        sprzco sprzco2 = this;
-        arg0.cfr_renamed_14310(spriai.cfr_renamed_9("$)Y5"), sprzco2.cfr_renamed_4, true);
-        if (sprzco2.cfr_renamed_3) {
-            arg0.cfr_renamed_14073(sprxik.cfr_renamed_9("\u00134O0]\r"), true);
-        }
-    }
+   @sprtea
+   @Override
+   public void spr_u257C__u2510_/* $VF was: spr╼┐ */(spryjn spryjn) {
+      spryjn.spr_u2327__u250A_/* $VF was: spr⌧┊ */(spriai.spr_u2156__u201C_/* $VF was: spr⅖“ */("$)Y5"), this.spr_u2031_, true);
+      if (this.spr_u201D_) {
+         spryjn.spr_u257D__u250A_/* $VF was: spr╽┊ */(sprxik.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u00134O0]\r"), true);
+      }
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    @sprtea
-    public sprzco(String string, boolean bl) {
-        void arg1;
-        void arg0;
-        if (string == null) {
-            throw new NullPointerException("uri");
-        }
-        this.cfr_renamed_4 = sprzco.cfr_renamed_14945((String)arg0);
-        this.cfr_renamed_3 = arg1;
-    }
+   @sprtea
+   public sprzco(String s, boolean i) {
+      if (s == null) {
+         throw new NullPointerException("uri");
+      }
 
-    @Override
-    @sprtea
-    public String cfr_renamed_14946() {
-        return spriai.cfr_renamed_9(")Y5");
-    }
+      this.spr_u2031_ = spr_u2547__u2510_/* $VF was: spr╇┐ */(s);
+      this.spr_u201D_ = (boolean)i;
+   }
 
-    @sprtea
-    public sprzco(String arg0) {
-        this(arg0, false);
-    }
+   @sprtea
+   @Override
+   public String spr_u00B6__u2510_/* $VF was: spr¶┐ */() {
+      return spriai.spr_u2156__u201C_/* $VF was: spr⅖“ */(")Y5");
+   }
 
-    @sprtea
-    public static String cfr_renamed_14945(String arg0) {
-        block4: {
-            try {
-                sprspga sprspga2 = new sprspga(arg0, 0);
-                if (!sprspga2.cfr_renamed_14947()) break block4;
-                if (sprspga2.cfr_renamed_14948()) {
-                    return sprspga2.cfr_renamed_14949();
-                }
-                return sprspga.cfr_renamed_12906(sprspga.cfr_renamed_14950(sprspga2.cfr_renamed_14949()));
-            }
-            catch (Exception exception) {
-                return arg0;
-            }
-        }
-        return sprspga.cfr_renamed_12906(arg0);
-    }
+   @sprtea
+   public sprzco(String s) {
+      this(s, false);
+   }
+
+   @sprtea
+   public static String spr_u2547__u2510_/* $VF was: spr╇┐ */(String s) {
+      try {
+         sprspga sprspga;
+         if ((sprspga = new sprspga(s, 0)).spr_u2584__u2022__uFEFF__u2014_/* $VF was: spr▄•﻿— */()) {
+            return sprspga.spr_u25CF__u2022__uFEFF__u2014_/* $VF was: spr●•﻿— */()
+               ? sprspga.spr_u25A5__u2022__uFEFF__u2014_/* $VF was: spr▥•﻿— */()
+               : sprspga.spr_u2023__uFE3B__uFEFF__u2014_/* $VF was: spr‣︻﻿— */(sprspga.spr_u2019__u2023__uFEFF__u2014_/* $VF was: spr’‣﻿— */(sprspga.spr_u25A5__u2022__uFEFF__u2014_/* $VF was: spr▥•﻿— */()));
+         } else {
+            return sprspga.spr_u2023__uFE3B__uFEFF__u2014_/* $VF was: spr‣︻﻿— */(s);
+         }
+      } catch (Exception exception) {
+         return s;
+      }
+   }
 }
-

@@ -1,68 +1,68 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
-
-import com.spire.presentation.packages.sprmzo;
-import com.spire.presentation.packages.sprtea;
 
 @sprtea
 public class sprrro {
-    private int cfr_renamed_2;
-    private long[] cfr_renamed_3;
-    private sprmzo cfr_renamed_4;
+   private int spr_u203C_;
+   private long[] spr_u201D_;
+   private sprmzo spr_u2031_;
 
-    public long[] cfr_renamed_18479() {
-        return this.cfr_renamed_3;
-    }
+   public long[] spr_u251D__u2524_/* $VF was: spr┝┤ */() {
+      return this.spr_u201D_;
+   }
 
-    public int cfr_renamed_18436() {
-        return this.cfr_renamed_2;
-    }
+   public int spr_u2520__u2524_/* $VF was: spr┠┤ */() {
+      return this.spr_u203C_;
+   }
 
-    public void cfr_renamed_18437(int arg0) {
-        sprrro sprrro2 = this;
-        long l = sprrro2.cfr_renamed_18479()[arg0];
-        sprrro2.cfr_renamed_4.cfr_renamed_14060().cfr_renamed_11548(l);
-    }
+   public void spr_u251B__u251C_/* $VF was: spr┛├ */(int i) {
+      long j = this.spr_u251D__u2524_/* $VF was: spr┝┤ */()[i];
+      this.spr_u2031_.spr_u251A__u250B_/* $VF was: spr┚┋ */().spr_u25CF__u2501_/* $VF was: spr●━ */(j);
+   }
 
-    public sprrro(sprmzo sprmzo2) {
-        this.cfr_renamed_4 = sprmzo2;
-    }
+   public sprrro(sprmzo sprmzo) {
+      this.spr_u2031_ = sprmzo;
+   }
 
-    public boolean cfr_renamed_15072() {
-        int n;
-        this.cfr_renamed_4.cfr_renamed_14060().cfr_renamed_11548(0L);
-        String string = new String(this.cfr_renamed_4.cfr_renamed_13221(4));
-        if (!"ttcf".equals(string)) {
-            return false;
-        }
-        int n2 = this.cfr_renamed_4.cfr_renamed_12261();
-        if (n2 != 65536 && n2 != 131072) {
-            return false;
-        }
-        sprrro sprrro2 = this;
-        sprrro2.cfr_renamed_2 = sprrro2.cfr_renamed_4.cfr_renamed_12261();
-        if (sprrro2.cfr_renamed_2 <= 0) {
-            return false;
-        }
-        sprrro sprrro3 = this;
-        sprrro3.cfr_renamed_18564(new long[sprrro3.cfr_renamed_18436()]);
-        int n3 = n = 0;
-        while (n3 < this.cfr_renamed_18436()) {
-            this.cfr_renamed_18479()[n++] = this.cfr_renamed_4.cfr_renamed_13220();
-            n3 = n;
-        }
-        if (131072 == n2) {
-            this.cfr_renamed_4.cfr_renamed_13220();
-            this.cfr_renamed_4.cfr_renamed_13220();
-            this.cfr_renamed_4.cfr_renamed_13220();
-        }
-        return true;
-    }
+   public boolean spr_u215B__u251C_/* $VF was: spr⅛├ */() {
+      this.spr_u2031_.spr_u251A__u250B_/* $VF was: spr┚┋ */().spr_u25CF__u2501_/* $VF was: spr●━ */(0L);
+      String s = new String(this.spr_u2031_.spr_u2522__u2517_/* $VF was: spr┢┗ */(4));
+      if (!"ttcf".equals(s)) {
+         return false;
+      }
 
-    public void cfr_renamed_18564(long[] arg0) {
-        this.cfr_renamed_3 = arg0;
-    }
+      int i;
+      if ((i = this.spr_u2031_.spr_u232C__u2503_/* $VF was: spr⌬┃ */()) != 65536 && i != 131072) {
+         return false;
+      }
+
+      this.spr_u203C_ = this.spr_u2031_.spr_u232C__u2503_/* $VF was: spr⌬┃ */();
+      if (this.spr_u203C_ <= 0) {
+         return false;
+      }
+
+      long[] along1 = new long[this.spr_u2520__u2524_/* $VF was: spr┠┤ */()];
+      boolean flag = true;
+      this.spr_u2583__u251C_/* $VF was: spr▃├ */(along1);
+
+      int j;
+      for (int l = j = 0; l < this.spr_u2520__u2524_/* $VF was: spr┠┤ */(); l = j) {
+         long[] along = this.spr_u251D__u2524_/* $VF was: spr┝┤ */();
+         int k = j;
+         long i1 = this.spr_u2031_.spr_u00AC__u2518_/* $VF was: spr¬┘ */();
+         j++;
+         along[k] = i1;
+      }
+
+      if (131072 == i) {
+         this.spr_u2031_.spr_u00AC__u2518_/* $VF was: spr¬┘ */();
+         this.spr_u2031_.spr_u00AC__u2518_/* $VF was: spr¬┘ */();
+         this.spr_u2031_.spr_u00AC__u2518_/* $VF was: spr¬┘ */();
+      }
+
+      return true;
+   }
+
+   public void spr_u2583__u251C_/* $VF was: spr▃├ */(long[] along) {
+      this.spr_u201D_ = along;
+   }
 }
-

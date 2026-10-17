@@ -1,43 +1,26 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprjah;
-import com.spire.presentation.packages.sprmam;
-import com.spire.presentation.packages.sproze;
-import com.spire.presentation.packages.sprtg;
-import com.spire.presentation.packages.sprzcm;
 import java.io.IOException;
 
-public class sprvgm
-extends sprzcm
-implements sprtg {
-    private byte[] cfr_renamed_1221;
-    private int cfr_renamed_725;
+public class sprvgm extends sprzcm implements sprtg {
+   private byte[] spr_u244A_;
+   private int spr_u222F_;
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprvgm(int n, sprmam sprmam2) throws IOException {
-        void arg0;
-        sprvgm sprvgm2 = this;
-        sprvgm2.cfr_renamed_725 = arg0;
-        sprvgm2.cfr_renamed_1221 = sprmam2.cfr_renamed_145();
-    }
+   public sprvgm(int i, sprmam sprmam) throws IOException {
+      this.spr_u222F_ = i;
+      this.spr_u244A_ = sprmam.spr_uFEFF__u2014_/* $VF was: spr﻿— */();
+   }
 
-    @Override
-    public void cfr_renamed_11038(sprjah arg0) throws IOException {
-        sprvgm sprvgm2 = this;
-        arg0.cfr_renamed_11039(sprvgm2.cfr_renamed_725, sprvgm2.cfr_renamed_1221);
-    }
+   @Override
+   public void spr_u2504__u2013_/* $VF was: spr┄– */(sprjah sprjah) throws IOException {
+      sprjah.spr_u2515__u232C_/* $VF was: spr┕⌬ */(this.spr_u222F_, this.spr_u244A_);
+   }
 
-    public int cfr_renamed_8159() {
-        return this.cfr_renamed_725;
-    }
+   public int spr_u232E__u00AC_/* $VF was: spr⌮¬ */() {
+      return this.spr_u222F_;
+   }
 
-    public byte[] cfr_renamed_4577() {
-        return sproze.cfr_renamed_158(this.cfr_renamed_1221);
-    }
+   public byte[] spr_u322D__u20DF__u21C6_/* $VF was: spr㈭⃟⇆ */() {
+      return sproze.spr_u2592__u201D_/* $VF was: spr▒” */(this.spr_u244A_);
+   }
 }
-

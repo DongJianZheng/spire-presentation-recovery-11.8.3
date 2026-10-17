@@ -1,65 +1,47 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprpb;
-import com.spire.presentation.packages.sprpib;
-import com.spire.presentation.packages.sprrlb;
-import com.spire.presentation.packages.sprzra;
 import java.math.BigInteger;
 
-public class sprqid
-implements sprpb {
-    private sprrlb cfr_renamed_112;
-    private BigInteger cfr_renamed_119;
-    private BigInteger cfr_renamed_91;
-    private sprpib cfr_renamed_3;
-    private byte[] cfr_renamed_4;
+public class sprqid implements sprpb {
+   private sprrlb spr_u00B6_;
+   private BigInteger spr_u201C_;
+   private BigInteger spr_u2018_;
+   private sprpib spr_u201D_;
+   private byte[] spr_u2031_;
 
-    public sprqid(sprpib arg0, sprrlb arg1, BigInteger arg2) {
-        this(arg0, arg1, arg2, cfr_renamed_0, null);
-    }
+   public sprqid(sprpib sprpib, sprrlb sprrlb, BigInteger biginteger) {
+      this(sprpib, sprrlb, biginteger, spr_u2020_, null);
+   }
 
-    public BigInteger cfr_renamed_1153() {
-        return this.cfr_renamed_91;
-    }
+   public BigInteger spr_u2507__u2046_/* $VF was: spr┇⁆ */() {
+      return this.spr_u2018_;
+   }
 
-    public sprqid(sprpib arg0, sprrlb arg1, BigInteger arg2, BigInteger arg3) {
-        this(arg0, arg1, arg2, arg3, null);
-    }
+   public sprqid(sprpib sprpib, sprrlb sprrlb, BigInteger biginteger, BigInteger biginteger1) {
+      this(sprpib, sprrlb, biginteger, biginteger1, null);
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprqid(sprpib sprpib2, sprrlb sprrlb2, BigInteger bigInteger, BigInteger bigInteger2, byte[] byArray) {
-        void arg3;
-        void arg2;
-        void arg1;
-        void arg0;
-        sprqid sprqid2 = this;
-        sprqid sprqid3 = this;
-        this.cfr_renamed_3 = arg0;
-        sprqid3.cfr_renamed_112 = arg1.cfr_renamed_1775();
-        sprqid3.cfr_renamed_119 = arg2;
-        sprqid2.cfr_renamed_91 = arg3;
-        sprqid2.cfr_renamed_4 = byArray;
-    }
+   public sprqid(sprpib sprpib, sprrlb sprrlb, BigInteger biginteger, BigInteger biginteger1, byte[] abyte) {
+      this.spr_u201D_ = sprpib;
+      this.spr_u00B6_ = sprrlb.spr_u253D__u203C_/* $VF was: spr┽‼ */();
+      this.spr_u201C_ = biginteger;
+      this.spr_u2018_ = biginteger1;
+      this.spr_u2031_ = abyte;
+   }
 
-    public byte[] cfr_renamed_2113() {
-        return sprzra.cfr_renamed_158(this.cfr_renamed_4);
-    }
+   public byte[] spr_u222E__u2031_/* $VF was: spr∮‱ */() {
+      return sprzra.spr_u2592__u201D_/* $VF was: spr▒” */(this.spr_u2031_);
+   }
 
-    public sprrlb cfr_renamed_1145() {
-        return this.cfr_renamed_112;
-    }
+   public sprrlb spr_u2584__u2020_/* $VF was: spr▄† */() {
+      return this.spr_u00B6_;
+   }
 
-    public sprpib cfr_renamed_1769() {
-        return this.cfr_renamed_3;
-    }
+   public sprpib spr_u00AC__u203C_/* $VF was: spr¬‼ */() {
+      return this.spr_u201D_;
+   }
 
-    public BigInteger cfr_renamed_1146() {
-        return this.cfr_renamed_119;
-    }
+   public BigInteger spr_u2444__u00AC_/* $VF was: spr⑄¬ */() {
+      return this.spr_u201C_;
+   }
 }
-

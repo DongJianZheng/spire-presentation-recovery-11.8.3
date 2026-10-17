@@ -1,17 +1,10 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
-
-import com.spire.presentation.packages.spray;
-import com.spire.presentation.packages.sprtea;
 
 @sprtea
 public interface sprny {
-    public boolean cfr_renamed_12778();
+   boolean spr_u251C__u00A9_/* $VF was: spr├© */();
 
-    public boolean cfr_renamed_12777();
+   boolean spr_u2022__u00A9_/* $VF was: spr•© */();
 
-    public spray cfr_renamed_12768();
+   spray spr_u2588__u00AC_/* $VF was: spr█¬ */();
 }
-

@@ -1,89 +1,86 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
 public class sprjfd {
-    private int cfr_renamed_1;
-    private int cfr_renamed_2;
-    private long cfr_renamed_3;
-    private long cfr_renamed_4;
+   private int spr_u2026_;
+   private int spr_u203C_;
+   private long spr_u201D_;
+   private long spr_u2031_;
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprjfd(long l, long l2) {
-        void arg0;
-        sprjfd sprjfd2 = this;
-        sprjfd2.cfr_renamed_4 = arg0;
-        sprjfd2.cfr_renamed_3 = l2;
-    }
+   public sprjfd(long i, long j) {
+      this.spr_u2031_ = i;
+      this.spr_u201D_ = j;
+   }
 
-    public int cfr_renamed_3367() {
-        return this.cfr_renamed_1;
-    }
+   public int spr_u2500__uFE3C_/* $VF was: spr─︼ */() {
+      return this.spr_u2026_;
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprjfd(int n, int n2) {
-        void arg0;
-        sprjfd sprjfd2 = this;
-        sprjfd2.cfr_renamed_1 = arg0;
-        sprjfd2.cfr_renamed_2 = n2;
-    }
+   public sprjfd(int i, int j) {
+      this.spr_u2026_ = i;
+      this.spr_u203C_ = j;
+   }
 
-    public int hashCode() {
-        sprjfd sprjfd2 = this;
-        return sprjfd2.cfr_renamed_1 ^ sprjfd2.cfr_renamed_2 ^ (int)this.cfr_renamed_4 ^ (int)(this.cfr_renamed_4 >> 32) ^ (int)this.cfr_renamed_3 ^ (int)(this.cfr_renamed_3 >> 32);
-    }
+   @Override
+   public int hashCode() {
+      return this.spr_u2026_ ^ this.spr_u203C_ ^ (int)this.spr_u2031_ ^ (int)(this.spr_u2031_ >> 32) ^ (int)this.spr_u201D_ ^ (int)(this.spr_u201D_ >> 32);
+   }
 
-    public long cfr_renamed_3368() {
-        return this.cfr_renamed_3;
-    }
+   public long spr_u257C__uFE3B_/* $VF was: spr╼︻ */() {
+      return this.spr_u201D_;
+   }
 
-    public int cfr_renamed_3369() {
-        return this.cfr_renamed_2;
-    }
+   public int spr_u2532__u00AC_/* $VF was: spr┲¬ */() {
+      return this.spr_u203C_;
+   }
 
-    public static String cfr_renamed_9(String s) {
-        int n = s.length();
-        int n2 = n - 1;
-        char[] cArray = new char[n];
-        int n3 = 4 << 4 ^ 5 << 1;
-        int cfr_ignored_0 = 4 << 4 ^ (3 << 2 ^ 1);
-        int n4 = n2;
-        int n5 = 5 << 3 ^ 1;
-        while (n4 >= 0) {
-            int n6 = n2--;
-            cArray[n6] = (char)(s.charAt(n6) ^ n5);
-            if (n2 < 0) break;
-            int n7 = n2--;
-            cArray[n7] = (char)(s.charAt(n7) ^ n3);
-            n4 = n2;
-        }
-        return new String(cArray);
-    }
+   public static String spr_u2156__u201C_/* $VF was: spr⅖“ */(String s) {
+      int k1 = 5 << 3 ^ 1;
+      int l1 = 4 << 4 ^ 3 << 2 ^ 1;
+      int i2 = 4 << 4 ^ 5 << 1;
+      int j2 = s.length();
+      char[] achar1 = new char[j2];
+      boolean flag = true;
+      int j;
+      int i1 = j = j2 - 1;
+      char[] achar = achar1;
+      int k = i2;
+      int l = i1;
+      int i = k1;
 
-    public long cfr_renamed_3370() {
-        return this.cfr_renamed_4;
-    }
+      while (l >= 0) {
+         l1 = j;
+         int j1 = s.charAt(j);
+         j--;
+         achar[l1] = (char)(j1 ^ i);
+         if (j < 0) {
+            break;
+         }
 
-    public boolean equals(Object arg0) {
-        if (!(arg0 instanceof sprjfd)) {
+         j1 = j--;
+         achar[j1] = (char)(s.charAt(j1) ^ k);
+         l = j;
+      }
+
+      return new String(achar);
+   }
+
+   public long spr_u215E__uFE3B_/* $VF was: spr⅞︻ */() {
+      return this.spr_u2031_;
+   }
+
+   @Override
+   public boolean equals(Object object) {
+      if (!(object instanceof sprjfd)) {
+         return false;
+      } else {
+         sprjfd sprjfd;
+         if ((sprjfd = (sprjfd)object).spr_u203C_ != this.spr_u203C_) {
             return false;
-        }
-        sprjfd sprjfd2 = (sprjfd)arg0;
-        if (sprjfd2.cfr_renamed_2 != this.cfr_renamed_2) {
+         } else if (sprjfd.spr_u2026_ != this.spr_u2026_) {
             return false;
-        }
-        if (sprjfd2.cfr_renamed_1 != this.cfr_renamed_1) {
-            return false;
-        }
-        if (sprjfd2.cfr_renamed_3 != this.cfr_renamed_3) {
-            return false;
-        }
-        return sprjfd2.cfr_renamed_4 == this.cfr_renamed_4;
-    }
+         } else {
+            return sprjfd.spr_u201D_ != this.spr_u201D_ ? false : sprjfd.spr_u2031_ == this.spr_u2031_;
+         }
+      }
+   }
 }
-

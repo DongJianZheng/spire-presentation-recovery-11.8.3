@@ -1,77 +1,68 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
+/** @deprecated */
 public class sprgjm {
-    private StringBuffer cfr_renamed_1;
-    private int cfr_renamed_2;
-    private char cfr_renamed_3;
-    private String cfr_renamed_4;
+   private StringBuffer spr_u2026_ = new StringBuffer();
+   private int spr_u203C_;
+   private char spr_u201D_;
+   private String spr_u2031_;
 
-    public boolean cfr_renamed_4444() {
-        sprgjm sprgjm2 = this;
-        return sprgjm2.cfr_renamed_2 != sprgjm2.cfr_renamed_4.length();
-    }
+   public boolean spr_u2031__u21AE_/* $VF was: spr‱↮ */() {
+      return this.spr_u203C_ != this.spr_u2031_.length();
+   }
 
-    public sprgjm(String arg0) {
-        this(arg0, ',');
-    }
+   public sprgjm(String s) {
+      this(s, ',');
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprgjm(String string, char c) {
-        void arg0;
-        sprgjm sprgjm2 = this;
-        sprgjm sprgjm3 = this;
-        this.cfr_renamed_1 = new StringBuffer();
-        this.cfr_renamed_4 = arg0;
-        sprgjm2.cfr_renamed_2 = -1;
-        sprgjm2.cfr_renamed_3 = c;
-    }
+   public sprgjm(String s, char i) {
+      this.spr_u2031_ = s;
+      this.spr_u203C_ = -1;
+      this.spr_u201D_ = (char)i;
+   }
 
-    public String cfr_renamed_4445() {
-        int n;
-        block10: {
-            sprgjm sprgjm2;
-            sprgjm sprgjm3 = this;
-            if (sprgjm3.cfr_renamed_2 == sprgjm3.cfr_renamed_4.length()) {
-                return null;
+   public String spr_u3028__u21AE_/* $VF was: spr〨↮ */() {
+      if (this.spr_u203C_ == this.spr_u2031_.length()) {
+         return null;
+      }
+
+      int i = this.spr_u203C_ + 1;
+      boolean flag = false;
+      boolean flag1 = false;
+      this.spr_u2026_.setLength(0);
+      int j = i;
+
+      while (true) {
+         if (j == this.spr_u2031_.length()) {
+            break;
+         }
+
+         char c0;
+         if ((c0 = this.spr_u2031_.charAt(i)) == '"') {
+            if (!flag1) {
+               flag = !flag;
             }
-            sprgjm sprgjm4 = this;
-            n = sprgjm4.cfr_renamed_2 + 1;
-            boolean bl = false;
-            boolean bl2 = false;
-            sprgjm4.cfr_renamed_1.setLength(0);
-            int n2 = n;
-            while (n2 != this.cfr_renamed_4.length()) {
-                char c = this.cfr_renamed_4.charAt(n);
-                if (c == '\"') {
-                    if (!bl2) {
-                        bl = !bl;
-                    }
-                    this.cfr_renamed_1.append(c);
-                    bl2 = false;
-                } else if (bl2 || bl) {
-                    this.cfr_renamed_1.append(c);
-                    bl2 = false;
-                } else if (c == '\\') {
-                    this.cfr_renamed_1.append(c);
-                    bl2 = true;
-                } else {
-                    if (c == this.cfr_renamed_3) {
-                        sprgjm2 = this;
-                        break block10;
-                    }
-                    this.cfr_renamed_1.append(c);
-                }
-                n2 = ++n;
+
+            this.spr_u2026_.append(c0);
+            flag1 = false;
+         } else if (flag1 || flag) {
+            this.spr_u2026_.append(c0);
+            flag1 = false;
+         } else if (c0 == '\\') {
+            this.spr_u2026_.append(c0);
+            flag1 = true;
+         } else {
+            if (c0 == this.spr_u201D_) {
+               break;
             }
-            sprgjm2 = this;
-        }
-        sprgjm2.cfr_renamed_2 = n;
-        return this.cfr_renamed_1.toString();
-    }
+
+            this.spr_u2026_.append(c0);
+         }
+
+         j = ++i;
+      }
+
+      this.spr_u203C_ = i;
+      return this.spr_u2026_.toString();
+   }
 }
-

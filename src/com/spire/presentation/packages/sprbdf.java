@@ -1,43 +1,28 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprggf;
-import com.spire.presentation.packages.sprjj;
-import com.spire.presentation.packages.sprlql;
-import com.spire.presentation.packages.sprohf;
 import java.io.File;
 import java.io.FileInputStream;
 import java.io.FileNotFoundException;
 import java.io.InputStream;
 
-public class sprbdf
-extends sprggf {
-    private final InputStream cfr_renamed_4;
+public class sprbdf extends sprggf {
+   private final InputStream spr_u2031_;
 
-    @Override
-    public byte[] cfr_renamed_5328(sprjj arg0, byte[] arg1) {
-        byte[] byArray = sprohf.cfr_renamed_5316(arg0, this.cfr_renamed_4);
-        if (arg1 != null) {
-            return sprohf.cfr_renamed_5323(arg0, arg1, byArray);
-        }
-        return byArray;
-    }
+   @Override
+   public byte[] spr_u2523__u222C_/* $VF was: spr┣∬ */(sprjj sprjj, byte[] abyte) {
+      byte[] abyte1 = sprohf.spr_u2155__u222C_/* $VF was: spr⅕∬ */(sprjj, this.spr_u2031_);
+      return abyte != null ? sprohf.spr_u2545__u222C_/* $VF was: spr╅∬ */(sprjj, abyte, abyte1) : abyte1;
+   }
 
-    public sprbdf(InputStream inputStream) {
-        this.cfr_renamed_4 = inputStream;
-    }
+   public sprbdf(InputStream inputstream) {
+      this.spr_u2031_ = inputstream;
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprbdf(File file) throws FileNotFoundException {
-        void arg0;
-        if (file.isDirectory()) {
-            throw new IllegalArgumentException(sprlql.cfr_renamed_9("y\u000eo\u0002~\u0013r\u0015dGs\biG|\u000bq\bj\u0002y"));
-        }
-        this.cfr_renamed_4 = new FileInputStream((File)arg0);
-    }
+   public sprbdf(File file1) throws FileNotFoundException {
+      if (file1.isDirectory()) {
+         throw new IllegalArgumentException(sprlql.spr_u2156__u201C_/* $VF was: spr⅖“ */("y\u000eo\u0002~\u0013r\u0015dGs\biG|\u000bq\bj\u0002y"));
+      }
+
+      this.spr_u2031_ = new FileInputStream(file1);
+   }
 }
-

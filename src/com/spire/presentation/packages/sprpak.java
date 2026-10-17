@@ -1,186 +1,195 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprctg;
-import com.spire.presentation.packages.sprddm;
-import com.spire.presentation.packages.sprdfh;
-import com.spire.presentation.packages.sprfzj;
-import com.spire.presentation.packages.sprge;
-import com.spire.presentation.packages.sprhjg;
-import com.spire.presentation.packages.sprjj;
-import com.spire.presentation.packages.sprlj;
-import com.spire.presentation.packages.sprlrg;
-import com.spire.presentation.packages.sprqbz;
-import com.spire.presentation.packages.sprqry;
-import com.spire.presentation.packages.sprrih;
-import com.spire.presentation.packages.sprrr;
-import com.spire.presentation.packages.sprsp;
-import com.spire.presentation.packages.sprwr;
-import com.spire.presentation.packages.sprxwj;
-import com.spire.presentation.packages.sprybk;
-import com.spire.presentation.packages.spryhk;
-import com.spire.presentation.packages.sprzeh;
-import com.spire.presentation.packages.sprzlg;
-import java.io.IOException;
 import java.io.OutputStream;
 import java.security.Signature;
 import java.security.interfaces.ECPublicKey;
 
-public class sprpak
-implements sprsp {
-    private final sprrr cfr_renamed_91;
-    private int cfr_renamed_0;
-    private sprddm cfr_renamed_1;
-    private final byte[] cfr_renamed_2;
-    private ECPublicKey cfr_renamed_3;
-    private final spryhk cfr_renamed_4;
+public class sprpak implements sprsp {
+   private final sprrr spr_u2018_;
+   private int spr_u2020_;
+   private sprddm spr_u2026_;
+   private final byte[] spr_u203C_;
+   private ECPublicKey spr_u201D_;
+   private final spryhk spr_u2031_;
 
-    private /* synthetic */ void cfr_renamed_9536(sprctg arg0, sprrr arg1) {
-        sprctg sprctg2 = arg0;
-        this.cfr_renamed_0 = sprctg2.cfr_renamed_8227();
-        switch (sprctg2.cfr_renamed_8227()) {
-            case 0: {
-                while (false) {
-                }
-                sprpak sprpak2 = this;
-                this.cfr_renamed_1 = new sprddm(sprwr.cfr_renamed_1226);
-                break;
-            }
-            case 1: {
-                sprpak sprpak2 = this;
-                this.cfr_renamed_1 = new sprddm(sprwr.cfr_renamed_1226);
-                break;
-            }
-            case 2: {
-                sprpak sprpak2 = this;
-                this.cfr_renamed_1 = new sprddm(sprwr.cfr_renamed_112);
-                break;
-            }
-            default: {
-                throw new IllegalArgumentException(sprqbz.cfr_renamed_9("\u0000\u000e\u001e\u000e\u001a\u0017\u001b@\u001e\u0005\f@\u0001\u0019\u0005\u0005"));
-            }
-        }
-        sprpak2.cfr_renamed_3 = (ECPublicKey)new sprfzj(arg0, arg1).cfr_renamed_1521();
-    }
+   @Override
+   public spryhk spr_u2514_/* $VF was: spr└ */() {
+      return this.spr_u2031_;
+   }
 
-    @Override
-    public spryhk cfr_renamed_614() {
-        return this.cfr_renamed_4;
-    }
+   @Override
+   public sprge spr_u2534_/* $VF was: spr┴ */(int i) throws sprhjg {
+      if (this.spr_u2020_ != i) {
+         throw new sprhjg(
+            new StringBuilder().insert(0, sprqry.spr_u2156__u201C_/* $VF was: spr⅖“ */("R`J|B2SwW{C{@`\u0005tJ`\u0005sIuJ`LfM\u007f\u001f2")).append(i).toString()
+         );
+      }
 
-    /*
-     * WARNING - void declaration
-     */
-    private /* synthetic */ sprpak(sprxwj sprxwj2, sprrr sprrr2) {
-        void arg1;
-        sprpak sprpak2 = this;
-        sprpak2.cfr_renamed_4 = null;
-        sprpak2.cfr_renamed_2 = null;
-        this.cfr_renamed_91 = arg1;
-        this.cfr_renamed_9536(sprxwj2.cfr_renamed_568(), (sprrr)arg1);
-    }
+      sprlj sprlj;
+      try {
+         sprlj = new sprzlg().spr_u2583__u2327_/* $VF was: spr▃⌧ */(this.spr_u2018_).spr_u2535__u2013_/* $VF was: spr┵– */();
+      } catch (Exception exception) {
+         throw new IllegalStateException(exception.getMessage(), exception);
+      }
 
-    public static /* synthetic */ ECPublicKey cfr_renamed_9537(sprpak arg0) {
-        return arg0.cfr_renamed_3;
-    }
+      sprjj sprjj = sprlj.spr_u2013__u00AC_/* $VF was: spr–¬ */(this.spr_u2026_);
 
-    /*
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    @Override
-    public sprge cfr_renamed_576(int arg0) throws sprhjg {
-        sprlj sprlj2;
-        Object object;
-        if (this.cfr_renamed_0 != arg0) {
-            throw new sprhjg(new StringBuilder().insert(0, sprqry.cfr_renamed_9("R`J|B2SwW{C{@`\u0005tJ`\u0005sIuJ`LfM\u007f\u001f2")).append(arg0).toString());
-        }
-        try {
-            object = new sprzlg().cfr_renamed_7401(this.cfr_renamed_91);
-            sprlj2 = ((sprzlg)object).cfr_renamed_1451();
-        }
-        catch (Exception exception) {
-            throw new IllegalStateException(exception.getMessage(), exception);
-        }
-        object = sprlj2.cfr_renamed_5279(this.cfr_renamed_1);
-        try {
-            sprpak sprpak2;
-            byte[] byArray;
-            Object object2;
-            OutputStream outputStream = object.cfr_renamed_470();
-            if (this.cfr_renamed_2 != null) {
-                outputStream.write(this.cfr_renamed_2, 0, this.cfr_renamed_2.length);
-            }
-            byte[] byArray2 = object.cfr_renamed_580();
-            if (this.cfr_renamed_4 != null && this.cfr_renamed_4.cfr_renamed_102().cfr_renamed_8290()) {
-                Object object3 = object2 = (Object)sprrih.cfr_renamed_8165(this.cfr_renamed_4.cfr_renamed_568().cfr_renamed_8295(), sprlrg.cfr_renamed_135.cfr_renamed_1451());
-                outputStream.write((byte[])object3, 0, ((Object)object3).length);
-                byArray = object.cfr_renamed_580();
-                sprpak2 = this;
+      try {
+         OutputStream outputstream = sprjj.spr_u233C_/* $VF was: spr⌼ */();
+         if (this.spr_u203C_ != null) {
+            outputstream.write(this.spr_u203C_, 0, this.spr_u203C_.length);
+         }
+
+         byte[] abyte = sprjj.spr_u2525_/* $VF was: spr┥ */();
+         byte[] abyte1;
+         sprpak sprpak;
+         if (this.spr_u2031_ != null && this.spr_u2031_.spr_u2022_/* $VF was: spr• */().spr_u00A7__u232E_/* $VF was: spr§⌮ */()) {
+            byte[] abyte2 = sprrih.spr_u2242__u2339_/* $VF was: spr≂⌹ */(
+               this.spr_u2031_.spr_u2509__u201D_/* $VF was: spr┉” */().spr_u222D__u232E_/* $VF was: spr∭⌮ */(), sprlrg.spr_u21C6_.spr_u2535__u2013_/* $VF was: spr┵– */()
+            );
+            outputstream.write(abyte2, 0, abyte2.length);
+            abyte1 = sprjj.spr_u2525_/* $VF was: spr┥ */();
+            sprpak = this;
+         } else {
+            abyte1 = null;
+            sprpak = this;
+         }
+
+         Signature signature;
+         switch (sprpak.spr_u2020_) {
+            case 0:
+            case 1:
+
+               signature = this.spr_u2018_.spr_u2588__uFEFF__u2014_/* $VF was: spr█﻿— */("SHA256withECDSA");
+               break;
+            case 2:
+               signature = this.spr_u2018_.spr_u2588__uFEFF__u2014_/* $VF was: spr█﻿— */("SHA384withECDSA");
+               break;
+            default:
+               throw new IllegalArgumentException(
+                  new StringBuilder()
+                     .insert(0, sprqbz.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u0003\u001d\u000f\u001c\u0003\u0010@"))
+                     .append(this.spr_u2020_)
+                     .append(sprqry.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u0005|Jf\u0005aPbU}Wf@v"))
+                     .toString()
+               );
+         }
+
+         return new sprybk(this, outputstream, sprjj, signature, abyte1, abyte);
+      } catch (Exception exception1) {
+         throw new IllegalStateException(exception1.getMessage(), exception1);
+      }
+   }
+
+   @Override
+   public boolean spr_u251E_/* $VF was: spr┞ */() {
+      return this.spr_u2031_ != null;
+   }
+
+   public static java.security.interfaces.ECPublicKey spr_u258B__u2440_(com.spire.presentation.packages.sprpak arg0) {
+      java.security.interfaces.ECPublicKey recoveredValue0 = arg0.spr_u201D_;
+      return recoveredValue0;
+   }
+
+
+   private sprpak(com.spire.presentation.packages.sprxwj arg0, com.spire.presentation.packages.sprrr arg1) {
+      super();
+      this.spr_u2031_ = null;
+      this.spr_u203C_ = null;
+      this.spr_u2018_ = arg1;
+      com.spire.presentation.packages.sprctg recoveredValue0 = ((com.spire.presentation.packages.sprxwj)(arg0)).spr_u2509__u201D_();
+      this.spr_u258A__u2440_((com.spire.presentation.packages.sprctg)(recoveredValue0), (com.spire.presentation.packages.sprrr)(arg1));
+      return;
+   }
+
+   public sprpak(com.spire.presentation.packages.sprxwj arg0, com.spire.presentation.packages.sprrr arg1, com.spire.presentation.packages.sprybk arg2) {
+      this((com.spire.presentation.packages.sprxwj)(arg0), (com.spire.presentation.packages.sprrr)(arg1));
+      return;
+   }
+
+   private sprpak(com.spire.presentation.packages.spryhk arg0, com.spire.presentation.packages.sprrr arg1) {
+      super();
+      this.spr_u2031_ = arg0;
+      this.spr_u2018_ = arg1;
+      tryExitrecoveredValue0: {
+try {
+         byte[] recoveredValue1 = ((com.spire.presentation.packages.spryhk)(arg0)).spr_u2018_();
+         this.spr_u203C_ = recoveredValue1;
+         
+         break tryExitrecoveredValue0;
+      } catch (java.io.IOException recoveredValue3) {
+         java.lang.IllegalStateException recoveredValue13 = new java.lang.IllegalStateException((java.lang.String)((((java.lang.StringBuilder)((((java.lang.StringBuilder)((((java.lang.StringBuilder)((new java.lang.StringBuilder()))).insert((int)(0), (java.lang.String)((com.spire.presentation.packages.sprqbz.spr_u2156__u201C_((java.lang.String)(("\u0015\u001b\u0001\u0017\f\u0010@\u0001\u000fU\u0005\r\u0014\u0007\u0001\u0016\u0014U\u0010\u0014\u0012\u0010\u000e\u0001@\u0011\u0001\u0001\u0001O@"))))))))).append((java.lang.String)((((java.io.IOException)(recoveredValue3)).getMessage())))))).toString())));
+         throw recoveredValue13;
+      }
+      }
+      com.spire.presentation.packages.sprhjh recoveredValue14 = ((com.spire.presentation.packages.spryhk)(arg0)).spr_u2509__u201D_();
+      com.spire.presentation.packages.sprdfh recoveredValue15 = ((com.spire.presentation.packages.sprhjh)(recoveredValue14)).spr_u222D__u232E_();
+      com.spire.presentation.packages.sprdfh recoveredValue16 = recoveredValue15;
+      com.spire.presentation.packages.sprzeh recoveredValue17 = ((com.spire.presentation.packages.sprdfh)(recoveredValue15)).spr_u2159__u232D_();
+      com.spire.presentation.packages.sprzeh recoveredValue18 = recoveredValue17;
+      com.spire.presentation.packages.sprco recoveredValue19 = ((com.spire.presentation.packages.sprzeh)(recoveredValue17)).spr_u2502__u232D_();
+      boolean recoveredValue20 = ((java.lang.Object)(recoveredValue19) instanceof com.spire.presentation.packages.sprctg);
+      if (!((recoveredValue20 ? 1 : 0) == 0)) {
+         com.spire.presentation.packages.sprco recoveredValue21 = ((com.spire.presentation.packages.sprzeh)(recoveredValue18)).spr_u2502__u232D_();
+         com.spire.presentation.packages.sprctg recoveredValue22 = com.spire.presentation.packages.sprctg.spr_u2531__u201C_((java.lang.Object)(recoveredValue21));
+         com.spire.presentation.packages.sprctg recoveredValue23 = recoveredValue22;
+         this.spr_u258A__u2440_((com.spire.presentation.packages.sprctg)(recoveredValue23), (com.spire.presentation.packages.sprrr)(arg1));
+         return;
+      }
+      java.lang.IllegalArgumentException recoveredValue27 = new java.lang.IllegalArgumentException((java.lang.String)((com.spire.presentation.packages.sprqry.spr_u2156__u201C_((java.lang.String)(("|Jf\u0005bPpI{F2SwW{C{FsQ{J|\u0005y@k"))))));
+      throw recoveredValue27;
+   }
+
+   public sprpak(com.spire.presentation.packages.spryhk arg0, com.spire.presentation.packages.sprrr arg1, com.spire.presentation.packages.sprybk arg2) {
+      this((com.spire.presentation.packages.spryhk)(arg0), (com.spire.presentation.packages.sprrr)(arg1));
+      return;
+   }
+
+   private void spr_u258A__u2440_(com.spire.presentation.packages.sprctg arg0, com.spire.presentation.packages.sprrr arg1) {
+      int recoveredValue0 = ((com.spire.presentation.packages.sprctg)(arg0)).spr_u2530__u232C_();
+      ((com.spire.presentation.packages.sprpak)(this)).spr_u2020_ = recoveredValue0;
+      int recoveredValue1 = ((com.spire.presentation.packages.sprctg)(arg0)).spr_u2530__u232C_();
+      switch (recoveredValue1) {
+         case 0: {
+         com.spire.presentation.packages.sprpak recoveredValue2 = (com.spire.presentation.packages.sprpak)(this);
+         looprecoveredValue3: while (true) {
+            if (0 != 0) {
+               com.spire.presentation.packages.sprpak recoveredValue4 = (com.spire.presentation.packages.sprpak)(recoveredValue2);
+               recoveredValue2 = recoveredValue4;
+               continue looprecoveredValue3;
             } else {
-                byArray = null;
-                sprpak2 = this;
+               com.spire.presentation.packages.sprddm recoveredValue7 = new com.spire.presentation.packages.sprddm((com.spire.presentation.packages.sprlem)((com.spire.presentation.packages.sprwr.spr_u233B_)));
+               ((com.spire.presentation.packages.sprpak)(recoveredValue2)).spr_u2026_ = recoveredValue7;
+               com.spire.presentation.packages.sprfzj recoveredValue9 = new com.spire.presentation.packages.sprfzj((com.spire.presentation.packages.sprctg)(arg0), (com.spire.presentation.packages.sprrr)(arg1));
+               java.security.PublicKey recoveredValue10 = ((com.spire.presentation.packages.sprfzj)(recoveredValue9)).spr_u2447_();
+               java.security.interfaces.ECPublicKey recoveredValue11 = (java.security.interfaces.ECPublicKey)((java.lang.Object)(recoveredValue10));
+               ((com.spire.presentation.packages.sprpak)(recoveredValue2)).spr_u201D_ = recoveredValue11;
+               return;
             }
-            switch (sprpak2.cfr_renamed_0) {
-                case 0: 
-                case 1: {
-                    object2 = this.cfr_renamed_91.cfr_renamed_1539("SHA256withECDSA");
-                    return new sprybk(this, outputStream, (sprjj)object, (Signature)object2, byArray, byArray2);
-                }
-                case 2: {
-                    object2 = this.cfr_renamed_91.cfr_renamed_1539("SHA384withECDSA");
-                    return new sprybk(this, outputStream, (sprjj)object, (Signature)object2, byArray, byArray2);
-                }
-            }
-            throw new IllegalArgumentException(new StringBuilder().insert(0, sprqbz.cfr_renamed_9("\u0003\u001d\u000f\u001c\u0003\u0010@")).append(this.cfr_renamed_0).append(sprqry.cfr_renamed_9("\u0005|Jf\u0005aPbU}Wf@v")).toString());
-        }
-        catch (Exception exception) {
-            throw new IllegalStateException(exception.getMessage(), exception);
-        }
-    }
-
-    @Override
-    public boolean cfr_renamed_613() {
-        return this.cfr_renamed_4 != null;
-    }
-
-    public /* synthetic */ sprpak(sprxwj arg0, sprrr arg1, sprybk arg2) {
-        this(arg0, arg1);
-    }
-
-    /*
-     * WARNING - void declaration
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    private /* synthetic */ sprpak(spryhk spryhk2, sprrr sprrr2) {
-        void arg0;
-        sprpak sprpak2 = this;
-        sprpak2.cfr_renamed_4 = arg0;
-        sprpak2.cfr_renamed_91 = sprrr2;
-        try {
-            this.cfr_renamed_2 = arg0.cfr_renamed_91();
-        }
-        catch (IOException iOException) {
-            throw new IllegalStateException(new StringBuilder().insert(0, sprqbz.cfr_renamed_9("\u0015\u001b\u0001\u0017\f\u0010@\u0001\u000fU\u0005\r\u0014\u0007\u0001\u0016\u0014U\u0010\u0014\u0012\u0010\u000e\u0001@\u0011\u0001\u0001\u0001O@")).append(iOException.getMessage()).toString());
-        }
-        sprdfh sprdfh2 = arg0.cfr_renamed_568().cfr_renamed_8295();
-        sprzeh sprzeh2 = sprdfh2.cfr_renamed_8242();
-        if (sprzeh2.cfr_renamed_8233() instanceof sprctg) {
-            void arg1;
-            sprctg sprctg2 = sprctg.cfr_renamed_23(sprzeh2.cfr_renamed_8233());
-            this.cfr_renamed_9536(sprctg2, (sprrr)arg1);
-            return;
-        }
-        throw new IllegalArgumentException(sprqry.cfr_renamed_9("|Jf\u0005bPpI{F2SwW{C{FsQ{J|\u0005y@k"));
-    }
-
-    public /* synthetic */ sprpak(spryhk arg0, sprrr arg1, sprybk arg2) {
-        this(arg0, arg1);
-    }
+         }
+         }
+         case 1: {
+         com.spire.presentation.packages.sprddm recoveredValue14 = new com.spire.presentation.packages.sprddm((com.spire.presentation.packages.sprlem)((com.spire.presentation.packages.sprwr.spr_u233B_)));
+         ((com.spire.presentation.packages.sprpak)(this)).spr_u2026_ = recoveredValue14;
+         com.spire.presentation.packages.sprfzj recoveredValue16 = new com.spire.presentation.packages.sprfzj((com.spire.presentation.packages.sprctg)(arg0), (com.spire.presentation.packages.sprrr)(arg1));
+         java.security.PublicKey recoveredValue17 = ((com.spire.presentation.packages.sprfzj)(recoveredValue16)).spr_u2447_();
+         java.security.interfaces.ECPublicKey recoveredValue18 = (java.security.interfaces.ECPublicKey)((java.lang.Object)(recoveredValue17));
+         ((com.spire.presentation.packages.sprpak)(this)).spr_u201D_ = recoveredValue18;
+         return;
+         }
+         case 2: {
+         com.spire.presentation.packages.sprddm recoveredValue21 = new com.spire.presentation.packages.sprddm((com.spire.presentation.packages.sprlem)((com.spire.presentation.packages.sprwr.spr_u00B6_)));
+         ((com.spire.presentation.packages.sprpak)(this)).spr_u2026_ = recoveredValue21;
+         com.spire.presentation.packages.sprfzj recoveredValue23 = new com.spire.presentation.packages.sprfzj((com.spire.presentation.packages.sprctg)(arg0), (com.spire.presentation.packages.sprrr)(arg1));
+         java.security.PublicKey recoveredValue24 = ((com.spire.presentation.packages.sprfzj)(recoveredValue23)).spr_u2447_();
+         java.security.interfaces.ECPublicKey recoveredValue25 = (java.security.interfaces.ECPublicKey)((java.lang.Object)(recoveredValue24));
+         ((com.spire.presentation.packages.sprpak)(this)).spr_u201D_ = recoveredValue25;
+         return;
+         }
+         default: {
+         java.lang.IllegalArgumentException recoveredValue29 = new java.lang.IllegalArgumentException((java.lang.String)((com.spire.presentation.packages.sprqbz.spr_u2156__u201C_((java.lang.String)(("\u0000\u000e\u001e\u000e\u001a\u0017\u001b@\u001e\u0005\f@\u0001\u0019\u0005\u0005"))))));
+         throw recoveredValue29;
+         }
+      }
+   }
 }
-

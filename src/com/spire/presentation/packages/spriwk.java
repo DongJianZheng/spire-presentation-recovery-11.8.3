@@ -1,70 +1,55 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
 public class spriwk {
-    private long cfr_renamed_1;
-    private int cfr_renamed_2;
-    private long cfr_renamed_3;
-    private int cfr_renamed_4;
+   private long spr_u2026_;
+   private int spr_u203C_;
+   private long spr_u201D_;
+   private int spr_u2031_;
 
-    public int hashCode() {
-        spriwk spriwk2 = this;
-        return spriwk2.cfr_renamed_4 ^ spriwk2.cfr_renamed_2 ^ (int)this.cfr_renamed_1 ^ (int)(this.cfr_renamed_1 >> 32) ^ (int)this.cfr_renamed_3 ^ (int)(this.cfr_renamed_3 >> 32);
-    }
+   @Override
+   public int hashCode() {
+      return this.spr_u2031_ ^ this.spr_u203C_ ^ (int)this.spr_u2026_ ^ (int)(this.spr_u2026_ >> 32) ^ (int)this.spr_u201D_ ^ (int)(this.spr_u201D_ >> 32);
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public spriwk(int n, int n2) {
-        void arg0;
-        spriwk spriwk2 = this;
-        spriwk2.cfr_renamed_4 = arg0;
-        spriwk2.cfr_renamed_2 = n2;
-    }
+   public spriwk(int i, int j) {
+      this.spr_u2031_ = i;
+      this.spr_u203C_ = j;
+   }
 
-    public boolean equals(Object arg0) {
-        if (!(arg0 instanceof spriwk)) {
+   @Override
+   public boolean equals(Object object) {
+      if (!(object instanceof spriwk)) {
+         return false;
+      } else {
+         spriwk spriwk;
+         if ((spriwk = (spriwk)object).spr_u203C_ != this.spr_u203C_) {
             return false;
-        }
-        spriwk spriwk2 = (spriwk)arg0;
-        if (spriwk2.cfr_renamed_2 != this.cfr_renamed_2) {
+         } else if (spriwk.spr_u2031_ != this.spr_u2031_) {
             return false;
-        }
-        if (spriwk2.cfr_renamed_4 != this.cfr_renamed_4) {
-            return false;
-        }
-        if (spriwk2.cfr_renamed_3 != this.cfr_renamed_3) {
-            return false;
-        }
-        return spriwk2.cfr_renamed_1 == this.cfr_renamed_1;
-    }
+         } else {
+            return spriwk.spr_u201D_ != this.spr_u201D_ ? false : spriwk.spr_u2026_ == this.spr_u2026_;
+         }
+      }
+   }
 
-    public int cfr_renamed_3367() {
-        return this.cfr_renamed_4;
-    }
+   public int spr_u2500__uFE3C_/* $VF was: spr─︼ */() {
+      return this.spr_u2031_;
+   }
 
-    public long cfr_renamed_3368() {
-        return this.cfr_renamed_3;
-    }
+   public long spr_u257C__uFE3B_/* $VF was: spr╼︻ */() {
+      return this.spr_u201D_;
+   }
 
-    public int cfr_renamed_3369() {
-        return this.cfr_renamed_2;
-    }
+   public int spr_u2532__u00AC_/* $VF was: spr┲¬ */() {
+      return this.spr_u203C_;
+   }
 
-    public long cfr_renamed_3370() {
-        return this.cfr_renamed_1;
-    }
+   public long spr_u215E__uFE3B_/* $VF was: spr⅞︻ */() {
+      return this.spr_u2026_;
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public spriwk(long l, long l2) {
-        void arg0;
-        spriwk spriwk2 = this;
-        spriwk2.cfr_renamed_1 = arg0;
-        spriwk2.cfr_renamed_3 = l2;
-    }
+   public spriwk(long i, long j) {
+      this.spr_u2026_ = i;
+      this.spr_u201D_ = j;
+   }
 }
-

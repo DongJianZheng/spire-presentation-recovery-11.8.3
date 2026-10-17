@@ -1,46 +1,30 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.spraxg;
-import com.spire.presentation.packages.sprbg;
-import com.spire.presentation.packages.sprczg;
-import com.spire.presentation.packages.sprie;
-import com.spire.presentation.packages.sprlxg;
-import com.spire.presentation.packages.sprmr;
-import com.spire.presentation.packages.sproam;
-import com.spire.presentation.packages.sprojm;
-import com.spire.presentation.packages.sprrxg;
-import com.spire.presentation.packages.sprtqg;
+public class sprxsg implements sprie {
+   private final spraxg spr_u2031_;
 
-public class sprxsg
-implements sprie {
-    private final spraxg cfr_renamed_4;
+   @Override
+   public spraxg spr_u2516__u2013_/* $VF was: spr┖– */() {
+      return this.spr_u2031_;
+   }
 
-    @Override
-    public spraxg cfr_renamed_7701() {
-        return this.cfr_renamed_4;
-    }
+   public sprxsg(spraxg spraxg) {
+      this.spr_u2031_ = spraxg;
+   }
 
-    public sprxsg(spraxg spraxg2) {
-        this.cfr_renamed_4 = spraxg2;
-    }
+   @Override
+   public sprbg spr_u2579__u2013_/* $VF was: spr╹– */(sprojm sprojm, spraxg spraxg) throws sprtqg {
+      return sprlxg.spr_u2031__u232B_/* $VF was: spr‱⌫ */(sprojm, spraxg);
+   }
 
-    @Override
-    public sprbg cfr_renamed_7567(sprojm arg0, spraxg arg1) throws sprtqg {
-        return sprlxg.cfr_renamed_7953(arg0, arg1);
-    }
+   @Override
+   public sprbg spr_u233C__u00AC_/* $VF was: spr⌼¬ */(boolean i, int j, byte[] abyte) throws sprtqg {
+      sprmr sprmr = sprczg.spr_u233A__u2326_/* $VF was: spr⌺⌦ */(j);
+      return sprrxg.spr_u253A__u232B_/* $VF was: spr┺⌫ */((boolean)i, sprmr, abyte);
+   }
 
-    @Override
-    public sprbg cfr_renamed_7568(boolean arg0, int arg1, byte[] arg2) throws sprtqg {
-        sprmr sprmr2 = sprczg.cfr_renamed_8002(arg1);
-        return sprrxg.cfr_renamed_8001(arg0, sprmr2, arg2);
-    }
-
-    @Override
-    public sprbg cfr_renamed_7570(sproam arg0, spraxg arg1) throws sprtqg {
-        return sprlxg.cfr_renamed_7956(arg0, arg1);
-    }
+   @Override
+   public sprbg spr_u2593__u2013_/* $VF was: spr▓– */(sproam sproam, spraxg spraxg) throws sprtqg {
+      return sprlxg.spr_u2018__u232B_/* $VF was: spr‘⌫ */(sproam, spraxg);
+   }
 }
-

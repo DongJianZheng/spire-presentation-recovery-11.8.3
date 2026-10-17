@@ -1,29 +1,16 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprrzn;
-import com.spire.presentation.packages.sprtea;
-
 @sprtea
-public class spreio
-extends sprrzn {
-    @Override
-    @sprtea
-    public String cfr_renamed_15478() {
-        return this.cfr_renamed_15478();
-    }
+public class spreio extends sprrzn {
+   @sprtea
+   @Override
+   public String spr_u2476__u250E_/* $VF was: spr⑶┎ */() {
+      return this.spr_u2476__u250E_/* $VF was: spr⑶┎ */();
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    @sprtea
-    public spreio(String string, Object object) {
-        void arg0;
-        spreio spreio2 = this;
-        super((String)arg0);
-        spreio2.cfr_renamed_15489(object.toString());
-    }
+   @sprtea
+   public spreio(String s, Object object) {
+      super(s);
+      this.spr_u2511__u00A7_/* $VF was: spr┑§ */(object.toString());
+   }
 }
-

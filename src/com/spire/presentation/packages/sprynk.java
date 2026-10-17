@@ -1,63 +1,62 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprbuy;
-import com.spire.presentation.packages.sprrek;
 import java.io.StringWriter;
 import java.util.Iterator;
 import java.util.Map;
+import java.util.Map.Entry;
 
 public class sprynk {
-    public static String[] cfr_renamed_5248(String[] arg0, String arg1) {
-        String[] stringArray;
-        if (arg0 == null) {
-            String[] stringArray2 = new String[1];
-            stringArray2[0] = arg1;
-            return stringArray2;
-        }
-        int n = arg0.length;
-        String[] stringArray3 = stringArray = new String[n + 1];
-        System.arraycopy(arg0, 0, stringArray3, 0, n);
-        stringArray3[n] = arg1;
-        return stringArray;
-    }
+   public static String[] spr_u2516__u222C_/* $VF was: spr┖∬ */(String[] astring, String s) {
+      if (astring == null) {
+         String[] astring2 = new String[1];
+         boolean flag = true;
+         astring2[0] = s;
+         return astring2;
+      } else {
+         int i;
+         String[] astring3 = new String[(i = astring.length) + 1];
+         boolean flag1 = true;
+         String[] astring1 = astring3;
+         System.arraycopy(astring, 0, astring1, 0, i);
+         astring1[i] = s;
+         return astring1;
+      }
+   }
 
-    public static String cfr_renamed_9747(String arg0, Map<String, String> arg1) {
-        Iterator<Map.Entry<String, String>> iterator;
-        StringWriter stringWriter;
-        StringWriter stringWriter2 = stringWriter = new StringWriter();
-        stringWriter2.write(arg0);
-        stringWriter2.write(32);
-        boolean bl = false;
-        Iterator<Map.Entry<String, String>> iterator2 = iterator = arg1.entrySet().iterator();
-        while (iterator2.hasNext()) {
-            StringWriter stringWriter3;
-            Map.Entry<String, String> entry = iterator.next();
-            if (!bl) {
-                bl = true;
-                stringWriter3 = stringWriter;
-            } else {
-                StringWriter stringWriter4 = stringWriter;
-                stringWriter3 = stringWriter4;
-                stringWriter4.write(44);
-            }
-            stringWriter3.write(entry.getKey());
-            StringWriter stringWriter5 = stringWriter;
-            stringWriter5.write(sprbuy.cfr_renamed_9("O#"));
-            stringWriter5.write(entry.getValue());
-            iterator2 = iterator;
-            stringWriter.write(34);
-        }
-        return stringWriter.toString();
-    }
+   public static String spr_u25A9__u2444_/* $VF was: spr▩⑄ */(String s, Map<String, String> map) {
+      StringWriter stringwriter = new StringWriter();
+      stringwriter.write(s);
+      stringwriter.write(32);
+      boolean flag = false;
+      Iterator iterator;
+      Iterator iterator1 = iterator = map.entrySet().iterator();
 
-    public static Map<String, String> cfr_renamed_9748(String arg0, String arg1) {
-        if ((arg1 = arg1.trim()).startsWith(arg0)) {
-            arg1 = arg1.substring(arg0.length());
-        }
-        return new sprrek(arg1).cfr_renamed_9749();
-    }
+      while (iterator1.hasNext()) {
+         Entry entry = (Entry)iterator.next();
+         StringWriter stringwriter1;
+         if (!flag) {
+            flag = true;
+            stringwriter1 = stringwriter;
+         } else {
+            stringwriter1 = stringwriter;
+            stringwriter.write(44);
+         }
+
+         stringwriter1.write((String)entry.getKey());
+         stringwriter.write(sprbuy.spr_u2156__u201C_/* $VF was: spr⅖“ */("O#"));
+         stringwriter.write((String)entry.getValue());
+         iterator1 = iterator;
+         stringwriter.write(34);
+      }
+
+      return stringwriter.toString();
+   }
+
+   public static Map<String, String> spr_u2542__u2446_/* $VF was: spr╂⑆ */(String s, String s1) {
+      if ((s1 = s1.trim()).startsWith(s)) {
+         s1 = s1.substring(s.length());
+      }
+
+      return new sprrek(s1).spr_u2449__u2446_/* $VF was: spr⑉⑆ */();
+   }
 }
-

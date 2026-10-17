@@ -1,77 +1,58 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
-
-import com.spire.presentation.packages.sprtea;
-import com.spire.presentation.packages.sprwdj;
-import com.spire.presentation.packages.spryae;
 
 @sprtea
 public final class sprfnn {
-    public static final int cfr_renamed_1 = 0;
-    public static final int cfr_renamed_2 = 2;
-    public static final int cfr_renamed_3 = 1;
-    public static final int cfr_renamed_4 = 3;
+   public static final int spr_u2026_ = 0;
+   public static final int spr_u203C_ = 2;
+   public static final int spr_u201D_ = 1;
+   public static final int spr_u2031_ = 3;
 
-    public static int cfr_renamed_5644(String arg0) {
-        if (spryae.cfr_renamed_9("\u000f06-'+\b6+7").equals(arg0)) {
-            return 0;
-        }
-        if (sprwdj.cfr_renamed_9("\u00011&07\u0014<7=").equals(arg0)) {
-            return 1;
-        }
-        if (spryae.cfr_renamed_9("\u001b'/'5\b6+7").equals(arg0)) {
-            return 2;
-        }
-        throw new IllegalArgumentException(sprwdj.cfr_renamed_9("\u000b=5=1$0s\u0012:06\u0014<7=~=?>;}"));
-    }
+   public static int spr_u322B__u20E1__u222F_/* $VF was: spr㈫⃡∯ */(String s) {
+      if (spryae.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u000f06-'+\b6+7").equals(s)) {
+         return 0;
+      } else if (sprwdj.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u00011&07\u0014<7=").equals(s)) {
+         return 1;
+      } else if (spryae.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u001b'/'5\b6+7").equals(s)) {
+         return 2;
+      } else {
+         throw new IllegalArgumentException(sprwdj.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u000b=5=1$0s\u0012:06\u0014<7=~=?>;}"));
+      }
+   }
 
-    private /* synthetic */ sprfnn() {
-    }
+   public static int[] spr_u2551__u00AC_/* $VF was: spr║¬ */() {
+      int[] aint = new int[3];
+      boolean flag = true;
+      aint[0] = 0;
+      aint[1] = 1;
+      aint[2] = 2;
+      return aint;
+   }
 
-    public static int[] cfr_renamed_205() {
-        int[] nArray = new int[3];
-        nArray[0] = 0;
-        nArray[1] = 1;
-        nArray[2] = 2;
-        return nArray;
-    }
+   public static String spr_u253E__u2019_/* $VF was: spr┾’ */(int i) {
+      switch (i) {
+         case 0:
 
-    /*
-     * Enabled aggressive block sorting
-     */
-    public static String cfr_renamed_5544(int arg0) {
-        switch (arg0) {
-            case 0: {
-                return spryae.cfr_renamed_9("\u000f06-'+\b6+7");
-            }
-            case 1: {
-                return sprwdj.cfr_renamed_9("\u00011&07\u0014<7=");
-            }
-            case 2: {
-                return spryae.cfr_renamed_9("\u001b'/'5\b6+7");
-            }
-        }
-        return sprwdj.cfr_renamed_9("\u0006080<)=~\u001f7=;\u00191:0s(22&;}");
-    }
+            return spryae.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u000f06-'+\b6+7");
+         case 1:
+            return sprwdj.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u00011&07\u0014<7=");
+         case 2:
+            return spryae.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u001b'/'5\b6+7");
+         default:
+            return sprwdj.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u0006080<)=~\u001f7=;\u00191:0s(22&;}");
+      }
+   }
 
-    /*
-     * Enabled aggressive block sorting
-     */
-    public static String cfr_renamed_957(int arg0) {
-        switch (arg0) {
-            case 0: {
-                return spryae.cfr_renamed_9("\u000f06-'+\b6+7");
-            }
-            case 1: {
-                return sprwdj.cfr_renamed_9("\u00011&07\u0014<7=");
-            }
-            case 2: {
-                return spryae.cfr_renamed_9("\u001b'/'5\b6+7");
-            }
-        }
-        return sprwdj.cfr_renamed_9("\u0006080<)=~\u001f7=;\u00191:0s(22&;}");
-    }
+   public static String spr_u2243_/* $VF was: spr≃ */(int i) {
+      switch (i) {
+         case 0:
+
+            return spryae.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u000f06-'+\b6+7");
+         case 1:
+            return sprwdj.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u00011&07\u0014<7=");
+         case 2:
+            return spryae.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u001b'/'5\b6+7");
+         default:
+            return sprwdj.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u0006080<)=~\u001f7=;\u00191:0s(22&;}");
+      }
+   }
 }
-

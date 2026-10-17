@@ -1,17 +1,11 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprmsh;
-
 public interface sprci {
-    public String cfr_renamed_2101();
+   String spr_u2543__uFEFF__u2014_/* $VF was: spr╃﻿— */();
 
-    public String cfr_renamed_2109();
+   String spr_u3180__uFEFF__u2014_/* $VF was: sprㆀ﻿— */();
 
-    public String cfr_renamed_2108();
+   String spr_u2539_/* $VF was: spr┹ */();
 
-    public sprmsh cfr_renamed_130();
+   sprmsh spr_u2506__uFEFF__u2014_/* $VF was: spr┆﻿— */();
 }
-

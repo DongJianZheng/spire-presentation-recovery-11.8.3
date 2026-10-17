@@ -1,64 +1,67 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprdfk;
 import java.io.OutputStream;
-import java.security.KeyStore;
+import java.security.KeyStore.LoadStoreParameter;
+import java.security.KeyStore.PasswordProtection;
+import java.security.KeyStore.ProtectionParameter;
 
-public class sprnwj
-implements KeyStore.LoadStoreParameter {
-    private OutputStream cfr_renamed_2;
-    private final KeyStore.ProtectionParameter cfr_renamed_3;
-    private final sprdfk cfr_renamed_4;
+/** @deprecated */
+public class sprnwj implements LoadStoreParameter {
+   private OutputStream spr_u203C_;
+   private final ProtectionParameter spr_u201D_;
+   private final sprdfk spr_u2031_;
 
-    public sprnwj(OutputStream arg0, sprdfk arg1, char[] arg2) {
-        this(arg0, arg1, new KeyStore.PasswordProtection(arg2));
-    }
+   public sprnwj(OutputStream outputstream, sprdfk sprdfk, char[] achar) {
+      this(outputstream, sprdfk, new PasswordProtection(achar));
+   }
 
-    public OutputStream cfr_renamed_470() {
-        return this.cfr_renamed_2;
-    }
+   public OutputStream spr_u233C_/* $VF was: spr⌼ */() {
+      return this.spr_u203C_;
+   }
 
-    public sprdfk cfr_renamed_9289() {
-        return this.cfr_renamed_4;
-    }
+   public sprdfk spr_u2023__u2444_/* $VF was: spr‣⑄ */() {
+      return this.spr_u2031_;
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprnwj(OutputStream outputStream, sprdfk sprdfk2, KeyStore.ProtectionParameter protectionParameter) {
-        void arg1;
-        void arg0;
-        sprnwj sprnwj2 = this;
-        this.cfr_renamed_2 = arg0;
-        sprnwj2.cfr_renamed_4 = arg1;
-        sprnwj2.cfr_renamed_3 = protectionParameter;
-    }
+   public sprnwj(OutputStream outputstream, sprdfk sprdfk, ProtectionParameter protectionparameter) {
+      this.spr_u203C_ = outputstream;
+      this.spr_u2031_ = sprdfk;
+      this.spr_u201D_ = protectionparameter;
+   }
 
-    @Override
-    public KeyStore.ProtectionParameter getProtectionParameter() {
-        return this.cfr_renamed_3;
-    }
+   @Override
+   public ProtectionParameter getProtectionParameter() {
+      return this.spr_u201D_;
+   }
 
-    public static String cfr_renamed_9(String s) {
-        int n = s.length();
-        int n2 = n - 1;
-        char[] cArray = new char[n];
-        int n3 = 4 << 4 ^ (3 << 2 ^ 1);
-        int cfr_ignored_0 = 3 << 3 ^ 3;
-        int n4 = n2;
-        int n5 = 2 << 3 ^ 3;
-        while (n4 >= 0) {
-            int n6 = n2--;
-            cArray[n6] = (char)(s.charAt(n6) ^ n5);
-            if (n2 < 0) break;
-            int n7 = n2--;
-            cArray[n7] = (char)(s.charAt(n7) ^ n3);
-            n4 = n2;
-        }
-        return new String(cArray);
-    }
+   public static String spr_u2156__u201C_/* $VF was: spr⅖“ */(String s) {
+      int k1 = 2 << 3 ^ 3;
+      int l1 = 3 << 3 ^ 3;
+      int i2 = 4 << 4 ^ 3 << 2 ^ 1;
+      int j2 = s.length();
+      char[] achar1 = new char[j2];
+      boolean flag = true;
+      int j;
+      int i1 = j = j2 - 1;
+      char[] achar = achar1;
+      int k = i2;
+      int l = i1;
+      int i = k1;
+
+      while (l >= 0) {
+         l1 = j;
+         int j1 = s.charAt(j);
+         j--;
+         achar[l1] = (char)(j1 ^ i);
+         if (j < 0) {
+            break;
+         }
+
+         j1 = j--;
+         achar[j1] = (char)(s.charAt(j1) ^ k);
+         l = j;
+      }
+
+      return new String(achar);
+   }
 }
-

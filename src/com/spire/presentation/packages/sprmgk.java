@@ -1,75 +1,59 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprbj;
-import com.spire.presentation.packages.sprbyk;
-import com.spire.presentation.packages.sprnuk;
-import com.spire.presentation.packages.sprrkaa;
-import com.spire.presentation.packages.sprsmk;
-import com.spire.presentation.packages.spruzo;
-import com.spire.presentation.packages.sprvm;
-import com.spire.presentation.packages.sprybl;
-import com.spire.presentation.packages.sprznk;
+public class sprmgk implements sprvm {
+   private sprnuk spr_u2026_;
+   private boolean spr_u203C_;
+   private final sprznk spr_u201D_ = new sprznk(null);
+   private sprbyk spr_u2031_;
 
-public class sprmgk
-implements sprvm {
-    private sprnuk cfr_renamed_1;
-    private boolean cfr_renamed_2;
-    private final sprznk cfr_renamed_3;
-    private sprbyk cfr_renamed_4;
+   @Override
+   public void spr_u2504_/* $VF was: spr┄ */() {
+      this.spr_u201D_.reset();
+   }
 
-    @Override
-    public void cfr_renamed_41() {
-        this.cfr_renamed_3.reset();
-    }
+   @Override
+   public boolean spr_u2505_/* $VF was: spr┅ */(byte[] abyte) {
+      if (!this.spr_u203C_ && null != this.spr_u2026_) {
+         return this.spr_u201D_.spr_u2527__u2444_/* $VF was: spr┧⑄ */(this.spr_u2026_, abyte);
+      } else {
+         throw new IllegalStateException(
+            sprrkaa.spr_u2156__u201C_/* $VF was: spr⅖“ */("}O\n\u001e\r\u001a\u0001xQLVNJ\u000bVDL\u000bQEQ_QJTBKN\\\u000b^DJ\u000bNNJB^B[JLBWE")
+         );
+      }
+   }
 
-    @Override
-    public boolean cfr_renamed_1328(byte[] arg0) {
-        if (this.cfr_renamed_2 || null == this.cfr_renamed_1) {
-            throw new IllegalStateException(sprrkaa.cfr_renamed_9("}O\n\u001e\r\u001a\u0001xQLVNJ\u000bVDL\u000bQEQ_QJTBKN\\\u000b^DJ\u000bNNJB^B[JLBWE"));
-        }
-        sprmgk sprmgk2 = this;
-        return sprmgk2.cfr_renamed_3.cfr_renamed_9940(sprmgk2.cfr_renamed_1, arg0);
-    }
+   @Override
+   public void spr_u244A_/* $VF was: spr⑊ */(byte i) {
+      this.spr_u201D_.write(i);
+   }
 
-    @Override
-    public void cfr_renamed_1221(byte arg0) {
-        this.cfr_renamed_3.write(arg0);
-    }
+   @Override
+   public void spr_u2449_/* $VF was: spr⑉ */(byte[] abyte, int i, int j) {
+      this.spr_u201D_.write(abyte, i, j);
+   }
 
-    @Override
-    public void cfr_renamed_1197(byte[] arg0, int arg1, int arg2) {
-        this.cfr_renamed_3.write(arg0, arg1, arg2);
-    }
+   @Override
+   public byte[] spr_u2511_/* $VF was: spr┑ */() {
+      if (this.spr_u203C_ && null != this.spr_u2031_) {
+         return this.spr_u201D_.spr_u251C__u2444_/* $VF was: spr├⑄ */(this.spr_u2031_);
+      } else {
+         throw new IllegalStateException(
+            spruzo.spr_u2156__u201C_/* $VF was: spr⅖“ */("PV'\u0007 \u0003,a|U{Wg\u0012{]a\u0012|\\|F|Sy[fWq\u0012s]g\u0012f[r\\tF`@p\u0012rW{WgSa[z\\;")
+         );
+      }
+   }
 
-    public sprmgk() {
-        sprmgk sprmgk2 = this;
-        sprmgk2.cfr_renamed_3 = new sprznk(null);
-    }
+   @Override
+   public void spr_u25A8__uFEFF__u2014_/* $VF was: spr▨﻿— */(boolean i, sprbj sprbj) {
+      if (this.spr_u203C_ = (boolean)i) {
+         this.spr_u2031_ = (sprbyk)sprbj;
+         this.spr_u2026_ = null;
+      } else {
+         this.spr_u2031_ = null;
+         this.spr_u2026_ = (sprnuk)sprbj;
+      }
 
-    @Override
-    public byte[] cfr_renamed_1329() {
-        if (!this.cfr_renamed_2 || null == this.cfr_renamed_4) {
-            throw new IllegalStateException(spruzo.cfr_renamed_9("PV'\u0007 \u0003,a|U{Wg\u0012{]a\u0012|\\|F|Sy[fWq\u0012s]g\u0012f[r\\tF`@p\u0012rW{WgSa[z\\;"));
-        }
-        sprmgk sprmgk2 = this;
-        return sprmgk2.cfr_renamed_3.cfr_renamed_9941(sprmgk2.cfr_renamed_4);
-    }
-
-    @Override
-    public void cfr_renamed_5535(boolean arg0, sprbj arg1) {
-        this.cfr_renamed_2 = arg0;
-        if (this.cfr_renamed_2) {
-            this.cfr_renamed_4 = (sprbyk)arg1;
-            this.cfr_renamed_1 = null;
-        } else {
-            this.cfr_renamed_4 = null;
-            this.cfr_renamed_1 = (sprnuk)arg1;
-        }
-        sprybl.cfr_renamed_9170(sprsmk.cfr_renamed_9914("Ed25519", 128, arg1, arg0));
-        this.cfr_renamed_41();
-    }
+      sprybl.spr_u322C__u20DD__u246B_/* $VF was: spr㈬⃝⑫ */(sprsmk.spr_u233E__u2446_/* $VF was: spr⌾⑆ */("Ed25519", 128, sprbj, (boolean)i));
+      this.spr_u2504_/* $VF was: spr┄ */();
+   }
 }
-

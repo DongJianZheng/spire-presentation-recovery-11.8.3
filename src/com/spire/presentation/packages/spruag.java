@@ -1,63 +1,53 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprbxf;
-import com.spire.presentation.packages.sprjn;
-import com.spire.presentation.packages.sprlyf;
-import com.spire.presentation.packages.sprutf;
 import java.io.IOException;
 
-public class spruag
-implements sprjn {
-    private final sprlyf cfr_renamed_3;
-    private final sprbxf cfr_renamed_4;
+public class spruag implements sprjn {
+   private final sprlyf spr_u201D_;
+   private final sprbxf spr_u2031_;
 
-    @Override
-    public byte[] cfr_renamed_91() throws IOException {
-        return sprutf.cfr_renamed_5939().cfr_renamed_6450(this.cfr_renamed_3.cfr_renamed_91()).cfr_renamed_6450(this.cfr_renamed_4.cfr_renamed_91()).cfr_renamed_1451();
-    }
+   @Override
+   public byte[] spr_u2018_/* $VF was: spr‘ */() throws IOException {
+      return sprutf.spr_u215D__u224B_/* $VF was: spr⅝≋ */()
+         .spr_u215C__u224B_/* $VF was: spr⅜≋ */(this.spr_u201D_.spr_u2018_/* $VF was: spr‘ */())
+         .spr_u215C__u224B_/* $VF was: spr⅜≋ */(this.spr_u2031_.spr_u2018_/* $VF was: spr‘ */())
+         .spr_u2535__u2013_/* $VF was: spr┵– */();
+   }
 
-    public boolean equals(Object arg0) {
-        if (this == arg0) {
-            return true;
-        }
-        if (arg0 == null || this.getClass() != arg0.getClass()) {
+   @Override
+   public boolean equals(Object object) {
+      if (this == object) {
+         return true;
+      }
+
+      if (object != null && this.getClass() == object.getClass()) {
+         spruag spruag = (spruag)object;
+         if (this.spr_u201D_ != null ? this.spr_u201D_.equals(spruag.spr_u201D_) : spruag.spr_u201D_ == null) {
+            return this.spr_u2031_ != null ? this.spr_u2031_.equals(spruag.spr_u2031_) : spruag.spr_u2031_ == null;
+         } else {
             return false;
-        }
-        spruag spruag2 = (spruag)arg0;
-        if (this.cfr_renamed_3 != null ? !this.cfr_renamed_3.equals(spruag2.cfr_renamed_3) : spruag2.cfr_renamed_3 != null) {
-            return false;
-        }
-        if (this.cfr_renamed_4 != null) {
-            return this.cfr_renamed_4.equals(spruag2.cfr_renamed_4);
-        }
-        return spruag2.cfr_renamed_4 == null;
-    }
+         }
+      } else {
+         return false;
+      }
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public spruag(sprlyf sprlyf2, sprbxf sprbxf2) {
-        void arg0;
-        spruag spruag2 = this;
-        spruag2.cfr_renamed_3 = arg0;
-        spruag2.cfr_renamed_4 = sprbxf2;
-    }
+   public spruag(sprlyf sprlyf, sprbxf sprbxf) {
+      this.spr_u201D_ = sprlyf;
+      this.spr_u2031_ = sprbxf;
+   }
 
-    public int hashCode() {
-        int n = this.cfr_renamed_3 != null ? this.cfr_renamed_3.hashCode() : 0;
-        n = 31 * n + (this.cfr_renamed_4 != null ? this.cfr_renamed_4.hashCode() : 0);
-        return n;
-    }
+   @Override
+   public int hashCode() {
+      int i = this.spr_u201D_ != null ? this.spr_u201D_.hashCode() : 0;
+      return 31 * i + (this.spr_u2031_ != null ? this.spr_u2031_.hashCode() : 0);
+   }
 
-    public sprbxf cfr_renamed_1157() {
-        return this.cfr_renamed_4;
-    }
+   public sprbxf spr_u2157_/* $VF was: spr⅗ */() {
+      return this.spr_u2031_;
+   }
 
-    public sprlyf cfr_renamed_79() {
-        return this.cfr_renamed_3;
-    }
+   public sprlyf spr_u2046_/* $VF was: spr⁆ */() {
+      return this.spr_u201D_;
+   }
 }
-

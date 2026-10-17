@@ -1,53 +1,42 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprbgk;
-import com.spire.presentation.packages.sprbj;
-import com.spire.presentation.packages.sprgm;
-import com.spire.presentation.packages.sprrtf;
-import com.spire.presentation.packages.sprsbg;
-import com.spire.presentation.packages.sprxvf;
-import com.spire.presentation.packages.sprybl;
 import java.security.SecureRandom;
 
-public class sprmvf
-implements sprgm {
-    private SecureRandom cfr_renamed_2;
-    private sprxvf cfr_renamed_3;
-    private sprsbg cfr_renamed_4;
+public class sprmvf implements sprgm {
+   private SecureRandom spr_u203C_;
+   private sprxvf spr_u201D_;
+   private sprsbg spr_u2031_;
 
-    @Override
-    public byte[] cfr_renamed_125(byte[] arg0) {
-        sprrtf sprrtf2;
-        sprrtf sprrtf3 = sprrtf2 = this.cfr_renamed_4.cfr_renamed_284().cfr_renamed_143();
-        sprrtf sprrtf4 = sprrtf2;
-        int n = sprrtf3.cfr_renamed_1197 + (sprrtf3.cfr_renamed_1329 - 1) * (sprrtf4.cfr_renamed_1197 - sprrtf4.cfr_renamed_1472) + 7 >>> 3;
-        byte[] byArray = new byte[arg0.length + n];
-        System.arraycopy(arg0, 0, byArray, n, arg0.length);
-        sprrtf2.cfr_renamed_6702(this.cfr_renamed_2, byArray, arg0, 0, arg0.length, this.cfr_renamed_4.cfr_renamed_4);
-        return byArray;
-    }
+   @Override
+   public byte[] spr_u2476_/* $VF was: spr⑶ */(byte[] abyte) {
+      sprrtf sprrtf = this.spr_u2031_.spr_u25D1_/* $VF was: spr◑ */().spr_u2541__u201C_/* $VF was: spr╁“ */();
+      int i = sprrtf.spr_u2449_ + (sprrtf.spr_u2511_ - 1) * (sprrtf.spr_u2449_ - sprrtf.spr_u2444_) + 7 >>> 3;
+      byte[] abyte2 = new byte[abyte.length + i];
+      boolean flag = true;
+      byte[] abyte1 = abyte2;
+      System.arraycopy(abyte, 0, abyte1, i, abyte.length);
+      sprrtf.spr_u2584__u224C_/* $VF was: spr▄≌ */(this.spr_u203C_, abyte1, abyte, 0, abyte.length, this.spr_u2031_.spr_u2031_);
+      return abyte1;
+   }
 
-    @Override
-    public boolean cfr_renamed_129(byte[] arg0, byte[] arg1) {
-        return this.cfr_renamed_3.cfr_renamed_284().cfr_renamed_143().cfr_renamed_6253(this.cfr_renamed_3.cfr_renamed_6703(), arg0, arg1) != 0;
-    }
+   @Override
+   public boolean spr_u2506_/* $VF was: spr┆ */(byte[] abyte, byte[] abyte1) {
+      return this.spr_u201D_.spr_u25D1_/* $VF was: spr◑ */().spr_u2541__u201C_/* $VF was: spr╁“ */().spr_u25CF__u2243_/* $VF was: spr●≃ */(this.spr_u201D_.spr_u250D__u2247_/* $VF was: spr┍≇ */(), abyte, abyte1)
+         != 0;
+   }
 
-    @Override
-    public void cfr_renamed_5535(boolean arg0, sprbj arg1) {
-        if (arg0) {
-            if (arg1 instanceof sprbgk) {
-                this.cfr_renamed_4 = (sprsbg)((sprbgk)arg1).cfr_renamed_284();
-                this.cfr_renamed_2 = ((sprbgk)arg1).cfr_renamed_1295();
-                return;
-            }
-            this.cfr_renamed_4 = (sprsbg)arg1;
-            this.cfr_renamed_2 = sprybl.cfr_renamed_2794();
-            return;
-        }
-        this.cfr_renamed_3 = (sprxvf)arg1;
-    }
+   @Override
+   public void spr_u25A8__uFEFF__u2014_/* $VF was: spr▨﻿— */(boolean i, sprbj sprbj) {
+      if (i) {
+         if (sprbj instanceof sprbgk) {
+            this.spr_u2031_ = (sprsbg)((sprbgk)sprbj).spr_u25D1_/* $VF was: spr◑ */();
+            this.spr_u203C_ = ((sprbgk)sprbj).spr_u257D__u2046_/* $VF was: spr╽⁆ */();
+         } else {
+            this.spr_u2031_ = (sprsbg)sprbj;
+            this.spr_u203C_ = sprybl.spr_u21C6__uFEFF__u2014_/* $VF was: spr⇆﻿— */();
+         }
+      } else {
+         this.spr_u201D_ = (sprxvf)sprbj;
+      }
+   }
 }
-

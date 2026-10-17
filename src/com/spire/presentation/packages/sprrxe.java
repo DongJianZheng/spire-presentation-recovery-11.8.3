@@ -1,126 +1,80 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprbj;
-import com.spire.presentation.packages.sprhyf;
-import com.spire.presentation.packages.sprlem;
-import com.spire.presentation.packages.sprndz;
-import com.spire.presentation.packages.sproze;
-import com.spire.presentation.packages.sprref;
-import com.spire.presentation.packages.sprrif;
-import com.spire.presentation.packages.sprssa;
-import com.spire.presentation.packages.sprvhm;
-import com.spire.presentation.packages.sprvif;
-import com.spire.presentation.packages.sprzj;
 import java.io.IOException;
-import java.io.ObjectInputStream;
-import java.io.ObjectOutputStream;
 import java.security.PublicKey;
 
-public class sprrxe
-implements PublicKey,
-sprzj {
-    private transient sprlem cfr_renamed_2;
-    private transient sprvif cfr_renamed_3;
-    private static final long cfr_renamed_4 = 3230324130542413475L;
+public class sprrxe implements PublicKey, sprzj {
+   private transient sprlem spr_u203C_;
+   private transient sprvif spr_u201D_;
+   private static final long spr_u2031_ = 3230324130542413475L;
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprrxe(sprlem sprlem2, sprvif sprvif2) {
-        void arg0;
-        sprrxe sprrxe2 = this;
-        sprrxe2.cfr_renamed_2 = arg0;
-        sprrxe2.cfr_renamed_3 = sprvif2;
-    }
+   private void spr_u258D__u222F_(sprvhm input) throws IOException {
+      this.spr_u201D_ = (sprvif)sprhyf.spr_u2536__u222F_(input);
+      this.spr_u203C_ = sprref.spr_u00A9__u2242_(this.spr_u201D_.spr_u2579__uFEFF__u2014_());
+   }
 
-    public sprrxe(sprvhm sprvhm2) throws IOException {
-        sprrxe sprrxe2 = this;
-        sprrxe2.cfr_renamed_5659(sprvhm2);
-    }
+   public sprrxe(sprlem sprlem, sprvif sprvif) {
+      this.spr_u203C_ = sprlem;
+      this.spr_u201D_ = sprvif;
+   }
 
-    public int hashCode() {
-        return this.cfr_renamed_2.hashCode() + 37 * sproze.cfr_renamed_95(this.cfr_renamed_3.cfr_renamed_954());
-    }
+   public sprrxe(sprvhm sprvhm) throws IOException {
+      this.spr_u258D__u222F_/* $VF was: spr▍∯ */(sprvhm);
+   }
 
-    private /* synthetic */ void cfr_renamed_5659(sprvhm arg0) throws IOException {
-        this.cfr_renamed_3 = (sprvif)sprhyf.cfr_renamed_5660(arg0);
-        this.cfr_renamed_2 = sprref.cfr_renamed_5655(this.cfr_renamed_3.cfr_renamed_3234());
-    }
+   @Override
+   public int hashCode() {
+      return this.spr_u203C_.hashCode() + 37 * sproze.spr_u06E9__u2021_/* $VF was: spr۩‡ */(this.spr_u201D_.spr_u21C7_/* $VF was: spr⇇ */());
+   }
 
-    @Override
-    public String getFormat() {
-        return sprndz.cfr_renamed_9("us\u0018m\u0014");
-    }
+   @Override
+   public String getFormat() {
+      return sprndz.spr_u2156__u201C_/* $VF was: spr⅖“ */("us\u0018m\u0014");
+   }
 
-    @Override
-    public int cfr_renamed_1134() {
-        return this.cfr_renamed_3.cfr_renamed_284().cfr_renamed_1134();
-    }
+   @Override
+   public int spr_u322E__u20DE__uFEFF__u2014_/* $VF was: spr㈮⃞﻿— */() {
+      return this.spr_u201D_.spr_u25D1_/* $VF was: spr◑ */().spr_u322E__u20DE__uFEFF__u2014_/* $VF was: spr㈮⃞﻿— */();
+   }
 
-    private /* synthetic */ void cfr_renamed_2290(ObjectInputStream arg0) throws IOException, ClassNotFoundException {
-        ObjectInputStream objectInputStream = arg0;
-        objectInputStream.defaultReadObject();
-        byte[] byArray = (byte[])objectInputStream.readObject();
-        this.cfr_renamed_5659(sprvhm.cfr_renamed_23(byArray));
-    }
+   @Override
+   public int spr_u2525__uFEFF__u2014_/* $VF was: spr┥﻿— */() {
+      return this.spr_u201D_.spr_u25D1_/* $VF was: spr◑ */().spr_u2525__uFEFF__u2014_/* $VF was: spr┥﻿— */();
+   }
 
-    @Override
-    public int cfr_renamed_1452() {
-        return this.cfr_renamed_3.cfr_renamed_284().cfr_renamed_1452();
-    }
+   public sprbj spr_u322D__u20DF__u222E_/* $VF was: spr㈭⃟∮ */() {
+      return this.spr_u201D_;
+   }
 
-    public sprbj cfr_renamed_5650() {
-        return this.cfr_renamed_3;
-    }
+   @Override
+   public final String getAlgorithm() {
+      return sprssa.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u0002\r\t\u0013\u0017\u0014");
+   }
 
-    @Override
-    public final String getAlgorithm() {
-        return sprssa.cfr_renamed_9("\u0002\r\t\u0013\u0017\u0014");
-    }
+   @Override
+   public String spr_u2579__uFEFF__u2014_/* $VF was: spr╹﻿— */() {
+      return sprref.spr_u00AC__u2242_/* $VF was: spr¬≂ */(this.spr_u203C_);
+   }
 
-    @Override
-    public String cfr_renamed_3234() {
-        return sprref.cfr_renamed_5656(this.cfr_renamed_2);
-    }
+   @Override
+   public boolean equals(Object object) {
+      if (object == this) {
+         return true;
+      } else if (object instanceof sprrxe) {
+         sprrxe sprrxe = (sprrxe)object;
+         return this.spr_u203C_.spr_u2327__u222E_/* $VF was: spr⌧∮ */(sprrxe.spr_u203C_)
+            && sproze.spr_u2520__u201D_/* $VF was: spr┠” */(this.spr_u201D_.spr_u21C7_/* $VF was: spr⇇ */(), sprrxe.spr_u201D_.spr_u21C7_/* $VF was: spr⇇ */());
+      } else {
+         return false;
+      }
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    private /* synthetic */ void cfr_renamed_2291(ObjectOutputStream objectOutputStream) throws IOException {
-        void arg0;
-        void v0 = arg0;
-        v0.defaultWriteObject();
-        v0.writeObject(this.getEncoded());
-    }
-
-    public boolean equals(Object arg0) {
-        if (arg0 == this) {
-            return true;
-        }
-        if (arg0 instanceof sprrxe) {
-            sprrxe sprrxe2 = (sprrxe)arg0;
-            return this.cfr_renamed_2.cfr_renamed_5078(sprrxe2.cfr_renamed_2) && sproze.cfr_renamed_92(this.cfr_renamed_3.cfr_renamed_954(), sprrxe2.cfr_renamed_3.cfr_renamed_954());
-        }
-        return false;
-    }
-
-    /*
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    @Override
-    public byte[] getEncoded() {
-        try {
-            sprvhm sprvhm2 = sprrif.cfr_renamed_5658(this.cfr_renamed_3);
-            return sprvhm2.cfr_renamed_91();
-        }
-        catch (IOException iOException) {
-            return null;
-        }
-    }
+   @Override
+   public byte[] getEncoded() {
+      try {
+         return sprrif.spr_u2535__u222F_/* $VF was: spr┵∯ */(this.spr_u201D_).spr_u2018_/* $VF was: spr‘ */();
+      } catch (IOException ioexception) {
+         return null;
+      }
+   }
 }
-

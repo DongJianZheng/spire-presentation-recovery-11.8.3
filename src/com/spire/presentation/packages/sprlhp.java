@@ -1,26 +1,17 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprncp;
-import com.spire.presentation.packages.sprtea;
-import com.spire.presentation.packages.sprzsp;
-
 @sprtea
-public class sprlhp
-extends sprncp {
-    private static sprzsp cfr_renamed_4 = new sprzsp();
+public class sprlhp extends sprncp {
+   private static sprzsp spr_u2031_ = new sprzsp();
 
-    public sprlhp() {
-        super(cfr_renamed_4);
-    }
+   public sprlhp() {
+      super(spr_u2031_);
+   }
 
-    static {
-        cfr_renamed_4.cfr_renamed_825(61623, 8226);
-        cfr_renamed_4.cfr_renamed_825(0, 32);
-        cfr_renamed_4.cfr_renamed_825(8899, 8746);
-        cfr_renamed_4.cfr_renamed_825(8901, 8729);
-    }
+   static {
+      spr_u2031_.spr_u257D__u2020_/* $VF was: spr╽† */(61623, 8226);
+      spr_u2031_.spr_u257D__u2020_/* $VF was: spr╽† */(0, 32);
+      spr_u2031_.spr_u257D__u2020_/* $VF was: spr╽† */(8899, 8746);
+      spr_u2031_.spr_u257D__u2020_/* $VF was: spr╽† */(8901, 8729);
+   }
 }
-

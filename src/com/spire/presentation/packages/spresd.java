@@ -1,9 +1,8 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
+
 import com.spire.presentation.packages.sprbod;
+import com.spire.presentation.packages.sprcyd;
 import com.spire.presentation.packages.sprepd;
 import com.spire.presentation.packages.spreqd;
 import com.spire.presentation.packages.spreyd;
@@ -20,77 +19,60 @@ import java.security.cert.CertificateEncodingException;
 import java.security.cert.X509Certificate;
 
 public class spresd {
-    private sprn cfr_renamed_1;
-    private spreqd cfr_renamed_2;
-    private sprn cfr_renamed_3;
-    private boolean cfr_renamed_4;
+   private sprn spr_u2026_;
+   private spreqd spr_u203C_ = new spreqd(this, null);
+   private sprn spr_u201D_;
+   private boolean spr_u2031_;
 
-    /*
-     * WARNING - void declaration
-     */
-    public spresd cfr_renamed_1498(Provider provider) throws sprfya {
-        void arg0;
-        this.cfr_renamed_2 = new sprepd(this, (Provider)arg0);
-        return this;
-    }
+   public spresd spr_u3180__u2042_/* $VF was: sprㆀ⁂ */(Provider provider) throws sprfya {
+      this.spr_u203C_ = new sprepd(this, provider);
+      return this;
+   }
 
-    public spresd() throws sprfya {
-        spresd spresd2 = this;
-        this.cfr_renamed_2 = new spreqd(this, null);
-    }
+   public spresd() throws sprfya {
+   }
 
-    private /* synthetic */ sprkzd cfr_renamed_4076() throws sprfya {
-        sprkzd sprkzd2 = new sprkzd(this.cfr_renamed_2.cfr_renamed_4073());
-        sprkzd sprkzd3 = sprkzd2.cfr_renamed_3977(this.cfr_renamed_4);
+   public spresd spr_u2536__u21A1_/* $VF was: spr┶↡ */(boolean i) {
+      this.spr_u2031_ = (boolean)i;
+      return this;
+   }
+
+   public spresd spr_u257E__u21A1_/* $VF was: spr╾↡ */(sprvte sprvte) {
+      this.spr_u2026_ = new sprqqd(sprvte);
+      return this;
+   }
+
+   public sprbod spr_u2589__u21A1_/* $VF was: spr▉↡ */(String s, PrivateKey privatekey, byte[] abyte) throws sprfya, CertificateEncodingException {
+      sprqa sprqa = this.spr_u203C_.spr_u2554__u21A1_/* $VF was: spr╔↡ */(s, privatekey);
+      return this.spr_u25A0__u21A0_/* $VF was: spr■↠ */().spr_u257D__u21A0_/* $VF was: spr╽↠ */(sprqa, abyte);
+   }
+
+   public spresd spr_u2523__u21A0_/* $VF was: spr┣↠ */(sprn sprn) {
+      this.spr_u201D_ = sprn;
+      return this;
+   }
+
+   public spresd spr_u253B__u2042_/* $VF was: spr┻⁂ */(String s) throws sprfya {
+      this.spr_u203C_ = new sprgod(this, s);
+      return this;
+   }
+
+   public spresd spr_u2513__u21A0_/* $VF was: spr┓↠ */(sprn sprn) {
+      this.spr_u2026_ = sprn;
+      return this;
+   }
+
+   public sprbod spr_u258B__u21A1_/* $VF was: spr▋↡ */(String s, PrivateKey privatekey, X509Certificate x509certificate) throws sprfya, CertificateEncodingException {
+      sprqa sprqa = this.spr_u203C_.spr_u2554__u21A1_/* $VF was: spr╔↡ */(s, privatekey);
+      return this.spr_u25A0__u21A0_/* $VF was: spr■↠ */().spr_uFE3C__u21A0_/* $VF was: spr︼↠ */(sprqa, new spreyd(x509certificate));
+   }
+
+   private /* synthetic */ sprkzd spr_u25A0__u21A0_() throws sprfya {
+        sprkzd sprkzd2 = new sprkzd(this.spr_u203C_.spr_u2449__u21A0_());
+        sprkzd sprkzd3 = sprkzd2.spr_u2536__u21A1_(this.spr_u2031_);
         sprkzd sprkzd4 = sprkzd2;
-        sprkzd2.cfr_renamed_3979(this.cfr_renamed_1);
-        sprkzd4.cfr_renamed_3980(this.cfr_renamed_3);
+        sprkzd2.spr_u2513__u21A0_(this.spr_u2026_);
+        sprkzd4.spr_u2523__u21A0_(this.spr_u201D_);
         return sprkzd4;
     }
-
-    public spresd cfr_renamed_3977(boolean arg0) {
-        this.cfr_renamed_4 = arg0;
-        return this;
-    }
-
-    /*
-     * WARNING - void declaration
-     */
-    public spresd cfr_renamed_4077(sprvte sprvte2) {
-        void arg0;
-        this.cfr_renamed_1 = new sprqqd((sprvte)arg0);
-        return this;
-    }
-
-    public sprbod cfr_renamed_4078(String arg0, PrivateKey arg1, byte[] arg2) throws sprfya, CertificateEncodingException {
-        spresd spresd2 = this;
-        sprqa sprqa2 = spresd2.cfr_renamed_2.cfr_renamed_4079(arg0, arg1);
-        return spresd2.cfr_renamed_4076().cfr_renamed_3983(sprqa2, arg2);
-    }
-
-    public spresd cfr_renamed_3980(sprn arg0) {
-        this.cfr_renamed_3 = arg0;
-        return this;
-    }
-
-    /*
-     * WARNING - void declaration
-     */
-    public spresd cfr_renamed_1499(String string) throws sprfya {
-        void arg0;
-        this.cfr_renamed_2 = new sprgod(this, (String)arg0);
-        return this;
-    }
-
-    public spresd cfr_renamed_3979(sprn arg0) {
-        this.cfr_renamed_1 = arg0;
-        return this;
-    }
-
-    public sprbod cfr_renamed_4080(String arg0, PrivateKey arg1, X509Certificate arg2) throws sprfya, CertificateEncodingException {
-        sprqa sprqa2;
-        spresd spresd2 = this;
-        return spresd2.cfr_renamed_4076().cfr_renamed_3981(sprqa2 = spresd2.cfr_renamed_2.cfr_renamed_4079(arg0, arg1), new spreyd(arg2));
-    }
 }
-

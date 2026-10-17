@@ -1,13 +1,9 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
 import javax.net.ssl.SSLSocketFactory;
 
 public interface sprsy {
-    public SSLSocketFactory cfr_renamed_9709() throws Exception;
+   SSLSocketFactory spr_u322F__u20E0__u2013_/* $VF was: spr㈯⃠– */() throws Exception;
 
-    public boolean cfr_renamed_9710();
+   boolean spr_u2019__u2013_/* $VF was: spr’– */();
 }
-

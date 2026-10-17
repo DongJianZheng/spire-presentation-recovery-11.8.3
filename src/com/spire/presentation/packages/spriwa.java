@@ -1,19 +1,15 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
 public class spriwa {
-    public static Integer cfr_renamed_279(int arg0) {
-        return arg0;
-    }
+   public static Integer spr_u2449__u201D_/* $VF was: spr⑉” */(int i) {
+      return i;
+   }
 
-    public static int cfr_renamed_493(int arg0, int arg1) {
-        return Integer.rotateRight(arg0, arg1);
-    }
+   public static int spr_u2550__u201D_/* $VF was: spr═” */(int i, int j) {
+      return Integer.rotateRight(i, j);
+   }
 
-    public static int cfr_renamed_494(int arg0, int arg1) {
-        return Integer.rotateLeft(arg0, arg1);
-    }
+   public static int spr_u00AE__u2021_/* $VF was: spr®‡ */(int i, int j) {
+      return Integer.rotateLeft(i, j);
+   }
 }
-

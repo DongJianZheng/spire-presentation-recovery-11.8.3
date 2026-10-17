@@ -1,46 +1,30 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprije;
-
 public class spreya {
-    private sprije cfr_renamed_3;
-    private Object cfr_renamed_4;
+   private sprije spr_u201D_;
+   private Object spr_u2031_;
 
-    /*
-     * WARNING - void declaration
-     */
-    public spreya(sprije sprije2, byte[] byArray) {
-        void arg0;
-        spreya spreya2 = this;
-        spreya2.cfr_renamed_3 = arg0;
-        spreya2.cfr_renamed_4 = byArray;
-    }
+   public spreya(sprije sprije, byte[] abyte) {
+      this.spr_u201D_ = sprije;
+      this.spr_u2031_ = abyte;
+   }
 
-    public sprije cfr_renamed_615() {
-        return this.cfr_renamed_3;
-    }
+   public sprije spr_u250C_/* $VF was: spr┌ */() {
+      return this.spr_u201D_;
+   }
 
-    public spreya(Object object) {
-        spreya spreya2 = this;
-        spreya2.cfr_renamed_3 = null;
-        spreya2.cfr_renamed_4 = object;
-    }
+   /** @deprecated */
+   public spreya(Object object) {
+      this.spr_u201D_ = null;
+      this.spr_u2031_ = object;
+   }
 
-    public Object cfr_renamed_1536() {
-        return this.cfr_renamed_4;
-    }
+   public Object spr_u2046__u203B_/* $VF was: spr⁆※ */() {
+      return this.spr_u2031_;
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public spreya(sprije sprije2, Object object) {
-        void arg0;
-        spreya spreya2 = this;
-        spreya2.cfr_renamed_3 = arg0;
-        spreya2.cfr_renamed_4 = object;
-    }
+   public spreya(sprije sprije, Object object) {
+      this.spr_u201D_ = sprije;
+      this.spr_u2031_ = object;
+   }
 }
-

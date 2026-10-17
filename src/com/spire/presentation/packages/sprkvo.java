@@ -1,55 +1,46 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprgzo;
-import com.spire.presentation.packages.sprtea;
-import com.spire.presentation.packages.sprtyo;
-import com.spire.presentation.packages.sprujo;
-
 @sprtea
-public class sprkvo
-extends sprtyo {
-    public static sprkvo cfr_renamed_18689(sprujo arg0, long arg1) {
-        arg0.cfr_renamed_14060().cfr_renamed_11547(arg1, 0);
-        int n = arg0.cfr_renamed_13218();
-        sprkvo sprkvo2 = new sprkvo();
-        long[] lArray = new long[n];
-        int[] nArray = new int[n];
-        int n2 = 0;
-        int n3 = n2;
-        while (n3 < (n & 0xFFFF)) {
-            int n4 = n2++;
-            lArray[n4] = arg0.cfr_renamed_13220();
-            nArray[n4] = arg0.cfr_renamed_13218();
-            n3 = n2;
-        }
-        int n5 = n2 = 0;
-        while (n5 < (n & 0xFFFF)) {
-            sprgzo sprgzo2 = sprgzo.cfr_renamed_18689(arg0, arg1 + (long)(nArray[n2] & 0xFFFF));
-            sprgzo2.cfr_renamed_18695(lArray[n2]);
-            long l = lArray[n2];
-            sprkvo2.cfr_renamed_12160(l, sprgzo2);
-            n5 = ++n2;
-        }
-        return sprkvo2;
-    }
+public class sprkvo extends sprtyo {
+   public static sprkvo spr_u2554__u2525_/* $VF was: spr╔┥ */(sprujo sprujo, long i) {
+      sprujo.spr_u251A__u250B_/* $VF was: spr┚┋ */().spr_u2509__u2502_/* $VF was: spr┉│ */(i, 0);
+      int j = sprujo.spr_u201C__u2514_/* $VF was: spr“└ */();
+      sprkvo sprkvo = new sprkvo();
+      long[] along1 = new long[j];
+      boolean flag = true;
+      long[] along = along1;
+      int[] aint1 = new int[j];
+      flag = true;
+      int[] aint = aint1;
+      int k = 0;
 
-    private /* synthetic */ sprkvo() {
-    }
+      for (int k1 = k; k1 < (j & 65535); k1 = k) {
+         int i1 = k;
+         along[k] = sprujo.spr_u00AC__u2518_/* $VF was: spr¬┘ */();
+         int l1 = sprujo.spr_u201C__u2514_/* $VF was: spr“└ */();
+         k++;
+         aint[i1] = l1;
+      }
 
-    public sprgzo cfr_renamed_18618(long arg0) {
-        Object object = null;
-        Object[] objectArray = new sprgzo[1];
-        objectArray[0] = object;
-        Object[] objectArray2 = objectArray;
-        boolean bl = this.cfr_renamed_12146(arg0, objectArray2);
-        object = objectArray2[0];
-        if (bl) {
-            return object;
-        }
-        return null;
-    }
+      for (int l = k = 0; l < (j & 65535); l = k) {
+         sprgzo sprgzo = com.spire.presentation.packages.sprgzo.spr_u2554__u2525_/* $VF was: spr╔┥ */(sprujo, i + (aint[k] & 65535));
+         sprgzo.spr_u21AE__u2525_/* $VF was: spr↮┥ */(along[k]);
+         long j1 = along[k];
+         k++;
+         sprkvo.spr_u2545__u00AC_/* $VF was: spr╅¬ */(j1, sprgzo);
+      }
+
+      return sprkvo;
+   }
+
+   public sprgzo spr_u251D__u251E_/* $VF was: spr┝┞ */(long i) {
+      sprgzo sprgzo = null;
+      sprgzo[] asprgzo1 = new sprgzo[1];
+      boolean flag1 = true;
+      asprgzo1[0] = sprgzo;
+      sprgzo[] asprgzo = asprgzo1;
+      boolean flag = this.spr_u257B__u00AC_/* $VF was: spr╻¬ */(i, asprgzo);
+      sprgzo = asprgzo[0];
+      return flag ? sprgzo : null;
+   }
 }
-

@@ -1,21 +1,13 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprdjl;
-import com.spire.presentation.packages.sprdxl;
-import com.spire.presentation.packages.sprkol;
 import java.security.cert.X509CertSelector;
 
-public class sprkvl
-extends sprdxl {
-    public X509CertSelector cfr_renamed_10734(sprdjl arg0) {
-        return this.cfr_renamed_10735(arg0.cfr_renamed_102(), arg0.cfr_renamed_114(), arg0.cfr_renamed_3955());
-    }
+public class sprkvl extends sprdxl {
+   public X509CertSelector spr_u3020__u246B_/* $VF was: spr〠⑫ */(sprdjl sprdjl) {
+      return this.spr_u2589__u246B_/* $VF was: spr▉⑫ */(sprdjl.spr_u2022_/* $VF was: spr• */(), sprdjl.spr_u00AC_/* $VF was: spr¬ */(), sprdjl.spr_u2509__u21A0_/* $VF was: spr┉↠ */());
+   }
 
-    public X509CertSelector cfr_renamed_10736(sprkol arg0) {
-        return this.cfr_renamed_10735(arg0.cfr_renamed_102(), arg0.cfr_renamed_114(), arg0.cfr_renamed_3955());
-    }
+   public X509CertSelector spr_u21C7__u246B_/* $VF was: spr⇇⑫ */(sprkol sprkol) {
+      return this.spr_u2589__u246B_/* $VF was: spr▉⑫ */(sprkol.spr_u2022_/* $VF was: spr• */(), sprkol.spr_u00AC_/* $VF was: spr¬ */(), sprkol.spr_u2509__u21A0_/* $VF was: spr┉↠ */());
+   }
 }
-

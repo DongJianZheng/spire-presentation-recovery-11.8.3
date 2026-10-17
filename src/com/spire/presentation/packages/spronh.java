@@ -1,38 +1,27 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprzyh;
 import java.math.BigInteger;
 
 public class spronh {
-    public final BigInteger cfr_renamed_2;
-    public final sprzyh cfr_renamed_3;
-    public final BigInteger cfr_renamed_4;
+   public final BigInteger spr_u203C_;
+   public final sprzyh spr_u201D_;
+   public final BigInteger spr_u2031_;
 
-    /*
-     * WARNING - void declaration
-     */
-    public spronh(BigInteger bigInteger, BigInteger bigInteger2, sprzyh sprzyh2) {
-        void arg1;
-        void arg0;
-        spronh spronh2 = this;
-        this.cfr_renamed_4 = arg0;
-        spronh2.cfr_renamed_2 = arg1;
-        spronh2.cfr_renamed_3 = sprzyh2;
-    }
+   public spronh(BigInteger biginteger, BigInteger biginteger1, sprzyh sprzyh) {
+      this.spr_u2031_ = biginteger;
+      this.spr_u203C_ = biginteger1;
+      this.spr_u201D_ = sprzyh;
+   }
 
-    public BigInteger cfr_renamed_1945() {
-        return this.cfr_renamed_4;
-    }
+   public BigInteger spr_u2556__u203C_/* $VF was: spr╖‼ */() {
+      return this.spr_u2031_;
+   }
 
-    public BigInteger cfr_renamed_1950() {
-        return this.cfr_renamed_2;
-    }
+   public BigInteger spr_u2586__u203C_/* $VF was: spr▆‼ */() {
+      return this.spr_u203C_;
+   }
 
-    public sprzyh cfr_renamed_8912() {
-        return this.cfr_renamed_3;
-    }
+   public sprzyh spr_u2541__u233B_/* $VF was: spr╁⌻ */() {
+      return this.spr_u201D_;
+   }
 }
-

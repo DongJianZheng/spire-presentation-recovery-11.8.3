@@ -1,45 +1,37 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.spreuh;
-
 public class sprscl {
-    private final spreuh cfr_renamed_3;
-    private final spreuh cfr_renamed_4;
+   private final spreuh spr_u201D_;
+   private final spreuh spr_u2031_;
 
-    public spreuh spr\u3181() {
-        return this.cfr_renamed_3;
-    }
+   public spreuh spr_u3181_() {
+      return this.spr_u201D_;
+   }
 
-    public spreuh cfr_renamed_1980() {
-        return this.cfr_renamed_4;
-    }
+   public spreuh spr_u2546__uFEFF__u2014_/* $VF was: spr╆﻿— */() {
+      return this.spr_u2031_;
+   }
 
-    public int hashCode() {
-        return this.cfr_renamed_4.hashCode() + 37 * this.cfr_renamed_3.hashCode();
-    }
+   @Override
+   public int hashCode() {
+      return this.spr_u2031_.hashCode() + 37 * this.spr_u201D_.hashCode();
+   }
 
-    public boolean equals(Object arg0) {
-        if (arg0 instanceof sprscl) {
-            return this.cfr_renamed_10459((sprscl)arg0);
-        }
-        return false;
-    }
+   @Override
+   public boolean equals(Object object) {
+      return object instanceof sprscl ? this.spr_u250F__u2449_/* $VF was: spr┏⑉ */((sprscl)object) : false;
+   }
 
-    public boolean cfr_renamed_10459(sprscl arg0) {
-        return arg0.cfr_renamed_1980().cfr_renamed_8927(this.cfr_renamed_1980()) && arg0.spr\u3181().cfr_renamed_8927(this.spr\u3181());
-    }
+   public boolean spr_u250F__u2449_/* $VF was: spr┏⑉ */(sprscl sprscl) {
+      return sprscl.spr_u2546__uFEFF__u2014_/* $VF was: spr╆﻿— */().spr_u250A__u233B_/* $VF was: spr┊⌻ */(this.spr_u2546__uFEFF__u2014_/* $VF was: spr╆﻿— */())
+         && sprscl.spr_u3181_().spr_u250A__u233B_/* $VF was: spr┊⌻ */(this.spr_u3181_());
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprscl(spreuh spreuh2, spreuh spreuh3) {
-        void arg0;
-        sprscl sprscl2 = this;
-        sprscl2.cfr_renamed_4 = arg0;
-        sprscl2.cfr_renamed_3 = spreuh3;
-    }
+      public sprscl(com.spire.presentation.packages.spreuh arg0, com.spire.presentation.packages.spreuh arg1) {
+      super();
+      this.spr_u2031_ = arg0;
+      this.spr_u201D_ = arg1;
+      return;
+   }
+
 }
-

@@ -3,3 +3,11 @@ build/
 *.class
 *.log
 *.tmp
+
+# Local recovery history, private fixtures and QA artifacts
+recovery-work/
+analysis/
+output/
+.playwright-cli/
+__pycache__/
+manifest.json

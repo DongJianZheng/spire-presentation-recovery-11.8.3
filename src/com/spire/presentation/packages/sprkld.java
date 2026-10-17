@@ -1,65 +1,44 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprjmo;
-import com.spire.presentation.packages.sprycga;
-import com.spire.presentation.packages.spryld;
-import com.spire.presentation.packages.sprzra;
 import java.math.BigInteger;
 
 public class sprkld {
-    private final BigInteger[] cfr_renamed_0;
-    private final BigInteger cfr_renamed_1;
-    private final String cfr_renamed_2;
-    private final BigInteger cfr_renamed_3;
-    private final BigInteger[] cfr_renamed_4;
+   private final BigInteger[] spr_u2020_;
+   private final BigInteger spr_u2026_;
+   private final String spr_u203C_;
+   private final BigInteger spr_u201D_;
+   private final BigInteger[] spr_u2031_;
 
-    public BigInteger cfr_renamed_3934() {
-        return this.cfr_renamed_1;
-    }
+   public BigInteger spr_u2517__u21A1_/* $VF was: spr┗↡ */() {
+      return this.spr_u2026_;
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprkld(String string, BigInteger bigInteger, BigInteger bigInteger2, BigInteger[] bigIntegerArray, BigInteger[] bigIntegerArray2) {
-        void arg4;
-        void arg3;
-        void arg2;
-        void arg1;
-        void arg0;
-        sprkld sprkld2 = this;
-        sprkld sprkld3 = this;
-        spryld.cfr_renamed_3930(arg0, sprycga.cfr_renamed_9("\u0005]\u0007H\u001c_\u001cL\u0014R\u0001u\u0011"));
-        spryld.cfr_renamed_3930(arg1, sprjmo.cfr_renamed_9("Ir\u001f"));
-        spryld.cfr_renamed_3930(arg2, sprycga.cfr_renamed_9("\u0012DG"));
-        spryld.cfr_renamed_3930(arg3, sprjmo.cfr_renamed_9("EdA}BoJmKZ\\eAlhe\\R\u001f"));
-        spryld.cfr_renamed_3930(arg4, sprycga.cfr_renamed_9("\u001eR\u001aK\u0019Y\u0011[\u0010l\u0007S\u001aZ3S\u0007dG"));
-        sprkld3.cfr_renamed_2 = arg0;
-        sprkld3.cfr_renamed_3 = arg1;
-        sprkld2.cfr_renamed_1 = arg2;
-        sprkld2.cfr_renamed_4 = sprzra.cfr_renamed_550(bigIntegerArray, bigIntegerArray.length);
-        void v2 = arg4;
-        this.cfr_renamed_0 = sprzra.cfr_renamed_550((BigInteger[])v2, ((void)v2).length);
-    }
+   public sprkld(String s, BigInteger biginteger, BigInteger biginteger1, BigInteger[] abiginteger, BigInteger[] abiginteger1) {
+      spryld.spr_u250C__u06E9_/* $VF was: spr┌۩ */(s, sprycga.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u0005]\u0007H\u001c_\u001cL\u0014R\u0001u\u0011"));
+      spryld.spr_u250C__u06E9_/* $VF was: spr┌۩ */(biginteger, sprjmo.spr_u2156__u201C_/* $VF was: spr⅖“ */("Ir\u001f"));
+      spryld.spr_u250C__u06E9_/* $VF was: spr┌۩ */(biginteger1, sprycga.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u0012DG"));
+      spryld.spr_u250C__u06E9_/* $VF was: spr┌۩ */(abiginteger, sprjmo.spr_u2156__u201C_/* $VF was: spr⅖“ */("EdA}BoJmKZ\\eAlhe\\R\u001f"));
+      spryld.spr_u250C__u06E9_/* $VF was: spr┌۩ */(abiginteger1, sprycga.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u001eR\u001aK\u0019Y\u0011[\u0010l\u0007S\u001aZ3S\u0007dG"));
+      this.spr_u203C_ = s;
+      this.spr_u201D_ = biginteger;
+      this.spr_u2026_ = biginteger1;
+      this.spr_u2031_ = sprzra.spr_u222E__u2021_/* $VF was: spr∮‡ */(abiginteger, abiginteger.length);
+      this.spr_u2020_ = sprzra.spr_u222E__u2021_/* $VF was: spr∮‡ */(abiginteger1, abiginteger1.length);
+   }
 
-    public String cfr_renamed_3932() {
-        return this.cfr_renamed_2;
-    }
+   public String spr_u2042__u21A1_/* $VF was: spr⁂↡ */() {
+      return this.spr_u203C_;
+   }
 
-    public BigInteger cfr_renamed_3935() {
-        return this.cfr_renamed_3;
-    }
+   public BigInteger spr_u2513__u06E9_/* $VF was: spr┓۩ */() {
+      return this.spr_u201D_;
+   }
 
-    public BigInteger[] cfr_renamed_3936() {
-        sprkld sprkld2 = this;
-        return sprzra.cfr_renamed_550(sprkld2.cfr_renamed_4, sprkld2.cfr_renamed_4.length);
-    }
+   public BigInteger[] spr_u232B__u06E9_/* $VF was: spr⌫۩ */() {
+      return sprzra.spr_u222E__u2021_/* $VF was: spr∮‡ */(this.spr_u2031_, this.spr_u2031_.length);
+   }
 
-    public BigInteger[] cfr_renamed_3937() {
-        sprkld sprkld2 = this;
-        return sprzra.cfr_renamed_550(sprkld2.cfr_renamed_0, sprkld2.cfr_renamed_0.length);
-    }
+   public BigInteger[] spr_u06E9__u21A1_/* $VF was: spr۩↡ */() {
+      return sprzra.spr_u222E__u2021_/* $VF was: spr∮‡ */(this.spr_u2020_, this.spr_u2020_.length);
+   }
 }
-

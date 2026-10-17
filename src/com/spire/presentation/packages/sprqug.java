@@ -1,68 +1,182 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprayg;
-import com.spire.presentation.packages.sprmam;
-import com.spire.presentation.packages.sprrk;
-import com.spire.presentation.packages.sprse;
 import java.io.ByteArrayInputStream;
 import java.io.IOException;
 import java.io.InputStream;
+import java.util.ArrayList;
 import java.util.Iterator;
 
-public class sprqug
-implements sprse {
-    private sprrk cfr_renamed_3;
-    private sprmam cfr_renamed_4;
+public class sprqug implements sprse {
+   private sprrk spr_u201D_;
+   private sprmam spr_u2031_;
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprqug(InputStream inputStream, sprrk sprrk2) {
-        void arg0;
-        sprqug sprqug2 = this;
-        sprqug2.cfr_renamed_4 = sprmam.cfr_renamed_7730((InputStream)arg0);
-        sprqug2.cfr_renamed_3 = sprrk2;
-    }
+   public sprqug(InputStream inputstream, sprrk sprrk) {
+      this.spr_u2031_ = sprmam.spr_uFE3C__u2476_/* $VF was: spr︼⑶ */(inputstream);
+      this.spr_u201D_ = sprrk;
+   }
 
-    /*
-     * Exception decompiling
-     */
-    public Object cfr_renamed_7703() throws IOException {
-        /*
-         * This method has failed to decompile.  When submitting a bug report, please provide this stack trace, and (if you hold appropriate legal rights) the relevant class file.
-         * 
-         * org.benf.cfr.reader.util.ConfusedCFRException: non catch before exception catch block
-         *     at org.benf.cfr.reader.bytecode.analysis.opgraph.Op02WithProcessedDataAndRefs.insertExceptionBlocks(Op02WithProcessedDataAndRefs.java:2354)
-         *     at org.benf.cfr.reader.bytecode.CodeAnalyser.getAnalysisInner(CodeAnalyser.java:415)
-         *     at org.benf.cfr.reader.bytecode.CodeAnalyser.getAnalysisOrWrapFail(CodeAnalyser.java:278)
-         *     at org.benf.cfr.reader.bytecode.CodeAnalyser.getAnalysis(CodeAnalyser.java:201)
-         *     at org.benf.cfr.reader.entities.attributes.AttributeCode.analyse(AttributeCode.java:94)
-         *     at org.benf.cfr.reader.entities.Method.analyse(Method.java:531)
-         *     at org.benf.cfr.reader.entities.ClassFile.analyseMid(ClassFile.java:1055)
-         *     at org.benf.cfr.reader.entities.ClassFile.analyseTop(ClassFile.java:942)
-         *     at org.benf.cfr.reader.Driver.doJarVersionTypes(Driver.java:257)
-         *     at org.benf.cfr.reader.Driver.doJar(Driver.java:139)
-         *     at org.benf.cfr.reader.CfrDriverImpl.analyse(CfrDriverImpl.java:76)
-         *     at org.benf.cfr.reader.Main.main(Main.java:54)
-         */
-        throw new IllegalStateException("Decompilation failed");
-    }
+   public Object spr_u203C__u232B_/* $VF was: spr‼⌫ */() throws IOException {
+      switch (this.spr_u2031_.spr_u2121__u246B_/* $VF was: spr℡⑫ */()) {
+         case -1:
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprqug(byte[] byArray, sprrk sprrk2) {
-        this(new ByteArrayInputStream((byte[])arg0), (sprrk)arg1);
-        void arg1;
-        void arg0;
-    }
+            return null;
+         case 0:
+         case 7:
+         case 12:
+         case 13:
+         case 15:
+         case 16:
+         case 17:
+         case 19:
+         case 22:
+         case 23:
+         case 24:
+         case 25:
+         case 26:
+         case 27:
+         case 28:
+         case 29:
+         case 30:
+         case 31:
+         case 32:
+         case 33:
+         case 34:
+         case 35:
+         case 36:
+         case 37:
+         case 38:
+         case 39:
+         case 40:
+         case 41:
+         case 42:
+         case 43:
+         case 44:
+         case 45:
+         case 46:
+         case 47:
+         case 48:
+         case 49:
+         case 50:
+         case 51:
+         case 52:
+         case 53:
+         case 54:
+         case 55:
+         case 56:
+         case 57:
+         case 58:
+         case 59:
+         default:
+            throw new IOException(
+               new StringBuilder()
+                  .insert(0, spretc.spr_u2156__u201C_/* $VF was: spr⅖“ */("l\rr\rv\u0014wCv\u0001s\u0006z\u00179\nwCj\u0017k\u0006x\u000e#C"))
+                  .append(this.spr_u2031_.spr_u2121__u246B_/* $VF was: spr℡⑫ */())
+                  .toString()
+            );
+         case 1:
+         case 3:
+         case 9:
+         case 18:
+         case 20:
+            return new sprkbh(this.spr_u2031_);
+         case 2:
+            ArrayList arraylist1 = new ArrayList();
+            sprqug sprqugx = this;
 
-    @Override
-    public Iterator iterator() {
-        return new sprayg(this);
-    }
+            while (sprqugx.spr_u2031_.spr_u2121__u246B_/* $VF was: spr℡⑫ */() == 2) {
+               try {
+                  arraylist1.add(new sprzyg(this.spr_u2031_));
+               } catch (sprwhm sprwhm) {
+                  sprqugx = this;
+                  continue;
+               } catch (sprtqg sprtqg) {
+                  throw new IOException(
+                     new StringBuilder()
+                        .insert(0, spretc.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u0000x\r>\u00179\u0000k\u0006x\u0017|Cj\n~\rx\u0017l\u0011|Cv\u0001s\u0006z\u0017#C"))
+                        .append(sprtqg)
+                        .toString()
+                  );
+               }
+
+               sprqugx = this;
+            }
+
+            sprzyg[] asprzyg = new sprzyg[arraylist1.size()];
+            boolean flag = true;
+            return new sprtvg((sprzyg[]) arraylist1.toArray(asprzyg));
+         case 4:
+            ArrayList arraylist = new ArrayList();
+
+            for (sprqug sprqug = this; sprqug.spr_u2031_.spr_u2121__u246B_/* $VF was: spr℡⑫ */() == 4; sprqug = this) {
+               try {
+                  arraylist.add(new sprpqg(this.spr_u2031_));
+               } catch (sprtqg sprtqgx) {
+                  throw new IOException(
+                     new StringBuilder()
+                        .insert(
+                           0,
+                           sprwrz.spr_u2156__u201C_/* $VF was: spr⅖“ */(
+                              "\u0019s\u00145\u000e2\u0019`\u001fs\u000ewZ}\u0014wZb\u001ba\t2\t{\u001d|\u001bf\u000f`\u001f2\u0015p\u0010w\u0019f@2"
+                           )
+                        )
+                        .append(sprtqgx)
+                        .toString()
+                  );
+               }
+            }
+
+            sprpqg[] asprpqg = new sprpqg[arraylist.size()];
+            boolean flag1 = true;
+            return new sprwsg((sprpqg[]) arraylist.toArray(asprpqg));
+         case 5:
+            try {
+               return new sprbrg(this.spr_u2031_, this.spr_u201D_);
+            } catch (sprtqg sprtqgxx) {
+               throw new IOException(
+                  new StringBuilder()
+                     .insert(
+                        0,
+                        sprwrz.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u0019s\u00145\u000e2\u0019`\u001fs\u000ewZa\u001fq\bw\u000e2\u0011w\u00032\u0015p\u0010w\u0019f@2")
+                     )
+                     .append(sprtqgxx)
+                     .toString()
+               );
+            }
+         case 6:
+            return new sprtbh(this.spr_u2031_, this.spr_u201D_);
+         case 8:
+            return new sprftg(this.spr_u2031_);
+         case 10:
+            return new sprttg(this.spr_u2031_);
+         case 11:
+            return new sprpzg(this.spr_u2031_);
+         case 14:
+            try {
+               return sprtbh.spr_u251D__u2326_/* $VF was: spr┝⌦ */(this.spr_u2031_, this.spr_u201D_);
+            } catch (sprtqg sprtqgxxx) {
+               throw new IOException(
+                  new StringBuilder()
+                     .insert(0, spretc.spr_u2156__u201C_/* $VF was: spr⅖“ */("i\u0011v\u0000|\u0010j\nw\u00049\u0006k\u0011v\u0011#C"))
+                     .append(sprtqgxxx.getMessage())
+                     .toString()
+               );
+            }
+         case 21:
+            return new sprpug(this.spr_u2031_);
+         case 60:
+         case 61:
+         case 62:
+         case 63:
+            return this.spr_u2031_.spr_u2446__u2476_/* $VF was: spr⑆⑶ */();
+      }
+   }
+
+   public sprqug(byte[] abyte, sprrk sprrk) {
+      this(new ByteArrayInputStream(abyte), sprrk);
+   }
+
+   @Override
+   public Iterator iterator() {
+      return new sprayg(this);
+   }
 }
-

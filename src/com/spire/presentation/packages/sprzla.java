@@ -1,88 +1,69 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprzra;
 import java.io.IOException;
 import java.io.OutputStream;
 
-public class sprzla
-extends OutputStream {
-    private final byte[] cfr_renamed_2;
-    private final OutputStream cfr_renamed_3;
-    private int cfr_renamed_4;
+public class sprzla extends OutputStream {
+   private final byte[] spr_u203C_;
+   private final OutputStream spr_u201D_;
+   private int spr_u2031_;
 
-    @Override
-    public void write(byte[] arg0, int arg1, int arg2) throws IOException {
-        if (arg2 < this.cfr_renamed_2.length - this.cfr_renamed_4) {
-            sprzla sprzla2 = this;
-            System.arraycopy(arg0, arg1, sprzla2.cfr_renamed_2, this.cfr_renamed_4, arg2);
-            sprzla2.cfr_renamed_4 += arg2;
-            return;
-        }
-        int n = this.cfr_renamed_2.length - this.cfr_renamed_4;
-        int n2 = arg1;
-        sprzla sprzla3 = this;
-        System.arraycopy(arg0, n2, sprzla3.cfr_renamed_2, this.cfr_renamed_4, n);
-        sprzla3.cfr_renamed_4 += n;
-        this.flush();
-        arg1 = n2 + n;
-        int n3 = arg2 = arg2 - n;
-        while (n3 >= this.cfr_renamed_2.length) {
-            this.cfr_renamed_3.write(arg0, arg1, this.cfr_renamed_2.length);
-            arg1 += this.cfr_renamed_2.length;
-            n3 = arg2 - this.cfr_renamed_2.length;
-        }
-        if (arg2 > 0) {
-            sprzla sprzla4 = this;
-            System.arraycopy(arg0, arg1, sprzla4.cfr_renamed_2, this.cfr_renamed_4, arg2);
-            sprzla4.cfr_renamed_4 += arg2;
-        }
-    }
+   @Override
+   public void write(byte[] abyte, int i, int j) throws IOException {
+      if (j < this.spr_u203C_.length - this.spr_u2031_) {
+         System.arraycopy(abyte, i, this.spr_u203C_, this.spr_u2031_, j);
+         this.spr_u2031_ += j;
+      } else {
+         int k = this.spr_u203C_.length - this.spr_u2031_;
+         System.arraycopy(abyte, i, this.spr_u203C_, this.spr_u2031_, k);
+         this.spr_u2031_ += k;
+         this.flush();
+         i += k;
 
-    @Override
-    public void write(int arg0) throws IOException {
-        this.cfr_renamed_2[this.cfr_renamed_4++] = (byte)arg0;
-        sprzla sprzla2 = this;
-        if (sprzla2.cfr_renamed_4 == sprzla2.cfr_renamed_2.length) {
-            this.flush();
-        }
-    }
+         for (int l = j = j - k; l >= this.spr_u203C_.length; l = j -= this.spr_u203C_.length) {
+            this.spr_u201D_.write(abyte, i, this.spr_u203C_.length);
+            i += this.spr_u203C_.length;
+         }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprzla(OutputStream outputStream) {
-        void arg0;
-        sprzla sprzla2 = this;
-        sprzla2.cfr_renamed_3 = arg0;
-        sprzla2.cfr_renamed_2 = new byte[4096];
-    }
+         if (j > 0) {
+            System.arraycopy(abyte, i, this.spr_u203C_, this.spr_u2031_, j);
+            this.spr_u2031_ += j;
+         }
+      }
+   }
 
-    @Override
-    public void flush() throws IOException {
-        sprzla sprzla2 = this;
-        sprzla2.cfr_renamed_3.write(this.cfr_renamed_2, 0, this.cfr_renamed_4);
-        sprzla2.cfr_renamed_4 = 0;
-        sprzra.cfr_renamed_492(sprzla2.cfr_renamed_2, (byte)0);
-    }
+   @Override
+   public void write(int i) throws IOException {
+      this.spr_u203C_[this.spr_u2031_++] = (byte)i;
+      if (this.spr_u2031_ == this.spr_u203C_.length) {
+         this.flush();
+      }
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprzla(OutputStream outputStream, int n) {
-        void arg0;
-        sprzla sprzla2 = this;
-        sprzla2.cfr_renamed_3 = arg0;
-        sprzla2.cfr_renamed_2 = new byte[n];
-    }
+   public sprzla(OutputStream outputstream) {
+      this.spr_u201D_ = outputstream;
+      byte[] abyte = new byte[4096];
+      boolean flag = true;
+      this.spr_u203C_ = abyte;
+   }
 
-    @Override
-    public void close() throws IOException {
-        sprzla sprzla2 = this;
-        sprzla2.flush();
-        sprzla2.cfr_renamed_3.close();
-    }
+   @Override
+   public void flush() throws IOException {
+      this.spr_u201D_.write(this.spr_u203C_, 0, this.spr_u2031_);
+      this.spr_u2031_ = 0;
+      sprzra.spr_u21C7__u2021_/* $VF was: spr⇇‡ */(this.spr_u203C_, (byte)0);
+   }
+
+   public sprzla(OutputStream outputstream, int i) {
+      this.spr_u201D_ = outputstream;
+      byte[] abyte = new byte[i];
+      boolean flag = true;
+      this.spr_u203C_ = abyte;
+   }
+
+   @Override
+   public void close() throws IOException {
+      this.flush();
+      this.spr_u201D_.close();
+   }
 }
-

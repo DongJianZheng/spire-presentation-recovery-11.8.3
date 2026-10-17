@@ -1,52 +1,32 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprgeja;
-import com.spire.presentation.packages.sprqkn;
-import com.spire.presentation.packages.sprsmn;
-import com.spire.presentation.packages.sprtea;
-import com.spire.presentation.packages.sprwbp;
-
 @sprtea
-public class sprann
-extends sprqkn {
-    private String cfr_renamed_2;
-    private String cfr_renamed_3;
-    private int cfr_renamed_4;
+public class sprann extends sprqkn {
+   private String spr_u203C_;
+   private String spr_u201D_;
+   private int spr_u2031_;
 
-    public String cfr_renamed_13968() {
-        return this.cfr_renamed_3;
-    }
+   public String spr_u2590__u2508_/* $VF was: spr▐┈ */() {
+      return this.spr_u201D_;
+   }
 
-    public String cfr_renamed_13969() {
-        return this.cfr_renamed_2;
-    }
+   public String spr_u2507__u2509_/* $VF was: spr┇┉ */() {
+      return this.spr_u203C_;
+   }
 
-    public int cfr_renamed_13970() {
-        return this.cfr_renamed_4;
-    }
+   public int spr_u2594__u2508_/* $VF was: spr▔┈ */() {
+      return this.spr_u2031_;
+   }
 
-    @Override
-    public void cfr_renamed_13121(sprsmn arg0) {
-        arg0.cfr_renamed_13560(this);
-    }
+   @Override
+   public void spr_u2591__u2509_/* $VF was: spr░┉ */(sprsmn sprsmn) {
+      sprsmn.spr_u2515__u2507_/* $VF was: spr┕┇ */(this);
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprann(String string, sprgeja sprgeja2, String string2, String string3, sprwbp sprwbp2, int n) {
-        void arg3;
-        void arg2;
-        void arg4;
-        void arg0;
-        void arg1;
-        sprann sprann2 = this;
-        super((sprgeja)arg1, (String)arg0, (sprwbp)arg4, sprwbp.cfr_renamed_1447);
-        this.cfr_renamed_3 = arg2;
-        sprann2.cfr_renamed_2 = arg3;
-        sprann2.cfr_renamed_4 = n;
-    }
+   public sprann(String s, sprgeja sprgeja, String s1, String s2, sprwbp sprwbp, int i) {
+      super(sprgeja, s, sprwbp, sprwbp.spr_u2508_);
+      this.spr_u201D_ = s1;
+      this.spr_u203C_ = s2;
+      this.spr_u2031_ = i;
+   }
 }
-

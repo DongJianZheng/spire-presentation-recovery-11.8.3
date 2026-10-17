@@ -1,71 +1,68 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprcbaa;
-import com.spire.presentation.packages.sprgwc;
-import com.spire.presentation.packages.sprmgd;
-import com.spire.presentation.packages.sprzmd;
 import java.io.IOException;
 import java.io.InputStream;
 import java.io.OutputStream;
 import java.math.BigInteger;
 
 public class sprctc {
-    public sprmgd cfr_renamed_4;
+   public sprmgd spr_u2031_;
 
-    public static sprctc cfr_renamed_2661(InputStream arg0) throws IOException {
-        InputStream inputStream = arg0;
-        BigInteger bigInteger = sprgwc.cfr_renamed_3027(inputStream);
-        BigInteger bigInteger2 = sprgwc.cfr_renamed_3027(inputStream);
-        BigInteger bigInteger3 = sprgwc.cfr_renamed_3027(inputStream);
-        return new sprctc(new sprmgd(bigInteger3, new sprzmd(bigInteger, bigInteger2)));
-    }
+   public static sprctc spr_u2592__uFE34_/* $VF was: spr▒︴ */(InputStream inputstream) throws IOException {
+      BigInteger biginteger = sprgwc.spr_u2020__u2023_/* $VF was: spr†‣ */(inputstream);
+      BigInteger biginteger1 = sprgwc.spr_u2020__u2023_/* $VF was: spr†‣ */(inputstream);
+      BigInteger biginteger2 = sprgwc.spr_u2020__u2023_/* $VF was: spr†‣ */(inputstream);
+      return new sprctc(new sprmgd(biginteger2, new sprzmd(biginteger, biginteger1)));
+   }
 
-    public static String cfr_renamed_9(String s) {
-        int n = s.length();
-        int n2 = n - 1;
-        char[] cArray = new char[n];
-        int n3 = 5 << 4 ^ (2 ^ 5) << 1;
-        int cfr_ignored_0 = 4 << 3 ^ 3;
-        int n4 = n2;
-        int n5 = 5 << 4 ^ 2 << 1;
-        while (n4 >= 0) {
-            int n6 = n2--;
-            cArray[n6] = (char)(s.charAt(n6) ^ n5);
-            if (n2 < 0) break;
-            int n7 = n2--;
-            cArray[n7] = (char)(s.charAt(n7) ^ n3);
-            n4 = n2;
-        }
-        return new String(cArray);
-    }
+   public static String spr_u2156__u201C_/* $VF was: spr⅖“ */(String s) {
+      int j1 = 4 << 3 ^ 3;
+      int k1 = 5 << 4 ^ 2 << 1;
+      int l1 = 5 << 4 ^ (2 ^ 5) << 1;
+      int i2 = s.length();
+      char[] achar1 = new char[i2];
+      boolean flag = true;
+      int j;
+      int l = j = i2 - 1;
+      char[] achar = achar1;
+      int k = l1;
+      j1 = l;
+      int i = k1;
 
-    public void cfr_renamed_2623(OutputStream arg0) throws IOException {
-        sprctc sprctc2 = this;
-        sprzmd sprzmd2 = sprctc2.cfr_renamed_4.cfr_renamed_284();
-        BigInteger bigInteger = sprctc2.cfr_renamed_4.spr\u3181();
-        sprzmd sprzmd3 = sprzmd2;
-        OutputStream outputStream = arg0;
-        sprgwc.cfr_renamed_3029(sprzmd3.cfr_renamed_1155(), outputStream);
-        sprgwc.cfr_renamed_3029(sprzmd3.cfr_renamed_1145(), arg0);
-        sprgwc.cfr_renamed_3029(bigInteger, outputStream);
-    }
+      while (j1 >= 0) {
+         k1 = j;
+         int i1 = s.charAt(j);
+         j--;
+         achar[k1] = (char)(i1 ^ i);
+         if (j < 0) {
+            break;
+         }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprctc(sprmgd sprmgd2) {
-        void arg0;
-        if (sprmgd2 == null) {
-            throw new IllegalArgumentException(sprcbaa.cfr_renamed_9(")r{`bkmIk{)\"mc`lav.`k\"`wbn"));
-        }
-        this.cfr_renamed_4 = arg0;
-    }
+         i1 = j--;
+         achar[i1] = (char)(s.charAt(i1) ^ k);
+         j1 = j;
+      }
 
-    public sprmgd cfr_renamed_1157() {
-        return this.cfr_renamed_4;
-    }
+      return new String(achar);
+   }
+
+   public void spr_u251C__u2023_/* $VF was: spr├‣ */(OutputStream outputstream) throws IOException {
+      sprzmd sprzmd = this.spr_u2031_.spr_u25D1_/* $VF was: spr◑ */();
+      BigInteger biginteger = this.spr_u2031_.spr_u3181_();
+      sprgwc.spr_u25D1__u2023_/* $VF was: spr◑‣ */(sprzmd.spr_u2523__u2046_/* $VF was: spr┣⁆ */(), outputstream);
+      sprgwc.spr_u25D1__u2023_/* $VF was: spr◑‣ */(sprzmd.spr_u2584__u2020_/* $VF was: spr▄† */(), outputstream);
+      sprgwc.spr_u25D1__u2023_/* $VF was: spr◑‣ */(biginteger, outputstream);
+   }
+
+   public sprctc(sprmgd sprmgd) {
+      if (sprmgd == null) {
+         throw new IllegalArgumentException(sprcbaa.spr_u2156__u201C_/* $VF was: spr⅖“ */(")r{`bkmIk{)\"mc`lav.`k\"`wbn"));
+      }
+
+      this.spr_u2031_ = sprmgd;
+   }
+
+   public sprmgd spr_u2157_/* $VF was: spr⅗ */() {
+      return this.spr_u2031_;
+   }
 }
-

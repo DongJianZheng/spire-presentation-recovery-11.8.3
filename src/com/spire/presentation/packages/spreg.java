@@ -1,19 +1,15 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
 import java.io.OutputStream;
 
 public interface spreg {
-    public boolean cfr_renamed_1435(byte[] var1);
+   boolean spr_u2519_/* $VF was: spr┙ */(byte[] abyte);
 
-    public int cfr_renamed_579();
+   int spr_u2541__u2013_/* $VF was: spr╁– */();
 
-    public long cfr_renamed_7541();
+   long spr_u2595__u2013_/* $VF was: spr▕– */();
 
-    public int cfr_renamed_2373();
+   int spr_u2446__u2013_/* $VF was: spr⑆– */();
 
-    public OutputStream cfr_renamed_470();
+   OutputStream spr_u233C_/* $VF was: spr⌼ */();
 }
-

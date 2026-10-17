@@ -1,47 +1,49 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-public class sprtig
-extends RuntimeException {
-    private Throwable cfr_renamed_4;
+public class sprtig extends RuntimeException {
+   private Throwable spr_u2031_;
 
-    public sprtig(String arg0) {
-        super(arg0);
-    }
+   public sprtig(String s) {
+      super(s);
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprtig(String string, Throwable throwable) {
-        super((String)arg0);
-        void arg0;
-        this.cfr_renamed_4 = throwable;
-    }
+   public sprtig(String s, Throwable throwable) {
+      super(s);
+      this.spr_u2031_ = throwable;
+   }
 
-    @Override
-    public Throwable getCause() {
-        return this.cfr_renamed_4;
-    }
+   @Override
+   public Throwable getCause() {
+      return this.spr_u2031_;
+   }
 
-    public static String cfr_renamed_9(String s) {
-        int n = s.length();
-        int n2 = n - 1;
-        char[] cArray = new char[n];
-        int n3 = 4 << 4 ^ 3;
-        int cfr_ignored_0 = 5 << 3 ^ 4;
-        int n4 = n2;
-        int n5 = 5;
-        while (n4 >= 0) {
-            int n6 = n2--;
-            cArray[n6] = (char)(s.charAt(n6) ^ n5);
-            if (n2 < 0) break;
-            int n7 = n2--;
-            cArray[n7] = (char)(s.charAt(n7) ^ n3);
-            n4 = n2;
-        }
-        return new String(cArray);
-    }
+   public static String spr_u2156__u201C_/* $VF was: spr⅖“ */(String s) {
+      int j1 = 5 << 3 ^ 4;
+      int k1 = 4 << 4 ^ 3;
+      int l1 = s.length();
+      char[] achar1 = new char[l1];
+      boolean flag = true;
+      int i;
+      int k = i = l1 - 1;
+      char[] achar = achar1;
+      int j = k1;
+      int i1 = k;
+      byte b0 = 5;
+
+      while (i1 >= 0) {
+         j1 = i;
+         int l = s.charAt(i);
+         i--;
+         achar[j1] = (char)(l ^ b0);
+         if (i < 0) {
+            break;
+         }
+
+         l = i--;
+         achar[l] = (char)(s.charAt(l) ^ j);
+         i1 = i;
+      }
+
+      return new String(achar);
+   }
 }
-

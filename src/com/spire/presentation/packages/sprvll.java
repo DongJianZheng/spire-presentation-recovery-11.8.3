@@ -1,127 +1,97 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.spraol;
-import com.spire.presentation.packages.sprbpm;
-import com.spire.presentation.packages.sprcen;
-import com.spire.presentation.packages.sprcmm;
-import com.spire.presentation.packages.sprddm;
-import com.spire.presentation.packages.sprdl;
-import com.spire.presentation.packages.sprfvg;
-import com.spire.presentation.packages.sprfz;
-import com.spire.presentation.packages.sprlem;
-import com.spire.presentation.packages.sprlyl;
-import com.spire.presentation.packages.sprnfg;
-import com.spire.presentation.packages.sproze;
-import com.spire.presentation.packages.sprrvm;
-import com.spire.presentation.packages.sprtwl;
-import com.spire.presentation.packages.sprxra;
-import com.spire.presentation.packages.spryrm;
 import java.security.SecureRandom;
 
-public abstract class sprvll
-implements sprfz {
-    private sprddm cfr_renamed_86;
-    private int cfr_renamed_152;
-    private int cfr_renamed_112;
-    private int cfr_renamed_119;
-    private byte[] cfr_renamed_91;
-    public char[] cfr_renamed_0;
-    private SecureRandom cfr_renamed_1;
-    private sprlem cfr_renamed_2;
-    private int cfr_renamed_3;
-    private spraol cfr_renamed_4;
+public abstract class sprvll implements sprfz {
+   private sprddm spr_u00A9_;
+   private int spr_u2019_;
+   private int spr_u00B6_;
+   private int spr_u201C_;
+   private byte[] spr_u2018_;
+   public char[] spr_u2020_;
+   private SecureRandom spr_u2026_;
+   private sprlem spr_u203C_;
+   private int spr_u201D_;
+   private spraol spr_u2031_;
 
-    public abstract byte[] cfr_renamed_10670(int var1, sprddm var2, int var3) throws sprlyl;
+   public abstract byte[] spr_u2026__u00AC_/* $VF was: spr…¬ */(int i, sprddm sprddm, int j) throws sprlyl;
 
-    public sprvll(sprlem arg0, char[] arg1) {
-        sprlem sprlem2 = arg0;
-        this(sprlem2, arg1, sprvll.cfr_renamed_7413(sprlem2), (Integer)sprtwl.cfr_renamed_3.get(arg0));
-    }
+   public sprvll(sprlem sprlem, char[] achar) {
+      this(sprlem, achar, spr_u2586__u2013_/* $VF was: spr▆– */(sprlem), (Integer)sprtwl.spr_u201D_.get(sprlem));
+   }
 
-    public sprvll cfr_renamed_4012(int arg0) {
-        this.cfr_renamed_112 = arg0;
-        return this;
-    }
+   public sprvll spr_u2533__u21A1_/* $VF was: spr┳↡ */(int i) {
+      this.spr_u00B6_ = i;
+      return this;
+   }
 
-    public sprvll cfr_renamed_10672(spraol arg0) {
-        this.cfr_renamed_4 = arg0;
-        return this;
-    }
+   public sprvll spr_u21C6__u246B_/* $VF was: spr⇆⑫ */(spraol spraol) {
+      this.spr_u2031_ = spraol;
+      return this;
+   }
 
-    public sprvll cfr_renamed_1555(SecureRandom arg0) {
-        this.cfr_renamed_1 = arg0;
-        return this;
-    }
+   public sprvll spr_u2159__u2042_/* $VF was: spr⅙⁂ */(SecureRandom securerandom) {
+      this.spr_u2026_ = securerandom;
+      return this;
+   }
 
-    @Override
-    public sprbpm cfr_renamed_10668(sprnfg arg0) throws sprlyl {
-        sprvll sprvll2 = this;
-        byte[] byArray = new byte[sprvll2.cfr_renamed_152];
-        if (sprvll2.cfr_renamed_1 == null) {
-            sprvll sprvll3 = this;
-            sprvll3.cfr_renamed_1 = new SecureRandom();
-        }
-        sprvll sprvll4 = this;
-        sprvll4.cfr_renamed_1.nextBytes(byArray);
-        if (sprvll4.cfr_renamed_91 == null) {
-            this.cfr_renamed_91 = new byte[20];
-            this.cfr_renamed_1.nextBytes(this.cfr_renamed_91);
-        }
-        sprvll sprvll5 = this;
-        sprvll sprvll6 = this;
-        sprvll5.cfr_renamed_86 = new sprddm(sprdl.cfr_renamed_3247, new spryrm(sprvll6.cfr_renamed_91, sprvll6.cfr_renamed_119, this.cfr_renamed_4.cfr_renamed_1));
-        sprvll sprvll7 = this;
-        byte[] byArray2 = sprvll7.cfr_renamed_10670(sprvll5.cfr_renamed_112, this.cfr_renamed_86, sprvll7.cfr_renamed_3);
-        byte[] byArray3 = sprvll5.cfr_renamed_10673(new sprddm(this.cfr_renamed_2, new sprfvg(byArray)), byArray2, arg0);
-        sprfvg sprfvg2 = new sprfvg(byArray3);
-        sprrvm sprrvm2 = new sprrvm();
-        sprrvm2.cfr_renamed_5004(this.cfr_renamed_2);
-        sprrvm2.cfr_renamed_5004(new sprfvg(byArray));
-        sprddm sprddm2 = new sprddm(sprdl.cfr_renamed_1579, new sprcen(sprrvm2));
-        return new sprbpm(new sprcmm(this.cfr_renamed_86, sprddm2, sprfvg2));
-    }
+   @Override
+   public sprbpm spr_u233A__u2013_/* $VF was: spr⌺– */(sprnfg sprnfg) throws sprlyl {
+      byte[] abyte3 = new byte[this.spr_u2019_];
+      boolean flag = true;
+      byte[] abyte = abyte3;
+      if (this.spr_u2026_ == null) {
+         this.spr_u2026_ = new SecureRandom();
+      }
 
-    private static /* synthetic */ int cfr_renamed_7413(sprlem arg0) {
-        Integer n = (Integer)sprtwl.cfr_renamed_4.get(arg0);
-        if (n == null) {
-            throw new IllegalArgumentException(new StringBuilder().insert(0, sprxra.cfr_renamed_9("a\u0019l\u0016m\f\"\u001ek\u0016fXi\u001d{Xq\u0011x\u001d\"\u001em\n\"\u0019n\u001fm\nk\fj\u00158X")).append(arg0).toString());
-        }
-        return n;
-    }
+      this.spr_u2026_.nextBytes(abyte);
+      if (this.spr_u2018_ == null) {
+         byte[] abyte4 = new byte[20];
+         boolean flag1 = true;
+         this.spr_u2018_ = abyte4;
+         this.spr_u2026_.nextBytes(this.spr_u2018_);
+      }
 
-    public abstract byte[] cfr_renamed_10673(sprddm var1, byte[] var2, sprnfg var3) throws sprlyl;
+      this.spr_u00A9_ = new sprddm(sprdl.spr_u244A__uFEFF__u2014_, new spryrm(this.spr_u2018_, this.spr_u201C_, this.spr_u2031_.spr_u2026_));
+      byte[] abyte1 = this.spr_u2026__u00AC_/* $VF was: spr…¬ */(this.spr_u00B6_, this.spr_u00A9_, this.spr_u201D_);
+      byte[] abyte2 = this.spr_u3028__u244A_/* $VF was: spr〨⑊ */(new sprddm(this.spr_u203C_, new sprfvg(abyte)), abyte1, sprnfg);
+      sprfvg sprfvg = new sprfvg(abyte2);
+      sprrvm sprrvmx;
+      sprrvm sprrvmx__local60_14 = sprrvmx = new sprrvm();
+      sprrvmx__local60_14.spr_u2153__u2502_/* $VF was: spr⅓│ */(this.spr_u203C_);
+      sprrvmx__local60_14.spr_u2153__u2502_/* $VF was: spr⅓│ */(new sprfvg(abyte));
+      sprddm sprddm = new sprddm(sprdl.spr_u2242__uFEFF__u2014_, new sprcen(sprrvmx__local60_14));
+      return new sprbpm(new sprcmm(this.spr_u00A9_, sprddm, sprfvg));
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprvll cfr_renamed_4013(byte[] byArray, int n) {
-        void arg0;
-        this.cfr_renamed_91 = sproze.cfr_renamed_158((byte[])arg0);
-        this.cfr_renamed_119 = n;
-        return this;
-    }
+   public abstract byte[] spr_u3028__u244A_/* $VF was: spr〨⑊ */(sprddm sprddm, byte[] abyte, sprnfg sprnfg) throws sprlyl;
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprvll(sprlem sprlem2, char[] cArray, int n, int n2) {
-        void arg3;
-        void arg2;
-        void arg0;
-        void arg1;
-        sprvll sprvll2 = this;
-        sprvll sprvll3 = this;
-        sprvll sprvll4 = this;
-        sprvll4.cfr_renamed_0 = arg1;
-        sprvll4.cfr_renamed_112 = 1;
-        sprvll3.cfr_renamed_2 = arg0;
-        sprvll3.cfr_renamed_3 = arg2;
-        sprvll2.cfr_renamed_152 = arg3;
-        sprvll2.cfr_renamed_4 = spraol.cfr_renamed_0;
-        sprvll2.cfr_renamed_119 = 1024;
-    }
+   public sprvll spr_u3004__u21A1_/* $VF was: spr〄↡ */(byte[] abyte, int i) {
+      this.spr_u2018_ = sproze.spr_u2592__u201D_/* $VF was: spr▒” */(abyte);
+      this.spr_u201C_ = i;
+      return this;
+   }
+
+   public sprvll(sprlem sprlem, char[] achar, int i, int j) {
+      this.spr_u2020_ = achar;
+      this.spr_u00B6_ = 1;
+      this.spr_u203C_ = sprlem;
+      this.spr_u201D_ = i;
+      this.spr_u2019_ = j;
+      this.spr_u2031_ = spraol.spr_u2020_;
+      this.spr_u201C_ = 1024;
+   }
+
+   private static int spr_u2586__u2013_(com.spire.presentation.packages.sprlem arg0) {
+      java.util.Map recoveredValue0 = com.spire.presentation.packages.sprtwl.spr_u2031_;
+      java.lang.Object recoveredValue1 = ((java.util.Map)(recoveredValue0)).get((java.lang.Object)(arg0));
+      java.lang.Integer recoveredValue2 = (java.lang.Integer)((java.lang.Object)(recoveredValue1));
+      java.lang.Integer recoveredValue3 = recoveredValue2;
+      if (!(recoveredValue2 != null)) {
+         java.lang.IllegalArgumentException recoveredValue12 = new java.lang.IllegalArgumentException((java.lang.String)((((java.lang.StringBuilder)((((java.lang.StringBuilder)((((java.lang.StringBuilder)((new java.lang.StringBuilder()))).insert((int)(0), (java.lang.String)((com.spire.presentation.packages.sprxra.spr_u2156__u201C_((java.lang.String)(("a\u0019l\u0016m\f\"\u001ek\u0016fXi\u001d{Xq\u0011x\u001d\"\u001em\n\"\u0019n\u001fm\nk\fj\u00158X"))))))))).append((java.lang.Object)(arg0))))).toString())));
+         throw recoveredValue12;
+      }
+      int recoveredValue13 = ((java.lang.Integer)(recoveredValue3)).intValue();
+      return (int)(recoveredValue13);
+   }
 }
-

@@ -1,23 +1,13 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
 public class sprnyf {
-    public int cfr_renamed_2;
-    public int cfr_renamed_3;
-    public int cfr_renamed_4;
+   public int spr_u203C_;
+   public int spr_u201D_;
+   public int spr_u2031_;
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprnyf(int n, int n2, int n3) {
-        void arg1;
-        void arg0;
-        sprnyf sprnyf2 = this;
-        this.cfr_renamed_3 = arg0;
-        sprnyf2.cfr_renamed_4 = arg1;
-        sprnyf2.cfr_renamed_2 = n3;
-    }
+   public sprnyf(int i, int j, int k) {
+      this.spr_u201D_ = i;
+      this.spr_u2031_ = j;
+      this.spr_u203C_ = k;
+   }
 }
-

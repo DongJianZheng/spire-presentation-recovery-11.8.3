@@ -1,37 +1,25 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
-
-import com.spire.presentation.packages.sprmjp;
-import com.spire.presentation.packages.sprtea;
-import com.spire.presentation.packages.sprzsp;
 
 @sprtea
 public final class sprkso {
-    private static sprmjp cfr_renamed_4;
+   private static sprmjp spr_u2031_ = new sprmjp();
 
-    static {
-        sprzsp sprzsp2;
-        cfr_renamed_4 = new sprmjp();
-        sprzsp sprzsp3 = sprzsp2 = new sprzsp();
-        sprzsp sprzsp4 = sprzsp2;
-        sprzsp4.cfr_renamed_825(61607, 9642);
-        sprzsp4.cfr_renamed_825(61558, 10070);
-        sprzsp3.cfr_renamed_825(61656, 10146);
-        sprzsp3.cfr_renamed_825(61692, 10003);
-        sprzsp sprzsp5 = new sprzsp();
-        sprzsp5.cfr_renamed_825(61623, 8226);
-        cfr_renamed_4.cfr_renamed_12432("Wingdings", sprzsp2);
-        cfr_renamed_4.cfr_renamed_12432("Symbol", sprzsp5);
-    }
+   static {
+      sprzsp sprzsp = new sprzsp();
+      sprzsp.spr_u257D__u2020_/* $VF was: spr╽† */(61607, 9642);
+      sprzsp.spr_u257D__u2020_/* $VF was: spr╽† */(61558, 10070);
+      sprzsp.spr_u257D__u2020_/* $VF was: spr╽† */(61656, 10146);
+      sprzsp.spr_u257D__u2020_/* $VF was: spr╽† */(61692, 10003);
+      sprzsp sprzspx;
+      (sprzspx = new sprzsp()).spr_u257D__u2020_/* $VF was: spr╽† */(61623, 8226);
+      spr_u2031_.spr_u258F__u2521_/* $VF was: spr▏┡ */("Wingdings", sprzsp);
+      spr_u2031_.spr_u258F__u2521_/* $VF was: spr▏┡ */("Symbol", sprzspx);
+   }
 
-    @sprtea
-    public static int cfr_renamed_14891(int arg0, String arg1) {
-        if (!cfr_renamed_4.cfr_renamed_8526(arg1) || !((sprzsp)cfr_renamed_4.cfr_renamed_1600(arg1)).cfr_renamed_14000(arg0)) {
-            return 0;
-        }
-        return ((sprzsp)cfr_renamed_4.cfr_renamed_1600(arg1)).cfr_renamed_576(arg0);
-    }
+   @sprtea
+   public static int spr_u252A__u251D_/* $VF was: spr┪┝ */(int i, String s) {
+      return spr_u2031_.spr_u252E__u233A_/* $VF was: spr┮⌺ */(s) && ((sprzsp)spr_u2031_.spr_u251A_/* $VF was: spr┚ */(s)).spr_u252B__u2529_/* $VF was: spr┫┩ */(i)
+         ? ((sprzsp)spr_u2031_.spr_u251A_/* $VF was: spr┚ */(s)).spr_u2534_/* $VF was: spr┴ */(i)
+         : 0;
+   }
 }
-

@@ -1,24 +1,16 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprgye;
-import com.spire.presentation.packages.sprybl;
-import com.spire.presentation.packages.spryeg;
 import java.security.SecureRandom;
 
-public class sprdyf
-extends sprgye {
-    private final spryeg cfr_renamed_4;
+public class sprdyf extends sprgye {
+   private final spryeg spr_u2031_;
 
-    public sprdyf(SecureRandom arg0, spryeg arg1) {
-        super(null != arg0 ? arg0 : sprybl.cfr_renamed_2794(), 256);
-        this.cfr_renamed_4 = arg1;
-    }
+   public sprdyf(SecureRandom securerandom, spryeg spryeg) {
+      super(null != securerandom ? securerandom : sprybl.spr_u21C6__uFEFF__u2014_/* $VF was: spr⇆﻿— */(), 256);
+      this.spr_u2031_ = spryeg;
+   }
 
-    public spryeg cfr_renamed_6378() {
-        return this.cfr_renamed_4;
-    }
+   public spryeg spr_u2555__u2243_/* $VF was: spr╕≃ */() {
+      return this.spr_u2031_;
+   }
 }
-

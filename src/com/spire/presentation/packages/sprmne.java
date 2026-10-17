@@ -1,128 +1,120 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprcme;
-import com.spire.presentation.packages.sprcxe;
-import com.spire.presentation.packages.sprjan;
-import com.spire.presentation.packages.sprope;
-import com.spire.presentation.packages.sprvva;
-import com.spire.presentation.packages.sprx;
-import com.spire.presentation.packages.sprxue;
-import com.spire.presentation.packages.spryte;
-import com.spire.presentation.packages.sprzra;
 import java.io.IOException;
 
-public class sprmne
-extends sprvva
-implements sprx {
-    private char[] cfr_renamed_4;
+public class sprmne extends sprvva implements sprx {
+   private char[] spr_u2031_;
 
-    public static sprmne cfr_renamed_341(spryte arg0, boolean arg1) {
-        sprvva sprvva2 = arg0.cfr_renamed_2456();
-        if (arg1 || sprvva2 instanceof sprmne) {
-            return sprmne.cfr_renamed_23(sprvva2);
-        }
-        return new sprmne(sprxue.cfr_renamed_23(sprvva2).cfr_renamed_186());
-    }
+   public static sprmne spr_u2516__u201C_/* $VF was: spr┖“ */(spryte spryte, boolean i) {
+      sprvva sprvva = spryte.spr_u2514__u2022_/* $VF was: spr└• */();
+      return !i && !(sprvva instanceof sprmne)
+         ? new sprmne(sprxue.spr_u2531__u201C_/* $VF was: spr┱“ */(sprvva).spr_u222D__u21C6_/* $VF was: spr∭⇆ */())
+         : spr_u2531__u201C_/* $VF was: spr┱“ */(sprvva);
+   }
 
-    /*
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    public static sprmne cfr_renamed_23(Object arg0) {
-        if (arg0 == null || arg0 instanceof sprmne) {
-            return (sprmne)arg0;
-        }
-        if (!(arg0 instanceof byte[])) {
-            throw new IllegalArgumentException(new StringBuilder().insert(0, sprjan.cfr_renamed_9("\u0012n\u0017g\u001cc\u0017\"\u0014`\u0011g\u0018v[k\u0015\"\u001cg\u000fK\u0015q\u000fc\u0015a\u001e8[")).append(arg0.getClass().getName()).toString());
-        }
-        try {
-            return (sprmne)sprmne.cfr_renamed_184((byte[])arg0);
-        }
-        catch (Exception exception) {
-            throw new IllegalArgumentException(new StringBuilder().insert(0, sprcxe.cfr_renamed_9("\u0018]\u001e\\\u0019Z\u0013T]V\u000fA\u0012A]Z\u0013\u0013\u001aV\tz\u0013@\tR\u0013P\u0018\t]")).append(exception.toString()).toString());
-        }
-    }
+   public static sprmne spr_u2531__u201C_/* $VF was: spr┱“ */(Object object) {
+      if (object == null || object instanceof sprmne) {
+         return (sprmne)object;
+      }
 
-    public sprmne(String string) {
-        this.cfr_renamed_4 = string.toCharArray();
-    }
+      if (object instanceof byte[]) {
+         try {
+            return (sprmne)spr_u25D1__u2019_/* $VF was: spr◑’ */((byte[])object);
+         } catch (Exception exception) {
+            throw new IllegalArgumentException(
+               new StringBuilder()
+                  .insert(
+                     0, sprcxe.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u0018]\u001e\\\u0019Z\u0013T]V\u000fA\u0012A]Z\u0013\u0013\u001aV\tz\u0013@\tR\u0013P\u0018\t]")
+                  )
+                  .append(exception.toString())
+                  .toString()
+            );
+         }
+      } else {
+         throw new IllegalArgumentException(
+            new StringBuilder()
+               .insert(
+                  0,
+                  sprjan.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u0012n\u0017g\u001cc\u0017\"\u0014`\u0011g\u0018v[k\u0015\"\u001cg\u000fK\u0015q\u000fc\u0015a\u001e8[")
+               )
+               .append(object.getClass().getName())
+               .toString()
+         );
+      }
+   }
 
-    @Override
-    public boolean cfr_renamed_4575() {
-        return false;
-    }
+   public sprmne(String s) {
+      this.spr_u2031_ = s.toCharArray();
+   }
 
-    public String toString() {
-        return this.cfr_renamed_314();
-    }
+   @Override
+   public boolean spr_u252F__u201D_/* $VF was: spr┯” */() {
+      return false;
+   }
 
-    @Override
-    public String cfr_renamed_314() {
-        return new String(this.cfr_renamed_4);
-    }
+   @Override
+   public String toString() {
+      return this.spr_u2327_/* $VF was: spr⌧ */();
+   }
 
-    @Override
-    public boolean cfr_renamed_4788(sprvva arg0) {
-        if (!(arg0 instanceof sprmne)) {
-            return false;
-        }
-        sprmne sprmne2 = (sprmne)arg0;
-        return sprzra.cfr_renamed_561(this.cfr_renamed_4, sprmne2.cfr_renamed_4);
-    }
+   @Override
+   public String spr_u2327_/* $VF was: spr⌧ */() {
+      return new String(this.spr_u2031_);
+   }
 
-    @Override
-    public int cfr_renamed_4616() {
-        return 1 + sprcme.cfr_renamed_4586(this.cfr_renamed_4.length * 2) + this.cfr_renamed_4.length * 2;
-    }
+   @Override
+   public boolean spr_u2502__u2021_/* $VF was: spr│‡ */(sprvva sprvva) {
+      if (!(sprvva instanceof sprmne)) {
+         return false;
+      }
 
-    public sprmne(char[] cArray) {
-        this.cfr_renamed_4 = cArray;
-    }
+      sprmne sprmne = (sprmne)sprvva;
+      return sprzra.spr_u2242__u2021_/* $VF was: spr≂‡ */(this.spr_u2031_, sprmne.spr_u2031_);
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    @Override
-    public void cfr_renamed_4613(sprope sprope2) throws IOException {
-        int n;
-        void arg0;
-        void v0 = arg0;
-        v0.cfr_renamed_4787(30);
-        v0.cfr_renamed_4782(this.cfr_renamed_4.length * 2);
-        int n2 = n = 0;
-        while (n2 != this.cfr_renamed_4.length) {
-            char c = this.cfr_renamed_4[n];
-            void v2 = arg0;
-            v2.cfr_renamed_4787((byte)(c >> 8));
-            v2.cfr_renamed_4787((byte)c);
-            n2 = ++n;
-        }
-    }
+   @Override
+   public int spr_u201D__u2021_/* $VF was: spr”‡ */() {
+      return 1 + sprcme.spr_u252C__u222B_/* $VF was: spr┬∫ */(this.spr_u2031_.length * 2) + this.spr_u2031_.length * 2;
+   }
 
-    @Override
-    public int hashCode() {
-        return sprzra.cfr_renamed_544(this.cfr_renamed_4);
-    }
+   public sprmne(char[] achar) {
+      this.spr_u2031_ = achar;
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprmne(byte[] byArray) {
-        int n;
-        char[] cArray = new char[byArray.length / 2];
-        int n2 = n = 0;
-        while (n2 != cArray.length) {
-            void arg0;
-            int n3 = n;
-            char c = (char)(arg0[2 * n3] << 8 | arg0[2 * n + 1] & 0xFF);
-            cArray[n3] = c;
-            n2 = ++n;
-        }
-        this.cfr_renamed_4 = cArray;
-    }
+   @Override
+   public void spr_u2588__u201D_/* $VF was: spr█” */(sprope sprope) throws IOException {
+      sprope.spr_u2502__u222B_/* $VF was: spr│∫ */(30);
+      sprope.spr_u224B__u222B_/* $VF was: spr≋∫ */(this.spr_u2031_.length * 2);
+
+      int i;
+      for (int j = i = 0; j != this.spr_u2031_.length; j = i) {
+         char c0;
+         char c1 = c0 = this.spr_u2031_[i];
+         byte b0 = (byte)(c0 >> '\b');
+         i++;
+         sprope.spr_u2502__u222B_/* $VF was: spr│∫ */(b0);
+         sprope.spr_u2502__u222B_/* $VF was: spr│∫ */((byte)c1);
+      }
+   }
+
+   @Override
+   public int hashCode() {
+      return sprzra.spr_u2585__u201D_/* $VF was: spr▅” */(this.spr_u2031_);
+   }
+
+   public sprmne(byte[] abyte) {
+      char[] achar1 = new char[abyte.length / 2];
+      char c0 = '\u0001';
+      char[] achar = achar1;
+
+      int i;
+      for (int j = i = 0; j != achar.length; j = i) {
+         int k = i;
+         c0 = (char)(abyte[2 * i] << 8 | abyte[2 * i + 1] & 0xFF);
+         i++;
+         achar[k] = c0;
+      }
+
+      this.spr_u2031_ = achar;
+   }
 }
-

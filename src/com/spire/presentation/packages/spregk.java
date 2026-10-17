@@ -1,49 +1,40 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprbkh;
-import com.spire.presentation.packages.sprfih;
-import com.spire.presentation.packages.sprkgh;
-import com.spire.presentation.packages.sprlfh;
-import com.spire.presentation.packages.sproeh;
-import com.spire.presentation.packages.sproz;
-import com.spire.presentation.packages.sprsjh;
-import com.spire.presentation.packages.sprsjk;
-import com.spire.presentation.packages.sprzhk;
 import java.util.ArrayList;
 import java.util.Iterator;
 import java.util.List;
 
 public class spregk {
-    private final List<sprsjk> cfr_renamed_4;
+   private final List<sprsjk> spr_u2031_ = new ArrayList<>();
 
-    public spregk() {
-        spregk spregk2 = this;
-        spregk2.cfr_renamed_4 = new ArrayList<sprsjk>();
-    }
+   public void spr_u2500__u2440_/* $VF was: spr─⑀ */(sprsjk sprsjk) {
+      this.spr_u2031_.add(sprsjk);
+   }
 
-    public void cfr_renamed_9604(sprsjk arg0) {
-        this.cfr_renamed_4.add(arg0);
-    }
+   public sprzhk spr_u2517__u2440_/* $VF was: spr┗⑀ */(sproz sproz, byte[] abyte) {
+      byte[] abyte1 = sproz.spr_u2520_/* $VF was: spr┠ */(abyte);
+      byte[] abyte2 = sproz.spr_u2447_/* $VF was: spr⑇ */();
+      byte[] abyte3 = sproz.spr_u2587__u2013_/* $VF was: spr▇– */();
+      sprsjh sprsjh = sproeh.spr_u244A__u232C_/* $VF was: spr⑊⌬ */();
 
-    public sprzhk cfr_renamed_9605(sproz arg0, byte[] arg1) {
-        Iterator<sprsjk> iterator;
-        sproz sproz2 = arg0;
-        byte[] byArray = sproz2.cfr_renamed_1512(arg1);
-        byte[] byArray2 = sproz2.cfr_renamed_1521();
-        byte[] byArray3 = sproz2.cfr_renamed_596();
-        sprsjh sprsjh2 = sproeh.cfr_renamed_7843();
-        Iterator<sprsjk> iterator2 = iterator = this.cfr_renamed_4.iterator();
-        while (iterator2.hasNext()) {
-            sprsjk sprsjk2 = iterator.next();
-            sprlfh[] sprlfhArray = new sprlfh[1];
-            sprlfhArray[0] = sprsjk2.cfr_renamed_2588(byArray2);
-            sprsjh2.cfr_renamed_9606(sprlfhArray);
-            iterator2 = iterator;
-        }
-        return new sprzhk(sprfih.cfr_renamed_7843().cfr_renamed_9607(sprsjh2.cfr_renamed_9608()).cfr_renamed_9609(sprbkh.cfr_renamed_8260(sprkgh.cfr_renamed_7843().cfr_renamed_9610(byArray).cfr_renamed_9611(byArray3).cfr_renamed_9612())).cfr_renamed_9613());
-    }
+      Iterator iterator;
+      for (Iterator iterator1 = iterator = this.spr_u2031_.iterator(); iterator1.hasNext(); iterator1 = iterator) {
+         sprsjk sprsjk = (sprsjk)iterator.next();
+         sprlfh[] asprlfh = new sprlfh[1];
+         boolean flag = true;
+         asprlfh[0] = sprsjk.spr_u2542__u2013_/* $VF was: spr╂– */(abyte2);
+         sprsjh.spr_u2595__u232D_/* $VF was: spr▕⌭ */(asprlfh);
+      }
+
+      return new sprzhk(
+         sprfih.spr_u244A__u232C_/* $VF was: spr⑊⌬ */()
+            .spr_u2525__u232E_/* $VF was: spr┥⌮ */(sprsjh.spr_u2509__u232D_/* $VF was: spr┉⌭ */())
+            .spr_u25A1__u232E_/* $VF was: spr□⌮ */(
+               sprbkh.spr_u21A0__u232D_/* $VF was: spr↠⌭ */(
+                  sprkgh.spr_u244A__u232C_/* $VF was: spr⑊⌬ */().spr_u2522__u232E_/* $VF was: spr┢⌮ */(abyte1).spr_u251F__u2031_/* $VF was: spr┟‱ */(abyte3).spr_u21C7__u2339_/* $VF was: spr⇇⌹ */()
+               )
+            )
+            .spr_u2031__u2339_/* $VF was: spr‱⌹ */()
+      );
+   }
 }
-

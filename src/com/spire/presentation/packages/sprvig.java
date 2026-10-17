@@ -1,89 +1,52 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprsog;
-import com.spire.presentation.packages.sprxlg;
 import java.security.cert.CertPath;
 
-public class sprvig
-extends sprsog {
-    private int cfr_renamed_3;
-    private CertPath cfr_renamed_4;
+public class sprvig extends sprsog {
+   private int spr_u201D_ = -1;
+   private CertPath spr_u2031_ = null;
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprvig(sprxlg sprxlg2) {
-        void arg0;
-        sprvig sprvig2 = this;
-        super((sprxlg)arg0);
-        sprvig2.cfr_renamed_3 = -1;
-        sprvig2.cfr_renamed_4 = null;
-    }
+   public sprvig(sprxlg sprxlg) {
+      super(sprxlg);
+   }
 
-    public CertPath cfr_renamed_315() {
-        return this.cfr_renamed_4;
-    }
+   public CertPath spr_u3027__u2019_/* $VF was: spr〧’ */() {
+      return this.spr_u2031_;
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprvig(sprxlg sprxlg2, Throwable throwable, CertPath certPath, int n) {
-        void arg2;
-        void arg3;
-        void arg1;
-        void arg0;
-        sprvig sprvig2 = this;
-        super((sprxlg)arg0, (Throwable)arg1);
-        sprvig2.cfr_renamed_3 = -1;
-        sprvig2.cfr_renamed_4 = null;
-        if (certPath == null || arg3 == -1) {
-            throw new IllegalArgumentException();
-        }
-        if (arg3 < -1 || arg3 >= arg2.getCertificates().size()) {
-            throw new IndexOutOfBoundsException();
-        }
-        this.cfr_renamed_4 = arg2;
-        this.cfr_renamed_3 = arg3;
-    }
+   public sprvig(sprxlg sprxlg, Throwable throwable, CertPath certpath, int i) {
+      super(sprxlg, throwable);
+      if (certpath == null || i == -1) {
+         throw new IllegalArgumentException();
+      }
 
-    public int cfr_renamed_320() {
-        return this.cfr_renamed_3;
-    }
+      if (i >= -1 && i < certpath.getCertificates().size()) {
+         this.spr_u2031_ = certpath;
+         this.spr_u201D_ = i;
+      } else {
+         throw new IndexOutOfBoundsException();
+      }
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprvig(sprxlg sprxlg2, CertPath certPath, int n) {
-        void arg1;
-        void arg2;
-        void arg0;
-        sprvig sprvig2 = this;
-        super((sprxlg)arg0);
-        sprvig2.cfr_renamed_3 = -1;
-        sprvig2.cfr_renamed_4 = null;
-        if (certPath == null || arg2 == -1) {
-            throw new IllegalArgumentException();
-        }
-        if (arg2 < -1 || arg2 >= arg1.getCertificates().size()) {
-            throw new IndexOutOfBoundsException();
-        }
-        this.cfr_renamed_4 = arg1;
-        this.cfr_renamed_3 = arg2;
-    }
+   public int spr_u250D__uFEFF__u2014_/* $VF was: spr┍﻿— */() {
+      return this.spr_u201D_;
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprvig(sprxlg sprxlg2, Throwable throwable) {
-        void arg1;
-        void arg0;
-        sprvig sprvig2 = this;
-        super((sprxlg)arg0, (Throwable)arg1);
-        sprvig2.cfr_renamed_3 = -1;
-        sprvig2.cfr_renamed_4 = null;
-    }
+   public sprvig(sprxlg sprxlg, CertPath certpath, int i) {
+      super(sprxlg);
+      if (certpath == null || i == -1) {
+         throw new IllegalArgumentException();
+      }
+
+      if (i >= -1 && i < certpath.getCertificates().size()) {
+         this.spr_u2031_ = certpath;
+         this.spr_u201D_ = i;
+      } else {
+         throw new IndexOutOfBoundsException();
+      }
+   }
+
+   public sprvig(sprxlg sprxlg, Throwable throwable) {
+      super(sprxlg, throwable);
+   }
 }
-

@@ -1,53 +1,37 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprivf;
-import com.spire.presentation.packages.sprkoe;
-import com.spire.presentation.packages.sprmfka;
-import com.spire.presentation.packages.sprtua;
 import java.security.spec.AlgorithmParameterSpec;
 import java.util.HashMap;
 import java.util.Map;
 
-public class sprncf
-implements AlgorithmParameterSpec {
-    private static Map cfr_renamed_112;
-    public static final sprncf cfr_renamed_119;
-    public static final sprncf cfr_renamed_91;
-    public static final sprncf cfr_renamed_0;
-    public static final sprncf cfr_renamed_1;
-    public static final sprncf cfr_renamed_2;
-    public static final sprncf cfr_renamed_3;
-    private final String cfr_renamed_4;
+public class sprncf implements AlgorithmParameterSpec {
+      private sprncf(sprivf parameters) {
+      this.spr_u2031_ = sprkoe.spr_u2543__u201D_(parameters.spr_u232D__uFEFF__u2014_());
+   }
 
-    static {
-        cfr_renamed_0 = new sprncf(sprivf.cfr_renamed_119);
-        cfr_renamed_1 = new sprncf(sprivf.cfr_renamed_93);
-        cfr_renamed_3 = new sprncf(sprivf.cfr_renamed_86);
-        cfr_renamed_91 = new sprncf(sprivf.cfr_renamed_96);
-        cfr_renamed_2 = new sprncf(sprivf.cfr_renamed_91);
-        cfr_renamed_119 = new sprncf(sprivf.cfr_renamed_0);
-        cfr_renamed_112 = new HashMap();
-        cfr_renamed_112.put(sprtua.cfr_renamed_9("\u0017T\f[\u0007Z\u0012\u0018\f\\\f\u0018\u0006Y\u0004F\u0016\\\u0006"), cfr_renamed_0);
-        cfr_renamed_112.put(sprmfka.cfr_renamed_9("HTS[XZM\u0018S\\S\u0018Y\\HVOX@PT\\N][Y"), cfr_renamed_1);
-        cfr_renamed_112.put(sprtua.cfr_renamed_9("G\u0004\\\u000bW\nBH\\\f\\HV\nX\u0015G\u0000F\u0016P\u0001"), cfr_renamed_3);
-        cfr_renamed_112.put(sprmfka.cfr_renamed_9("G[\\TWUB\u0017C\u0017VVTIFSV"), cfr_renamed_91);
-        cfr_renamed_112.put(sprtua.cfr_renamed_9("G\u0004\\\u000bW\nBHCHV\fG\u0006@\bO\u0000[\fA\rT\t"), cfr_renamed_2);
-        cfr_renamed_112.put(sprmfka.cfr_renamed_9("HTS[XZM\u0018L\u0018YZWEHPIF_Q"), cfr_renamed_119);
-    }
+   private static Map spr_u00B6_ = new HashMap();
+   public static final sprncf spr_u201C_ = new sprncf(sprivf.spr_u2020_);
+   public static final sprncf spr_u2018_ = new sprncf(sprivf.spr_uFE3B_);
+   public static final sprncf spr_u2020_ = new sprncf(sprivf.spr_u201C_);
+   public static final sprncf spr_u2026_ = new sprncf(sprivf.spr_u00AE_);
+   public static final sprncf spr_u203C_ = new sprncf(sprivf.spr_u2018_);
+   public static final sprncf spr_u201D_ = new sprncf(sprivf.spr_u00A9_);
+   private final String spr_u2031_;
 
-    private /* synthetic */ sprncf(sprivf sprivf2) {
-        this.cfr_renamed_4 = sprkoe.cfr_renamed_116(sprivf2.cfr_renamed_313());
-    }
+   static {
+      spr_u00B6_.put(sprtua.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u0017T\f[\u0007Z\u0012\u0018\f\\\f\u0018\u0006Y\u0004F\u0016\\\u0006"), spr_u2020_);
+      spr_u00B6_.put(sprmfka.spr_u2156__u201C_/* $VF was: spr⅖“ */("HTS[XZM\u0018S\\S\u0018Y\\HVOX@PT\\N][Y"), spr_u2026_);
+      spr_u00B6_.put(sprtua.spr_u2156__u201C_/* $VF was: spr⅖“ */("G\u0004\\\u000bW\nBH\\\f\\HV\nX\u0015G\u0000F\u0016P\u0001"), spr_u201D_);
+      spr_u00B6_.put(sprmfka.spr_u2156__u201C_/* $VF was: spr⅖“ */("G[\\TWUB\u0017C\u0017VVTIFSV"), spr_u2018_);
+      spr_u00B6_.put(sprtua.spr_u2156__u201C_/* $VF was: spr⅖“ */("G\u0004\\\u000bW\nBHCHV\fG\u0006@\bO\u0000[\fA\rT\t"), spr_u203C_);
+      spr_u00B6_.put(sprmfka.spr_u2156__u201C_/* $VF was: spr⅖“ */("HTS[XZM\u0018L\u0018YZWEHPIF_Q"), spr_u201C_);
+   }
 
-    public String cfr_renamed_313() {
-        return this.cfr_renamed_4;
-    }
+   public String spr_u232D__uFEFF__u2014_/* $VF was: spr⌭﻿— */() {
+      return this.spr_u2031_;
+   }
 
-    public static sprncf cfr_renamed_5644(String arg0) {
-        return (sprncf)cfr_renamed_112.get(sprkoe.cfr_renamed_425(arg0));
-    }
+   public static sprncf spr_u322B__u20E1__u222F_/* $VF was: spr㈫⃡∯ */(String s) {
+      return (sprncf)spr_u00B6_.get(sprkoe.spr_u2578__u201D_/* $VF was: spr╸” */(s));
+   }
 }
-

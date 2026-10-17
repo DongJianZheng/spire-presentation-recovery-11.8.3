@@ -1,55 +1,44 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprdab;
-import com.spire.presentation.packages.sprdz;
-import com.spire.presentation.packages.sprlwy;
-import com.spire.presentation.packages.sprnco;
-import com.spire.presentation.packages.sprrzn;
-import com.spire.presentation.packages.sprtea;
-import com.spire.presentation.packages.sprtgo;
-import com.spire.presentation.packages.sprvrx;
 import java.util.Iterator;
 
 @sprtea
-public class sprqeo
-extends sprrzn {
-    @sprtea
-    public sprqeo() {
-        super(sprlwy.cfr_renamed_9("u\u0010E\u0011Y\bb\u0004Q\u0016"));
-    }
+public class sprqeo extends sprrzn {
+   @sprtea
+   public sprqeo() {
+      super(sprlwy.spr_u2156__u201C_/* $VF was: spr⅖“ */("u\u0010E\u0011Y\bb\u0004Q\u0016"));
+   }
 
-    @sprtea
-    public sprdz cfr_renamed_15763() {
-        Iterator iterator;
-        sprdz sprdz2 = this.cfr_renamed_15477(sprdab.cfr_renamed_9("Q4a5},F u"));
-        sprvrx<sprtgo> sprvrx2 = new sprvrx<sprtgo>(sprdz2.size());
-        sprtgo sprtgo2 = null;
-        Iterator iterator2 = iterator = sprdz2.iterator();
-        while (iterator2.hasNext()) {
-            sprnco sprnco2 = (sprnco)iterator.next();
-            sprtgo2 = new sprtgo(sprnco2);
-            iterator2 = iterator;
-            sprvrx2.cfr_renamed_12808(sprtgo2);
-        }
-        return sprvrx2;
-    }
+   @sprtea
+   public sprdz spr_u2327__u250F_/* $VF was: spr⌧┏ */() {
+      sprdz sprdz = this.spr_u21A1__u250E_/* $VF was: spr↡┎ */(sprdab.spr_u2156__u201C_/* $VF was: spr⅖“ */("Q4a5},F u"));
+      sprvrx sprvrx = new sprvrx(sprdz.size());
+      Object object = null;
+      Iterator iterator;
+      Iterator iterator1 = iterator = sprdz.iterator();
 
-    @sprtea
-    public sprqeo(sprnco arg0) {
-        super(arg0);
-    }
+      while (iterator1.hasNext()) {
+         sprnco sprnco = (sprnco)iterator.next();
+         object = new sprtgo(sprnco);
+         iterator1 = iterator;
+         sprvrx.spr_u3028__u00AC_/* $VF was: spr〨¬ */(object);
+      }
 
-    @sprtea
-    public sprqeo cfr_renamed_15764(sprtgo arg0) {
-        if (arg0 == null) {
-            return this;
-        }
-        sprqeo sprqeo2 = this;
-        sprqeo2.cfr_renamed_15271(arg0);
-        return sprqeo2;
-    }
+      return sprvrx;
+   }
+
+   @sprtea
+   public sprqeo(sprnco sprnco) {
+      super(sprnco);
+   }
+
+   @sprtea
+   public sprqeo spr_u25A7__u2512_/* $VF was: spr▧┒ */(sprtgo sprtgo) {
+      if (sprtgo == null) {
+         return this;
+      }
+
+      this.spr_u224B__u250E_/* $VF was: spr≋┎ */(sprtgo);
+      return this;
+   }
 }
-

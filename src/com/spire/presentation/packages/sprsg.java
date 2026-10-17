@@ -1,18 +1,11 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprxe;
 import java.security.PrivateKey;
 
-public interface sprsg
-extends sprxe,
-PrivateKey {
-    public long cfr_renamed_5649();
+public interface sprsg extends sprxe, PrivateKey {
+   long spr_u2514__uFEFF__u2014_/* $VF was: spr└﻿— */();
 
-    public long cfr_renamed_320();
+   long spr_u250D__uFEFF__u2014_/* $VF was: spr┍﻿— */();
 
-    public sprsg cfr_renamed_3249(int var1);
+   sprsg spr_u2449__uFEFF__u2014_/* $VF was: spr⑉﻿— */(int i);
 }
-

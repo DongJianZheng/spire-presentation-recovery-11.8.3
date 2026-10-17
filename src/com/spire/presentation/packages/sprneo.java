@@ -1,30 +1,22 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
-
-import com.spire.presentation.packages.sprtea;
-import com.spire.presentation.packages.sprujo;
 
 @sprtea
 public class sprneo {
-    private int cfr_renamed_4;
+   private int spr_u2031_;
 
-    @sprtea
-    public void cfr_renamed_16808(sprujo arg0) {
-        arg0.cfr_renamed_13218();
-        arg0.cfr_renamed_13218();
-        arg0.cfr_renamed_13218();
-        sprujo sprujo2 = arg0;
-        arg0.cfr_renamed_13220();
-        this.cfr_renamed_4 = arg0.cfr_renamed_13218();
-        sprujo2.cfr_renamed_13220();
-        sprujo2.cfr_renamed_13218();
-    }
+   @sprtea
+   public void spr_u322B__u20E1__u2515_/* $VF was: spr㈫⃡┕ */(sprujo sprujo) {
+      sprujo.spr_u201C__u2514_/* $VF was: spr“└ */();
+      sprujo.spr_u201C__u2514_/* $VF was: spr“└ */();
+      sprujo.spr_u201C__u2514_/* $VF was: spr“└ */();
+      sprujo.spr_u00AC__u2518_/* $VF was: spr¬┘ */();
+      this.spr_u2031_ = sprujo.spr_u201C__u2514_/* $VF was: spr“└ */();
+      sprujo.spr_u00AC__u2518_/* $VF was: spr¬┘ */();
+      sprujo.spr_u201C__u2514_/* $VF was: spr“└ */();
+   }
 
-    @sprtea
-    public int cfr_renamed_16450() {
-        return this.cfr_renamed_4;
-    }
+   @sprtea
+   public int spr_u203C__u2516_/* $VF was: spr‼┖ */() {
+      return this.spr_u2031_;
+   }
 }
-

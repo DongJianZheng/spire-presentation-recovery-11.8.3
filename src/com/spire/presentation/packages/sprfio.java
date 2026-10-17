@@ -1,111 +1,106 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprosc;
-import com.spire.presentation.packages.sprtco;
-import com.spire.presentation.packages.sprtea;
 import java.util.HashSet;
 import java.util.Iterator;
 import java.util.Set;
 
 @sprtea
 public final class sprfio {
-    public static final int cfr_renamed_2 = 1;
-    public static final int cfr_renamed_3 = 2;
-    public static final int cfr_renamed_4 = 2;
+   public static final int spr_u203C_ = 1;
+   public static final int spr_u201D_ = 2;
+   public static final int spr_u2031_ = 2;
 
-    public static String cfr_renamed_9(String s) {
-        int n = s.length();
-        int n2 = n - 1;
-        char[] cArray = new char[n];
-        int n3 = 1 << 3 ^ 4;
-        int cfr_ignored_0 = (3 ^ 5) << 3;
-        int n4 = n2;
-        int n5 = 4 << 3;
-        while (n4 >= 0) {
-            int n6 = n2--;
-            cArray[n6] = (char)(s.charAt(n6) ^ n5);
-            if (n2 < 0) break;
-            int n7 = n2--;
-            cArray[n7] = (char)(s.charAt(n7) ^ n3);
-            n4 = n2;
-        }
-        return new String(cArray);
-    }
+   public static String spr_u2156__u201C_/* $VF was: spr⅖“ */(String s) {
+      int j1 = (3 ^ 5) << 3;
+      int k1 = 4 << 3;
+      int l1 = 1 << 3 ^ 4;
+      int i2 = s.length();
+      char[] achar1 = new char[i2];
+      boolean flag = true;
+      int j;
+      int l = j = i2 - 1;
+      char[] achar = achar1;
+      int k = l1;
+      j1 = l;
+      int i = k1;
 
-    private /* synthetic */ sprfio() {
-    }
+      while (j1 >= 0) {
+         k1 = j;
+         int i1 = s.charAt(j);
+         j--;
+         achar[k1] = (char)(i1 ^ i);
+         if (j < 0) {
+            break;
+         }
 
-    /*
-     * Enabled aggressive block sorting
-     */
-    public static String cfr_renamed_957(int arg0) {
-        switch (arg0) {
-            case 1: {
-                return sprosc.cfr_renamed_9("k\u000f^\u0006X\rK\u0017O");
-            }
-            case 2: {
-                return sprtco.cfr_renamed_9(",f\u0015k\u0012a\u001c");
-            }
-        }
-        return sprosc.cfr_renamed_9("6D\bD\f]\r\n$N\nl\nF\u000fg\fN\u0006\n\u0015K\u000f_\u0006\u0004");
-    }
+         i1 = j--;
+         achar[i1] = (char)(s.charAt(i1) ^ k);
+         j1 = j;
+      }
 
-    /*
-     * Enabled aggressive block sorting
-     */
-    public static String cfr_renamed_5544(int arg0) {
-        switch (arg0) {
-            case 1: {
-                return sprtco.cfr_renamed_9(":c\u000fj\ta\u001a{\u001e");
-            }
-            case 2: {
-                return sprosc.cfr_renamed_9("}\nD\u0007C\rM");
-            }
-        }
-        return sprtco.cfr_renamed_9("Z\u0015d\u0015`\fa[H\u001ff=f\u0017c6`\u001fj[y\u001ac\u000ejU");
-    }
+      return new String(achar);
+   }
 
-    public static int cfr_renamed_12046(Set<String> arg0) {
-        Iterator<String> iterator;
-        int n = 0;
-        Iterator<String> iterator2 = iterator = arg0.iterator();
-        while (iterator2.hasNext()) {
-            String string = iterator.next();
-            n |= sprfio.cfr_renamed_5644(string);
-            iterator2 = iterator;
-        }
-        return n;
-    }
+   public static String spr_u2243_/* $VF was: spr≃ */(int i) {
+      switch (i) {
+         case 1:
 
-    public static Set<String> cfr_renamed_12047(int arg0) {
-        HashSet<String> hashSet = new HashSet<String>();
-        if ((1 & arg0) == 1) {
-            hashSet.add(sprosc.cfr_renamed_9("k\u000f^\u0006X\rK\u0017O"));
-        }
-        if ((2 & arg0) == 2) {
-            hashSet.add(sprtco.cfr_renamed_9(",f\u0015k\u0012a\u001c"));
-        }
-        return hashSet;
-    }
+            return sprosc.spr_u2156__u201C_/* $VF was: spr⅖“ */("k\u000f^\u0006X\rK\u0017O");
+         case 2:
+            return sprtco.spr_u2156__u201C_/* $VF was: spr⅖“ */(",f\u0015k\u0012a\u001c");
+         default:
+            return sprosc.spr_u2156__u201C_/* $VF was: spr⅖“ */("6D\bD\f]\r\n$N\nl\nF\u000fg\fN\u0006\n\u0015K\u000f_\u0006\u0004");
+      }
+   }
 
-    public static int[] cfr_renamed_205() {
-        int[] nArray = new int[2];
-        nArray[0] = 1;
-        nArray[1] = 2;
-        return nArray;
-    }
+   public static String spr_u253E__u2019_/* $VF was: spr┾’ */(int i) {
+      switch (i) {
+         case 1:
 
-    public static int cfr_renamed_5644(String arg0) {
-        if (sprosc.cfr_renamed_9("k\u000f^\u0006X\rK\u0017O").equals(arg0)) {
-            return 1;
-        }
-        if (sprtco.cfr_renamed_9(",f\u0015k\u0012a\u001c").equals(arg0)) {
-            return 2;
-        }
-        throw new IllegalArgumentException(sprosc.cfr_renamed_9("\u007f\rA\rE\u0014DCm\u0007C%C\u000fF.E\u0007OCD\u0002G\u0006\u0004"));
-    }
+            return sprtco.spr_u2156__u201C_/* $VF was: spr⅖“ */(":c\u000fj\ta\u001a{\u001e");
+         case 2:
+            return sprosc.spr_u2156__u201C_/* $VF was: spr⅖“ */("}\nD\u0007C\rM");
+         default:
+            return sprtco.spr_u2156__u201C_/* $VF was: spr⅖“ */("Z\u0015d\u0015`\fa[H\u001ff=f\u0017c6`\u001fj[y\u001ac\u000ejU");
+      }
+   }
+
+   public static int spr_u3027__u2501_/* $VF was: spr〧━ */(Set<String> set) {
+      int i = 0;
+
+      Iterator iterator;
+      for (Iterator iterator1 = iterator = set.iterator(); iterator1.hasNext(); iterator1 = iterator) {
+         String s = (String)iterator.next();
+         i |= spr_u322B__u20E1__u222F_/* $VF was: spr㈫⃡∯ */(s);
+      }
+
+      return i;
+   }
+
+   public static Set<String> spr_u00A7__u2503_/* $VF was: spr§┃ */(int i) {
+      HashSet hashset = new HashSet();
+      if ((1 & i) == 1) {
+         hashset.add(sprosc.spr_u2156__u201C_/* $VF was: spr⅖“ */("k\u000f^\u0006X\rK\u0017O"));
+      }
+
+      if ((2 & i) == 2) {
+         hashset.add(sprtco.spr_u2156__u201C_/* $VF was: spr⅖“ */(",f\u0015k\u0012a\u001c"));
+      }
+
+      return hashset;
+   }
+
+   public static int[] spr_u2551__u00AC_/* $VF was: spr║¬ */() {
+      return new int[]{1, 2};
+   }
+
+   public static int spr_u322B__u20E1__u222F_/* $VF was: spr㈫⃡∯ */(String s) {
+      if (sprosc.spr_u2156__u201C_/* $VF was: spr⅖“ */("k\u000f^\u0006X\rK\u0017O").equals(s)) {
+         return 1;
+      } else if (sprtco.spr_u2156__u201C_/* $VF was: spr⅖“ */(",f\u0015k\u0012a\u001c").equals(s)) {
+         return 2;
+      } else {
+         throw new IllegalArgumentException(sprosc.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u007f\rA\rE\u0014DCm\u0007C%C\u000fF.E\u0007OCD\u0002G\u0006\u0004"));
+      }
+   }
 }
-

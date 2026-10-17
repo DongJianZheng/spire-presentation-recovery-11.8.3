@@ -1,26 +1,15 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprcwm;
-import com.spire.presentation.packages.sprtea;
-import com.spire.presentation.packages.sprwvn;
-
 @sprtea
-public class sprabn
-extends sprcwm {
-    @sprtea
-    public sprwvn cfr_renamed_4;
+public class sprabn extends sprcwm {
+   @sprtea
+   public sprwvn spr_u2031_ = new sprwvn();
 
-    public sprabn() {
-        super(1);
-        sprabn sprabn2 = this;
-        sprabn2.cfr_renamed_4 = new sprwvn();
-    }
+   public sprabn() {
+      super(1);
+   }
 
-    public sprwvn cfr_renamed_12517() {
-        return this.cfr_renamed_4;
-    }
+   public sprwvn spr_u2158__u2506_/* $VF was: spr⅘┆ */() {
+      return this.spr_u2031_;
+   }
 }
-

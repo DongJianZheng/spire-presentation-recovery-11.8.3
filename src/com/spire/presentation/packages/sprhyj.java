@@ -1,33 +1,5 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprazh;
-import com.spire.presentation.packages.sprbj;
-import com.spire.presentation.packages.sprcqj;
-import com.spire.presentation.packages.sprcsh;
-import com.spire.presentation.packages.sprctk;
-import com.spire.presentation.packages.sprdbk;
-import com.spire.presentation.packages.sprdki;
-import com.spire.presentation.packages.sprftk;
-import com.spire.presentation.packages.sprgxh;
-import com.spire.presentation.packages.sprjzj;
-import com.spire.presentation.packages.sprkoe;
-import com.spire.presentation.packages.sprkpk;
-import com.spire.presentation.packages.sprmuk;
-import com.spire.presentation.packages.sprnn;
-import com.spire.presentation.packages.sprpyk;
-import com.spire.presentation.packages.sprqal;
-import com.spire.presentation.packages.sprqxk;
-import com.spire.presentation.packages.sprqzo;
-import com.spire.presentation.packages.sprrr;
-import com.spire.presentation.packages.sprtik;
-import com.spire.presentation.packages.sprucq;
-import com.spire.presentation.packages.sprull;
-import com.spire.presentation.packages.sprvsk;
-import com.spire.presentation.packages.spryye;
-import com.spire.presentation.packages.sprzg;
 import java.io.ByteArrayOutputStream;
 import java.security.AlgorithmParameters;
 import java.security.InvalidAlgorithmParameterException;
@@ -43,378 +15,326 @@ import javax.crypto.IllegalBlockSizeException;
 import javax.crypto.NoSuchPaddingException;
 import javax.crypto.ShortBufferException;
 
-public class sprhyj
-extends sprcqj {
-    private boolean cfr_renamed_93;
-    private AlgorithmParameters cfr_renamed_86;
-    private sprcsh cfr_renamed_152;
-    private spryye cfr_renamed_112;
-    private final sprrr cfr_renamed_119;
-    private spryye cfr_renamed_91;
-    private int cfr_renamed_0;
-    private sprvsk cfr_renamed_1;
-    private SecureRandom cfr_renamed_2;
-    private ByteArrayOutputStream cfr_renamed_3;
-    private int cfr_renamed_4;
+public class sprhyj extends sprcqj {
+   private boolean spr_u00AE_;
+   private AlgorithmParameters spr_u00A9_;
+   private sprcsh spr_u2019_;
+   private spryye spr_u00B6_;
+   private final sprrr spr_u201C_ = new sprdki();
+   private spryye spr_u2018_;
+   private int spr_u2020_;
+   private sprvsk spr_u2026_;
+   private SecureRandom spr_u203C_;
+   private ByteArrayOutputStream spr_u201D_;
+   private int spr_u2031_ = -1;
 
-    /*
-     * WARNING - void declaration
-     * Enabled force condition propagation
-     * Lifted jumps to return sites
-     */
-    @Override
-    public void engineInit(int n, Key key, AlgorithmParameterSpec algorithmParameterSpec, SecureRandom secureRandom) throws InvalidAlgorithmParameterException, InvalidKeyException {
-        void arg3;
-        sprhyj sprhyj2;
-        void arg1;
-        void arg0;
-        void arg2;
-        this.cfr_renamed_91 = null;
-        if (!(algorithmParameterSpec instanceof sprcsh)) {
-            throw new InvalidAlgorithmParameterException(sprucq.cfr_renamed_9("T)J(\u0019>\\|I=J/\\8\u0019\u0015|\u000f\u0019,X.X1\\(\\.J"));
-        }
-        this.cfr_renamed_152 = (sprcsh)arg2;
-        byte[] byArray = this.cfr_renamed_152.cfr_renamed_596();
-        if (this.cfr_renamed_0 != 0 && (byArray == null || byArray.length != this.cfr_renamed_0)) {
-            throw new InvalidAlgorithmParameterException(new StringBuilder().insert(0, sprqzo.cfr_renamed_9("\u001e\u0004\u001e\b\u0015k9%p\u0002\u0015\u0018p\u001b191&5?59#k>.5/#k$$p)5k")).append(this.cfr_renamed_0).append(sprucq.cfr_renamed_9("\u0019>@(\\/\u00190V2^")).toString());
-        }
-        if (arg0 == true || arg0 == 3) {
-            if (arg1 instanceof PublicKey) {
-                this.cfr_renamed_112 = sprdbk.cfr_renamed_1216((PublicKey)arg1);
-                sprhyj2 = this;
+   @Override
+   public void engineInit(int i, Key key, AlgorithmParameterSpec algorithmparameterspec, SecureRandom securerandom) throws InvalidAlgorithmParameterException, InvalidKeyException {
+      this.spr_u2018_ = null;
+      if (!(algorithmparameterspec instanceof sprcsh)) {
+         throw new InvalidAlgorithmParameterException(sprucq.spr_u2156__u201C_/* $VF was: spr⅖“ */("T)J(\u0019>\\|I=J/\\8\u0019\u0015|\u000f\u0019,X.X1\\(\\.J"));
+      }
+
+      this.spr_u2019_ = (sprcsh)algorithmparameterspec;
+      byte[] abyte = this.spr_u2019_.spr_u2587__u2013_/* $VF was: spr▇– */();
+      if (this.spr_u2020_ == 0 || abyte != null && abyte.length == this.spr_u2020_) {
+         sprhyj sprhyj;
+         if (i != 1 && i != 3) {
+            if (i != 2 && i != 4) {
+               throw new InvalidKeyException(sprqzo.spr_u2156__u201C_/* $VF was: spr⅖“ */("&%8$k2.p;18#.4k\u0015\bp 52"));
+            }
+
+            if (key instanceof PrivateKey) {
+               this.spr_u00B6_ = sprdbk.spr_u222B__u2046_/* $VF was: spr∫⁆ */((PrivateKey)key);
+               sprhyj = this;
             } else {
-                if (!(arg1 instanceof sprnn)) throw new InvalidKeyException(sprqzo.cfr_renamed_9("&%8$k2.p;18#.4k\".3\" \"5%$l#k >2'9(p\u000e\u0013k;.)k6$\"k5%39);$\"?%"));
-                sprnn sprnn2 = (sprnn)arg1;
-                sprhyj2 = this;
-                this.cfr_renamed_112 = sprdbk.cfr_renamed_1216(sprnn2.cfr_renamed_1224());
-                this.cfr_renamed_91 = sprdbk.cfr_renamed_1220(sprnn2.cfr_renamed_1225());
+               if (!(key instanceof sprnn)) {
+                  throw new InvalidKeyException(
+                     sprucq.spr_u2156__u201C_/* $VF was: spr⅖“ */("1L/M|[9\u0019,X/J9]|K9Z5I5\\2M{J|I.P*X(\\||\u001f\u00197\\%\u0019:V.\u00198\\?K%I(P3W")
+                  );
+               }
+
+               sprnn sprnnx;
+               sprnn sprnnx__local58_22 = sprnnx = (sprnn)key;
+               sprhyj = this;
+               this.spr_u2018_ = sprdbk.spr_u215A__u2046_/* $VF was: spr⅚⁆ */(sprnnx__local58_22.spr_u2155_/* $VF was: spr⅕ */());
+               this.spr_u00B6_ = sprdbk.spr_u222B__u2046_/* $VF was: spr∫⁆ */(sprnnx__local58_22.spr_u252B_/* $VF was: spr┫ */());
             }
-        } else {
-            if (arg0 != 2 && arg0 != 4) throw new InvalidKeyException(sprqzo.cfr_renamed_9("&%8$k2.p;18#.4k\u0015\bp 52"));
-            if (arg1 instanceof PrivateKey) {
-                this.cfr_renamed_112 = sprdbk.cfr_renamed_1220((PrivateKey)arg1);
-                sprhyj2 = this;
+         } else if (key instanceof PublicKey) {
+            this.spr_u00B6_ = sprdbk.spr_u215A__u2046_/* $VF was: spr⅚⁆ */((PublicKey)key);
+            sprhyj = this;
+         } else {
+            if (!(key instanceof sprnn)) {
+               throw new InvalidKeyException(sprqzo.spr_u2156__u201C_/* $VF was: spr⅖“ */("&%8$k2.p;18#.4k\".3\" \"5%$l#k >2'9(p\u000e\u0013k;.)k6$\"k5%39);$\"?%"));
+            }
+
+            sprnn sprnnxxx;
+            sprnn sprnnx = sprnnxxx = (sprnn)key;
+            sprhyj = this;
+            this.spr_u00B6_ = sprdbk.spr_u215A__u2046_/* $VF was: spr⅚⁆ */(sprnnxxx.spr_u2155_/* $VF was: spr⅕ */());
+            this.spr_u2018_ = sprdbk.spr_u222B__u2046_/* $VF was: spr∫⁆ */(sprnnx.spr_u252B_/* $VF was: spr┫ */());
+         }
+
+         sprhyj.spr_u203C_ = securerandom;
+         this.spr_u2031_ = i;
+         this.spr_u201D_.reset();
+      } else {
+         throw new InvalidAlgorithmParameterException(
+            new StringBuilder()
+               .insert(0, sprqzo.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u001e\u0004\u001e\b\u0015k9%p\u0002\u0015\u0018p\u001b191&5?59#k>.5/#k$$p)5k"))
+               .append(this.spr_u2020_)
+               .append(sprucq.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u0019>@(\\/\u00190V2^"))
+               .toString()
+         );
+      }
+   }
+
+   @Override
+   public byte[] engineDoFinal(byte[] abyte, int i, int j) throws IllegalBlockSizeException, BadPaddingException {
+      if (j != 0) {
+         this.spr_u201D_.write(abyte, i, j);
+      }
+
+      byte[] abyte1 = this.spr_u201D_.toByteArray();
+      this.spr_u201D_.reset();
+      sprbj sprbj = new sprctk(
+         this.spr_u2019_.spr_u2527__u2030_/* $VF was: spr┧‰ */(),
+         this.spr_u2019_.spr_u2529__u2030_/* $VF was: spr┩‰ */(),
+         this.spr_u2019_.spr_u2506__u2031_/* $VF was: spr┆‱ */(),
+         this.spr_u2019_.spr_u2539__u2030_/* $VF was: spr┹‰ */()
+      );
+      if (this.spr_u2019_.spr_u2587__u2013_/* $VF was: spr▇– */() != null) {
+         sprbj = new sprkpk(sprbj, this.spr_u2019_.spr_u2587__u2013_/* $VF was: spr▇– */());
+      }
+
+      sprqxk sprqxk = ((sprmuk)this.spr_u00B6_).spr_u25D1_/* $VF was: spr◑ */();
+      if (this.spr_u2018_ == null) {
+         if (this.spr_u2031_ == 1 || this.spr_u2031_ == 3) {
+            sprqal sprqal = new sprqal();
+            sprqal.spr_u253A_/* $VF was: spr┺ */(new sprftk(sprqxk, this.spr_u203C_));
+            boolean flag = this.spr_u2019_.spr_u252B__u233B_/* $VF was: spr┫⌻ */();
+            sprpyk sprpyk = new sprpyk(sprqal, new sprjzj(this, flag));
+
+            try {
+               this.spr_u2026_.spr_u2521__u244A_/* $VF was: spr┡⑊ */(this.spr_u00B6_, sprbj, sprpyk);
+               return this.spr_u2026_.spr_u250A_/* $VF was: spr┊ */(abyte1, 0, abyte1.length);
+            } catch (Exception exception) {
+               throw new sprazh(sprqzo.spr_u2156__u201C_/* $VF was: spr⅖“ */(">>*2'5k$$p;\"$3.#8p)<$3 "), exception);
+            }
+         } else {
+            if (this.spr_u2031_ != 2 && this.spr_u2031_ != 4) {
+               throw new IllegalStateException(sprqzo.spr_u2156__u201C_/* $VF was: spr⅖“ */("3\" #59p%??p\">\"$\"1'985/"));
+            }
+
+            try {
+               this.spr_u2026_.spr_u246B__u2449_/* $VF was: spr⑫⑉ */(this.spr_u00B6_, sprbj, new sprtik(sprqxk));
+               return this.spr_u2026_.spr_u250A_/* $VF was: spr┊ */(abyte1, 0, abyte1.length);
+            } catch (sprull sprull) {
+               throw new sprazh(sprucq.spr_u2156__u201C_/* $VF was: spr⅖“ */("L2X>U9\u0019(V|I.V?\\/J|[0V?R"), sprull);
+            }
+         }
+      } else {
+         try {
+            sprhyj sprhyj;
+            if (this.spr_u2031_ != 1 && this.spr_u2031_ != 3) {
+               sprhyj = this;
+               this.spr_u2026_.spr_u2506__u244A_/* $VF was: spr┆⑊ */(false, this.spr_u00B6_, this.spr_u2018_, sprbj);
             } else {
-                if (!(arg1 instanceof sprnn)) throw new InvalidKeyException(sprucq.cfr_renamed_9("1L/M|[9\u0019,X/J9]|K9Z5I5\\2M{J|I.P*X(\\||\u001f\u00197\\%\u0019:V.\u00198\\?K%I(P3W"));
-                sprnn sprnn3 = (sprnn)arg1;
-                sprhyj2 = this;
-                this.cfr_renamed_91 = sprdbk.cfr_renamed_1216(sprnn3.cfr_renamed_1224());
-                this.cfr_renamed_112 = sprdbk.cfr_renamed_1220(sprnn3.cfr_renamed_1225());
+               sprhyj = this;
+               this.spr_u2026_.spr_u2506__u244A_/* $VF was: spr┆⑊ */(true, this.spr_u2018_, this.spr_u00B6_, sprbj);
             }
-        }
-        sprhyj2.cfr_renamed_2 = arg3;
-        this.cfr_renamed_4 = arg0;
-        this.cfr_renamed_3.reset();
-    }
 
-    /*
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    @Override
-    public byte[] engineDoFinal(byte[] arg0, int arg1, int arg2) throws IllegalBlockSizeException, BadPaddingException {
-        sprqxk sprqxk2;
-        sprbj sprbj2;
-        byte[] byArray;
-        block15: {
-            sprqal sprqal2;
-            block14: {
-                if (arg2 != 0) {
-                    this.cfr_renamed_3.write(arg0, arg1, arg2);
-                }
-                sprhyj sprhyj2 = this;
-                byArray = sprhyj2.cfr_renamed_3.toByteArray();
-                sprhyj2.cfr_renamed_3.reset();
-                sprbj2 = new sprctk(this.cfr_renamed_152.cfr_renamed_2097(), this.cfr_renamed_152.cfr_renamed_2099(), this.cfr_renamed_152.cfr_renamed_2100(), this.cfr_renamed_152.cfr_renamed_2098());
-                if (sprhyj2.cfr_renamed_152.cfr_renamed_596() != null) {
-                    sprbj2 = new sprkpk(sprbj2, this.cfr_renamed_152.cfr_renamed_596());
-                }
-                sprqxk2 = ((sprmuk)this.cfr_renamed_112).cfr_renamed_284();
-                if (this.cfr_renamed_91 != null) {
-                    try {
-                        sprhyj sprhyj3;
-                        if (this.cfr_renamed_4 != 1 && this.cfr_renamed_4 != 3) {
-                            sprhyj sprhyj4 = this;
-                            sprhyj3 = sprhyj4;
-                            sprhyj sprhyj5 = this;
-                            sprhyj4.cfr_renamed_1.cfr_renamed_9427(false, sprhyj5.cfr_renamed_112, sprhyj5.cfr_renamed_91, sprbj2);
-                            return sprhyj3.cfr_renamed_1.cfr_renamed_1337(byArray, 0, byArray.length);
-                        }
-                        sprhyj sprhyj6 = this;
-                        sprhyj3 = sprhyj6;
-                        sprhyj sprhyj7 = this;
-                        sprhyj6.cfr_renamed_1.cfr_renamed_9427(true, sprhyj7.cfr_renamed_91, sprhyj7.cfr_renamed_112, sprbj2);
-                        return sprhyj3.cfr_renamed_1.cfr_renamed_1337(byArray, 0, byArray.length);
-                    }
-                    catch (Exception exception) {
-                        throw new sprazh(sprucq.cfr_renamed_9("L2X>U9\u0019(V|I.V?\\/J|[0V?R"), exception);
-                    }
-                }
-                if (this.cfr_renamed_4 == 1) break block14;
-                if (this.cfr_renamed_4 != 3) break block15;
+            return sprhyj.spr_u2026_.spr_u250A_/* $VF was: spr┊ */(abyte1, 0, abyte1.length);
+         } catch (Exception exception1) {
+            throw new sprazh(sprucq.spr_u2156__u201C_/* $VF was: spr⅖“ */("L2X>U9\u0019(V|I.V?\\/J|[0V?R"), exception1);
+         }
+      }
+   }
+
+   @Override
+   public int engineDoFinal(byte[] abyte, int i, int j, byte[] abyte1, int k) throws ShortBufferException, IllegalBlockSizeException, BadPaddingException {
+      byte[] abyte2;
+      System.arraycopy(abyte2 = this.engineDoFinal(abyte, i, j), 0, abyte1, k, abyte2.length);
+      return abyte2.length;
+   }
+
+   @Override
+   public int engineUpdate(byte[] abyte, int i, int j, byte[] abyte1, int k) {
+      this.spr_u201D_.write(abyte, i, j);
+      return 0;
+   }
+
+   @Override
+   public AlgorithmParameters engineGetParameters() {
+      sprhyj sprhyj;
+      if (this.spr_u00A9_ == null && this.spr_u2019_ != null) {
+         try {
+            this.spr_u00A9_ = this.spr_u201C_.spr_u258F__uFEFF__u2014_/* $VF was: spr▏﻿— */(sprucq.spr_u2156__u201C_/* $VF was: spr⅖“ */("p\u0019j"));
+            this.spr_u00A9_.init(this.spr_u2019_);
+         } catch (Exception exception) {
+            throw new RuntimeException(exception.toString());
+         }
+
+         sprhyj = this;
+      } else {
+         sprhyj = this;
+      }
+
+      return sprhyj.spr_u00A9_;
+   }
+
+   @Override
+   public void engineInit(int i, Key key, SecureRandom securerandom) throws InvalidKeyException {
+      try {
+         this.engineInit(i, key, (AlgorithmParameterSpec)null, securerandom);
+      } catch (InvalidAlgorithmParameterException invalidalgorithmparameterexception) {
+         throw new IllegalArgumentException(
+            new StringBuilder()
+               .insert(0, sprqzo.spr_u2156__u201C_/* $VF was: spr⅖“ */("(1%>$$k8*>/<.p8%; '9.4k *\"*=.$.\"k#;5(jk"))
+               .append(invalidalgorithmparameterexception.getMessage())
+               .toString()
+         );
+      }
+   }
+
+   public sprhyj(sprvsk sprvsk, int i) {
+      this.spr_u201D_ = new ByteArrayOutputStream();
+      this.spr_u00A9_ = null;
+      this.spr_u2019_ = null;
+      this.spr_u00AE_ = false;
+      this.spr_u2018_ = null;
+      this.spr_u2026_ = sprvsk;
+      this.spr_u2020_ = i;
+   }
+
+   @Override
+   public byte[] engineUpdate(byte[] abyte, int i, int j) {
+      this.spr_u201D_.write(abyte, i, j);
+      return null;
+   }
+
+   @Override
+   public void engineSetPadding(String s) throws NoSuchPaddingException {
+      String s1;
+      if (!(s1 = sprkoe.spr_u2543__u201D_/* $VF was: spr╃” */(s)).equals(sprucq.spr_u2156__u201C_/* $VF was: spr⅖“ */("w\u0013i\u001d}\u0018p\u0012~"))) {
+         if (!s1.equals(sprqzo.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u0000\u0000\u0013\u0018e\u001b\u0011\u000f\u0014\u0002\u001e\f"))) {
+            if (!s1.equals(sprucq.spr_u2156__u201C_/* $VF was: spr⅖“ */("\fr\u001fjki\u001d}\u0018p\u0012~"))) {
+               throw new NoSuchPaddingException(sprqzo.spr_u2156__u201C_/* $VF was: spr⅖“ */(" *4/9%7k>$$k1=1\"<*2'5k'\"$#p\u0002\u0015\u0018\u0013\" #59"));
             }
-            (sprqal2 = new sprqal()).cfr_renamed_5536(new sprftk(sprqxk2, this.cfr_renamed_2));
-            boolean bl = this.cfr_renamed_152.cfr_renamed_9050();
-            sprpyk sprpyk2 = new sprpyk(sprqal2, new sprjzj(this, bl));
-            try {
-                sprhyj sprhyj8 = this;
-                sprhyj8.cfr_renamed_1.cfr_renamed_9428(sprhyj8.cfr_renamed_112, sprbj2, sprpyk2);
-                return sprhyj8.cfr_renamed_1.cfr_renamed_1337(byArray, 0, byArray.length);
-            }
-            catch (Exception exception) {
-                throw new sprazh(sprqzo.cfr_renamed_9(">>*2'5k$$p;\"$3.#8p)<$3 "), exception);
-            }
-        }
-        if (this.cfr_renamed_4 != 2) {
-            if (this.cfr_renamed_4 != 4) throw new IllegalStateException(sprqzo.cfr_renamed_9("3\" #59p%??p\">\"$\"1'985/"));
-        }
-        try {
-            sprhyj sprhyj9 = this;
-            sprhyj9.cfr_renamed_1.cfr_renamed_9429(sprhyj9.cfr_renamed_112, sprbj2, new sprtik(sprqxk2));
-            return sprhyj9.cfr_renamed_1.cfr_renamed_1337(byArray, 0, byArray.length);
-        }
-        catch (sprull sprull2) {
-            throw new sprazh(sprucq.cfr_renamed_9("L2X>U9\u0019(V|I.V?\\/J|[0V?R"), sprull2);
-        }
-    }
+         }
+      }
+   }
 
-    @Override
-    public int engineDoFinal(byte[] arg0, int arg1, int arg2, byte[] arg3, int arg4) throws ShortBufferException, IllegalBlockSizeException, BadPaddingException {
-        byte[] byArray = this.engineDoFinal(arg0, arg1, arg2);
-        System.arraycopy(byArray, 0, arg3, arg4, byArray.length);
-        return byArray.length;
-    }
+   public sprhyj(sprvsk sprvsk) {
+      this.spr_u201D_ = new ByteArrayOutputStream();
+      this.spr_u00A9_ = null;
+      this.spr_u2019_ = null;
+      this.spr_u00AE_ = false;
+      this.spr_u2018_ = null;
+      this.spr_u2026_ = sprvsk;
+      this.spr_u2020_ = 0;
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    @Override
-    public int engineUpdate(byte[] byArray, int n, int n2, byte[] byArray2, int n3) {
-        void arg2;
-        void arg1;
-        void arg0;
-        this.cfr_renamed_3.write((byte[])arg0, (int)arg1, (int)arg2);
-        return 0;
-    }
+   @Override
+   public byte[] engineGetIV() {
+      return this.spr_u2019_ != null ? this.spr_u2019_.spr_u2587__u2013_/* $VF was: spr▇– */() : null;
+   }
 
-    /*
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    @Override
-    public AlgorithmParameters engineGetParameters() {
-        sprhyj sprhyj2;
-        if (this.cfr_renamed_86 == null && this.cfr_renamed_152 != null) {
-            try {
-                sprhyj sprhyj3 = this;
-                sprhyj3.cfr_renamed_86 = sprhyj3.cfr_renamed_119.cfr_renamed_1540(sprucq.cfr_renamed_9("p\u0019j"));
-                sprhyj3.cfr_renamed_86.init(this.cfr_renamed_152);
-                sprhyj2 = this;
-                return sprhyj2.cfr_renamed_86;
-            }
-            catch (Exception exception) {
-                throw new RuntimeException(exception.toString());
-            }
-        }
-        sprhyj2 = this;
-        return sprhyj2.cfr_renamed_86;
-    }
+   @Override
+   public int engineGetOutputSize(int i) {
+      if (this.spr_u00B6_ == null) {
+         throw new IllegalStateException(sprucq.spr_u2156__u201C_/* $VF was: spr⅖“ */("?P,Q9K|W3M|P2P(P=U5J9]"));
+      }
 
-    /*
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    @Override
-    public void engineInit(int arg0, Key arg1, SecureRandom arg2) throws InvalidKeyException {
-        try {
-            this.engineInit(arg0, arg1, (AlgorithmParameterSpec)null, arg2);
-            return;
-        }
-        catch (InvalidAlgorithmParameterException invalidAlgorithmParameterException) {
-            throw new IllegalArgumentException(new StringBuilder().insert(0, sprqzo.cfr_renamed_9("(1%>$$k8*>/<.p8%; '9.4k *\"*=.$.\"k#;5(jk")).append(invalidAlgorithmParameterException.getMessage()).toString());
-        }
-    }
+      int j = this.spr_u2026_.spr_u2444_/* $VF was: spr⑄ */().spr_u2542__uFEFF__u2014_/* $VF was: spr╂﻿— */();
+      int k;
+      sprhyj sprhyj;
+      if (this.spr_u2018_ == null) {
+         sprgxh sprgxh = ((sprmuk)this.spr_u00B6_).spr_u25D1_/* $VF was: spr◑ */().spr_u00AC__u203C_/* $VF was: spr¬‼ */();
+         sprhyj = this;
+         int i1 = (sprgxh.spr_u2588_/* $VF was: spr█ */() + 7) / 8;
+         k = 1 + 2 * i1;
+      } else {
+         k = 0;
+         sprhyj = this;
+      }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprhyj(sprvsk sprvsk2, int n) {
-        void arg0;
-        sprhyj sprhyj2 = this;
-        sprhyj sprhyj3 = this;
-        sprhyj sprhyj4 = this;
-        sprhyj sprhyj5 = this;
-        sprhyj sprhyj6 = this;
-        sprhyj5.cfr_renamed_119 = new sprdki();
-        sprhyj5.cfr_renamed_4 = -1;
-        sprhyj5.cfr_renamed_3 = new ByteArrayOutputStream();
-        sprhyj4.cfr_renamed_86 = null;
-        sprhyj4.cfr_renamed_152 = null;
-        sprhyj3.cfr_renamed_93 = false;
-        sprhyj3.cfr_renamed_91 = null;
-        sprhyj2.cfr_renamed_1 = arg0;
-        sprhyj2.cfr_renamed_0 = n;
-    }
+      int j1 = sprhyj.spr_u201D_.size() + i;
+      int l;
+      if (this.spr_u2026_.spr_u2531_/* $VF was: spr┱ */() == null) {
+         if (this.spr_u2031_ != 2 && this.spr_u2031_ != 4) {
+            l = j1;
+            sprhyj = this;
+         } else {
+            l = j1 - j - k;
+            sprhyj = this;
+         }
+      } else if (this.spr_u2031_ != 1 && this.spr_u2031_ != 3) {
+         if (this.spr_u2031_ != 2 && this.spr_u2031_ != 4) {
+            throw new IllegalStateException(sprqzo.spr_u2156__u201C_/* $VF was: spr⅖“ */("3\" #59p%??p\">\"$\"1'985/"));
+         }
 
-    /*
-     * WARNING - void declaration
-     */
-    @Override
-    public byte[] engineUpdate(byte[] byArray, int n, int n2) {
-        void arg2;
-        void arg1;
-        void arg0;
-        this.cfr_renamed_3.write((byte[])arg0, (int)arg1, (int)arg2);
-        return null;
-    }
+         sprhyj = this;
+         l = this.spr_u2026_.spr_u2531_/* $VF was: spr┱ */().spr_u2584__uFEFF__u2014_/* $VF was: spr▄﻿— */(j1 - j - k);
+      } else {
+         sprhyj = this;
+         l = this.spr_u2026_.spr_u2531_/* $VF was: spr┱ */().spr_u2584__uFEFF__u2014_/* $VF was: spr▄﻿— */(j1);
+      }
 
-    @Override
-    public void engineSetPadding(String arg0) throws NoSuchPaddingException {
-        String string = sprkoe.cfr_renamed_116(arg0);
-        if (string.equals(sprucq.cfr_renamed_9("w\u0013i\u001d}\u0018p\u0012~"))) {
-            return;
-        }
-        if (!string.equals(sprqzo.cfr_renamed_9("\u0000\u0000\u0013\u0018e\u001b\u0011\u000f\u0014\u0002\u001e\f"))) {
-            if (string.equals(sprucq.cfr_renamed_9("\fr\u001fjki\u001d}\u0018p\u0012~"))) {
-                return;
-            }
-            throw new NoSuchPaddingException(sprqzo.cfr_renamed_9(" *4/9%7k>$$k1=1\"<*2'5k'\"$#p\u0002\u0015\u0018\u0013\" #59"));
-        }
-    }
+      if (sprhyj.spr_u2031_ == 1 || this.spr_u2031_ == 3) {
+         return j + k + l;
+      } else if (this.spr_u2031_ != 2 && this.spr_u2031_ != 4) {
+         throw new IllegalStateException(sprucq.spr_u2156__u201C_/* $VF was: spr⅖“ */("?P,Q9K|W3M|P2P(P=U5J9]"));
+      } else {
+         return l;
+      }
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprhyj(sprvsk sprvsk2) {
-        void arg0;
-        sprhyj sprhyj2 = this;
-        sprhyj sprhyj3 = this;
-        sprhyj sprhyj4 = this;
-        sprhyj sprhyj5 = this;
-        sprhyj sprhyj6 = this;
-        sprhyj5.cfr_renamed_119 = new sprdki();
-        sprhyj5.cfr_renamed_4 = -1;
-        sprhyj5.cfr_renamed_3 = new ByteArrayOutputStream();
-        sprhyj4.cfr_renamed_86 = null;
-        sprhyj4.cfr_renamed_152 = null;
-        sprhyj3.cfr_renamed_93 = false;
-        sprhyj3.cfr_renamed_91 = null;
-        sprhyj2.cfr_renamed_1 = arg0;
-        sprhyj2.cfr_renamed_0 = 0;
-    }
+   @Override
+   public int engineGetBlockSize() {
+      return this.spr_u2026_.spr_u2531_/* $VF was: spr┱ */() != null ? this.spr_u2026_.spr_u2531_/* $VF was: spr┱ */().spr_u257C_/* $VF was: spr╼ */() : 0;
+   }
 
-    @Override
-    public byte[] engineGetIV() {
-        if (this.cfr_renamed_152 != null) {
-            return this.cfr_renamed_152.cfr_renamed_596();
-        }
-        return null;
-    }
+   @Override
+   public void engineSetMode(String s) throws NoSuchAlgorithmException {
+      String s1;
+      if ((s1 = sprkoe.spr_u2543__u201D_/* $VF was: spr╃” */(s)).equals(sprqzo.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u001e\u0004\u001e\u000e"))) {
+         this.spr_u00AE_ = false;
+      } else if (s1.equals(sprucq.spr_u2156__u201C_/* $VF was: spr⅖“ */("}\u0014x\u0019j"))) {
+         this.spr_u00AE_ = true;
+      } else {
+         throw new IllegalArgumentException(new StringBuilder().insert(0, sprqzo.spr_u2156__u201C_/* $VF was: spr⅖“ */("(1%w?p8%; $\"?p&?/5k")).append(s).toString());
+      }
+   }
 
-    @Override
-    public int engineGetOutputSize(int arg0) {
-        sprhyj sprhyj2;
-        int n;
-        int n2;
-        sprhyj sprhyj3;
-        if (this.cfr_renamed_112 == null) {
-            throw new IllegalStateException(sprucq.cfr_renamed_9("?P,Q9K|W3M|P2P(P=U5J9]"));
-        }
-        sprhyj sprhyj4 = this;
-        int n3 = sprhyj4.cfr_renamed_1.cfr_renamed_1472().cfr_renamed_2404();
-        if (sprhyj4.cfr_renamed_91 == null) {
-            sprgxh sprgxh2 = ((sprmuk)this.cfr_renamed_112).cfr_renamed_284().cfr_renamed_1769();
-            sprhyj3 = this;
-            int n4 = (sprgxh2.cfr_renamed_1938() + 7) / 8;
-            n2 = 1 + 2 * n4;
-        } else {
-            n2 = 0;
-            sprhyj3 = this;
-        }
-        int n5 = sprhyj3.cfr_renamed_3.size() + arg0;
-        if (this.cfr_renamed_1.cfr_renamed_2471() == null) {
-            if (this.cfr_renamed_4 == 2 || this.cfr_renamed_4 == 4) {
-                n = n5 - n3 - n2;
-                sprhyj2 = this;
-            } else {
-                n = n5;
-                sprhyj2 = this;
-            }
-        } else if (this.cfr_renamed_4 == 1 || this.cfr_renamed_4 == 3) {
-            sprhyj sprhyj5 = this;
-            sprhyj2 = sprhyj5;
-            n = sprhyj5.cfr_renamed_1.cfr_renamed_2471().cfr_renamed_1202(n5);
-        } else if (this.cfr_renamed_4 == 2 || this.cfr_renamed_4 == 4) {
-            sprhyj sprhyj6 = this;
-            sprhyj2 = sprhyj6;
-            n = sprhyj6.cfr_renamed_1.cfr_renamed_2471().cfr_renamed_1202(n5 - n3 - n2);
-        } else {
-            throw new IllegalStateException(sprqzo.cfr_renamed_9("3\" #59p%??p\">\"$\"1'985/"));
-        }
-        if (sprhyj2.cfr_renamed_4 == 1 || this.cfr_renamed_4 == 3) {
-            return n3 + n2 + n;
-        }
-        if (this.cfr_renamed_4 == 2 || this.cfr_renamed_4 == 4) {
-            return n;
-        }
-        throw new IllegalStateException(sprucq.cfr_renamed_9("?P,Q9K|W3M|P2P(P=U5J9]"));
-    }
+   @Override
+   public int engineGetKeySize(Key key) {
+      if (key instanceof sprzg) {
+         return ((sprzg)key).spr_u25D1_/* $VF was: spr◑ */().spr_u00AC__u203C_/* $VF was: spr¬‼ */().spr_u2588_/* $VF was: spr█ */();
+      } else {
+         throw new IllegalArgumentException(sprucq.spr_u2156__u201C_/* $VF was: spr⅖“ */("W3M|X2\u0019\u0019z|R9@"));
+      }
+   }
 
-    @Override
-    public int engineGetBlockSize() {
-        if (this.cfr_renamed_1.cfr_renamed_2471() != null) {
-            return this.cfr_renamed_1.cfr_renamed_2471().cfr_renamed_1195();
-        }
-        return 0;
-    }
+   @Override
+   public void engineInit(int i, Key key, AlgorithmParameters algorithmparameters, SecureRandom securerandom) throws InvalidKeyException, InvalidAlgorithmParameterException {
+      AlgorithmParameterSpec algorithmparameterspec = null;
+      sprhyj sprhyj;
+      if (algorithmparameters != null) {
+         try {
+            algorithmparameterspec = algorithmparameters.getParameterSpec(sprcsh.class);
+         } catch (Exception exception) {
+            throw new InvalidAlgorithmParameterException(
+               new StringBuilder().insert(0, sprqzo.spr_u2156__u201C_/* $VF was: spr⅖“ */("(1%>$$k\".3$7%985k *\"*=.$.\"8jk")).append(exception.toString()).toString()
+            );
+         }
 
-    @Override
-    public void engineSetMode(String arg0) throws NoSuchAlgorithmException {
-        String string = sprkoe.cfr_renamed_116(arg0);
-        if (string.equals(sprqzo.cfr_renamed_9("\u001e\u0004\u001e\u000e"))) {
-            this.cfr_renamed_93 = false;
-            return;
-        }
-        if (string.equals(sprucq.cfr_renamed_9("}\u0014x\u0019j"))) {
-            this.cfr_renamed_93 = true;
-            return;
-        }
-        throw new IllegalArgumentException(new StringBuilder().insert(0, sprqzo.cfr_renamed_9("(1%w?p8%; $\"?p&?/5k")).append(arg0).toString());
-    }
+         sprhyj = this;
+      } else {
+         sprhyj = this;
+      }
 
-    @Override
-    public int engineGetKeySize(Key arg0) {
-        if (arg0 instanceof sprzg) {
-            return ((sprzg)((Object)arg0)).cfr_renamed_284().cfr_renamed_1769().cfr_renamed_1938();
-        }
-        throw new IllegalArgumentException(sprucq.cfr_renamed_9("W3M|X2\u0019\u0019z|R9@"));
-    }
-
-    /*
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    @Override
-    public void engineInit(int arg0, Key arg1, AlgorithmParameters arg2, SecureRandom arg3) throws InvalidKeyException, InvalidAlgorithmParameterException {
-        sprhyj sprhyj2;
-        sprcsh sprcsh2 = null;
-        if (arg2 != null) {
-            try {
-                sprcsh2 = arg2.getParameterSpec(sprcsh.class);
-                sprhyj2 = this;
-            }
-            catch (Exception exception) {
-                throw new InvalidAlgorithmParameterException(new StringBuilder().insert(0, sprqzo.cfr_renamed_9("(1%>$$k\".3$7%985k *\"*=.$.\"8jk")).append(exception.toString()).toString());
-            }
-        } else {
-            sprhyj2 = this;
-        }
-        sprhyj2.cfr_renamed_86 = arg2;
-        this.engineInit(arg0, arg1, sprcsh2, arg3);
-    }
+      sprhyj.spr_u00A9_ = algorithmparameters;
+      this.engineInit(i, key, algorithmparameterspec, securerandom);
+   }
 }
-

@@ -1,67 +1,67 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
-
-import com.spire.presentation.packages.sprnwn;
-import com.spire.presentation.packages.sprson;
-import com.spire.presentation.packages.sprtea;
-import com.spire.presentation.packages.sprzyn;
 
 @sprtea
 public class sprmzn {
-    private sprzyn cfr_renamed_4;
+   private sprzyn spr_u2031_;
 
-    private /* synthetic */ sprzyn cfr_renamed_13380() {
-        return this.cfr_renamed_4;
-    }
+   private /* synthetic */ sprzyn spr_u258E__u2507_() {
+      return this.spr_u2031_;
+   }
 
-    public static String cfr_renamed_9(String s) {
-        int n = s.length();
-        int n2 = n - 1;
-        char[] cArray = new char[n];
-        int n3 = (3 ^ 5) << 4 ^ (3 << 2 ^ 1);
-        int cfr_ignored_0 = 1 << 3 ^ 4;
-        int n4 = n2;
-        int n5 = 1 << 3 ^ 4;
-        while (n4 >= 0) {
-            int n6 = n2--;
-            cArray[n6] = (char)(s.charAt(n6) ^ n5);
-            if (n2 < 0) break;
-            int n7 = n2--;
-            cArray[n7] = (char)(s.charAt(n7) ^ n3);
-            n4 = n2;
-        }
-        return new String(cArray);
-    }
+   public static String spr_u2156__u201C_/* $VF was: spr⅖“ */(String s) {
+      int k1 = 1 << 3 ^ 4;
+      int l1 = 1 << 3 ^ 4;
+      int i2 = (3 ^ 5) << 4 ^ 3 << 2 ^ 1;
+      int j2 = s.length();
+      char[] achar1 = new char[j2];
+      boolean flag = true;
+      int j;
+      int i1 = j = j2 - 1;
+      char[] achar = achar1;
+      int k = i2;
+      int l = i1;
+      int i = k1;
 
-    @sprtea
-    public void cfr_renamed_15035(sprson arg0) {
-        sprnwn sprnwn2 = new sprnwn(this.cfr_renamed_4);
-        sprnwn2.cfr_renamed_15036(arg0.cfr_renamed_12510(), arg0.cfr_renamed_13240(), arg0.cfr_renamed_2773());
-        if (sprnwn2.cfr_renamed_5902()) {
-            sprmzn sprmzn2 = this;
-            sprnwn sprnwn3 = sprnwn2;
-            this.cfr_renamed_15037();
-            sprnwn3.cfr_renamed_15038();
-            this.cfr_renamed_13380().cfr_renamed_14973((byte)-80);
-            sprnwn3.cfr_renamed_15039();
-            sprmzn2.cfr_renamed_13380().cfr_renamed_14973((byte)-79);
-            sprnwn2.cfr_renamed_15040();
-            sprmzn2.cfr_renamed_13380().cfr_renamed_14973((byte)-78);
-        }
-    }
+      while (l >= 0) {
+         l1 = j;
+         int j1 = s.charAt(j);
+         j--;
+         achar[l1] = (char)(j1 ^ i);
+         if (j < 0) {
+            break;
+         }
 
-    @sprtea
-    public sprmzn(sprzyn sprzyn2) {
-        this.cfr_renamed_4 = sprzyn2;
-    }
+         j1 = j--;
+         achar[j1] = (char)(s.charAt(j1) ^ k);
+         l = j;
+      }
 
-    private /* synthetic */ void cfr_renamed_15037() {
-        sprmzn sprmzn2 = this;
-        sprmzn2.cfr_renamed_13380().cfr_renamed_15016((byte)2);
-        sprmzn2.cfr_renamed_13380().cfr_renamed_14970((byte)3);
-        sprmzn2.cfr_renamed_13380().cfr_renamed_14973((byte)106);
-    }
+      return new String(achar);
+   }
+
+   @sprtea
+   public void spr_u322B__u20E1__u250D_/* $VF was: spr㈫⃡┍ */(sprson sprson) {
+      sprnwn sprnwnx = new sprnwn(this.spr_u2031_);
+      sprnwnx.spr_u25A6__u250D_/* $VF was: spr▦┍ */(sprson.spr_u2013__u2508_/* $VF was: spr–┈ */(), sprson.spr_u222C__u2509_/* $VF was: spr∬┉ */(), sprson.spr_u252F__u2013_/* $VF was: spr┯– */());
+      if (sprnwnx.spr_u203C__u2242_/* $VF was: spr‼≂ */()) {
+         this.spr_u2507__u2511_/* $VF was: spr┇┑ */();
+         sprnwnx.spr_u252B__u250D_/* $VF was: spr┫┍ */();
+         this.spr_u258E__u2507_/* $VF was: spr▎┇ */().spr_u2588__u250D_/* $VF was: spr█┍ */((byte)-80);
+         sprnwnx.spr_u2514__u2511_/* $VF was: spr└┑ */();
+         this.spr_u258E__u2507_/* $VF was: spr▎┇ */().spr_u2588__u250D_/* $VF was: spr█┍ */((byte)-79);
+         sprnwnx.spr_u2510__u2511_/* $VF was: spr┐┑ */();
+         this.spr_u258E__u2507_/* $VF was: spr▎┇ */().spr_u2588__u250D_/* $VF was: spr█┍ */((byte)-78);
+      }
+   }
+
+   @sprtea
+   public sprmzn(sprzyn sprzyn) {
+      this.spr_u2031_ = sprzyn;
+   }
+
+   private /* synthetic */ void spr_u2507__u2511_() {
+      this.spr_u258E__u2507_().spr_u224C__u2511_((byte)2);
+      this.spr_u258E__u2507_().spr_u25A5__u250D_((byte)3);
+      this.spr_u258E__u2507_().spr_u2588__u250D_((byte)106);
+   }
 }
-

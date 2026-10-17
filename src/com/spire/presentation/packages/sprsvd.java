@@ -1,23 +1,16 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprn;
-import com.spire.presentation.packages.sprvte;
 import java.util.Map;
 
-public class sprsvd
-implements sprn {
-    private final sprvte cfr_renamed_4;
+public class sprsvd implements sprn {
+   private final sprvte spr_u2031_;
 
-    @Override
-    public sprvte cfr_renamed_134(Map arg0) {
-        return this.cfr_renamed_4;
-    }
+   @Override
+   public sprvte spr_u2242_/* $VF was: spr≂ */(Map map) {
+      return this.spr_u2031_;
+   }
 
-    public sprsvd(sprvte sprvte2) {
-        this.cfr_renamed_4 = sprvte2;
-    }
+   public sprsvd(sprvte sprvte) {
+      this.spr_u2031_ = sprvte;
+   }
 }
-

@@ -1,43 +1,37 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprkxc;
 import java.io.IOException;
 import java.io.OutputStream;
 
-public class sprfwc
-extends OutputStream {
-    private sprkxc cfr_renamed_3;
-    private byte[] cfr_renamed_4;
+public class sprfwc extends OutputStream {
+   private sprkxc spr_u201D_;
+   private byte[] spr_u2031_;
 
-    @Override
-    public void close() throws IOException {
-        this.cfr_renamed_3.cfr_renamed_2637();
-    }
+   @Override
+   public void close() throws IOException {
+      this.spr_u201D_.spr_u222C__uFEFF__u2014_/* $VF was: spr∬﻿— */();
+   }
 
-    @Override
-    public void flush() throws IOException {
-        this.cfr_renamed_3.cfr_renamed_2947();
-    }
+   @Override
+   public void flush() throws IOException {
+      this.spr_u201D_.spr_u222D__u00AE_/* $VF was: spr∭® */();
+   }
 
-    @Override
-    public void write(byte[] arg0, int arg1, int arg2) throws IOException {
-        this.cfr_renamed_3.cfr_renamed_2916(arg0, arg1, arg2);
-    }
+   @Override
+   public void write(byte[] abyte, int i, int j) throws IOException {
+      this.spr_u201D_.spr_u2031__u2023_/* $VF was: spr‱‣ */(abyte, i, j);
+   }
 
-    public sprfwc(sprkxc sprkxc2) {
-        sprfwc sprfwc2 = this;
-        sprfwc2.cfr_renamed_4 = new byte[1];
-        sprfwc2.cfr_renamed_3 = sprkxc2;
-    }
+   public sprfwc(sprkxc sprkxc) {
+      byte[] abyte = new byte[1];
+      boolean flag = true;
+      this.spr_u2031_ = abyte;
+      this.spr_u201D_ = sprkxc;
+   }
 
-    @Override
-    public void write(int arg0) throws IOException {
-        sprfwc sprfwc2 = this;
-        sprfwc2.cfr_renamed_4[0] = (byte)arg0;
-        sprfwc2.write(sprfwc2.cfr_renamed_4, 0, 1);
-    }
+   @Override
+   public void write(int i) throws IOException {
+      this.spr_u2031_[0] = (byte)i;
+      this.write(this.spr_u2031_, 0, 1);
+   }
 }
-

@@ -1,14 +1,5 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprlem;
-import com.spire.presentation.packages.sprnbm;
-import com.spire.presentation.packages.sprowl;
-import com.spire.presentation.packages.sprrcm;
-import com.spire.presentation.packages.sprstl;
-import com.spire.presentation.packages.sprvhm;
 import java.math.BigInteger;
 import java.security.PublicKey;
 import java.security.cert.CertificateEncodingException;
@@ -16,44 +7,66 @@ import java.security.cert.X509Certificate;
 import java.util.Date;
 import javax.security.auth.x500.X500Principal;
 
-public class sprgnl
-extends sprstl {
-    public sprgnl cfr_renamed_5000(sprlem arg0, boolean arg1, X509Certificate arg2) throws CertificateEncodingException {
-        sprgnl sprgnl2 = this;
-        sprgnl2.cfr_renamed_10842(arg0, arg1, new sprowl(arg2));
-        return sprgnl2;
-    }
+public class sprgnl extends sprstl {
+   public sprgnl spr_uFE3C__u222C_/* $VF was: spr︼∬ */(sprlem sprlem, boolean i, X509Certificate x509certificate) throws CertificateEncodingException {
+      this.spr_u2122__u2476_/* $VF was: spr™⑶ */(sprlem, (boolean)i, new sprowl(x509certificate));
+      return this;
+   }
 
-    public sprgnl(X509Certificate arg0, BigInteger arg1, Date arg2, Date arg3, sprnbm arg4, PublicKey arg5) {
-        this(sprnbm.cfr_renamed_23(arg0.getSubjectX500Principal().getEncoded()), arg1, arg2, arg3, arg4, arg5);
-    }
+      public sprgnl(java.security.cert.X509Certificate arg0, java.math.BigInteger arg1, java.util.Date arg2, java.util.Date arg3, com.spire.presentation.packages.sprnbm arg4, java.security.PublicKey arg5) {
+      javax.security.auth.x500.X500Principal recoveredValue0 = ((java.security.cert.X509Certificate)(arg0)).getSubjectX500Principal();
+      byte[] recoveredValue1 = ((javax.security.auth.x500.X500Principal)(recoveredValue0)).getEncoded();
+      com.spire.presentation.packages.sprnbm recoveredValue2 = com.spire.presentation.packages.sprnbm.spr_u2531__u201C_((java.lang.Object)(recoveredValue1));
+      this((com.spire.presentation.packages.sprnbm)(recoveredValue2), (java.math.BigInteger)(arg1), (java.util.Date)(arg2), (java.util.Date)(arg3), (com.spire.presentation.packages.sprnbm)(arg4), (java.security.PublicKey)(arg5));
+      return;
+   }
 
-    public sprgnl(sprnbm arg0, BigInteger arg1, Date arg2, Date arg3, sprnbm arg4, sprvhm arg5) {
-        super(arg0, arg1, arg2, arg3, arg4, arg5);
-    }
 
-    public sprgnl(sprnbm arg0, BigInteger arg1, Date arg2, Date arg3, sprnbm arg4, PublicKey arg5) {
-        super(arg0, arg1, arg2, arg3, arg4, sprvhm.cfr_renamed_23(arg5.getEncoded()));
-    }
+      public sprgnl(com.spire.presentation.packages.sprnbm arg0, java.math.BigInteger arg1, java.util.Date arg2, java.util.Date arg3, com.spire.presentation.packages.sprnbm arg4, com.spire.presentation.packages.sprvhm arg5) {
+      super((com.spire.presentation.packages.sprnbm)(arg0), (java.math.BigInteger)(arg1), (java.util.Date)(arg2), (java.util.Date)(arg3), (com.spire.presentation.packages.sprnbm)(arg4), (com.spire.presentation.packages.sprvhm)(arg5));
+      return;
+   }
 
-    public sprgnl(X509Certificate arg0, BigInteger arg1, Date arg2, Date arg3, X500Principal arg4, PublicKey arg5) {
-        this(arg0.getSubjectX500Principal(), arg1, arg2, arg3, arg4, arg5);
-    }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprgnl(X509Certificate x509Certificate) throws CertificateEncodingException {
-        super(new sprowl((X509Certificate)arg0));
-        void arg0;
-    }
+      public sprgnl(com.spire.presentation.packages.sprnbm arg0, java.math.BigInteger arg1, java.util.Date arg2, java.util.Date arg3, com.spire.presentation.packages.sprnbm arg4, java.security.PublicKey arg5) {
+      byte[] recoveredValue0 = ((java.security.PublicKey)(arg5)).getEncoded();
+      com.spire.presentation.packages.sprvhm recoveredValue1 = com.spire.presentation.packages.sprvhm.spr_u2531__u201C_((java.lang.Object)(recoveredValue0));
+      super((com.spire.presentation.packages.sprnbm)(arg0), (java.math.BigInteger)(arg1), (java.util.Date)(arg2), (java.util.Date)(arg3), (com.spire.presentation.packages.sprnbm)(arg4), (com.spire.presentation.packages.sprvhm)(recoveredValue1));
+      return;
+   }
 
-    public sprgnl(sprnbm arg0, BigInteger arg1, sprrcm arg2, sprrcm arg3, sprnbm arg4, PublicKey arg5) {
-        super(arg0, arg1, arg2, arg3, arg4, sprvhm.cfr_renamed_23(arg5.getEncoded()));
-    }
 
-    public sprgnl(X500Principal arg0, BigInteger arg1, Date arg2, Date arg3, X500Principal arg4, PublicKey arg5) {
-        super(sprnbm.cfr_renamed_23(arg0.getEncoded()), arg1, arg2, arg3, sprnbm.cfr_renamed_23(arg4.getEncoded()), sprvhm.cfr_renamed_23(arg5.getEncoded()));
-    }
+      public sprgnl(java.security.cert.X509Certificate arg0, java.math.BigInteger arg1, java.util.Date arg2, java.util.Date arg3, javax.security.auth.x500.X500Principal arg4, java.security.PublicKey arg5) {
+      javax.security.auth.x500.X500Principal recoveredValue0 = ((java.security.cert.X509Certificate)(arg0)).getSubjectX500Principal();
+      this((javax.security.auth.x500.X500Principal)(recoveredValue0), (java.math.BigInteger)(arg1), (java.util.Date)(arg2), (java.util.Date)(arg3), (javax.security.auth.x500.X500Principal)(arg4), (java.security.PublicKey)(arg5));
+      return;
+   }
+
+
+      public sprgnl(java.security.cert.X509Certificate arg0) throws java.security.cert.CertificateEncodingException {
+      com.spire.presentation.packages.sprowl recoveredValue1 = new com.spire.presentation.packages.sprowl((java.security.cert.X509Certificate)(arg0));
+      super((com.spire.presentation.packages.sprtpl)(recoveredValue1));
+      return;
+   }
+
+
+      public sprgnl(com.spire.presentation.packages.sprnbm arg0, java.math.BigInteger arg1, com.spire.presentation.packages.sprrcm arg2, com.spire.presentation.packages.sprrcm arg3, com.spire.presentation.packages.sprnbm arg4, java.security.PublicKey arg5) {
+      byte[] recoveredValue0 = ((java.security.PublicKey)(arg5)).getEncoded();
+      com.spire.presentation.packages.sprvhm recoveredValue1 = com.spire.presentation.packages.sprvhm.spr_u2531__u201C_((java.lang.Object)(recoveredValue0));
+      super((com.spire.presentation.packages.sprnbm)(arg0), (java.math.BigInteger)(arg1), (com.spire.presentation.packages.sprrcm)(arg2), (com.spire.presentation.packages.sprrcm)(arg3), (com.spire.presentation.packages.sprnbm)(arg4), (com.spire.presentation.packages.sprvhm)(recoveredValue1));
+      return;
+   }
+
+
+      public sprgnl(javax.security.auth.x500.X500Principal arg0, java.math.BigInteger arg1, java.util.Date arg2, java.util.Date arg3, javax.security.auth.x500.X500Principal arg4, java.security.PublicKey arg5) {
+      byte[] recoveredValue0 = ((javax.security.auth.x500.X500Principal)(arg0)).getEncoded();
+      com.spire.presentation.packages.sprnbm recoveredValue1 = com.spire.presentation.packages.sprnbm.spr_u2531__u201C_((java.lang.Object)(recoveredValue0));
+      byte[] recoveredValue2 = ((javax.security.auth.x500.X500Principal)(arg4)).getEncoded();
+      com.spire.presentation.packages.sprnbm recoveredValue3 = com.spire.presentation.packages.sprnbm.spr_u2531__u201C_((java.lang.Object)(recoveredValue2));
+      byte[] recoveredValue4 = ((java.security.PublicKey)(arg5)).getEncoded();
+      com.spire.presentation.packages.sprvhm recoveredValue5 = com.spire.presentation.packages.sprvhm.spr_u2531__u201C_((java.lang.Object)(recoveredValue4));
+      super((com.spire.presentation.packages.sprnbm)(recoveredValue1), (java.math.BigInteger)(arg1), (java.util.Date)(arg2), (java.util.Date)(arg3), (com.spire.presentation.packages.sprnbm)(recoveredValue3), (com.spire.presentation.packages.sprvhm)(recoveredValue5));
+      return;
+   }
+
 }
-

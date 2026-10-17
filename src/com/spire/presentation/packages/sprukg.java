@@ -1,26 +1,10 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.spragg;
-import com.spire.presentation.packages.sprazo;
-import com.spire.presentation.packages.sprbr;
-import com.spire.presentation.packages.sprcom;
-import com.spire.presentation.packages.sprddm;
-import com.spire.presentation.packages.sprdl;
-import com.spire.presentation.packages.sprfiz;
-import com.spire.presentation.packages.sprirg;
-import com.spire.presentation.packages.sprkhi;
-import com.spire.presentation.packages.sprlem;
-import com.spire.presentation.packages.sprrr;
-import com.spire.presentation.packages.sprrul;
-import com.spire.presentation.packages.sprvhm;
-import com.spire.presentation.packages.sprxil;
-import java.security.KeyFactory;
-import java.security.KeyPair;
 import java.security.NoSuchAlgorithmException;
 import java.security.NoSuchProviderException;
+
+import java.security.KeyFactory;
+import java.security.KeyPair;
 import java.security.PrivateKey;
 import java.security.Provider;
 import java.security.PublicKey;
@@ -30,103 +14,93 @@ import java.util.HashMap;
 import java.util.Map;
 
 public class sprukg {
-    private static final Map cfr_renamed_3 = new HashMap();
-    private sprrr cfr_renamed_4;
+   private static final Map spr_u201D_ = new HashMap();
+   private sprrr spr_u2031_ = new sprrul();
 
-    /*
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    public PublicKey cfr_renamed_5726(sprvhm arg0) throws spragg {
-        try {
-            KeyFactory keyFactory = this.cfr_renamed_7520(arg0.cfr_renamed_593());
-            return keyFactory.generatePublic(new X509EncodedKeySpec(arg0.cfr_renamed_91()));
-        }
-        catch (Exception exception) {
-            throw new spragg(new StringBuilder().insert(0, sprazo.cfr_renamed_9("aNuBxE4T{\u0000wOzVqR`\u0000\u007fEm\u0000dA}R.\u0000")).append(exception.getMessage()).toString(), exception);
-        }
-    }
+   public PublicKey spr_u2440__u222F_/* $VF was: spr⑀∯ */(sprvhm sprvhm) throws spragg {
+      try {
+         KeyFactory keyfactory = this.spr_u2578__u2326_/* $VF was: spr╸⌦ */(sprvhm.spr_u250F_/* $VF was: spr┏ */());
+         return keyfactory.generatePublic(new X509EncodedKeySpec(sprvhm.spr_u2018_/* $VF was: spr‘ */()));
+      } catch (Exception exception) {
+         throw new spragg(
+            new StringBuilder()
+               .insert(0, sprazo.spr_u2156__u201C_/* $VF was: spr⅖“ */("aNuBxE4T{\u0000wOzVqR`\u0000\u007fEm\u0000dA}R.\u0000"))
+               .append(exception.getMessage())
+               .toString(),
+            exception
+         );
+      }
+   }
 
-    /*
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    public KeyPair cfr_renamed_7521(sprirg arg0) throws spragg {
-        try {
-            KeyFactory keyFactory = this.cfr_renamed_7520(arg0.cfr_renamed_1598().cfr_renamed_1254());
-            return new KeyPair(keyFactory.generatePublic(new X509EncodedKeySpec(arg0.cfr_renamed_1597().cfr_renamed_91())), keyFactory.generatePrivate(new PKCS8EncodedKeySpec(arg0.cfr_renamed_1598().cfr_renamed_91())));
-        }
-        catch (Exception exception) {
-            throw new spragg(new StringBuilder().insert(0, sprfiz.cfr_renamed_9("\u0010\u0000\u0004\f\t\u000bE\u001a\nN\u0006\u0001\u000b\u0018\u0000\u001c\u0011N\u000e\u000b\u001cN\u0015\u000f\f\u001c_N")).append(exception.getMessage()).toString(), exception);
-        }
-    }
+   public KeyPair spr_u2540__u2326_/* $VF was: spr╀⌦ */(sprirg sprirg) throws spragg {
+      try {
+         KeyFactory keyfactory = this.spr_u2578__u2326_/* $VF was: spr╸⌦ */(sprirg.spr_u2508__u203B_/* $VF was: spr┈※ */().spr_u25D1__u21C7_/* $VF was: spr◑⇇ */());
+         return new KeyPair(
+            keyfactory.generatePublic(new X509EncodedKeySpec(sprirg.spr_u2512__u2042_/* $VF was: spr┒⁂ */().spr_u2018_/* $VF was: spr‘ */())),
+            keyfactory.generatePrivate(new PKCS8EncodedKeySpec(sprirg.spr_u2508__u203B_/* $VF was: spr┈※ */().spr_u2018_/* $VF was: spr‘ */()))
+         );
+      } catch (Exception exception) {
+         throw new spragg(
+            new StringBuilder()
+               .insert(
+                  0,
+                  sprfiz.spr_u2156__u201C_/* $VF was: spr⅖“ */(
+                     "\u0010\u0000\u0004\f\t\u000bE\u001a\nN\u0006\u0001\u000b\u0018\u0000\u001c\u0011N\u000e\u000b\u001cN\u0015\u000f\f\u001c_N"
+                  )
+               )
+               .append(exception.getMessage())
+               .toString(),
+            exception
+         );
+      }
+   }
 
-    static {
-        cfr_renamed_3.put(sprbr.cfr_renamed_135, sprazo.cfr_renamed_9("eWdGa"));
-        cfr_renamed_3.put(sprdl.cfr_renamed_1205, "RSA");
-        cfr_renamed_3.put(sprbr.cfr_renamed_84, "DSA");
-    }
+   static {
+      spr_u201D_.put(sprbr.spr_u21C6_, sprazo.spr_u2156__u201C_/* $VF was: spr⅖“ */("eWdGa"));
+      spr_u201D_.put(sprdl.spr_u252A_, "RSA");
+      spr_u201D_.put(sprbr.spr_u2339_, "DSA");
+   }
 
-    /*
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    private /* synthetic */ KeyFactory cfr_renamed_7520(sprddm arg0) throws NoSuchAlgorithmException, NoSuchProviderException {
-        sprlem sprlem2 = arg0.cfr_renamed_593();
-        String string = (String)cfr_renamed_3.get(sprlem2);
-        if (string == null) {
-            string = sprlem2.cfr_renamed_19();
-        }
-        try {
-            return this.cfr_renamed_4.cfr_renamed_1511(string);
-        }
-        catch (NoSuchAlgorithmException noSuchAlgorithmException) {
-            if (string.equals(sprfiz.cfr_renamed_9("+&*6/"))) {
-                return this.cfr_renamed_4.cfr_renamed_1511("EC");
-            }
-            throw noSuchAlgorithmException;
-        }
-    }
+   public sprukg spr_u253B__u2042_/* $VF was: spr┻⁂ */(String s) {
+      this.spr_u2031_ = new sprxil(s);
+      return this;
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprukg cfr_renamed_1499(String string) {
-        void arg0;
-        this.cfr_renamed_4 = new sprxil((String)arg0);
-        return this;
-    }
+   public PrivateKey spr_u2590__u222F_/* $VF was: spr▐∯ */(sprcom sprcom) throws spragg {
+      try {
+         KeyFactory keyfactory = this.spr_u2578__u2326_/* $VF was: spr╸⌦ */(sprcom.spr_u25D1__u21C7_/* $VF was: spr◑⇇ */());
+         return keyfactory.generatePrivate(new PKCS8EncodedKeySpec(sprcom.spr_u2018_/* $VF was: spr‘ */()));
+      } catch (Exception exception) {
+         throw new spragg(
+            new StringBuilder()
+               .insert(0, sprazo.spr_u2156__u201C_/* $VF was: spr⅖“ */("aNuBxE4T{\u0000wOzVqR`\u0000\u007fEm\u0000dA}R.\u0000"))
+               .append(exception.getMessage())
+               .toString(),
+            exception
+         );
+      }
+   }
 
-    /*
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    public PrivateKey cfr_renamed_5729(sprcom arg0) throws spragg {
-        try {
-            KeyFactory keyFactory = this.cfr_renamed_7520(arg0.cfr_renamed_1254());
-            return keyFactory.generatePrivate(new PKCS8EncodedKeySpec(arg0.cfr_renamed_91()));
-        }
-        catch (Exception exception) {
-            throw new spragg(new StringBuilder().insert(0, sprazo.cfr_renamed_9("aNuBxE4T{\u0000wOzVqR`\u0000\u007fEm\u0000dA}R.\u0000")).append(exception.getMessage()).toString(), exception);
-        }
-    }
+   public sprukg spr_u3180__u2042_/* $VF was: sprㆀ⁂ */(Provider provider) {
+      this.spr_u2031_ = new sprkhi(provider);
+      return this;
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprukg cfr_renamed_1498(Provider provider) {
-        void arg0;
-        this.cfr_renamed_4 = new sprkhi((Provider)arg0);
-        return this;
-    }
+   private KeyFactory spr_u2578__u2326_(sprddm arg0) throws NoSuchAlgorithmException, NoSuchProviderException {
+      sprlem var2 = arg0.spr_u250F_();
+      String var3;
+      if ((var3 = (String)spr_u201D_.get(var2)) == null) {
+         var3 = var2.spr_u2539__u2018_();
+      }
 
-    public sprukg() {
-        sprukg sprukg2 = this;
-        sprukg2.cfr_renamed_4 = new sprrul();
-    }
+      try {
+         return this.spr_u2031_.spr_u2158_(var3);
+      } catch (NoSuchAlgorithmException var5) {
+         if (var3.equals(sprfiz.spr_u2156__u201C_("+&*6/"))) {
+            return this.spr_u2031_.spr_u2158_("EC");
+         } else {
+            throw var5;
+         }
+      }
+   }
 }
-

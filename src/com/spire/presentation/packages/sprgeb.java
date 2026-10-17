@@ -1,71 +1,44 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprdcb;
-import com.spire.presentation.packages.sprfbb;
-import com.spire.presentation.packages.sprjta;
+public class sprgeb extends sprfbb {
+   private int spr_u2026_;
+   private String spr_u203C_;
+   private sprjta spr_u201D_;
+   private int spr_u2031_;
 
-public class sprgeb
-extends sprfbb {
-    private int cfr_renamed_1;
-    private String cfr_renamed_2;
-    private sprjta cfr_renamed_3;
-    private int cfr_renamed_4;
+   public String spr_u00AE__u2042_/* $VF was: spr®⁂ */() {
+      return this.spr_u203C_;
+   }
 
-    public String cfr_renamed_1143() {
-        return this.cfr_renamed_2;
-    }
+   public int spr_u2449__u2046_/* $VF was: spr⑉⁆ */() {
+      return this.spr_u2031_;
+   }
 
-    public int cfr_renamed_1144() {
-        return this.cfr_renamed_4;
-    }
+   public int spr_u2444__u00AC_/* $VF was: spr⑄¬ */() {
+      return this.spr_u2026_;
+   }
 
-    public int cfr_renamed_1146() {
-        return this.cfr_renamed_1;
-    }
+   public int spr_u2522__u2046_/* $VF was: spr┢⁆ */() {
+      return this.spr_u201D_.spr_u2546__u2046_/* $VF was: spr╆⁆ */();
+   }
 
-    public int cfr_renamed_1150() {
-        return this.cfr_renamed_3.cfr_renamed_884();
-    }
+   public sprgeb(String s, int i, int j, sprjta sprjta, sprdcb sprdcb) {
+      super(false, sprdcb);
+      this.spr_u203C_ = s;
+      this.spr_u2026_ = i;
+      this.spr_u2031_ = j;
+      this.spr_u201D_ = new sprjta(sprjta);
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprgeb(String string, int n, int n2, sprjta sprjta2, sprdcb sprdcb2) {
-        void arg3;
-        void arg1;
-        void arg0;
-        void arg4;
-        sprgeb sprgeb2 = this;
-        super(false, (sprdcb)arg4);
-        this.cfr_renamed_2 = arg0;
-        sprgeb2.cfr_renamed_1 = arg1;
-        sprgeb2.cfr_renamed_4 = n2;
-        sprgeb sprgeb3 = this;
-        sprgeb2.cfr_renamed_3 = new sprjta((sprjta)arg3);
-    }
+   public sprjta spr_u2584__u2020_/* $VF was: spr▄† */() {
+      return this.spr_u201D_;
+   }
 
-    public sprjta cfr_renamed_1145() {
-        return this.cfr_renamed_3;
-    }
-
-    /*
-     * WARNING - void declaration
-     */
-    public sprgeb(String string, int n, int n2, byte[] byArray, sprdcb sprdcb2) {
-        void arg3;
-        void arg2;
-        void arg0;
-        void arg4;
-        sprgeb sprgeb2 = this;
-        super(false, (sprdcb)arg4);
-        this.cfr_renamed_2 = arg0;
-        sprgeb2.cfr_renamed_1 = arg2;
-        sprgeb2.cfr_renamed_4 = n;
-        sprgeb sprgeb3 = this;
-        sprgeb2.cfr_renamed_3 = new sprjta((byte[])arg3);
-    }
+   public sprgeb(String s, int i, int j, byte[] abyte, sprdcb sprdcb) {
+      super(false, sprdcb);
+      this.spr_u203C_ = s;
+      this.spr_u2026_ = j;
+      this.spr_u2031_ = i;
+      this.spr_u201D_ = new sprjta(abyte);
+   }
 }
-

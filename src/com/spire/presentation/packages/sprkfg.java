@@ -1,45 +1,30 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprcom;
-import com.spire.presentation.packages.sprdkg;
-import com.spire.presentation.packages.sprmh;
-import com.spire.presentation.packages.sprndm;
-import com.spire.presentation.packages.sproyia;
-import com.spire.presentation.packages.sprulg;
 import java.io.IOException;
 import java.security.PrivateKey;
-import java.security.cert.CertificateEncodingException;
 import java.security.cert.X509Certificate;
 
-public class sprkfg
-extends sprulg {
-    public sprkfg(X509Certificate arg0) throws IOException {
-        super(sprkfg.cfr_renamed_1509(arg0));
-    }
+public class sprkfg extends sprulg {
+   public sprkfg(X509Certificate x509certificate) throws IOException {
+      super(spr_u2512__u203B_/* $VF was: spr┒※ */(x509certificate));
+   }
 
-    public sprkfg(PrivateKey arg0, sprmh arg1) {
-        super(sprcom.cfr_renamed_23(arg0.getEncoded()), arg1);
-    }
+   public sprkfg(PrivateKey privatekey, sprmh sprmh) {
+      super(sprcom.spr_u2531__u201C_/* $VF was: spr┱“ */(privatekey.getEncoded()), sprmh);
+   }
 
-    /*
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    private static /* synthetic */ sprndm cfr_renamed_1509(X509Certificate arg0) throws IOException {
-        try {
-            return sprndm.cfr_renamed_23(arg0.getEncoded());
-        }
-        catch (CertificateEncodingException certificateEncodingException) {
-            throw new sprdkg(new StringBuilder().insert(0, sproyia.cfr_renamed_9("gLjCkY$HjNkIa\rgHvYmKmNeYa\u0017$")).append(certificateEncodingException.getMessage()).toString(), certificateEncodingException);
-        }
-    }
+   public sprkfg(PrivateKey privatekey) {
+      super(sprcom.spr_u2531__u201C_/* $VF was: spr┱“ */(privatekey.getEncoded()));
+   }
 
-    public sprkfg(PrivateKey arg0) {
-        super(sprcom.cfr_renamed_23(arg0.getEncoded()));
-    }
+   private static com.spire.presentation.packages.sprndm spr_u2512__u203B_(java.security.cert.X509Certificate arg0) throws java.io.IOException {
+      try {
+         byte[] recoveredValue0 = ((java.security.cert.X509Certificate)(arg0)).getEncoded();
+         com.spire.presentation.packages.sprndm recoveredValue1 = com.spire.presentation.packages.sprndm.spr_u2531__u201C_((java.lang.Object)(recoveredValue0));
+         return (com.spire.presentation.packages.sprndm)(recoveredValue1);
+      } catch (java.security.cert.CertificateEncodingException recoveredValue2) {
+         com.spire.presentation.packages.sprdkg recoveredValue12 = new com.spire.presentation.packages.sprdkg((java.lang.String)((((java.lang.StringBuilder)((((java.lang.StringBuilder)((((java.lang.StringBuilder)((new java.lang.StringBuilder()))).insert((int)(0), (java.lang.String)((com.spire.presentation.packages.sproyia.spr_u2156__u201C_((java.lang.String)(("gLjCkY$HjNkIa\rgHvYmKmNeYa\u0017$"))))))))).append((java.lang.String)((((java.security.cert.CertificateEncodingException)(recoveredValue2)).getMessage())))))).toString())), (java.lang.Throwable)(recoveredValue2));
+         throw recoveredValue12;
+      }
+   }
 }
-

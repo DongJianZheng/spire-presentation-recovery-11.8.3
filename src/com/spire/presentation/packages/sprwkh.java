@@ -1,72 +1,63 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprinh;
-import com.spire.presentation.packages.sprvih;
-
 public abstract class sprwkh {
-    public static String cfr_renamed_9(String s) {
-        int n = s.length();
-        int n2 = n - 1;
-        char[] cArray = new char[n];
-        int n3 = 5 << 4 ^ 4 << 1;
-        int cfr_ignored_0 = (2 ^ 5) << 4 ^ 1;
-        int n4 = n2;
-        int n5 = 5 << 3 ^ (3 ^ 5);
-        while (n4 >= 0) {
-            int n6 = n2--;
-            cArray[n6] = (char)(s.charAt(n6) ^ n5);
-            if (n2 < 0) break;
-            int n7 = n2--;
-            cArray[n7] = (char)(s.charAt(n7) ^ n3);
-            n4 = n2;
-        }
-        return new String(cArray);
-    }
+   public static String spr_u2156__u201C_/* $VF was: spr⅖“ */(String s) {
+      int k1 = 5 << 3 ^ 3 ^ 5;
+      int l1 = (2 ^ 5) << 4 ^ 1;
+      int i2 = 5 << 4 ^ 4 << 1;
+      int j2 = s.length();
+      char[] achar1 = new char[j2];
+      boolean flag = true;
+      int j;
+      int i1 = j = j2 - 1;
+      char[] achar = achar1;
+      int k = i2;
+      int l = i1;
+      int i = k1;
 
-    /*
-     * WARNING - void declaration
-     */
-    public static void cfr_renamed_1636(int[] nArray, int[] nArray2, int[] nArray3) {
-        void arg2;
-        void arg1;
-        int[] arg0;
-        sprinh.cfr_renamed_1636(arg0, (int[])arg1, (int[])arg2);
-        sprinh.cfr_renamed_1637(arg0, 6, (int[])arg1, 6, (int[])arg2, 12);
-        int n = sprinh.cfr_renamed_1629(nArray3, 6, (int[])arg2, 12);
-        void v0 = arg2;
-        int n2 = n + sprinh.cfr_renamed_1630((int[])v0, 0, (int[])v0, 6, 0);
-        void v1 = arg2;
-        n += sprinh.cfr_renamed_1630((int[])v1, 18, (int[])v1, 12, n2);
-        int[] nArray4 = sprinh.cfr_renamed_1631();
-        int[] nArray5 = sprinh.cfr_renamed_1631();
-        void v2 = arg1;
-        boolean bl = sprinh.cfr_renamed_1632(arg0, 6, arg0, 0, nArray4, 0) != sprinh.cfr_renamed_1632((int[])v2, 6, (int[])v2, 0, nArray5, 0);
-        int[] nArray6 = sprinh.cfr_renamed_1633();
-        sprinh.cfr_renamed_1636(nArray4, nArray5, nArray6);
-        sprvih.cfr_renamed_1634(24, n += bl ? sprvih.cfr_renamed_1638(12, nArray6, 0, (int[])arg2, 6) : sprvih.cfr_renamed_1635(12, nArray6, 0, (int[])arg2, 6), (int[])arg2, 18);
-    }
+      while (l >= 0) {
+         l1 = j;
+         int j1 = s.charAt(j);
+         j--;
+         achar[l1] = (char)(j1 ^ i);
+         if (j < 0) {
+            break;
+         }
 
-    /*
-     * WARNING - void declaration
-     */
-    public static void cfr_renamed_1627(int[] nArray, int[] nArray2) {
-        void arg1;
-        int[] arg0;
-        sprinh.cfr_renamed_1627(arg0, (int[])arg1);
-        sprinh.cfr_renamed_1628(arg0, 6, (int[])arg1, 12);
-        int n = sprinh.cfr_renamed_1629(nArray2, 6, (int[])arg1, 12);
-        void v0 = arg1;
-        int n2 = n + sprinh.cfr_renamed_1630((int[])v0, 0, (int[])v0, 6, 0);
-        void v1 = arg1;
-        n += sprinh.cfr_renamed_1630((int[])v1, 18, (int[])v1, 12, n2);
-        int[] nArray3 = sprinh.cfr_renamed_1631();
-        sprinh.cfr_renamed_1632(arg0, 6, arg0, 0, nArray3, 0);
-        int[] nArray4 = sprinh.cfr_renamed_1633();
-        sprinh.cfr_renamed_1627(nArray3, nArray4);
-        sprvih.cfr_renamed_1634(24, n += sprvih.cfr_renamed_1635(12, nArray4, 0, (int[])arg1, 6), (int[])arg1, 18);
-    }
+         j1 = j--;
+         achar[j1] = (char)(s.charAt(j1) ^ k);
+         l = j;
+      }
+
+      return new String(achar);
+   }
+
+   public static void spr_u215E__u2042_/* $VF was: spr⅞⁂ */(int[] aint, int[] aint1, int[] aint2) {
+      sprinh.spr_u215E__u2042_/* $VF was: spr⅞⁂ */(aint, aint1, aint2);
+      sprinh.spr_u25A6__u2042_/* $VF was: spr▦⁂ */(aint, 6, aint1, 6, aint2, 12);
+      int i;
+      int j = (i = sprinh.spr_u2510__u2042_/* $VF was: spr┐⁂ */(aint2, 6, aint2, 12)) + sprinh.spr_u2102__u2042_/* $VF was: sprℂ⁂ */(aint2, 0, aint2, 6, 0);
+      i += sprinh.spr_u2102__u2042_/* $VF was: sprℂ⁂ */(aint2, 18, aint2, 12, j);
+      int[] aint3 = sprinh.spr_u2447__u203B_/* $VF was: spr⑇※ */();
+      int[] aint4 = sprinh.spr_u2447__u203B_/* $VF was: spr⑇※ */();
+      boolean flag = sprinh.spr_u2546__u2042_/* $VF was: spr╆⁂ */(aint, 6, aint, 0, aint3, 0) != sprinh.spr_u2546__u2042_/* $VF was: spr╆⁂ */(aint1, 6, aint1, 0, aint4, 0);
+      int[] aint5 = sprinh.spr_u00B6__u203B_/* $VF was: spr¶※ */();
+      sprinh.spr_u215E__u2042_/* $VF was: spr⅞⁂ */(aint3, aint4, aint5);
+      i += flag ? sprvih.spr_u2529__u203B_/* $VF was: spr┩※ */(12, aint5, 0, aint2, 6) : sprvih.spr_u2543__u203C_/* $VF was: spr╃‼ */(12, aint5, 0, aint2, 6);
+      sprvih.spr_u2587__u203C_/* $VF was: spr▇‼ */(24, i, aint2, 18);
+   }
+
+   public static void spr_u2327__u203B_/* $VF was: spr⌧※ */(int[] aint, int[] aint1) {
+      sprinh.spr_u2327__u203B_/* $VF was: spr⌧※ */(aint, aint1);
+      sprinh.spr_u2521__u2042_/* $VF was: spr┡⁂ */(aint, 6, aint1, 12);
+      int i;
+      int j = (i = sprinh.spr_u2510__u2042_/* $VF was: spr┐⁂ */(aint1, 6, aint1, 12)) + sprinh.spr_u2102__u2042_/* $VF was: sprℂ⁂ */(aint1, 0, aint1, 6, 0);
+      i += sprinh.spr_u2102__u2042_/* $VF was: sprℂ⁂ */(aint1, 18, aint1, 12, j);
+      int[] aint2 = sprinh.spr_u2447__u203B_/* $VF was: spr⑇※ */();
+      sprinh.spr_u2546__u2042_/* $VF was: spr╆⁂ */(aint, 6, aint, 0, aint2, 0);
+      int[] aint3 = sprinh.spr_u00B6__u203B_/* $VF was: spr¶※ */();
+      sprinh.spr_u2327__u203B_/* $VF was: spr⌧※ */(aint2, aint3);
+      i += sprvih.spr_u2543__u203C_/* $VF was: spr╃‼ */(12, aint3, 0, aint1, 6);
+      sprvih.spr_u2587__u203C_/* $VF was: spr▇‼ */(24, i, aint1, 18);
+   }
 }
-

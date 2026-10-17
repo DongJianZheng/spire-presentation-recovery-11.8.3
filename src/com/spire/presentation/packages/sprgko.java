@@ -1,55 +1,44 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprdz;
-import com.spire.presentation.packages.sprgoo;
-import com.spire.presentation.packages.sprnco;
-import com.spire.presentation.packages.sprnvn;
-import com.spire.presentation.packages.sprovy;
-import com.spire.presentation.packages.sprrzn;
-import com.spire.presentation.packages.sprtea;
-import com.spire.presentation.packages.sprvrx;
 import java.util.Iterator;
 
 @sprtea
-public class sprgko
-extends sprrzn {
-    @sprtea
-    public sprdz cfr_renamed_15889() {
-        Iterator iterator;
-        sprdz sprdz2 = this.cfr_renamed_15477(sprovy.cfr_renamed_9("T\u0015a\u0000v\tx\u0004{\u0015"));
-        sprvrx<sprgoo> sprvrx2 = new sprvrx<sprgoo>(sprdz2.size());
-        sprgoo sprgoo2 = null;
-        Iterator iterator2 = iterator = sprdz2.iterator();
-        while (iterator2.hasNext()) {
-            sprnco sprnco2 = (sprnco)iterator.next();
-            sprgoo2 = new sprgoo(sprnco2);
-            iterator2 = iterator;
-            sprvrx2.cfr_renamed_12808(sprgoo2);
-        }
-        return sprvrx2;
-    }
+public class sprgko extends sprrzn {
+   @sprtea
+   public sprdz spr_u2583__u250F_/* $VF was: spr▃┏ */() {
+      sprdz sprdz = this.spr_u21A1__u250E_/* $VF was: spr↡┎ */(sprovy.spr_u2156__u201C_/* $VF was: spr⅖“ */("T\u0015a\u0000v\tx\u0004{\u0015"));
+      sprvrx sprvrx = new sprvrx(sprdz.size());
+      Object object = null;
+      Iterator iterator;
+      Iterator iterator1 = iterator = sprdz.iterator();
 
-    @sprtea
-    public sprgko(sprnco arg0) {
-        super(arg0);
-    }
+      while (iterator1.hasNext()) {
+         sprnco sprnco = (sprnco)iterator.next();
+         object = new sprgoo(sprnco);
+         iterator1 = iterator;
+         sprvrx.spr_u3028__u00AC_/* $VF was: spr〨¬ */(object);
+      }
 
-    @sprtea
-    public sprgko() {
-        super(sprnvn.cfr_renamed_9("Srfgqn\u007fc|ra"));
-    }
+      return sprvrx;
+   }
 
-    @sprtea
-    public sprgko cfr_renamed_15919(sprgoo arg0) {
-        if (arg0 == null) {
-            return this;
-        }
-        sprgko sprgko2 = this;
-        sprgko2.cfr_renamed_15271(arg0);
-        return sprgko2;
-    }
+   @sprtea
+   public sprgko(sprnco sprnco) {
+      super(sprnco);
+   }
+
+   @sprtea
+   public sprgko() {
+      super(sprnvn.spr_u2156__u201C_/* $VF was: spr⅖“ */("Srfgqn\u007fc|ra"));
+   }
+
+   @sprtea
+   public sprgko spr_u232E__u2513_/* $VF was: spr⌮┓ */(sprgoo sprgoo) {
+      if (sprgoo == null) {
+         return this;
+      }
+
+      this.spr_u224B__u250E_/* $VF was: spr≋┎ */(sprgoo);
+      return this;
+   }
 }
-

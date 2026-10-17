@@ -1,96 +1,85 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.spreen;
-import com.spire.presentation.packages.spresca;
-import com.spire.presentation.packages.sprtea;
-
 @sprtea
-public class sprlfn
-extends spreen {
-    private long cfr_renamed_2;
-    private spreen cfr_renamed_3;
-    private long cfr_renamed_4;
+public class sprlfn extends spreen {
+   private long spr_u203C_;
+   private spreen spr_u201D_;
+   private long spr_u2031_;
 
-    public void cfr_renamed_11922(long arg0) {
-        sprlfn sprlfn2 = this;
-        sprlfn2.cfr_renamed_2 -= arg0;
-        if (sprlfn2.cfr_renamed_2 < 0L) {
-            throw new IllegalStateException();
-        }
-        if (spresca.cfr_renamed_11777(this.cfr_renamed_3, sprlfn.class) != null) {
-            ((sprlfn)this.cfr_renamed_3).cfr_renamed_11922(arg0);
-        }
-    }
+   public void spr_u2018__u2505_/* $VF was: spr‘┅ */(long i) {
+      this.spr_u203C_ -= i;
+      if (this.spr_u203C_ < 0L) {
+         throw new IllegalStateException();
+      }
 
-    @Override
-    public boolean cfr_renamed_11552() {
-        return this.cfr_renamed_3.cfr_renamed_11552();
-    }
+      if (spresca.spr_u2527__u2158_/* $VF was: spr┧⅘ */(this.spr_u201D_, sprlfn.class) != null) {
+         ((sprlfn)this.spr_u201D_).spr_u2018__u2505_/* $VF was: spr‘┅ */(i);
+      }
+   }
 
-    @Override
-    public void cfr_renamed_11561(long arg0) {
-        this.cfr_renamed_3.cfr_renamed_11561(arg0);
-    }
+   @Override
+   public boolean spr_u251D__u2502_/* $VF was: spr┝│ */() {
+      return this.spr_u201D_.spr_u251D__u2502_/* $VF was: spr┝│ */();
+   }
 
-    public sprlfn(spreen spreen2) {
-        this.cfr_renamed_3 = spreen2;
-    }
+   @Override
+   public void spr_u215C__u2501_/* $VF was: spr⅜━ */(long i) {
+      this.spr_u201D_.spr_u215C__u2501_/* $VF was: spr⅜━ */(i);
+   }
 
-    @Override
-    public boolean cfr_renamed_11557() {
-        return this.cfr_renamed_3.cfr_renamed_11557();
-    }
+   public sprlfn(spreen spreen) {
+      this.spr_u201D_ = spreen;
+   }
 
-    @Override
-    public long cfr_renamed_806() {
-        return this.cfr_renamed_3.cfr_renamed_806();
-    }
+   @Override
+   public boolean spr_u2046__u2502_/* $VF was: spr⁆│ */() {
+      return this.spr_u201D_.spr_u2046__u2502_/* $VF was: spr⁆│ */();
+   }
 
-    @Override
-    public int cfr_renamed_11556(byte[] arg0, int arg1, int arg2) {
-        sprlfn sprlfn2 = this;
-        int n = sprlfn2.cfr_renamed_3.cfr_renamed_11556(arg0, arg1, arg2);
-        sprlfn2.cfr_renamed_4 += (long)n;
-        return n;
-    }
+   @Override
+   public long spr_u2031__u2013_/* $VF was: spr‱– */() {
+      return this.spr_u201D_.spr_u2031__u2013_/* $VF was: spr‱– */();
+   }
 
-    @Override
-    public void cfr_renamed_11548(long arg0) {
-        this.cfr_renamed_3.cfr_renamed_11547(arg0, 0);
-    }
+   @Override
+   public int spr_u2586__u00AC_/* $VF was: spr▆¬ */(byte[] abyte, int i, int j) {
+      int k = this.spr_u201D_.spr_u2586__u00AC_/* $VF was: spr▆¬ */(abyte, i, j);
+      this.spr_u2031_ += k;
+      return k;
+   }
 
-    @Override
-    public boolean cfr_renamed_11560() {
-        return this.cfr_renamed_3.cfr_renamed_11560();
-    }
+   @Override
+   public void spr_u25CF__u2501_/* $VF was: spr●━ */(long i) {
+      this.spr_u201D_.spr_u2509__u2502_/* $VF was: spr┉│ */(i, 0);
+   }
 
-    public long cfr_renamed_11778() {
-        return this.cfr_renamed_2;
-    }
+   @Override
+   public boolean spr_u201D__u2502_/* $VF was: spr”│ */() {
+      return this.spr_u201D_.spr_u201D__u2502_/* $VF was: spr”│ */();
+   }
 
-    @Override
-    public void cfr_renamed_2947() {
-        this.cfr_renamed_3.cfr_renamed_2947();
-    }
+   public long spr_u2021__u2505_/* $VF was: spr‡┅ */() {
+      return this.spr_u203C_;
+   }
 
-    @Override
-    public void cfr_renamed_4924(byte[] arg0, int arg1, int arg2) {
-        sprlfn sprlfn2 = this;
-        sprlfn2.cfr_renamed_3.cfr_renamed_4924(arg0, arg1, arg2);
-        sprlfn2.cfr_renamed_2 += (long)arg2;
-    }
+   @Override
+   public void spr_u222D__u00AE_/* $VF was: spr∭® */() {
+      this.spr_u201D_.spr_u222D__u00AE_/* $VF was: spr∭® */();
+   }
 
-    @Override
-    public long cfr_renamed_3274() {
-        return this.cfr_renamed_3.cfr_renamed_3274();
-    }
+   @Override
+   public void spr_u215F__u00A9_/* $VF was: spr⅟© */(byte[] abyte, int i, int j) {
+      this.spr_u201D_.spr_u215F__u00A9_/* $VF was: spr⅟© */(abyte, i, j);
+      this.spr_u203C_ += j;
+   }
 
-    @Override
-    public long cfr_renamed_11547(long arg0, int arg1) {
-        return this.cfr_renamed_3.cfr_renamed_11547(arg0, arg1);
-    }
+   @Override
+   public long spr_u25A6_/* $VF was: spr▦ */() {
+      return this.spr_u201D_.spr_u25A6_/* $VF was: spr▦ */();
+   }
+
+   @Override
+   public long spr_u2509__u2502_/* $VF was: spr┉│ */(long i, int j) {
+      return this.spr_u201D_.spr_u2509__u2502_/* $VF was: spr┉│ */(i, j);
+   }
 }
-

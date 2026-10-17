@@ -1,30 +1,20 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprut;
+public class sprjhk implements sprut {
+   public byte[] spr_u2031_;
 
-public class sprjhk
-implements sprut {
-    public byte[] cfr_renamed_4;
+   public sprjhk(byte[] abyte, int i, int j) {
+      byte[] abyte1 = new byte[j];
+      boolean flag = true;
+      this.spr_u2031_ = abyte1;
+      System.arraycopy(abyte, i, this.spr_u2031_, 0, j);
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprjhk(byte[] byArray, int n, int n2) {
-        void arg1;
-        void arg2;
-        this.cfr_renamed_4 = new byte[arg2];
-        System.arraycopy(byArray, (int)arg1, this.cfr_renamed_4, 0, (int)arg2);
-    }
+   public byte[] spr_u222E__u2031_/* $VF was: spr∮‱ */() {
+      return this.spr_u2031_;
+   }
 
-    public byte[] cfr_renamed_2113() {
-        return this.cfr_renamed_4;
-    }
-
-    public sprjhk(byte[] arg0) {
-        this(arg0, 0, arg0.length);
-    }
+   public sprjhk(byte[] abyte) {
+      this(abyte, 0, abyte.length);
+   }
 }
-

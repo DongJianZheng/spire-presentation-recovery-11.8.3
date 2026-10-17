@@ -1,21 +1,16 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprwbf;
 import java.security.spec.AlgorithmParameterSpec;
 
-public class spruwe
-implements AlgorithmParameterSpec {
-    private final sprwbf[] cfr_renamed_4;
+/** @deprecated */
+public class spruwe implements AlgorithmParameterSpec {
+   private final sprwbf[] spr_u2031_;
 
-    public sprwbf[] cfr_renamed_5648() {
-        return (sprwbf[])this.cfr_renamed_4.clone();
-    }
+   public sprwbf[] spr_u2242__u2242_/* $VF was: spr≂≂ */() {
+      return (sprwbf[])this.spr_u2031_.clone();
+   }
 
-    public spruwe(sprwbf[] sprwbfArray) {
-        this.cfr_renamed_4 = (sprwbf[])sprwbfArray.clone();
-    }
+   public spruwe(sprwbf[] asprwbf) {
+      this.spr_u2031_ = (sprwbf[])asprwbf.clone();
+   }
 }
-

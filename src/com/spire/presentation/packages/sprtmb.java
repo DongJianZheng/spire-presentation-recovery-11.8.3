@@ -1,67 +1,57 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprbb;
-import com.spire.presentation.packages.spriwa;
-import com.spire.presentation.packages.sprub;
-import com.spire.presentation.packages.sprzb;
 import java.math.BigInteger;
 
-public class sprtmb
-implements sprzb {
-    public final sprub cfr_renamed_3;
-    public final sprbb cfr_renamed_4;
+public class sprtmb implements sprzb {
+   public final sprub spr_u201D_;
+   public final sprbb spr_u2031_;
 
-    @Override
-    public sprbb cfr_renamed_1545() {
-        return this.cfr_renamed_4;
-    }
+   @Override
+   public sprbb spr_u2515_/* $VF was: spr┕ */() {
+      return this.spr_u2031_;
+   }
 
-    @Override
-    public int cfr_renamed_1763() {
-        return this.cfr_renamed_4.cfr_renamed_1763() * this.cfr_renamed_3.cfr_renamed_813();
-    }
+   @Override
+   public int spr_u2526_/* $VF was: spr┦ */() {
+      return this.spr_u2031_.spr_u2526_/* $VF was: spr┦ */() * this.spr_u201D_.spr_u2528_/* $VF was: spr┨ */();
+   }
 
-    @Override
-    public int cfr_renamed_813() {
-        return this.cfr_renamed_3.cfr_renamed_813();
-    }
+   @Override
+   public int spr_u2528_/* $VF was: spr┨ */() {
+      return this.spr_u201D_.spr_u2528_/* $VF was: spr┨ */();
+   }
 
-    @Override
-    public BigInteger cfr_renamed_1762() {
-        return this.cfr_renamed_4.cfr_renamed_1762();
-    }
+   @Override
+   public BigInteger spr_u2518_/* $VF was: spr┘ */() {
+      return this.spr_u2031_.spr_u2518_/* $VF was: spr┘ */();
+   }
 
-    public int hashCode() {
-        return this.cfr_renamed_4.hashCode() ^ spriwa.cfr_renamed_494(this.cfr_renamed_3.hashCode(), 16);
-    }
+   @Override
+   public int hashCode() {
+      return this.spr_u2031_.hashCode() ^ spriwa.spr_u00AE__u2021_/* $VF was: spr®‡ */(this.spr_u201D_.hashCode(), 16);
+   }
 
-    @Override
-    public sprub cfr_renamed_1764() {
-        return this.cfr_renamed_3;
-    }
+   @Override
+   public sprub spr_u2512_/* $VF was: spr┒ */() {
+      return this.spr_u201D_;
+   }
 
-    public boolean equals(Object arg0) {
-        if (this == arg0) {
-            return true;
-        }
-        if (!(arg0 instanceof sprtmb)) {
-            return false;
-        }
-        sprtmb sprtmb2 = (sprtmb)arg0;
-        return this.cfr_renamed_4.equals(sprtmb2.cfr_renamed_4) && this.cfr_renamed_3.equals(sprtmb2.cfr_renamed_3);
-    }
+   @Override
+   public boolean equals(Object object) {
+      if (this == object) {
+         return true;
+      }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprtmb(sprbb sprbb2, sprub sprub2) {
-        void arg0;
-        sprtmb sprtmb2 = this;
-        sprtmb2.cfr_renamed_4 = arg0;
-        sprtmb2.cfr_renamed_3 = sprub2;
-    }
+      if (!(object instanceof sprtmb)) {
+         return false;
+      }
+
+      sprtmb sprtmb = (sprtmb)object;
+      return this.spr_u2031_.equals(sprtmb.spr_u2031_) && this.spr_u201D_.equals(sprtmb.spr_u201D_);
+   }
+
+   public sprtmb(sprbb sprbb, sprub sprub) {
+      this.spr_u2031_ = sprbb;
+      this.spr_u201D_ = sprub;
+   }
 }
-

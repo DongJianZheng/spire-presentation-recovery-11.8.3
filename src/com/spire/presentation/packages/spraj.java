@@ -1,15 +1,7 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprco;
-import com.spire.presentation.packages.spreih;
-import com.spire.presentation.packages.sprvlh;
-
 public interface spraj {
-    public sprvlh cfr_renamed_8103(spreih var1);
+   sprvlh spr_u253B__u2013_/* $VF was: spr┻– */(spreih spreih);
 
-    public sprco[] cfr_renamed_2434();
+   sprco[] spr_u233C__u2013_/* $VF was: spr⌼– */();
 }
-

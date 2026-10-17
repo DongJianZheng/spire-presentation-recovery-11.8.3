@@ -1,20 +1,14 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprrzo;
-import com.spire.presentation.packages.sprujo;
-
 public class sprlyo {
-    private int[] cfr_renamed_4;
+   private int[] spr_u2031_;
 
-    public static sprlyo cfr_renamed_18689(sprujo arg0, long arg1) {
-        arg0.cfr_renamed_14060().cfr_renamed_11547(arg1, 0);
-        sprlyo sprlyo2 = new sprlyo();
-        int n = arg0.cfr_renamed_13218();
-        new sprlyo().cfr_renamed_4 = sprrzo.cfr_renamed_18661(arg0, n & 0xFFFF);
-        return sprlyo2;
-    }
+   public static sprlyo spr_u2554__u2525_/* $VF was: spr╔┥ */(sprujo sprujo, long i) {
+      sprujo.spr_u251A__u250B_/* $VF was: spr┚┋ */().spr_u2509__u2502_/* $VF was: spr┉│ */(i, 0);
+      sprlyo sprlyox;
+      sprlyo sprlyox__local9_14 = sprlyox = new sprlyo();
+      int j = sprujo.spr_u201C__u2514_/* $VF was: spr“└ */();
+      sprlyox__local9_14.spr_u2031_ = sprrzo.spr_u00AC__u251D_/* $VF was: spr¬┝ */(sprujo, j & 65535);
+      return sprlyox__local9_14;
+   }
 }
-

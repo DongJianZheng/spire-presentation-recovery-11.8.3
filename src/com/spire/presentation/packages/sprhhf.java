@@ -1,42 +1,44 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprsgf;
 import java.math.BigInteger;
 
 public class sprhhf {
-    public sprsgf cfr_renamed_3;
-    public BigInteger cfr_renamed_4;
+   public sprsgf spr_u201D_;
+   public BigInteger spr_u2031_;
 
-    public static String cfr_renamed_9(String s) {
-        int n = s.length();
-        int n2 = n - 1;
-        char[] cArray = new char[n];
-        int n3 = 4 << 4 ^ 1;
-        int cfr_ignored_0 = 5 << 4 ^ 3 << 1;
-        int n4 = n2;
-        int n5 = 3 << 3 ^ 2;
-        while (n4 >= 0) {
-            int n6 = n2--;
-            cArray[n6] = (char)(s.charAt(n6) ^ n5);
-            if (n2 < 0) break;
-            int n7 = n2--;
-            cArray[n7] = (char)(s.charAt(n7) ^ n3);
-            n4 = n2;
-        }
-        return new String(cArray);
-    }
+   public static String spr_u2156__u201C_/* $VF was: spr⅖“ */(String s) {
+      int j1 = 5 << 4 ^ 3 << 1;
+      int k1 = 3 << 3 ^ 2;
+      int l1 = 4 << 4 ^ 1;
+      int i2 = s.length();
+      char[] achar1 = new char[i2];
+      boolean flag = true;
+      int j;
+      int l = j = i2 - 1;
+      char[] achar = achar1;
+      int k = l1;
+      j1 = l;
+      int i = k1;
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprhhf(sprsgf sprsgf2, BigInteger bigInteger) {
-        void arg0;
-        sprhhf sprhhf2 = this;
-        sprhhf2.cfr_renamed_3 = arg0;
-        sprhhf2.cfr_renamed_4 = bigInteger;
-    }
+      while (j1 >= 0) {
+         k1 = j;
+         int i1 = s.charAt(j);
+         j--;
+         achar[k1] = (char)(i1 ^ i);
+         if (j < 0) {
+            break;
+         }
+
+         i1 = j--;
+         achar[i1] = (char)(s.charAt(i1) ^ k);
+         j1 = j;
+      }
+
+      return new String(achar);
+   }
+
+   public sprhhf(sprsgf sprsgf, BigInteger biginteger) {
+      this.spr_u201D_ = sprsgf;
+      this.spr_u2031_ = biginteger;
+   }
 }
-

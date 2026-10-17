@@ -1,11 +1,7 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
 import java.io.IOException;
 
 public interface sprjn {
-    public byte[] cfr_renamed_91() throws IOException;
+   byte[] spr_u2018_/* $VF was: spr‘ */() throws IOException;
 }
-

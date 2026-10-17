@@ -1,69 +1,52 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.spra;
-import com.spire.presentation.packages.sprche;
-import com.spire.presentation.packages.sprcwe;
-import com.spire.presentation.packages.sprlqe;
-import com.spire.presentation.packages.sprn;
-import com.spire.presentation.packages.sproi;
-import com.spire.presentation.packages.sprtzd;
-import com.spire.presentation.packages.sprvte;
 import java.util.Enumeration;
 import java.util.Hashtable;
 import java.util.Map;
 
-public class sprrud
-implements sprn {
-    private final Hashtable cfr_renamed_4;
+public class sprrud implements sprn {
+   private final Hashtable spr_u2031_;
 
-    public sprrud() {
-        sprrud sprrud2 = this;
-        sprrud2.cfr_renamed_4 = new Hashtable();
-    }
+   public sprrud() {
+      this.spr_u2031_ = new Hashtable();
+   }
 
-    @Override
-    public sprvte cfr_renamed_134(Map arg0) {
-        return new sprvte(this.cfr_renamed_4094(arg0));
-    }
+   @Override
+   public sprvte spr_u2242_/* $VF was: spr≂ */(Map map) {
+      return new sprvte(this.spr_u2579__u21A1_/* $VF was: spr╹↡ */(map));
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprrud(sprvte sprvte2) {
-        if (sprvte2 != null) {
-            void arg0;
-            this.cfr_renamed_4 = arg0.cfr_renamed_4095();
-            return;
-        }
-        this.cfr_renamed_4 = new Hashtable();
-    }
+   public sprrud(sprvte sprvte) {
+      if (sprvte != null) {
+         this.spr_u2031_ = sprvte.spr_u2046__u222B_/* $VF was: spr⁆∫ */();
+      } else {
+         this.spr_u2031_ = new Hashtable();
+      }
+   }
 
-    public Hashtable cfr_renamed_4094(Map arg0) {
-        Object object;
-        Object object2;
-        Hashtable hashtable = new Hashtable();
-        Object object3 = object2 = this.cfr_renamed_4.keys();
-        while (object3.hasMoreElements()) {
-            Enumeration enumeration = object2;
-            object3 = enumeration;
-            object = enumeration.nextElement();
-            Object k = object;
-            hashtable.put(k, this.cfr_renamed_4.get(k));
-        }
-        if (!hashtable.containsKey(sproi.cfr_renamed_1)) {
-            object2 = sprtzd.cfr_renamed_23(arg0.get("contentType"));
-            object = new sprche(sproi.cfr_renamed_1, new sprcwe((spra)object2));
-            hashtable.put(((sprche)object).cfr_renamed_204(), object);
-        }
-        if (!hashtable.containsKey(sproi.cfr_renamed_3)) {
-            object2 = (byte[])arg0.get("digest");
-            object = new sprche(sproi.cfr_renamed_3, new sprcwe(new sprlqe((byte[])object2)));
-            hashtable.put(((sprche)object).cfr_renamed_204(), object);
-        }
-        return hashtable;
-    }
+   public Hashtable spr_u2579__u21A1_/* $VF was: spr╹↡ */(Map map) {
+      Hashtable hashtable = new Hashtable();
+      Enumeration enumeration;
+      Enumeration enumeration1 = enumeration = this.spr_u2031_.keys();
+
+      while (enumeration1.hasMoreElements()) {
+         enumeration1 = enumeration;
+         Object object = enumeration.nextElement();
+         hashtable.put(object, this.spr_u2031_.get(object));
+      }
+
+      if (!hashtable.containsKey(sproi.spr_u2026_)) {
+         sprtzd sprtzd = com.spire.presentation.packages.sprtzd.spr_u2531__u201C_/* $VF was: spr┱“ */(map.get("contentType"));
+         sprche sprchex = new sprche(sproi.spr_u2026_, new sprcwe(sprtzd));
+         hashtable.put(sprchex.spr_u2509__u21C6_/* $VF was: spr┉⇆ */(), sprchex);
+      }
+
+      if (!hashtable.containsKey(sproi.spr_u201D_)) {
+         byte[] abyte = (byte[])map.get("digest");
+         sprche sprche = new sprche(sproi.spr_u201D_, new sprcwe(new sprlqe(abyte)));
+         hashtable.put(sprche.spr_u2509__u21C6_/* $VF was: spr┉⇆ */(), sprche);
+      }
+
+      return hashtable;
+   }
 }
-

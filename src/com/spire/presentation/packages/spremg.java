@@ -1,18 +1,9 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprcok;
-import com.spire.presentation.packages.sprjkg;
-import com.spire.presentation.packages.sprnbm;
-import com.spire.presentation.packages.spryye;
 import java.io.IOException;
 
-public class spremg
-extends sprjkg {
-    public spremg(sprnbm arg0, spryye arg1) throws IOException {
-        super(arg0, sprcok.cfr_renamed_5658(arg1));
-    }
+public class spremg extends sprjkg {
+   public spremg(sprnbm sprnbm, spryye spryye) throws IOException {
+      super(sprnbm, sprcok.spr_u2535__u222F_/* $VF was: spr┵∯ */(spryye));
+   }
 }
-

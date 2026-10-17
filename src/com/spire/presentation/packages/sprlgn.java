@@ -1,69 +1,46 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprru;
-import com.spire.presentation.packages.sprtbp;
-import com.spire.presentation.packages.sprtea;
-import com.spire.presentation.packages.spryvm;
-import com.spire.presentation.packages.spryx;
-import com.spire.presentation.packages.sprzp;
-
 @sprtea
-public class sprlgn
-implements sprzp {
-    private sprtbp cfr_renamed_3;
-    private spryx cfr_renamed_4;
+public class sprlgn implements sprzp {
+   private sprtbp spr_u201D_;
+   private spryx spr_u2031_;
 
-    @Override
-    public float cfr_renamed_1942() {
-        return this.cfr_renamed_3.cfr_renamed_1942();
-    }
+   @Override
+   public float spr_u222B__u00AC_/* $VF was: spr∫¬ */() {
+      return this.spr_u201D_.spr_u222B__u00AC_/* $VF was: spr∫¬ */();
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprlgn(spryx spryx2, float f) {
-        void arg1;
-        void arg0;
-        this.cfr_renamed_4 = spryx2;
-        sprlgn sprlgn2 = this;
-        this.cfr_renamed_3 = new sprtbp(spryvm.cfr_renamed_12601((spryx)arg0, 1.0), (float)arg1);
-    }
+   public sprlgn(spryx spryx, float f) {
+      this.spr_u2031_ = spryx;
+      this.spr_u201D_ = new sprtbp(spryvm.spr_u21AE__u2506_/* $VF was: spr↮┆ */(spryx, 1.0), f);
+   }
 
-    @Override
-    public void cfr_renamed_12605(sprru arg0, float arg1, float arg2) {
-        throw new UnsupportedOperationException();
-    }
+   @Override
+   public void spr_u203C__u00AC_/* $VF was: spr‼¬ */(sprru sprru, float f, float f1) {
+      throw new UnsupportedOperationException();
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprlgn(spryx spryx2) {
-        void arg0;
-        this.cfr_renamed_4 = spryx2;
-        sprlgn sprlgn2 = this;
-        this.cfr_renamed_3 = new sprtbp(spryvm.cfr_renamed_12601((spryx)arg0, 1.0));
-    }
+   public sprlgn(spryx spryx) {
+      this.spr_u2031_ = spryx;
+      this.spr_u201D_ = new sprtbp(spryvm.spr_u21AE__u2506_/* $VF was: spr↮┆ */(spryx, 1.0));
+   }
 
-    @Override
-    public void cfr_renamed_12572(float arg0) {
-        this.cfr_renamed_3.cfr_renamed_12572(arg0);
-    }
+   @Override
+   public void spr_u2339__u00AC_/* $VF was: spr⌹¬ */(float f) {
+      this.spr_u201D_.spr_u2339__u00AC_/* $VF was: spr⌹¬ */(f);
+   }
 
-    @Override
-    public Object cfr_renamed_12496() {
-        return this.cfr_renamed_3;
-    }
+   @Override
+   public Object spr_u21A0__u00AC_/* $VF was: spr↠¬ */() {
+      return this.spr_u201D_;
+   }
 
-    @Override
-    public spryx cfr_renamed_12606() {
-        return this.cfr_renamed_4;
-    }
+   @Override
+   public spryx spr_u2121__uFEFF__u2014_/* $VF was: spr℡﻿— */() {
+      return this.spr_u2031_;
+   }
 
-    public void cfr_renamed_12497(Object arg0) {
-        this.cfr_renamed_3 = (sprtbp)arg0;
-    }
+   public void spr_u2026__u2506_/* $VF was: spr…┆ */(Object object) {
+      this.spr_u201D_ = (sprtbp)object;
+   }
 }
-

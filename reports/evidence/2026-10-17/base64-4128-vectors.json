@@ -1,0 +1,7 @@
+{
+  "status": "PASS",
+  "exit": 0,
+  "stdout": "PASS original/source/JDK Base64 cases=4128 encodedBytesCompared=6976352\n",
+  "stderr": "",
+  "scope": "Valid byte slices incl allremainders/highbit bytes and buffers up to65536bytes;exact original/source/JDK encoded bytes;null/invalidrange behavior not covered by this standard vector suite."
+}

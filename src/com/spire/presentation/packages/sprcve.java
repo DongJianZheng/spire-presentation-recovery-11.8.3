@@ -1,10 +1,9 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
+
 
 import com.spire.presentation.packages.spranj;
 import com.spire.presentation.packages.sprcen;
+import com.spire.presentation.packages.sprco;
 import com.spire.presentation.packages.sprcpe;
 import com.spire.presentation.packages.sprddm;
 import com.spire.presentation.packages.sprdki;
@@ -23,6 +22,7 @@ import com.spire.presentation.packages.sprrr;
 import com.spire.presentation.packages.sprrvm;
 import com.spire.presentation.packages.sprvhm;
 import java.io.ByteArrayInputStream;
+import java.io.InputStream;
 import java.io.IOException;
 import java.math.BigInteger;
 import java.security.GeneralSecurityException;
@@ -39,231 +39,183 @@ import java.util.Date;
 import java.util.Iterator;
 import javax.security.auth.x500.X500Principal;
 
+/** @deprecated */
 public class sprcve {
-    private sprodm cfr_renamed_91;
-    private sprlem cfr_renamed_0;
-    private final sprrr cfr_renamed_1;
-    private final spranj cfr_renamed_2;
-    private sprddm cfr_renamed_3;
-    private String cfr_renamed_4;
+   private sprodm spr_u2018_;
+   private sprlem spr_u2020_;
+   private final sprrr spr_u2026_ = new sprdki();
+   private final spranj spr_u203C_ = new spranj();
+   private sprddm spr_u201D_;
+   private String spr_u2031_;
 
-    /*
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    public X509Certificate cfr_renamed_15(PrivateKey arg0, SecureRandom arg1) throws SecurityException, SignatureException, InvalidKeyException {
-        try {
-            return this.cfr_renamed_7(arg0, "BC", arg1);
-        }
-        catch (NoSuchProviderException noSuchProviderException) {
-            throw new SecurityException(sprrbaa.cfr_renamed_9("\u0017wuD'[#]1Q'\u0014;[!\u0014<Z&@4X9Q1\u0015"));
-        }
-    }
+   /** @deprecated */
+   public X509Certificate spr_u215C__u2019_/* $VF was: spr⅜’ */(PrivateKey privatekey, SecureRandom securerandom) throws SecurityException, SignatureException, InvalidKeyException {
+      try {
+         return this.spr_u246B__u201C_/* $VF was: spr⑫“ */(privatekey, "BC", securerandom);
+      } catch (NoSuchProviderException nosuchproviderexception) {
+         throw new SecurityException(sprrbaa.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u0017wuD'[#]1Q'\u0014;[!\u0014<Z&@4X9Q1\u0015"));
+      }
+   }
 
-    public X509Certificate cfr_renamed_42(PrivateKey arg0, String arg1) throws NoSuchProviderException, SecurityException, SignatureException, InvalidKeyException {
-        return this.cfr_renamed_7(arg0, arg1, null);
-    }
+   /** @deprecated */
+   public X509Certificate spr_u222D__u201C_/* $VF was: spr∭“ */(PrivateKey privatekey, String s) throws NoSuchProviderException, SecurityException, SignatureException, InvalidKeyException {
+      return this.spr_u246B__u201C_/* $VF was: spr⑫“ */(privatekey, s, null);
+   }
 
-    /*
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    public X509Certificate cfr_renamed_38(PrivateKey arg0, SecureRandom arg1) throws CertificateEncodingException, IllegalStateException, NoSuchAlgorithmException, SignatureException, InvalidKeyException {
-        sprdzl sprdzl2 = this.cfr_renamed_91.cfr_renamed_32();
-        try {
-            sprcve sprcve2 = this;
-            byte[] byArray = spriue.cfr_renamed_5014(sprcve2.cfr_renamed_0, sprcve2.cfr_renamed_4, arg0, arg1, sprdzl2);
-            return this.cfr_renamed_5003(sprdzl2, byArray);
-        }
-        catch (IOException iOException) {
-            throw new sprcpe(sprnuc.cfr_renamed_9("QnWsDb]yZ6QxWyP\u007fZq\u0014BvE\u0014uQd@"), iOException);
-        }
-    }
+   public X509Certificate spr_u2594__u201C_/* $VF was: spr▔“ */(PrivateKey privatekey, SecureRandom securerandom) throws CertificateEncodingException, IllegalStateException, NoSuchAlgorithmException, SignatureException, InvalidKeyException {
+      sprdzl sprdzl = this.spr_u2018_.spr_u257F__u21AE_/* $VF was: spr╿↮ */();
 
-    /*
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    public void cfr_renamed_50(String arg0) {
-        this.cfr_renamed_4 = arg0;
-        try {
-            this.cfr_renamed_0 = spriue.cfr_renamed_51(arg0);
-        }
-        catch (Exception exception) {
-            throw new IllegalArgumentException(sprrbaa.cfr_renamed_9("\u0000Z>Z:C;\u0014&]2Z4@ F0\u0014!M%QuF0E Q&@0P"));
-        }
-        this.cfr_renamed_3 = spriue.cfr_renamed_4995(this.cfr_renamed_0, arg0);
-        sprcve sprcve2 = this;
-        sprcve2.cfr_renamed_91.cfr_renamed_4996(sprcve2.cfr_renamed_3);
-    }
+      byte[] abyte;
+      try {
+         abyte = spriue.spr_u2553__u222C_/* $VF was: spr╓∬ */(this.spr_u2020_, this.spr_u2031_, privatekey, securerandom, sprdzl);
+      } catch (IOException ioexception) {
+         throw new sprcpe(sprnuc.spr_u2156__u201C_/* $VF was: spr⅖“ */("QnWsDb]yZ6QxWyP\u007fZq\u0014BvE\u0014uQd@"), ioexception);
+      }
 
-    /*
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    public void cfr_renamed_16(X500Principal arg0) {
-        try {
-            this.cfr_renamed_91.cfr_renamed_5010(new sprdzh(arg0.getEncoded()));
-            return;
-        }
-        catch (IOException iOException) {
-            throw new IllegalArgumentException(new StringBuilder().insert(0, sprnuc.cfr_renamed_9("WwZ1@6Dd[uQeG6Dd]xW\u007fDwX,\u0014")).append(iOException).toString());
-        }
-    }
+      return this.spr_u2339__u222D_/* $VF was: spr⌹∭ */(sprdzl, abyte);
+   }
 
-    public void cfr_renamed_5012(sprjii arg0) {
-        this.cfr_renamed_91.cfr_renamed_5010(arg0);
-    }
+   public void spr_u2554__u201C_/* $VF was: spr╔“ */(String s) {
+      this.spr_u2031_ = s;
 
-    public X509Certificate cfr_renamed_20(PrivateKey arg0, String arg1) throws CertificateEncodingException, IllegalStateException, NoSuchProviderException, NoSuchAlgorithmException, SignatureException, InvalidKeyException {
-        return this.cfr_renamed_8(arg0, arg1, null);
-    }
+      try {
+         this.spr_u2020_ = spriue.spr_u2591__u201C_/* $VF was: spr░“ */(s);
+      } catch (Exception exception) {
+         throw new IllegalArgumentException(sprrbaa.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u0000Z>Z:C;\u0014&]2Z4@ F0\u0014!M%QuF0E Q&@0P"));
+      }
 
-    public sprcve() {
-        sprcve sprcve2 = this;
-        this.cfr_renamed_1 = new sprdki();
-        sprcve2.cfr_renamed_2 = new spranj();
-        this.cfr_renamed_91 = new sprodm();
-    }
+      this.spr_u201D_ = spriue.spr_u2508__u222C_/* $VF was: spr┈∬ */(this.spr_u2020_, s);
+      this.spr_u2018_.spr_u257E__u2500_/* $VF was: spr╾─ */(this.spr_u201D_);
+   }
 
-    /*
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    public void cfr_renamed_43(X500Principal arg0) {
-        try {
-            this.cfr_renamed_91.cfr_renamed_5007(new sprdzh(arg0.getEncoded()));
-            return;
-        }
-        catch (IOException iOException) {
-            throw new IllegalArgumentException(new StringBuilder().insert(0, sprrbaa.cfr_renamed_9("W4Zr@uD'[6Q&GuD'];W<D4Xo\u0014")).append(iOException).toString());
-        }
-    }
+   public void spr_u2585__u2019_/* $VF was: spr▅’ */(X500Principal x500principal) {
+      try {
+         this.spr_u2018_.spr_u253E__u2501_/* $VF was: spr┾━ */(new sprdzh(x500principal.getEncoded()));
+      } catch (IOException ioexception) {
+         throw new IllegalArgumentException(
+            new StringBuilder().insert(0, sprnuc.spr_u2156__u201C_/* $VF was: spr⅖“ */("WwZ1@6Dd[uQeG6Dd]xW\u007fDwX,\u0014")).append(ioexception).toString()
+         );
+      }
+   }
 
-    public void cfr_renamed_12(Date arg0) {
-        this.cfr_renamed_91.cfr_renamed_5005(new sprrcm(arg0));
-    }
+   public void spr_u322F__u20E0__u222C_/* $VF was: spr㈯⃠∬ */(sprjii sprjii) {
+      this.spr_u2018_.spr_u253E__u2501_/* $VF was: spr┾━ */(sprjii);
+   }
 
-    public void cfr_renamed_41() {
-        sprcve sprcve2 = this;
-        sprcve2.cfr_renamed_91 = new sprodm();
-    }
+   public X509Certificate spr_u25A9__u2019_/* $VF was: spr▩’ */(PrivateKey privatekey, String s) throws CertificateEncodingException, IllegalStateException, NoSuchProviderException, NoSuchAlgorithmException, SignatureException, InvalidKeyException {
+      return this.spr_u2589__u2019_/* $VF was: spr▉’ */(privatekey, s, null);
+   }
 
-    /*
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    public X509Certificate cfr_renamed_14(PrivateKey arg0) throws SecurityException, SignatureException, InvalidKeyException {
-        try {
-            return this.cfr_renamed_7(arg0, "BC", null);
-        }
-        catch (NoSuchProviderException noSuchProviderException) {
-            throw new SecurityException(sprnuc.cfr_renamed_9("Tw6Dd[`]rQd\u0014x[b\u0014\u007fZe@wXzQr\u0015"));
-        }
-    }
+   public sprcve() {
+      this.spr_u2018_ = new sprodm();
+   }
 
-    /*
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    public void cfr_renamed_21(PublicKey arg0) {
-        try {
-            this.cfr_renamed_91.cfr_renamed_5006(sprvhm.cfr_renamed_23(arg0.getEncoded()));
-            return;
-        }
-        catch (Exception exception) {
-            throw new IllegalArgumentException(new StringBuilder().insert(0, sprrbaa.cfr_renamed_9(" Z4V9Qu@:\u0014%F:W0G&\u0014>Q,\u0014x\u0014")).append(exception.toString()).toString());
-        }
-    }
+   public void spr_u224C__u201C_/* $VF was: spr≌“ */(X500Principal x500principal) {
+      try {
+         this.spr_u2018_.spr_u250E__u2500_/* $VF was: spr┎─ */(new sprdzh(x500principal.getEncoded()));
+      } catch (IOException ioexception) {
+         throw new IllegalArgumentException(
+            new StringBuilder().insert(0, sprrbaa.spr_u2156__u201C_/* $VF was: spr⅖“ */("W4Zr@uD'[6Q&GuD'];W<D4Xo\u0014")).append(ioexception).toString()
+         );
+      }
+   }
 
-    /*
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    public X509Certificate cfr_renamed_7(PrivateKey arg0, String arg1, SecureRandom arg2) throws NoSuchProviderException, SecurityException, SignatureException, InvalidKeyException {
-        try {
-            return this.cfr_renamed_8(arg0, arg1, arg2);
-        }
-        catch (NoSuchProviderException noSuchProviderException) {
-            throw noSuchProviderException;
-        }
-        catch (SignatureException signatureException) {
-            throw signatureException;
-        }
-        catch (InvalidKeyException invalidKeyException) {
-            throw invalidKeyException;
-        }
-        catch (GeneralSecurityException generalSecurityException) {
-            throw new SecurityException(new StringBuilder().insert(0, sprnuc.cfr_renamed_9("QnWsDb]yZ,\u0014")).append(generalSecurityException).toString());
-        }
-    }
+   public void spr_u00AE__u201D_/* $VF was: spr®” */(Date date) {
+      this.spr_u2018_.spr_u222E__u2501_/* $VF was: spr∮━ */(new sprrcm(date));
+   }
 
-    public void cfr_renamed_5011(sprjii arg0) {
-        this.cfr_renamed_91.cfr_renamed_5007(arg0);
-    }
+   public void spr_u2504_/* $VF was: spr┄ */() {
+      this.spr_u2018_ = new sprodm();
+   }
 
-    public void cfr_renamed_45(Date arg0) {
-        this.cfr_renamed_91.cfr_renamed_4999(new sprrcm(arg0));
-    }
+   /** @deprecated */
+   public X509Certificate spr_u25A6__u201C_/* $VF was: spr▦“ */(PrivateKey privatekey) throws SecurityException, SignatureException, InvalidKeyException {
+      try {
+         return this.spr_u246B__u201C_/* $VF was: spr⑫“ */(privatekey, "BC", null);
+      } catch (NoSuchProviderException nosuchproviderexception) {
+         throw new SecurityException(sprnuc.spr_u2156__u201C_/* $VF was: spr⅖“ */("Tw6Dd[`]rQd\u0014x[b\u0014\u007fZe@wXzQr\u0015"));
+      }
+   }
 
-    public X509Certificate cfr_renamed_37(PrivateKey arg0) throws CertificateEncodingException, IllegalStateException, NoSuchAlgorithmException, SignatureException, InvalidKeyException {
-        return this.cfr_renamed_38(arg0, null);
-    }
+   public void spr_u201C__u201C_/* $VF was: spr““ */(PublicKey publickey) {
+      try {
+         this.spr_u2018_.spr_u2513__u2501_/* $VF was: spr┓━ */(sprvhm.spr_u2531__u201C_/* $VF was: spr┱“ */(publickey.getEncoded()));
+      } catch (Exception exception) {
+         throw new IllegalArgumentException(
+            new StringBuilder()
+               .insert(0, sprrbaa.spr_u2156__u201C_/* $VF was: spr⅖“ */(" Z4V9Qu@:\u0014%F:W0G&\u0014>Q,\u0014x\u0014"))
+               .append(exception.toString())
+               .toString()
+         );
+      }
+   }
 
-    public Iterator cfr_renamed_25() {
-        return spriue.cfr_renamed_26();
-    }
+   /** @deprecated */
+   public X509Certificate spr_u246B__u201C_/* $VF was: spr⑫“ */(PrivateKey privatekey, String s, SecureRandom securerandom) throws NoSuchProviderException, SecurityException, SignatureException, InvalidKeyException {
+      try {
+         return this.spr_u2589__u2019_/* $VF was: spr▉’ */(privatekey, s, securerandom);
+      } catch (NoSuchProviderException nosuchproviderexception) {
+         throw nosuchproviderexception;
+      } catch (SignatureException signatureexception) {
+         throw signatureexception;
+      } catch (InvalidKeyException invalidkeyexception) {
+         throw invalidkeyexception;
+      } catch (GeneralSecurityException generalsecurityexception) {
+         throw new SecurityException(
+            new StringBuilder().insert(0, sprnuc.spr_u2156__u201C_/* $VF was: spr⅖“ */("QnWsDb]yZ,\u0014")).append(generalsecurityexception).toString()
+         );
+      }
+   }
 
-    public void cfr_renamed_10(BigInteger arg0) {
-        if (arg0.compareTo(BigInteger.ZERO) <= 0) {
-            throw new IllegalArgumentException(sprrbaa.cfr_renamed_9("&Q']4XuZ Y7Q'\u00148A&@uV0\u00144\u0014%[&]!]#Qu];@0S0F"));
-        }
-        this.cfr_renamed_91.cfr_renamed_5001(new sprktm(arg0));
-    }
+   public void spr_u2536__u222C_/* $VF was: spr┶∬ */(sprjii sprjii) {
+      this.spr_u2018_.spr_u250E__u2500_/* $VF was: spr┎─ */(sprjii);
+   }
 
-    /*
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    private /* synthetic */ X509Certificate cfr_renamed_5003(sprdzl arg0, byte[] arg1) throws CertificateEncodingException {
+   public void spr_u25A6__u2019_/* $VF was: spr▦’ */(Date date) {
+      this.spr_u2018_.spr_u253A__u2500_/* $VF was: spr┺─ */(new sprrcm(date));
+   }
+
+   public X509Certificate spr_u254B__u201C_/* $VF was: spr╋“ */(PrivateKey privatekey) throws CertificateEncodingException, IllegalStateException, NoSuchAlgorithmException, SignatureException, InvalidKeyException {
+      return this.spr_u2594__u201C_/* $VF was: spr▔“ */(privatekey, (SecureRandom)null);
+   }
+
+   public Iterator spr_u215F__u201C_/* $VF was: spr⅟“ */() {
+      return spriue.spr_u253E__u201C_/* $VF was: spr┾“ */();
+   }
+
+   public void spr_u2154__u2019_/* $VF was: spr⅔’ */(BigInteger biginteger) {
+      if (biginteger.compareTo(BigInteger.ZERO) <= 0) {
+         throw new IllegalArgumentException(sprrbaa.spr_u2156__u201C_/* $VF was: spr⅖“ */("&Q']4XuZ Y7Q'\u00148A&@uV0\u00144\u0014%[&]!]#Qu];@0S0F"));
+      }
+
+      this.spr_u2018_.spr_u2546__u2501_/* $VF was: spr╆━ */(new sprktm(biginteger));
+   }
+
+   public X509Certificate spr_u2589__u2019_/* $VF was: spr▉’ */(PrivateKey privatekey, String s, SecureRandom securerandom) throws CertificateEncodingException, IllegalStateException, NoSuchProviderException, NoSuchAlgorithmException, SignatureException, InvalidKeyException {
+      sprdzl sprdzl = this.spr_u2018_.spr_u257F__u21AE_/* $VF was: spr╿↮ */();
+
+      byte[] abyte;
+      try {
+         abyte = spriue.spr_u250D__u222C_/* $VF was: spr┍∬ */(this.spr_u2020_, this.spr_u2031_, s, privatekey, securerandom, sprdzl);
+      } catch (IOException ioexception) {
+         throw new sprcpe(sprrbaa.spr_u2156__u201C_/* $VF was: spr⅖“ */("Q-W0D!]:ZuQ;W:P<Z2\u0014\u0001v\u0006\u00146Q'@"), ioexception);
+      }
+
+      return this.spr_u2339__u222D_/* $VF was: spr⌹∭ */(sprdzl, abyte);
+   }
+
+   private /* synthetic */ X509Certificate spr_u2339__u222D_(sprdzl arg0, byte[] arg1) throws CertificateEncodingException {
         sprrvm sprrvm2;
         sprrvm sprrvm3 = sprrvm2 = new sprrvm();
-        sprrvm3.cfr_renamed_5004(arg0);
-        sprrvm3.cfr_renamed_5004(this.cfr_renamed_3);
+        sprrvm3.spr_u2153__u2502_((sprco)arg0);
+        sprrvm3.spr_u2153__u2502_((sprco)this.spr_u201D_);
         sprrvm sprrvm4 = sprrvm2;
-        sprrvm3.cfr_renamed_5004(new sprdye(arg1));
+        sprrvm3.spr_u2153__u2502_((sprco)new sprdye(arg1));
         try {
-            return (X509Certificate)this.cfr_renamed_2.engineGenerateCertificate(new ByteArrayInputStream(new sprcen(sprrvm2).cfr_renamed_104("DER")));
+            return (X509Certificate)this.spr_u203C_.engineGenerateCertificate((InputStream)new ByteArrayInputStream(new sprcen(sprrvm2).spr_u2339__u201C_("DER")));
         }
         catch (Exception exception) {
-            throw new sprcpe(sprnuc.cfr_renamed_9("sLuQf@\u007f[x\u0014fFyPcW\u007fZq\u0014uQd@\u007fR\u007fWw@s\u0014yV|Qu@"), exception);
-        }
-    }
-
-    /*
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    public X509Certificate cfr_renamed_8(PrivateKey arg0, String arg1, SecureRandom arg2) throws CertificateEncodingException, IllegalStateException, NoSuchProviderException, NoSuchAlgorithmException, SignatureException, InvalidKeyException {
-        sprdzl sprdzl2 = this.cfr_renamed_91.cfr_renamed_32();
-        try {
-            sprcve sprcve2 = this;
-            byte[] byArray = spriue.cfr_renamed_5008(sprcve2.cfr_renamed_0, sprcve2.cfr_renamed_4, arg1, arg0, arg2, sprdzl2);
-            return this.cfr_renamed_5003(sprdzl2, byArray);
-        }
-        catch (IOException iOException) {
-            throw new sprcpe(sprrbaa.cfr_renamed_9("Q-W0D!]:ZuQ;W:P<Z2\u0014\u0001v\u0006\u00146Q'@"), iOException);
+            throw new sprcpe(sprnuc.spr_u2156__u201C_((String)"sLuQf@\u007f[x\u0014fFyPcW\u007fZq\u0014uQd@\u007fR\u007fWw@s\u0014yV|Qu@"), (Throwable)exception);
         }
     }
 }
-

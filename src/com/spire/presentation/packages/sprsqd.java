@@ -1,108 +1,86 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.spraa;
-import com.spire.presentation.packages.sprard;
-import com.spire.presentation.packages.spraue;
-import com.spire.presentation.packages.spreoq;
-import com.spire.presentation.packages.sprerd;
-import com.spire.presentation.packages.sprfya;
-import com.spire.presentation.packages.sprije;
-import com.spire.presentation.packages.sprlqd;
-import com.spire.presentation.packages.sprnte;
-import com.spire.presentation.packages.sprpa;
-import com.spire.presentation.packages.sprrhq;
-import com.spire.presentation.packages.sprrl;
-import com.spire.presentation.packages.sprtzd;
-import com.spire.presentation.packages.sprxue;
-import com.spire.presentation.packages.sprzra;
 import java.io.IOException;
 import java.io.InputStream;
 
 public class sprsqd {
-    private spraue cfr_renamed_3;
-    private sprnte cfr_renamed_4;
+   private spraue spr_u201D_;
+   private sprnte spr_u2031_;
 
-    /*
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    public boolean cfr_renamed_4180(spraa arg0) throws sprlqd {
-        try {
-            sprnte sprnte2 = this.cfr_renamed_3.cfr_renamed_2589();
-            sprpa sprpa2 = arg0.cfr_renamed_578(this.cfr_renamed_3.cfr_renamed_410());
-            sprpa2.cfr_renamed_470().write(((sprxue)sprnte2.cfr_renamed_480()).cfr_renamed_186());
-            return sprzra.cfr_renamed_92(this.cfr_renamed_3.cfr_renamed_580(), sprpa2.cfr_renamed_580());
-        }
-        catch (sprfya sprfya2) {
-            throw new sprlqd(new StringBuilder().insert(0, sprrhq.cfr_renamed_9(":\t.\u0005#\u0002o\u0013 G,\u0015*\u0006;\u0002o\u0003&\u0000*\u0014;G,\u0006#\u0004:\u000b.\u0013 \u0015uG")).append(sprfya2.getMessage()).toString(), sprfya2);
-        }
-        catch (IOException iOException) {
-            throw new sprlqd(new StringBuilder().insert(0, spreoq.cfr_renamed_9("dupy}~1kctr~bh1x~ue~\u007fo+;")).append(iOException.getMessage()).toString(), iOException);
-        }
-    }
+   public boolean spr_u257E__u21A0_/* $VF was: spr╾↠ */(spraa spraa) throws sprlqd {
+      try {
+         sprnte sprnte = this.spr_u201D_.spr_u2579__u21C6_/* $VF was: spr╹⇆ */();
+         sprpa sprpa;
+         (sprpa = spraa.spr_u2446_/* $VF was: spr⑆ */(this.spr_u201D_.spr_u2555__u2013_/* $VF was: spr╕– */()))
+            .spr_u233C_/* $VF was: spr⌼ */()
+            .write(((sprxue)sprnte.spr_uFE34__uFEFF__u2014_/* $VF was: spr︴﻿— */()).spr_u222D__u21C6_/* $VF was: spr∭⇆ */());
+         return sprzra.spr_u2520__u201D_/* $VF was: spr┠” */(this.spr_u201D_.spr_u2525_/* $VF was: spr┥ */(), sprpa.spr_u2525_/* $VF was: spr┥ */());
+      } catch (sprfya sprfya) {
+         throw new sprlqd(
+            new StringBuilder()
+               .insert(
+                  0,
+                  sprrhq.spr_u2156__u201C_/* $VF was: spr⅖“ */(
+                     ":\t.\u0005#\u0002o\u0013 G,\u0015*\u0006;\u0002o\u0003&\u0000*\u0014;G,\u0006#\u0004:\u000b.\u0013 \u0015uG"
+                  )
+               )
+               .append(sprfya.getMessage())
+               .toString(),
+            sprfya
+         );
+      } catch (IOException ioexception) {
+         throw new sprlqd(
+            new StringBuilder().insert(0, spreoq.spr_u2156__u201C_/* $VF was: spr⅖“ */("dupy}~1kctr~bh1x~ue~\u007fo+;")).append(ioexception.getMessage()).toString(),
+            ioexception
+         );
+      }
+   }
 
-    public sprtzd cfr_renamed_696() {
-        return this.cfr_renamed_4.cfr_renamed_696();
-    }
+   public sprtzd spr_u322C__u20DD__uFEFF__u2014_/* $VF was: spr㈬⃝﻿— */() {
+      return this.spr_u2031_.spr_u322C__u20DD__uFEFF__u2014_/* $VF was: spr㈬⃝﻿— */();
+   }
 
-    public sprnte cfr_renamed_568() {
-        return this.cfr_renamed_4;
-    }
+   public sprnte spr_u2509__u201D_/* $VF was: spr┉” */() {
+      return this.spr_u2031_;
+   }
 
-    public sprsqd(byte[] arg0) throws sprlqd {
-        this(sprerd.cfr_renamed_4106(arg0));
-    }
+   public sprsqd(byte[] abyte) throws sprlqd {
+      this(sprerd.spr_u2327__u21A0_/* $VF was: spr⌧↠ */(abyte));
+   }
 
-    public sprije cfr_renamed_410() {
-        return this.cfr_renamed_3.cfr_renamed_410();
-    }
+   public sprije spr_u2555__u2013_/* $VF was: spr╕– */() {
+      return this.spr_u201D_.spr_u2555__u2013_/* $VF was: spr╕– */();
+   }
 
-    /*
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    public sprrl cfr_renamed_4181() throws sprlqd {
-        sprnte sprnte2 = this.cfr_renamed_3.cfr_renamed_2589();
-        try {
-            return new sprard(sprnte2.cfr_renamed_696(), ((sprxue)sprnte2.cfr_renamed_480()).cfr_renamed_186());
-        }
-        catch (Exception exception) {
-            throw new sprlqd(sprrhq.cfr_renamed_9("*\u001f,\u0002?\u0013&\b!G=\u0002.\u0003&\t(G+\u000e(\u0002<\u0013*\u0003o\u0014;\u0015*\u0006\"I"), exception);
-        }
-    }
+   public sprrl spr_u00AC__u21A0_/* $VF was: spr¬↠ */() throws sprlqd {
+      sprnte sprnte = this.spr_u201D_.spr_u2579__u21C6_/* $VF was: spr╹⇆ */();
 
-    /*
-     * WARNING - void declaration
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    public sprsqd(sprnte sprnte2) throws sprlqd {
-        this.cfr_renamed_4 = sprnte2;
-        try {
-            void arg0;
-            this.cfr_renamed_3 = spraue.cfr_renamed_23(arg0.cfr_renamed_480());
-            return;
-        }
-        catch (ClassCastException classCastException) {
-            throw new sprlqd(spreoq.cfr_renamed_9("\\z}}~i|~u;rt\u007fotue5"), classCastException);
-        }
-        catch (IllegalArgumentException illegalArgumentException) {
-            throw new sprlqd(sprrhq.cfr_renamed_9("\u0002\u0006#\u0001 \u0015\"\u0002+G,\b!\u0013*\t;I"), illegalArgumentException);
-        }
-    }
+      try {
+         return new sprard(sprnte.spr_u322C__u20DD__uFEFF__u2014_/* $VF was: spr㈬⃝﻿— */(), ((sprxue)sprnte.spr_uFE34__uFEFF__u2014_/* $VF was: spr︴﻿— */()).spr_u222D__u21C6_/* $VF was: spr∭⇆ */());
+      } catch (Exception exception) {
+         throw new sprlqd(
+            sprrhq.spr_u2156__u201C_/* $VF was: spr⅖“ */("*\u001f,\u0002?\u0013&\b!G=\u0002.\u0003&\t(G+\u000e(\u0002<\u0013*\u0003o\u0014;\u0015*\u0006\"I"), exception
+         );
+      }
+   }
 
-    public byte[] cfr_renamed_91() throws IOException {
-        return this.cfr_renamed_4.cfr_renamed_91();
-    }
+   public sprsqd(sprnte sprnte) throws sprlqd {
+      this.spr_u2031_ = sprnte;
 
-    public sprsqd(InputStream arg0) throws sprlqd {
-        this(sprerd.cfr_renamed_4104(arg0));
-    }
+      try {
+         this.spr_u201D_ = spraue.spr_u2531__u201C_/* $VF was: spr┱“ */(sprnte.spr_uFE34__uFEFF__u2014_/* $VF was: spr︴﻿— */());
+      } catch (ClassCastException classcastexception) {
+         throw new sprlqd(spreoq.spr_u2156__u201C_/* $VF was: spr⅖“ */("\\z}}~i|~u;rt\u007fotue5"), classcastexception);
+      } catch (IllegalArgumentException illegalargumentexception) {
+         throw new sprlqd(sprrhq.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u0002\u0006#\u0001 \u0015\"\u0002+G,\b!\u0013*\t;I"), illegalargumentexception);
+      }
+   }
+
+   public byte[] spr_u2018_/* $VF was: spr‘ */() throws IOException {
+      return this.spr_u2031_.spr_u2018_/* $VF was: spr‘ */();
+   }
+
+   public sprsqd(InputStream inputstream) throws sprlqd {
+      this(sprerd.spr_u2532__u21A0_/* $VF was: spr┲↠ */(inputstream));
+   }
 }
-

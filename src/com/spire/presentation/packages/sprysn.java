@@ -1,50 +1,38 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprbw;
-import com.spire.presentation.packages.sprdz;
-import com.spire.presentation.packages.sprilo;
-import com.spire.presentation.packages.sprnco;
-import com.spire.presentation.packages.sprrzn;
-import com.spire.presentation.packages.sprtea;
-import com.spire.presentation.packages.sprvrx;
-import com.spire.presentation.packages.sprvub;
 import java.util.Iterator;
 
 @sprtea
-public class sprysn
-extends sprrzn
-implements sprbw {
-    public sprysn(sprnco arg0) {
-        super(arg0);
-    }
+public class sprysn extends sprrzn implements sprbw {
+   public sprysn(sprnco sprnco) {
+      super(sprnco);
+   }
 
-    public sprysn() {
-        this(sprvub.cfr_renamed_9("\u0001\n6\u000e\u0013\u0007>\b:"));
-    }
+   public sprysn() {
+      this(sprvub.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u0001\n6\u000e\u0013\u0007>\b:"));
+   }
 
-    public sprysn cfr_renamed_15197(sprbw arg0) {
-        this.cfr_renamed_15271((sprrzn)((Object)arg0));
-        return this;
-    }
+   public sprysn spr_u250F__u250D_/* $VF was: spr┏┍ */(sprbw sprbw) {
+      this.spr_u224B__u250E_/* $VF was: spr≋┎ */((sprrzn)sprbw);
+      return this;
+   }
 
-    public sprdz cfr_renamed_15819() {
-        Iterator iterator;
-        sprvrx<sprbw> sprvrx2 = new sprvrx<sprbw>(this.cfr_renamed_2445().size());
-        Iterator iterator2 = iterator = this.cfr_renamed_2445().iterator();
-        while (iterator2.hasNext()) {
-            sprnco sprnco2 = (sprnco)iterator.next();
-            iterator2 = iterator;
-            sprvrx2.cfr_renamed_12808(sprilo.cfr_renamed_15688(sprnco2));
-        }
-        return sprvrx2;
-    }
+   public sprdz spr_u2525__u250F_/* $VF was: spr┥┏ */() {
+      sprvrx sprvrx = new sprvrx(this.spr_u2543__u2031_/* $VF was: spr╃‱ */().size());
+      Iterator iterator;
+      Iterator iterator1 = iterator = this.spr_u2543__u2031_/* $VF was: spr╃‱ */().iterator();
 
-    @sprtea
-    public sprysn(String arg0) {
-        super(arg0);
-    }
+      while (iterator1.hasNext()) {
+         sprnco sprnco = (sprnco)iterator.next();
+         iterator1 = iterator;
+         sprvrx.spr_u3028__u00AC_/* $VF was: spr〨¬ */(sprilo.spr_u2595__u250F_/* $VF was: spr▕┏ */(sprnco));
+      }
+
+      return sprvrx;
+   }
+
+   @sprtea
+   public sprysn(String s) {
+      super(s);
+   }
 }
-

@@ -1,66 +1,70 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.spraem;
-import com.spire.presentation.packages.sprigm;
 import java.util.Vector;
 
 public class sprmcm {
-    private Vector cfr_renamed_4;
+   private Vector spr_u2031_ = new Vector();
 
-    public sprmcm cfr_renamed_11143(sprigm arg0) {
-        sprmcm sprmcm2 = this;
-        sprmcm2.cfr_renamed_4.addElement(arg0);
-        return sprmcm2;
-    }
+   public sprmcm spr_u2587__u2501_/* $VF was: spr▇━ */(sprigm sprigm) {
+      this.spr_u2031_.addElement(sprigm);
+      return this;
+   }
 
-    public spraem cfr_renamed_1451() {
-        int n;
-        sprigm[] sprigmArray = new sprigm[this.cfr_renamed_4.size()];
-        int n2 = n = 0;
-        while (n2 != sprigmArray.length) {
-            int n3 = n++;
-            sprigmArray[n3] = (sprigm)this.cfr_renamed_4.elementAt(n3);
-            n2 = n;
-        }
-        return new spraem(sprigmArray);
-    }
+   public spraem spr_u2535__u2013_/* $VF was: spr┵– */() {
+      sprigm[] asprigm1 = new sprigm[this.spr_u2031_.size()];
+      boolean flag = true;
+      sprigm[] asprigm = asprigm1;
 
-    public static String cfr_renamed_9(String s) {
-        int n = s.length();
-        int n2 = n - 1;
-        char[] cArray = new char[n];
-        int n3 = 2 << 3 ^ (3 ^ 5);
-        int cfr_ignored_0 = 4 << 4 ^ 5;
-        int n4 = n2;
-        int n5 = (2 ^ 5) << 3;
-        while (n4 >= 0) {
-            int n6 = n2--;
-            cArray[n6] = (char)(s.charAt(n6) ^ n5);
-            if (n2 < 0) break;
-            int n7 = n2--;
-            cArray[n7] = (char)(s.charAt(n7) ^ n3);
-            n4 = n2;
-        }
-        return new String(cArray);
-    }
+      int i;
+      for (int j = i = 0; j != asprigm.length; j = i) {
+         int k = i;
+         sprigm sprigm = (sprigm)this.spr_u2031_.elementAt(i);
+         i++;
+         asprigm[k] = sprigm;
+      }
 
-    public sprmcm() {
-        sprmcm sprmcm2 = this;
-        sprmcm2.cfr_renamed_4 = new Vector();
-    }
+      return new spraem(asprigm);
+   }
 
-    public sprmcm cfr_renamed_11144(spraem arg0) {
-        int n;
-        sprigm[] sprigmArray = arg0.cfr_renamed_289();
-        int n2 = n = 0;
-        while (n2 != sprigmArray.length) {
-            this.cfr_renamed_4.addElement(sprigmArray[n++]);
-            n2 = n;
-        }
-        return this;
-    }
+   public static String spr_u2156__u201C_/* $VF was: spr⅖“ */(String s) {
+      int k1 = (2 ^ 5) << 3;
+      int l1 = 4 << 4 ^ 5;
+      int i2 = 2 << 3 ^ 3 ^ 5;
+      int j2 = s.length();
+      char[] achar1 = new char[j2];
+      boolean flag = true;
+      int j;
+      int i1 = j = j2 - 1;
+      char[] achar = achar1;
+      int k = i2;
+      int l = i1;
+      int i = k1;
+
+      while (l >= 0) {
+         l1 = j;
+         int j1 = s.charAt(j);
+         j--;
+         achar[l1] = (char)(j1 ^ i);
+         if (j < 0) {
+            break;
+         }
+
+         j1 = j--;
+         achar[j1] = (char)(s.charAt(j1) ^ k);
+         l = j;
+      }
+
+      return new String(achar);
+   }
+
+   public sprmcm spr_u25A2__u2500_/* $VF was: spr▢─ */(spraem spraem) {
+      sprigm[] asprigm = spraem.spr_u2542__u2019_/* $VF was: spr╂’ */();
+
+      int i;
+      for (int j = i = 0; j != asprigm.length; j = i) {
+         this.spr_u2031_.addElement(asprigm[i++]);
+      }
+
+      return this;
+   }
 }
-

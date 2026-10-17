@@ -1,18 +1,14 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
 import java.math.BigInteger;
 import java.security.SecureRandom;
 
 public interface sprvf {
-    public BigInteger cfr_renamed_3208();
+   BigInteger spr_u2556_/* $VF was: spr╖ */();
 
-    public void cfr_renamed_2420(BigInteger var1, BigInteger var2, byte[] var3);
+   void spr_u2532__uFEFF__u2014_/* $VF was: spr┲﻿— */(BigInteger biginteger, BigInteger biginteger1, byte[] abyte);
 
-    public void cfr_renamed_3214(BigInteger var1, SecureRandom var2);
+   void spr_u2556__uFEFF__u2014_/* $VF was: spr╖﻿— */(BigInteger biginteger, SecureRandom securerandom);
 
-    public boolean cfr_renamed_3209();
+   boolean spr_u2446__uFEFF__u2014_/* $VF was: spr⑆﻿— */();
 }
-

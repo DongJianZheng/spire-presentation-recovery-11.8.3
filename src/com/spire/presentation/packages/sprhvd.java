@@ -1,71 +1,45 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprbsa;
-import com.spire.presentation.packages.sprm;
-import com.spire.presentation.packages.sprmod;
-import com.spire.presentation.packages.sprtzd;
 import java.io.BufferedInputStream;
 import java.io.IOException;
 import java.io.InputStream;
 
 public class sprhvd {
-    private static final int cfr_renamed_2 = 32768;
-    private final InputStream cfr_renamed_3;
-    private final sprtzd cfr_renamed_4;
+   private static final int spr_u203C_ = 32768;
+   private final InputStream spr_u201D_;
+   private final sprtzd spr_u2031_;
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprhvd(sprtzd sprtzd2, InputStream inputStream, int n) {
-        void arg2;
-        void arg1;
-        this.cfr_renamed_4 = sprtzd2;
-        sprhvd sprhvd2 = this;
-        this.cfr_renamed_3 = new sprmod(new BufferedInputStream((InputStream)arg1, (int)arg2));
-    }
+   public sprhvd(sprtzd sprtzd, InputStream inputstream, int i) {
+      this.spr_u2031_ = sprtzd;
+      this.spr_u201D_ = new sprmod(new BufferedInputStream(inputstream, i));
+   }
 
-    public sprtzd cfr_renamed_696() {
-        return this.cfr_renamed_4;
-    }
+   public sprtzd spr_u322C__u20DD__uFEFF__u2014_/* $VF was: spr㈬⃝﻿— */() {
+      return this.spr_u2031_;
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprhvd(String string, InputStream inputStream, int n) {
-        this(new sprtzd((String)arg0), (InputStream)arg1, (int)arg2);
-        void arg2;
-        void arg1;
-        void arg0;
-    }
+   public sprhvd(String s, InputStream inputstream, int i) {
+      this(new sprtzd(s), inputstream, i);
+   }
 
-    public sprhvd(sprtzd arg0, InputStream arg1) {
-        this(arg0, arg1, 32768);
-    }
+   public sprhvd(sprtzd sprtzd, InputStream inputstream) {
+      this(sprtzd, inputstream, 32768);
+   }
 
-    public InputStream cfr_renamed_4004() {
-        return this.cfr_renamed_3;
-    }
+   public InputStream spr_u232D__u21A0_/* $VF was: spr⌭↠ */() {
+      return this.spr_u201D_;
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprhvd(String string, InputStream inputStream) {
-        this(new sprtzd((String)arg0), (InputStream)arg1, 32768);
-        void arg1;
-        void arg0;
-    }
+   public sprhvd(String s, InputStream inputstream) {
+      this(new sprtzd(s), inputstream, 32768);
+   }
 
-    public sprhvd(InputStream arg0) {
-        this(sprm.cfr_renamed_1223.cfr_renamed_19(), arg0, 32768);
-    }
+   public sprhvd(InputStream inputstream) {
+      this(sprm.spr_u2503_.spr_u2539__u2018_/* $VF was: spr┹‘ */(), inputstream, 32768);
+   }
 
-    public void cfr_renamed_4117() throws IOException {
-        sprhvd sprhvd2 = this;
-        sprbsa.cfr_renamed_477(sprhvd2.cfr_renamed_3);
-        sprhvd2.cfr_renamed_3.close();
-    }
+   public void spr_u252E__u21A1_/* $VF was: spr┮↡ */() throws IOException {
+      sprbsa.spr_u252D__u201D_/* $VF was: spr┭” */(this.spr_u201D_);
+      this.spr_u201D_.close();
+   }
 }
-

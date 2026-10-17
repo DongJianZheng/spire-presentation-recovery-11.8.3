@@ -1,35 +1,31 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprqag;
-import com.spire.presentation.packages.sprxdg;
-
 public class sprfxf {
-    public byte[] cfr_renamed_152;
-    public byte[] cfr_renamed_112;
-    public int cfr_renamed_119;
-    public int[] cfr_renamed_91;
-    public int cfr_renamed_0;
-    public sprxdg[] cfr_renamed_1;
-    public byte[] cfr_renamed_2;
-    public byte[] cfr_renamed_3;
-    public int[] cfr_renamed_4;
+   public byte[] spr_u2019_;
+   public byte[] spr_u00B6_;
+   public int spr_u201C_;
+   public int[] spr_u2018_;
+   public int spr_u2020_;
+   public sprxdg[] spr_u2026_;
+   public byte[] spr_u203C_;
+   public byte[] spr_u201D_;
+   public int[] spr_u2031_;
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprfxf(sprqag sprqag2) {
-        void arg0;
-        sprfxf sprfxf2 = this;
-        void v1 = arg0;
-        sprfxf sprfxf3 = this;
-        sprfxf3.cfr_renamed_3 = new byte[arg0.cfr_renamed_724];
-        sprfxf3.cfr_renamed_152 = new byte[32];
-        this.cfr_renamed_4 = new int[v1.cfr_renamed_287];
-        sprfxf2.cfr_renamed_91 = new int[v1.cfr_renamed_287];
-        sprfxf2.cfr_renamed_1 = new sprxdg[sprqag2.cfr_renamed_91];
-    }
+   public sprfxf(sprqag sprqag) {
+      byte[] abyte1 = new byte[sprqag.spr_u232D_];
+      boolean flag4 = true;
+      this.spr_u201D_ = abyte1;
+      byte[] abyte = new byte[32];
+      boolean flag3 = true;
+      this.spr_u2019_ = abyte;
+      int[] aint1 = new int[sprqag.spr_u224C_];
+      boolean flag2 = true;
+      this.spr_u2031_ = aint1;
+      int[] aint = new int[sprqag.spr_u224C_];
+      boolean flag1 = true;
+      this.spr_u2018_ = aint;
+      sprxdg[] asprxdg = new sprxdg[sprqag.spr_u2018_];
+      boolean flag = true;
+      this.spr_u2026_ = asprxdg;
+   }
 }
-

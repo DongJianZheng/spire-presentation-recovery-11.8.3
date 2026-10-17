@@ -1,52 +1,53 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprvof;
 import java.io.Serializable;
 
-public final class sprknf
-implements Serializable {
-    private static final long cfr_renamed_2 = 1L;
-    private final byte[] cfr_renamed_3;
-    private final int cfr_renamed_4;
+public final class sprknf implements Serializable {
+   private static final long spr_u203C_ = 1L;
+   private final byte[] spr_u201D_;
+   private final int spr_u2031_;
 
-    public static String cfr_renamed_9(String s) {
-        int n = s.length();
-        int n2 = n - 1;
-        char[] cArray = new char[n];
-        int n3 = (3 ^ 5) << 3 ^ 4;
-        int cfr_ignored_0 = (3 ^ 5) << 4 ^ 1 << 1;
-        int n4 = n2;
-        int n5 = (2 ^ 5) << 4 ^ (2 << 2 ^ 3);
-        while (n4 >= 0) {
-            int n6 = n2--;
-            cArray[n6] = (char)(s.charAt(n6) ^ n5);
-            if (n2 < 0) break;
-            int n7 = n2--;
-            cArray[n7] = (char)(s.charAt(n7) ^ n3);
-            n4 = n2;
-        }
-        return new String(cArray);
-    }
+   public static String spr_u2156__u201C_/* $VF was: spr⅖“ */(String s) {
+      int k1 = (2 ^ 5) << 4 ^ 2 << 2 ^ 3;
+      int l1 = (3 ^ 5) << 4 ^ 1 << 1;
+      int i2 = (3 ^ 5) << 3 ^ 4;
+      int j2 = s.length();
+      char[] achar1 = new char[j2];
+      boolean flag = true;
+      int j;
+      int i1 = j = j2 - 1;
+      char[] achar = achar1;
+      int k = i2;
+      int l = i1;
+      int i = k1;
 
-    public int cfr_renamed_1452() {
-        return this.cfr_renamed_4;
-    }
+      while (l >= 0) {
+         l1 = j;
+         int j1 = s.charAt(j);
+         j--;
+         achar[l1] = (char)(j1 ^ i);
+         if (j < 0) {
+            break;
+         }
 
-    public byte[] cfr_renamed_97() {
-        return sprvof.cfr_renamed_5753(this.cfr_renamed_3);
-    }
+         j1 = j--;
+         achar[j1] = (char)(s.charAt(j1) ^ k);
+         l = j;
+      }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprknf(int n, byte[] byArray) {
-        void arg0;
-        sprknf sprknf2 = this;
-        sprknf2.cfr_renamed_4 = arg0;
-        sprknf2.cfr_renamed_3 = byArray;
-    }
+      return new String(achar);
+   }
+
+   public int spr_u2525__uFEFF__u2014_/* $VF was: spr┥﻿— */() {
+      return this.spr_u2031_;
+   }
+
+   public byte[] spr_u2540_/* $VF was: spr╀ */() {
+      return sprvof.spr_uFEFF__u2014__u222F_/* $VF was: spr﻿—∯ */(this.spr_u201D_);
+   }
+
+   public sprknf(int i, byte[] abyte) {
+      this.spr_u2031_ = i;
+      this.spr_u201D_ = abyte;
+   }
 }
-

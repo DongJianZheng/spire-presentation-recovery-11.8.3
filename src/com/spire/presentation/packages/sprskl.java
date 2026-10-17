@@ -1,32 +1,27 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
+
 
 import com.spire.presentation.packages.sprddm;
 import com.spire.presentation.packages.sprkx;
 import com.spire.presentation.packages.sprsdl;
 import com.spire.presentation.packages.sprsu;
+public class sprskl implements sprkx {
+   private final long spr_u2031_;
 
-public class sprskl
-implements sprkx {
-    private final long cfr_renamed_4;
+   public sprskl() {
+      this.spr_u2031_ = -1L;
+   }
 
-    public sprskl() {
-        this.cfr_renamed_4 = -1L;
-    }
+   @Override
+   public sprsu spr_u2013__u00AC_/* $VF was: spr–¬ */(sprddm sprddm) {
+      return new sprsdl(this, sprddm);
+   }
 
-    public static /* synthetic */ long cfr_renamed_10691(sprskl arg0) {
-        return arg0.cfr_renamed_4;
-    }
+   public sprskl(long i) {
+      this.spr_u2031_ = i;
+   }
 
-    @Override
-    public sprsu cfr_renamed_5279(sprddm arg0) {
-        return new sprsdl(this, arg0);
-    }
-
-    public sprskl(long l) {
-        this.cfr_renamed_4 = l;
+   public static /* synthetic */ long spr_u2580__u246B_(sprskl arg0) {
+        return arg0.spr_u2031_;
     }
 }
-

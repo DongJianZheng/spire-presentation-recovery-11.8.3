@@ -1,28 +1,16 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprceg;
-import com.spire.presentation.packages.sprgwf;
-import com.spire.presentation.packages.sprgye;
-import com.spire.presentation.packages.sprii;
-import com.spire.presentation.packages.sprsil;
-import com.spire.presentation.packages.sprytf;
+public class sprxtf implements sprii {
+   public sprgwf spr_u2031_;
 
-public class sprxtf
-implements sprii {
-    public sprgwf cfr_renamed_4;
+   @Override
+   public void spr_u253A_/* $VF was: spr┺ */(sprgye sprgye) {
+      this.spr_u2031_ = (sprgwf)sprgye;
+   }
 
-    @Override
-    public void cfr_renamed_5536(sprgye arg0) {
-        this.cfr_renamed_4 = (sprgwf)arg0;
-    }
-
-    @Override
-    public sprsil cfr_renamed_1223() {
-        sprceg sprceg2 = sprytf.cfr_renamed_6516(this.cfr_renamed_4);
-        return new sprsil(sprceg2.cfr_renamed_1157(), sprceg2);
-    }
+   @Override
+   public sprsil spr_u2503_/* $VF was: spr┃ */() {
+      sprceg sprceg = sprytf.spr_u2153__u224B_/* $VF was: spr⅓≋ */(this.spr_u2031_);
+      return new sprsil(sprceg.spr_u2157_/* $VF was: spr⅗ */(), sprceg);
+   }
 }
-

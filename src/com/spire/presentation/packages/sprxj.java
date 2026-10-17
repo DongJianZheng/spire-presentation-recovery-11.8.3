@@ -1,16 +1,9 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprddm;
-import com.spire.presentation.packages.sprlem;
-
 public interface sprxj {
-    public boolean cfr_renamed_7388(sprlem var1);
+   boolean spr_u203B__u2013_/* $VF was: spr※– */(sprlem sprlem);
 
-    public String cfr_renamed_7250(sprddm var1);
+   String spr_u2449__u2013_/* $VF was: spr⑉– */(sprddm sprddm);
 
-    public String cfr_renamed_7389(sprlem var1);
+   String spr_u2440__u2013_/* $VF was: spr⑀– */(sprlem sprlem);
 }
-

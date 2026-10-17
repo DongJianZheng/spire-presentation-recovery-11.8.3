@@ -1,57 +1,52 @@
-# Spire Presentation 11.8.3 — recovered source
+# Spire Presentation 11.8.3 — source reconstruction
 
-This repository contains the readable Java source recovered from the authorized
-`spire.presentation-11.8.3.jar` compatibility/migration work.
+This repository contains the authorized Java compatibility/migration reconstruction of `spire.presentation-11.8.3.jar`. The original business JAR is a read-only test oracle and is not required to compile or run the source build.
 
-## Contents
+The source build contains 25,668 Java inputs, including embedded JNA source and one build-only enum adapter. Packaging restores JVM member names, types, flags, signatures, exception declarations, enum names/order and explicitly guarded bridge references. It removes 29 inventoried compile wrappers and excludes the build-only adapter. The resulting runtime has 25,757 classes and 72 non-class resources. No original business class bytes or dependency JARs are substituted into the build.
 
-- `src/com/`: CFR decompiled and normalized Java source (`cfr-full-consistent`)
-- `tools/PptxSourceConvert.java`: source-based PPTX to PDF/HTML conversion utility
-- `tests/InternalStateTrace.java`: bounded public/private state comparison probe
-- `tests/TraceAgent.java`: JVM method/field/matrix trace agent
-- `reports/strict-gate-2026-09-29.md`: current three-layer acceptance result
+## Build
 
-The repository intentionally excludes the original JAR, recovered JARs,
-build output, temporary diagnostics, acceptance logs, and user documents.
-
-## Conversion utility
-
-The launcher itself compiles with the JDK only. At runtime, put the recovered
-implementation's extracted class directory (including its resources) on the
-classpath; the original `spire.presentation-11.8.3.jar` is not required:
-
-Do not put an old `recovered-classes` or historical `build/classes` directory
-on the runtime class path. Compile the JDK-only launcher into a fresh
-directory, then run only against the latest self-contained recovered JAR
-(JDK 17+ is required for this build):
+Use Python 3.9+, the validated OpenJDK 26.0.2 compiler and a JDK 17 system image. The latter supplies the API surface for the reconstructed JDK-internal image/security calls. The output targets Java 25 classfile version 69; OpenJDK 26.0.2 is the validated runtime. The bytecode guards deliberately reject a compiler that changes the inventoried bridge/enum class bytes.
 
 ```sh
-JDK=/opt/homebrew/Cellar/openjdk@17/17.0.20.1/libexec/openjdk.jdk/Contents/Home
-RECOVERY_JAR=path/to/spire.presentation-11.8.3-recovery-source-1863-methodnames.jar
-FRESH_CLASSES=$(mktemp -d)
-"$JDK/bin/javac" -encoding UTF-8 -d "$FRESH_CLASSES" tools/PptxSourceConvert.java
-"$JDK/bin/java" -cp "$RECOVERY_JAR:$FRESH_CLASSES" PptxSourceConvert \
-  input.pptx output.pdf output.html
+python3 tools/build-source.py \
+  --java-home /path/to/jdk-26 \
+  --api-java-home /path/to/jdk-17 \
+  --output build/source
 ```
 
-The original `spire.presentation-11.8.3.jar` is intentionally absent from
-both commands. It is used only by the side-by-side acceptance harness.
+The output directory must be fresh. The script verifies canonical input hashes, compiles all sources with an empty dependency classpath, prunes guarded compile wrappers, replays compressed metadata, copies resources and required license notices, then creates `spire.presentation-11.8.3-source.jar`. Build logs and manifests remain under the output directory. `JAVA_HOME` and `RECOVERY_API_JAVA_HOME` may replace the corresponding arguments.
 
-> Source-only build status: the published decompiled source is not yet a
-> clean full-source build. The commands above are compatibility-artifact
-> verification commands, not proof that every published `.java` file compiles.
-> A source-only deliverable must use a newly compiled output directory after
-> the remaining decompiler errors are repaired; no historical class directory
-> or recovered JAR may be substituted for that step.
+Some reconstructed paths use JDK-internal APIs. Supply these exports when running the converter or acceptance probes:
 
-The utility emits PDF and HTML through the recovered Spire Presentation API.
-DOCX conversion is a separate HTML-to-DOCX step because this API's
-`FileFormat` does not expose a DOCX output format.
+```sh
+JAVA_FLAGS="--add-exports=java.base/sun.security.x509=ALL-UNNAMED \
+--add-exports=java.base/sun.security.util=ALL-UNNAMED \
+--add-exports=java.base/sun.text=ALL-UNNAMED \
+--add-exports=java.desktop/com.sun.imageio.plugins.png=ALL-UNNAMED \
+--add-exports=java.desktop/com.sun.imageio.plugins.jpeg=ALL-UNNAMED \
+--add-exports=java.desktop/com.sun.imageio.plugins.common=ALL-UNNAMED \
+--add-exports=java.desktop/sun.awt.image=ALL-UNNAMED"
+"$JAVA_HOME/bin/javac" -d build/launcher tools/PptxSourceConvert.java
+"$JAVA_HOME/bin/java" $JAVA_FLAGS -cp build/source/spire.presentation-11.8.3-source.jar:build/launcher \
+  PptxSourceConvert input.pptx output.pdf output.html
+```
 
-## Recovery note
+The classpath separator above is for macOS/Linux. Licensing, quotas, evaluation watermarks and access controls retain their existing behavior.
 
-Decompiled source is a reconstruction. The current CFR source snapshot still
-contains methods requiring further bytecode-guided repair before a clean
-source-only build. The launcher is intentionally independent of that build and
-uses the recovered class directory at runtime. Licensing, quota, watermark,
-and access-control behavior was not altered by this repository.
+## Format acceptance
+
+The complete existing matrix comprises 34 routes: 24 `FileFormat` routes, two dedicated SVG/SVGZ APIs, six JDK image encoders, and MP4/WMV. It covers PPT/PPS/DPS/DPT, PPTX/PPSX 2007–2019, POTX, PPTM, ODP, PDF, XPS, OFD, HTML, TIFF, dedicated SVG/SVGZ, PNG/JPEG/BMP/GIF/TIFF/WBMP and video.
+
+Two original API behaviors matter: enum slot 22 and `Markdown` save a PPTX ZIP fallback. Actual SVG/SVGZ output uses the dedicated APIs. The reconstruction preserves those behaviors; it does not claim a new Markdown exporter. Video was validated in a pinned Linux image with FFmpeg and a fixed font set.
+
+The acceptance report records fixture content, independent renderers, page/frame counts and exact RGB/RGBA comparisons. “100% visual” refers to every executed route/page/frame in that matrix, with zero pixel tolerance. It does not prove equivalence for arbitrary presentations, fonts, platforms or untested API combinations.
+
+See [acceptance report](reports/acceptance-2026-10-17.md), [acceptance probes](tests/acceptance/README.md) and [licenses](licenses/).
+
+## Known compatibility boundaries
+
+- The original `sprzal` FPE class fails JVM verification on JDK 8, 17 and 26. With explicit user authorization, four malformed round methods were repaired against the pinned Bouncy Castle r1rv78 algorithms and standard vectors. This is a standards repair, not equivalence to an invalid original class. The required [BC license](licenses/BC-LICENSE.html) is included.
+- The PNG writer uses a composition adapter because the original inheritance from the JDK PNG writer is incompatible with newer JDKs. Output checks and the inheritance difference are recorded separately.
+- Full internal ABI equivalence is incomplete. The audit records 812 missing internal/synthetic members, 941 extra source-support members and the PNG inheritance difference. Enclosing/nest/annotation metadata and behavior of all unknown inputs are not established by the visual matrix.
+- Compilation, class loading and tested output compatibility are separate gates. The repository does not claim complete recovery of every private method or universal strict source completeness.

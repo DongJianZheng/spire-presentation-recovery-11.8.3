@@ -1,7 +1,5 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
+
 
 import com.spire.presentation.packages.sprcrg;
 import com.spire.presentation.packages.sprdm;
@@ -9,37 +7,35 @@ import com.spire.presentation.packages.sprjzg;
 import com.spire.presentation.packages.sprmah;
 import com.spire.presentation.packages.sprtqg;
 import com.spire.presentation.packages.sprvbh;
-import java.security.KeyPair;
 import java.security.PrivateKey;
 import java.security.PublicKey;
+import java.security.KeyPair;
 import java.util.Date;
 
-public class sprvyg
-extends sprcrg {
-    private static /* synthetic */ sprvbh cfr_renamed_7961(int arg0, PublicKey arg1, Date arg2) throws sprtqg {
-        return new sprjzg().cfr_renamed_7962(arg0, arg1, arg2);
+public class sprvyg extends sprcrg {
+   public sprvyg(int i, sprdm sprdm, KeyPair keypair, Date date) throws sprtqg {
+      this.spr_u201D_ = spr_u2513__u232B_/* $VF was: spr┓⌫ */(i, sprdm, keypair.getPublic(), date);
+      this.spr_u2031_ = spr_u2030__u232B_/* $VF was: spr‰⌫ */(this.spr_u201D_, keypair.getPrivate());
+   }
+
+   public sprvyg(int i, KeyPair keypair, Date date) throws sprtqg {
+      this.spr_u201D_ = spr_u252A__u232B_/* $VF was: spr┪⌫ */(i, keypair.getPublic(), date);
+      this.spr_u2031_ = spr_u2030__u232B_/* $VF was: spr‰⌫ */(this.spr_u201D_, keypair.getPrivate());
+   }
+
+   private static /* synthetic */ sprmah spr_u2030__u232B_(sprvbh arg0, PrivateKey arg1) throws sprtqg {
+        return new sprjzg().spr_u21C7__u232B_(arg0, arg1);
     }
 
-    private static /* synthetic */ sprmah cfr_renamed_7963(sprvbh arg0, PrivateKey arg1) throws sprtqg {
-        return new sprjzg().cfr_renamed_7964(arg0, arg1);
-    }
+   private static com.spire.presentation.packages.sprvbh spr_u252A__u232B_(int arg0, java.security.PublicKey arg1, java.util.Date arg2) throws com.spire.presentation.packages.sprtqg {
+      com.spire.presentation.packages.sprjzg recoveredValue1 = new com.spire.presentation.packages.sprjzg();
+      com.spire.presentation.packages.sprvbh recoveredValue2 = ((com.spire.presentation.packages.sprjzg)(recoveredValue1)).spr_u2530__u232B_((int)(arg0), (java.security.PublicKey)(arg1), (java.util.Date)(arg2));
+      return (com.spire.presentation.packages.sprvbh)(recoveredValue2);
+   }
 
-    private static /* synthetic */ sprvbh cfr_renamed_7965(int arg0, sprdm arg1, PublicKey arg2, Date arg3) throws sprtqg {
-        return new sprjzg().cfr_renamed_7966(arg0, arg1, arg2, arg3);
-    }
-
-    public sprvyg(int arg0, sprdm arg1, KeyPair arg2, Date arg3) throws sprtqg {
-        sprvyg sprvyg2 = this;
-        sprvyg sprvyg3 = this;
-        sprvyg2.cfr_renamed_3 = sprvyg.cfr_renamed_7965(arg0, arg1, arg2.getPublic(), arg3);
-        sprvyg2.cfr_renamed_4 = sprvyg.cfr_renamed_7963(sprvyg3.cfr_renamed_3, arg2.getPrivate());
-    }
-
-    public sprvyg(int arg0, KeyPair arg1, Date arg2) throws sprtqg {
-        sprvyg sprvyg2 = this;
-        sprvyg sprvyg3 = this;
-        sprvyg2.cfr_renamed_3 = sprvyg.cfr_renamed_7961(arg0, arg1.getPublic(), arg2);
-        sprvyg2.cfr_renamed_4 = sprvyg.cfr_renamed_7963(sprvyg3.cfr_renamed_3, arg1.getPrivate());
-    }
+   private static com.spire.presentation.packages.sprvbh spr_u2513__u232B_(int arg0, com.spire.presentation.packages.sprdm arg1, java.security.PublicKey arg2, java.util.Date arg3) throws com.spire.presentation.packages.sprtqg {
+      com.spire.presentation.packages.sprjzg recoveredValue1 = new com.spire.presentation.packages.sprjzg();
+      com.spire.presentation.packages.sprvbh recoveredValue2 = ((com.spire.presentation.packages.sprjzg)(recoveredValue1)).spr_u224B__u232B_((int)(arg0), (com.spire.presentation.packages.sprdm)(arg1), (java.security.PublicKey)(arg2), (java.util.Date)(arg3));
+      return (com.spire.presentation.packages.sprvbh)(recoveredValue2);
+   }
 }
-

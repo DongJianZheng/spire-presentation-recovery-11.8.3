@@ -1,76 +1,74 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprjxd;
-import com.spire.presentation.packages.sprntd;
-import com.spire.presentation.packages.spruhe;
-import com.spire.presentation.packages.spryud;
 import java.math.BigInteger;
 
-public class sprzud
-extends sprjxd {
-    private sprntd cfr_renamed_4;
+public class sprzud extends sprjxd {
+   private sprntd spr_u2031_;
 
-    public sprzud(byte[] arg0) {
-        this(null, null, arg0);
-    }
+   
 
-    public BigInteger cfr_renamed_114() {
-        return this.cfr_renamed_4.cfr_renamed_114();
-    }
+   public BigInteger spr_u00AC_/* $VF was: spr¬ */() {
+      return this.spr_u2031_.spr_u00AC_/* $VF was: spr¬ */();
+   }
 
-    public sprzud(spruhe arg0, BigInteger arg1) {
-        this(arg0, arg1, null);
-    }
+   
 
-    @Override
-    public Object clone() {
-        return new sprzud(this.cfr_renamed_4);
-    }
+   @Override
+   public java.lang.Object clone() {
+      com.spire.presentation.packages.sprzud recoveredValue2 = new com.spire.presentation.packages.sprzud((com.spire.presentation.packages.sprntd)((this.spr_u2031_)));
+      return (java.lang.Object)(recoveredValue2);
+   }
 
-    public byte[] cfr_renamed_3955() {
-        return this.cfr_renamed_4.cfr_renamed_3955();
-    }
+   public byte[] spr_u2509__u21A0_/* $VF was: spr┉↠ */() {
+      return this.spr_u2031_.spr_u2509__u21A0_/* $VF was: spr┉↠ */();
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprzud(spruhe spruhe2, BigInteger bigInteger, byte[] byArray) {
-        this(new sprntd((spruhe)arg0, (BigInteger)arg1, (byte[])arg2));
-        void arg2;
-        void arg1;
-        void arg0;
-    }
+   
 
-    @Override
-    public boolean cfr_renamed_132(Object arg0) {
-        if (arg0 instanceof spryud) {
-            return ((spryud)arg0).cfr_renamed_3995().equals(this);
-        }
-        return this.cfr_renamed_4.cfr_renamed_132(arg0);
-    }
+   @Override
+   public boolean spr_u2021_/* $VF was: spr‡ */(Object object) {
+      return object instanceof spryud ? ((spryud)object).spr_u258F__u21A0_/* $VF was: spr▏↠ */().equals(this) : this.spr_u2031_.spr_u2021_/* $VF was: spr‡ */(object);
+   }
 
-    public boolean equals(Object arg0) {
-        if (!(arg0 instanceof sprzud)) {
-            return false;
-        }
-        sprzud sprzud2 = (sprzud)arg0;
-        return this.cfr_renamed_4.equals(sprzud2.cfr_renamed_4);
-    }
+   @Override
+   public boolean equals(Object object) {
+      if (!(object instanceof sprzud)) {
+         return false;
+      }
 
-    private /* synthetic */ sprzud(sprntd sprntd2) {
-        super(0);
-        this.cfr_renamed_4 = sprntd2;
-    }
+      sprzud sprzud = (sprzud)object;
+      return this.spr_u2031_.equals(sprzud.spr_u2031_);
+   }
 
-    public spruhe cfr_renamed_102() {
-        return this.cfr_renamed_4.cfr_renamed_102();
-    }
+   public spruhe spr_u2022_/* $VF was: spr• */() {
+      return this.spr_u2031_.spr_u2022_/* $VF was: spr• */();
+   }
 
-    public int hashCode() {
-        return this.cfr_renamed_4.hashCode();
-    }
+   @Override
+   public int hashCode() {
+      return this.spr_u2031_.hashCode();
+   }
+
+
+   public sprzud(byte[] arg0) {
+      this((com.spire.presentation.packages.spruhe)(null), (java.math.BigInteger)(null), (byte[])(arg0));
+      return;
+   }
+
+   public sprzud(com.spire.presentation.packages.spruhe arg0, java.math.BigInteger arg1) {
+      this((com.spire.presentation.packages.spruhe)(arg0), (java.math.BigInteger)(arg1), (byte[])(null));
+      return;
+   }
+
+   public sprzud(com.spire.presentation.packages.spruhe arg0, java.math.BigInteger arg1, byte[] arg2) {
+      com.spire.presentation.packages.sprntd recoveredValue1 = new com.spire.presentation.packages.sprntd((com.spire.presentation.packages.spruhe)(arg0), (java.math.BigInteger)(arg1), (byte[])(arg2));
+      this((com.spire.presentation.packages.sprntd)(recoveredValue1));
+      return;
+   }
+
+   private sprzud(com.spire.presentation.packages.sprntd arg0) {
+      super((int)(0));
+      this.spr_u2031_ = arg0;
+      return;
+   }
 }
-

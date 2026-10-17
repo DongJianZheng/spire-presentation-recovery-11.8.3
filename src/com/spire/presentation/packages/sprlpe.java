@@ -1,43 +1,30 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.spra;
-import com.spire.presentation.packages.sprpve;
-import com.spire.presentation.packages.spruse;
 import java.io.ByteArrayOutputStream;
 import java.io.IOException;
 import java.io.OutputStream;
 
-public class sprlpe
-extends spruse {
-    private final ByteArrayOutputStream cfr_renamed_4;
+public class sprlpe extends spruse {
+   private final ByteArrayOutputStream spr_u2031_ = new ByteArrayOutputStream();
 
-    public sprlpe(OutputStream outputStream) throws IOException {
-        super(outputStream);
-        sprlpe sprlpe2 = this;
-        sprlpe2.cfr_renamed_4 = new ByteArrayOutputStream();
-    }
+   public sprlpe(OutputStream outputstream) throws IOException {
+      super(outputstream);
+   }
 
-    @Override
-    public OutputStream cfr_renamed_4134() {
-        return this.cfr_renamed_4;
-    }
+   @Override
+   public OutputStream spr_u2578__u21C6_/* $VF was: spr╸⇆ */() {
+      return this.spr_u2031_;
+   }
 
-    public void cfr_renamed_4133(spra arg0) throws IOException {
-        arg0.cfr_renamed_119().cfr_renamed_4613(new sprpve(this.cfr_renamed_4));
-    }
+   public void spr_u2585__u21C6_/* $VF was: spr▅⇆ */(spra spra) throws IOException {
+      spra.spr_u201C_/* $VF was: spr“ */().spr_u2588__u201D_/* $VF was: spr█” */(new sprpve(this.spr_u2031_));
+   }
 
-    public sprlpe(OutputStream outputStream, int n, boolean bl) throws IOException {
-        super(outputStream, n, bl);
-        sprlpe sprlpe2 = this;
-        sprlpe2.cfr_renamed_4 = new ByteArrayOutputStream();
-    }
+   public sprlpe(OutputStream outputstream, int i, boolean j) throws IOException {
+      super(outputstream, i, (boolean)j);
+   }
 
-    public void cfr_renamed_2637() throws IOException {
-        sprlpe sprlpe2 = this;
-        sprlpe2.cfr_renamed_4791(48, sprlpe2.cfr_renamed_4.toByteArray());
-    }
+   public void spr_u222C__uFEFF__u2014_/* $VF was: spr∬﻿— */() throws IOException {
+      this.spr_u215F__u222B_/* $VF was: spr⅟∫ */(48, this.spr_u2031_.toByteArray());
+   }
 }
-

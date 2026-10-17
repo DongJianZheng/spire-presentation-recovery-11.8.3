@@ -1,33 +1,28 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.spreyc;
-import com.spire.presentation.packages.sprmra;
+public class sprpge extends sprmra {
+   public static final int spr_u2019_ = 4;
+   public static final int spr_u00B6_ = 1;
+   public static final int spr_u201C_ = 8;
+   public static final int spr_u2018_ = 16;
+   public static final int spr_u2020_ = 64;
+   public static final int spr_u2026_ = 2;
+   public static final int spr_u203C_ = 32;
+   public static final int spr_u201D_ = 128;
 
-public class sprpge
-extends sprmra {
-    public static final int cfr_renamed_152 = 4;
-    public static final int cfr_renamed_112 = 1;
-    public static final int cfr_renamed_119 = 8;
-    public static final int cfr_renamed_91 = 16;
-    public static final int cfr_renamed_0 = 64;
-    public static final int cfr_renamed_1 = 2;
-    public static final int cfr_renamed_2 = 32;
-    public static final int cfr_renamed_3 = 128;
+   public sprpge(sprmra sprmra) {
+      super(sprmra.spr_u00A7__u00AC_/* $VF was: spr§¬ */(), sprmra.spr_u258C__uFEFF__u2014_/* $VF was: spr▌﻿— */());
+   }
 
-    public sprpge(sprmra arg0) {
-        super(arg0.cfr_renamed_81(), arg0.cfr_renamed_106());
-    }
+   @Override
+   public String toString() {
+      return new StringBuilder()
+         .insert(0, spreyc.spr_u2156__u201C_/* $VF was: spr⅖“ */("sfIp^bMf~fOwizMf\u0007#\r{"))
+         .append(Integer.toHexString(((sprmra)this).spr_u203C_[0] & 255))
+         .toString();
+   }
 
-    @Override
-    public String toString() {
-        return new StringBuilder().insert(0, spreyc.cfr_renamed_9("sfIp^bMf~fOwizMf\u0007#\r{")).append(Integer.toHexString(this.cfr_renamed_2[0] & 0xFF)).toString();
-    }
-
-    public sprpge(int arg0) {
-        super(sprpge.cfr_renamed_4491(arg0), sprpge.cfr_renamed_4492(arg0));
-    }
+   public sprpge(int i) {
+      super(spr_u2587__u201D_/* $VF was: spr▇” */(i), spr_u2476__u201D_/* $VF was: spr⑶” */(i));
+   }
 }
-

@@ -1,35 +1,21 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprccb;
-import com.spire.presentation.packages.sprjid;
-import com.spire.presentation.packages.sprmgd;
-import com.spire.presentation.packages.sprrkd;
-import com.spire.presentation.packages.sprwnd;
-import com.spire.presentation.packages.spry;
-import com.spire.presentation.packages.sprzid;
-import com.spire.presentation.packages.sprzmd;
 import java.math.BigInteger;
 
-public class sprkfd
-implements spry {
-    private sprjid cfr_renamed_4;
+public class sprkfd implements spry {
+   private sprjid spr_u2031_;
 
-    @Override
-    public void cfr_renamed_1222(sprccb arg0) {
-        this.cfr_renamed_4 = (sprjid)arg0;
-    }
+   @Override
+   public void spr_u250D_/* $VF was: spr┍ */(sprccb sprccb) {
+      this.spr_u2031_ = (sprjid)sprccb;
+   }
 
-    @Override
-    public sprwnd cfr_renamed_1223() {
-        sprzid sprzid2 = sprzid.cfr_renamed_3;
-        sprzmd sprzmd2 = this.cfr_renamed_4.cfr_renamed_284();
-        sprzid sprzid3 = sprzid2;
-        BigInteger bigInteger = sprzid3.cfr_renamed_3521(sprzmd2, this.cfr_renamed_4.cfr_renamed_1295());
-        BigInteger bigInteger2 = sprzid3.cfr_renamed_3522(sprzmd2, bigInteger);
-        return new sprwnd(new sprmgd(bigInteger2, sprzmd2), new sprrkd(bigInteger, sprzmd2));
-    }
+   @Override
+   public sprwnd spr_u2503_/* $VF was: spr┃ */() {
+      sprzid sprzid = com.spire.presentation.packages.sprzid.spr_u201D_;
+      sprzmd sprzmd = this.spr_u2031_.spr_u25D1_/* $VF was: spr◑ */();
+      BigInteger biginteger = sprzid.spr_u215A__uFE3C_/* $VF was: spr⅚︼ */(sprzmd, this.spr_u2031_.spr_u257D__u2046_/* $VF was: spr╽⁆ */());
+      BigInteger biginteger1 = sprzid.spr_u21AE__uFE3C_/* $VF was: spr↮︼ */(sprzmd, biginteger);
+      return new sprwnd(new sprmgd(biginteger1, sprzmd), new sprrkd(biginteger, sprzmd));
+   }
 }
-

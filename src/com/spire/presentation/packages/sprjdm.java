@@ -1,27 +1,16 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprmam;
-import com.spire.presentation.packages.sprxam;
 import java.io.IOException;
 
-public class sprjdm
-extends sprxam {
-    public int cfr_renamed_4;
+public class sprjdm extends sprxam {
+   public int spr_u2031_;
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprjdm(sprmam sprmam2) throws IOException {
-        super((sprmam)arg0);
-        void arg0;
-        this.cfr_renamed_4 = sprmam2.read();
-    }
+   public sprjdm(sprmam sprmam) throws IOException {
+      super(sprmam);
+      this.spr_u2031_ = sprmam.read();
+   }
 
-    public int cfr_renamed_593() {
-        return this.cfr_renamed_4;
-    }
+   public int spr_u250F_/* $VF was: spr┏ */() {
+      return this.spr_u2031_;
+   }
 }
-

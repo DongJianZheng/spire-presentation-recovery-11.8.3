@@ -1,65 +1,43 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.spra;
-import com.spire.presentation.packages.sprcwe;
-import com.spire.presentation.packages.sprere;
-import com.spire.presentation.packages.sprkra;
-import com.spire.presentation.packages.sprlre;
-import com.spire.presentation.packages.sprtzd;
-import com.spire.presentation.packages.sprvva;
-import com.spire.presentation.packages.sprxde;
+public class sprawa extends sprkra {
+   public sprxde spr_u2031_;
 
-public class sprawa
-extends sprkra {
-    public sprxde cfr_renamed_4;
+   @Override
+   public sprvva spr_u201C_/* $VF was: spr“ */() {
+      return this.spr_u2031_.spr_u201C_/* $VF was: spr“ */();
+   }
 
-    @Override
-    public sprvva cfr_renamed_119() {
-        return this.cfr_renamed_4.cfr_renamed_119();
-    }
+   public String spr_u203C__u201C_/* $VF was: spr‼“ */() {
+      return this.spr_u2031_.spr_u2509__u21C6_/* $VF was: spr┉⇆ */().spr_u2539__u2018_/* $VF was: spr┹‘ */();
+   }
 
-    public String cfr_renamed_113() {
-        return this.cfr_renamed_4.cfr_renamed_204().cfr_renamed_19();
-    }
+   public sprawa(spra spra) {
+      this.spr_u2031_ = sprxde.spr_u2531__u201C_/* $VF was: spr┱“ */(spra);
+   }
 
-    public sprawa(spra spra2) {
-        this.cfr_renamed_4 = sprxde.cfr_renamed_23(spra2);
-    }
+   public sprawa(String s, spra spra) {
+      this.spr_u2031_ = new sprxde(new sprtzd(s), new sprcwe(spra));
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprawa(String string, spra spra2) {
-        void arg1;
-        void arg0;
-        sprawa sprawa2 = this;
-        sprawa2.cfr_renamed_4 = new sprxde(new sprtzd((String)arg0), new sprcwe((spra)arg1));
-    }
+   public spra[] spr_u2551__u00AC_/* $VF was: spr║¬ */() {
+      sprere sprere;
+      spra[] aspra1 = new spra[(sprere = this.spr_u2031_.spr_u251B__u21C6_/* $VF was: spr┛⇆ */()).spr_u2339_/* $VF was: spr⌹ */()];
+      boolean flag = true;
+      spra[] aspra = aspra1;
 
-    public spra[] cfr_renamed_205() {
-        int n;
-        sprere sprere2 = this.cfr_renamed_4.cfr_renamed_206();
-        spra[] spraArray = new spra[sprere2.cfr_renamed_84()];
-        int n2 = n = 0;
-        while (n2 != sprere2.cfr_renamed_84()) {
-            int n3 = n++;
-            spraArray[n3] = sprere2.cfr_renamed_85(n3);
-            n2 = n;
-        }
-        return spraArray;
-    }
+      int i;
+      for (int j = i = 0; j != sprere.spr_u2339_/* $VF was: spr⌹ */(); j = i) {
+         int k = i;
+         spra spra = sprere.spr_u2026__u222B_/* $VF was: spr…∫ */(i);
+         i++;
+         aspra[k] = spra;
+      }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprawa(String string, sprlre sprlre2) {
-        void arg1;
-        void arg0;
-        sprawa sprawa2 = this;
-        sprawa2.cfr_renamed_4 = new sprxde(new sprtzd((String)arg0), new sprcwe((sprlre)arg1));
-    }
+      return aspra;
+   }
+
+   public sprawa(String s, sprlre sprlre) {
+      this.spr_u2031_ = new sprxde(new sprtzd(s), new sprcwe(sprlre));
+   }
 }
-

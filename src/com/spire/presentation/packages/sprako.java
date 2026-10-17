@@ -1,120 +1,105 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprogf;
-import com.spire.presentation.packages.sprtea;
-import com.spire.presentation.packages.sprvoy;
 import java.util.HashSet;
 import java.util.Iterator;
 import java.util.Set;
 
 @sprtea
 public final class sprako {
-    public static final int cfr_renamed_0 = 4;
-    public static final int cfr_renamed_1 = 4;
-    public static final int cfr_renamed_2 = 8;
-    public static final int cfr_renamed_3 = 1;
-    public static final int cfr_renamed_4 = 2;
+   public static final int spr_u2020_ = 4;
+   public static final int spr_u2026_ = 4;
+   public static final int spr_u203C_ = 8;
+   public static final int spr_u201D_ = 1;
+   public static final int spr_u2031_ = 2;
 
-    private /* synthetic */ sprako() {
-    }
+   public static int spr_u3027__u2501_/* $VF was: spr〧━ */(Set<String> set) {
+      int i = 0;
 
-    public static int cfr_renamed_12046(Set<String> arg0) {
-        Iterator<String> iterator;
-        int n = 0;
-        Iterator<String> iterator2 = iterator = arg0.iterator();
-        while (iterator2.hasNext()) {
-            String string = iterator.next();
-            n |= sprako.cfr_renamed_5644(string);
-            iterator2 = iterator;
-        }
-        return n;
-    }
+      Iterator iterator;
+      for (Iterator iterator1 = iterator = set.iterator(); iterator1.hasNext(); iterator1 = iterator) {
+         String s = (String)iterator.next();
+         i |= spr_u322B__u20E1__u222F_/* $VF was: spr㈫⃡∯ */(s);
+      }
 
-    public static int cfr_renamed_5644(String arg0) {
-        if (sprvoy.cfr_renamed_9("\u00190;-\u0016256/-").equals(arg0)) {
-            return 1;
-        }
-        if ("Vertical".equals(arg0)) {
-            return 2;
-        }
-        if (sprogf.cfr_renamed_9("\u0011{\"r*d&z\u0002z5\u007f-}&").equals(arg0)) {
-            return 4;
-        }
-        if (sprvoy.cfr_renamed_9("\u0011303)\t(8-3%?1").equals(arg0)) {
-            return 8;
-        }
-        throw new IllegalArgumentException(sprogf.cfr_renamed_9("K-u-q4pc[.x\u0013r6m\u0007l*h&l\u0010j1w-y\fn7w,p0>-\u007f.{m"));
-    }
+      return i;
+   }
 
-    /*
-     * Enabled aggressive block sorting
-     */
-    public static String cfr_renamed_5544(int arg0) {
-        switch (arg0) {
-            case 1: {
-                return sprvoy.cfr_renamed_9("\u00190;-\u0016256/-");
-            }
-            case 2: {
-                return "Vertical";
-            }
-            case 4: {
-                return sprogf.cfr_renamed_9("\u0011{\"r*d&z\u0002z5\u007f-}&");
-            }
-            case 8: {
-                return sprvoy.cfr_renamed_9("\u0011303)\t(8-3%?1");
-            }
-        }
-        return sprogf.cfr_renamed_9("\u0016p(p,i->\u0006s%N/k0Z1w5{1M7l*p$Q3j*q-mch\"r6{m");
-    }
+   public static int spr_u322B__u20E1__u222F_/* $VF was: spr㈫⃡∯ */(String s) {
+      if (sprvoy.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u00190;-\u0016256/-").equals(s)) {
+         return 1;
+      } else if ("Vertical".equals(s)) {
+         return 2;
+      } else if (sprogf.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u0011{\"r*d&z\u0002z5\u007f-}&").equals(s)) {
+         return 4;
+      } else if (sprvoy.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u0011303)\t(8-3%?1").equals(s)) {
+         return 8;
+      } else {
+         throw new IllegalArgumentException(sprogf.spr_u2156__u201C_/* $VF was: spr⅖“ */("K-u-q4pc[.x\u0013r6m\u0007l*h&l\u0010j1w-y\fn7w,p0>-\u007f.{m"));
+      }
+   }
 
-    /*
-     * Enabled aggressive block sorting
-     */
-    public static String cfr_renamed_957(int arg0) {
-        switch (arg0) {
-            case 1: {
-                return sprvoy.cfr_renamed_9("\u00190;-\u0016256/-");
-            }
-            case 2: {
-                return "Vertical";
-            }
-            case 4: {
-                return sprogf.cfr_renamed_9("\u0011{\"r*d&z\u0002z5\u007f-}&");
-            }
-            case 8: {
-                return sprvoy.cfr_renamed_9("\u0011303)\t(8-3%?1");
-            }
-        }
-        return sprogf.cfr_renamed_9("\u0016p(p,i->\u0006s%N/k0Z1w5{1M7l*p$Q3j*q-mch\"r6{m");
-    }
+   public static String spr_u253E__u2019_/* $VF was: spr┾’ */(int i) {
+      switch (i) {
+         case 1:
 
-    public static Set<String> cfr_renamed_12047(int arg0) {
-        HashSet<String> hashSet = new HashSet<String>();
-        if ((1 & arg0) == 1) {
-            hashSet.add(sprvoy.cfr_renamed_9("\u00190;-\u0016256/-"));
-        }
-        if ((2 & arg0) == 2) {
-            hashSet.add("Vertical");
-        }
-        if ((4 & arg0) == 4) {
-            hashSet.add(sprogf.cfr_renamed_9("\u0011{\"r*d&z\u0002z5\u007f-}&"));
-        }
-        if ((8 & arg0) == 8) {
-            hashSet.add(sprvoy.cfr_renamed_9("\u0011303)\t(8-3%?1"));
-        }
-        return hashSet;
-    }
+            return sprvoy.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u00190;-\u0016256/-");
+         case 2:
+            return "Vertical";
+         case 3:
+         case 5:
+         case 6:
+         case 7:
+         default:
+            return sprogf.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u0016p(p,i->\u0006s%N/k0Z1w5{1M7l*p$Q3j*q-mch\"r6{m");
+         case 4:
+            return sprogf.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u0011{\"r*d&z\u0002z5\u007f-}&");
+         case 8:
+            return sprvoy.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u0011303)\t(8-3%?1");
+      }
+   }
 
-    public static int[] cfr_renamed_205() {
-        int[] nArray = new int[4];
-        nArray[0] = 1;
-        nArray[1] = 2;
-        nArray[2] = 4;
-        nArray[3] = 8;
-        return nArray;
-    }
+   public static String spr_u2243_/* $VF was: spr≃ */(int i) {
+      switch (i) {
+         case 1:
+
+            return sprvoy.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u00190;-\u0016256/-");
+         case 2:
+            return "Vertical";
+         case 3:
+         case 5:
+         case 6:
+         case 7:
+         default:
+            return sprogf.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u0016p(p,i->\u0006s%N/k0Z1w5{1M7l*p$Q3j*q-mch\"r6{m");
+         case 4:
+            return sprogf.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u0011{\"r*d&z\u0002z5\u007f-}&");
+         case 8:
+            return sprvoy.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u0011303)\t(8-3%?1");
+      }
+   }
+
+   public static Set<String> spr_u00A7__u2503_/* $VF was: spr§┃ */(int i) {
+      HashSet hashset = new HashSet();
+      if ((1 & i) == 1) {
+         hashset.add(sprvoy.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u00190;-\u0016256/-"));
+      }
+
+      if ((2 & i) == 2) {
+         hashset.add("Vertical");
+      }
+
+      if ((4 & i) == 4) {
+         hashset.add(sprogf.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u0011{\"r*d&z\u0002z5\u007f-}&"));
+      }
+
+      if ((8 & i) == 8) {
+         hashset.add(sprvoy.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u0011303)\t(8-3%?1"));
+      }
+
+      return hashset;
+   }
+
+   public static int[] spr_u2551__u00AC_/* $VF was: spr║¬ */() {
+      return new int[]{1, 2, 4, 8};
+   }
 }
-

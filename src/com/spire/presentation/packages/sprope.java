@@ -1,159 +1,151 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.spra;
-import com.spire.presentation.packages.sprdle;
-import com.spire.presentation.packages.sprksa;
-import com.spire.presentation.packages.sprpve;
-import com.spire.presentation.packages.sprrqe;
-import com.spire.presentation.packages.sprvco;
-import com.spire.presentation.packages.sprvva;
 import java.io.IOException;
 import java.io.OutputStream;
 
 public class sprope {
-    private OutputStream cfr_renamed_4;
+   private OutputStream spr_u2031_;
 
-    public void cfr_renamed_4783(sprvva arg0) throws IOException {
-        if (arg0 != null) {
-            sprope sprope2 = this;
-            arg0.cfr_renamed_4613(new sprdle(sprope2, sprope2.cfr_renamed_4));
-            return;
-        }
-        throw new IOException(sprvco.cfr_renamed_9("\u0005%\u0007<K?\t:\u000e3\u001fp\u000f5\u001f5\b$\u000e4"));
-    }
+   public void spr_u250C__u222B_/* $VF was: spr┌∫ */(sprvva sprvva) throws IOException {
+      if (sprvva != null) {
+         sprvva.spr_u2588__u201D_/* $VF was: spr█” */(new sprdle(this, this.spr_u2031_));
+      } else {
+         throw new IOException(sprvco.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u0005%\u0007<K?\t:\u000e3\u001fp\u000f5\u001f5\b$\u000e4"));
+      }
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public void cfr_renamed_4784(int n, int n2, byte[] byArray) throws IOException {
-        void arg2;
-        void arg1;
-        void arg0;
-        sprope sprope2 = this;
-        sprope2.cfr_renamed_4781((int)arg0, (int)arg1);
-        sprope2.cfr_renamed_4782(byArray.length);
-        this.cfr_renamed_4923((byte[])arg2);
-    }
+   public void spr_u25A6__u222B_/* $VF was: spr▦∫ */(int i, int j, byte[] abyte) throws IOException {
+      this.spr_u06E9__u222B_/* $VF was: spr۩∫ */(i, j);
+      this.spr_u224B__u222B_/* $VF was: spr≋∫ */(abyte.length);
+      this.spr_u25A1__u00A9_/* $VF was: spr□© */(abyte);
+   }
 
-    public void cfr_renamed_2947() throws IOException {
-        this.cfr_renamed_4.flush();
-    }
+   public void spr_u222D__u00AE_/* $VF was: spr∭® */() throws IOException {
+      this.spr_u2031_.flush();
+   }
 
-    public sprope cfr_renamed_4785() {
-        return new sprrqe(this.cfr_renamed_4);
-    }
+   public sprope spr_u00A9__u222B_/* $VF was: spr©∫ */() {
+      return new sprrqe(this.spr_u2031_);
+   }
 
-    public sprope cfr_renamed_4790() {
-        return new sprpve(this.cfr_renamed_4);
-    }
+   public sprope spr_u2582__u222B_/* $VF was: spr▂∫ */() {
+      return new sprpve(this.spr_u2031_);
+   }
 
-    public void cfr_renamed_4923(byte[] arg0) throws IOException {
-        this.cfr_renamed_4.write(arg0);
-    }
+   public void spr_u25A1__u00A9_/* $VF was: spr□© */(byte[] abyte) throws IOException {
+      this.spr_u2031_.write(abyte);
+   }
 
-    public void cfr_renamed_4781(int arg0, int arg1) throws IOException {
-        if (arg1 < 31) {
-            this.cfr_renamed_4787(arg0 | arg1);
-            return;
-        }
-        this.cfr_renamed_4787(arg0 | 0x1F);
-        if (arg1 < 128) {
-            this.cfr_renamed_4787(arg1);
-            return;
-        }
-        byte[] byArray = new byte[5];
-        int n = byArray.length;
-        byArray[--n] = (byte)(arg1 & 0x7F);
-        do {
-            byArray[--n] = (byte)((arg1 >>= 7) & 0x7F | 0x80);
-        } while (arg1 > 127);
-        this.cfr_renamed_4924(byArray, n, byArray.length - n);
-    }
+   public void spr_u06E9__u222B_/* $VF was: spr۩∫ */(int i, int j) throws IOException {
+      if (j < 31) {
+         this.spr_u2502__u222B_/* $VF was: spr│∫ */(i | j);
+      } else {
+         this.spr_u2502__u222B_/* $VF was: spr│∫ */(i | 31);
+         if (j < 128) {
+            this.spr_u2502__u222B_/* $VF was: spr│∫ */(j);
+         } else {
+            byte[] abyte1 = new byte[5];
+            boolean flag = true;
+            byte[] abyte = abyte1;
+            int k = abyte1.length;
+            abyte[--k] = (byte)(j & 127);
 
-    public void cfr_renamed_4907() throws IOException {
-        sprope sprope2 = this;
-        sprope2.cfr_renamed_4.write(5);
-        sprope2.cfr_renamed_4.write(0);
-    }
+            do {
+               k--;
+               j >>= 7;
+               abyte[k] = (byte)(j & 127 | 128);
+            } while (j > 127);
 
-    public void cfr_renamed_4787(int arg0) throws IOException {
-        this.cfr_renamed_4.write(arg0);
-    }
+            this.spr_u215F__u00A9_/* $VF was: spr⅟© */(abyte, k, abyte.length - k);
+         }
+      }
+   }
 
-    public void cfr_renamed_4782(int arg0) throws IOException {
-        if (arg0 > 127) {
-            int n;
-            int n2;
-            int n3 = 1;
-            int n4 = n2 = arg0;
-            while ((n2 = n4 >>> 8) != 0) {
-                n4 = n2;
-                ++n3;
-            }
-            this.cfr_renamed_4787((byte)(n3 | 0x80));
-            int n5 = n = (n3 - 1) * 8;
-            while (n5 >= 0) {
-                int n6 = n;
-                this.cfr_renamed_4787((byte)(arg0 >> n6));
-                n5 = n -= 8;
-            }
-        } else {
-            this.cfr_renamed_4787((byte)arg0);
-        }
-    }
+   public void spr_u2449__u222B_/* $VF was: spr⑉∫ */() throws IOException {
+      this.spr_u2031_.write(5);
+      this.spr_u2031_.write(0);
+   }
 
-    public void cfr_renamed_2149(spra arg0) throws IOException {
-        if (arg0 != null) {
-            arg0.cfr_renamed_119().cfr_renamed_4613(this);
-            return;
-        }
-        throw new IOException(sprksa.cfr_renamed_9("\u000b_\tFEE\u0007@\u0000I\u0011\n\u0001O\u0011O\u0006^\u0000N"));
-    }
+   public void spr_u2502__u222B_/* $VF was: spr│∫ */(int i) throws IOException {
+      this.spr_u2031_.write(i);
+   }
 
-    public void cfr_renamed_4924(byte[] arg0, int arg1, int arg2) throws IOException {
-        this.cfr_renamed_4.write(arg0, arg1, arg2);
-    }
+   public void spr_u224B__u222B_/* $VF was: spr≋∫ */(int i) throws IOException {
+      if (i > 127) {
+         int j = 1;
 
-    public void cfr_renamed_2637() throws IOException {
-        this.cfr_renamed_4.close();
-    }
+         int k;
+         for (int j1 = i; (k = j1 >>> 8) != 0; j++) {
+            j1 = k;
+         }
 
-    /*
-     * WARNING - void declaration
-     */
-    public void cfr_renamed_4614(int n, byte[] byArray) throws IOException {
-        void arg1;
-        void arg0;
-        sprope sprope2 = this;
-        sprope2.cfr_renamed_4787((int)arg0);
-        sprope2.cfr_renamed_4782(byArray.length);
-        this.cfr_renamed_4923((byte[])arg1);
-    }
+         this.spr_u2502__u222B_/* $VF was: spr│∫ */((byte)(j | 128));
 
-    public static String cfr_renamed_9(String s) {
-        int n = s.length();
-        int n2 = n - 1;
-        char[] cArray = new char[n];
-        int n3 = 4 << 4;
-        int cfr_ignored_0 = 5 << 4 ^ 5 << 1;
-        int n4 = n2;
-        int n5 = (2 ^ 5) << 4 ^ 5;
-        while (n4 >= 0) {
-            int n6 = n2--;
-            cArray[n6] = (char)(s.charAt(n6) ^ n5);
-            if (n2 < 0) break;
-            int n7 = n2--;
-            cArray[n7] = (char)(s.charAt(n7) ^ n3);
-            n4 = n2;
-        }
-        return new String(cArray);
-    }
+         int l;
+         for (int i1 = l = (j - 1) * 8; i1 >= 0; i1 = l) {
+            int k1 = l;
+            l -= 8;
+            this.spr_u2502__u222B_/* $VF was: spr│∫ */((byte)(i >> k1));
+         }
+      } else {
+         this.spr_u2502__u222B_/* $VF was: spr│∫ */((byte)i);
+      }
+   }
 
-    public sprope(OutputStream outputStream) {
-        this.cfr_renamed_4 = outputStream;
-    }
+   public void spr_u2158__u21C6_/* $VF was: spr⅘⇆ */(spra spra) throws IOException {
+      if (spra != null) {
+         spra.spr_u201C_/* $VF was: spr“ */().spr_u2588__u201D_/* $VF was: spr█” */(this);
+      } else {
+         throw new IOException(sprksa.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u000b_\tFEE\u0007@\u0000I\u0011\n\u0001O\u0011O\u0006^\u0000N"));
+      }
+   }
+
+   public void spr_u215F__u00A9_/* $VF was: spr⅟© */(byte[] abyte, int i, int j) throws IOException {
+      this.spr_u2031_.write(abyte, i, j);
+   }
+
+   public void spr_u222C__uFEFF__u2014_/* $VF was: spr∬﻿— */() throws IOException {
+      this.spr_u2031_.close();
+   }
+
+   public void spr_u2506__u222B_/* $VF was: spr┆∫ */(int i, byte[] abyte) throws IOException {
+      this.spr_u2502__u222B_/* $VF was: spr│∫ */(i);
+      this.spr_u224B__u222B_/* $VF was: spr≋∫ */(abyte.length);
+      this.spr_u25A1__u00A9_/* $VF was: spr□© */(abyte);
+   }
+
+   public static String spr_u2156__u201C_/* $VF was: spr⅖“ */(String s) {
+      int k1 = (2 ^ 5) << 4 ^ 5;
+      int l1 = 5 << 4 ^ 5 << 1;
+      int i2 = 4 << 4;
+      int j2 = s.length();
+      char[] achar1 = new char[j2];
+      boolean flag = true;
+      int j;
+      int i1 = j = j2 - 1;
+      char[] achar = achar1;
+      int k = i2;
+      int l = i1;
+      int i = k1;
+
+      while (l >= 0) {
+         l1 = j;
+         int j1 = s.charAt(j);
+         j--;
+         achar[l1] = (char)(j1 ^ i);
+         if (j < 0) {
+            break;
+         }
+
+         j1 = j--;
+         achar[j1] = (char)(s.charAt(j1) ^ k);
+         l = j;
+      }
+
+      return new String(achar);
+   }
+
+   public sprope(OutputStream outputstream) {
+      this.spr_u2031_ = outputstream;
+   }
 }
-

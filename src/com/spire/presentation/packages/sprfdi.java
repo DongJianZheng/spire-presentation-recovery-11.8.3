@@ -1,36 +1,21 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprddm;
-import com.spire.presentation.packages.sprdl;
-import com.spire.presentation.packages.sprpen;
 import javax.crypto.spec.PBEKeySpec;
 
-public class sprfdi
-extends PBEKeySpec {
-    private static final sprddm cfr_renamed_3 = new sprddm(sprdl.cfr_renamed_1763, sprpen.cfr_renamed_4);
-    private sprddm cfr_renamed_4;
+public class sprfdi extends PBEKeySpec {
+   private static final sprddm spr_u201D_ = new sprddm(sprdl.spr_u2526_, sprpen.spr_u2031_);
+   private sprddm spr_u2031_;
 
-    public sprddm cfr_renamed_2386() {
-        return this.cfr_renamed_4;
-    }
+   public sprddm spr_u2243__u2022_/* $VF was: spr≃• */() {
+      return this.spr_u2031_;
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprfdi(char[] cArray, byte[] byArray, int n, int n2, sprddm sprddm2) {
-        super((char[])arg0, (byte[])arg1, (int)arg2, (int)arg3);
-        void arg3;
-        void arg2;
-        void arg1;
-        void arg0;
-        this.cfr_renamed_4 = sprddm2;
-    }
+   public sprfdi(char[] achar, byte[] abyte, int i, int j, sprddm sprddm) {
+      super(achar, abyte, i, j);
+      this.spr_u2031_ = sprddm;
+   }
 
-    public boolean cfr_renamed_2431() {
-        return cfr_renamed_3.equals(this.cfr_renamed_4);
-    }
+   public boolean spr_u2122__u21C6_/* $VF was: spr™⇆ */() {
+      return spr_u201D_.equals(this.spr_u2031_);
+   }
 }
-

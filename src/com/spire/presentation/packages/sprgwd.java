@@ -1,72 +1,70 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprazd;
-import com.spire.presentation.packages.sprjxd;
-import com.spire.presentation.packages.sprntd;
-import com.spire.presentation.packages.spruhe;
 import java.math.BigInteger;
 
-public class sprgwd
-extends sprjxd {
-    private sprntd cfr_renamed_4;
+public class sprgwd extends sprjxd {
+   private sprntd spr_u2031_;
 
-    private /* synthetic */ sprgwd(sprntd sprntd2) {
-        super(2);
-        this.cfr_renamed_4 = sprntd2;
-    }
+   
 
-    public sprgwd(byte[] arg0) {
-        this(null, null, arg0);
-    }
+   @Override
+   public java.lang.Object clone() {
+      com.spire.presentation.packages.sprgwd recoveredValue2 = new com.spire.presentation.packages.sprgwd((com.spire.presentation.packages.sprntd)((this.spr_u2031_)));
+      return (java.lang.Object)(recoveredValue2);
+   }
 
-    @Override
-    public Object clone() {
-        return new sprgwd(this.cfr_renamed_4);
-    }
+   public BigInteger spr_u00AC_/* $VF was: spr¬ */() {
+      return this.spr_u2031_.spr_u00AC_/* $VF was: spr¬ */();
+   }
 
-    public BigInteger cfr_renamed_114() {
-        return this.cfr_renamed_4.cfr_renamed_114();
-    }
+   public byte[] spr_u2509__u21A0_/* $VF was: spr┉↠ */() {
+      return this.spr_u2031_.spr_u2509__u21A0_/* $VF was: spr┉↠ */();
+   }
 
-    public byte[] cfr_renamed_3955() {
-        return this.cfr_renamed_4.cfr_renamed_3955();
-    }
+   
 
-    public sprgwd(spruhe arg0, BigInteger arg1) {
-        this(arg0, arg1, null);
-    }
+   @Override
+   public boolean equals(Object object) {
+      if (!(object instanceof sprgwd)) {
+         return false;
+      }
 
-    public boolean equals(Object arg0) {
-        if (!(arg0 instanceof sprgwd)) {
-            return false;
-        }
-        sprgwd sprgwd2 = (sprgwd)arg0;
-        return this.cfr_renamed_4.equals(sprgwd2.cfr_renamed_4);
-    }
+      sprgwd sprgwd = (sprgwd)object;
+      return this.spr_u2031_.equals(sprgwd.spr_u2031_);
+   }
 
-    @Override
-    public boolean cfr_renamed_132(Object arg0) {
-        if (arg0 instanceof sprazd) {
-            return ((sprazd)arg0).cfr_renamed_3995().equals(this);
-        }
-        return this.cfr_renamed_4.cfr_renamed_132(arg0);
-    }
+   @Override
+   public boolean spr_u2021_/* $VF was: spr‡ */(Object object) {
+      return object instanceof sprazd ? ((sprazd)object).spr_u258F__u21A0_/* $VF was: spr▏↠ */().equals(this) : this.spr_u2031_.spr_u2021_/* $VF was: spr‡ */(object);
+   }
 
-    public int hashCode() {
-        return this.cfr_renamed_4.hashCode();
-    }
+   @Override
+   public int hashCode() {
+      return this.spr_u2031_.hashCode();
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprgwd(spruhe spruhe2, BigInteger bigInteger, byte[] byArray) {
-        this(new sprntd((spruhe)arg0, (BigInteger)arg1, (byte[])arg2));
-        void arg2;
-        void arg1;
-        void arg0;
-    }
+   
+
+
+   private sprgwd(com.spire.presentation.packages.sprntd arg0) {
+      super((int)(2));
+      this.spr_u2031_ = arg0;
+      return;
+   }
+
+   public sprgwd(byte[] arg0) {
+      this((com.spire.presentation.packages.spruhe)(null), (java.math.BigInteger)(null), (byte[])(arg0));
+      return;
+   }
+
+   public sprgwd(com.spire.presentation.packages.spruhe arg0, java.math.BigInteger arg1) {
+      this((com.spire.presentation.packages.spruhe)(arg0), (java.math.BigInteger)(arg1), (byte[])(null));
+      return;
+   }
+
+   public sprgwd(com.spire.presentation.packages.spruhe arg0, java.math.BigInteger arg1, byte[] arg2) {
+      com.spire.presentation.packages.sprntd recoveredValue1 = new com.spire.presentation.packages.sprntd((com.spire.presentation.packages.spruhe)(arg0), (java.math.BigInteger)(arg1), (byte[])(arg2));
+      this((com.spire.presentation.packages.sprntd)(recoveredValue1));
+      return;
+   }
 }
-

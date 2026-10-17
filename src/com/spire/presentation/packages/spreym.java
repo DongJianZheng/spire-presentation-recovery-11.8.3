@@ -1,96 +1,89 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
-
-import com.spire.presentation.packages.sprsjg;
-import com.spire.presentation.packages.sprtea;
-import com.spire.presentation.packages.sprywe;
 
 @sprtea
 public final class spreym {
-    public static final int cfr_renamed_1 = 1952;
-    public static final int cfr_renamed_2 = 3;
-    public static final int cfr_renamed_3 = 1950;
-    public static final int cfr_renamed_4 = 1951;
+   public static final int spr_u2026_ = 1952;
+   public static final int spr_u203C_ = 3;
+   public static final int spr_u201D_ = 1950;
+   public static final int spr_u2031_ = 1951;
 
-    /*
-     * Enabled aggressive block sorting
-     */
-    public static String cfr_renamed_5544(int arg0) {
-        switch (arg0) {
-            case 1950: {
-                return sprsjg.cfr_renamed_9("9^*P");
-            }
-            case 1951: {
-                return sprywe.cfr_renamed_9("\u0017\u001c\u0015\u0015\u0012\r\u0016");
-            }
-            case 1952: {
-                return sprsjg.cfr_renamed_9("$H*B");
-            }
-        }
-        return sprywe.cfr_renamed_9("\u0006787<.=y\t5:;\u0000-!<24\u001552/<+s/25&<}");
-    }
+   public static String spr_u253E__u2019_/* $VF was: spr┾’ */(int i) {
+      switch (i) {
+         case 1950:
 
-    private /* synthetic */ spreym() {
-    }
+            return sprsjg.spr_u2156__u201C_/* $VF was: spr⅖“ */("9^*P");
+         case 1951:
+            return sprywe.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u0017\u001c\u0015\u0015\u0012\r\u0016");
+         case 1952:
+            return sprsjg.spr_u2156__u201C_/* $VF was: spr⅖“ */("$H*B");
+         default:
+            return sprywe.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u0006787<.=y\t5:;\u0000-!<24\u001552/<+s/25&<}");
+      }
+   }
 
-    public static int[] cfr_renamed_205() {
-        int[] nArray = new int[3];
-        nArray[0] = 1950;
-        nArray[1] = 1951;
-        nArray[2] = 1952;
-        return nArray;
-    }
+   public static int[] spr_u2551__u00AC_/* $VF was: spr║¬ */() {
+      int[] aint = new int[3];
+      boolean flag = true;
+      aint[0] = 1950;
+      aint[1] = 1951;
+      aint[2] = 1952;
+      return aint;
+   }
 
-    public static String cfr_renamed_9(String s) {
-        int n = s.length();
-        int n2 = n - 1;
-        char[] cArray = new char[n];
-        int n3 = 4 << 4 ^ 3;
-        int cfr_ignored_0 = 1 << 3;
-        int n4 = n2;
-        int n5 = 1 << 3 ^ 1;
-        while (n4 >= 0) {
-            int n6 = n2--;
-            cArray[n6] = (char)(s.charAt(n6) ^ n5);
-            if (n2 < 0) break;
-            int n7 = n2--;
-            cArray[n7] = (char)(s.charAt(n7) ^ n3);
-            n4 = n2;
-        }
-        return new String(cArray);
-    }
+   public static String spr_u2156__u201C_/* $VF was: spr⅖“ */(String s) {
+      int k1 = 1 << 3 ^ 1;
+      int l1 = 1 << 3;
+      int i2 = 4 << 4 ^ 3;
+      int j2 = s.length();
+      char[] achar1 = new char[j2];
+      boolean flag = true;
+      int j;
+      int i1 = j = j2 - 1;
+      char[] achar = achar1;
+      int k = i2;
+      int l = i1;
+      int i = k1;
 
-    public static int cfr_renamed_5644(String arg0) {
-        if (sprsjg.cfr_renamed_9("9^*P").equals(arg0)) {
-            return 1950;
-        }
-        if (sprywe.cfr_renamed_9("\u0017\u001c\u0015\u0015\u0012\r\u0016").equals(arg0)) {
-            return 1951;
-        }
-        if (sprsjg.cfr_renamed_9("$H*B").equals(arg0)) {
-            return 1952;
-        }
-        throw new IllegalArgumentException(sprywe.cfr_renamed_9("\f=2=6$7s\u0003?01\n'+68>\u001f?8%6!y=8><}"));
-    }
+      while (l >= 0) {
+         l1 = j;
+         int j1 = s.charAt(j);
+         j--;
+         achar[l1] = (char)(j1 ^ i);
+         if (j < 0) {
+            break;
+         }
 
-    /*
-     * Enabled aggressive block sorting
-     */
-    public static String cfr_renamed_957(int arg0) {
-        switch (arg0) {
-            case 1950: {
-                return sprsjg.cfr_renamed_9("9^*P");
-            }
-            case 1951: {
-                return sprywe.cfr_renamed_9("\u0017\u001c\u0015\u0015\u0012\r\u0016");
-            }
-            case 1952: {
-                return sprsjg.cfr_renamed_9("$H*B");
-            }
-        }
-        return sprywe.cfr_renamed_9("\u0006787<.=y\t5:;\u0000-!<24\u001552/<+s/25&<}");
-    }
+         j1 = j--;
+         achar[j1] = (char)(s.charAt(j1) ^ k);
+         l = j;
+      }
+
+      return new String(achar);
+   }
+
+   public static int spr_u322B__u20E1__u222F_/* $VF was: spr㈫⃡∯ */(String s) {
+      if (sprsjg.spr_u2156__u201C_/* $VF was: spr⅖“ */("9^*P").equals(s)) {
+         return 1950;
+      } else if (sprywe.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u0017\u001c\u0015\u0015\u0012\r\u0016").equals(s)) {
+         return 1951;
+      } else if (sprsjg.spr_u2156__u201C_/* $VF was: spr⅖“ */("$H*B").equals(s)) {
+         return 1952;
+      } else {
+         throw new IllegalArgumentException(sprywe.spr_u2156__u201C_/* $VF was: spr⅖“ */("\f=2=6$7s\u0003?01\n'+68>\u001f?8%6!y=8><}"));
+      }
+   }
+
+   public static String spr_u2243_/* $VF was: spr≃ */(int i) {
+      switch (i) {
+         case 1950:
+
+            return sprsjg.spr_u2156__u201C_/* $VF was: spr⅖“ */("9^*P");
+         case 1951:
+            return sprywe.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u0017\u001c\u0015\u0015\u0012\r\u0016");
+         case 1952:
+            return sprsjg.spr_u2156__u201C_/* $VF was: spr⅖“ */("$H*B");
+         default:
+            return sprywe.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u0006787<.=y\t5:;\u0000-!<24\u001552/<+s/25&<}");
+      }
+   }
 }
-

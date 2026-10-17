@@ -1,7 +1,5 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
+
 
 import com.spire.presentation.packages.sprhbn;
 import com.spire.presentation.packages.sprpsd;
@@ -10,43 +8,37 @@ import java.io.IOException;
 import java.util.Enumeration;
 import java.util.NoSuchElementException;
 
-public class sprwcn
-implements Enumeration {
-    private Object cfr_renamed_3;
-    private sprrzm cfr_renamed_4;
+public class sprwcn implements Enumeration {
+   private Object spr_u201D_;
+   private sprrzm spr_u2031_;
 
-    public sprwcn(byte[] arg0) {
-        this.cfr_renamed_4 = new sprrzm(arg0, true);
-        this.cfr_renamed_3 = this.cfr_renamed_24();
-    }
+   public sprwcn(byte[] abyte) {
+      this.spr_u2031_ = new sprrzm(abyte, true);
+      this.spr_u201D_ = this.spr_u2500__uFEFF__u2014_/* $VF was: spr─﻿— */();
+   }
 
-    public Object nextElement() {
-        if (this.cfr_renamed_3 != null) {
-            sprwcn sprwcn2 = this;
-            Object object = sprwcn2.cfr_renamed_3;
-            sprwcn2.cfr_renamed_3 = sprwcn2.cfr_renamed_24();
-            return object;
-        }
-        throw new NoSuchElementException();
-    }
+   @Override
+   public Object nextElement() {
+      if (this.spr_u201D_ != null) {
+         Object object = this.spr_u201D_;
+         this.spr_u201D_ = this.spr_u2500__uFEFF__u2014_/* $VF was: spr─﻿— */();
+         return object;
+      } else {
+         throw new NoSuchElementException();
+      }
+   }
 
-    @Override
-    public boolean hasMoreElements() {
-        return this.cfr_renamed_3 != null;
-    }
+   @Override
+   public boolean hasMoreElements() {
+      return this.spr_u201D_ != null;
+   }
 
-    /*
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    private /* synthetic */ Object cfr_renamed_24() {
+   private /* synthetic */ Object spr_u2500__uFEFF__u2014_() {
         try {
-            return this.cfr_renamed_4.cfr_renamed_24();
+            return this.spr_u2031_.spr_u2500__uFEFF__u2014_();
         }
         catch (IOException iOException) {
-            throw new sprhbn(new StringBuilder().insert(0, sprpsd.cfr_renamed_9("_9^>]*_=Vxs\u000b|v\u0003b\u0012")).append(iOException).toString(), iOException);
+            throw new sprhbn(new StringBuilder().insert(0, sprpsd.spr_u2156__u201C_((String)"_9^>]*_=Vxs\u000b|v\u0003b\u0012")).append(iOException).toString(), (Throwable)iOException);
         }
     }
 }
-

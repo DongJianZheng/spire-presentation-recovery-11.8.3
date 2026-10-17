@@ -1,54 +1,44 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprfoo;
-import com.spire.presentation.packages.sprgbg;
-import com.spire.presentation.packages.sprhsh;
-import com.spire.presentation.packages.sprsxf;
-import com.spire.presentation.packages.sprvhf;
 import java.io.DataInputStream;
 import java.io.IOException;
 import java.util.zip.GZIPInputStream;
 
-public class spriag
-extends sprgbg {
-    /*
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    public spriag() {
-        try {
-            DataInputStream dataInputStream = new DataInputStream(new GZIPInputStream(sprgbg.class.getResourceAsStream(sprfoo.cfr_renamed_9("\u0018F\u0003D\u0017eE\u0007\u0016@\u001a\u0007\u0004[\u001bY\u0011[\u0000@\u0011Z"))));
-            spriag spriag2 = this;
-            DataInputStream dataInputStream2 = dataInputStream;
-            spriag spriag3 = this;
-            DataInputStream dataInputStream3 = dataInputStream;
-            spriag spriag4 = this;
-            spriag4.cfr_renamed_79 = spriag.cfr_renamed_6322(dataInputStream);
-            spriag4.cfr_renamed_0 = spriag.cfr_renamed_6322(dataInputStream);
-            this.cfr_renamed_86 = spriag.cfr_renamed_6322(dataInputStream3);
-            spriag3.cfr_renamed_2 = spriag.cfr_renamed_6322(dataInputStream3);
-            spriag3.cfr_renamed_4 = spriag.cfr_renamed_6322(dataInputStream);
-            this.cfr_renamed_137 = spriag.cfr_renamed_6322(dataInputStream2);
-            spriag2.cfr_renamed_1 = spriag.cfr_renamed_6322(dataInputStream2);
-            spriag2.cfr_renamed_132 = spriag.cfr_renamed_6322(dataInputStream);
-        }
-        catch (IOException iOException) {
-            throw sprvhf.cfr_renamed_5211(new StringBuilder().insert(0, sprhsh.cfr_renamed_9("4= 1-6a'.s-< 7a\u0003(0/:\"s1!.#$!5:$ {s")).append(iOException.getMessage()).toString(), iOException);
-        }
-        this.cfr_renamed_102 = new sprsxf(20, 128, 4, this.cfr_renamed_79);
-        spriag spriag5 = this;
-        spriag spriag6 = this;
-        spriag5.cfr_renamed_93 = new sprsxf(21, 128, 4, this.cfr_renamed_86);
-        spriag6.cfr_renamed_107 = new sprsxf(0, 1, 4, this.cfr_renamed_0);
-        spriag5.cfr_renamed_112 = new sprsxf(4, 129, 5, this.cfr_renamed_2);
-        spriag5.cfr_renamed_91 = new sprsxf(4, 129, 5, this.cfr_renamed_1);
-        spriag5.cfr_renamed_152 = new sprsxf(5, 129, 5, this.cfr_renamed_4);
-        spriag5.cfr_renamed_119 = new sprsxf(1, 129, 5, this.cfr_renamed_137);
-        spriag5.cfr_renamed_3 = new sprsxf(4, 1, 5, this.cfr_renamed_132);
-    }
-}
+public class spriag extends sprgbg {
+   public spriag() {
+      try {
+         DataInputStream datainputstream;
+         DataInputStream datainputstream1 = datainputstream = new DataInputStream(
+            new GZIPInputStream(
+               sprgbg.class
+                  .getResourceAsStream(sprfoo.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u0018F\u0003D\u0017eE\u0007\u0016@\u001a\u0007\u0004[\u001bY\u0011[\u0000@\u0011Z"))
+            )
+         );
+         this.spr_u2046_ = spr_u2023__u224B_/* $VF was: spr‣≋ */(datainputstream);
+         this.spr_u2020_ = spr_u2023__u224B_/* $VF was: spr‣≋ */(datainputstream);
+         this.spr_u00A9_ = spr_u2023__u224B_/* $VF was: spr‣≋ */(datainputstream);
+         this.spr_u203C_ = spr_u2023__u224B_/* $VF was: spr‣≋ */(datainputstream);
+         this.spr_u2031_ = spr_u2023__u224B_/* $VF was: spr‣≋ */(datainputstream);
+         this.spr_u00A7_ = spr_u2023__u224B_/* $VF was: spr‣≋ */(datainputstream);
+         this.spr_u2026_ = spr_u2023__u224B_/* $VF was: spr‣≋ */(datainputstream);
+         this.spr_u2021_ = spr_u2023__u224B_/* $VF was: spr‣≋ */(datainputstream1);
+      } catch (IOException ioexception) {
+         throw sprvhf.spr_u2530__u222C_/* $VF was: spr┰∬ */(
+            new StringBuilder()
+               .insert(0, sprhsh.spr_u2156__u201C_/* $VF was: spr⅖“ */("4= 1-6a'.s-< 7a\u0003(0/:\"s1!.#$!5:$ {s"))
+               .append(ioexception.getMessage())
+               .toString(),
+            ioexception
+         );
+      }
 
+      this.spr_u2022_ = new sprsxf(20, 128, 4, this.spr_u2046_);
+      this.spr_u00AE_ = new sprsxf(21, 128, 4, this.spr_u00A9_);
+      this.spr_u2122_ = new sprsxf(0, 1, 4, this.spr_u2020_);
+      this.spr_u00B6_ = new sprsxf(4, 129, 5, this.spr_u203C_);
+      this.spr_u2018_ = new sprsxf(4, 129, 5, this.spr_u2026_);
+      this.spr_u2019_ = new sprsxf(5, 129, 5, this.spr_u2031_);
+      this.spr_u201C_ = new sprsxf(1, 129, 5, this.spr_u00A7_);
+      this.spr_u201D_ = new sprsxf(4, 1, 5, this.spr_u2021_);
+   }
+}

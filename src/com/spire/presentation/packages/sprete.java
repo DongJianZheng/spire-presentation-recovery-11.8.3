@@ -1,111 +1,104 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprioe;
-import com.spire.presentation.packages.sprjoe;
-import com.spire.presentation.packages.sprkoe;
-import com.spire.presentation.packages.sprqve;
-import com.spire.presentation.packages.sprssy;
-import com.spire.presentation.packages.sprtf;
-import com.spire.presentation.packages.sprzyd;
 import java.io.ByteArrayOutputStream;
 import java.io.IOException;
 import java.io.OutputStream;
 
 public class sprete {
-    private static final sprtf cfr_renamed_4 = new sprjoe();
+   private static final sprtf spr_u2031_ = new sprjoe();
 
-    public static int cfr_renamed_498(byte[] arg0, OutputStream arg1) throws IOException {
-        return cfr_renamed_4.cfr_renamed_126(arg0, 0, arg0.length, arg1);
-    }
+   public static int spr_u2513__u201D_/* $VF was: spr┓” */(byte[] abyte, OutputStream outputstream) throws IOException {
+      return spr_u2031_.spr_u2030_/* $VF was: spr‰ */(abyte, 0, abyte.length, outputstream);
+   }
 
-    /*
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    public static byte[] cfr_renamed_488(String arg0) {
-        int n = arg0.length() / 8 * 5;
-        ByteArrayOutputStream byteArrayOutputStream = new ByteArrayOutputStream(n);
-        try {
-            cfr_renamed_4.cfr_renamed_1(arg0, byteArrayOutputStream);
-            return byteArrayOutputStream.toByteArray();
-        }
-        catch (Exception exception) {
-            throw new sprqve(new StringBuilder().insert(0, sprssy.cfr_renamed_9("C\rW\u0001Z\u0006\u0016\u0017YCR\u0006U\fR\u0006\u0016\u0001W\u0010SP\u0004CE\u0017D\nX\u0004\fC")).append(exception.getMessage()).toString(), exception);
-        }
-    }
+   public static byte[] spr_u250A__u201D_/* $VF was: spr┊” */(String s) {
+      int i = s.length() / 8 * 5;
+      ByteArrayOutputStream bytearrayoutputstream = new ByteArrayOutputStream(i);
 
-    public static int cfr_renamed_1(String arg0, OutputStream arg1) throws IOException {
-        return cfr_renamed_4.cfr_renamed_1(arg0, arg1);
-    }
+      try {
+         spr_u2031_.spr_u2026_/* $VF was: spr… */(s, bytearrayoutputstream);
+      } catch (Exception exception) {
+         throw new sprqve(
+            new StringBuilder()
+               .insert(0, sprssy.spr_u2156__u201C_/* $VF was: spr⅖“ */("C\rW\u0001Z\u0006\u0016\u0017YCR\u0006U\fR\u0006\u0016\u0001W\u0010SP\u0004CE\u0017D\nX\u0004\fC"))
+               .append(exception.getMessage())
+               .toString(),
+            exception
+         );
+      }
 
-    /*
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    public static byte[] cfr_renamed_502(byte[] arg0, int arg1, int arg2) {
-        int n = cfr_renamed_4.cfr_renamed_5215(arg2);
-        ByteArrayOutputStream byteArrayOutputStream = new ByteArrayOutputStream(n);
-        try {
-            cfr_renamed_4.cfr_renamed_126(arg0, arg1, arg2, byteArrayOutputStream);
-            return byteArrayOutputStream.toByteArray();
-        }
-        catch (Exception exception) {
-            throw new sprioe(new StringBuilder().insert(0, sprzyd.cfr_renamed_9("\u0002!\u0004<\u0017-\u000e6\ty\u00027\u00046\u00030\t>G;\u0006*\u0002jUy\u0014-\u00150\t>]y")).append(exception.getMessage()).toString(), exception);
-        }
-    }
+      return bytearrayoutputstream.toByteArray();
+   }
 
-    public static String cfr_renamed_5220(byte[] byArray) {
-        byte[] arg0;
-        return sprete.cfr_renamed_5221(arg0, 0, arg0.length);
-    }
+   public static int spr_u2026_/* $VF was: spr… */(String s, OutputStream outputstream) throws IOException {
+      return spr_u2031_.spr_u2026_/* $VF was: spr… */(s, outputstream);
+   }
 
-    public static byte[] cfr_renamed_485(byte[] byArray) {
-        byte[] arg0;
-        return sprete.cfr_renamed_502(arg0, 0, arg0.length);
-    }
+   public static byte[] spr_u233B__u201D_/* $VF was: spr⌻” */(byte[] abyte, int i, int j) {
+      int k = spr_u2031_.spr_u2555__uFEFF__u2014_/* $VF was: spr╕﻿— */(j);
+      ByteArrayOutputStream bytearrayoutputstream = new ByteArrayOutputStream(k);
 
-    /*
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    public static byte[] cfr_renamed_496(byte[] arg0) {
-        int n = arg0.length / 8 * 5;
-        ByteArrayOutputStream byteArrayOutputStream = new ByteArrayOutputStream(n);
-        try {
-            cfr_renamed_4.cfr_renamed_272(arg0, 0, arg0.length, byteArrayOutputStream);
-            return byteArrayOutputStream.toByteArray();
-        }
-        catch (Exception exception) {
-            throw new sprqve(new StringBuilder().insert(0, sprssy.cfr_renamed_9("C\rW\u0001Z\u0006\u0016\u0017YCR\u0006U\fR\u0006\u0016\u0001W\u0010SP\u0004CR\u0002B\u0002\fC")).append(exception.getMessage()).toString(), exception);
-        }
-    }
+      try {
+         spr_u2031_.spr_u2030_/* $VF was: spr‰ */(abyte, i, j, bytearrayoutputstream);
+      } catch (Exception exception) {
+         throw new sprioe(
+            new StringBuilder()
+               .insert(0, sprzyd.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u0002!\u0004<\u0017-\u000e6\ty\u00027\u00046\u00030\t>G;\u0006*\u0002jUy\u0014-\u00150\t>]y"))
+               .append(exception.getMessage())
+               .toString(),
+            exception
+         );
+      }
 
-    public static String cfr_renamed_5221(byte[] arg0, int arg1, int arg2) {
-        return sprkoe.cfr_renamed_184(sprete.cfr_renamed_502(arg0, arg1, arg2));
-    }
+      return bytearrayoutputstream.toByteArray();
+   }
 
-    public static int cfr_renamed_126(byte[] arg0, int arg1, int arg2, OutputStream arg3) throws IOException {
-        return cfr_renamed_4.cfr_renamed_126(arg0, arg1, arg2, arg3);
-    }
+   public static String spr_u253A__u222C_/* $VF was: spr┺∬ */(byte[] abyte) {
+      return spr_u257D__u222C_/* $VF was: spr╽∬ */(abyte, 0, abyte.length);
+   }
 
-    /*
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    public static int cfr_renamed_272(byte[] arg0, int arg1, int arg2, OutputStream arg3) {
-        try {
-            return cfr_renamed_4.cfr_renamed_272(arg0, arg1, arg2, arg3);
-        }
-        catch (Exception exception) {
-            throw new sprqve(new StringBuilder().insert(0, sprzyd.cfr_renamed_9("\u00127\u0006;\u000b<G-\by\u0003<\u00046\u0003<G;\u0006*\u0002jUy\u00038\u00138]y")).append(exception.getMessage()).toString(), exception);
-        }
-    }
+   public static byte[] spr_u251C__u201D_/* $VF was: spr├” */(byte[] abyte) {
+      return spr_u233B__u201D_/* $VF was: spr⌻” */(abyte, 0, abyte.length);
+   }
+
+   public static byte[] spr_u25A9__uFEFF__u2014_/* $VF was: spr▩﻿— */(byte[] abyte) {
+      int i = abyte.length / 8 * 5;
+      ByteArrayOutputStream bytearrayoutputstream = new ByteArrayOutputStream(i);
+
+      try {
+         spr_u2031_.spr_u2013_/* $VF was: spr– */(abyte, 0, abyte.length, bytearrayoutputstream);
+      } catch (Exception exception) {
+         throw new sprqve(
+            new StringBuilder()
+               .insert(0, sprssy.spr_u2156__u201C_/* $VF was: spr⅖“ */("C\rW\u0001Z\u0006\u0016\u0017YCR\u0006U\fR\u0006\u0016\u0001W\u0010SP\u0004CR\u0002B\u0002\fC"))
+               .append(exception.getMessage())
+               .toString(),
+            exception
+         );
+      }
+
+      return bytearrayoutputstream.toByteArray();
+   }
+
+   public static String spr_u257D__u222C_/* $VF was: spr╽∬ */(byte[] abyte, int i, int j) {
+      return sprkoe.spr_u25D1__u2019_/* $VF was: spr◑’ */(spr_u233B__u201D_/* $VF was: spr⌻” */(abyte, i, j));
+   }
+
+   public static int spr_u2030_/* $VF was: spr‰ */(byte[] abyte, int i, int j, OutputStream outputstream) throws IOException {
+      return spr_u2031_.spr_u2030_/* $VF was: spr‰ */(abyte, i, j, outputstream);
+   }
+
+   public static int spr_u2013_/* $VF was: spr– */(byte[] abyte, int i, int j, OutputStream outputstream) {
+      try {
+         return spr_u2031_.spr_u2013_/* $VF was: spr– */(abyte, i, j, outputstream);
+      } catch (Exception exception) {
+         throw new sprqve(
+            new StringBuilder()
+               .insert(0, sprzyd.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u00127\u0006;\u000b<G-\by\u0003<\u00046\u0003<G;\u0006*\u0002jUy\u00038\u00138]y"))
+               .append(exception.getMessage())
+               .toString(),
+            exception
+         );
+      }
+   }
 }
-

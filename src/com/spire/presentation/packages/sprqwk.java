@@ -1,22 +1,12 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprnzk;
-import com.spire.presentation.packages.sprqal;
-import com.spire.presentation.packages.sprsil;
-import com.spire.presentation.packages.sprzuk;
-
-public class sprqwk
-extends sprqal {
-    @Override
-    public sprsil cfr_renamed_1223() {
-        sprsil sprsil2 = super.cfr_renamed_1223();
-        sprnzk sprnzk2 = (sprnzk)sprsil2.cfr_renamed_1224();
-        sprzuk sprzuk2 = (sprzuk)sprsil2.cfr_renamed_1225();
-        sprnzk2 = new sprnzk(sprnzk2.cfr_renamed_1604().cfr_renamed_1773(), sprnzk2.cfr_renamed_284());
-        return new sprsil(sprnzk2, sprzuk2);
-    }
+public class sprqwk extends sprqal {
+   @Override
+   public sprsil spr_u2503_/* $VF was: spr┃ */() {
+      sprsil sprsil;
+      sprnzk sprnzk = (sprnzk)(sprsil = super.spr_u2503_/* $VF was: spr┃ */()).spr_u2155_/* $VF was: spr⅕ */();
+      sprzuk sprzuk = (sprzuk)sprsil.spr_u252B_/* $VF was: spr┫ */();
+      sprnzk = new sprnzk(sprnzk.spr_u322C__u20DD_/* $VF was: spr㈬⃝ */().spr_u00AE__u2030_/* $VF was: spr®‰ */(), sprnzk.spr_u25D1_/* $VF was: spr◑ */());
+      return new sprsil(sprnzk, sprzuk);
+   }
 }
-

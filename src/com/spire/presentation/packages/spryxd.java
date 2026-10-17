@@ -1,12 +1,5 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprjxd;
-import com.spire.presentation.packages.spruhe;
-import com.spire.presentation.packages.sprurd;
-import com.spire.presentation.packages.sprzud;
 import java.util.ArrayList;
 import java.util.Collection;
 import java.util.HashMap;
@@ -15,71 +8,62 @@ import java.util.List;
 import java.util.Map;
 
 public class spryxd {
-    private final List cfr_renamed_3;
-    private final Map cfr_renamed_4;
+   private final List spr_u201D_;
+   private final Map spr_u2031_ = new HashMap();
 
-    public sprurd cfr_renamed_3993(sprjxd arg0) {
-        Collection collection = this.cfr_renamed_3994(arg0);
-        if (collection.size() == 0) {
-            return null;
-        }
-        return (sprurd)collection.iterator().next();
-    }
+   public sprurd spr_u215F__u21A1_/* $VF was: spr⅟↡ */(sprjxd sprjxd) {
+      Collection collection;
+      return (collection = this.spr_u2589__u21A0_/* $VF was: spr▉↠ */(sprjxd)).size() == 0 ? null : (sprurd)collection.iterator().next();
+   }
 
-    public Collection cfr_renamed_3994(sprjxd arg0) {
-        Cloneable cloneable;
-        if (arg0 instanceof sprzud) {
-            cloneable = (sprzud)arg0;
-            spruhe spruhe2 = ((sprzud)cloneable).cfr_renamed_102();
-            byte[] byArray = ((sprzud)cloneable).cfr_renamed_3955();
-            if (spruhe2 != null && byArray != null) {
-                Collection collection;
-                ArrayList arrayList = new ArrayList();
-                Collection collection2 = this.cfr_renamed_3994(new sprzud(spruhe2, ((sprzud)cloneable).cfr_renamed_114()));
-                if (collection2 != null) {
-                    arrayList.addAll(collection2);
-                }
-                if ((collection = this.cfr_renamed_3994(new sprzud(byArray))) != null) {
-                    arrayList.addAll(collection);
-                }
-                return arrayList;
+   public Collection spr_u2589__u21A0_/* $VF was: spr▉↠ */(sprjxd sprjxd) {
+      if (sprjxd instanceof sprzud) {
+         sprzud sprzudx;
+         sprzud sprzudx__local22_17 = sprzudx = (sprzud)sprjxd;
+         spruhe spruhe = sprzudx__local22_17.spr_u2022_/* $VF was: spr• */();
+         byte[] abyte = sprzudx__local22_17.spr_u2509__u21A0_/* $VF was: spr┉↠ */();
+         if (spruhe != null && abyte != null) {
+            ArrayList arraylist = new ArrayList();
+            Collection collection;
+            if ((collection = this.spr_u2589__u21A0_/* $VF was: spr▉↠ */(new sprzud(spruhe, sprzudx__local22_17.spr_u00AC_/* $VF was: spr¬ */()))) != null) {
+               arraylist.addAll(collection);
             }
-        }
-        if ((cloneable = (ArrayList)this.cfr_renamed_4.get(arg0)) == null) {
-            return new ArrayList();
-        }
-        return new ArrayList(cloneable);
-    }
 
-    /*
-     * WARNING - void declaration
-     */
-    public spryxd(Collection collection) {
-        void arg0;
-        Iterator iterator;
-        spryxd spryxd2 = this;
-        spryxd2.cfr_renamed_4 = new HashMap();
-        Iterator iterator2 = iterator = collection.iterator();
-        while (iterator2.hasNext()) {
-            sprurd sprurd2 = (sprurd)iterator.next();
-            sprjxd sprjxd2 = sprurd2.cfr_renamed_3995();
-            ArrayList<sprurd> arrayList = (ArrayList<sprurd>)this.cfr_renamed_4.get(sprjxd2);
-            if (arrayList == null) {
-                arrayList = new ArrayList<sprurd>(1);
-                this.cfr_renamed_4.put(sprjxd2, arrayList);
+            Collection collection1;
+            if ((collection1 = this.spr_u2589__u21A0_/* $VF was: spr▉↠ */(new sprzud(abyte))) != null) {
+               arraylist.addAll(collection1);
             }
-            arrayList.add(sprurd2);
-            iterator2 = iterator;
-        }
-        this.cfr_renamed_3 = new ArrayList(arg0);
-    }
 
-    public Collection cfr_renamed_3996() {
-        return new ArrayList(this.cfr_renamed_3);
-    }
+            return arraylist;
+         }
+      }
 
-    public int cfr_renamed_84() {
-        return this.cfr_renamed_3.size();
-    }
+      ArrayList arraylist1;
+      return (arraylist1 = (ArrayList)this.spr_u2031_.get(sprjxd)) == null ? new ArrayList() : new ArrayList(arraylist1);
+   }
+
+   public spryxd(Collection collection) {
+      Iterator iterator;
+      for (Iterator iterator1 = iterator = collection.iterator(); iterator1.hasNext(); iterator1 = iterator) {
+         sprurd sprurd;
+         sprjxd sprjxd = (sprurd = (sprurd)iterator.next()).spr_u258F__u21A0_/* $VF was: spr▏↠ */();
+         ArrayList arraylist;
+         if ((arraylist = (ArrayList)this.spr_u2031_.get(sprjxd)) == null) {
+            arraylist = new ArrayList(1);
+            this.spr_u2031_.put(sprjxd, arraylist);
+         }
+
+         arraylist.add(sprurd);
+      }
+
+      this.spr_u201D_ = new ArrayList(collection);
+   }
+
+   public Collection spr_u222D__u21A0_/* $VF was: spr∭↠ */() {
+      return new ArrayList(this.spr_u201D_);
+   }
+
+   public int spr_u2339_/* $VF was: spr⌹ */() {
+      return this.spr_u201D_.size();
+   }
 }
-

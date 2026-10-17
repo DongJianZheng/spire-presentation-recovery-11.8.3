@@ -1,35 +1,42 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
 public class spreyc {
-    public static final String cfr_renamed_112 = "key expansion";
-    public static final String cfr_renamed_119 = "client EAP encryption";
-    public static final String cfr_renamed_91 = "master secret";
-    public static final String cfr_renamed_0 = "ttls keying material";
-    public static final String cfr_renamed_1 = "EXTRACTOR-dtls_srtp";
-    public static final String cfr_renamed_2 = "ttls challenge";
-    public static final String cfr_renamed_3 = "client finished";
-    public static final String cfr_renamed_4 = "server finished";
+   public static final String spr_u00B6_ = "key expansion";
+   public static final String spr_u201C_ = "client EAP encryption";
+   public static final String spr_u2018_ = "master secret";
+   public static final String spr_u2020_ = "ttls keying material";
+   public static final String spr_u2026_ = "EXTRACTOR-dtls_srtp";
+   public static final String spr_u203C_ = "ttls challenge";
+   public static final String spr_u201D_ = "client finished";
+   public static final String spr_u2031_ = "server finished";
 
-    public static String cfr_renamed_9(String s) {
-        int n = s.length();
-        int n2 = n - 1;
-        char[] cArray = new char[n];
-        int n3 = (2 ^ 5) << 3 ^ 5;
-        int cfr_ignored_0 = 1 << 3 ^ 3;
-        int n4 = n2;
-        int n5 = 3;
-        while (n4 >= 0) {
-            int n6 = n2--;
-            cArray[n6] = (char)(s.charAt(n6) ^ n5);
-            if (n2 < 0) break;
-            int n7 = n2--;
-            cArray[n7] = (char)(s.charAt(n7) ^ n3);
-            n4 = n2;
-        }
-        return new String(cArray);
-    }
+   public static String spr_u2156__u201C_/* $VF was: spr⅖“ */(String s) {
+      int i1 = 1 << 3 ^ 3;
+      int k1 = (2 ^ 5) << 3 ^ 5;
+      int l1 = s.length();
+      char[] achar1 = new char[l1];
+      boolean flag = true;
+      int i;
+      int k = i = l1 - 1;
+      char[] achar = achar1;
+      int j = k1;
+      i1 = k;
+      byte b0 = 3;
+
+      while (i1 >= 0) {
+         int j1 = i;
+         int l = s.charAt(i);
+         i--;
+         achar[j1] = (char)(l ^ b0);
+         if (i < 0) {
+            break;
+         }
+
+         l = i--;
+         achar[l] = (char)(s.charAt(l) ^ j);
+         i1 = i;
+      }
+
+      return new String(achar);
+   }
 }
-

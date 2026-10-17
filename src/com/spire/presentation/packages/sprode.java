@@ -1,55 +1,69 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprbne;
-import com.spire.presentation.packages.sprdje;
-import com.spire.presentation.packages.sprkra;
-import com.spire.presentation.packages.sprlre;
-import com.spire.presentation.packages.sprpse;
-import com.spire.presentation.packages.sprvva;
+public class sprode extends sprkra {
+   public sprbne spr_u2031_;
 
-public class sprode
-extends sprkra {
-    public sprbne cfr_renamed_4;
+   
 
-    public sprode(sprdje[] arg0) {
-        int n;
-        sprlre sprlre2 = new sprlre();
-        int n2 = n = 0;
-        while (n2 < arg0.length) {
-            sprlre2.cfr_renamed_49(arg0[n++]);
-            n2 = n;
-        }
-        this.cfr_renamed_4 = new sprpse(sprlre2);
-    }
+   public int spr_u2339_/* $VF was: spr⌹ */() {
+      return this.spr_u2031_.spr_u2339_/* $VF was: spr⌹ */();
+   }
 
-    public int cfr_renamed_84() {
-        return this.cfr_renamed_4.cfr_renamed_84();
-    }
+   @Override
+   public sprvva spr_u201C_/* $VF was: spr“ */() {
+      return this.spr_u2031_;
+   }
 
-    @Override
-    public sprvva cfr_renamed_119() {
-        return this.cfr_renamed_4;
-    }
+   public static com.spire.presentation.packages.sprode spr_u2531__u201C_(java.lang.Object arg0) {
+      boolean recoveredValue0 = (arg0 instanceof com.spire.presentation.packages.sprode);
+      if ((recoveredValue0 ? 1 : 0) == 0) {
+         boolean recoveredValue1 = (arg0 instanceof com.spire.presentation.packages.sprbne);
+         if ((recoveredValue1 ? 1 : 0) == 0) {
+            return (com.spire.presentation.packages.sprode)(null);
+         } else {
+            com.spire.presentation.packages.sprode recoveredValue4 = new com.spire.presentation.packages.sprode((com.spire.presentation.packages.sprbne)((com.spire.presentation.packages.sprbne.spr_u2531__u201C_((java.lang.Object)(arg0)))));
+            return (com.spire.presentation.packages.sprode)(recoveredValue4);
+         }
+      } else {
+         com.spire.presentation.packages.sprode recoveredValue5 = (com.spire.presentation.packages.sprode)(arg0);
+         return (com.spire.presentation.packages.sprode)(recoveredValue5);
+      }
+   }
 
-    public static sprode cfr_renamed_23(Object arg0) {
-        if (arg0 instanceof sprode) {
-            return (sprode)arg0;
-        }
-        if (arg0 instanceof sprbne) {
-            return new sprode(sprbne.cfr_renamed_23(arg0));
-        }
-        return null;
-    }
+   public sprdje spr_u25CF__u21C7_/* $VF was: spr●⇇ */(int i) {
+      return sprdje.spr_u2531__u201C_/* $VF was: spr┱“ */(this.spr_u2031_.spr_u2026__u222B_/* $VF was: spr…∫ */(i));
+   }
 
-    private /* synthetic */ sprode(sprbne sprbne2) {
-        this.cfr_renamed_4 = sprbne2;
-    }
 
-    public sprdje cfr_renamed_4652(int arg0) {
-        return sprdje.cfr_renamed_23(this.cfr_renamed_4.cfr_renamed_85(arg0));
-    }
+   public sprode(com.spire.presentation.packages.sprdje[] arg0) {
+      super();
+      com.spire.presentation.packages.sprlre recoveredValue1 = new com.spire.presentation.packages.sprlre();
+      com.spire.presentation.packages.sprlre recoveredValue2 = recoveredValue1;
+      int recoveredValue3 = 0;
+      int recoveredValue4 = (int)(recoveredValue3);
+      int recoveredValue5 = (int)(0);
+      looprecoveredValue6: while (true) {
+         int recoveredValue7 = arg0.length;
+         if (recoveredValue5 >= recoveredValue7) {
+            com.spire.presentation.packages.sprpse recoveredValue9 = new com.spire.presentation.packages.sprpse((com.spire.presentation.packages.sprlre)(recoveredValue2));
+            this.spr_u2031_ = recoveredValue9;
+            return;
+         } else {
+            int recoveredValue10 = recoveredValue4 + (1);
+            com.spire.presentation.packages.sprdje recoveredValue11 = arg0[recoveredValue4];
+            ((com.spire.presentation.packages.sprlre)(recoveredValue2)).spr_u2557__u222B_((com.spire.presentation.packages.spra)(recoveredValue11));
+            int recoveredValue12 = (int)(recoveredValue10);
+            int recoveredValue13 = (int)(recoveredValue10);
+            recoveredValue4 = recoveredValue12;
+            recoveredValue5 = recoveredValue13;
+            continue looprecoveredValue6;
+         }
+      }
+   }
+
+   private sprode(com.spire.presentation.packages.sprbne arg0) {
+      super();
+      this.spr_u2031_ = arg0;
+      return;
+   }
 }
-

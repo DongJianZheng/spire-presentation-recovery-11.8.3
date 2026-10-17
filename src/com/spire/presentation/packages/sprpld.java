@@ -1,44 +1,29 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprhgb;
-import com.spire.presentation.packages.sprpgd;
+public class sprpld extends sprhgb {
+   private sprpgd spr_u2031_;
 
-public class sprpld
-extends sprhgb {
-    private sprpgd cfr_renamed_4;
+   public sprpgd spr_u25D1_/* $VF was: spr◑ */() {
+      return this.spr_u2031_;
+   }
 
-    public sprpgd cfr_renamed_284() {
-        return this.cfr_renamed_4;
-    }
+   public sprpld(boolean i, sprpgd sprpgd) {
+      super((boolean)i);
+      this.spr_u2031_ = sprpgd;
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprpld(boolean bl, sprpgd sprpgd2) {
-        super((boolean)arg0);
-        void arg0;
-        this.cfr_renamed_4 = sprpgd2;
-    }
+   @Override
+   public boolean equals(Object object) {
+      if (!(object instanceof sprpld)) {
+         return false;
+      }
 
-    public boolean equals(Object arg0) {
-        if (!(arg0 instanceof sprpld)) {
-            return false;
-        }
-        sprpld sprpld2 = (sprpld)arg0;
-        if (this.cfr_renamed_4 == null) {
-            return sprpld2.cfr_renamed_284() == null;
-        }
-        return this.cfr_renamed_4.equals(sprpld2.cfr_renamed_284());
-    }
+      sprpld sprpld = (sprpld)object;
+      return this.spr_u2031_ == null ? sprpld.spr_u25D1_/* $VF was: spr◑ */() == null : this.spr_u2031_.equals(sprpld.spr_u25D1_/* $VF was: spr◑ */());
+   }
 
-    public int hashCode() {
-        if (this.cfr_renamed_4 != null) {
-            return this.cfr_renamed_4.hashCode();
-        }
-        return 0;
-    }
+   @Override
+   public int hashCode() {
+      return this.spr_u2031_ != null ? this.spr_u2031_.hashCode() : 0;
+   }
 }
-

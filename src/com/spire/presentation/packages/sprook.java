@@ -1,31 +1,19 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprut;
+public class sprook implements sprut {
+   public byte[] spr_u201D_;
+   public byte[] spr_u2031_;
 
-public class sprook
-implements sprut {
-    public byte[] cfr_renamed_3;
-    public byte[] cfr_renamed_4;
+   public sprook(byte[] abyte, byte[] abyte1) {
+      this.spr_u201D_ = abyte;
+      this.spr_u2031_ = abyte1;
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprook(byte[] byArray, byte[] byArray2) {
-        void arg0;
-        sprook sprook2 = this;
-        sprook2.cfr_renamed_3 = arg0;
-        sprook2.cfr_renamed_4 = byArray2;
-    }
+   public byte[] spr_u2339__uFE3B_/* $VF was: spr⌹︻ */() {
+      return this.spr_u201D_;
+   }
 
-    public byte[] cfr_renamed_2343() {
-        return this.cfr_renamed_3;
-    }
-
-    public byte[] cfr_renamed_1205() {
-        return this.cfr_renamed_4;
-    }
+   public byte[] spr_u252A_/* $VF was: spr┪ */() {
+      return this.spr_u2031_;
+   }
 }
-

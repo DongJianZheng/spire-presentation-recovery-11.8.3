@@ -1,15 +1,7 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprnt;
-import com.spire.presentation.packages.sprqx;
 import java.security.PrivateKey;
 
-public interface sprev
-extends sprnt,
-PrivateKey {
-    public sprqx cfr_renamed_1157();
+public interface sprev extends sprnt, PrivateKey {
+   sprqx spr_u2157_/* $VF was: spr⅗ */();
 }
-

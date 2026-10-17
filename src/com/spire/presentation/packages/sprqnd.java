@@ -1,46 +1,34 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprzra;
-
 public class sprqnd {
-    private byte[] cfr_renamed_3;
-    private int cfr_renamed_4;
+   private byte[] spr_u201D_;
+   private int spr_u2031_;
 
-    public int hashCode() {
-        sprqnd sprqnd2 = this;
-        return sprqnd2.cfr_renamed_4 ^ sprzra.cfr_renamed_95(sprqnd2.cfr_renamed_3);
-    }
+   @Override
+   public int hashCode() {
+      return this.spr_u2031_ ^ sprzra.spr_u06E9__u2021_/* $VF was: spr۩‡ */(this.spr_u201D_);
+   }
 
-    public int cfr_renamed_3374() {
-        return this.cfr_renamed_4;
-    }
+   public int spr_u322D__u20DF__uFE3B_/* $VF was: spr㈭⃟︻ */() {
+      return this.spr_u2031_;
+   }
 
-    public boolean equals(Object arg0) {
-        if (!(arg0 instanceof sprqnd)) {
-            return false;
-        }
-        sprqnd sprqnd2 = (sprqnd)arg0;
-        if (sprqnd2.cfr_renamed_4 != this.cfr_renamed_4) {
-            return false;
-        }
-        return sprzra.cfr_renamed_92(this.cfr_renamed_3, sprqnd2.cfr_renamed_3);
-    }
+   @Override
+   public boolean equals(Object object) {
+      if (!(object instanceof sprqnd)) {
+         return false;
+      }
 
-    public byte[] cfr_renamed_2113() {
-        return this.cfr_renamed_3;
-    }
+      sprqnd sprqnd;
+      return (sprqnd = (sprqnd)object).spr_u2031_ != this.spr_u2031_ ? false : sprzra.spr_u2520__u201D_/* $VF was: spr┠” */(this.spr_u201D_, sprqnd.spr_u201D_);
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprqnd(byte[] byArray, int n) {
-        void arg0;
-        sprqnd sprqnd2 = this;
-        sprqnd2.cfr_renamed_3 = arg0;
-        sprqnd2.cfr_renamed_4 = n;
-    }
+   public byte[] spr_u222E__u2031_/* $VF was: spr∮‱ */() {
+      return this.spr_u201D_;
+   }
+
+   public sprqnd(byte[] abyte, int i) {
+      this.spr_u201D_ = abyte;
+      this.spr_u2031_ = i;
+   }
 }
-

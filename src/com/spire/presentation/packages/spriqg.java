@@ -1,35 +1,23 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprcmk;
-import com.spire.presentation.packages.sprddm;
-import com.spire.presentation.packages.sprhjg;
-import com.spire.presentation.packages.sprmgk;
-import com.spire.presentation.packages.sprqgk;
-import com.spire.presentation.packages.sprtu;
-import com.spire.presentation.packages.sprvhm;
-import com.spire.presentation.packages.sprvm;
-import com.spire.presentation.packages.sprwhg;
-import com.spire.presentation.packages.spryye;
 import java.io.IOException;
 
-public class spriqg
-extends sprwhg {
-    public static final byte[] cfr_renamed_4 = new byte[0];
+public class spriqg extends sprwhg {
+   public static final byte[] spr_u2031_;
 
-    @Override
-    public sprvm cfr_renamed_7483(sprddm arg0) throws sprhjg {
-        if (arg0.cfr_renamed_593().cfr_renamed_5078(sprtu.cfr_renamed_2)) {
-            return new sprcmk(cfr_renamed_4);
-        }
-        return new sprmgk();
-    }
+   @Override
+   public sprvm spr_u25CD__u2326_/* $VF was: spr◍⌦ */(sprddm sprddm) throws sprhjg {
+      return sprddm.spr_u250F_/* $VF was: spr┏ */().spr_u2327__u222E_/* $VF was: spr⌧∮ */(sprtu.spr_u203C_) ? new sprcmk(spr_u2031_) : new sprmgk();
+   }
 
-    @Override
-    public spryye cfr_renamed_7482(sprvhm arg0) throws IOException {
-        return sprqgk.cfr_renamed_5660(arg0);
-    }
+   @Override
+   public spryye spr_u21A0__u232B_/* $VF was: spr↠⌫ */(sprvhm sprvhm) throws IOException {
+      return sprqgk.spr_u2536__u222F_/* $VF was: spr┶∯ */(sprvhm);
+   }
+
+   static {
+      byte[] abyte = new byte[0];
+      boolean flag = true;
+      spr_u2031_ = abyte;
+   }
 }
-

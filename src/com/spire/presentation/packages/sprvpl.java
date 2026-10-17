@@ -1,36 +1,19 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprcsl;
-import com.spire.presentation.packages.sprfql;
-import com.spire.presentation.packages.sprhkm;
-import com.spire.presentation.packages.sprjg;
-import com.spire.presentation.packages.sprmh;
-import com.spire.presentation.packages.sprnjk;
-import com.spire.presentation.packages.sprowl;
-import com.spire.presentation.packages.spryye;
 import java.io.IOException;
 import java.security.cert.CertificateEncodingException;
 import java.security.cert.X509Certificate;
 
-public class sprvpl
-extends sprfql {
-    /*
-     * WARNING - void declaration
-     */
-    public sprhkm cfr_renamed_1561(X509Certificate x509Certificate) throws CertificateEncodingException, sprcsl {
-        void arg0;
-        return this.cfr_renamed_7464(new sprowl((X509Certificate)arg0));
-    }
+public class sprvpl extends sprfql {
+   public sprhkm spr_u322B__u20E1__u2042_/* $VF was: spr㈫⃡⁂ */(X509Certificate x509certificate) throws CertificateEncodingException, sprcsl {
+      return this.spr_u322B__u20E1__uFEFF__u2014_/* $VF was: spr㈫⃡﻿— */(new sprowl(x509certificate));
+   }
 
-    public sprvpl(sprjg arg0, sprmh arg1) {
-        super(arg0, arg1);
-    }
+   public sprvpl(sprjg sprjg, sprmh sprmh) {
+      super(sprjg, sprmh);
+   }
 
-    public sprhkm cfr_renamed_7489(spryye arg0) throws sprcsl, IOException {
-        return this.cfr_renamed_10963(sprnjk.cfr_renamed_5964(arg0));
-    }
+   public sprhkm spr_u2326__u2326_/* $VF was: spr⌦⌦ */(spryye spryye) throws sprcsl, IOException {
+      return this.spr_u201C__u2500_/* $VF was: spr“─ */(sprnjk.spr_u2122__u222F_/* $VF was: spr™∯ */(spryye));
+   }
 }
-

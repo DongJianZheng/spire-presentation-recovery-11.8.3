@@ -1,101 +1,107 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.spra;
-import com.spire.presentation.packages.sprao;
-import com.spire.presentation.packages.sprbl;
-import com.spire.presentation.packages.sprdse;
-import com.spire.presentation.packages.sprhg;
-import com.spire.presentation.packages.sprooe;
-import com.spire.presentation.packages.sprrve;
 import java.io.IOException;
 
 public class sprvse {
-    private sprao cfr_renamed_1;
-    private boolean cfr_renamed_2;
-    private sprooe cfr_renamed_3;
-    private spra cfr_renamed_4;
+   private sprao spr_u2026_;
+   private boolean spr_u203C_;
+   private sprooe spr_u201D_;
+   private spra spr_u2031_;
 
-    public sprbl cfr_renamed_4176() throws IOException {
-        if (this.cfr_renamed_4 == null) {
-            this.cfr_renamed_4 = this.cfr_renamed_1.cfr_renamed_24();
-        }
-        if (this.cfr_renamed_4 != null) {
-            spra spra2 = this.cfr_renamed_4;
-            this.cfr_renamed_4 = null;
-            return (sprbl)((sprhg)spra2).cfr_renamed_4829(17, false);
-        }
-        return null;
-    }
+   public sprbl spr_u25A5__u222B_/* $VF was: spr▥∫ */() throws IOException {
+      if (this.spr_u2031_ == null) {
+         this.spr_u2031_ = this.spr_u2026_.spr_u2500__uFEFF__u2014_/* $VF was: spr─﻿— */();
+      }
 
-    public static String cfr_renamed_9(String s) {
-        int n = s.length();
-        int n2 = n - 1;
-        char[] cArray = new char[n];
-        int n3 = 5 << 3 ^ 5;
-        int cfr_ignored_0 = 1 << 3 ^ (2 ^ 5);
-        int n4 = n2;
-        int n5 = 3 << 3 ^ 3;
-        while (n4 >= 0) {
-            int n6 = n2--;
-            cArray[n6] = (char)(s.charAt(n6) ^ n5);
-            if (n2 < 0) break;
-            int n7 = n2--;
-            cArray[n7] = (char)(s.charAt(n7) ^ n3);
-            n4 = n2;
-        }
-        return new String(cArray);
-    }
+      if (this.spr_u2031_ != null) {
+         spra spra = this.spr_u2031_;
+         this.spr_u2031_ = null;
+         return (sprbl)((sprhg)spra).spr_u224C__uFEFF__u2014_/* $VF was: spr≌﻿— */(17, false);
+      } else {
+         return null;
+      }
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprvse(sprao sprao2) throws IOException {
-        void arg0;
-        sprvse sprvse2 = this;
-        sprvse2.cfr_renamed_1 = arg0;
-        sprvse2.cfr_renamed_3 = sprooe.cfr_renamed_23(sprao2.cfr_renamed_24());
-    }
+   public static String spr_u2156__u201C_/* $VF was: spr⅖“ */(String s) {
+      int j1 = 1 << 3 ^ 2 ^ 5;
+      int k1 = 3 << 3 ^ 3;
+      int l1 = 5 << 3 ^ 5;
+      int i2 = s.length();
+      char[] achar1 = new char[i2];
+      boolean flag = true;
+      int j;
+      int l = j = i2 - 1;
+      char[] achar = achar1;
+      int k = l1;
+      j1 = l;
+      int i = k1;
 
-    public sprrve cfr_renamed_4170() throws IOException {
-        this.cfr_renamed_2 = true;
-        if (this.cfr_renamed_4 == null) {
-            this.cfr_renamed_4 = this.cfr_renamed_1.cfr_renamed_24();
-        }
-        if (this.cfr_renamed_4 instanceof sprhg && ((sprhg)this.cfr_renamed_4).cfr_renamed_312() == 0) {
-            this.cfr_renamed_4 = null;
-            return sprrve.cfr_renamed_23(((sprao)((sprhg)this.cfr_renamed_4).cfr_renamed_4829(16, false)).cfr_renamed_119());
-        }
-        return null;
-    }
+      while (j1 >= 0) {
+         k1 = j;
+         int i1 = s.charAt(j);
+         j--;
+         achar[k1] = (char)(i1 ^ i);
+         if (j < 0) {
+            break;
+         }
 
-    public sprooe cfr_renamed_3() {
-        return this.cfr_renamed_3;
-    }
+         i1 = j--;
+         achar[i1] = (char)(s.charAt(i1) ^ k);
+         j1 = j;
+      }
 
-    public sprbl cfr_renamed_4171() throws IOException {
-        if (!this.cfr_renamed_2) {
-            this.cfr_renamed_4170();
-        }
-        if (this.cfr_renamed_4 == null) {
-            this.cfr_renamed_4 = this.cfr_renamed_1.cfr_renamed_24();
-        }
-        this.cfr_renamed_4 = null;
-        return (sprbl)this.cfr_renamed_4;
-    }
+      return new String(achar);
+   }
 
-    public sprdse cfr_renamed_4172() throws IOException {
-        if (this.cfr_renamed_4 == null) {
-            this.cfr_renamed_4 = this.cfr_renamed_1.cfr_renamed_24();
-        }
-        if (this.cfr_renamed_4 != null) {
-            sprao sprao2 = (sprao)this.cfr_renamed_4;
-            this.cfr_renamed_4 = null;
-            return new sprdse(sprao2);
-        }
-        return null;
-    }
+   public sprvse(sprao sprao) throws IOException {
+      this.spr_u2026_ = sprao;
+      this.spr_u201D_ = sprooe.spr_u2531__u201C_/* $VF was: spr┱“ */(sprao.spr_u2500__uFEFF__u2014_/* $VF was: spr─﻿— */());
+   }
+
+   public sprrve spr_u2595__u21A0_/* $VF was: spr▕↠ */() throws IOException {
+      this.spr_u203C_ = true;
+      if (this.spr_u2031_ == null) {
+         this.spr_u2031_ = this.spr_u2026_.spr_u2500__uFEFF__u2014_/* $VF was: spr─﻿— */();
+      }
+
+      if (this.spr_u2031_ instanceof sprhg && ((sprhg)this.spr_u2031_).spr_u2502__uFEFF__u2014_/* $VF was: spr│﻿— */() == 0) {
+         sprao sprao = (sprao)((sprhg)this.spr_u2031_).spr_u224C__uFEFF__u2014_/* $VF was: spr≌﻿— */(16, false);
+         this.spr_u2031_ = null;
+         return sprrve.spr_u2531__u201C_/* $VF was: spr┱“ */(sprao.spr_u201C_/* $VF was: spr“ */());
+      } else {
+         return null;
+      }
+   }
+
+   public sprooe spr_u201D_/* $VF was: spr” */() {
+      return this.spr_u201D_;
+   }
+
+   public sprbl spr_u06E9__u21A0_/* $VF was: spr۩↠ */() throws IOException {
+      if (!this.spr_u203C_) {
+         this.spr_u2595__u21A0_/* $VF was: spr▕↠ */();
+      }
+
+      if (this.spr_u2031_ == null) {
+         this.spr_u2031_ = this.spr_u2026_.spr_u2500__uFEFF__u2014_/* $VF was: spr─﻿— */();
+      }
+
+      sprbl sprbl = (sprbl)this.spr_u2031_;
+      this.spr_u2031_ = null;
+      return sprbl;
+   }
+
+   public sprdse spr_u233E__u222B_/* $VF was: spr⌾∫ */() throws IOException {
+      if (this.spr_u2031_ == null) {
+         this.spr_u2031_ = this.spr_u2026_.spr_u2500__uFEFF__u2014_/* $VF was: spr─﻿— */();
+      }
+
+      if (this.spr_u2031_ != null) {
+         sprao sprao = (sprao)this.spr_u2031_;
+         this.spr_u2031_ = null;
+         return new sprdse(sprao);
+      } else {
+         return null;
+      }
+   }
 }
-

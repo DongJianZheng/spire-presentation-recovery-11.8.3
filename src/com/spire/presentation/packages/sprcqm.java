@@ -1,65 +1,72 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprxqm;
 import java.util.Enumeration;
 import java.util.Hashtable;
 
 public class sprcqm {
-    public int cfr_renamed_4;
+   public int spr_u2031_ = 0;
 
-    public sprcqm() {
-        this.cfr_renamed_4 = 0;
-    }
+   public sprcqm() {
+   }
 
-    public static String cfr_renamed_9(String s) {
-        int n = s.length();
-        int n2 = n - 1;
-        char[] cArray = new char[n];
-        int n3 = 2 ^ 5;
-        int cfr_ignored_0 = 5 << 4 ^ (3 ^ 5) << 1;
-        int n4 = n2;
-        int n5 = 2 << 3 ^ (2 ^ 5);
-        while (n4 >= 0) {
-            int n6 = n2--;
-            cArray[n6] = (char)(s.charAt(n6) ^ n5);
-            if (n2 < 0) break;
-            int n7 = n2--;
-            cArray[n7] = (char)(s.charAt(n7) ^ n3);
-            n4 = n2;
-        }
-        return new String(cArray);
-    }
+   public static String spr_u2156__u201C_/* $VF was: spr⅖“ */(String s) {
+      int j1 = 5 << 4 ^ (3 ^ 5) << 1;
+      int k1 = 2 << 3 ^ 2 ^ 5;
+      int l1 = 2 ^ 5;
+      int i2 = s.length();
+      char[] achar1 = new char[i2];
+      boolean flag = true;
+      int j;
+      int l = j = i2 - 1;
+      char[] achar = achar1;
+      int k = l1;
+      j1 = l;
+      int i = k1;
 
-    public void cfr_renamed_4694(int arg0) {
-        this.cfr_renamed_4 |= arg0;
-    }
+      while (j1 >= 0) {
+         k1 = j;
+         int i1 = s.charAt(j);
+         j--;
+         achar[k1] = (char)(i1 ^ i);
+         if (j < 0) {
+            break;
+         }
 
-    public boolean cfr_renamed_4692(int arg0) {
-        return (this.cfr_renamed_4 & arg0) != 0;
-    }
+         i1 = j--;
+         achar[i1] = (char)(s.charAt(i1) ^ k);
+         j1 = j;
+      }
 
-    public int cfr_renamed_4690() {
-        return this.cfr_renamed_4;
-    }
+      return new String(achar);
+   }
 
-    public sprcqm(int n) {
-        sprcqm sprcqm2 = this;
-        sprcqm2.cfr_renamed_4 = 0;
-        sprcqm2.cfr_renamed_4 = n;
-    }
+   public void spr_u257D__u21C7_/* $VF was: spr╽⇇ */(int i) {
+      this.spr_u2031_ |= i;
+   }
 
-    public String cfr_renamed_4691(Hashtable arg0) {
-        sprxqm sprxqm2 = new sprxqm(" ");
-        Enumeration enumeration = arg0.keys();
-        while (enumeration.hasMoreElements()) {
-            Integer n = (Integer)enumeration.nextElement();
-            if (!this.cfr_renamed_4692(n)) continue;
-            sprxqm2.cfr_renamed_4693((String)arg0.get(n));
-        }
-        return sprxqm2.toString();
-    }
+   public boolean spr_u233B__u21C6_/* $VF was: spr⌻⇆ */(int i) {
+      return (this.spr_u2031_ & i) != 0;
+   }
+
+   public int spr_u2528__u21C7_/* $VF was: spr┨⇇ */() {
+      return this.spr_u2031_;
+   }
+
+   public sprcqm(int i) {
+      this.spr_u2031_ = i;
+   }
+
+   public String spr_u2508__u21C6_/* $VF was: spr┈⇆ */(Hashtable hashtable) {
+      sprxqm sprxqm = new sprxqm(" ");
+      Enumeration enumeration = hashtable.keys();
+
+      while (enumeration.hasMoreElements()) {
+         Integer integer = (Integer)enumeration.nextElement();
+         if (this.spr_u233B__u21C6_/* $VF was: spr⌻⇆ */(integer)) {
+            sprxqm.spr_u2518__uFEFF__u2014_/* $VF was: spr┘﻿— */((String)hashtable.get(integer));
+         }
+      }
+
+      return sprxqm.toString();
+   }
 }
-

@@ -1,7 +1,5 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
+
 
 import com.spire.presentation.packages.sprbgp;
 import com.spire.presentation.packages.sprlc;
@@ -10,53 +8,89 @@ import com.spire.presentation.packages.sprnjd;
 import com.spire.presentation.packages.sprnld;
 import com.spire.presentation.packages.sprt;
 import com.spire.presentation.packages.sprxsb;
+public class sproeda extends sprxsb {
+   private sprlc spr_u2031_;
 
-public class sproeda
-extends sprxsb {
-    private sprlc cfr_renamed_4;
+   @Override
+   public sprt spr_u257D__u2030_/* $VF was: spr╽‰ */(int i) {
+      return this.spr_u2122__u2031_/* $VF was: spr™‱ */(i);
+   }
 
-    @Override
-    public sprt cfr_renamed_1523(int arg0) {
-        return this.cfr_renamed_249(arg0);
-    }
+   @Override
+   public sprt spr_u2122__u2031_/* $VF was: spr™‱ */(int i) {
+      if ((i = i / 8) > this.spr_u2031_.spr_u2522__uFEFF__u2014_/* $VF was: spr┢﻿— */()) {
+         throw new IllegalArgumentException(
+            new StringBuilder()
+               .insert(0, sprmrg.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u000bn&(<//j&j:n<jhnhk-}!y-khd-vh"))
+               .append(i)
+               .append(sprbgp.spr_u2156__u201C_/* $VF was: spr⅖“ */("l 56)1l.#,+l"))
+               .toString()
+         );
+      }
 
-    @Override
-    public sprt cfr_renamed_249(int arg0) {
-        if ((arg0 /= 8) > this.cfr_renamed_4.cfr_renamed_1218()) {
-            throw new IllegalArgumentException(new StringBuilder().insert(0, sprmrg.cfr_renamed_9("\u000bn&(<//j&j:n<jhnhk-}!y-khd-vh")).append(arg0).append(sprbgp.cfr_renamed_9("l 56)1l.#,+l")).toString());
-        }
-        byte[] byArray = this.cfr_renamed_3506();
-        return new sprnld(byArray, 0, arg0);
-    }
+      byte[] abyte = this.spr_u25CF__u2446_/* $VF was: spr●⑆ */();
+      return new sprnld(abyte, 0, i);
+   }
 
-    public sproeda(sprlc sprlc2) {
-        this.cfr_renamed_4 = sprlc2;
-    }
+   public sproeda(sprlc sprlc) {
+      this.spr_u2031_ = sprlc;
+   }
 
-    private /* synthetic */ byte[] cfr_renamed_3506() {
-        sproeda sproeda2 = this;
-        byte[] byArray = new byte[sproeda2.cfr_renamed_4.cfr_renamed_1218()];
-        sproeda2.cfr_renamed_4.cfr_renamed_1197(this.cfr_renamed_2, 0, this.cfr_renamed_2.length);
-        sproeda sproeda3 = this;
-        sproeda3.cfr_renamed_4.cfr_renamed_1197(sproeda3.cfr_renamed_3, 0, this.cfr_renamed_3.length);
-        this.cfr_renamed_4.cfr_renamed_1219(byArray, 0);
-        int n = 1;
-        int n2 = n;
-        while (n2 < this.cfr_renamed_4) {
-            this.cfr_renamed_4.cfr_renamed_1197(byArray, 0, byArray.length);
-            this.cfr_renamed_4.cfr_renamed_1219(byArray, 0);
-            n2 = ++n;
-        }
-        return byArray;
-    }
+   @Override
+   public sprt spr_u222F__u2030_/* $VF was: spr∯‰ */(int i, int j) {
+      i /= 8;
+      j /= 8;
+      if (i + j > this.spr_u2031_.spr_u2522__uFEFF__u2014_/* $VF was: spr┢﻿— */()) {
+         throw new IllegalArgumentException(
+            new StringBuilder()
+               .insert(0, sprmrg.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u000bn&(<//j&j:n<jhnhk-}!y-khd-vh"))
+               .append(i + j)
+               .append(sprbgp.spr_u2156__u201C_/* $VF was: spr⅖“ */("l 56)1l.#,+l"))
+               .toString()
+         );
+      }
 
-    @Override
-    public sprt cfr_renamed_1518(int arg0, int arg1) {
-        if ((arg0 /= 8) + (arg1 /= 8) > this.cfr_renamed_4.cfr_renamed_1218()) {
-            throw new IllegalArgumentException(new StringBuilder().insert(0, sprmrg.cfr_renamed_9("\u000bn&(<//j&j:n<jhnhk-}!y-khd-vh")).append(arg0 + arg1).append(sprbgp.cfr_renamed_9("l 56)1l.#,+l")).toString());
-        }
-        byte[] byArray = this.cfr_renamed_3506();
-        return new sprnjd(new sprnld(byArray, 0, arg0), byArray, arg0, arg1);
-    }
+      byte[] abyte = this.spr_u25CF__u2446_/* $VF was: spr●⑆ */();
+      return new sprnjd(new sprnld(abyte, 0, i), abyte, i, j);
+   }
+
+   private byte[] spr_u25CF__u2446_() {
+      com.spire.presentation.packages.sprlc recoveredValue0 = ((com.spire.presentation.packages.sproeda)(this)).spr_u2031_;
+      int recoveredValue1 = ((com.spire.presentation.packages.sprlc)(recoveredValue0)).spr_u2522__uFEFF__u2014_();
+      byte[] recoveredValue2 = new byte[recoveredValue1];
+      byte[] recoveredValue3 = recoveredValue2;
+      com.spire.presentation.packages.sprlc recoveredValue4 = ((com.spire.presentation.packages.sproeda)(this)).spr_u2031_;
+      byte[] recoveredValue5 = ((com.spire.presentation.packages.sprxsb)(this)).spr_u203C_;
+      byte[] recoveredValue6 = ((com.spire.presentation.packages.sprxsb)(this)).spr_u203C_;
+      int recoveredValue7 = recoveredValue6.length;
+      ((com.spire.presentation.packages.sprlc)(recoveredValue4)).spr_u2449_((byte[])(recoveredValue5), (int)(0), (int)(recoveredValue7));
+      com.spire.presentation.packages.sprlc recoveredValue8 = ((com.spire.presentation.packages.sproeda)(this)).spr_u2031_;
+      byte[] recoveredValue9 = ((com.spire.presentation.packages.sprxsb)(this)).spr_u201D_;
+      byte[] recoveredValue10 = ((com.spire.presentation.packages.sprxsb)(this)).spr_u201D_;
+      int recoveredValue11 = recoveredValue10.length;
+      ((com.spire.presentation.packages.sprlc)(recoveredValue8)).spr_u2449_((byte[])(recoveredValue9), (int)(0), (int)(recoveredValue11));
+      com.spire.presentation.packages.sprlc recoveredValue12 = ((com.spire.presentation.packages.sproeda)(this)).spr_u2031_;
+      int recoveredValue13 = ((com.spire.presentation.packages.sprlc)(recoveredValue12)).spr_u257E_((byte[])(recoveredValue3), (int)(0));
+      int recoveredValue14 = 1;
+      int recoveredValue15 = (int)(recoveredValue14);
+      int recoveredValue16 = (int)(recoveredValue14);
+      looprecoveredValue17: while (true) {
+         int recoveredValue18 = ((com.spire.presentation.packages.sprxsb)(this)).spr_u2031_;
+         if (recoveredValue16 >= recoveredValue18) {
+            return (byte[])(recoveredValue3);
+         } else {
+            com.spire.presentation.packages.sprlc recoveredValue19 = ((com.spire.presentation.packages.sproeda)(this)).spr_u2031_;
+            int recoveredValue20 = recoveredValue3.length;
+            ((com.spire.presentation.packages.sprlc)(recoveredValue19)).spr_u2449_((byte[])(recoveredValue3), (int)(0), (int)(recoveredValue20));
+            com.spire.presentation.packages.sprlc recoveredValue21 = ((com.spire.presentation.packages.sproeda)(this)).spr_u2031_;
+            int recoveredValue22 = recoveredValue15 + (1);
+            int recoveredValue23 = ((com.spire.presentation.packages.sprlc)(recoveredValue21)).spr_u257E_((byte[])(recoveredValue3), (int)(0));
+            int recoveredValue24 = (int)(recoveredValue22);
+            int recoveredValue25 = (int)(recoveredValue22);
+            recoveredValue15 = recoveredValue24;
+            recoveredValue16 = recoveredValue25;
+            continue looprecoveredValue17;
+         }
+      }
+   }
 }
-

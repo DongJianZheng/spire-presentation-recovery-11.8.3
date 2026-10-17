@@ -1,17 +1,5 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprcom;
-import com.spire.presentation.packages.sprdmo;
-import com.spire.presentation.packages.sprjv;
-import com.spire.presentation.packages.sprkif;
-import com.spire.presentation.packages.sprlem;
-import com.spire.presentation.packages.sprpjf;
-import com.spire.presentation.packages.sprpqf;
-import com.spire.presentation.packages.sprvhm;
-import com.spire.presentation.packages.sprxgi;
 import java.io.IOException;
 import java.security.InvalidKeyException;
 import java.security.Key;
@@ -24,54 +12,65 @@ import java.security.spec.X509EncodedKeySpec;
 import java.util.HashSet;
 import java.util.Set;
 
-public class sprbkf
-extends sprpqf {
-    private static final Set<sprlem> cfr_renamed_4 = new HashSet<sprlem>();
+public class sprbkf extends sprpqf {
+   private static final Set<sprlem> spr_u2031_ = new HashSet<>();
 
-    public sprbkf() {
-        super(cfr_renamed_4);
-    }
+   public sprbkf() {
+      super(spr_u2031_);
+   }
 
-    @Override
-    public final Key engineTranslateKey(Key arg0) throws InvalidKeyException {
-        if (arg0 instanceof sprpjf || arg0 instanceof sprkif) {
-            return arg0;
-        }
-        throw new InvalidKeyException(sprxgi.cfr_renamed_9("mGK\\HYW[LL\\\tSLA\tLPHL"));
-    }
+   @Override
+   public final Key engineTranslateKey(Key key) throws InvalidKeyException {
+      if (!(key instanceof sprpjf) && !(key instanceof sprkif)) {
+         throw new InvalidKeyException(sprxgi.spr_u2156__u201C_/* $VF was: spr⅖“ */("mGK\\HYW[LL\\\tSLA\tLPHL"));
+      } else {
+         return key;
+      }
+   }
 
-    @Override
-    public PrivateKey cfr_renamed_5653(sprcom arg0) throws IOException {
-        return new sprpjf(arg0);
-    }
+   @Override
+   public PrivateKey spr_u2327__uFEFF__u2014_/* $VF was: spr⌧﻿— */(sprcom sprcom) throws IOException {
+      return new sprpjf(sprcom);
+   }
 
-    public final KeySpec engineGetKeySpec(Key arg0, Class arg1) throws InvalidKeySpecException {
-        if (arg0 instanceof sprpjf) {
-            if (PKCS8EncodedKeySpec.class.isAssignableFrom(arg1)) {
-                return new PKCS8EncodedKeySpec(arg0.getEncoded());
-            }
-        } else if (arg0 instanceof sprkif) {
-            if (X509EncodedKeySpec.class.isAssignableFrom(arg1)) {
-                return new X509EncodedKeySpec(arg0.getEncoded());
-            }
-        } else {
-            throw new InvalidKeySpecException(new StringBuilder().insert(0, sprdmo.cfr_renamed_9("\"S\u0004H\u0007M\u0018O\u0003X\u0013\u001d\u001cX\u000e\u001d\u0003D\u0007XM\u001d")).append(arg0.getClass()).append(".").toString());
-        }
-        throw new InvalidKeySpecException(new StringBuilder().insert(0, sprxgi.cfr_renamed_9("|VBVFOG\u0018B]P\u0018ZHL[@^@[HL@WG\u0002\t")).append(arg1).append(".").toString());
-    }
+   @Override
+   public final KeySpec engineGetKeySpec(Key key, Class oclass) throws InvalidKeySpecException {
+      if (key instanceof sprpjf) {
+         if (PKCS8EncodedKeySpec.class.isAssignableFrom(oclass)) {
+            return new PKCS8EncodedKeySpec(key.getEncoded());
+         }
+      } else {
+         if (!(key instanceof sprkif)) {
+            throw new InvalidKeySpecException(
+               new StringBuilder()
+                  .insert(0, sprdmo.spr_u2156__u201C_/* $VF was: spr⅖“ */("\"S\u0004H\u0007M\u0018O\u0003X\u0013\u001d\u001cX\u000e\u001d\u0003D\u0007XM\u001d"))
+                  .append(key.getClass())
+                  .append(".")
+                  .toString()
+            );
+         }
 
-    public sprbkf(sprlem arg0) {
-        super(arg0);
-    }
+         if (X509EncodedKeySpec.class.isAssignableFrom(oclass)) {
+            return new X509EncodedKeySpec(key.getEncoded());
+         }
+      }
 
-    static {
-        cfr_renamed_4.add(sprjv.cfr_renamed_3034);
-        cfr_renamed_4.add(sprjv.cfr_renamed_723);
-    }
+      throw new InvalidKeySpecException(
+         new StringBuilder().insert(0, sprxgi.spr_u2156__u201C_/* $VF was: spr⅖“ */("|VBVFOG\u0018B]P\u0018ZHL[@^@[HL@WG\u0002\t")).append(oclass).append(".").toString()
+      );
+   }
 
-    @Override
-    public PublicKey cfr_renamed_3215(sprvhm arg0) throws IOException {
-        return new sprkif(arg0);
-    }
+   public sprbkf(sprlem sprlem) {
+      super(sprlem);
+   }
+
+   static {
+      spr_u2031_.add(sprjv.spr_u258F_);
+      spr_u2031_.add(sprjv.spr_u21A0_);
+   }
+
+   @Override
+   public PublicKey spr_u203C__uFEFF__u2014_/* $VF was: spr‼﻿— */(sprvhm sprvhm) throws IOException {
+      return new sprkif(sprvhm);
+   }
 }
-

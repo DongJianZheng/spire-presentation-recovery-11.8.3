@@ -1,22 +1,12 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprer;
-import com.spire.presentation.packages.sprru;
-import com.spire.presentation.packages.sprtea;
-import com.spire.presentation.packages.spryx;
-
 @sprtea
-public interface sprzp
-extends sprer {
-    public spryx cfr_renamed_12606();
+public interface sprzp extends sprer {
+   spryx spr_u2121__uFEFF__u2014_/* $VF was: spr℡﻿— */();
 
-    public float cfr_renamed_1942();
+   float spr_u222B__u00AC_/* $VF was: spr∫¬ */();
 
-    public void cfr_renamed_12572(float var1);
+   void spr_u2339__u00AC_/* $VF was: spr⌹¬ */(float f);
 
-    public void cfr_renamed_12605(sprru var1, float var2, float var3);
+   void spr_u203C__u00AC_/* $VF was: spr‼¬ */(sprru sprru, float f, float f1);
 }
-

@@ -1,60 +1,44 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprkjo;
-import com.spire.presentation.packages.sprmgo;
-import com.spire.presentation.packages.sprraia;
-import com.spire.presentation.packages.sprriia;
-import com.spire.presentation.packages.sprtea;
-
 @sprtea
-public class sprzjo
-extends sprmgo {
-    private sprkjo cfr_renamed_4;
+public class sprzjo extends sprmgo {
+   private sprkjo spr_u2031_;
 
-    @sprtea
-    public static sprzjo cfr_renamed_141(String arg0) {
-        if (sprriia.cfr_renamed_15321(arg0, null) || sprraia.cfr_renamed_12806(arg0).length() == 0) {
-            return null;
-        }
-        return new sprzjo(sprkjo.cfr_renamed_141(sprraia.cfr_renamed_12806(arg0)));
-    }
+   @sprtea
+   public static sprzjo spr_u2544__u201C_/* $VF was: spr╄“ */(String s) {
+      return !sprriia.spr_u250F__u2242__uFEFF__u2014_/* $VF was: spr┏≂﻿— */(s, null) && sprraia.spr_u2542__u222B__uFEFF__u2014_/* $VF was: spr╂∫﻿— */(s).length() != 0
+         ? new sprzjo(sprkjo.spr_u2544__u201C_/* $VF was: spr╄“ */(sprraia.spr_u2542__u222B__uFEFF__u2014_/* $VF was: spr╂∫﻿— */(s)))
+         : null;
+   }
 
-    @sprtea
-    public static sprzjo cfr_renamed_15774(Long arg0) {
-        return new sprzjo(new sprkjo(arg0));
-    }
+   @sprtea
+   public static sprzjo spr_u250D__u250F_/* $VF was: spr┍┏ */(Long olong) {
+      return new sprzjo(new sprkjo(olong));
+   }
 
-    public String toString() {
-        return this.cfr_renamed_4.toString();
-    }
+   @Override
+   public String toString() {
+      return this.spr_u2031_.toString();
+   }
 
-    @sprtea
-    public sprzjo cfr_renamed_15775(sprkjo arg0) {
-        this.cfr_renamed_4 = arg0;
-        return this;
-    }
+   @sprtea
+   public sprzjo spr_u2103__u2512_/* $VF was: spr℃┒ */(sprkjo sprkjo) {
+      this.spr_u2031_ = sprkjo;
+      return this;
+   }
 
-    @sprtea
-    public sprkjo cfr_renamed_15755() {
-        return this.cfr_renamed_4;
-    }
+   @sprtea
+   public sprkjo spr_u2535__u2512_/* $VF was: spr┵┒ */() {
+      return this.spr_u2031_;
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    @sprtea
-    public sprzjo(long l) {
-        void arg0;
-        sprzjo sprzjo2 = this;
-        sprzjo2.cfr_renamed_4 = new sprkjo((long)arg0);
-    }
+   @sprtea
+   public sprzjo(long i) {
+      this.spr_u2031_ = new sprkjo(i);
+   }
 
-    @sprtea
-    public sprzjo(sprkjo sprkjo2) {
-        this.cfr_renamed_4 = sprkjo2;
-    }
+   @sprtea
+   public sprzjo(sprkjo sprkjo) {
+      this.spr_u2031_ = sprkjo;
+   }
 }
-

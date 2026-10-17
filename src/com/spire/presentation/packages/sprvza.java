@@ -1,21 +1,15 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.spreya;
-import com.spire.presentation.packages.sprhxa;
 import java.security.Key;
 
 public class sprvza {
-    public static byte[] cfr_renamed_1577(spreya arg0) {
-        if (arg0.cfr_renamed_1536() instanceof Key) {
-            return ((Key)arg0.cfr_renamed_1536()).getEncoded();
-        }
-        if (arg0.cfr_renamed_1536() instanceof byte[]) {
-            return (byte[])arg0.cfr_renamed_1536();
-        }
-        throw new IllegalArgumentException(sprhxa.cfr_renamed_9("B\u0014\\\u0014X\rYZP\u001fY\u001fE\u0013TZ\\\u001fNZC\u0003G\u001f"));
-    }
+   public static byte[] spr_u2514__u203B_/* $VF was: spr└※ */(spreya spreya) {
+      if (spreya.spr_u2046__u203B_/* $VF was: spr⁆※ */() instanceof Key) {
+         return ((Key)spreya.spr_u2046__u203B_/* $VF was: spr⁆※ */()).getEncoded();
+      } else if (spreya.spr_u2046__u203B_/* $VF was: spr⁆※ */() instanceof byte[]) {
+         return (byte[])spreya.spr_u2046__u203B_/* $VF was: spr⁆※ */();
+      } else {
+         throw new IllegalArgumentException(sprhxa.spr_u2156__u201C_/* $VF was: spr⅖“ */("B\u0014\\\u0014X\rYZP\u001fY\u001fE\u0013TZ\\\u001fNZC\u0003G\u001f"));
+      }
+   }
 }
-

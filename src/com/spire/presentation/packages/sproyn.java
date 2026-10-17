@@ -1,30 +1,22 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
-
-import com.spire.presentation.packages.sprdsp;
-import com.spire.presentation.packages.sprhtn;
-import com.spire.presentation.packages.sprtea;
 
 @sprtea
 public class sproyn {
-    private sprdsp cfr_renamed_4 = new sprdsp();
+   private sprdsp spr_u2031_ = new sprdsp();
 
-    public void cfr_renamed_14571(int arg0, int arg1) {
-        this.cfr_renamed_4.cfr_renamed_13414(arg0, new sprhtn(1, arg1, 0));
-    }
+   public void spr_u2556__u2511_/* $VF was: spr╖┑ */(int i, int j) {
+      this.spr_u2031_.spr_u222B__u2514_/* $VF was: spr∫└ */(i, new sprhtn(1, j, 0));
+   }
 
-    public sproyn() {
-        this.cfr_renamed_4.cfr_renamed_13414(0, new sprhtn(0, 0, 65535));
-    }
+   public sproyn() {
+      this.spr_u2031_.spr_u222B__u2514_/* $VF was: spr∫└ */(0, new sprhtn(0, 0, 65535));
+   }
 
-    public sprdsp cfr_renamed_8434() {
-        return this.cfr_renamed_4;
-    }
+   public sprdsp spr_u2510__u2013_/* $VF was: spr┐– */() {
+      return this.spr_u2031_;
+   }
 
-    public void cfr_renamed_14555(int arg0, int arg1, int arg2) {
-        this.cfr_renamed_4.cfr_renamed_13414(arg0, new sprhtn(2, arg1, arg2));
-    }
+   public void spr_u2520__u250D_/* $VF was: spr┠┍ */(int i, int j, int k) {
+      this.spr_u2031_.spr_u222B__u2514_/* $VF was: spr∫└ */(i, new sprhtn(2, j, k));
+   }
 }
-

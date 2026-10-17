@@ -1,79 +1,50 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprdhl;
-import com.spire.presentation.packages.sprdul;
-import com.spire.presentation.packages.sprjrl;
-import com.spire.presentation.packages.sprlem;
-import com.spire.presentation.packages.sprlyl;
-import com.spire.presentation.packages.sprpfl;
-import com.spire.presentation.packages.sprqhl;
-import com.spire.presentation.packages.sprsf;
 import java.security.AlgorithmParameters;
 import java.security.Provider;
 import java.security.SecureRandom;
 
 public class sprydl {
-    private final int cfr_renamed_0;
-    private sprdul cfr_renamed_1;
-    private final sprlem cfr_renamed_2;
-    private AlgorithmParameters cfr_renamed_3;
-    private SecureRandom cfr_renamed_4;
+   private final int spr_u2020_;
+   private sprdul spr_u2026_ = new sprdul(new sprjrl());
+   private final sprlem spr_u203C_;
+   private AlgorithmParameters spr_u201D_;
+   private SecureRandom spr_u2031_;
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprydl cfr_renamed_1498(Provider provider) {
-        void arg0;
-        this.cfr_renamed_1 = new sprdul(new sprdhl((Provider)arg0));
-        return this;
-    }
+   public sprydl spr_u3180__u2042_/* $VF was: sprㆀ⁂ */(Provider provider) {
+      this.spr_u2026_ = new sprdul(new sprdhl(provider));
+      return this;
+   }
 
-    public sprydl(sprlem arg0) {
-        this(arg0, -1);
-    }
+   public sprydl(sprlem sprlem) {
+      this(sprlem, -1);
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprydl cfr_renamed_1499(String string) {
-        void arg0;
-        this.cfr_renamed_1 = new sprdul(new sprpfl((String)arg0));
-        return this;
-    }
+   public sprydl spr_u253B__u2042_/* $VF was: spr┻⁂ */(String s) {
+      this.spr_u2026_ = new sprdul(new sprpfl(s));
+      return this;
+   }
 
-    public sprydl cfr_renamed_10725(AlgorithmParameters arg0) {
-        this.cfr_renamed_3 = arg0;
-        return this;
-    }
+   public sprydl spr_u215C__u244A_/* $VF was: spr⅜⑊ */(AlgorithmParameters algorithmparameters) {
+      this.spr_u201D_ = algorithmparameters;
+      return this;
+   }
 
-    public static /* synthetic */ sprdul cfr_renamed_10726(sprydl arg0) {
-        return arg0.cfr_renamed_1;
-    }
+   public sprsf spr_u2535__u2013_/* $VF was: spr┵– */() throws sprlyl {
+      return new sprqhl(this, this.spr_u203C_, this.spr_u2020_, this.spr_u201D_, this.spr_u2031_);
+   }
 
-    public sprsf cfr_renamed_1451() throws sprlyl {
-        sprydl sprydl2 = this;
-        sprydl sprydl3 = this;
-        return new sprqhl(sprydl3, sprydl2.cfr_renamed_2, sprydl2.cfr_renamed_0, sprydl3.cfr_renamed_3, this.cfr_renamed_4);
-    }
+   public sprydl(sprlem sprlem, int i) {
+      this.spr_u203C_ = sprlem;
+      this.spr_u2020_ = i;
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprydl(sprlem sprlem2, int n) {
-        void arg0;
-        sprydl sprydl2 = this;
-        sprydl sprydl3 = this;
-        sprydl3.cfr_renamed_1 = new sprdul(new sprjrl());
-        sprydl2.cfr_renamed_2 = arg0;
-        sprydl2.cfr_renamed_0 = n;
-    }
+   public sprydl spr_u2159__u2042_/* $VF was: spr⅙⁂ */(SecureRandom securerandom) {
+      this.spr_u2031_ = securerandom;
+      return this;
+   }
 
-    public sprydl cfr_renamed_1555(SecureRandom arg0) {
-        this.cfr_renamed_4 = arg0;
-        return this;
-    }
+   public static sprdul spr_u2578__u246B_(sprydl arg0) {
+      return arg0.spr_u2026_;
+   }
 }
-

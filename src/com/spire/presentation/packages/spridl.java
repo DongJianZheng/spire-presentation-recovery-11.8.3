@@ -1,43 +1,30 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprgil;
-import com.spire.presentation.packages.sprihg;
-import com.spire.presentation.packages.sprplm;
 import java.security.Provider;
 import java.security.SecureRandom;
 import javax.crypto.SecretKey;
 
-public class spridl
-extends sprgil {
-    public spridl cfr_renamed_1555(SecureRandom arg0) {
-        ((sprihg)this.cfr_renamed_4).cfr_renamed_1555(arg0);
-        return this;
-    }
+public class spridl extends sprgil {
+   public spridl spr_u2159__u2042_/* $VF was: spr⅙⁂ */(SecureRandom securerandom) {
+      ((sprihg)this.spr_u2031_).spr_u2159__u2042_/* $VF was: spr⅙⁂ */(securerandom);
+      return this;
+   }
 
-    public spridl(sprplm arg0, SecretKey arg1) {
-        super(arg0, new sprihg(arg1));
-    }
+   public spridl(sprplm sprplm, SecretKey secretkey) {
+      super(sprplm, new sprihg(secretkey));
+   }
 
-    public spridl cfr_renamed_1498(Provider arg0) {
-        ((sprihg)this.cfr_renamed_4).cfr_renamed_1498(arg0);
-        return this;
-    }
+   public spridl spr_u3180__u2042_/* $VF was: sprㆀ⁂ */(Provider provider) {
+      ((sprihg)this.spr_u2031_).spr_u3180__u2042_/* $VF was: sprㆀ⁂ */(provider);
+      return this;
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public spridl(byte[] byArray, SecretKey secretKey) {
-        this(new sprplm((byte[])arg0, null, null), (SecretKey)arg1);
-        void arg1;
-        void arg0;
-    }
+   public spridl(byte[] abyte, SecretKey secretkey) {
+      this(new sprplm(abyte, null, null), secretkey);
+   }
 
-    public spridl cfr_renamed_1499(String arg0) {
-        ((sprihg)this.cfr_renamed_4).cfr_renamed_1499(arg0);
-        return this;
-    }
+   public spridl spr_u253B__u2042_/* $VF was: spr┻⁂ */(String s) {
+      ((sprihg)this.spr_u2031_).spr_u253B__u2042_/* $VF was: spr┻⁂ */(s);
+      return this;
+   }
 }
-

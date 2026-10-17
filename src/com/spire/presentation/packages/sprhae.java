@@ -1,23 +1,15 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprcje;
-import com.spire.presentation.packages.sprgle;
-import com.spire.presentation.packages.sprvva;
 import java.io.FileInputStream;
 
 public class sprhae {
-    public static void main(String[] arg0) throws Exception {
-        FileInputStream fileInputStream = new FileInputStream(arg0[0]);
-        sprgle sprgle2 = new sprgle(fileInputStream);
-        sprvva sprvva2 = null;
-        sprgle sprgle3 = sprgle2;
-        while ((sprvva2 = sprgle3.cfr_renamed_24()) != null) {
-            System.out.println(sprcje.cfr_renamed_2138(sprvva2));
-            sprgle3 = sprgle2;
-        }
-    }
-}
+   public static void main(String[] astring) throws Exception {
+      FileInputStream fileinputstream = new FileInputStream(astring[0]);
+      sprgle sprglex = new sprgle(fileinputstream);
+      Object object = null;
 
+      for (sprgle sprglex__local11_19 = sprglex; (object = sprglex__local11_19.spr_u2500__uFEFF__u2014_/* $VF was: spr─﻿— */()) != null; sprglex__local11_19 = sprglex__local11_19) {
+         System.out.println(sprcje.spr_u251D__u21C7_/* $VF was: spr┝⇇ */(object));
+      }
+   }
+}

@@ -1,19 +1,13 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprlem;
-
 public abstract class sprdfk {
-    private final sprlem cfr_renamed_4;
+   private final sprlem spr_u2031_;
 
-    public sprlem cfr_renamed_593() {
-        return this.cfr_renamed_4;
-    }
+   public sprlem spr_u250F_/* $VF was: spr┏ */() {
+      return this.spr_u2031_;
+   }
 
-    public sprdfk(sprlem sprlem2) {
-        this.cfr_renamed_4 = sprlem2;
-    }
+   public sprdfk(sprlem sprlem) {
+      this.spr_u2031_ = sprlem;
+   }
 }
-

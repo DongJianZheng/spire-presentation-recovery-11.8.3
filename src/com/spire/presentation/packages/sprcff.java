@@ -3,8 +3,11 @@
  */
 package com.spire.presentation.packages;
 
+/*
+ * Illegal identifiers - consider using --renameillegalidents true
+ */
 public class sprcff {
-    public static String cfr_renamed_9(String s) {
+    public static String spr_u2156__u201C_(String s) {
         int n = s.length();
         int n2 = n - 1;
         char[] cArray = new char[n];
@@ -23,13 +26,13 @@ public class sprcff {
         return new String(cArray);
     }
 
-    private static /* synthetic */ boolean cfr_renamed_5192(String string) {
-        String arg0;
-        String string2 = arg0;
-        return sprcff.cfr_renamed_5193(string2, 0, string2.length(), 10, 3, false, 1, 128);
-    }
+    private static boolean spr_u253F__u222C_(java.lang.String arg0) {
+      int recoveredValue0 = ((java.lang.String)(arg0)).length();
+      boolean recoveredValue1 = com.spire.presentation.packages.sprcff.spr_u222C__u222C_((java.lang.String)(arg0), (int)(0), (int)(recoveredValue0), (int)(10), (int)(3), (boolean)(((0 & 1) != 0)), (int)(1), (int)(128));
+      return recoveredValue1;
+   }
 
-    public static boolean cfr_renamed_467(String arg0) {
+    public static boolean spr_u258E__u201D_(String arg0) {
         int n;
         int n2 = arg0.length();
         if (n2 < 7 || n2 > 15) {
@@ -40,16 +43,16 @@ public class sprcff {
         while (n4 < 3) {
             String string = arg0;
             int n5 = string.indexOf(46, n3);
-            if (!sprcff.cfr_renamed_5193(string, n3, n5, 10, 3, true, 0, 255)) {
+            if (!sprcff.spr_u222C__u222C_(string, n3, n5, 10, 3, true, 0, 255)) {
                 return false;
             }
             n3 = n5 + 1;
             n4 = ++n;
         }
-        return sprcff.cfr_renamed_5193(arg0, n3, n2, 10, 3, true, 0, 255);
+        return sprcff.spr_u222C__u222C_(arg0, n3, n2, 10, 3, true, 0, 255);
     }
 
-    public static boolean cfr_renamed_465(String arg0) {
+    public static boolean spr_u233C__u201D_(String arg0) {
         int n = arg0.indexOf("/");
         if (n < 1) {
             return false;
@@ -57,10 +60,10 @@ public class sprcff {
         String string = arg0;
         String string2 = string.substring(0, n);
         String string3 = string.substring(n + 1);
-        return sprcff.cfr_renamed_466(string2) && (sprcff.cfr_renamed_466(string3) || sprcff.cfr_renamed_5192(string3));
+        return sprcff.spr_u233A__u201D_(string2) && (sprcff.spr_u233A__u201D_(string3) || sprcff.spr_u253F__u222C_(string3));
     }
 
-    public static boolean cfr_renamed_464(String arg0) {
+    public static boolean spr_u2023__u2021_(String arg0) {
         int n = arg0.indexOf("/");
         if (n < 1) {
             return false;
@@ -68,20 +71,20 @@ public class sprcff {
         String string = arg0;
         String string2 = string.substring(0, n);
         String string3 = string.substring(n + 1);
-        return sprcff.cfr_renamed_467(string2) && (sprcff.cfr_renamed_467(string3) || sprcff.cfr_renamed_5194(string3));
+        return sprcff.spr_u258E__u201D_(string2) && (sprcff.spr_u258E__u201D_(string3) || sprcff.spr_u2021__u222D_(string3));
     }
 
-    public static boolean cfr_renamed_469(String arg0) {
-        return sprcff.cfr_renamed_467(arg0) || sprcff.cfr_renamed_466(arg0);
+    public static boolean spr_u25A2__u201D_(String arg0) {
+        return sprcff.spr_u258E__u201D_(arg0) || sprcff.spr_u233A__u201D_(arg0);
     }
 
-    private static /* synthetic */ boolean cfr_renamed_5194(String string) {
-        String arg0;
-        String string2 = arg0;
-        return sprcff.cfr_renamed_5193(string2, 0, string2.length(), 10, 2, 0 != 0, 0, 32);
-    }
+    private static boolean spr_u2021__u222D_(java.lang.String arg0) {
+      int recoveredValue0 = ((java.lang.String)(arg0)).length();
+      boolean recoveredValue1 = com.spire.presentation.packages.sprcff.spr_u222C__u222C_((java.lang.String)(arg0), (int)(0), (int)(recoveredValue0), (int)(10), (int)(2), (boolean)(((0 & 1) != 0)), (int)(0), (int)(32));
+      return recoveredValue1;
+   }
 
-    public static boolean cfr_renamed_466(String arg0) {
+    public static boolean spr_u233A__u201D_(String arg0) {
         int n;
         int n2;
         if (arg0.length() == 0) {
@@ -105,10 +108,10 @@ public class sprcff {
                     if (++n3 == 8) {
                         return false;
                     }
-                    if (!sprcff.cfr_renamed_467(string2)) {
+                    if (!sprcff.spr_u258E__u201D_(string2)) {
                         return false;
                     }
-                } else if (!sprcff.cfr_renamed_5193(string, n2, n, 16, 4, true, 0, 65535)) {
+                } else if (!sprcff.spr_u222C__u222C_(string, n2, n, 16, 4, true, 0, 65535)) {
                     return false;
                 }
             } else {
@@ -123,11 +126,11 @@ public class sprcff {
         return n3 == 8 || bl;
     }
 
-    public static boolean cfr_renamed_463(String arg0) {
-        return sprcff.cfr_renamed_464(arg0) || sprcff.cfr_renamed_465(arg0);
+    public static boolean spr_u2446__u201D_(String arg0) {
+        return sprcff.spr_u2023__u2021_(arg0) || sprcff.spr_u233C__u201D_(arg0);
     }
 
-    private static /* synthetic */ boolean cfr_renamed_5193(String arg0, int arg1, int arg2, int arg3, int arg4, boolean arg5, int arg6, int arg7) {
+    private static /* synthetic */ boolean spr_u222C__u222C_(String arg0, int arg1, int arg2, int arg3, int arg4, boolean arg5, int arg6, int arg7) {
         int n;
         boolean bl;
         boolean bl2;

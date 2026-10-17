@@ -5,19 +5,19 @@ package com.spire.presentation.packages;
 
 public class sprrrd
 extends Exception {
-    private final Exception cfr_renamed_4;
+    private final Exception spr_u2031_;
 
     public sprrrd(String string, Exception exception) {
         super(string);
-        this.cfr_renamed_4 = exception;
+        this.spr_u2031_ = exception;
     }
 
     @Override
     public Throwable getCause() {
-        return this.cfr_renamed_4;
+        return this.spr_u2031_;
     }
 
-    public static String cfr_renamed_9(String s) {
+    public static String spr_u2156__u201C_(String s) {
         int n = s.length();
         int n2 = n - 1;
         char[] cArray = new char[n];

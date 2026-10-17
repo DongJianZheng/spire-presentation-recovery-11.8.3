@@ -1,103 +1,120 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.spratc;
-import com.spire.presentation.packages.sprbne;
-import com.spire.presentation.packages.sprgle;
-import com.spire.presentation.packages.sprsvy;
-import com.spire.presentation.packages.sprvva;
-import com.spire.presentation.packages.spryqa;
 import java.io.IOException;
 import java.io.InputStream;
 
 public class sprjmb {
-    private final String cfr_renamed_1;
-    private final String cfr_renamed_2;
-    private final String cfr_renamed_3;
-    private final String cfr_renamed_4;
+   private final String spr_u2026_;
+   private final String spr_u203C_;
+   private final String spr_u201D_;
+   private final String spr_u2031_;
 
-    public sprjmb(String arg0) {
-        sprjmb sprjmb2 = this;
-        this.cfr_renamed_2 = "-----BEGIN " + arg0 + "-----";
-        sprjmb2.cfr_renamed_3 = new StringBuilder().insert(0, spratc.cfr_renamed_9("LqLqL\u001e$\u001b(\u0012A\u0004TlX|")).append(arg0).append("-----").toString();
-        this.cfr_renamed_4 = new StringBuilder().insert(0, "-----END ").append(arg0).append("-----").toString();
-        this.cfr_renamed_1 = new StringBuilder().insert(0, sprsvy.cfr_renamed_9("Y\u0011Y\u0011Yy:xTdA\fM\u001c")).append(arg0).append("-----").toString();
-    }
+   public sprjmb(String s) {
+      this.spr_u203C_ = "-----BEGIN " + s + "-----";
+      this.spr_u201D_ = new StringBuilder().insert(0, spratc.spr_u2156__u201C_/* $VF was: spr⅖“ */("LqLqL\u001e$\u001b(\u0012A\u0004TlX|")).append(s).append("-----").toString();
+      this.spr_u2031_ = new StringBuilder().insert(0, "-----END ").append(s).append("-----").toString();
+      this.spr_u2026_ = new StringBuilder().insert(0, sprsvy.spr_u2156__u201C_/* $VF was: spr⅖“ */("Y\u0011Y\u0011Yy:xTdA\fM\u001c")).append(s).append("-----").toString();
+   }
 
-    public static String cfr_renamed_9(String s) {
-        int n = s.length();
-        int n2 = n - 1;
-        char[] cArray = new char[n];
-        int n3 = (2 ^ 5) << 4 ^ (2 << 2 ^ 1);
-        int cfr_ignored_0 = (3 ^ 5) << 4 ^ (3 ^ 5) << 1;
-        int n4 = n2;
-        int n5 = (3 ^ 5) << 4 ^ 2 << 1;
-        while (n4 >= 0) {
-            int n6 = n2--;
-            cArray[n6] = (char)(s.charAt(n6) ^ n5);
-            if (n2 < 0) break;
-            int n7 = n2--;
-            cArray[n7] = (char)(s.charAt(n7) ^ n3);
-            n4 = n2;
-        }
-        return new String(cArray);
-    }
+   public static String spr_u2156__u201C_/* $VF was: spr⅖“ */(String s) {
+      int j1 = (3 ^ 5) << 4 ^ (3 ^ 5) << 1;
+      int k1 = (3 ^ 5) << 4 ^ 2 << 1;
+      int l1 = (2 ^ 5) << 4 ^ 2 << 2 ^ 1;
+      int i2 = s.length();
+      char[] achar1 = new char[i2];
+      boolean flag = true;
+      int j;
+      int l = j = i2 - 1;
+      char[] achar = achar1;
+      int k = l1;
+      j1 = l;
+      int i = k1;
 
-    public sprbne cfr_renamed_2129(InputStream arg0) throws IOException {
-        StringBuffer stringBuffer;
-        StringBuffer stringBuffer2;
-        block6: {
-            sprjmb sprjmb2;
-            String string;
-            block5: {
-                stringBuffer2 = new StringBuffer();
-                while ((string = this.cfr_renamed_2279(arg0)) != null && !string.startsWith(this.cfr_renamed_2)) {
-                    if (!string.startsWith(this.cfr_renamed_3)) continue;
-                    sprjmb2 = this;
-                    break block5;
-                }
-                sprjmb2 = this;
-            }
-            while ((string = sprjmb2.cfr_renamed_2279(arg0)) != null && !string.startsWith(this.cfr_renamed_4)) {
-                if (string.startsWith(this.cfr_renamed_1)) {
-                    stringBuffer = stringBuffer2;
-                    break block6;
-                }
-                stringBuffer2.append(string);
-                sprjmb2 = this;
-            }
-            stringBuffer = stringBuffer2;
-        }
-        if (stringBuffer.length() != 0) {
-            sprvva sprvva2 = new sprgle(spryqa.cfr_renamed_488(stringBuffer2.toString())).cfr_renamed_24();
-            if (!(sprvva2 instanceof sprbne)) {
-                throw new IOException(spratc.cfr_renamed_9("\f=\r:\u000e.\f9\u0005|1\u0019,|\u0005=\u0015=A9\u000f?\u000e)\u000f(\u0004.\u00048"));
-            }
-            return (sprbne)sprvva2;
-        }
-        return null;
-    }
+      while (j1 >= 0) {
+         k1 = j;
+         int i1 = s.charAt(j);
+         j--;
+         achar[k1] = (char)(i1 ^ i);
+         if (j < 0) {
+            break;
+         }
 
-    private /* synthetic */ String cfr_renamed_2279(InputStream arg0) throws IOException {
-        int n;
-        StringBuffer stringBuffer = new StringBuffer();
-        do {
-            InputStream inputStream = arg0;
-            while ((n = inputStream.read()) != 13 && n != 10 && n >= 0) {
-                if (n == 13) {
-                    inputStream = arg0;
-                    continue;
-                }
-                stringBuffer.append((char)n);
-                inputStream = arg0;
+         i1 = j--;
+         achar[i1] = (char)(s.charAt(i1) ^ k);
+         j1 = j;
+      }
+
+      return new String(achar);
+   }
+
+   public sprbne spr_u2022__u2030_/* $VF was: spr•‰ */(InputStream inputstream) throws IOException {
+      StringBuffer stringbuffer = new StringBuffer();
+
+      sprjmb sprjmb;
+      while (true) {
+         String s;
+         if ((s = this.spr_u2590__u2030_/* $VF was: spr▐‰ */(inputstream)) != null && !s.startsWith(this.spr_u203C_)) {
+            if (!s.startsWith(this.spr_u201D_)) {
+               continue;
             }
-        } while (n >= 0 && stringBuffer.length() == 0);
-        if (n < 0) {
-            return null;
-        }
-        return stringBuffer.toString();
-    }
+
+            sprjmb = this;
+            break;
+         }
+
+         sprjmb = this;
+         break;
+      }
+
+      while (true) {
+         String s1;
+         if ((s1 = sprjmb.spr_u2590__u2030_/* $VF was: spr▐‰ */(inputstream)) == null || s1.startsWith(this.spr_u2031_)) {
+            break;
+         }
+
+         if (s1.startsWith(this.spr_u2026_)) {
+            break;
+         }
+
+         stringbuffer.append(s1);
+         sprjmb = this;
+      }
+
+      if (stringbuffer.length() != 0) {
+         sprvva sprvva;
+         if (!((sprvva = new sprgle(spryqa.spr_u250A__u201D_/* $VF was: spr┊” */(stringbuffer.toString())).spr_u2500__uFEFF__u2014_/* $VF was: spr─﻿— */()) instanceof sprbne)) {
+            throw new IOException(spratc.spr_u2156__u201C_/* $VF was: spr⅖“ */("\f=\r:\u000e.\f9\u0005|1\u0019,|\u0005=\u0015=A9\u000f?\u000e)\u000f(\u0004.\u00048"));
+         } else {
+            return (sprbne)sprvva;
+         }
+      } else {
+         return null;
+      }
+   }
+   private String spr_u2590__u2030_(java.io.InputStream inputstream) throws java.io.IOException {
+      StringBuffer stringbuffer = new StringBuffer();
+      int value;
+      do {
+         while ((value = inputstream.read()) != 13 && value != 10 && value >= 0) {
+            stringbuffer.append((char)value);
+         }
+      } while (value >= 0 && stringbuffer.length() == 0);
+
+      if (value < 0) {
+         return stringbuffer.length() == 0 ? null : stringbuffer.toString();
+      }
+
+      if (value == 13) {
+         inputstream.mark(1);
+         if ((value = inputstream.read()) == 10) {
+            inputstream.mark(1);
+         }
+         if (value > 0) {
+            inputstream.reset();
+         }
+      }
+
+      return stringbuffer.toString();
+   }
+
 }
-

@@ -1,31 +1,25 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
-
-import com.spire.presentation.packages.sprtea;
-import com.spire.presentation.packages.sprvjn;
 
 @sprtea
 public abstract class sprijo {
-    private sprvjn cfr_renamed_3;
-    private byte[] cfr_renamed_4;
+   private sprvjn spr_u201D_;
+   private byte[] spr_u2031_;
 
-    public abstract sprvjn cfr_renamed_16698();
+   public abstract sprvjn spr_u2109__u2514_/* $VF was: spr℉└ */();
 
-    public sprvjn cfr_renamed_16708() {
-        if (this.cfr_renamed_3 == null) {
-            this.cfr_renamed_3 = this.cfr_renamed_16698();
-        }
-        return this.cfr_renamed_3;
-    }
+   public sprvjn spr_u232B__u2514_/* $VF was: spr⌫└ */() {
+      if (this.spr_u201D_ == null) {
+         this.spr_u201D_ = this.spr_u2109__u2514_/* $VF was: spr℉└ */();
+      }
 
-    public byte[] cfr_renamed_81() {
-        return this.cfr_renamed_4;
-    }
+      return this.spr_u201D_;
+   }
 
-    public sprijo(byte[] byArray) {
-        this.cfr_renamed_4 = byArray;
-    }
+   public byte[] spr_u00A7__u00AC_/* $VF was: spr§¬ */() {
+      return this.spr_u2031_;
+   }
+
+   public sprijo(byte[] abyte) {
+      this.spr_u2031_ = abyte;
+   }
 }
-

@@ -1,79 +1,65 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprbne;
-import com.spire.presentation.packages.sprche;
-import com.spire.presentation.packages.sprjze;
-import com.spire.presentation.packages.sprkra;
-import com.spire.presentation.packages.sprm;
-import com.spire.presentation.packages.sprtge;
-import com.spire.presentation.packages.sprtzd;
-import com.spire.presentation.packages.sprvva;
 import java.util.Enumeration;
 import java.util.Vector;
 
-public class sprshe
-extends sprkra {
-    public static final sprtzd cfr_renamed_119;
-    public static final sprtzd cfr_renamed_91;
-    public static final sprtzd cfr_renamed_0;
-    public static final sprtzd cfr_renamed_1;
-    private sprbne cfr_renamed_2;
-    public static final sprtzd cfr_renamed_3;
-    public static final sprtzd cfr_renamed_4;
+public class sprshe extends sprkra {
+   public static final sprtzd spr_u201C_ = sprm.spr_u251A_;
+   public static final sprtzd spr_u2018_ = sprm.spr_u2519_;
+   public static final sprtzd spr_u2020_ = sprm.spr_u2019_;
+   public static final sprtzd spr_u2026_ = sprm.spr_u2013_;
+   private sprbne spr_u203C_;
+   public static final sprtzd spr_u201D_ = new sprtzd("1.3.14.3.2.7");
+   public static final sprtzd spr_u2031_ = sprm.spr_u246B_;
 
-    public Vector cfr_renamed_4591(sprtzd arg0) {
-        Enumeration enumeration = this.cfr_renamed_2.cfr_renamed_329();
-        Vector<sprtge> vector = new Vector<sprtge>();
-        if (arg0 == null) {
-            Enumeration enumeration2 = enumeration;
-            while (enumeration2.hasMoreElements()) {
-                Enumeration enumeration3 = enumeration;
-                enumeration2 = enumeration3;
-                sprtge sprtge2 = sprtge.cfr_renamed_23(enumeration3.nextElement());
-                vector.addElement(sprtge2);
+   public Vector spr_u2512__u21C6_/* $VF was: spr┒⇆ */(sprtzd sprtzd) {
+      Enumeration enumeration = this.spr_u203C_.spr_u2532__u222B_/* $VF was: spr┲∫ */();
+      Vector vector = new Vector();
+      if (sprtzd == null) {
+         Enumeration enumeration1 = enumeration;
+
+         while (enumeration1.hasMoreElements()) {
+            enumeration1 = enumeration;
+            sprtge sprtge = com.spire.presentation.packages.sprtge.spr_u2531__u201C_/* $VF was: spr┱“ */(enumeration.nextElement());
+            vector.addElement(sprtge);
+         }
+      } else {
+         while (enumeration.hasMoreElements()) {
+            sprtge sprtgex = sprtge.spr_u2531__u201C_/* $VF was: spr┱“ */(enumeration.nextElement());
+            if (sprtzd.equals(sprtgex.spr_u2553__u21C7_/* $VF was: spr╓⇇ */())) {
+               vector.addElement(sprtgex);
             }
-        } else {
-            while (enumeration.hasMoreElements()) {
-                sprtge sprtge3 = sprtge.cfr_renamed_23(enumeration.nextElement());
-                if (!arg0.equals(sprtge3.cfr_renamed_4590())) continue;
-                vector.addElement(sprtge3);
-            }
-        }
-        return vector;
-    }
+         }
+      }
 
-    public static sprshe cfr_renamed_23(Object arg0) {
-        if (arg0 == null || arg0 instanceof sprshe) {
-            return (sprshe)arg0;
-        }
-        if (arg0 instanceof sprbne) {
-            return new sprshe((sprbne)arg0);
-        }
-        if (arg0 instanceof sprche) {
-            return new sprshe((sprbne)((sprche)arg0).cfr_renamed_206().cfr_renamed_85(0));
-        }
-        throw new IllegalArgumentException(new StringBuilder().insert(0, sprjze.cfr_renamed_9("\fM\u0012M\u0016T\u0017\u0003\u0016A\u0013F\u001aWYJ\u0017\u0003\u001fB\u001aW\u0016Q\u0000\u0019Y")).append(arg0.getClass().getName()).toString());
-    }
+      return vector;
+   }
 
-    public sprshe(sprbne sprbne2) {
-        this.cfr_renamed_2 = sprbne2;
-    }
+   public static sprshe spr_u2531__u201C_/* $VF was: spr┱“ */(Object object) {
+      if (object == null || object instanceof sprshe) {
+         return (sprshe)object;
+      } else if (object instanceof sprbne) {
+         return new sprshe((sprbne)object);
+      } else if (object instanceof sprche) {
+         return new sprshe((sprbne)((sprche)object).spr_u251B__u21C6_/* $VF was: spr┛⇆ */().spr_u2026__u222B_/* $VF was: spr…∫ */(0));
+      } else {
+         throw new IllegalArgumentException(
+            new StringBuilder()
+               .insert(
+                  0, sprjze.spr_u2156__u201C_/* $VF was: spr⅖“ */("\fM\u0012M\u0016T\u0017\u0003\u0016A\u0013F\u001aWYJ\u0017\u0003\u001fB\u001aW\u0016Q\u0000\u0019Y")
+               )
+               .append(object.getClass().getName())
+               .toString()
+         );
+      }
+   }
 
-    @Override
-    public sprvva cfr_renamed_119() {
-        return this.cfr_renamed_2;
-    }
+   public sprshe(sprbne sprbne) {
+      this.spr_u203C_ = sprbne;
+   }
 
-    static {
-        cfr_renamed_0 = sprm.cfr_renamed_152;
-        cfr_renamed_119 = sprm.cfr_renamed_1600;
-        cfr_renamed_1 = sprm.cfr_renamed_272;
-        cfr_renamed_3 = new sprtzd("1.3.14.3.2.7");
-        cfr_renamed_4 = sprm.cfr_renamed_1262;
-        cfr_renamed_91 = sprm.cfr_renamed_1435;
-    }
+   @Override
+   public sprvva spr_u201C_/* $VF was: spr“ */() {
+      return this.spr_u203C_;
+   }
 }
-

@@ -1,24 +1,9 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprm;
-import com.spire.presentation.packages.sprtzd;
-
 public interface sproi {
-    public static final sprtzd cfr_renamed_0;
-    public static final sprtzd cfr_renamed_1;
-    public static final sprtzd cfr_renamed_2;
-    public static final sprtzd cfr_renamed_3;
-    public static final sprtzd cfr_renamed_4;
-
-    static {
-        cfr_renamed_1 = sprm.cfr_renamed_3051;
-        cfr_renamed_3 = sprm.cfr_renamed_1339;
-        cfr_renamed_4 = sprm.cfr_renamed_578;
-        cfr_renamed_2 = sprm.cfr_renamed_287;
-        cfr_renamed_0 = sprm.cfr_renamed_134;
-    }
+   sprtzd spr_u2020_ = sprm.spr_u2242_;
+   sprtzd spr_u2026_ = sprm.spr_u2538_;
+   sprtzd spr_u203C_ = sprm.spr_u224C_;
+   sprtzd spr_u201D_ = sprm.spr_u2502_;
+   sprtzd spr_u2031_ = sprm.spr_u2446_;
 }
-

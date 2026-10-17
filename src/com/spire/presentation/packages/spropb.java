@@ -1,21 +1,15 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.spraob;
 import java.security.spec.KeySpec;
 
-public class spropb
-implements KeySpec {
-    private spraob cfr_renamed_4;
+public class spropb implements KeySpec {
+   private spraob spr_u2031_;
 
-    public spropb(spraob spraob2) {
-        this.cfr_renamed_4 = spraob2;
-    }
+   public spropb(spraob spraob) {
+      this.spr_u2031_ = spraob;
+   }
 
-    public spraob cfr_renamed_2110() {
-        return this.cfr_renamed_4;
-    }
+   public spraob spr_u253E__u2013_/* $VF was: spr┾– */() {
+      return this.spr_u2031_;
+   }
 }
-

@@ -1,1091 +1,1269 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprrpb;
-import com.spire.presentation.packages.sprtsa;
 import java.math.BigInteger;
 
 public abstract class spryrb {
-    private static final long cfr_renamed_4 = 0xFFFFFFFFL;
+   private static final long spr_u2031_ = 4294967295L;
 
-    public static boolean cfr_renamed_1632(int[] arg0, int arg1, int[] arg2, int arg3, int[] arg4, int arg5) {
-        boolean bl = spryrb.cfr_renamed_1639(arg0, arg1, arg2, arg3);
-        if (bl) {
-            spryrb.cfr_renamed_1640(arg0, arg1, arg2, arg3, arg4, arg5);
-            return bl;
-        }
-        spryrb.cfr_renamed_1640(arg2, arg3, arg0, arg1, arg4, arg5);
-        return bl;
-    }
+   public static boolean spr_u2546__u2042_/* $VF was: spr╆⁂ */(int[] aint, int i, int[] aint1, int j, int[] aint2, int k) {
+      boolean flag;
+      if (flag = spr_u2519__u203B_/* $VF was: spr┙※ */(aint, i, aint1, j)) {
+         spr_u2543__u2042_/* $VF was: spr╃⁂ */(aint, i, aint1, j, aint2, k);
+         return flag;
+      } else {
+         spr_u2543__u2042_/* $VF was: spr╃⁂ */(aint1, j, aint, i, aint2, k);
+         return flag;
+      }
+   }
 
-    public static int cfr_renamed_1641(int[] arg0, int[] arg1, int[] arg2) {
-        long l = 0L;
-        l = 0L + (((long)arg0[0] & 0xFFFFFFFFL) - ((long)arg1[0] & 0xFFFFFFFFL));
-        int[] nArray = arg2;
-        int[] nArray2 = arg2;
-        arg2[0] = (int)l;
-        l >>= 32;
-        arg2[1] = (int)(l += ((long)arg0[1] & 0xFFFFFFFFL) - ((long)arg1[1] & 0xFFFFFFFFL));
-        l >>= 32;
-        nArray[2] = (int)(l += ((long)arg0[2] & 0xFFFFFFFFL) - ((long)arg1[2] & 0xFFFFFFFFL));
-        l >>= 32;
-        nArray2[3] = (int)(l += ((long)arg0[3] & 0xFFFFFFFFL) - ((long)arg1[3] & 0xFFFFFFFFL));
-        l >>= 32;
-        nArray[4] = (int)(l += ((long)arg0[4] & 0xFFFFFFFFL) - ((long)arg1[4] & 0xFFFFFFFFL));
-        l >>= 32;
-        nArray2[5] = (int)(l += ((long)arg0[5] & 0xFFFFFFFFL) - ((long)arg1[5] & 0xFFFFFFFFL));
-        l >>= 32;
-        nArray[6] = (int)(l += ((long)arg0[6] & 0xFFFFFFFFL) - ((long)arg1[6] & 0xFFFFFFFFL));
-        l >>= 32;
-        nArray2[7] = (int)(l += ((long)arg0[7] & 0xFFFFFFFFL) - ((long)arg1[7] & 0xFFFFFFFFL));
-        return (int)(l >>= 32);
-    }
+   public static int spr_u2555__u2042_/* $VF was: spr╕⁂ */(int[] aint, int[] aint1, int[] aint2) {
+      long i = 0L;
+      i = 0L + ((aint[0] & 4294967295L) - (aint1[0] & 4294967295L));
+      aint2[0] = (int)i;
+      long j;
+      i = (j = i >> 32) + ((aint[1] & 4294967295L) - (aint1[1] & 4294967295L));
+      aint2[1] = (int)i;
+      long k;
+      i = (k = i >> 32) + ((aint[2] & 4294967295L) - (aint1[2] & 4294967295L));
+      aint2[2] = (int)i;
+      long l;
+      i = (l = i >> 32) + ((aint[3] & 4294967295L) - (aint1[3] & 4294967295L));
+      aint2[3] = (int)i;
+      long i1;
+      i = (i1 = i >> 32) + ((aint[4] & 4294967295L) - (aint1[4] & 4294967295L));
+      aint2[4] = (int)i;
+      long j1;
+      i = (j1 = i >> 32) + ((aint[5] & 4294967295L) - (aint1[5] & 4294967295L));
+      aint2[5] = (int)i;
+      long k1;
+      i = (k1 = i >> 32) + ((aint[6] & 4294967295L) - (aint1[6] & 4294967295L));
+      aint2[6] = (int)i;
+      long l1;
+      i = (l1 = i >> 32) + ((aint[7] & 4294967295L) - (aint1[7] & 4294967295L));
+      aint2[7] = (int)i;
+      long i2;
+      return (int)(i2 = i >> 32);
+   }
 
-    public static int cfr_renamed_1642(int[] arg0, int arg1, int[] arg2, int arg3, int[] arg4, int arg5) {
-        long l = 0L;
-        l = 0L + (((long)arg0[arg1 + 0] & 0xFFFFFFFFL) + ((long)arg2[arg3 + 0] & 0xFFFFFFFFL) + ((long)arg4[arg5 + 0] & 0xFFFFFFFFL));
-        int[] nArray = arg4;
-        int[] nArray2 = arg4;
-        arg4[arg5 + 0] = (int)l;
-        l >>>= 32;
-        arg4[arg5 + 1] = (int)(l += ((long)arg0[arg1 + 1] & 0xFFFFFFFFL) + ((long)arg2[arg3 + 1] & 0xFFFFFFFFL) + ((long)arg4[arg5 + 1] & 0xFFFFFFFFL));
-        l >>>= 32;
-        nArray[arg5 + 2] = (int)(l += ((long)arg0[arg1 + 2] & 0xFFFFFFFFL) + ((long)arg2[arg3 + 2] & 0xFFFFFFFFL) + ((long)arg4[arg5 + 2] & 0xFFFFFFFFL));
-        l >>>= 32;
-        nArray2[arg5 + 3] = (int)(l += ((long)arg0[arg1 + 3] & 0xFFFFFFFFL) + ((long)arg2[arg3 + 3] & 0xFFFFFFFFL) + ((long)arg4[arg5 + 3] & 0xFFFFFFFFL));
-        l >>>= 32;
-        nArray[arg5 + 4] = (int)(l += ((long)arg0[arg1 + 4] & 0xFFFFFFFFL) + ((long)arg2[arg3 + 4] & 0xFFFFFFFFL) + ((long)arg4[arg5 + 4] & 0xFFFFFFFFL));
-        l >>>= 32;
-        nArray2[arg5 + 5] = (int)(l += ((long)arg0[arg1 + 5] & 0xFFFFFFFFL) + ((long)arg2[arg3 + 5] & 0xFFFFFFFFL) + ((long)arg4[arg5 + 5] & 0xFFFFFFFFL));
-        l >>>= 32;
-        nArray[arg5 + 6] = (int)(l += ((long)arg0[arg1 + 6] & 0xFFFFFFFFL) + ((long)arg2[arg3 + 6] & 0xFFFFFFFFL) + ((long)arg4[arg5 + 6] & 0xFFFFFFFFL));
-        l >>>= 32;
-        nArray2[arg5 + 7] = (int)(l += ((long)arg0[arg1 + 7] & 0xFFFFFFFFL) + ((long)arg2[arg3 + 7] & 0xFFFFFFFFL) + ((long)arg4[arg5 + 7] & 0xFFFFFFFFL));
-        return (int)(l >>>= 32);
-    }
+   public static int spr_u2103__u2042_/* $VF was: spr℃⁂ */(int[] aint, int i, int[] aint1, int j, int[] aint2, int k) {
+      long l = 0L;
+      l = 0L + (aint[i + 0] & 4294967295L) + (aint1[j + 0] & 4294967295L) + (aint2[k + 0] & 4294967295L);
+      aint2[k + 0] = (int)l;
+      long i1;
+      l = (i1 = l >>> 32) + (aint[i + 1] & 4294967295L) + (aint1[j + 1] & 4294967295L) + (aint2[k + 1] & 4294967295L);
+      aint2[k + 1] = (int)l;
+      long j1;
+      l = (j1 = l >>> 32) + (aint[i + 2] & 4294967295L) + (aint1[j + 2] & 4294967295L) + (aint2[k + 2] & 4294967295L);
+      aint2[k + 2] = (int)l;
+      long k1;
+      l = (k1 = l >>> 32) + (aint[i + 3] & 4294967295L) + (aint1[j + 3] & 4294967295L) + (aint2[k + 3] & 4294967295L);
+      aint2[k + 3] = (int)l;
+      long l1;
+      l = (l1 = l >>> 32) + (aint[i + 4] & 4294967295L) + (aint1[j + 4] & 4294967295L) + (aint2[k + 4] & 4294967295L);
+      aint2[k + 4] = (int)l;
+      long i2;
+      l = (i2 = l >>> 32) + (aint[i + 5] & 4294967295L) + (aint1[j + 5] & 4294967295L) + (aint2[k + 5] & 4294967295L);
+      aint2[k + 5] = (int)l;
+      long j2;
+      l = (j2 = l >>> 32) + (aint[i + 6] & 4294967295L) + (aint1[j + 6] & 4294967295L) + (aint2[k + 6] & 4294967295L);
+      aint2[k + 6] = (int)l;
+      long k2;
+      l = (k2 = l >>> 32) + (aint[i + 7] & 4294967295L) + (aint1[j + 7] & 4294967295L) + (aint2[k + 7] & 4294967295L);
+      aint2[k + 7] = (int)l;
+      long l2;
+      return (int)(l2 = l >>> 32);
+   }
 
-    public static void cfr_renamed_1643(int[] nArray) {
-        arg0[0] = 0;
-        arg0[1] = 0;
-        arg0[2] = 0;
-        arg0[3] = 0;
-        arg0[4] = 0;
-        arg0[5] = 0;
-        arg0[6] = 0;
-        arg0[7] = 0;
-    }
+   public static void spr_uFE3C__u203B_/* $VF was: spr︼※ */(int[] aint) {
+      aint[0] = 0;
+      aint[1] = 0;
+      aint[2] = 0;
+      aint[3] = 0;
+      aint[4] = 0;
+      aint[5] = 0;
+      aint[6] = 0;
+      aint[7] = 0;
+   }
 
-    public static int[] cfr_renamed_1631() {
-        return new int[8];
-    }
+   public static int[] spr_u2447__u203B_/* $VF was: spr⑇※ */() {
+      int[] aint = new int[8];
+      boolean flag = true;
+      return aint;
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public static void cfr_renamed_1637(int[] nArray, int n, int[] nArray2, int n2, int[] nArray3, int n3) {
-        int n4;
-        void arg4;
-        void arg1;
-        void arg3;
-        void arg2;
-        void v0 = arg2;
-        long l = (long)v0[arg3 + false] & 0xFFFFFFFFL;
-        long l2 = (long)v0[arg3 + true] & 0xFFFFFFFFL;
-        long l3 = (long)v0[arg3 + 2] & 0xFFFFFFFFL;
-        long l4 = (long)v0[arg3 + 3] & 0xFFFFFFFFL;
-        long l5 = (long)v0[arg3 + 4] & 0xFFFFFFFFL;
-        long l6 = (long)v0[arg3 + 5] & 0xFFFFFFFFL;
-        long l7 = (long)v0[arg3 + 6] & 0xFFFFFFFFL;
-        long l8 = (long)v0[arg3 + 7] & 0xFFFFFFFFL;
-        long l9 = 0L;
-        long l10 = (long)nArray[arg1 + false] & 0xFFFFFFFFL;
-        void v1 = arg4;
-        void v2 = arg4;
-        void v3 = arg4;
-        v3[arg5 + false] = (int)(l9 += l10 * l);
-        l9 >>>= 32;
-        v3[arg5 + true] = (int)(l9 += l10 * l2);
-        l9 >>>= 32;
-        v2[arg5 + 2] = (int)(l9 += l10 * l3);
-        l9 >>>= 32;
-        v2[arg5 + 3] = (int)(l9 += l10 * l4);
-        l9 >>>= 32;
-        v2[arg5 + 4] = (int)(l9 += l10 * l5);
-        l9 >>>= 32;
-        v1[arg5 + 5] = (int)(l9 += l10 * l6);
-        l9 >>>= 32;
-        v1[arg5 + 6] = (int)(l9 += l10 * l7);
-        l9 >>>= 32;
-        v1[arg5 + 7] = (int)(l9 += l10 * l8);
-        v1[arg5 + 8] = (int)(l9 >>>= 32);
-        int n5 = n4 = 1;
-        while (n5 < 8) {
-            void arg5;
-            int[] arg0;
-            long l11 = 0L;
-            long l12 = (long)arg0[arg1 + n4] & 0xFFFFFFFFL;
-            void v5 = arg4;
-            void v6 = arg4;
-            void v7 = arg4;
-            v7[arg5 + false] = (int)(l11 += l12 * l + ((long)arg4[++arg5 + false] & 0xFFFFFFFFL));
-            l11 >>>= 32;
-            v7[arg5 + true] = (int)(l11 += l12 * l2 + ((long)arg4[arg5 + true] & 0xFFFFFFFFL));
-            l11 >>>= 32;
-            v6[arg5 + 2] = (int)(l11 += l12 * l3 + ((long)arg4[arg5 + 2] & 0xFFFFFFFFL));
-            l11 >>>= 32;
-            v6[arg5 + 3] = (int)(l11 += l12 * l4 + ((long)arg4[arg5 + 3] & 0xFFFFFFFFL));
-            l11 >>>= 32;
-            v6[arg5 + 4] = (int)(l11 += l12 * l5 + ((long)arg4[arg5 + 4] & 0xFFFFFFFFL));
-            l11 >>>= 32;
-            v5[arg5 + 5] = (int)(l11 += l12 * l6 + ((long)arg4[arg5 + 5] & 0xFFFFFFFFL));
-            l11 >>>= 32;
-            v5[arg5 + 6] = (int)(l11 += l12 * l7 + ((long)arg4[arg5 + 6] & 0xFFFFFFFFL));
-            l11 >>>= 32;
-            v5[arg5 + 7] = (int)(l11 += l12 * l8 + ((long)arg4[arg5 + 7] & 0xFFFFFFFFL));
-            v5[arg5 + 8] = (int)(l11 >>>= 32);
-            n5 = ++n4;
-        }
-    }
+   public static void spr_u25A6__u2042_/* $VF was: spr▦⁂ */(int[] aint, int i, int[] aint1, int j, int[] aint2, int k) {
+      long l = aint1[j + 0] & 4294967295L;
+      long i1 = aint1[j + 1] & 4294967295L;
+      long j1 = aint1[j + 2] & 4294967295L;
+      long k1 = aint1[j + 3] & 4294967295L;
+      long l1 = aint1[j + 4] & 4294967295L;
+      long i2 = aint1[j + 5] & 4294967295L;
+      long j2 = aint1[j + 6] & 4294967295L;
+      long k2 = aint1[j + 7] & 4294967295L;
+      long l2 = 0L;
+      long j3 = aint[i + 0] & 4294967295L;
+      l2 += j3 * l;
+      aint2[k + 0] = (int)l2;
+      long l3;
+      l2 = (l3 = l2 >>> 32) + j3 * i1;
+      aint2[k + 1] = (int)l2;
+      long i4;
+      l2 = (i4 = l2 >>> 32) + j3 * j1;
+      aint2[k + 2] = (int)l2;
+      long j4;
+      l2 = (j4 = l2 >>> 32) + j3 * k1;
+      aint2[k + 3] = (int)l2;
+      long k4;
+      l2 = (k4 = l2 >>> 32) + j3 * l1;
+      aint2[k + 4] = (int)l2;
+      long l4;
+      l2 = (l4 = l2 >>> 32) + j3 * i2;
+      aint2[k + 5] = (int)l2;
+      long i5;
+      l2 = (i5 = l2 >>> 32) + j3 * j2;
+      aint2[k + 6] = (int)l2;
+      long j5;
+      l2 = (j5 = l2 >>> 32) + j3 * k2;
+      aint2[k + 7] = (int)l2;
+      l2 >>>= 32;
+      aint2[k + 8] = (int)l2;
 
-    public static int[] cfr_renamed_1633() {
-        return new int[16];
-    }
+      for (int k5 = 1; k5 < 8; ) {
+         long i3 = 0L;
+         k++;
+         long k3 = aint[i + k5] & 4294967295L;
+         i3 += k3 * l + (aint2[k + 0] & 4294967295L);
+         aint2[k + 0] = (int)i3;
+         long l5;
+         i3 = (l5 = i3 >>> 32) + k3 * i1 + (aint2[k + 1] & 4294967295L);
+         aint2[k + 1] = (int)i3;
+         long i6;
+         i3 = (i6 = i3 >>> 32) + k3 * j1 + (aint2[k + 2] & 4294967295L);
+         aint2[k + 2] = (int)i3;
+         long j6;
+         i3 = (j6 = i3 >>> 32) + k3 * k1 + (aint2[k + 3] & 4294967295L);
+         aint2[k + 3] = (int)i3;
+         long k6;
+         i3 = (k6 = i3 >>> 32) + k3 * l1 + (aint2[k + 4] & 4294967295L);
+         aint2[k + 4] = (int)i3;
+         long l6;
+         i3 = (l6 = i3 >>> 32) + k3 * i2 + (aint2[k + 5] & 4294967295L);
+         aint2[k + 5] = (int)i3;
+         long i7;
+         i3 = (i7 = i3 >>> 32) + k3 * j2 + (aint2[k + 6] & 4294967295L);
+         aint2[k + 6] = (int)i3;
+         long j7;
+         i3 = (j7 = i3 >>> 32) + k3 * k2 + (aint2[k + 7] & 4294967295L);
+         aint2[k + 7] = (int)i3;
+         i3 >>>= 32;
+         int l7 = k + 8;
+         int i8 = (int)i3;
+         k5++;
+         aint2[l7] = i8;
+      }
+   }
 
-    public static boolean cfr_renamed_1639(int[] arg0, int arg1, int[] arg2, int arg3) {
-        int n;
-        int n2 = n = 7;
-        while (n2 >= 0) {
-            int n3 = arg0[arg1 + n] ^ Integer.MIN_VALUE;
-            int n4 = arg2[arg3 + n] ^ Integer.MIN_VALUE;
-            if (n3 < n4) {
-                return false;
-            }
-            if (n3 > n4) {
-                return true;
-            }
-            n2 = --n;
-        }
-        return true;
-    }
+   public static int[] spr_u00B6__u203B_/* $VF was: spr¶※ */() {
+      int[] aint = new int[16];
+      boolean flag = true;
+      return aint;
+   }
 
-    public static int cfr_renamed_1644(int arg0, int arg1, int[] arg2, int arg3) {
-        long l = 0L;
-        long l2 = (long)arg0 & 0xFFFFFFFFL;
-        long l3 = (long)arg1 & 0xFFFFFFFFL;
-        long l4 = l += l3 * l2 + ((long)arg2[arg3 + 0] & 0xFFFFFFFFL);
-        arg2[arg3 + 0] = (int)l4;
-        l = l4 >>> 32;
-        arg2[arg3 + 1] = (int)(l += l3 + ((long)arg2[arg3 + 1] & 0xFFFFFFFFL));
-        l >>>= 32;
-        arg2[arg3 + 2] = (int)(l += (long)arg2[arg3 + 2] & 0xFFFFFFFFL);
-        if ((l >>>= 32) == 0L) {
-            return 0;
-        }
-        return sprrpb.cfr_renamed_1645(8, arg2, arg3, 3);
-    }
-
-    public static int cfr_renamed_1629(int[] arg0, int arg1, int[] arg2, int arg3) {
-        long l = 0L;
-        l = 0L + (((long)arg0[arg1 + 0] & 0xFFFFFFFFL) + ((long)arg2[arg3 + 0] & 0xFFFFFFFFL));
-        int[] nArray = arg2;
-        int[] nArray2 = arg2;
-        arg0[arg1 + 0] = (int)l;
-        long l2 = l;
-        arg2[arg3 + 0] = (int)l2;
-        l = l2 >>> 32;
-        arg0[arg1 + 1] = (int)(l += ((long)arg0[arg1 + 1] & 0xFFFFFFFFL) + ((long)arg2[arg3 + 1] & 0xFFFFFFFFL));
-        nArray[arg3 + 1] = (int)l;
-        l >>>= 32;
-        arg0[arg1 + 2] = (int)(l += ((long)arg0[arg1 + 2] & 0xFFFFFFFFL) + ((long)arg2[arg3 + 2] & 0xFFFFFFFFL));
-        nArray2[arg3 + 2] = (int)l;
-        l >>>= 32;
-        arg0[arg1 + 3] = (int)(l += ((long)arg0[arg1 + 3] & 0xFFFFFFFFL) + ((long)arg2[arg3 + 3] & 0xFFFFFFFFL));
-        nArray[arg3 + 3] = (int)l;
-        l >>>= 32;
-        arg0[arg1 + 4] = (int)(l += ((long)arg0[arg1 + 4] & 0xFFFFFFFFL) + ((long)arg2[arg3 + 4] & 0xFFFFFFFFL));
-        nArray2[arg3 + 4] = (int)l;
-        l >>>= 32;
-        arg0[arg1 + 5] = (int)(l += ((long)arg0[arg1 + 5] & 0xFFFFFFFFL) + ((long)arg2[arg3 + 5] & 0xFFFFFFFFL));
-        nArray[arg3 + 5] = (int)l;
-        l >>>= 32;
-        arg0[arg1 + 6] = (int)(l += ((long)arg0[arg1 + 6] & 0xFFFFFFFFL) + ((long)arg2[arg3 + 6] & 0xFFFFFFFFL));
-        arg2[arg3 + 6] = (int)l;
-        l >>>= 32;
-        arg0[arg1 + 7] = (int)(l += ((long)arg0[arg1 + 7] & 0xFFFFFFFFL) + ((long)arg2[arg3 + 7] & 0xFFFFFFFFL));
-        arg2[arg3 + 7] = (int)l;
-        return (int)(l >>>= 32);
-    }
-
-    public static int cfr_renamed_1646(int arg0, int[] arg1, int arg2, int[] arg3, int arg4) {
-        long l = 0L;
-        long l2 = (long)arg0 & 0xFFFFFFFFL;
-        int[] nArray = arg3;
-        int[] nArray2 = arg3;
-        arg3[arg4 + 0] = (int)(l += l2 * ((long)arg1[arg2 + 0] & 0xFFFFFFFFL) + ((long)arg3[arg4 + 0] & 0xFFFFFFFFL));
-        l >>>= 32;
-        arg3[arg4 + 1] = (int)(l += l2 * ((long)arg1[arg2 + 1] & 0xFFFFFFFFL) + ((long)arg3[arg4 + 1] & 0xFFFFFFFFL));
-        l >>>= 32;
-        nArray[arg4 + 2] = (int)(l += l2 * ((long)arg1[arg2 + 2] & 0xFFFFFFFFL) + ((long)arg3[arg4 + 2] & 0xFFFFFFFFL));
-        l >>>= 32;
-        nArray2[arg4 + 3] = (int)(l += l2 * ((long)arg1[arg2 + 3] & 0xFFFFFFFFL) + ((long)arg3[arg4 + 3] & 0xFFFFFFFFL));
-        l >>>= 32;
-        nArray[arg4 + 4] = (int)(l += l2 * ((long)arg1[arg2 + 4] & 0xFFFFFFFFL) + ((long)arg3[arg4 + 4] & 0xFFFFFFFFL));
-        l >>>= 32;
-        nArray2[arg4 + 5] = (int)(l += l2 * ((long)arg1[arg2 + 5] & 0xFFFFFFFFL) + ((long)arg3[arg4 + 5] & 0xFFFFFFFFL));
-        l >>>= 32;
-        nArray[arg4 + 6] = (int)(l += l2 * ((long)arg1[arg2 + 6] & 0xFFFFFFFFL) + ((long)arg3[arg4 + 6] & 0xFFFFFFFFL));
-        l >>>= 32;
-        nArray2[arg4 + 7] = (int)(l += l2 * ((long)arg1[arg2 + 7] & 0xFFFFFFFFL) + ((long)arg3[arg4 + 7] & 0xFFFFFFFFL));
-        return (int)(l >>>= 32);
-    }
-
-    public static int cfr_renamed_1647(int arg0, int[] arg1, int[] arg2, int arg3) {
-        long l = 0L;
-        long l2 = (long)arg0 & 0xFFFFFFFFL;
-        int n = 0;
-        do {
-            long l3 = l += l2 * ((long)arg1[n] & 0xFFFFFFFFL);
-            arg2[arg3 + n] = (int)l3;
-            l = l3 >>> 32;
-        } while (++n < 8);
-        return (int)l;
-    }
-
-    public static boolean cfr_renamed_1648(int[] arg0, int[] arg1) {
-        int n;
-        int n2 = n = 7;
-        while (n2 >= 0) {
-            if (arg0[n] != arg1[n]) {
-                return false;
-            }
-            n2 = --n;
-        }
-        return true;
-    }
-
-    public static boolean cfr_renamed_1649(int[] arg0, int[] arg1) {
-        int n;
-        int n2 = n = 7;
-        while (n2 >= 0) {
-            int n3 = arg0[n] ^ Integer.MIN_VALUE;
-            int n4 = arg1[n] ^ Integer.MIN_VALUE;
-            if (n3 < n4) {
-                return false;
-            }
-            if (n3 > n4) {
-                return true;
-            }
-            n2 = --n;
-        }
-        return true;
-    }
-
-    public static int cfr_renamed_1650(int[] arg0, int[] arg1) {
-        long l = 0L;
-        l = 0L + (((long)arg1[0] & 0xFFFFFFFFL) - ((long)arg0[0] & 0xFFFFFFFFL));
-        int[] nArray = arg1;
-        int[] nArray2 = arg1;
-        arg1[0] = (int)l;
-        l >>= 32;
-        arg1[1] = (int)(l += ((long)arg1[1] & 0xFFFFFFFFL) - ((long)arg0[1] & 0xFFFFFFFFL));
-        l >>= 32;
-        nArray[2] = (int)(l += ((long)arg1[2] & 0xFFFFFFFFL) - ((long)arg0[2] & 0xFFFFFFFFL));
-        l >>= 32;
-        arg1[3] = (int)(l += ((long)arg1[3] & 0xFFFFFFFFL) - ((long)arg0[3] & 0xFFFFFFFFL));
-        l >>= 32;
-        nArray2[4] = (int)(l += ((long)arg1[4] & 0xFFFFFFFFL) - ((long)arg0[4] & 0xFFFFFFFFL));
-        l >>= 32;
-        nArray[5] = (int)(l += ((long)arg1[5] & 0xFFFFFFFFL) - ((long)arg0[5] & 0xFFFFFFFFL));
-        l >>= 32;
-        nArray2[6] = (int)(l += ((long)arg1[6] & 0xFFFFFFFFL) - ((long)arg0[6] & 0xFFFFFFFFL));
-        l >>= 32;
-        nArray[7] = (int)(l += ((long)arg1[7] & 0xFFFFFFFFL) - ((long)arg0[7] & 0xFFFFFFFFL));
-        return (int)(l >>= 32);
-    }
-
-    public static BigInteger cfr_renamed_1651(int[] arg0) {
-        int n;
-        byte[] byArray = new byte[32];
-        int n2 = n = 0;
-        while (n2 < 8) {
-            int n3 = arg0[n];
-            if (n3 != 0) {
-                sprtsa.cfr_renamed_442(n3, byArray, 7 - n << 2);
-            }
-            n2 = ++n;
-        }
-        return new BigInteger(1, byArray);
-    }
-
-    public static int[] cfr_renamed_1652(BigInteger arg0) {
-        if (arg0.signum() < 0 || arg0.bitLength() > 256) {
-            throw new IllegalArgumentException();
-        }
-        int[] nArray = spryrb.cfr_renamed_1631();
-        int n = 0;
-        BigInteger bigInteger = arg0;
-        while (bigInteger.signum() != 0) {
-            BigInteger bigInteger2 = arg0;
-            nArray[++n] = bigInteger2.intValue();
-            bigInteger = bigInteger2.shiftRight(32);
-        }
-        return nArray;
-    }
-
-    /*
-     * WARNING - void declaration
-     */
-    public static void cfr_renamed_1653(int[] nArray, int[] nArray2) {
-        int[] arg0;
-        void arg1;
-        void v0 = arg1;
-        void v1 = arg1;
-        void v2 = arg1;
-        void v3 = arg1;
-        v3[0] = arg0[0];
-        v3[1] = arg0[1];
-        v2[2] = arg0[2];
-        v2[3] = arg0[3];
-        v1[4] = arg0[4];
-        v1[5] = arg0[5];
-        v0[6] = arg0[6];
-        v0[7] = arg0[7];
-    }
-
-    public static int cfr_renamed_1654(int[] arg0, int[] arg1, int[] arg2) {
-        long l = 0L;
-        l = 0L + (((long)arg0[0] & 0xFFFFFFFFL) + ((long)arg1[0] & 0xFFFFFFFFL));
-        int[] nArray = arg2;
-        int[] nArray2 = arg2;
-        arg2[0] = (int)l;
-        l >>>= 32;
-        arg2[1] = (int)(l += ((long)arg0[1] & 0xFFFFFFFFL) + ((long)arg1[1] & 0xFFFFFFFFL));
-        l >>>= 32;
-        nArray[2] = (int)(l += ((long)arg0[2] & 0xFFFFFFFFL) + ((long)arg1[2] & 0xFFFFFFFFL));
-        l >>>= 32;
-        nArray2[3] = (int)(l += ((long)arg0[3] & 0xFFFFFFFFL) + ((long)arg1[3] & 0xFFFFFFFFL));
-        l >>>= 32;
-        nArray[4] = (int)(l += ((long)arg0[4] & 0xFFFFFFFFL) + ((long)arg1[4] & 0xFFFFFFFFL));
-        l >>>= 32;
-        nArray2[5] = (int)(l += ((long)arg0[5] & 0xFFFFFFFFL) + ((long)arg1[5] & 0xFFFFFFFFL));
-        l >>>= 32;
-        nArray[6] = (int)(l += ((long)arg0[6] & 0xFFFFFFFFL) + ((long)arg1[6] & 0xFFFFFFFFL));
-        l >>>= 32;
-        nArray2[7] = (int)(l += ((long)arg0[7] & 0xFFFFFFFFL) + ((long)arg1[7] & 0xFFFFFFFFL));
-        return (int)(l >>>= 32);
-    }
-
-    public static int cfr_renamed_1655(int[] arg0, int arg1, int[] arg2, int arg3, int[] arg4, int arg5) {
-        long l = 0L;
-        l = 0L + (((long)arg0[arg1 + 0] & 0xFFFFFFFFL) + ((long)arg2[arg3 + 0] & 0xFFFFFFFFL));
-        int[] nArray = arg4;
-        int[] nArray2 = arg4;
-        arg4[arg5 + 0] = (int)l;
-        l >>>= 32;
-        arg4[arg5 + 1] = (int)(l += ((long)arg0[arg1 + 1] & 0xFFFFFFFFL) + ((long)arg2[arg3 + 1] & 0xFFFFFFFFL));
-        l >>>= 32;
-        nArray[arg5 + 2] = (int)(l += ((long)arg0[arg1 + 2] & 0xFFFFFFFFL) + ((long)arg2[arg3 + 2] & 0xFFFFFFFFL));
-        l >>>= 32;
-        nArray2[arg5 + 3] = (int)(l += ((long)arg0[arg1 + 3] & 0xFFFFFFFFL) + ((long)arg2[arg3 + 3] & 0xFFFFFFFFL));
-        l >>>= 32;
-        nArray[arg5 + 4] = (int)(l += ((long)arg0[arg1 + 4] & 0xFFFFFFFFL) + ((long)arg2[arg3 + 4] & 0xFFFFFFFFL));
-        l >>>= 32;
-        nArray2[arg5 + 5] = (int)(l += ((long)arg0[arg1 + 5] & 0xFFFFFFFFL) + ((long)arg2[arg3 + 5] & 0xFFFFFFFFL));
-        l >>>= 32;
-        nArray[arg5 + 6] = (int)(l += ((long)arg0[arg1 + 6] & 0xFFFFFFFFL) + ((long)arg2[arg3 + 6] & 0xFFFFFFFFL));
-        l >>>= 32;
-        nArray2[arg5 + 7] = (int)(l += ((long)arg0[arg1 + 7] & 0xFFFFFFFFL) + ((long)arg2[arg3 + 7] & 0xFFFFFFFFL));
-        return (int)(l >>>= 32);
-    }
-
-    public static void cfr_renamed_1628(int[] arg0, int arg1, int[] arg2, int arg3) {
-        long l;
-        long l2;
-        long l3 = (long)arg0[arg1 + 0] & 0xFFFFFFFFL;
-        int n = 0;
-        int n2 = 7;
-        int n3 = 16;
-        do {
-            int n4 = arg1 + n2;
-            --n2;
-            l2 = (long)arg0[n4] & 0xFFFFFFFFL;
-            l = l2 * l2;
-            int n5 = arg3 + --n3;
-            arg2[n5] = n << 31 | (int)(l >>> 33);
-            arg2[arg3 + --n3] = (int)(l >>> 1);
-            n = (int)l;
-        } while (n2 > 0);
-        long l4 = l3;
-        l2 = l4 * l4;
-        long l5 = (long)(n << 31) & 0xFFFFFFFFL | l2 >>> 33;
-        int[] nArray = arg2;
-        int[] nArray2 = arg2;
-        int[] nArray3 = arg2;
-        int[] nArray4 = arg2;
-        int[] nArray5 = arg2;
-        int[] nArray6 = arg2;
-        int[] nArray7 = arg2;
-        long l6 = l2;
-        arg2[arg3 + 0] = (int)l6;
-        n = (int)(l6 >>> 32) & 1;
-        long l7 = (long)arg0[arg1 + 1] & 0xFFFFFFFFL;
-        l2 = (long)arg2[arg3 + 2] & 0xFFFFFFFFL;
-        int n6 = (int)(l5 += l7 * l3);
-        nArray7[arg3 + 1] = n6 << 1 | n;
-        n = n6 >>> 31;
-        l2 += l5 >>> 32;
-        l = (long)arg0[arg1 + 2] & 0xFFFFFFFFL;
-        long l8 = (long)arg2[arg3 + 3] & 0xFFFFFFFFL;
-        long l9 = (long)nArray7[arg3 + 4] & 0xFFFFFFFFL;
-        n6 = (int)(l2 += l * l3);
-        nArray6[arg3 + 2] = n6 << 1 | n;
-        n = n6 >>> 31;
-        l9 += (l8 += (l2 >>> 32) + l * l7) >>> 32;
-        l8 &= 0xFFFFFFFFL;
-        long l10 = (long)arg0[arg1 + 3] & 0xFFFFFFFFL;
-        long l11 = (long)arg2[arg3 + 5] & 0xFFFFFFFFL;
-        long l12 = (long)nArray6[arg3 + 6] & 0xFFFFFFFFL;
-        n6 = (int)(l8 += l10 * l3);
-        nArray5[arg3 + 3] = n6 << 1 | n;
-        n = n6 >>> 31;
-        l9 &= 0xFFFFFFFFL;
-        l12 += (l11 += ((l9 += (l8 >>> 32) + l10 * l7) >>> 32) + l10 * l) >>> 32;
-        l11 &= 0xFFFFFFFFL;
-        long l13 = (long)arg0[arg1 + 4] & 0xFFFFFFFFL;
-        long l14 = (long)arg2[arg3 + 7] & 0xFFFFFFFFL;
-        long l15 = (long)nArray5[arg3 + 8] & 0xFFFFFFFFL;
-        n6 = (int)(l9 += l13 * l3);
-        nArray4[arg3 + 4] = n6 << 1 | n;
-        n = n6 >>> 31;
-        l11 &= 0xFFFFFFFFL;
-        l12 &= 0xFFFFFFFFL;
-        l15 += (l14 += ((l12 += ((l11 += (l9 >>> 32) + l13 * l7) >>> 32) + l13 * l) >>> 32) + l13 * l10) >>> 32;
-        l14 &= 0xFFFFFFFFL;
-        long l16 = (long)arg0[arg1 + 5] & 0xFFFFFFFFL;
-        long l17 = (long)arg2[arg3 + 9] & 0xFFFFFFFFL;
-        long l18 = (long)nArray4[arg3 + 10] & 0xFFFFFFFFL;
-        n6 = (int)(l11 += l16 * l3);
-        nArray3[arg3 + 5] = n6 << 1 | n;
-        n = n6 >>> 31;
-        l12 &= 0xFFFFFFFFL;
-        l14 &= 0xFFFFFFFFL;
-        l15 &= 0xFFFFFFFFL;
-        l18 += (l17 += ((l15 += ((l14 += ((l12 += (l11 >>> 32) + l16 * l7) >>> 32) + l16 * l) >>> 32) + l16 * l10) >>> 32) + l16 * l13) >>> 32;
-        l17 &= 0xFFFFFFFFL;
-        long l19 = (long)arg0[arg1 + 6] & 0xFFFFFFFFL;
-        long l20 = (long)arg2[arg3 + 11] & 0xFFFFFFFFL;
-        long l21 = (long)nArray3[arg3 + 12] & 0xFFFFFFFFL;
-        n6 = (int)(l12 += l19 * l3);
-        arg2[arg3 + 6] = n6 << 1 | n;
-        n = n6 >>> 31;
-        l14 &= 0xFFFFFFFFL;
-        l15 &= 0xFFFFFFFFL;
-        l17 &= 0xFFFFFFFFL;
-        l18 &= 0xFFFFFFFFL;
-        l21 += (l20 += ((l18 += ((l17 += ((l15 += ((l14 += (l12 >>> 32) + l19 * l7) >>> 32) + l19 * l) >>> 32) + l19 * l10) >>> 32) + l19 * l13) >>> 32) + l19 * l16) >>> 32;
-        l20 &= 0xFFFFFFFFL;
-        long l22 = (long)arg0[arg1 + 7] & 0xFFFFFFFFL;
-        long l23 = (long)nArray[arg3 + 13] & 0xFFFFFFFFL;
-        long l24 = (long)arg2[arg3 + 14] & 0xFFFFFFFFL;
-        n6 = (int)(l14 += l22 * l3);
-        nArray2[arg3 + 7] = n6 << 1 | n;
-        n = n6 >>> 31;
-        l24 += (l23 += ((l21 += ((l20 += ((l18 += ((l17 += ((l15 += (l14 >>> 32) + l22 * l7) >>> 32) + l22 * l) >>> 32) + l22 * l10) >>> 32) + l22 * l13) >>> 32) + l22 * l16) >>> 32) + l22 * l19) >>> 32;
-        n6 = (int)l15;
-        nArray[arg3 + 8] = n6 << 1 | n;
-        n = n6 >>> 31;
-        n6 = (int)l17;
-        nArray2[arg3 + 9] = n6 << 1 | n;
-        n = n6 >>> 31;
-        n6 = (int)l18;
-        nArray[arg3 + 10] = n6 << 1 | n;
-        n = n6 >>> 31;
-        n6 = (int)l20;
-        nArray2[arg3 + 11] = n6 << 1 | n;
-        n = n6 >>> 31;
-        n6 = (int)l21;
-        nArray[arg3 + 12] = n6 << 1 | n;
-        n = n6 >>> 31;
-        n6 = (int)l23;
-        nArray2[arg3 + 13] = n6 << 1 | n;
-        n = n6 >>> 31;
-        n6 = (int)l24;
-        nArray[arg3 + 14] = n6 << 1 | n;
-        n = n6 >>> 31;
-        n6 = arg2[arg3 + 15] + (int)(l24 >> 32);
-        arg2[arg3 + 15] = n6 << 1 | n;
-    }
-
-    public static int cfr_renamed_1656(int[] arg0, int[] arg1, int[] arg2) {
-        long l = 0L;
-        l = 0L + (((long)arg2[0] & 0xFFFFFFFFL) - ((long)arg0[0] & 0xFFFFFFFFL) - ((long)arg1[0] & 0xFFFFFFFFL));
-        int[] nArray = arg2;
-        int[] nArray2 = arg2;
-        arg2[0] = (int)l;
-        l >>= 32;
-        arg2[1] = (int)(l += ((long)arg2[1] & 0xFFFFFFFFL) - ((long)arg0[1] & 0xFFFFFFFFL) - ((long)arg1[1] & 0xFFFFFFFFL));
-        l >>= 32;
-        nArray[2] = (int)(l += ((long)arg2[2] & 0xFFFFFFFFL) - ((long)arg0[2] & 0xFFFFFFFFL) - ((long)arg1[2] & 0xFFFFFFFFL));
-        l >>= 32;
-        arg2[3] = (int)(l += ((long)arg2[3] & 0xFFFFFFFFL) - ((long)arg0[3] & 0xFFFFFFFFL) - ((long)arg1[3] & 0xFFFFFFFFL));
-        l >>= 32;
-        nArray2[4] = (int)(l += ((long)arg2[4] & 0xFFFFFFFFL) - ((long)arg0[4] & 0xFFFFFFFFL) - ((long)arg1[4] & 0xFFFFFFFFL));
-        l >>= 32;
-        nArray[5] = (int)(l += ((long)arg2[5] & 0xFFFFFFFFL) - ((long)arg0[5] & 0xFFFFFFFFL) - ((long)arg1[5] & 0xFFFFFFFFL));
-        l >>= 32;
-        nArray2[6] = (int)(l += ((long)arg2[6] & 0xFFFFFFFFL) - ((long)arg0[6] & 0xFFFFFFFFL) - ((long)arg1[6] & 0xFFFFFFFFL));
-        l >>= 32;
-        nArray[7] = (int)(l += ((long)arg2[7] & 0xFFFFFFFFL) - ((long)arg0[7] & 0xFFFFFFFFL) - ((long)arg1[7] & 0xFFFFFFFFL));
-        return (int)(l >>= 32);
-    }
-
-    public static int cfr_renamed_1657(int arg0, long arg1, int[] arg2, int arg3) {
-        long l = 0L;
-        long l2 = (long)arg0 & 0xFFFFFFFFL;
-        long l3 = l += l2 * (arg1 & 0xFFFFFFFFL) + ((long)arg2[arg3 + 0] & 0xFFFFFFFFL);
-        arg2[arg3 + 0] = (int)l3;
-        l = l3 >>> 32;
-        arg2[arg3 + 1] = (int)(l += l2 * (arg1 >>> 32) + ((long)arg2[arg3 + 1] & 0xFFFFFFFFL));
-        l >>>= 32;
-        arg2[arg3 + 2] = (int)(l += (long)arg2[arg3 + 2] & 0xFFFFFFFFL);
-        if ((l >>>= 32) == 0L) {
-            return 0;
-        }
-        return sprrpb.cfr_renamed_1645(8, arg2, arg3, 3);
-    }
-
-    public static String cfr_renamed_9(String s) {
-        int n = s.length();
-        int n2 = n - 1;
-        char[] cArray = new char[n];
-        int n3 = 4 << 3 ^ 2;
-        int cfr_ignored_0 = 5 << 3 ^ 1;
-        int n4 = n2;
-        int n5 = (3 ^ 5) << 4 ^ 2 << 1;
-        while (n4 >= 0) {
-            int n6 = n2--;
-            cArray[n6] = (char)(s.charAt(n6) ^ n5);
-            if (n2 < 0) break;
-            int n7 = n2--;
-            cArray[n7] = (char)(s.charAt(n7) ^ n3);
-            n4 = n2;
-        }
-        return new String(cArray);
-    }
-
-    public static int cfr_renamed_1658(int arg0, int[] arg1, int[] arg2) {
-        long l = 0L;
-        long l2 = (long)arg0 & 0xFFFFFFFFL;
-        int[] nArray = arg2;
-        int[] nArray2 = arg2;
-        arg2[0] = (int)(l += l2 * ((long)arg2[0] & 0xFFFFFFFFL) + ((long)arg1[0] & 0xFFFFFFFFL));
-        l >>>= 32;
-        arg2[1] = (int)(l += l2 * ((long)arg2[1] & 0xFFFFFFFFL) + ((long)arg1[1] & 0xFFFFFFFFL));
-        l >>>= 32;
-        nArray[2] = (int)(l += l2 * ((long)arg2[2] & 0xFFFFFFFFL) + ((long)arg1[2] & 0xFFFFFFFFL));
-        l >>>= 32;
-        nArray2[3] = (int)(l += l2 * ((long)arg2[3] & 0xFFFFFFFFL) + ((long)arg1[3] & 0xFFFFFFFFL));
-        l >>>= 32;
-        nArray[4] = (int)(l += l2 * ((long)arg2[4] & 0xFFFFFFFFL) + ((long)arg1[4] & 0xFFFFFFFFL));
-        l >>>= 32;
-        nArray2[5] = (int)(l += l2 * ((long)arg2[5] & 0xFFFFFFFFL) + ((long)arg1[5] & 0xFFFFFFFFL));
-        l >>>= 32;
-        nArray[6] = (int)(l += l2 * ((long)arg2[6] & 0xFFFFFFFFL) + ((long)arg1[6] & 0xFFFFFFFFL));
-        l >>>= 32;
-        nArray2[7] = (int)(l += l2 * ((long)arg2[7] & 0xFFFFFFFFL) + ((long)arg1[7] & 0xFFFFFFFFL));
-        return (int)(l >>>= 32);
-    }
-
-    public static boolean cfr_renamed_1659(int[] arg0) {
-        int n;
-        if (arg0[0] != 1) {
+   public static boolean spr_u2519__u203B_/* $VF was: spr┙※ */(int[] aint, int i, int[] aint1, int j) {
+      int k;
+      for (int j1 = k = 7; j1 >= 0; j1 = --k) {
+         int l = aint[i + k] ^ Integer.MIN_VALUE;
+         int i1 = aint1[j + k] ^ Integer.MIN_VALUE;
+         if (l < i1) {
             return false;
-        }
-        int n2 = n = 1;
-        while (n2 < 8) {
-            if (arg0[n] != 0) {
-                return false;
-            }
-            n2 = ++n;
-        }
-        return true;
-    }
+         }
 
-    public static boolean cfr_renamed_1660(int[] arg0) {
-        int n;
-        int n2 = n = 0;
-        while (n2 < 8) {
-            if (arg0[n] != 0) {
-                return false;
-            }
-            n2 = ++n;
-        }
-        return true;
-    }
+         if (l > i1) {
+            return true;
+         }
+      }
 
-    public static int cfr_renamed_1630(int[] arg0, int arg1, int[] arg2, int arg3, int arg4) {
-        long l = (long)arg4 & 0xFFFFFFFFL;
-        int[] nArray = arg2;
-        int[] nArray2 = arg2;
-        arg2[arg3 + 0] = (int)(l += ((long)arg0[arg1 + 0] & 0xFFFFFFFFL) + ((long)arg2[arg3 + 0] & 0xFFFFFFFFL));
-        l >>>= 32;
-        arg2[arg3 + 1] = (int)(l += ((long)arg0[arg1 + 1] & 0xFFFFFFFFL) + ((long)arg2[arg3 + 1] & 0xFFFFFFFFL));
-        l >>>= 32;
-        nArray[arg3 + 2] = (int)(l += ((long)arg0[arg1 + 2] & 0xFFFFFFFFL) + ((long)arg2[arg3 + 2] & 0xFFFFFFFFL));
-        l >>>= 32;
-        nArray2[arg3 + 3] = (int)(l += ((long)arg0[arg1 + 3] & 0xFFFFFFFFL) + ((long)arg2[arg3 + 3] & 0xFFFFFFFFL));
-        l >>>= 32;
-        nArray[arg3 + 4] = (int)(l += ((long)arg0[arg1 + 4] & 0xFFFFFFFFL) + ((long)arg2[arg3 + 4] & 0xFFFFFFFFL));
-        l >>>= 32;
-        nArray2[arg3 + 5] = (int)(l += ((long)arg0[arg1 + 5] & 0xFFFFFFFFL) + ((long)arg2[arg3 + 5] & 0xFFFFFFFFL));
-        l >>>= 32;
-        nArray[arg3 + 6] = (int)(l += ((long)arg0[arg1 + 6] & 0xFFFFFFFFL) + ((long)arg2[arg3 + 6] & 0xFFFFFFFFL));
-        l >>>= 32;
-        nArray2[arg3 + 7] = (int)(l += ((long)arg0[arg1 + 7] & 0xFFFFFFFFL) + ((long)arg2[arg3 + 7] & 0xFFFFFFFFL));
-        return (int)(l >>>= 32);
-    }
+      return true;
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public static void cfr_renamed_1636(int[] nArray, int[] nArray2, int[] nArray3) {
-        int n;
-        void arg2;
-        void arg1;
-        void v0 = arg1;
-        long l = (long)v0[0] & 0xFFFFFFFFL;
-        long l2 = (long)v0[1] & 0xFFFFFFFFL;
-        long l3 = (long)v0[2] & 0xFFFFFFFFL;
-        long l4 = (long)v0[3] & 0xFFFFFFFFL;
-        long l5 = (long)v0[4] & 0xFFFFFFFFL;
-        long l6 = (long)v0[5] & 0xFFFFFFFFL;
-        long l7 = (long)v0[6] & 0xFFFFFFFFL;
-        long l8 = (long)v0[7] & 0xFFFFFFFFL;
-        long l9 = 0L;
-        long l10 = (long)nArray[0] & 0xFFFFFFFFL;
-        void v1 = arg2;
-        void v2 = arg2;
-        void v3 = arg2;
-        v3[0] = (int)(l9 += l10 * l);
-        l9 >>>= 32;
-        v3[1] = (int)(l9 += l10 * l2);
-        l9 >>>= 32;
-        v2[2] = (int)(l9 += l10 * l3);
-        l9 >>>= 32;
-        v2[3] = (int)(l9 += l10 * l4);
-        l9 >>>= 32;
-        v2[4] = (int)(l9 += l10 * l5);
-        l9 >>>= 32;
-        v1[5] = (int)(l9 += l10 * l6);
-        l9 >>>= 32;
-        v1[6] = (int)(l9 += l10 * l7);
-        l9 >>>= 32;
-        v1[7] = (int)(l9 += l10 * l8);
-        v1[8] = (int)(l9 >>>= 32);
-        int n2 = n = 1;
-        while (n2 < 8) {
-            int[] arg0;
-            long l11 = 0L;
-            long l12 = (long)arg0[n] & 0xFFFFFFFFL;
-            void v5 = arg2;
-            void v6 = arg2;
-            void v7 = arg2;
-            v7[n + 0] = (int)(l11 += l12 * l + ((long)arg2[n + 0] & 0xFFFFFFFFL));
-            l11 >>>= 32;
-            v7[n + 1] = (int)(l11 += l12 * l2 + ((long)arg2[n + 1] & 0xFFFFFFFFL));
-            l11 >>>= 32;
-            v6[n + 2] = (int)(l11 += l12 * l3 + ((long)arg2[n + 2] & 0xFFFFFFFFL));
-            l11 >>>= 32;
-            v6[n + 3] = (int)(l11 += l12 * l4 + ((long)arg2[n + 3] & 0xFFFFFFFFL));
-            l11 >>>= 32;
-            v6[n + 4] = (int)(l11 += l12 * l5 + ((long)arg2[n + 4] & 0xFFFFFFFFL));
-            l11 >>>= 32;
-            v5[n + 5] = (int)(l11 += l12 * l6 + ((long)arg2[n + 5] & 0xFFFFFFFFL));
-            l11 >>>= 32;
-            v5[n + 6] = (int)(l11 += l12 * l7 + ((long)arg2[n + 6] & 0xFFFFFFFFL));
-            l11 >>>= 32;
-            v5[n + 7] = (int)(l11 += l12 * l8 + ((long)arg2[n + 7] & 0xFFFFFFFFL));
-            int n3 = n + 8;
-            v5[n3] = (int)(l11 >>>= 32);
-            n2 = ++n;
-        }
-    }
+   public static int spr_u233B__u203B_/* $VF was: spr⌻※ */(int i, int j, int[] aint, int k) {
+      long l = 0L;
+      long i1 = i & 4294967295L;
+      long j1 = j & 4294967295L;
+      l += j1 * i1 + (aint[k + 0] & 4294967295L);
+      aint[k + 0] = (int)l;
+      long k1;
+      l = (k1 = l >>> 32) + j1 + (aint[k + 1] & 4294967295L);
+      aint[k + 1] = (int)l;
+      long l1;
+      l = (l1 = l >>> 32) + (aint[k + 2] & 4294967295L);
+      aint[k + 2] = (int)l;
+      long i2;
+      return (i2 = l >>> 32) == 0L ? 0 : sprrpb.spr_u257B__u203C_/* $VF was: spr╻‼ */(8, aint, k, 3);
+   }
 
-    public static int cfr_renamed_1661(int arg0, int[] arg1) {
-        long l = 0L;
-        long l2 = (long)arg0 & 0xFFFFFFFFL;
-        int[] nArray = arg1;
-        int[] nArray2 = arg1;
-        arg1[0] = (int)(l += l2 * ((long)arg1[0] & 0xFFFFFFFFL));
-        l >>>= 32;
-        arg1[1] = (int)(l += l2 * ((long)arg1[1] & 0xFFFFFFFFL));
-        l >>>= 32;
-        nArray[2] = (int)(l += l2 * ((long)arg1[2] & 0xFFFFFFFFL));
-        l >>>= 32;
-        nArray2[3] = (int)(l += l2 * ((long)arg1[3] & 0xFFFFFFFFL));
-        l >>>= 32;
-        nArray[4] = (int)(l += l2 * ((long)arg1[4] & 0xFFFFFFFFL));
-        l >>>= 32;
-        nArray2[5] = (int)(l += l2 * ((long)arg1[5] & 0xFFFFFFFFL));
-        l >>>= 32;
-        nArray[6] = (int)(l += l2 * ((long)arg1[6] & 0xFFFFFFFFL));
-        l >>>= 32;
-        nArray2[7] = (int)(l += l2 * ((long)arg1[7] & 0xFFFFFFFFL));
-        return (int)(l >>>= 32);
-    }
+   public static int spr_u2510__u2042_/* $VF was: spr┐⁂ */(int[] aint, int i, int[] aint1, int j) {
+      long k = 0L;
+      k = 0L + (aint[i + 0] & 4294967295L) + (aint1[j + 0] & 4294967295L);
+      aint[i + 0] = (int)k;
+      aint1[j + 0] = (int)k;
+      long l;
+      k = (l = k >>> 32) + (aint[i + 1] & 4294967295L) + (aint1[j + 1] & 4294967295L);
+      aint[i + 1] = (int)k;
+      aint1[j + 1] = (int)k;
+      long i1;
+      k = (i1 = k >>> 32) + (aint[i + 2] & 4294967295L) + (aint1[j + 2] & 4294967295L);
+      aint[i + 2] = (int)k;
+      aint1[j + 2] = (int)k;
+      long j1;
+      k = (j1 = k >>> 32) + (aint[i + 3] & 4294967295L) + (aint1[j + 3] & 4294967295L);
+      aint[i + 3] = (int)k;
+      aint1[j + 3] = (int)k;
+      long k1;
+      k = (k1 = k >>> 32) + (aint[i + 4] & 4294967295L) + (aint1[j + 4] & 4294967295L);
+      aint[i + 4] = (int)k;
+      aint1[j + 4] = (int)k;
+      long l1;
+      k = (l1 = k >>> 32) + (aint[i + 5] & 4294967295L) + (aint1[j + 5] & 4294967295L);
+      aint[i + 5] = (int)k;
+      aint1[j + 5] = (int)k;
+      long i2;
+      k = (i2 = k >>> 32) + (aint[i + 6] & 4294967295L) + (aint1[j + 6] & 4294967295L);
+      aint[i + 6] = (int)k;
+      aint1[j + 6] = (int)k;
+      long j2;
+      k = (j2 = k >>> 32) + (aint[i + 7] & 4294967295L) + (aint1[j + 7] & 4294967295L);
+      aint[i + 7] = (int)k;
+      aint1[j + 7] = (int)k;
+      long k2;
+      return (int)(k2 = k >>> 32);
+   }
 
-    public static int cfr_renamed_1662(int[] arg0, int arg1) {
-        if (arg1 == 0) {
-            return arg0[0] & 1;
-        }
-        if ((arg1 & 0xFF) != arg1) {
-            return 0;
-        }
-        int n = arg1 >>> 5;
-        int n2 = arg1 & 0x1F;
-        return arg0[n] >>> n2 & 1;
-    }
+   public static int spr_u21C6__u203B_/* $VF was: spr⇆※ */(int i, int[] aint, int j, int[] aint1, int k) {
+      long l = 0L;
+      long i1 = i & 4294967295L;
+      l += i1 * (aint[j + 0] & 4294967295L) + (aint1[k + 0] & 4294967295L);
+      aint1[k + 0] = (int)l;
+      long j1;
+      l = (j1 = l >>> 32) + i1 * (aint[j + 1] & 4294967295L) + (aint1[k + 1] & 4294967295L);
+      aint1[k + 1] = (int)l;
+      long k1;
+      l = (k1 = l >>> 32) + i1 * (aint[j + 2] & 4294967295L) + (aint1[k + 2] & 4294967295L);
+      aint1[k + 2] = (int)l;
+      long l1;
+      l = (l1 = l >>> 32) + i1 * (aint[j + 3] & 4294967295L) + (aint1[k + 3] & 4294967295L);
+      aint1[k + 3] = (int)l;
+      long i2;
+      l = (i2 = l >>> 32) + i1 * (aint[j + 4] & 4294967295L) + (aint1[k + 4] & 4294967295L);
+      aint1[k + 4] = (int)l;
+      long j2;
+      l = (j2 = l >>> 32) + i1 * (aint[j + 5] & 4294967295L) + (aint1[k + 5] & 4294967295L);
+      aint1[k + 5] = (int)l;
+      long k2;
+      l = (k2 = l >>> 32) + i1 * (aint[j + 6] & 4294967295L) + (aint1[k + 6] & 4294967295L);
+      aint1[k + 6] = (int)l;
+      long l2;
+      l = (l2 = l >>> 32) + i1 * (aint[j + 7] & 4294967295L) + (aint1[k + 7] & 4294967295L);
+      aint1[k + 7] = (int)l;
+      long i3;
+      return (int)(i3 = l >>> 32);
+   }
 
-    public static int cfr_renamed_1640(int[] arg0, int arg1, int[] arg2, int arg3, int[] arg4, int arg5) {
-        long l = 0L;
-        l = 0L + (((long)arg0[arg1 + 0] & 0xFFFFFFFFL) - ((long)arg2[arg3 + 0] & 0xFFFFFFFFL));
-        int[] nArray = arg4;
-        int[] nArray2 = arg4;
-        arg4[arg5 + 0] = (int)l;
-        l >>= 32;
-        arg4[arg5 + 1] = (int)(l += ((long)arg0[arg1 + 1] & 0xFFFFFFFFL) - ((long)arg2[arg3 + 1] & 0xFFFFFFFFL));
-        l >>= 32;
-        nArray[arg5 + 2] = (int)(l += ((long)arg0[arg1 + 2] & 0xFFFFFFFFL) - ((long)arg2[arg3 + 2] & 0xFFFFFFFFL));
-        l >>= 32;
-        nArray2[arg5 + 3] = (int)(l += ((long)arg0[arg1 + 3] & 0xFFFFFFFFL) - ((long)arg2[arg3 + 3] & 0xFFFFFFFFL));
-        l >>= 32;
-        nArray[arg5 + 4] = (int)(l += ((long)arg0[arg1 + 4] & 0xFFFFFFFFL) - ((long)arg2[arg3 + 4] & 0xFFFFFFFFL));
-        l >>= 32;
-        nArray2[arg5 + 5] = (int)(l += ((long)arg0[arg1 + 5] & 0xFFFFFFFFL) - ((long)arg2[arg3 + 5] & 0xFFFFFFFFL));
-        l >>= 32;
-        nArray[arg5 + 6] = (int)(l += ((long)arg0[arg1 + 6] & 0xFFFFFFFFL) - ((long)arg2[arg3 + 6] & 0xFFFFFFFFL));
-        l >>= 32;
-        nArray2[arg5 + 7] = (int)(l += ((long)arg0[arg1 + 7] & 0xFFFFFFFFL) - ((long)arg2[arg3 + 7] & 0xFFFFFFFFL));
-        return (int)(l >>= 32);
-    }
+   public static int spr_u258A__u2042_/* $VF was: spr▊⁂ */(int i, int[] aint, int[] aint1, int j) {
+      long k = 0L;
+      long l = i & 4294967295L;
+      int i1 = 0;
 
-    public static void cfr_renamed_1627(int[] arg0, int[] arg1) {
-        long l;
-        long l2;
-        long l3 = (long)arg0[0] & 0xFFFFFFFFL;
-        int n = 0;
-        int n2 = 7;
-        int n3 = 16;
-        do {
-            long l4 = arg0[n2];
-            --n2;
-            l2 = l4 & 0xFFFFFFFFL;
-            l = l2 * l2;
-            int n4 = --n3;
-            arg1[n4] = n << 31 | (int)(l >>> 33);
-            arg1[--n3] = (int)(l >>> 1);
-            n = (int)l;
-        } while (n2 > 0);
-        long l5 = l3;
-        l2 = l5 * l5;
-        long l6 = (long)(n << 31) & 0xFFFFFFFFL | l2 >>> 33;
-        int[] nArray = arg1;
-        int[] nArray2 = arg1;
-        int[] nArray3 = arg1;
-        int[] nArray4 = arg1;
-        int[] nArray5 = arg1;
-        int[] nArray6 = arg1;
-        int[] nArray7 = arg1;
-        long l7 = l2;
-        arg1[0] = (int)l7;
-        n = (int)(l7 >>> 32) & 1;
-        long l8 = (long)arg0[1] & 0xFFFFFFFFL;
-        l2 = (long)arg1[2] & 0xFFFFFFFFL;
-        int n5 = (int)(l6 += l8 * l3);
-        nArray7[1] = n5 << 1 | n;
-        n = n5 >>> 31;
-        l2 += l6 >>> 32;
-        l = (long)arg0[2] & 0xFFFFFFFFL;
-        long l9 = (long)arg1[3] & 0xFFFFFFFFL;
-        long l10 = (long)nArray7[4] & 0xFFFFFFFFL;
-        n5 = (int)(l2 += l * l3);
-        nArray6[2] = n5 << 1 | n;
-        n = n5 >>> 31;
-        l10 += (l9 += (l2 >>> 32) + l * l8) >>> 32;
-        l9 &= 0xFFFFFFFFL;
-        long l11 = (long)arg0[3] & 0xFFFFFFFFL;
-        long l12 = (long)arg1[5] & 0xFFFFFFFFL;
-        long l13 = (long)nArray6[6] & 0xFFFFFFFFL;
-        n5 = (int)(l9 += l11 * l3);
-        nArray5[3] = n5 << 1 | n;
-        n = n5 >>> 31;
-        l10 &= 0xFFFFFFFFL;
-        l13 += (l12 += ((l10 += (l9 >>> 32) + l11 * l8) >>> 32) + l11 * l) >>> 32;
-        l12 &= 0xFFFFFFFFL;
-        long l14 = (long)arg0[4] & 0xFFFFFFFFL;
-        long l15 = (long)arg1[7] & 0xFFFFFFFFL;
-        long l16 = (long)nArray5[8] & 0xFFFFFFFFL;
-        n5 = (int)(l10 += l14 * l3);
-        nArray4[4] = n5 << 1 | n;
-        n = n5 >>> 31;
-        l12 &= 0xFFFFFFFFL;
-        l13 &= 0xFFFFFFFFL;
-        l16 += (l15 += ((l13 += ((l12 += (l10 >>> 32) + l14 * l8) >>> 32) + l14 * l) >>> 32) + l14 * l11) >>> 32;
-        l15 &= 0xFFFFFFFFL;
-        long l17 = (long)arg0[5] & 0xFFFFFFFFL;
-        long l18 = (long)arg1[9] & 0xFFFFFFFFL;
-        long l19 = (long)nArray4[10] & 0xFFFFFFFFL;
-        n5 = (int)(l12 += l17 * l3);
-        nArray3[5] = n5 << 1 | n;
-        n = n5 >>> 31;
-        l13 &= 0xFFFFFFFFL;
-        l15 &= 0xFFFFFFFFL;
-        l16 &= 0xFFFFFFFFL;
-        l19 += (l18 += ((l16 += ((l15 += ((l13 += (l12 >>> 32) + l17 * l8) >>> 32) + l17 * l) >>> 32) + l17 * l11) >>> 32) + l17 * l14) >>> 32;
-        l18 &= 0xFFFFFFFFL;
-        long l20 = (long)arg0[6] & 0xFFFFFFFFL;
-        long l21 = (long)arg1[11] & 0xFFFFFFFFL;
-        long l22 = (long)nArray3[12] & 0xFFFFFFFFL;
-        n5 = (int)(l13 += l20 * l3);
-        arg1[6] = n5 << 1 | n;
-        n = n5 >>> 31;
-        l15 &= 0xFFFFFFFFL;
-        l16 &= 0xFFFFFFFFL;
-        l18 &= 0xFFFFFFFFL;
-        l19 &= 0xFFFFFFFFL;
-        l22 += (l21 += ((l19 += ((l18 += ((l16 += ((l15 += (l13 >>> 32) + l20 * l8) >>> 32) + l20 * l) >>> 32) + l20 * l11) >>> 32) + l20 * l14) >>> 32) + l20 * l17) >>> 32;
-        l21 &= 0xFFFFFFFFL;
-        long l23 = (long)arg0[7] & 0xFFFFFFFFL;
-        long l24 = (long)nArray[13] & 0xFFFFFFFFL;
-        long l25 = (long)arg1[14] & 0xFFFFFFFFL;
-        n5 = (int)(l15 += l23 * l3);
-        nArray2[7] = n5 << 1 | n;
-        n = n5 >>> 31;
-        l25 += (l24 += ((l22 += ((l21 += ((l19 += ((l18 += ((l16 += (l15 >>> 32) + l23 * l8) >>> 32) + l23 * l) >>> 32) + l23 * l11) >>> 32) + l23 * l14) >>> 32) + l23 * l17) >>> 32) + l23 * l20) >>> 32;
-        n5 = (int)l16;
-        nArray[8] = n5 << 1 | n;
-        n = n5 >>> 31;
-        n5 = (int)l18;
-        nArray2[9] = n5 << 1 | n;
-        n = n5 >>> 31;
-        n5 = (int)l19;
-        nArray[10] = n5 << 1 | n;
-        n = n5 >>> 31;
-        n5 = (int)l21;
-        nArray2[11] = n5 << 1 | n;
-        n = n5 >>> 31;
-        n5 = (int)l22;
-        nArray[12] = n5 << 1 | n;
-        n = n5 >>> 31;
-        n5 = (int)l24;
-        nArray2[13] = n5 << 1 | n;
-        n = n5 >>> 31;
-        n5 = (int)l25;
-        nArray[14] = n5 << 1 | n;
-        n = n5 >>> 31;
-        n5 = nArray2[15] + (int)(l25 >> 32);
-        nArray[15] = n5 << 1 | n;
-    }
+      do {
+         k += l * (aint[i1] & 4294967295L);
+         aint1[j + i1] = (int)k;
+         i1++;
+         k >>>= 32;
+      } while (i1 < 8);
 
-    public static int cfr_renamed_1663(int[] arg0, int[] arg1, int[] arg2) {
-        long l = 0L;
-        l = 0L + (((long)arg0[0] & 0xFFFFFFFFL) + ((long)arg1[0] & 0xFFFFFFFFL) + ((long)arg2[0] & 0xFFFFFFFFL));
-        int[] nArray = arg2;
-        int[] nArray2 = arg2;
-        arg2[0] = (int)l;
-        l >>>= 32;
-        arg2[1] = (int)(l += ((long)arg0[1] & 0xFFFFFFFFL) + ((long)arg1[1] & 0xFFFFFFFFL) + ((long)arg2[1] & 0xFFFFFFFFL));
-        l >>>= 32;
-        nArray[2] = (int)(l += ((long)arg0[2] & 0xFFFFFFFFL) + ((long)arg1[2] & 0xFFFFFFFFL) + ((long)arg2[2] & 0xFFFFFFFFL));
-        l >>>= 32;
-        nArray2[3] = (int)(l += ((long)arg0[3] & 0xFFFFFFFFL) + ((long)arg1[3] & 0xFFFFFFFFL) + ((long)arg2[3] & 0xFFFFFFFFL));
-        l >>>= 32;
-        nArray[4] = (int)(l += ((long)arg0[4] & 0xFFFFFFFFL) + ((long)arg1[4] & 0xFFFFFFFFL) + ((long)arg2[4] & 0xFFFFFFFFL));
-        l >>>= 32;
-        nArray2[5] = (int)(l += ((long)arg0[5] & 0xFFFFFFFFL) + ((long)arg1[5] & 0xFFFFFFFFL) + ((long)arg2[5] & 0xFFFFFFFFL));
-        l >>>= 32;
-        nArray[6] = (int)(l += ((long)arg0[6] & 0xFFFFFFFFL) + ((long)arg1[6] & 0xFFFFFFFFL) + ((long)arg2[6] & 0xFFFFFFFFL));
-        l >>>= 32;
-        nArray2[7] = (int)(l += ((long)arg0[7] & 0xFFFFFFFFL) + ((long)arg1[7] & 0xFFFFFFFFL) + ((long)arg2[7] & 0xFFFFFFFFL));
-        return (int)(l >>>= 32);
-    }
+      return (int)k;
+   }
 
-    public static int cfr_renamed_1664(int[] arg0, int arg1, int[] arg2, int arg3) {
-        long l = 0L;
-        l = 0L + (((long)arg2[arg3 + 0] & 0xFFFFFFFFL) - ((long)arg0[arg1 + 0] & 0xFFFFFFFFL));
-        int[] nArray = arg2;
-        int[] nArray2 = arg2;
-        arg2[arg3 + 0] = (int)l;
-        l >>= 32;
-        arg2[arg3 + 1] = (int)(l += ((long)arg2[arg3 + 1] & 0xFFFFFFFFL) - ((long)arg0[arg1 + 1] & 0xFFFFFFFFL));
-        l >>= 32;
-        nArray[arg3 + 2] = (int)(l += ((long)arg2[arg3 + 2] & 0xFFFFFFFFL) - ((long)arg0[arg1 + 2] & 0xFFFFFFFFL));
-        l >>= 32;
-        arg2[arg3 + 3] = (int)(l += ((long)arg2[arg3 + 3] & 0xFFFFFFFFL) - ((long)arg0[arg1 + 3] & 0xFFFFFFFFL));
-        l >>= 32;
-        nArray2[arg3 + 4] = (int)(l += ((long)arg2[arg3 + 4] & 0xFFFFFFFFL) - ((long)arg0[arg1 + 4] & 0xFFFFFFFFL));
-        l >>= 32;
-        nArray[arg3 + 5] = (int)(l += ((long)arg2[arg3 + 5] & 0xFFFFFFFFL) - ((long)arg0[arg1 + 5] & 0xFFFFFFFFL));
-        l >>= 32;
-        nArray2[arg3 + 6] = (int)(l += ((long)arg2[arg3 + 6] & 0xFFFFFFFFL) - ((long)arg0[arg1 + 6] & 0xFFFFFFFFL));
-        l >>= 32;
-        nArray[arg3 + 7] = (int)(l += ((long)arg2[arg3 + 7] & 0xFFFFFFFFL) - ((long)arg0[arg1 + 7] & 0xFFFFFFFFL));
-        return (int)(l >>= 32);
-    }
+   public static boolean spr_u251F__u2042_/* $VF was: spr┟⁂ */(int[] aint, int[] aint1) {
+      int i;
+      for (int j = i = 7; j >= 0; j = --i) {
+         if (aint[i] != aint1[i]) {
+            return false;
+         }
+      }
 
-    public static int cfr_renamed_1665(int[] arg0, int[] arg1, int[] arg2) {
-        int n;
-        long l = (long)arg1[0] & 0xFFFFFFFFL;
-        long l2 = (long)arg1[1] & 0xFFFFFFFFL;
-        long l3 = (long)arg1[2] & 0xFFFFFFFFL;
-        long l4 = (long)arg1[3] & 0xFFFFFFFFL;
-        long l5 = (long)arg1[4] & 0xFFFFFFFFL;
-        long l6 = (long)arg1[5] & 0xFFFFFFFFL;
-        long l7 = (long)arg1[6] & 0xFFFFFFFFL;
-        long l8 = (long)arg1[7] & 0xFFFFFFFFL;
-        long l9 = 0L;
-        int n2 = n = 0;
-        while (n2 < 8) {
-            long l10 = 0L;
-            long l11 = (long)arg0[n] & 0xFFFFFFFFL;
-            int[] nArray = arg2;
-            int[] nArray2 = arg2;
-            arg2[n + 0] = (int)(l10 += l11 * l + ((long)arg2[n + 0] & 0xFFFFFFFFL));
-            l10 >>>= 32;
-            arg2[n + 1] = (int)(l10 += l11 * l2 + ((long)arg2[n + 1] & 0xFFFFFFFFL));
-            l10 >>>= 32;
-            nArray2[n + 2] = (int)(l10 += l11 * l3 + ((long)arg2[n + 2] & 0xFFFFFFFFL));
-            l10 >>>= 32;
-            arg2[n + 3] = (int)(l10 += l11 * l4 + ((long)arg2[n + 3] & 0xFFFFFFFFL));
-            l10 >>>= 32;
-            nArray2[n + 4] = (int)(l10 += l11 * l5 + ((long)arg2[n + 4] & 0xFFFFFFFFL));
-            l10 >>>= 32;
-            nArray[n + 5] = (int)(l10 += l11 * l6 + ((long)arg2[n + 5] & 0xFFFFFFFFL));
-            l10 >>>= 32;
-            arg2[n + 6] = (int)(l10 += l11 * l7 + ((long)arg2[n + 6] & 0xFFFFFFFFL));
-            l10 >>>= 32;
-            nArray[n + 7] = (int)(l10 += l11 * l8 + ((long)arg2[n + 7] & 0xFFFFFFFFL));
-            l10 >>>= 32;
-            nArray[n + 8] = (int)(l10 += l9 + ((long)arg2[n + 8] & 0xFFFFFFFFL));
-            l9 = l10 >>> 32;
-            n2 = ++n;
-        }
-        return (int)l9;
-    }
+      return true;
+   }
 
-    public static long cfr_renamed_1666(int arg0, int[] arg1, int arg2, int[] arg3, int arg4, int[] arg5, int arg6) {
-        long l = 0L;
-        long l2 = (long)arg0 & 0xFFFFFFFFL;
-        long l3 = (long)arg1[arg2 + 0] & 0xFFFFFFFFL;
-        arg5[arg6 + 0] = (int)(l += l2 * l3 + ((long)arg3[arg4 + 0] & 0xFFFFFFFFL));
-        l >>>= 32;
-        long l4 = (long)arg1[arg2 + 1] & 0xFFFFFFFFL;
-        arg5[arg6 + 1] = (int)(l += l2 * l4 + l3 + ((long)arg3[arg4 + 1] & 0xFFFFFFFFL));
-        l >>>= 32;
-        long l5 = (long)arg1[arg2 + 2] & 0xFFFFFFFFL;
-        arg5[arg6 + 2] = (int)(l += l2 * l5 + l4 + ((long)arg3[arg4 + 2] & 0xFFFFFFFFL));
-        l >>>= 32;
-        long l6 = (long)arg1[arg2 + 3] & 0xFFFFFFFFL;
-        arg5[arg6 + 3] = (int)(l += l2 * l6 + l5 + ((long)arg3[arg4 + 3] & 0xFFFFFFFFL));
-        l >>>= 32;
-        long l7 = (long)arg1[arg2 + 4] & 0xFFFFFFFFL;
-        arg5[arg6 + 4] = (int)(l += l2 * l7 + l6 + ((long)arg3[arg4 + 4] & 0xFFFFFFFFL));
-        l >>>= 32;
-        long l8 = (long)arg1[arg2 + 5] & 0xFFFFFFFFL;
-        arg5[arg6 + 5] = (int)(l += l2 * l8 + l7 + ((long)arg3[arg4 + 5] & 0xFFFFFFFFL));
-        l >>>= 32;
-        long l9 = (long)arg1[arg2 + 6] & 0xFFFFFFFFL;
-        arg5[arg6 + 6] = (int)(l += l2 * l9 + l8 + ((long)arg3[arg4 + 6] & 0xFFFFFFFFL));
-        l >>>= 32;
-        long l10 = (long)arg1[arg2 + 7] & 0xFFFFFFFFL;
-        arg5[arg6 + 7] = (int)(l += l2 * l10 + l9 + ((long)arg3[arg4 + 7] & 0xFFFFFFFFL));
-        l >>>= 32;
-        return l += l10;
-    }
+   public static boolean spr_uFE3B__u203B_/* $VF was: spr︻※ */(int[] aint, int[] aint1) {
+      int i;
+      for (int l = i = 7; l >= 0; l = --i) {
+         int j = aint[i] ^ Integer.MIN_VALUE;
+         int k = aint1[i] ^ Integer.MIN_VALUE;
+         if (j < k) {
+            return false;
+         }
 
-    public static int cfr_renamed_1667(int arg0, long arg1, int[] arg2, int arg3) {
-        long l = 0L;
-        long l2 = (long)arg0 & 0xFFFFFFFFL;
-        long l3 = arg1 & 0xFFFFFFFFL;
-        int[] nArray = arg2;
-        nArray[arg3 + 0] = (int)(l += l2 * l3 + ((long)arg2[arg3 + 0] & 0xFFFFFFFFL));
-        l >>>= 32;
-        long l4 = arg1 >>> 32;
-        nArray[arg3 + 1] = (int)(l += l2 * l4 + l3 + ((long)arg2[arg3 + 1] & 0xFFFFFFFFL));
-        l >>>= 32;
-        arg2[arg3 + 2] = (int)(l += l4 + ((long)arg2[arg3 + 2] & 0xFFFFFFFFL));
-        l >>>= 32;
-        arg2[arg3 + 3] = (int)(l += (long)arg2[arg3 + 3] & 0xFFFFFFFFL);
-        if ((l >>>= 32) == 0L) {
-            return 0;
-        }
-        return sprrpb.cfr_renamed_1645(8, arg2, arg3, 4);
-    }
+         if (j > k) {
+            return true;
+         }
+      }
 
-    public static int cfr_renamed_1668(int[] arg0, int[] arg1) {
-        long l = 0L;
-        l = 0L + (((long)arg0[0] & 0xFFFFFFFFL) + ((long)arg1[0] & 0xFFFFFFFFL));
-        int[] nArray = arg1;
-        int[] nArray2 = arg1;
-        arg1[0] = (int)l;
-        l >>>= 32;
-        arg1[1] = (int)(l += ((long)arg0[1] & 0xFFFFFFFFL) + ((long)arg1[1] & 0xFFFFFFFFL));
-        l >>>= 32;
-        nArray[2] = (int)(l += ((long)arg0[2] & 0xFFFFFFFFL) + ((long)arg1[2] & 0xFFFFFFFFL));
-        l >>>= 32;
-        nArray2[3] = (int)(l += ((long)arg0[3] & 0xFFFFFFFFL) + ((long)arg1[3] & 0xFFFFFFFFL));
-        l >>>= 32;
-        nArray[4] = (int)(l += ((long)arg0[4] & 0xFFFFFFFFL) + ((long)arg1[4] & 0xFFFFFFFFL));
-        l >>>= 32;
-        nArray2[5] = (int)(l += ((long)arg0[5] & 0xFFFFFFFFL) + ((long)arg1[5] & 0xFFFFFFFFL));
-        l >>>= 32;
-        nArray[6] = (int)(l += ((long)arg0[6] & 0xFFFFFFFFL) + ((long)arg1[6] & 0xFFFFFFFFL));
-        l >>>= 32;
-        nArray2[7] = (int)(l += ((long)arg0[7] & 0xFFFFFFFFL) + ((long)arg1[7] & 0xFFFFFFFFL));
-        return (int)(l >>>= 32);
-    }
+      return true;
+   }
 
-    public static int cfr_renamed_1669(int[] arg0, int arg1, int[] arg2, int arg3, int[] arg4, int arg5) {
-        int n;
-        long l = (long)arg2[arg3 + 0] & 0xFFFFFFFFL;
-        long l2 = (long)arg2[arg3 + 1] & 0xFFFFFFFFL;
-        long l3 = (long)arg2[arg3 + 2] & 0xFFFFFFFFL;
-        long l4 = (long)arg2[arg3 + 3] & 0xFFFFFFFFL;
-        long l5 = (long)arg2[arg3 + 4] & 0xFFFFFFFFL;
-        long l6 = (long)arg2[arg3 + 5] & 0xFFFFFFFFL;
-        long l7 = (long)arg2[arg3 + 6] & 0xFFFFFFFFL;
-        long l8 = (long)arg2[arg3 + 7] & 0xFFFFFFFFL;
-        long l9 = 0L;
-        int n2 = n = 0;
-        while (n2 < 8) {
-            long l10 = 0L;
-            long l11 = (long)arg0[arg1 + n] & 0xFFFFFFFFL;
-            int[] nArray = arg4;
-            int[] nArray2 = arg4;
-            arg4[arg5 + 0] = (int)(l10 += l11 * l + ((long)arg4[arg5 + 0] & 0xFFFFFFFFL));
-            l10 >>>= 32;
-            arg4[arg5 + 1] = (int)(l10 += l11 * l2 + ((long)arg4[arg5 + 1] & 0xFFFFFFFFL));
-            l10 >>>= 32;
-            nArray2[arg5 + 2] = (int)(l10 += l11 * l3 + ((long)arg4[arg5 + 2] & 0xFFFFFFFFL));
-            l10 >>>= 32;
-            arg4[arg5 + 3] = (int)(l10 += l11 * l4 + ((long)arg4[arg5 + 3] & 0xFFFFFFFFL));
-            l10 >>>= 32;
-            nArray2[arg5 + 4] = (int)(l10 += l11 * l5 + ((long)arg4[arg5 + 4] & 0xFFFFFFFFL));
-            l10 >>>= 32;
-            nArray[arg5 + 5] = (int)(l10 += l11 * l6 + ((long)arg4[arg5 + 5] & 0xFFFFFFFFL));
-            l10 >>>= 32;
-            arg4[arg5 + 6] = (int)(l10 += l11 * l7 + ((long)arg4[arg5 + 6] & 0xFFFFFFFFL));
-            l10 >>>= 32;
-            nArray[arg5 + 7] = (int)(l10 += l11 * l8 + ((long)arg4[arg5 + 7] & 0xFFFFFFFFL));
-            l10 >>>= 32;
-            nArray[arg5 + 8] = (int)(l10 += l9 + ((long)arg4[arg5 + 8] & 0xFFFFFFFFL));
-            ++arg5;
-            l9 = l10 >>> 32;
-            n2 = ++n;
-        }
-        return (int)l9;
-    }
+   public static int spr_u224B__u203B_/* $VF was: spr≋※ */(int[] aint, int[] aint1) {
+      long i = 0L;
+      i = 0L + ((aint1[0] & 4294967295L) - (aint[0] & 4294967295L));
+      aint1[0] = (int)i;
+      long j;
+      i = (j = i >> 32) + ((aint1[1] & 4294967295L) - (aint[1] & 4294967295L));
+      aint1[1] = (int)i;
+      long k;
+      i = (k = i >> 32) + ((aint1[2] & 4294967295L) - (aint[2] & 4294967295L));
+      aint1[2] = (int)i;
+      long l;
+      i = (l = i >> 32) + ((aint1[3] & 4294967295L) - (aint[3] & 4294967295L));
+      aint1[3] = (int)i;
+      long i1;
+      i = (i1 = i >> 32) + ((aint1[4] & 4294967295L) - (aint[4] & 4294967295L));
+      aint1[4] = (int)i;
+      long j1;
+      i = (j1 = i >> 32) + ((aint1[5] & 4294967295L) - (aint[5] & 4294967295L));
+      aint1[5] = (int)i;
+      long k1;
+      i = (k1 = i >> 32) + ((aint1[6] & 4294967295L) - (aint[6] & 4294967295L));
+      aint1[6] = (int)i;
+      long l1;
+      i = (l1 = i >> 32) + ((aint1[7] & 4294967295L) - (aint[7] & 4294967295L));
+      aint1[7] = (int)i;
+      long i2;
+      return (int)(i2 = i >> 32);
+   }
+
+   public static BigInteger spr_u2580__u2042_/* $VF was: spr▀⁂ */(int[] aint) {
+      byte[] abyte1 = new byte[32];
+      boolean flag = true;
+      byte[] abyte = abyte1;
+
+      int i;
+      for (int k = i = 0; k < 8; k = ++i) {
+         int j;
+         if ((j = aint[i]) != 0) {
+            sprtsa.spr_u2503__u2021_/* $VF was: spr┃‡ */(j, abyte, 7 - i << 2);
+         }
+      }
+
+      return new BigInteger(1, abyte);
+   }
+
+   public static int[] spr_u2158__u2042_/* $VF was: spr⅘⁂ */(BigInteger biginteger) {
+      if (biginteger.signum() >= 0 && biginteger.bitLength() <= 256) {
+         int[] aint = spr_u2447__u203B_/* $VF was: spr⑇※ */();
+         int i = 0;
+
+         for (BigInteger biginteger1 = biginteger; biginteger1.signum() != 0; biginteger1 = biginteger = biginteger.shiftRight(32)) {
+            int j = i;
+            int k = biginteger.intValue();
+            i++;
+            aint[j] = k;
+         }
+
+         return aint;
+      } else {
+         throw new IllegalArgumentException();
+      }
+   }
+
+   public static void spr_u2242__u203B_/* $VF was: spr≂※ */(int[] aint, int[] aint1) {
+      aint1[0] = aint[0];
+      aint1[1] = aint[1];
+      aint1[2] = aint[2];
+      aint1[3] = aint[3];
+      aint1[4] = aint[4];
+      aint1[5] = aint[5];
+      aint1[6] = aint[6];
+      aint1[7] = aint[7];
+   }
+
+   public static int spr_u2247__u203B_/* $VF was: spr≇※ */(int[] aint, int[] aint1, int[] aint2) {
+      long i = 0L;
+      i = 0L + (aint[0] & 4294967295L) + (aint1[0] & 4294967295L);
+      aint2[0] = (int)i;
+      long j;
+      i = (j = i >>> 32) + (aint[1] & 4294967295L) + (aint1[1] & 4294967295L);
+      aint2[1] = (int)i;
+      long k;
+      i = (k = i >>> 32) + (aint[2] & 4294967295L) + (aint1[2] & 4294967295L);
+      aint2[2] = (int)i;
+      long l;
+      i = (l = i >>> 32) + (aint[3] & 4294967295L) + (aint1[3] & 4294967295L);
+      aint2[3] = (int)i;
+      long i1;
+      i = (i1 = i >>> 32) + (aint[4] & 4294967295L) + (aint1[4] & 4294967295L);
+      aint2[4] = (int)i;
+      long j1;
+      i = (j1 = i >>> 32) + (aint[5] & 4294967295L) + (aint1[5] & 4294967295L);
+      aint2[5] = (int)i;
+      long k1;
+      i = (k1 = i >>> 32) + (aint[6] & 4294967295L) + (aint1[6] & 4294967295L);
+      aint2[6] = (int)i;
+      long l1;
+      i = (l1 = i >>> 32) + (aint[7] & 4294967295L) + (aint1[7] & 4294967295L);
+      aint2[7] = (int)i;
+      long i2;
+      return (int)(i2 = i >>> 32);
+   }
+
+   public static int spr_u257D__u2042_/* $VF was: spr╽⁂ */(int[] aint, int i, int[] aint1, int j, int[] aint2, int k) {
+      long l = 0L;
+      l = 0L + (aint[i + 0] & 4294967295L) + (aint1[j + 0] & 4294967295L);
+      aint2[k + 0] = (int)l;
+      long i1;
+      l = (i1 = l >>> 32) + (aint[i + 1] & 4294967295L) + (aint1[j + 1] & 4294967295L);
+      aint2[k + 1] = (int)l;
+      long j1;
+      l = (j1 = l >>> 32) + (aint[i + 2] & 4294967295L) + (aint1[j + 2] & 4294967295L);
+      aint2[k + 2] = (int)l;
+      long k1;
+      l = (k1 = l >>> 32) + (aint[i + 3] & 4294967295L) + (aint1[j + 3] & 4294967295L);
+      aint2[k + 3] = (int)l;
+      long l1;
+      l = (l1 = l >>> 32) + (aint[i + 4] & 4294967295L) + (aint1[j + 4] & 4294967295L);
+      aint2[k + 4] = (int)l;
+      long i2;
+      l = (i2 = l >>> 32) + (aint[i + 5] & 4294967295L) + (aint1[j + 5] & 4294967295L);
+      aint2[k + 5] = (int)l;
+      long j2;
+      l = (j2 = l >>> 32) + (aint[i + 6] & 4294967295L) + (aint1[j + 6] & 4294967295L);
+      aint2[k + 6] = (int)l;
+      long k2;
+      l = (k2 = l >>> 32) + (aint[i + 7] & 4294967295L) + (aint1[j + 7] & 4294967295L);
+      aint2[k + 7] = (int)l;
+      long l2;
+      return (int)(l2 = l >>> 32);
+   }
+
+   public static void spr_u2521__u2042_/* $VF was: spr┡⁂ */(int[] aint, int i, int[] aint1, int j) {
+      long k = aint[i + 0] & 4294967295L;
+      int i1 = 0;
+      int k1 = 7;
+      int l1 = 16;
+
+      do {
+         int i9 = i + k1;
+         k1--;
+         long j2 = (aint[i9] & 4294967295L) * (aint[i9] & 4294967295L);
+         int j9 = j + --l1;
+         int k9 = i1 << 31 | (int)(j2 >>> 33);
+         l1--;
+         aint1[j9] = k9;
+         aint1[j + l1] = (int)(j2 >>> 1);
+         i1 = (int)j2;
+      } while (k1 > 0);
+
+      long i2 = k * k;
+      long l = i1 << 31 & 4294967295L | i2 >>> 33;
+      aint1[j + 0] = (int)i2;
+      i1 = (int)(i2 >>> 32) & 1;
+      long i7 = aint[i + 1] & 4294967295L;
+      i2 = aint1[j + 2] & 4294967295L;
+      long l6;
+      int j1 = (int)(l6 = l + i7 * k);
+      aint1[j + 1] = j1 << 1 | i1;
+      i1 = j1 >>> 31;
+      i2 += l6 >>> 32;
+      long k7 = aint[i + 2] & 4294967295L;
+      long k2 = aint1[j + 3] & 4294967295L;
+      long l2 = aint1[j + 4] & 4294967295L;
+      long j7;
+      j1 = (int)(j7 = i2 + k7 * k);
+      aint1[j + 2] = j1 << 1 | i1;
+      i1 = j1 >>> 31;
+      k2 += (j7 >>> 32) + k7 * i7;
+      l2 += k2 >>> 32;
+      k2 &= 4294967295L;
+      long i3 = aint[i + 3] & 4294967295L;
+      long j3 = aint1[j + 5] & 4294967295L;
+      long k3 = aint1[j + 6] & 4294967295L;
+      long l7;
+      j1 = (int)(l7 = k2 + i3 * k);
+      aint1[j + 3] = j1 << 1 | i1;
+      i1 = j1 >>> 31;
+      l2 += (l7 >>> 32) + i3 * i7;
+      j3 += (l2 >>> 32) + i3 * k7;
+      l2 &= 4294967295L;
+      k3 += j3 >>> 32;
+      j3 &= 4294967295L;
+      long l3 = aint[i + 4] & 4294967295L;
+      long i4 = aint1[j + 7] & 4294967295L;
+      long j4 = aint1[j + 8] & 4294967295L;
+      long i8;
+      j1 = (int)(i8 = l2 + l3 * k);
+      aint1[j + 4] = j1 << 1 | i1;
+      i1 = j1 >>> 31;
+      j3 += (i8 >>> 32) + l3 * i7;
+      k3 += (j3 >>> 32) + l3 * k7;
+      j3 &= 4294967295L;
+      i4 += (k3 >>> 32) + l3 * i3;
+      k3 &= 4294967295L;
+      j4 += i4 >>> 32;
+      i4 &= 4294967295L;
+      long k4 = aint[i + 5] & 4294967295L;
+      long l4 = aint1[j + 9] & 4294967295L;
+      long i5 = aint1[j + 10] & 4294967295L;
+      long j8;
+      j1 = (int)(j8 = j3 + k4 * k);
+      aint1[j + 5] = j1 << 1 | i1;
+      i1 = j1 >>> 31;
+      k3 += (j8 >>> 32) + k4 * i7;
+      i4 += (k3 >>> 32) + k4 * k7;
+      k3 &= 4294967295L;
+      j4 += (i4 >>> 32) + k4 * i3;
+      i4 &= 4294967295L;
+      l4 += (j4 >>> 32) + k4 * l3;
+      j4 &= 4294967295L;
+      i5 += l4 >>> 32;
+      l4 &= 4294967295L;
+      long j5 = aint[i + 6] & 4294967295L;
+      long k5 = aint1[j + 11] & 4294967295L;
+      long l5 = aint1[j + 12] & 4294967295L;
+      long k8;
+      j1 = (int)(k8 = k3 + j5 * k);
+      aint1[j + 6] = j1 << 1 | i1;
+      i1 = j1 >>> 31;
+      i4 += (k8 >>> 32) + j5 * i7;
+      j4 += (i4 >>> 32) + j5 * k7;
+      i4 &= 4294967295L;
+      l4 += (j4 >>> 32) + j5 * i3;
+      j4 &= 4294967295L;
+      i5 += (l4 >>> 32) + j5 * l3;
+      l4 &= 4294967295L;
+      k5 += (i5 >>> 32) + j5 * k4;
+      i5 &= 4294967295L;
+      l5 += k5 >>> 32;
+      k5 &= 4294967295L;
+      long i6 = aint[i + 7] & 4294967295L;
+      long j6 = aint1[j + 13] & 4294967295L;
+      long k6 = aint1[j + 14] & 4294967295L;
+      long l8;
+      j1 = (int)(l8 = i4 + i6 * k);
+      aint1[j + 7] = j1 << 1 | i1;
+      i1 = j1 >>> 31;
+      j4 += (l8 >>> 32) + i6 * i7;
+      l4 += (j4 >>> 32) + i6 * k7;
+      i5 += (l4 >>> 32) + i6 * i3;
+      k5 += (i5 >>> 32) + i6 * l3;
+      l5 += (k5 >>> 32) + i6 * k4;
+      j6 += (l5 >>> 32) + i6 * j5;
+      k6 += j6 >>> 32;
+      j1 = (int)j4;
+      aint1[j + 8] = j1 << 1 | i1;
+      i1 = j1 >>> 31;
+      j1 = (int)l4;
+      aint1[j + 9] = j1 << 1 | i1;
+      i1 = j1 >>> 31;
+      j1 = (int)i5;
+      aint1[j + 10] = j1 << 1 | i1;
+      i1 = j1 >>> 31;
+      j1 = (int)k5;
+      aint1[j + 11] = j1 << 1 | i1;
+      i1 = j1 >>> 31;
+      j1 = (int)l5;
+      aint1[j + 12] = j1 << 1 | i1;
+      i1 = j1 >>> 31;
+      j1 = (int)j6;
+      aint1[j + 13] = j1 << 1 | i1;
+      i1 = j1 >>> 31;
+      j1 = (int)k6;
+      aint1[j + 14] = j1 << 1 | i1;
+      i1 = j1 >>> 31;
+      j1 = aint1[j + 15] + (int)(k6 >> 32);
+      aint1[j + 15] = j1 << 1 | i1;
+   }
+
+   public static int spr_u00AC__u203B_/* $VF was: spr¬※ */(int[] aint, int[] aint1, int[] aint2) {
+      long i = 0L;
+      i = 0L + ((aint2[0] & 4294967295L) - (aint[0] & 4294967295L) - (aint1[0] & 4294967295L));
+      aint2[0] = (int)i;
+      long j;
+      i = (j = i >> 32) + ((aint2[1] & 4294967295L) - (aint[1] & 4294967295L) - (aint1[1] & 4294967295L));
+      aint2[1] = (int)i;
+      long k;
+      i = (k = i >> 32) + ((aint2[2] & 4294967295L) - (aint[2] & 4294967295L) - (aint1[2] & 4294967295L));
+      aint2[2] = (int)i;
+      long l;
+      i = (l = i >> 32) + ((aint2[3] & 4294967295L) - (aint[3] & 4294967295L) - (aint1[3] & 4294967295L));
+      aint2[3] = (int)i;
+      long i1;
+      i = (i1 = i >> 32) + ((aint2[4] & 4294967295L) - (aint[4] & 4294967295L) - (aint1[4] & 4294967295L));
+      aint2[4] = (int)i;
+      long j1;
+      i = (j1 = i >> 32) + ((aint2[5] & 4294967295L) - (aint[5] & 4294967295L) - (aint1[5] & 4294967295L));
+      aint2[5] = (int)i;
+      long k1;
+      i = (k1 = i >> 32) + ((aint2[6] & 4294967295L) - (aint[6] & 4294967295L) - (aint1[6] & 4294967295L));
+      aint2[6] = (int)i;
+      long l1;
+      i = (l1 = i >> 32) + ((aint2[7] & 4294967295L) - (aint[7] & 4294967295L) - (aint1[7] & 4294967295L));
+      aint2[7] = (int)i;
+      long i2;
+      return (int)(i2 = i >> 32);
+   }
+
+   public static int spr_u252F__u2042_/* $VF was: spr┯⁂ */(int i, long j, int[] aint, int k) {
+      long l = 0L;
+      long i1 = i & 4294967295L;
+      l += i1 * (j & 4294967295L) + (aint[k + 0] & 4294967295L);
+      aint[k + 0] = (int)l;
+      long j1;
+      l = (j1 = l >>> 32) + i1 * (j >>> 32) + (aint[k + 1] & 4294967295L);
+      aint[k + 1] = (int)l;
+      long k1;
+      l = (k1 = l >>> 32) + (aint[k + 2] & 4294967295L);
+      aint[k + 2] = (int)l;
+      long l1;
+      return (l1 = l >>> 32) == 0L ? 0 : sprrpb.spr_u257B__u203C_/* $VF was: spr╻‼ */(8, aint, k, 3);
+   }
+
+   public static String spr_u2156__u201C_/* $VF was: spr⅖“ */(String s) {
+      int k1 = (3 ^ 5) << 4 ^ 2 << 1;
+      int l1 = 5 << 3 ^ 1;
+      int i2 = 4 << 3 ^ 2;
+      int j2 = s.length();
+      char[] achar1 = new char[j2];
+      boolean flag = true;
+      int j;
+      int i1 = j = j2 - 1;
+      char[] achar = achar1;
+      int k = i2;
+      int l = i1;
+      int i = k1;
+
+      while (l >= 0) {
+         l1 = j;
+         int j1 = s.charAt(j);
+         j--;
+         achar[l1] = (char)(j1 ^ i);
+         if (j < 0) {
+            break;
+         }
+
+         j1 = j--;
+         achar[j1] = (char)(s.charAt(j1) ^ k);
+         l = j;
+      }
+
+      return new String(achar);
+   }
+
+   public static int spr_u2328__u203B_/* $VF was: spr⌨※ */(int i, int[] aint, int[] aint1) {
+      long j = 0L;
+      long k = i & 4294967295L;
+      j += k * (aint1[0] & 4294967295L) + (aint[0] & 4294967295L);
+      aint1[0] = (int)j;
+      long l;
+      j = (l = j >>> 32) + k * (aint1[1] & 4294967295L) + (aint[1] & 4294967295L);
+      aint1[1] = (int)j;
+      long i1;
+      j = (i1 = j >>> 32) + k * (aint1[2] & 4294967295L) + (aint[2] & 4294967295L);
+      aint1[2] = (int)j;
+      long j1;
+      j = (j1 = j >>> 32) + k * (aint1[3] & 4294967295L) + (aint[3] & 4294967295L);
+      aint1[3] = (int)j;
+      long k1;
+      j = (k1 = j >>> 32) + k * (aint1[4] & 4294967295L) + (aint[4] & 4294967295L);
+      aint1[4] = (int)j;
+      long l1;
+      j = (l1 = j >>> 32) + k * (aint1[5] & 4294967295L) + (aint[5] & 4294967295L);
+      aint1[5] = (int)j;
+      long i2;
+      j = (i2 = j >>> 32) + k * (aint1[6] & 4294967295L) + (aint[6] & 4294967295L);
+      aint1[6] = (int)j;
+      long j2;
+      j = (j2 = j >>> 32) + k * (aint1[7] & 4294967295L) + (aint[7] & 4294967295L);
+      aint1[7] = (int)j;
+      long k2;
+      return (int)(k2 = j >>> 32);
+   }
+
+   public static boolean spr_u21A1__u203B_/* $VF was: spr↡※ */(int[] aint) {
+      if (aint[0] != 1) {
+         return false;
+      }
+
+      int i;
+      for (int j = i = 1; j < 8; j = ++i) {
+         if (aint[i] != 0) {
+            return false;
+         }
+      }
+
+      return true;
+   }
+
+   public static boolean spr_u2526__u2042_/* $VF was: spr┦⁂ */(int[] aint) {
+      int i;
+      for (int j = i = 0; j < 8; j = ++i) {
+         if (aint[i] != 0) {
+            return false;
+         }
+      }
+
+      return true;
+   }
+
+   public static int spr_u2102__u2042_/* $VF was: sprℂ⁂ */(int[] aint, int i, int[] aint1, int j, int k) {
+      long l = (k & 4294967295L) + (aint[i + 0] & 4294967295L) + (aint1[j + 0] & 4294967295L);
+      aint1[j + 0] = (int)l;
+      long i1;
+      l = (i1 = l >>> 32) + (aint[i + 1] & 4294967295L) + (aint1[j + 1] & 4294967295L);
+      aint1[j + 1] = (int)l;
+      long j1;
+      l = (j1 = l >>> 32) + (aint[i + 2] & 4294967295L) + (aint1[j + 2] & 4294967295L);
+      aint1[j + 2] = (int)l;
+      long k1;
+      l = (k1 = l >>> 32) + (aint[i + 3] & 4294967295L) + (aint1[j + 3] & 4294967295L);
+      aint1[j + 3] = (int)l;
+      long l1;
+      l = (l1 = l >>> 32) + (aint[i + 4] & 4294967295L) + (aint1[j + 4] & 4294967295L);
+      aint1[j + 4] = (int)l;
+      long i2;
+      l = (i2 = l >>> 32) + (aint[i + 5] & 4294967295L) + (aint1[j + 5] & 4294967295L);
+      aint1[j + 5] = (int)l;
+      long j2;
+      l = (j2 = l >>> 32) + (aint[i + 6] & 4294967295L) + (aint1[j + 6] & 4294967295L);
+      aint1[j + 6] = (int)l;
+      long k2;
+      l = (k2 = l >>> 32) + (aint[i + 7] & 4294967295L) + (aint1[j + 7] & 4294967295L);
+      aint1[j + 7] = (int)l;
+      long l2;
+      return (int)(l2 = l >>> 32);
+   }
+
+   public static void spr_u215E__u2042_/* $VF was: spr⅞⁂ */(int[] aint, int[] aint1, int[] aint2) {
+      long i = aint1[0] & 4294967295L;
+      long j = aint1[1] & 4294967295L;
+      long k = aint1[2] & 4294967295L;
+      long l = aint1[3] & 4294967295L;
+      long i1 = aint1[4] & 4294967295L;
+      long j1 = aint1[5] & 4294967295L;
+      long k1 = aint1[6] & 4294967295L;
+      long l1 = aint1[7] & 4294967295L;
+      long i2 = 0L;
+      long k2 = aint[0] & 4294967295L;
+      i2 += k2 * i;
+      aint2[0] = (int)i2;
+      long i3;
+      i2 = (i3 = i2 >>> 32) + k2 * j;
+      aint2[1] = (int)i2;
+      long j3;
+      i2 = (j3 = i2 >>> 32) + k2 * k;
+      aint2[2] = (int)i2;
+      long k3;
+      i2 = (k3 = i2 >>> 32) + k2 * l;
+      aint2[3] = (int)i2;
+      long l3;
+      i2 = (l3 = i2 >>> 32) + k2 * i1;
+      aint2[4] = (int)i2;
+      long i4;
+      i2 = (i4 = i2 >>> 32) + k2 * j1;
+      aint2[5] = (int)i2;
+      long j4;
+      i2 = (j4 = i2 >>> 32) + k2 * k1;
+      aint2[6] = (int)i2;
+      long k4;
+      i2 = (k4 = i2 >>> 32) + k2 * l1;
+      aint2[7] = (int)i2;
+      i2 >>>= 32;
+      aint2[8] = (int)i2;
+
+      for (int l4 = 1; l4 < 8; ) {
+         long j2 = 0L;
+         long l2 = aint[l4] & 4294967295L;
+         j2 += l2 * i + (aint2[l4 + 0] & 4294967295L);
+         aint2[l4 + 0] = (int)j2;
+         long i5;
+         j2 = (i5 = j2 >>> 32) + l2 * j + (aint2[l4 + 1] & 4294967295L);
+         aint2[l4 + 1] = (int)j2;
+         long j5;
+         j2 = (j5 = j2 >>> 32) + l2 * k + (aint2[l4 + 2] & 4294967295L);
+         aint2[l4 + 2] = (int)j2;
+         long k5;
+         j2 = (k5 = j2 >>> 32) + l2 * l + (aint2[l4 + 3] & 4294967295L);
+         aint2[l4 + 3] = (int)j2;
+         long l5;
+         j2 = (l5 = j2 >>> 32) + l2 * i1 + (aint2[l4 + 4] & 4294967295L);
+         aint2[l4 + 4] = (int)j2;
+         long i6;
+         j2 = (i6 = j2 >>> 32) + l2 * j1 + (aint2[l4 + 5] & 4294967295L);
+         aint2[l4 + 5] = (int)j2;
+         long j6;
+         j2 = (j6 = j2 >>> 32) + l2 * k1 + (aint2[l4 + 6] & 4294967295L);
+         aint2[l4 + 6] = (int)j2;
+         long k6;
+         j2 = (k6 = j2 >>> 32) + l2 * l1 + (aint2[l4 + 7] & 4294967295L);
+         aint2[l4 + 7] = (int)j2;
+         j2 >>>= 32;
+         int i7 = l4 + 8;
+         int j7 = (int)j2;
+         l4++;
+         aint2[i7] = j7;
+      }
+   }
+
+   public static int spr_u2020__u203B_/* $VF was: spr†※ */(int i, int[] aint) {
+      long j = 0L;
+      long k = i & 4294967295L;
+      j += k * (aint[0] & 4294967295L);
+      aint[0] = (int)j;
+      long l;
+      j = (l = j >>> 32) + k * (aint[1] & 4294967295L);
+      aint[1] = (int)j;
+      long i1;
+      j = (i1 = j >>> 32) + k * (aint[2] & 4294967295L);
+      aint[2] = (int)j;
+      long j1;
+      j = (j1 = j >>> 32) + k * (aint[3] & 4294967295L);
+      aint[3] = (int)j;
+      long k1;
+      j = (k1 = j >>> 32) + k * (aint[4] & 4294967295L);
+      aint[4] = (int)j;
+      long l1;
+      j = (l1 = j >>> 32) + k * (aint[5] & 4294967295L);
+      aint[5] = (int)j;
+      long i2;
+      j = (i2 = j >>> 32) + k * (aint[6] & 4294967295L);
+      aint[6] = (int)j;
+      long j2;
+      j = (j2 = j >>> 32) + k * (aint[7] & 4294967295L);
+      aint[7] = (int)j;
+      long k2;
+      return (int)(k2 = j >>> 32);
+   }
+
+   public static int spr_u2592__u2042_/* $VF was: spr▒⁂ */(int[] aint, int i) {
+      if (i == 0) {
+         return aint[0] & 1;
+      }
+
+      if ((i & 0xFF) != i) {
+         return 0;
+      }
+
+      int j = i >>> 5;
+      int k = i & 31;
+      return aint[j] >>> k & 1;
+   }
+
+   public static int spr_u2543__u2042_/* $VF was: spr╃⁂ */(int[] aint, int i, int[] aint1, int j, int[] aint2, int k) {
+      long l = 0L;
+      l = 0L + ((aint[i + 0] & 4294967295L) - (aint1[j + 0] & 4294967295L));
+      aint2[k + 0] = (int)l;
+      long i1;
+      l = (i1 = l >> 32) + ((aint[i + 1] & 4294967295L) - (aint1[j + 1] & 4294967295L));
+      aint2[k + 1] = (int)l;
+      long j1;
+      l = (j1 = l >> 32) + ((aint[i + 2] & 4294967295L) - (aint1[j + 2] & 4294967295L));
+      aint2[k + 2] = (int)l;
+      long k1;
+      l = (k1 = l >> 32) + ((aint[i + 3] & 4294967295L) - (aint1[j + 3] & 4294967295L));
+      aint2[k + 3] = (int)l;
+      long l1;
+      l = (l1 = l >> 32) + ((aint[i + 4] & 4294967295L) - (aint1[j + 4] & 4294967295L));
+      aint2[k + 4] = (int)l;
+      long i2;
+      l = (i2 = l >> 32) + ((aint[i + 5] & 4294967295L) - (aint1[j + 5] & 4294967295L));
+      aint2[k + 5] = (int)l;
+      long j2;
+      l = (j2 = l >> 32) + ((aint[i + 6] & 4294967295L) - (aint1[j + 6] & 4294967295L));
+      aint2[k + 6] = (int)l;
+      long k2;
+      l = (k2 = l >> 32) + ((aint[i + 7] & 4294967295L) - (aint1[j + 7] & 4294967295L));
+      aint2[k + 7] = (int)l;
+      long l2;
+      return (int)(l2 = l >> 32);
+   }
+
+   public static void spr_u2327__u203B_/* $VF was: spr⌧※ */(int[] aint, int[] aint1) {
+      long i = aint[0] & 4294967295L;
+      int k = 0;
+      int i1 = 7;
+      int j1 = 16;
+
+      do {
+         long k8 = aint[i1];
+         i1--;
+         k8 = (k8 & 4294967295L) * (k8 & 4294967295L);
+         j1--;
+         long l1 = k8;
+         int l8 = j1;
+         int i9 = k << 31 | (int)(l1 >>> 33);
+         j1--;
+         aint1[l8] = i9;
+         aint1[j1] = (int)(l1 >>> 1);
+         k = (int)l1;
+      } while (i1 > 0);
+
+      long k1 = i * i;
+      long j = k << 31 & 4294967295L | k1 >>> 33;
+      aint1[0] = (int)k1;
+      k = (int)(k1 >>> 32) & 1;
+      long k6 = aint[1] & 4294967295L;
+      k1 = aint1[2] & 4294967295L;
+      int l;
+      long j6;
+      aint1[1] = (l = (int)(j6 = j + k6 * i)) << 1 | k;
+      k = l >>> 31;
+      k1 += j6 >>> 32;
+      long i7 = aint[2] & 4294967295L;
+      long i2 = aint1[3] & 4294967295L;
+      long j2 = aint1[4] & 4294967295L;
+      long l6;
+      l = (int)(l6 = k1 + i7 * i);
+      aint1[2] = l << 1 | k;
+      k = l >>> 31;
+      i2 += (l6 >>> 32) + i7 * k6;
+      j2 += i2 >>> 32;
+      i2 &= 4294967295L;
+      long k2 = aint[3] & 4294967295L;
+      long l2 = aint1[5] & 4294967295L;
+      long i3 = aint1[6] & 4294967295L;
+      long j7;
+      l = (int)(j7 = i2 + k2 * i);
+      aint1[3] = l << 1 | k;
+      k = l >>> 31;
+      j2 += (j7 >>> 32) + k2 * k6;
+      l2 += (j2 >>> 32) + k2 * i7;
+      j2 &= 4294967295L;
+      i3 += l2 >>> 32;
+      l2 &= 4294967295L;
+      long j3 = aint[4] & 4294967295L;
+      long k3 = aint1[7] & 4294967295L;
+      long l3 = aint1[8] & 4294967295L;
+      long k7;
+      l = (int)(k7 = j2 + j3 * i);
+      aint1[4] = l << 1 | k;
+      k = l >>> 31;
+      l2 += (k7 >>> 32) + j3 * k6;
+      i3 += (l2 >>> 32) + j3 * i7;
+      l2 &= 4294967295L;
+      k3 += (i3 >>> 32) + j3 * k2;
+      i3 &= 4294967295L;
+      l3 += k3 >>> 32;
+      k3 &= 4294967295L;
+      long i4 = aint[5] & 4294967295L;
+      long j4 = aint1[9] & 4294967295L;
+      long k4 = aint1[10] & 4294967295L;
+      long l7;
+      l = (int)(l7 = l2 + i4 * i);
+      aint1[5] = l << 1 | k;
+      k = l >>> 31;
+      i3 += (l7 >>> 32) + i4 * k6;
+      k3 += (i3 >>> 32) + i4 * i7;
+      i3 &= 4294967295L;
+      l3 += (k3 >>> 32) + i4 * k2;
+      k3 &= 4294967295L;
+      j4 += (l3 >>> 32) + i4 * j3;
+      l3 &= 4294967295L;
+      k4 += j4 >>> 32;
+      j4 &= 4294967295L;
+      long l4 = aint[6] & 4294967295L;
+      long i5 = aint1[11] & 4294967295L;
+      long j5 = aint1[12] & 4294967295L;
+      long i8;
+      l = (int)(i8 = i3 + l4 * i);
+      aint1[6] = l << 1 | k;
+      k = l >>> 31;
+      k3 += (i8 >>> 32) + l4 * k6;
+      l3 += (k3 >>> 32) + l4 * i7;
+      k3 &= 4294967295L;
+      j4 += (l3 >>> 32) + l4 * k2;
+      l3 &= 4294967295L;
+      k4 += (j4 >>> 32) + l4 * j3;
+      j4 &= 4294967295L;
+      i5 += (k4 >>> 32) + l4 * i4;
+      k4 &= 4294967295L;
+      j5 += i5 >>> 32;
+      i5 &= 4294967295L;
+      long k5 = aint[7] & 4294967295L;
+      long l5 = aint1[13] & 4294967295L;
+      long i6 = aint1[14] & 4294967295L;
+      long j8;
+      l = (int)(j8 = k3 + k5 * i);
+      aint1[7] = l << 1 | k;
+      k = l >>> 31;
+      l3 += (j8 >>> 32) + k5 * k6;
+      j4 += (l3 >>> 32) + k5 * i7;
+      k4 += (j4 >>> 32) + k5 * k2;
+      i5 += (k4 >>> 32) + k5 * j3;
+      j5 += (i5 >>> 32) + k5 * i4;
+      l5 += (j5 >>> 32) + k5 * l4;
+      i6 += l5 >>> 32;
+      l = (int)l3;
+      aint1[8] = l << 1 | k;
+      k = l >>> 31;
+      l = (int)j4;
+      aint1[9] = l << 1 | k;
+      k = l >>> 31;
+      l = (int)k4;
+      aint1[10] = l << 1 | k;
+      k = l >>> 31;
+      l = (int)i5;
+      aint1[11] = l << 1 | k;
+      k = l >>> 31;
+      l = (int)j5;
+      aint1[12] = l << 1 | k;
+      k = l >>> 31;
+      l = (int)l5;
+      aint1[13] = l << 1 | k;
+      k = l >>> 31;
+      l = (int)i6;
+      aint1[14] = l << 1 | k;
+      k = l >>> 31;
+      l = aint1[15] + (int)(i6 >> 32);
+      aint1[15] = l << 1 | k;
+   }
+
+   public static int spr_u232D__u203B_/* $VF was: spr⌭※ */(int[] aint, int[] aint1, int[] aint2) {
+      long i = 0L;
+      i = 0L + (aint[0] & 4294967295L) + (aint1[0] & 4294967295L) + (aint2[0] & 4294967295L);
+      aint2[0] = (int)i;
+      long j;
+      i = (j = i >>> 32) + (aint[1] & 4294967295L) + (aint1[1] & 4294967295L) + (aint2[1] & 4294967295L);
+      aint2[1] = (int)i;
+      long k;
+      i = (k = i >>> 32) + (aint[2] & 4294967295L) + (aint1[2] & 4294967295L) + (aint2[2] & 4294967295L);
+      aint2[2] = (int)i;
+      long l;
+      i = (l = i >>> 32) + (aint[3] & 4294967295L) + (aint1[3] & 4294967295L) + (aint2[3] & 4294967295L);
+      aint2[3] = (int)i;
+      long i1;
+      i = (i1 = i >>> 32) + (aint[4] & 4294967295L) + (aint1[4] & 4294967295L) + (aint2[4] & 4294967295L);
+      aint2[4] = (int)i;
+      long j1;
+      i = (j1 = i >>> 32) + (aint[5] & 4294967295L) + (aint1[5] & 4294967295L) + (aint2[5] & 4294967295L);
+      aint2[5] = (int)i;
+      long k1;
+      i = (k1 = i >>> 32) + (aint[6] & 4294967295L) + (aint1[6] & 4294967295L) + (aint2[6] & 4294967295L);
+      aint2[6] = (int)i;
+      long l1;
+      i = (l1 = i >>> 32) + (aint[7] & 4294967295L) + (aint1[7] & 4294967295L) + (aint2[7] & 4294967295L);
+      aint2[7] = (int)i;
+      long i2;
+      return (int)(i2 = i >>> 32);
+   }
+
+   public static int spr_u250F__u203B_/* $VF was: spr┏※ */(int[] aint, int i, int[] aint1, int j) {
+      long k = 0L;
+      k = 0L + ((aint1[j + 0] & 4294967295L) - (aint[i + 0] & 4294967295L));
+      aint1[j + 0] = (int)k;
+      long l;
+      k = (l = k >> 32) + ((aint1[j + 1] & 4294967295L) - (aint[i + 1] & 4294967295L));
+      aint1[j + 1] = (int)k;
+      long i1;
+      k = (i1 = k >> 32) + ((aint1[j + 2] & 4294967295L) - (aint[i + 2] & 4294967295L));
+      aint1[j + 2] = (int)k;
+      long j1;
+      k = (j1 = k >> 32) + ((aint1[j + 3] & 4294967295L) - (aint[i + 3] & 4294967295L));
+      aint1[j + 3] = (int)k;
+      long k1;
+      k = (k1 = k >> 32) + ((aint1[j + 4] & 4294967295L) - (aint[i + 4] & 4294967295L));
+      aint1[j + 4] = (int)k;
+      long l1;
+      k = (l1 = k >> 32) + ((aint1[j + 5] & 4294967295L) - (aint[i + 5] & 4294967295L));
+      aint1[j + 5] = (int)k;
+      long i2;
+      k = (i2 = k >> 32) + ((aint1[j + 6] & 4294967295L) - (aint[i + 6] & 4294967295L));
+      aint1[j + 6] = (int)k;
+      long j2;
+      k = (j2 = k >> 32) + ((aint1[j + 7] & 4294967295L) - (aint[i + 7] & 4294967295L));
+      aint1[j + 7] = (int)k;
+      long k2;
+      return (int)(k2 = k >> 32);
+   }
+
+   public static int spr_u2513__u2042_/* $VF was: spr┓⁂ */(int[] aint, int[] aint1, int[] aint2) {
+      long i = aint1[0] & 4294967295L;
+      long j = aint1[1] & 4294967295L;
+      long k = aint1[2] & 4294967295L;
+      long l = aint1[3] & 4294967295L;
+      long i1 = aint1[4] & 4294967295L;
+      long j1 = aint1[5] & 4294967295L;
+      long k1 = aint1[6] & 4294967295L;
+      long l1 = aint1[7] & 4294967295L;
+      long i2 = 0L;
+
+      int j2;
+      for (int i5 = j2 = 0; i5 < 8; i5 = j2) {
+         long k2 = 0L;
+         long l2 = aint[j2] & 4294967295L;
+         k2 += l2 * i + (aint2[j2 + 0] & 4294967295L);
+         aint2[j2 + 0] = (int)k2;
+         long i3;
+         k2 = (i3 = k2 >>> 32) + l2 * j + (aint2[j2 + 1] & 4294967295L);
+         aint2[j2 + 1] = (int)k2;
+         long j3;
+         k2 = (j3 = k2 >>> 32) + l2 * k + (aint2[j2 + 2] & 4294967295L);
+         aint2[j2 + 2] = (int)k2;
+         long k3;
+         k2 = (k3 = k2 >>> 32) + l2 * l + (aint2[j2 + 3] & 4294967295L);
+         aint2[j2 + 3] = (int)k2;
+         long l3;
+         k2 = (l3 = k2 >>> 32) + l2 * i1 + (aint2[j2 + 4] & 4294967295L);
+         aint2[j2 + 4] = (int)k2;
+         long i4;
+         k2 = (i4 = k2 >>> 32) + l2 * j1 + (aint2[j2 + 5] & 4294967295L);
+         aint2[j2 + 5] = (int)k2;
+         long j4;
+         k2 = (j4 = k2 >>> 32) + l2 * k1 + (aint2[j2 + 6] & 4294967295L);
+         aint2[j2 + 6] = (int)k2;
+         long k4;
+         k2 = (k4 = k2 >>> 32) + l2 * l1 + (aint2[j2 + 7] & 4294967295L);
+         aint2[j2 + 7] = (int)k2;
+         long l4;
+         k2 = (l4 = k2 >>> 32) + i2 + (aint2[j2 + 8] & 4294967295L);
+         aint2[j2 + 8] = (int)k2;
+         j2++;
+         i2 = k2 >>> 32;
+      }
+
+      return (int)i2;
+   }
+
+   public static long spr_u251B__u203B_/* $VF was: spr┛※ */(int i, int[] aint, int j, int[] aint1, int k, int[] aint2, int l) {
+      long i1 = 0L;
+      long j1 = i & 4294967295L;
+      long k1 = aint[j + 0] & 4294967295L;
+      i1 += j1 * k1 + (aint1[k + 0] & 4294967295L);
+      aint2[l + 0] = (int)i1;
+      i1 >>>= 32;
+      long l1 = aint[j + 1] & 4294967295L;
+      i1 += j1 * l1 + k1 + (aint1[k + 1] & 4294967295L);
+      aint2[l + 1] = (int)i1;
+      i1 >>>= 32;
+      long i2 = aint[j + 2] & 4294967295L;
+      i1 += j1 * i2 + l1 + (aint1[k + 2] & 4294967295L);
+      aint2[l + 2] = (int)i1;
+      i1 >>>= 32;
+      long j2 = aint[j + 3] & 4294967295L;
+      i1 += j1 * j2 + i2 + (aint1[k + 3] & 4294967295L);
+      aint2[l + 3] = (int)i1;
+      i1 >>>= 32;
+      long k2 = aint[j + 4] & 4294967295L;
+      i1 += j1 * k2 + j2 + (aint1[k + 4] & 4294967295L);
+      aint2[l + 4] = (int)i1;
+      i1 >>>= 32;
+      long l2 = aint[j + 5] & 4294967295L;
+      i1 += j1 * l2 + k2 + (aint1[k + 5] & 4294967295L);
+      aint2[l + 5] = (int)i1;
+      i1 >>>= 32;
+      long i3 = aint[j + 6] & 4294967295L;
+      i1 += j1 * i3 + l2 + (aint1[k + 6] & 4294967295L);
+      aint2[l + 6] = (int)i1;
+      i1 >>>= 32;
+      long j3 = aint[j + 7] & 4294967295L;
+      i1 += j1 * j3 + i3 + (aint1[k + 7] & 4294967295L);
+      aint2[l + 7] = (int)i1;
+      long k3;
+      return (k3 = i1 >>> 32) + j3;
+   }
+
+   public static int spr_u2449__u203B_/* $VF was: spr⑉※ */(int i, long j, int[] aint, int k) {
+      long l = 0L;
+      long i1 = i & 4294967295L;
+      long j1 = j & 4294967295L;
+      long l1;
+      long l2 = l1 = l + i1 * j1 + (aint[k + 0] & 4294967295L);
+      aint[k + 0] = (int)l1;
+      l = l2 >>> 32;
+      long k1 = j >>> 32;
+      l += i1 * k1 + j1 + (aint[k + 1] & 4294967295L);
+      aint[k + 1] = (int)l;
+      long i2;
+      l = (i2 = l >>> 32) + k1 + (aint[k + 2] & 4294967295L);
+      aint[k + 2] = (int)l;
+      long j2;
+      l = (j2 = l >>> 32) + (aint[k + 3] & 4294967295L);
+      aint[k + 3] = (int)l;
+      long k2;
+      return (k2 = l >>> 32) == 0L ? 0 : sprrpb.spr_u257B__u203C_/* $VF was: spr╻‼ */(8, aint, k, 4);
+   }
+
+   public static int spr_u244A__u203B_/* $VF was: spr⑊※ */(int[] aint, int[] aint1) {
+      long i = 0L;
+      i = 0L + (aint[0] & 4294967295L) + (aint1[0] & 4294967295L);
+      aint1[0] = (int)i;
+      long j;
+      i = (j = i >>> 32) + (aint[1] & 4294967295L) + (aint1[1] & 4294967295L);
+      aint1[1] = (int)i;
+      long k;
+      i = (k = i >>> 32) + (aint[2] & 4294967295L) + (aint1[2] & 4294967295L);
+      aint1[2] = (int)i;
+      long l;
+      i = (l = i >>> 32) + (aint[3] & 4294967295L) + (aint1[3] & 4294967295L);
+      aint1[3] = (int)i;
+      long i1;
+      i = (i1 = i >>> 32) + (aint[4] & 4294967295L) + (aint1[4] & 4294967295L);
+      aint1[4] = (int)i;
+      long j1;
+      i = (j1 = i >>> 32) + (aint[5] & 4294967295L) + (aint1[5] & 4294967295L);
+      aint1[5] = (int)i;
+      long k1;
+      i = (k1 = i >>> 32) + (aint[6] & 4294967295L) + (aint1[6] & 4294967295L);
+      aint1[6] = (int)i;
+      long l1;
+      i = (l1 = i >>> 32) + (aint[7] & 4294967295L) + (aint1[7] & 4294967295L);
+      aint1[7] = (int)i;
+      long i2;
+      return (int)(i2 = i >>> 32);
+   }
+
+   public static int spr_u252A__u2042_/* $VF was: spr┪⁂ */(int[] aint, int i, int[] aint1, int j, int[] aint2, int k) {
+      long l = aint1[j + 0] & 4294967295L;
+      long i1 = aint1[j + 1] & 4294967295L;
+      long j1 = aint1[j + 2] & 4294967295L;
+      long k1 = aint1[j + 3] & 4294967295L;
+      long l1 = aint1[j + 4] & 4294967295L;
+      long i2 = aint1[j + 5] & 4294967295L;
+      long j2 = aint1[j + 6] & 4294967295L;
+      long k2 = aint1[j + 7] & 4294967295L;
+      long l2 = 0L;
+
+      int i3;
+      for (int l5 = i3 = 0; l5 < 8; l5 = ++i3) {
+         long j3 = 0L;
+         long k3 = aint[i + i3] & 4294967295L;
+         j3 += k3 * l + (aint2[k + 0] & 4294967295L);
+         aint2[k + 0] = (int)j3;
+         long l3;
+         j3 = (l3 = j3 >>> 32) + k3 * i1 + (aint2[k + 1] & 4294967295L);
+         aint2[k + 1] = (int)j3;
+         long i4;
+         j3 = (i4 = j3 >>> 32) + k3 * j1 + (aint2[k + 2] & 4294967295L);
+         aint2[k + 2] = (int)j3;
+         long j4;
+         j3 = (j4 = j3 >>> 32) + k3 * k1 + (aint2[k + 3] & 4294967295L);
+         aint2[k + 3] = (int)j3;
+         long k4;
+         j3 = (k4 = j3 >>> 32) + k3 * l1 + (aint2[k + 4] & 4294967295L);
+         aint2[k + 4] = (int)j3;
+         long l4;
+         j3 = (l4 = j3 >>> 32) + k3 * i2 + (aint2[k + 5] & 4294967295L);
+         aint2[k + 5] = (int)j3;
+         long i5;
+         j3 = (i5 = j3 >>> 32) + k3 * j2 + (aint2[k + 6] & 4294967295L);
+         aint2[k + 6] = (int)j3;
+         long j5;
+         j3 = (j5 = j3 >>> 32) + k3 * k2 + (aint2[k + 7] & 4294967295L);
+         aint2[k + 7] = (int)j3;
+         long k5;
+         j3 = (k5 = j3 >>> 32) + l2 + (aint2[k + 8] & 4294967295L);
+         aint2[k + 8] = (int)j3;
+         k++;
+         l2 = j3 >>> 32;
+      }
+
+      return (int)l2;
+   }
 }
-

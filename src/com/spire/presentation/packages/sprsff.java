@@ -1,36 +1,18 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprahf;
+public class sprsff extends sprahf {
+   private int spr_u2031_ = -1;
 
-public class sprsff
-extends sprahf {
-    private int cfr_renamed_4;
+   public sprsff(String s) {
+      super(s);
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprsff(String string) {
-        super((String)arg0);
-        void arg0;
-        this.cfr_renamed_4 = -1;
-    }
+   public sprsff(String s, int i) {
+      super(s);
+      this.spr_u2031_ = i;
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprsff(String string, int n) {
-        void arg0;
-        sprsff sprsff2 = this;
-        super((String)arg0);
-        sprsff2.cfr_renamed_4 = -1;
-        sprsff2.cfr_renamed_4 = n;
-    }
-
-    public int cfr_renamed_566() {
-        return this.cfr_renamed_4;
-    }
+   public int spr_u2583__u201D_/* $VF was: spr▃” */() {
+      return this.spr_u2031_;
+   }
 }
-

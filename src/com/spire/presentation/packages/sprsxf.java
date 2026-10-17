@@ -1,48 +1,35 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
 public class sprsxf {
-    private int cfr_renamed_1;
-    private int cfr_renamed_2;
-    private int cfr_renamed_3;
-    private int[] cfr_renamed_4;
+   private int spr_u2026_;
+   private int spr_u203C_;
+   private int spr_u201D_;
+   private int[] spr_u2031_;
 
-    public int cfr_renamed_6327() {
-        return this.cfr_renamed_1;
-    }
+   public int spr_u215B__u224B_/* $VF was: spr⅛≋ */() {
+      return this.spr_u2026_;
+   }
 
-    public int cfr_renamed_6329() {
-        return this.cfr_renamed_3;
-    }
+   public int spr_u3027__u2243_/* $VF was: spr〧≃ */() {
+      return this.spr_u201D_;
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprsxf(int n, int n2, int n3, int[] nArray) {
-        void arg2;
-        void arg1;
-        void arg0;
-        sprsxf sprsxf2 = this;
-        sprsxf sprsxf3 = this;
-        sprsxf3.cfr_renamed_1 = arg0;
-        sprsxf3.cfr_renamed_2 = arg1;
-        sprsxf2.cfr_renamed_3 = arg2;
-        sprsxf2.cfr_renamed_4 = nArray;
-    }
+   public sprsxf(int i, int j, int k, int[] aint) {
+      this.spr_u2026_ = i;
+      this.spr_u203C_ = j;
+      this.spr_u201D_ = k;
+      this.spr_u2031_ = aint;
+   }
 
-    public int cfr_renamed_6328() {
-        return this.cfr_renamed_2;
-    }
+   public int spr_u21A1__u224B_/* $VF was: spr↡≋ */() {
+      return this.spr_u203C_;
+   }
 
-    public int[] cfr_renamed_2609() {
-        return this.cfr_renamed_4;
-    }
+   public int[] spr_u2534__u00AE_/* $VF was: spr┴® */() {
+      return this.spr_u2031_;
+   }
 
-    public int cfr_renamed_2773() {
-        sprsxf sprsxf2 = this;
-        return sprsxf2.cfr_renamed_2 * sprsxf2.cfr_renamed_3;
-    }
+   public int spr_u252F__u2013_/* $VF was: spr┯– */() {
+      return this.spr_u203C_ * this.spr_u201D_;
+   }
 }
-

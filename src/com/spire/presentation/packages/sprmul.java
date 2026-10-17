@@ -1,11 +1,5 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprkol;
-import com.spire.presentation.packages.sprrpl;
-import com.spire.presentation.packages.sprse;
 import java.util.ArrayList;
 import java.util.Collection;
 import java.util.HashMap;
@@ -13,85 +7,69 @@ import java.util.Iterator;
 import java.util.List;
 import java.util.Map;
 
-public class sprmul
-implements sprse<sprrpl> {
-    private List cfr_renamed_3;
-    private Map cfr_renamed_4;
+public class sprmul implements sprse<sprrpl> {
+   private List spr_u201D_ = new ArrayList();
+   private Map spr_u2031_ = new HashMap();
 
-    public sprrpl cfr_renamed_10637(sprkol arg0) {
-        Collection<sprrpl> collection = this.cfr_renamed_10640(arg0);
-        if (collection.size() == 0) {
-            return null;
-        }
-        return collection.iterator().next();
-    }
+   public sprrpl spr_u2013__u2013_/* $VF was: spr–– */(sprkol sprkol) {
+      Collection collection;
+      return (collection = this.spr_u2109__u244A_/* $VF was: spr℉⑊ */(sprkol)).size() == 0 ? null : (sprrpl)collection.iterator().next();
+   }
 
-    @Override
-    public Iterator<sprrpl> iterator() {
-        return this.cfr_renamed_622().iterator();
-    }
+   @Override
+   public Iterator<sprrpl> iterator() {
+      return this.spr_u2591__u21A0_/* $VF was: spr░↠ */().iterator();
+   }
 
-    public Collection<sprrpl> cfr_renamed_622() {
-        return new ArrayList<sprrpl>(this.cfr_renamed_3);
-    }
+   public Collection<sprrpl> spr_u2591__u21A0_/* $VF was: spr░↠ */() {
+      return new ArrayList<>(this.spr_u201D_);
+   }
 
-    public int cfr_renamed_84() {
-        return this.cfr_renamed_3.size();
-    }
+   public int spr_u2339_/* $VF was: spr⌹ */() {
+      return this.spr_u201D_.size();
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprmul(Collection<sprrpl> collection) {
-        void arg0;
-        Iterator<sprrpl> iterator;
-        sprmul sprmul2 = this;
-        this.cfr_renamed_3 = new ArrayList();
-        sprmul2.cfr_renamed_4 = new HashMap();
-        Iterator<sprrpl> iterator2 = iterator = collection.iterator();
-        while (iterator2.hasNext()) {
-            sprrpl sprrpl2 = iterator.next();
-            sprkol sprkol2 = sprrpl2.cfr_renamed_634();
-            ArrayList<sprrpl> arrayList = (ArrayList<sprrpl>)this.cfr_renamed_4.get(sprkol2);
-            if (arrayList == null) {
-                arrayList = new ArrayList<sprrpl>(1);
-                this.cfr_renamed_4.put(sprkol2, arrayList);
-            }
-            arrayList.add(sprrpl2);
-            iterator2 = iterator;
-        }
-        this.cfr_renamed_3 = new ArrayList(arg0);
-    }
+   public sprmul(Collection<sprrpl> collection) {
+      Iterator iterator;
+      for (Iterator iterator1 = iterator = collection.iterator(); iterator1.hasNext(); iterator1 = iterator) {
+         sprrpl sprrpl;
+         sprkol sprkol = (sprrpl = (sprrpl)iterator.next()).spr_u2546__u201D_/* $VF was: spr╆” */();
+         ArrayList arraylist;
+         if ((arraylist = (ArrayList)this.spr_u2031_.get(sprkol)) == null) {
+            arraylist = new ArrayList(1);
+            this.spr_u2031_.put(sprkol, arraylist);
+         }
 
-    public sprmul(sprrpl arg0) {
-        sprmul sprmul2 = this;
-        sprmul sprmul3 = this;
-        sprmul2.cfr_renamed_3 = new ArrayList();
-        sprmul3.cfr_renamed_4 = new HashMap();
-        sprmul2.cfr_renamed_3 = new ArrayList(1);
-        sprmul2.cfr_renamed_3.add(arg0);
-        sprkol sprkol2 = arg0.cfr_renamed_634();
-        this.cfr_renamed_4.put(sprkol2, this.cfr_renamed_3);
-    }
+         arraylist.add(sprrpl);
+      }
 
-    public Collection<sprrpl> cfr_renamed_10640(sprkol arg0) {
-        if (arg0.cfr_renamed_102() != null && arg0.cfr_renamed_3955() != null) {
-            Collection<sprrpl> collection;
-            ArrayList<sprrpl> arrayList = new ArrayList<sprrpl>();
-            Collection<sprrpl> collection2 = this.cfr_renamed_10640(new sprkol(arg0.cfr_renamed_102(), arg0.cfr_renamed_114()));
-            if (collection2 != null) {
-                arrayList.addAll(collection2);
-            }
-            if ((collection = this.cfr_renamed_10640(new sprkol(arg0.cfr_renamed_3955()))) != null) {
-                arrayList.addAll(collection);
-            }
-            return arrayList;
-        }
-        ArrayList arrayList = (ArrayList)this.cfr_renamed_4.get(arg0);
-        if (arrayList == null) {
-            return new ArrayList<sprrpl>();
-        }
-        return new ArrayList<sprrpl>(arrayList);
-    }
+      this.spr_u201D_ = new ArrayList(collection);
+   }
+
+   public sprmul(sprrpl sprrpl) {
+      this.spr_u201D_ = new ArrayList(1);
+      this.spr_u201D_.add(sprrpl);
+      sprkol sprkol = sprrpl.spr_u2546__u201D_/* $VF was: spr╆” */();
+      this.spr_u2031_.put(sprkol, this.spr_u201D_);
+   }
+
+   public Collection<sprrpl> spr_u2109__u244A_/* $VF was: spr℉⑊ */(sprkol sprkol) {
+      if (sprkol.spr_u2022_/* $VF was: spr• */() != null && sprkol.spr_u2509__u21A0_/* $VF was: spr┉↠ */() != null) {
+         ArrayList arraylist1 = new ArrayList();
+         Collection collection;
+         if ((collection = this.spr_u2109__u244A_/* $VF was: spr℉⑊ */(new sprkol(sprkol.spr_u2022_/* $VF was: spr• */(), sprkol.spr_u00AC_/* $VF was: spr¬ */()))) != null) {
+            arraylist1.addAll(collection);
+         }
+
+         Collection collection1;
+         if ((collection1 = this.spr_u2109__u244A_/* $VF was: spr℉⑊ */(new sprkol(sprkol.spr_u2509__u21A0_/* $VF was: spr┉↠ */()))) != null) {
+            arraylist1.addAll(collection1);
+         }
+
+         return arraylist1;
+      } else {
+         ArrayList arraylist;
+         return (arraylist = (ArrayList)this.spr_u2031_.get(sprkol)) == null ? new ArrayList<>() : new ArrayList<>(arraylist);
+      }
+   }
 }
-

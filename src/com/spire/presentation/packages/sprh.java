@@ -1,18 +1,11 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprpjd;
-import com.spire.presentation.packages.sprt;
-
 public interface sprh {
-    public byte[] cfr_renamed_1337(byte[] var1, int var2, int var3) throws sprpjd;
+   byte[] spr_u250A_/* $VF was: spr┊ */(byte[] abyte, int i, int j) throws sprpjd;
 
-    public int cfr_renamed_1339();
+   int spr_u2502_/* $VF was: spr│ */();
 
-    public int cfr_renamed_1344();
+   int spr_u2507_/* $VF was: spr┇ */();
 
-    public void cfr_renamed_1217(boolean var1, sprt var2);
+   void spr_u2510_/* $VF was: spr┐ */(boolean flag, sprt sprt);
 }
-

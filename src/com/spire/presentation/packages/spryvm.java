@@ -1,43 +1,45 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
-
-import com.spire.presentation.packages.spresca;
-import com.spire.presentation.packages.sprqgp;
-import com.spire.presentation.packages.sprtea;
-import com.spire.presentation.packages.sprvnn;
-import com.spire.presentation.packages.sprvp;
-import com.spire.presentation.packages.sprwbp;
-import com.spire.presentation.packages.spryx;
 
 @sprtea
 public class spryvm {
-    public static sprwbp cfr_renamed_12601(spryx arg0, double arg1) {
-        sprwbp sprwbp2 = spresca.cfr_renamed_11777(arg0, sprwbp.class);
-        if (sprwbp2 != null) {
-            return new sprwbp((int)(arg1 * 255.0), sprwbp2.cfr_renamed_3353(), sprwbp2.cfr_renamed_1145(), sprwbp2.cfr_renamed_1997());
-        }
-        sprvnn sprvnn2 = spresca.cfr_renamed_11777(arg0, sprvnn.class);
-        if (sprvnn2 != null) {
-            return new sprwbp(sprvnn2.cfr_renamed_12602() & 0xFF, sprvnn2.cfr_renamed_3353() & 0xFF, sprvnn2.cfr_renamed_1145() & 0xFF, sprvnn2.cfr_renamed_1997() & 0xFF);
-        }
-        return new sprwbp(0, 0, 0);
-    }
+   public static sprwbp spr_u21AE__u2506_/* $VF was: spr↮┆ */(spryx spryx, double d0) {
+      sprwbp sprwbp;
+      if ((sprwbp = spresca.spr_u2527__u2158_/* $VF was: spr┧⅘ */(spryx, sprwbp.class)) != null) {
+         return new sprwbp((int)(d0 * 255.0), sprwbp.spr_u2557__uFE3C_/* $VF was: spr╗︼ */(), sprwbp.spr_u2584__u2020_/* $VF was: spr▄† */(), sprwbp.spr_u2512__u00AC_/* $VF was: spr┒¬ */());
+      }
 
-    public static int cfr_renamed_12603(int arg0) {
-        int n = 0;
-        if ((arg0 & 2) != 0) {
-            n |= 2;
-        }
-        if ((arg0 & 1) != 0) {
-            n |= 1;
-        }
-        return n;
-    }
+      sprvnn sprvnn;
+      return (sprvnn = spresca.spr_u2527__u2158_/* $VF was: spr┧⅘ */(spryx, sprvnn.class)) != null
+         ? new sprwbp(
+            sprvnn.spr_u252E__u00AC_/* $VF was: spr┮¬ */() & 255,
+            sprvnn.spr_u2557__uFE3C_/* $VF was: spr╗︼ */() & 255,
+            sprvnn.spr_u2584__u2020_/* $VF was: spr▄† */() & 255,
+            sprvnn.spr_u2512__u00AC_/* $VF was: spr┒¬ */() & 255
+         )
+         : new sprwbp(0, 0, 0);
+   }
 
-    public static sprqgp cfr_renamed_12604(sprvp arg0) {
-        return new sprqgp(arg0.cfr_renamed_1778(), arg0.cfr_renamed_1997(), arg0.cfr_renamed_3369(), arg0.cfr_renamed_2112(), arg0.cfr_renamed_3688(), arg0.cfr_renamed_5958());
-    }
+   public static int spr_u222D__u2507_/* $VF was: spr∭┇ */(int i) {
+      byte b0 = 0;
+      if ((i & 2) != 0) {
+         b0 |= 2;
+      }
+
+      if ((i & 1) != 0) {
+         b0 |= 1;
+      }
+
+      return b0;
+   }
+
+   public static sprqgp spr_u2556__u2506_/* $VF was: spr╖┆ */(sprvp sprvp) {
+      return new sprqgp(
+         sprvp.spr_u2026__u00A9_/* $VF was: spr…© */(),
+         sprvp.spr_u2512__u00AC_/* $VF was: spr┒¬ */(),
+         sprvp.spr_u2532__u00AC_/* $VF was: spr┲¬ */(),
+         sprvp.spr_u2026__uFEFF__u2014_/* $VF was: spr…﻿— */(),
+         sprvp.spr_u253C__u00A9_/* $VF was: spr┼© */(),
+         sprvp.spr_u222B__u00A9_/* $VF was: spr∫© */()
+      );
+   }
 }
-

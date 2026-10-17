@@ -1,7 +1,5 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
+
 
 import com.spire.presentation.packages.sprdza;
 import com.spire.presentation.packages.sprhn;
@@ -14,56 +12,48 @@ import java.security.Provider;
 import java.security.SecureRandom;
 
 public class sprldb {
-    private sprhn cfr_renamed_2;
-    private SecureRandom cfr_renamed_3;
-    private final String cfr_renamed_4;
+   private sprhn spr_u203C_ = new sprkvd();
+   private SecureRandom spr_u201D_;
+   private final String spr_u2031_;
 
-    public static /* synthetic */ String cfr_renamed_1610(sprldb arg0) {
-        return arg0.cfr_renamed_4;
+   public sprldb spr_u3180__u2042_/* $VF was: sprㆀ⁂ */(Provider provider) {
+      this.spr_u203C_ = new spritd(provider);
+      return this;
+   }
+
+   public sprldb spr_u253B__u2042_/* $VF was: spr┻⁂ */(String s) {
+      this.spr_u203C_ = new sprrwd(s);
+      return this;
+   }
+
+   public sprldb(String s) {
+      this.spr_u2031_ = s;
+   }
+
+   public sprna spr_u2513_/* $VF was: spr┓ */(char[] achar) {
+      if (this.spr_u201D_ == null) {
+         this.spr_u201D_ = new SecureRandom();
+      }
+
+      int i = this.spr_u2031_.startsWith(sprtkfa.spr_u2156__u201C_/* $VF was: spr⅖“ */("3A!)")) ? 16 : 8;
+      byte[] abyte1 = new byte[i];
+      boolean flag = true;
+      byte[] abyte = abyte1;
+      this.spr_u201D_.nextBytes(abyte);
+      return new sprdza(this, abyte, achar);
+   }
+
+   public sprldb spr_u2159__u2042_/* $VF was: spr⅙⁂ */(SecureRandom securerandom) {
+      this.spr_u201D_ = securerandom;
+      return this;
+   }
+
+   public static /* synthetic */ String spr_u2528__u2042_(sprldb arg0) {
+        return arg0.spr_u2031_;
     }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprldb cfr_renamed_1498(Provider provider) {
-        void arg0;
-        this.cfr_renamed_2 = new spritd((Provider)arg0);
-        return this;
-    }
-
-    /*
-     * WARNING - void declaration
-     */
-    public sprldb cfr_renamed_1499(String string) {
-        void arg0;
-        this.cfr_renamed_2 = new sprrwd((String)arg0);
-        return this;
-    }
-
-    public sprldb(String string) {
-        sprldb sprldb2 = this;
-        this.cfr_renamed_2 = new sprkvd();
-        this.cfr_renamed_4 = string;
-    }
-
-    public sprna cfr_renamed_1480(char[] arg0) {
-        if (this.cfr_renamed_3 == null) {
-            sprldb sprldb2 = this;
-            sprldb2.cfr_renamed_3 = new SecureRandom();
-        }
-        int n = this.cfr_renamed_4.startsWith(sprtkfa.cfr_renamed_9("3A!)")) ? 16 : 8;
-        byte[] byArray = new byte[n];
-        this.cfr_renamed_3.nextBytes(byArray);
-        return new sprdza(this, byArray, arg0);
-    }
-
-    public sprldb cfr_renamed_1555(SecureRandom arg0) {
-        this.cfr_renamed_3 = arg0;
-        return this;
-    }
-
-    public static /* synthetic */ sprhn cfr_renamed_1611(sprldb arg0) {
-        return arg0.cfr_renamed_2;
-    }
+   public static com.spire.presentation.packages.sprhn spr_u257C__u2042_(com.spire.presentation.packages.sprldb arg0) {
+      com.spire.presentation.packages.sprhn recoveredValue0 = arg0.spr_u203C_;
+      return recoveredValue0;
+   }
 }
-

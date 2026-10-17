@@ -1,52 +1,36 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprapm;
-import com.spire.presentation.packages.sprcik;
-import com.spire.presentation.packages.sprevm;
-import com.spire.presentation.packages.sprfqm;
-import com.spire.presentation.packages.sprirm;
-import com.spire.presentation.packages.sprngk;
-import com.spire.presentation.packages.sprnom;
-import com.spire.presentation.packages.sprrdm;
-import com.spire.presentation.packages.sprtpl;
-import com.spire.presentation.packages.sprvgk;
-import com.spire.presentation.packages.sprwum;
-import com.spire.presentation.packages.sprzmk;
 import java.util.ArrayList;
 import java.util.Date;
 import java.util.List;
 
-public class sprolk
-extends sprngk {
-    private List cfr_renamed_4 = new ArrayList();
+public class sprolk extends sprngk {
+   private List spr_u2031_ = new ArrayList();
 
-    public sprzmk cfr_renamed_1451() throws sprvgk {
-        sprolk sprolk2 = this;
-        sprirm sprirm2 = new sprirm(sprolk2.cfr_renamed_4.toArray(new sprfqm[sprolk2.cfr_renamed_4.size()]));
-        return this.cfr_renamed_9831(sprirm2);
-    }
+   public com.spire.presentation.packages.sprzmk spr_u2535__u2013_() throws com.spire.presentation.packages.sprvgk {
+      com.spire.presentation.packages.sprirm recoveredValue8 = new com.spire.presentation.packages.sprirm((com.spire.presentation.packages.sprfqm[])(((com.spire.presentation.packages.sprfqm[])(((com.spire.presentation.packages.sprfqm[])((((java.util.List)((this.spr_u2031_))).toArray((java.lang.Object[])((new com.spire.presentation.packages.sprfqm[(((java.util.List)((this.spr_u2031_))).size())]))))))))));
+      com.spire.presentation.packages.sprirm recoveredValue9 = recoveredValue8;
+      com.spire.presentation.packages.sprzmk recoveredValue10 = ((com.spire.presentation.packages.sprolk)(this)).spr_u258D__u2446_((com.spire.presentation.packages.sprirm)(recoveredValue9));
+      return (com.spire.presentation.packages.sprzmk)(recoveredValue10);
+   }
 
-    public void cfr_renamed_9832(sprcik arg0) {
-        this.cfr_renamed_4.add(arg0.cfr_renamed_568());
-    }
+   public void spr_u2593__u2444_/* $VF was: spr▓⑄ */(sprcik sprcik) {
+      this.spr_u2031_.add(sprcik.spr_u2509__u201D_/* $VF was: spr┉” */());
+   }
 
-    public void cfr_renamed_2582(Date arg0) {
-        this.cfr_renamed_2.cfr_renamed_9829(new sprnom(arg0));
-    }
+   public void spr_u2539__u2022_/* $VF was: spr┹• */(Date date) {
+      this.spr_u203C_.spr_u258B__u2500_/* $VF was: spr▋─ */(new sprnom(date));
+   }
 
-    public sprolk() {
-        super(new sprapm(sprwum.cfr_renamed_0));
-    }
+   public sprolk() {
+      super(new sprapm(sprwum.spr_u2020_));
+   }
 
-    public void cfr_renamed_9833(sprrdm arg0) {
-        this.cfr_renamed_4.add(new sprfqm(new sprevm(arg0)));
-    }
+   public void spr_u2525__u2446_/* $VF was: spr┥⑆ */(sprrdm sprrdm) {
+      this.spr_u2031_.add(new sprfqm(new sprevm(sprrdm)));
+   }
 
-    public void cfr_renamed_9834(sprtpl arg0) {
-        this.cfr_renamed_4.add(new sprfqm(new sprevm(0, arg0.cfr_renamed_568())));
-    }
+   public void spr_u253F__u2446_/* $VF was: spr┿⑆ */(sprtpl sprtpl) {
+      this.spr_u2031_.add(new sprfqm(new sprevm(0, sprtpl.spr_u2509__u201D_/* $VF was: spr┉” */())));
+   }
 }
-

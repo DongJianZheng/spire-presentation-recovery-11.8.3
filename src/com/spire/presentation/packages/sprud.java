@@ -1,14 +1,7 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprpl;
+public interface sprud extends sprpl {
+   int spr_u2511__u2013_/* $VF was: spr┑– */(byte[] abyte, int i, int j);
 
-public interface sprud
-extends sprpl {
-    public int cfr_renamed_6410(byte[] var1, int var2, int var3);
-
-    public int cfr_renamed_1199(byte[] var1, int var2, int var3);
+   int spr_u2543__u2013_/* $VF was: spr╃– */(byte[] abyte, int i, int j);
 }
-

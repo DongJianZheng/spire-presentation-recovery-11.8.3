@@ -1,84 +1,56 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprdi;
-import com.spire.presentation.packages.sprdvd;
-import com.spire.presentation.packages.sprdxd;
-import com.spire.presentation.packages.sprfzd;
-import com.spire.presentation.packages.sprlzd;
-import com.spire.presentation.packages.sproge;
-import com.spire.presentation.packages.sprpje;
-import com.spire.presentation.packages.sprszd;
-import com.spire.presentation.packages.sprtie;
-import com.spire.presentation.packages.sprtzd;
-import com.spire.presentation.packages.sprwae;
 import java.util.Date;
 import java.util.List;
 import java.util.Set;
 
 public class sprspd {
-    private sprpje cfr_renamed_3;
-    private sprszd cfr_renamed_4;
+   private sprpje spr_u201D_;
+   private sprszd spr_u2031_;
 
-    public sprtie cfr_renamed_100(sprtzd arg0) {
-        if (this.cfr_renamed_4 != null) {
-            return this.cfr_renamed_4.cfr_renamed_100(arg0);
-        }
-        return null;
-    }
+   public sprtie spr_u2530__u201D_/* $VF was: spr┰” */(sprtzd sprtzd) {
+      return this.spr_u2031_ != null ? this.spr_u2031_.spr_u2530__u201D_/* $VF was: spr┰” */(sprtzd) : null;
+   }
 
-    public Date cfr_renamed_2133() {
-        if (this.cfr_renamed_3.cfr_renamed_2133() == null) {
-            return null;
-        }
-        return sprlzd.cfr_renamed_4269(this.cfr_renamed_3.cfr_renamed_2133());
-    }
+   public Date spr_u250B__u21A0_/* $VF was: spr┋↠ */() {
+      return this.spr_u201D_.spr_u250B__u21A0_/* $VF was: spr┋↠ */() == null ? null : sprlzd.spr_u2021__u21C7_/* $VF was: spr‡⇇ */(this.spr_u201D_.spr_u250B__u21A0_/* $VF was: spr┋↠ */());
+   }
 
-    public sprdi cfr_renamed_2161() {
-        sproge sproge2 = this.cfr_renamed_3.cfr_renamed_2161();
-        if (sproge2.cfr_renamed_312() == 0) {
-            return null;
-        }
-        if (sproge2.cfr_renamed_312() == 1) {
-            return new sprdxd(sprwae.cfr_renamed_23(sproge2.cfr_renamed_648()));
-        }
-        return new sprdvd();
-    }
+   public sprdi spr_u250C__u2030_/* $VF was: spr┌‰ */() {
+      sproge sproge;
+      if ((sproge = this.spr_u201D_.spr_u250C__u2030_/* $VF was: spr┌‰ */()).spr_u2502__uFEFF__u2014_/* $VF was: spr│﻿— */() == 0) {
+         return null;
+      } else {
+         return sproge.spr_u2502__uFEFF__u2014_/* $VF was: spr│﻿— */() == 1 ? new sprdxd(sprwae.spr_u2531__u201C_/* $VF was: spr┱“ */(sproge.spr_u2591__u201D_/* $VF was: spr░” */())) : new sprdvd();
+      }
+   }
 
-    public Set cfr_renamed_662() {
-        return sprlzd.cfr_renamed_4236(this.cfr_renamed_4);
-    }
+   public Set spr_uFEFF__u2014__u2021_/* $VF was: spr﻿—‡ */() {
+      return sprlzd.spr_u2102__u21AE_/* $VF was: sprℂ↮ */(this.spr_u2031_);
+   }
 
-    public sprfzd cfr_renamed_4270() {
-        return new sprfzd(this.cfr_renamed_3.cfr_renamed_4270());
-    }
+   public sprfzd spr_u258E__u21A1_/* $VF was: spr▎↡ */() {
+      return new sprfzd(this.spr_u201D_.spr_u258E__u21A1_/* $VF was: spr▎↡ */());
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprspd(sprpje sprpje2) {
-        void arg0;
-        sprspd sprspd2 = this;
-        sprspd2.cfr_renamed_3 = arg0;
-        sprspd2.cfr_renamed_4 = sprpje2.cfr_renamed_4271();
-    }
+   public sprspd(sprpje sprpje) {
+      this.spr_u201D_ = sprpje;
+      this.spr_u2031_ = sprpje.spr_u2508__u21C7_/* $VF was: spr┈⇇ */();
+   }
 
-    public boolean cfr_renamed_663() {
-        return this.cfr_renamed_4 != null;
-    }
+   public boolean spr_u2536__u201D_/* $VF was: spr┶” */() {
+      return this.spr_u2031_ != null;
+   }
 
-    public Date cfr_renamed_2132() {
-        return sprlzd.cfr_renamed_4269(this.cfr_renamed_3.cfr_renamed_2132());
-    }
+   public Date spr_u21C6__u21A0_/* $VF was: spr⇆↠ */() {
+      return sprlzd.spr_u2021__u21C7_/* $VF was: spr‡⇇ */(this.spr_u201D_.spr_u21C6__u21A0_/* $VF was: spr⇆↠ */());
+   }
 
-    public List cfr_renamed_583() {
-        return sprlzd.cfr_renamed_582(this.cfr_renamed_4);
-    }
+   public List spr_u322E__u20DE__u201D_/* $VF was: spr㈮⃞” */() {
+      return sprlzd.spr_u244A__u201D_/* $VF was: spr⑊” */(this.spr_u2031_);
+   }
 
-    public Set cfr_renamed_665() {
-        return sprlzd.cfr_renamed_4234(this.cfr_renamed_4);
-    }
+   public Set spr_u2515__u2021_/* $VF was: spr┕‡ */() {
+      return sprlzd.spr_u2446__u21AE_/* $VF was: spr⑆↮ */(this.spr_u2031_);
+   }
 }
-

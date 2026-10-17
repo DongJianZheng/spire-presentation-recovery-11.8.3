@@ -1,74 +1,57 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
-
-import com.spire.presentation.packages.sprtea;
 
 @sprtea
 public final class sprywo {
-    private float cfr_renamed_0;
-    private float cfr_renamed_1;
-    private float cfr_renamed_2;
-    private float cfr_renamed_3;
-    private float cfr_renamed_4;
+   private float spr_u2020_;
+   private float spr_u2026_;
+   private float spr_u203C_;
+   private float spr_u201D_;
+   private float spr_u2031_;
 
-    public float cfr_renamed_13430() {
-        return this.cfr_renamed_1;
-    }
+   public float spr_u2580__u2509_/* $VF was: spr▀┉ */() {
+      return this.spr_u2026_;
+   }
 
-    public float cfr_renamed_13341() {
-        return this.cfr_renamed_3;
-    }
+   public float spr_u2109__u2513_/* $VF was: spr℉┓ */() {
+      return this.spr_u201D_;
+   }
 
-    public float cfr_renamed_13429() {
-        return this.cfr_renamed_2;
-    }
+   public float spr_u2518__u250A_/* $VF was: spr┘┊ */() {
+      return this.spr_u203C_;
+   }
 
-    public boolean cfr_renamed_29() {
-        return this.cfr_renamed_1 == 0.0f && this.cfr_renamed_2 == 0.0f && this.cfr_renamed_3 == 0.0f && this.cfr_renamed_0 == 0.0f && this.cfr_renamed_4 == 0.0f;
-    }
+   public boolean spr_u250A__u2013_/* $VF was: spr┊– */() {
+      return this.spr_u2026_ == 0.0F && this.spr_u203C_ == 0.0F && this.spr_u201D_ == 0.0F && this.spr_u2020_ == 0.0F && this.spr_u2031_ == 0.0F;
+   }
 
-    public float cfr_renamed_13342() {
-        return this.cfr_renamed_0;
-    }
+   public float spr_u250E__u250A_/* $VF was: spr┎┊ */() {
+      return this.spr_u2020_;
+   }
 
-    public float cfr_renamed_18341() {
-        return this.cfr_renamed_1;
-    }
+   public float spr_u2514__u251C_/* $VF was: spr└├ */() {
+      return this.spr_u2026_;
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprywo(float f, float f2, float f3, float f4, float f5) {
-        void arg3;
-        void arg2;
-        void arg1;
-        void arg0;
-        sprywo sprywo2 = this;
-        sprywo sprywo3 = this;
-        this.cfr_renamed_1 = arg0;
-        sprywo3.cfr_renamed_2 = arg1;
-        sprywo3.cfr_renamed_3 = arg2;
-        sprywo2.cfr_renamed_0 = arg3;
-        sprywo2.cfr_renamed_4 = f5;
-    }
+   public sprywo(float f, float f1, float f2, float f3, float f4) {
+      this.spr_u2026_ = f;
+      this.spr_u203C_ = f1;
+      this.spr_u201D_ = f2;
+      this.spr_u2020_ = f3;
+      this.spr_u2031_ = f4;
+   }
 
-    public float cfr_renamed_18643() {
-        sprywo sprywo2 = this;
-        return sprywo2.cfr_renamed_4 - sprywo2.cfr_renamed_3;
-    }
+   public float spr_u2523__u251D_/* $VF was: spr┣┝ */() {
+      return this.spr_u2031_ - this.spr_u201D_;
+   }
 
-    public sprywo() {
-    }
+   public sprywo() {
+   }
 
-    public float cfr_renamed_16774() {
-        sprywo sprywo2 = this;
-        return sprywo2.cfr_renamed_3 - sprywo2.cfr_renamed_1;
-    }
+   public float spr_uFE34__u00A9_/* $VF was: spr︴© */() {
+      return this.spr_u201D_ - this.spr_u2026_;
+   }
 
-    public float cfr_renamed_18644() {
-        return this.cfr_renamed_4;
-    }
+   public float spr_u25A5__u251D_/* $VF was: spr▥┝ */() {
+      return this.spr_u2031_;
+   }
 }
-

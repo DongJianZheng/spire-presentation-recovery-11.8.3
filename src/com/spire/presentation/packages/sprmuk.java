@@ -1,31 +1,18 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprqxk;
-import com.spire.presentation.packages.sprxuy;
-import com.spire.presentation.packages.spryye;
+public class sprmuk extends spryye {
+   private final sprqxk spr_u2031_;
 
-public class sprmuk
-extends spryye {
-    private final sprqxk cfr_renamed_4;
+   public sprmuk(boolean i, sprqxk sprqxk) {
+      super((boolean)i);
+      if (null == sprqxk) {
+         throw new NullPointerException(sprxuy.spr_u2156__u201C_/* $VF was: spr⅖“ */(";N}L}SyJyLo\u0019<]}PrQh\u001e~[<PiRp"));
+      }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprmuk(boolean bl, sprqxk sprqxk2) {
-        super((boolean)arg0);
-        void arg1;
-        void arg0;
-        if (null == arg1) {
-            throw new NullPointerException(sprxuy.cfr_renamed_9(";N}L}SyJyLo\u0019<]}PrQh\u001e~[<PiRp"));
-        }
-        this.cfr_renamed_4 = arg1;
-    }
+      this.spr_u2031_ = sprqxk;
+   }
 
-    public sprqxk cfr_renamed_284() {
-        return this.cfr_renamed_4;
-    }
+   public sprqxk spr_u25D1_/* $VF was: spr◑ */() {
+      return this.spr_u2031_;
+   }
 }
-

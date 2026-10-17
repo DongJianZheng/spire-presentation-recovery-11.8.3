@@ -1,26 +1,10 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprcep;
-import com.spire.presentation.packages.sprdce;
-import com.spire.presentation.packages.sprhn;
-import com.spire.presentation.packages.sprije;
-import com.spire.presentation.packages.spritd;
-import com.spire.presentation.packages.sprkvd;
-import com.spire.presentation.packages.sprkza;
-import com.spire.presentation.packages.sprm;
-import com.spire.presentation.packages.sprmgb;
-import com.spire.presentation.packages.sprmke;
-import com.spire.presentation.packages.sprmrg;
-import com.spire.presentation.packages.sprrwd;
-import com.spire.presentation.packages.sprtk;
-import com.spire.presentation.packages.sprtzd;
-import java.security.KeyFactory;
-import java.security.KeyPair;
 import java.security.NoSuchAlgorithmException;
 import java.security.NoSuchProviderException;
+
+import java.security.KeyFactory;
+import java.security.KeyPair;
 import java.security.PrivateKey;
 import java.security.Provider;
 import java.security.PublicKey;
@@ -30,90 +14,71 @@ import java.util.HashMap;
 import java.util.Map;
 
 public class sprneb {
-    private sprhn cfr_renamed_3;
-    private static final Map cfr_renamed_4 = new HashMap();
+   private sprhn spr_u201D_ = new sprkvd();
+   private static final Map spr_u2031_ = new HashMap();
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprneb cfr_renamed_1499(String string) {
-        void arg0;
-        this.cfr_renamed_3 = new sprrwd((String)arg0);
-        return this;
-    }
+   public sprneb spr_u253B__u2042_/* $VF was: spr┻⁂ */(String s) {
+      this.spr_u201D_ = new sprrwd(s);
+      return this;
+   }
 
-    static {
-        cfr_renamed_4.put(sprtk.cfr_renamed_137, sprmrg.cfr_renamed_9("\rL\f\\\t"));
-        cfr_renamed_4.put(sprm.cfr_renamed_1510, "RSA");
-        cfr_renamed_4.put(sprtk.cfr_renamed_314, "DSA");
-    }
+   static {
+      spr_u2031_.put(sprtk.spr_u00A7_, sprmrg.spr_u2156__u201C_/* $VF was: spr⅖“ */("\rL\f\\\t"));
+      spr_u2031_.put(sprm.spr_u2523_, "RSA");
+      spr_u2031_.put(sprtk.spr_u2327_, "DSA");
+   }
 
-    /*
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    public PublicKey cfr_renamed_1255(sprdce arg0) throws sprkza {
-        try {
-            KeyFactory keyFactory = this.cfr_renamed_1619(arg0.cfr_renamed_593());
-            return keyFactory.generatePublic(new X509EncodedKeySpec(arg0.cfr_renamed_91()));
-        }
-        catch (Exception exception) {
-            throw new sprkza(new StringBuilder().insert(0, sprcep.cfr_renamed_9("zznvcq/``4l{abjf{4dqv4\u007fuff54")).append(exception.getMessage()).toString(), exception);
-        }
-    }
+   public PublicKey spr_u322E__u20DE__u2046_/* $VF was: spr㈮⃞⁆ */(sprdce sprdce) throws sprkza {
+      try {
+         KeyFactory keyfactory = this.spr_u2544__u203B_/* $VF was: spr╄※ */(sprdce.spr_u250F_/* $VF was: spr┏ */());
+         return keyfactory.generatePublic(new X509EncodedKeySpec(sprdce.spr_u2018_/* $VF was: spr‘ */()));
+      } catch (Exception exception) {
+         throw new sprkza(
+            new StringBuilder().insert(0, sprcep.spr_u2156__u201C_/* $VF was: spr⅖“ */("zznvcq/``4l{abjf{4dqv4\u007fuff54")).append(exception.getMessage()).toString(),
+            exception
+         );
+      }
+   }
 
-    public sprneb() {
-        sprneb sprneb2 = this;
-        sprneb2.cfr_renamed_3 = new sprkvd();
-    }
+   public PrivateKey spr_u2018__u2046_/* $VF was: spr‘⁆ */(sprmke sprmke) throws sprkza {
+      try {
+         KeyFactory keyfactory = this.spr_u2544__u203B_/* $VF was: spr╄※ */(sprmke.spr_u25D1__u21C7_/* $VF was: spr◑⇇ */());
+         return keyfactory.generatePrivate(new PKCS8EncodedKeySpec(sprmke.spr_u2018_/* $VF was: spr‘ */()));
+      } catch (Exception exception) {
+         throw new sprkza(
+            new StringBuilder().insert(0, sprmrg.spr_u2156__u201C_/* $VF was: spr⅖“ */("z&n*c-/<`hl'a>j:{hd-vh\u007f)f:5h")).append(exception.getMessage()).toString(),
+            exception
+         );
+      }
+   }
 
-    /*
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    public PrivateKey cfr_renamed_1253(sprmke arg0) throws sprkza {
-        try {
-            KeyFactory keyFactory = this.cfr_renamed_1619(arg0.cfr_renamed_1254());
-            return keyFactory.generatePrivate(new PKCS8EncodedKeySpec(arg0.cfr_renamed_91()));
-        }
-        catch (Exception exception) {
-            throw new sprkza(new StringBuilder().insert(0, sprmrg.cfr_renamed_9("z&n*c-/<`hl'a>j:{hd-vh\u007f)f:5h")).append(exception.getMessage()).toString(), exception);
-        }
-    }
+   public KeyPair spr_u2547__u2042_/* $VF was: spr╇⁂ */(sprmgb sprmgb) throws sprkza {
+      try {
+         KeyFactory keyfactory = this.spr_u2544__u203B_/* $VF was: spr╄※ */(sprmgb.spr_u2508__u203B_/* $VF was: spr┈※ */().spr_u25D1__u21C7_/* $VF was: spr◑⇇ */());
+         return new KeyPair(
+            keyfactory.generatePublic(new X509EncodedKeySpec(sprmgb.spr_u2512__u2042_/* $VF was: spr┒⁂ */().spr_u2018_/* $VF was: spr‘ */())),
+            keyfactory.generatePrivate(new PKCS8EncodedKeySpec(sprmgb.spr_u2508__u203B_/* $VF was: spr┈※ */().spr_u2018_/* $VF was: spr‘ */()))
+         );
+      } catch (Exception exception) {
+         throw new sprkza(
+            new StringBuilder().insert(0, sprcep.spr_u2156__u201C_/* $VF was: spr⅖“ */("zznvcq/``4l{abjf{4dqv4\u007fuff54")).append(exception.getMessage()).toString(),
+            exception
+         );
+      }
+   }
 
-    private /* synthetic */ KeyFactory cfr_renamed_1619(sprije arg0) throws NoSuchAlgorithmException, NoSuchProviderException {
-        sprtzd sprtzd2 = arg0.cfr_renamed_593();
-        String string = (String)cfr_renamed_4.get(sprtzd2);
-        if (string == null) {
-            string = sprtzd2.cfr_renamed_19();
-        }
-        return this.cfr_renamed_3.cfr_renamed_1511(string);
-    }
+   public sprneb spr_u3180__u2042_/* $VF was: sprㆀ⁂ */(Provider provider) {
+      this.spr_u201D_ = new spritd(provider);
+      return this;
+   }
 
-    /*
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    public KeyPair cfr_renamed_1620(sprmgb arg0) throws sprkza {
-        try {
-            KeyFactory keyFactory = this.cfr_renamed_1619(arg0.cfr_renamed_1598().cfr_renamed_1254());
-            return new KeyPair(keyFactory.generatePublic(new X509EncodedKeySpec(arg0.cfr_renamed_1597().cfr_renamed_91())), keyFactory.generatePrivate(new PKCS8EncodedKeySpec(arg0.cfr_renamed_1598().cfr_renamed_91())));
-        }
-        catch (Exception exception) {
-            throw new sprkza(new StringBuilder().insert(0, sprcep.cfr_renamed_9("zznvcq/``4l{abjf{4dqv4\u007fuff54")).append(exception.getMessage()).toString(), exception);
-        }
-    }
+   private KeyFactory spr_u2544__u203B_(sprije arg0) throws NoSuchAlgorithmException, NoSuchProviderException {
+      sprtzd var2 = arg0.spr_u250F_();
+      String var3;
+      if ((var3 = (String)spr_u2031_.get(var2)) == null) {
+         var3 = var2.spr_u2539__u2018_();
+      }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprneb cfr_renamed_1498(Provider provider) {
-        void arg0;
-        this.cfr_renamed_3 = new spritd((Provider)arg0);
-        return this;
-    }
+      return this.spr_u201D_.spr_u2158_(var3);
+   }
 }
-

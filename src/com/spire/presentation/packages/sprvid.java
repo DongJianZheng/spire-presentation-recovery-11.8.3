@@ -1,20 +1,15 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprfpd;
-
 public abstract class sprvid {
-    private sprfpd cfr_renamed_4;
+   private sprfpd spr_u2031_;
 
-    public sprfpd cfr_renamed_284() {
-        if (this.cfr_renamed_4 == null) {
-            this.cfr_renamed_4 = this.cfr_renamed_4436();
-        }
-        return this.cfr_renamed_4;
-    }
+   public sprfpd spr_u25D1_/* $VF was: spr◑ */() {
+      if (this.spr_u2031_ == null) {
+         this.spr_u2031_ = this.spr_u2542__u06E9_/* $VF was: spr╂۩ */();
+      }
 
-    public abstract sprfpd cfr_renamed_4436();
+      return this.spr_u2031_;
+   }
+
+   public abstract sprfpd spr_u2542__u06E9_/* $VF was: spr╂۩ */();
 }
-

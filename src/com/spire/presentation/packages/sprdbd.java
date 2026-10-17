@@ -1,50 +1,58 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
 import java.io.IOException;
 import java.io.OutputStream;
 import javax.crypto.Mac;
 
-public class sprdbd
-extends OutputStream {
-    public Mac cfr_renamed_4;
+public class sprdbd extends OutputStream {
+   public Mac spr_u2031_;
 
-    public sprdbd(Mac mac) {
-        this.cfr_renamed_4 = mac;
-    }
+   public sprdbd(Mac mac) {
+      this.spr_u2031_ = mac;
+   }
 
-    @Override
-    public void write(byte[] arg0, int arg1, int arg2) throws IOException {
-        this.cfr_renamed_4.update(arg0, arg1, arg2);
-    }
+   @Override
+   public void write(byte[] abyte, int i, int j) throws IOException {
+      this.spr_u2031_.update(abyte, i, j);
+   }
 
-    public static String cfr_renamed_9(String s) {
-        int n = s.length();
-        int n2 = n - 1;
-        char[] cArray = new char[n];
-        int n3 = 5 << 3 ^ 4;
-        int n4 = n2;
-        int n5 = 5 << 3;
-        while (n4 >= 0) {
-            int n6 = n2--;
-            cArray[n6] = (char)(s.charAt(n6) ^ n5);
-            if (n2 < 0) break;
-            int n7 = n2--;
-            cArray[n7] = (char)(s.charAt(n7) ^ n3);
-            n4 = n2;
-        }
-        return new String(cArray);
-    }
+   public static String spr_u2156__u201C_/* $VF was: spr⅖“ */(String s) {
+      int k1 = 5 << 3;
+      int l1 = 5 << 3 ^ 4;
+      int i2 = s.length();
+      char[] achar1 = new char[i2];
+      boolean flag = true;
+      int j;
+      int l = j = i2 - 1;
+      char[] achar = achar1;
+      int k = l1;
+      byte b0 = 2;
+      int j1 = l;
+      int i = k1;
 
-    @Override
-    public void write(int arg0) throws IOException {
-        this.cfr_renamed_4.update((byte)arg0);
-    }
+      while (j1 >= 0) {
+         k1 = j;
+         int i1 = s.charAt(j);
+         j--;
+         achar[k1] = (char)(i1 ^ i);
+         if (j < 0) {
+            break;
+         }
 
-    public byte[] cfr_renamed_1472() {
-        return this.cfr_renamed_4.doFinal();
-    }
+         i1 = j--;
+         achar[i1] = (char)(s.charAt(i1) ^ k);
+         j1 = j;
+      }
+
+      return new String(achar);
+   }
+
+   @Override
+   public void write(int i) throws IOException {
+      this.spr_u2031_.update((byte)i);
+   }
+
+   public byte[] spr_u2444_/* $VF was: spr⑄ */() {
+      return this.spr_u2031_.doFinal();
+   }
 }
-

@@ -1,27 +1,29 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprhx;
-import com.spire.presentation.packages.sprjvk;
+public final class sprurk extends sprjvk {
+   
 
-public final class sprurk
-extends sprjvk {
-    private /* synthetic */ sprurk(sprurk arg0) {
-        super(arg0);
-    }
+   @Override
+   public com.spire.presentation.packages.sprhx spr_u2030__uFEFF__u2014_() {
+      com.spire.presentation.packages.sprurk recoveredValue1 = new com.spire.presentation.packages.sprurk((com.spire.presentation.packages.sprurk)(this));
+      return (com.spire.presentation.packages.sprhx)(recoveredValue1);
+   }
 
-    public sprurk(int arg0) {
-        super(arg0);
-    }
+   
 
-    @Override
-    public sprhx cfr_renamed_461() {
-        return new sprurk(this);
-    }
 
-    public sprurk() {
-    }
+   private sprurk(com.spire.presentation.packages.sprurk arg0) {
+      super((com.spire.presentation.packages.sprjvk)(arg0));
+      return;
+   }
+
+   public sprurk(int arg0) {
+      super((int)(arg0));
+      return;
+   }
+
+   public sprurk() {
+      super();
+      return;
+   }
 }
-

@@ -1,9 +1,5 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
 public interface sprml {
-    public String cfr_renamed_314();
+   String spr_u2327_/* $VF was: spr⌧ */();
 }
-

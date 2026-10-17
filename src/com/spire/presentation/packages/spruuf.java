@@ -1,15 +1,11 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
 public class spruuf {
-    public final byte[] cfr_renamed_3;
-    public final byte[] cfr_renamed_4;
+   public final byte[] spr_u201D_;
+   public final byte[] spr_u2031_;
 
-    public spruuf(byte[] byArray, byte[] byArray2) {
-        this.cfr_renamed_4 = byArray;
-        this.cfr_renamed_3 = byArray2;
-    }
+   public spruuf(byte[] abyte, byte[] abyte1) {
+      this.spr_u2031_ = abyte;
+      this.spr_u201D_ = abyte1;
+   }
 }
-

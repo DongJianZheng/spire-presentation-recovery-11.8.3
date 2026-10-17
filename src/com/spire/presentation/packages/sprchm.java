@@ -1,62 +1,58 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprcen;
-import com.spire.presentation.packages.sprco;
-import com.spire.presentation.packages.sprktm;
-import com.spire.presentation.packages.sprlem;
-import com.spire.presentation.packages.sprrvm;
-
 public class sprchm {
-    private sprrvm cfr_renamed_4;
+   private sprrvm spr_u2031_ = new sprrvm();
 
-    public sprrvm cfr_renamed_3968() {
-        return this.cfr_renamed_4;
-    }
+   public sprrvm spr_u251F__u21C7_/* $VF was: spr┟⇇ */() {
+      return this.spr_u2031_;
+   }
 
-    public sprchm() {
-        sprchm sprchm2 = this;
-        sprchm2.cfr_renamed_4 = new sprrvm();
-    }
+   public void spr_uFE34__u2501_/* $VF was: spr︴━ */(sprlem sprlem) {
+      this.spr_u2031_.spr_u2153__u2502_/* $VF was: spr⅓│ */(new sprcen(sprlem));
+   }
 
-    public void cfr_renamed_11192(sprlem arg0) {
-        this.cfr_renamed_4.cfr_renamed_5004(new sprcen(arg0));
-    }
+   public static String spr_u2156__u201C_/* $VF was: spr⅖“ */(String s) {
+      int k1 = (2 ^ 5) << 4 ^ 1;
+      int l1 = (2 ^ 5) << 3 ^ 5;
+      int i2 = 2 << 3 ^ 4;
+      int j2 = s.length();
+      char[] achar1 = new char[j2];
+      boolean flag = true;
+      int j;
+      int i1 = j = j2 - 1;
+      char[] achar = achar1;
+      int k = i2;
+      int l = i1;
+      int i = k1;
 
-    public static String cfr_renamed_9(String s) {
-        int n = s.length();
-        int n2 = n - 1;
-        char[] cArray = new char[n];
-        int n3 = 2 << 3 ^ 4;
-        int cfr_ignored_0 = (2 ^ 5) << 3 ^ 5;
-        int n4 = n2;
-        int n5 = (2 ^ 5) << 4 ^ 1;
-        while (n4 >= 0) {
-            int n6 = n2--;
-            cArray[n6] = (char)(s.charAt(n6) ^ n5);
-            if (n2 < 0) break;
-            int n7 = n2--;
-            cArray[n7] = (char)(s.charAt(n7) ^ n3);
-            n4 = n2;
-        }
-        return new String(cArray);
-    }
+      while (l >= 0) {
+         l1 = j;
+         int j1 = s.charAt(j);
+         j--;
+         achar[l1] = (char)(j1 ^ i);
+         if (j < 0) {
+            break;
+         }
 
-    public void cfr_renamed_11193(sprlem arg0, sprco arg1) {
-        sprrvm sprrvm2;
-        sprrvm sprrvm3 = sprrvm2 = new sprrvm(2);
-        sprrvm3.cfr_renamed_5004(arg0);
-        sprrvm3.cfr_renamed_5004(arg1);
-        this.cfr_renamed_4.cfr_renamed_5004(new sprcen(sprrvm2));
-    }
+         j1 = j--;
+         achar[j1] = (char)(s.charAt(j1) ^ k);
+         l = j;
+      }
 
-    public void cfr_renamed_11194(sprlem arg0, int arg1) {
-        sprrvm sprrvm2 = new sprrvm(2);
-        sprrvm2.cfr_renamed_5004(arg0);
-        sprrvm2.cfr_renamed_5004(new sprktm(arg1));
-        this.cfr_renamed_4.cfr_renamed_5004(new sprcen(sprrvm2));
-    }
+      return new String(achar);
+   }
+
+   public void spr_u251F__u2500_/* $VF was: spr┟─ */(sprlem sprlem, sprco sprco) {
+      sprrvm sprrvm = new sprrvm(2);
+      sprrvm.spr_u2153__u2502_/* $VF was: spr⅓│ */(sprlem);
+      sprrvm.spr_u2153__u2502_/* $VF was: spr⅓│ */(sprco);
+      this.spr_u2031_.spr_u2153__u2502_/* $VF was: spr⅓│ */(new sprcen(sprrvm));
+   }
+
+   public void spr_u2447__u2501_/* $VF was: spr⑇━ */(sprlem sprlem, int i) {
+      sprrvm sprrvm = new sprrvm(2);
+      sprrvm.spr_u2153__u2502_/* $VF was: spr⅓│ */(sprlem);
+      sprrvm.spr_u2153__u2502_/* $VF was: spr⅓│ */(new sprktm(i));
+      this.spr_u2031_.spr_u2153__u2502_/* $VF was: spr⅓│ */(new sprcen(sprrvm));
+   }
 }
-

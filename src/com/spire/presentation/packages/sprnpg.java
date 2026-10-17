@@ -1,47 +1,31 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprboe;
-import com.spire.presentation.packages.sprgh;
-import com.spire.presentation.packages.sprgqg;
-import com.spire.presentation.packages.sprlfg;
-import com.spire.presentation.packages.sprng;
 import java.io.IOException;
 import java.io.Writer;
 
-public class sprnpg
-extends sprlfg {
-    public void cfr_renamed_1591(Object arg0) throws IOException {
-        this.cfr_renamed_7497(arg0, null);
-    }
+public class sprnpg extends sprlfg {
+   public void spr_u2339__u203B_/* $VF was: spr⌹※ */(Object object) throws IOException {
+      this.spr_u2511__u232B_/* $VF was: spr┑⌫ */(object, null);
+   }
 
-    public sprnpg(Writer arg0) {
-        super(arg0);
-    }
+   public sprnpg(Writer writer) {
+      super(writer);
+   }
 
-    /*
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    public void cfr_renamed_7497(Object arg0, sprgh arg1) throws IOException {
-        try {
-            super.cfr_renamed_5198(new sprgqg(arg0, arg1));
-            return;
-        }
-        catch (sprboe sprboe2) {
-            if (sprboe2.getCause() instanceof IOException) {
-                throw (IOException)sprboe2.getCause();
-            }
-            throw sprboe2;
-        }
-    }
+   public void spr_u2511__u232B_/* $VF was: spr┑⌫ */(Object object, sprgh sprgh) throws IOException {
+      try {
+         super.spr_u250B__u2326_/* $VF was: spr┋⌦ */(new sprgqg(object, sprgh));
+      } catch (sprboe sprboe) {
+         if (sprboe.getCause() instanceof IOException) {
+            throw (IOException)sprboe.getCause();
+         } else {
+            throw sprboe;
+         }
+      }
+   }
 
-    @Override
-    public void cfr_renamed_5198(sprng arg0) throws IOException {
-        super.cfr_renamed_5198(arg0);
-    }
+   @Override
+   public void spr_u250B__u2326_/* $VF was: spr┋⌦ */(sprng sprng) throws IOException {
+      super.spr_u250B__u2326_/* $VF was: spr┋⌦ */(sprng);
+   }
 }
-

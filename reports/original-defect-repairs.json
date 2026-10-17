@@ -1,0 +1,51 @@
+{
+  "originalJarSha256": "c5ba7fb5b91bd099c766c4f2fbae970432753cf8a71f30d3aa70cf3a8c71ecf5",
+  "authorization": {
+    "owner": "com/spire/presentation/packages/sprzal",
+    "authorization": "\u5141\u8bb8\u4fee\u590d\u539f\u59cb\u7f3a\u9677\uff0c\u5e76\u505a\u6807\u51c6\u5411\u91cf\u9a8c\u8bc1",
+    "scope": "Repair original uninitialized-local/invalid FPE bodies against standard known-answer vectors; explicitly record changes from invalid original class. Preserve disable flags and unrelated control logic."
+  },
+  "methods": [
+    {
+      "owner": "com/spire/presentation/packages/sprzal",
+      "name": "spr\u2031\u244a",
+      "descriptor": "(Lcom/spire/presentation/packages/sprmr;Lcom/spire/presentation/packages/sprpek;[BIII[S[S)[S",
+      "originalCodeSha256": "dc3733edbb0d06f3fced632ee0065d2e0904ed1bd9b155888a7d612b8e53ecdd",
+      "sourceSha256": "29825af20316610d4f3204897e1390600ad4d14f42479ff5911e01a89a9994e8",
+      "upstreamMethod": "decFF1",
+      "repairKind": "user-authorized-standard-algorithm-original-defect-repair"
+    },
+    {
+      "owner": "com/spire/presentation/packages/sprzal",
+      "name": "spr\u25a0\u2446",
+      "descriptor": "(Lcom/spire/presentation/packages/sprmr;Lcom/spire/presentation/packages/sprpek;[BIII[S[S)[S",
+      "originalCodeSha256": "72a36ccb5ea39ad01f70b8318eecc050eab3a380902ff12b72e9c2299a5a1ea5",
+      "sourceSha256": "e8ee30532d873131bcaa980b57ef1da4b754b02a12bfc0b6e9a34a5fc8354ca2",
+      "upstreamMethod": "encFF1",
+      "repairKind": "user-authorized-standard-algorithm-original-defect-repair"
+    },
+    {
+      "owner": "com/spire/presentation/packages/sprzal",
+      "name": "spr\u00b6\u2449",
+      "descriptor": "(Lcom/spire/presentation/packages/sprmr;Lcom/spire/presentation/packages/sprpek;[BIII[S[S)[S",
+      "originalCodeSha256": "57231543b162f04ffd187a75016e44f19ee7ef7fc05c921959f3de2b94ff0ac2",
+      "sourceSha256": "ef998783bde3f0e0824d17f092a95ba4165e26785298e4c2e51415e4d2d97718",
+      "upstreamMethod": "encFF3_1",
+      "repairKind": "user-authorized-standard-algorithm-original-defect-repair"
+    },
+    {
+      "owner": "com/spire/presentation/packages/sprzal",
+      "name": "spr\u2339\u2447",
+      "descriptor": "(Lcom/spire/presentation/packages/sprmr;Lcom/spire/presentation/packages/sprpek;[BIII[S[S)[S",
+      "originalCodeSha256": "6a85e922dddc6807c85ae67805e8cd6536d37ee7829a73d5d3bee8bcac941ec1",
+      "sourceSha256": "b3e5c164bec4f65bbb1272279298b370cfbfb8643df5ba85b29afa185e3a8aeb",
+      "upstreamMethod": "decFF3_1",
+      "repairKind": "user-authorized-standard-algorithm-original-defect-repair"
+    }
+  ],
+  "sourceCandidate": "src/com/spire/presentation/packages/sprzal.java",
+  "standardEvidence": "evidence/2026-10-17/fpe-standard-repair.json",
+  "legacyNistEvidence": "evidence/2026-10-17/fpe-standard-repair.json",
+  "mandatoryLicense": "licenses/BC-LICENSE.html",
+  "equivalenceToOriginalInvalidClass": false
+}

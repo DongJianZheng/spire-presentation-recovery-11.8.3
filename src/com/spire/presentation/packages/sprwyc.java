@@ -1,15 +1,9 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprlc;
 import java.io.ByteArrayOutputStream;
 
-public class sprwyc
-extends ByteArrayOutputStream {
-    public void cfr_renamed_2997(sprlc arg0) {
-        arg0.cfr_renamed_1197(this.buf, 0, this.count);
-    }
+public class sprwyc extends ByteArrayOutputStream {
+   public void spr_u2593__uFE34_/* $VF was: spr▓︴ */(sprlc sprlc) {
+      sprlc.spr_u2449_/* $VF was: spr⑉ */(this.buf, 0, this.count);
+   }
 }
-

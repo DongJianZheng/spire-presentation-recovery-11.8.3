@@ -1,20 +1,5 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprdce;
-import com.spire.presentation.packages.spremc;
-import com.spire.presentation.packages.sprfbp;
-import com.spire.presentation.packages.sprhjc;
-import com.spire.presentation.packages.sprknc;
-import com.spire.presentation.packages.sprlbe;
-import com.spire.presentation.packages.sprmke;
-import com.spire.presentation.packages.sprnic;
-import com.spire.presentation.packages.sprpjc;
-import com.spire.presentation.packages.sprprc;
-import com.spire.presentation.packages.sprtzd;
-import com.spire.presentation.packages.sprylc;
 import java.io.IOException;
 import java.security.InvalidKeyException;
 import java.security.Key;
@@ -30,96 +15,108 @@ import java.security.spec.RSAPrivateCrtKeySpec;
 import java.security.spec.RSAPrivateKeySpec;
 import java.security.spec.RSAPublicKeySpec;
 
-public class sprnjc
-extends sprknc {
-    @Override
-    public Key engineTranslateKey(Key arg0) throws InvalidKeyException {
-        if (arg0 instanceof RSAPublicKey) {
-            return new sprhjc((RSAPublicKey)arg0);
-        }
-        if (arg0 instanceof RSAPrivateCrtKey) {
-            return new sprylc((RSAPrivateCrtKey)arg0);
-        }
-        if (arg0 instanceof RSAPrivateKey) {
-            return new sprnic((RSAPrivateKey)arg0);
-        }
-        throw new InvalidKeyException(sprfbp.cfr_renamed_9("vzd?ifmz=jstspjq"));
-    }
+public class sprnjc extends sprknc {
+   @Override
+   public Key engineTranslateKey(Key key) throws InvalidKeyException {
+      if (key instanceof RSAPublicKey) {
+         return new sprhjc((RSAPublicKey)key);
+      } else if (key instanceof RSAPrivateCrtKey) {
+         return new sprylc((RSAPrivateCrtKey)key);
+      } else if (key instanceof RSAPrivateKey) {
+         return new sprnic((RSAPrivateKey)key);
+      } else {
+         throw new InvalidKeyException(sprfbp.spr_u2156__u201C_/* $VF was: spr⅖“ */("vzd?ifmz=jstspjq"));
+      }
+   }
 
-    @Override
-    public PublicKey engineGeneratePublic(KeySpec arg0) throws InvalidKeySpecException {
-        if (arg0 instanceof RSAPublicKeySpec) {
-            return new sprhjc((RSAPublicKeySpec)arg0);
-        }
-        return super.engineGeneratePublic(arg0);
-    }
+   @Override
+   public PublicKey engineGeneratePublic(KeySpec keyspec) throws InvalidKeySpecException {
+      return keyspec instanceof RSAPublicKeySpec ? new sprhjc((RSAPublicKeySpec)keyspec) : super.engineGeneratePublic(keyspec);
+   }
 
-    @Override
-    public KeySpec engineGetKeySpec(Key arg0, Class arg1) throws InvalidKeySpecException {
-        if (arg1.isAssignableFrom(RSAPublicKeySpec.class) && arg0 instanceof RSAPublicKey) {
-            RSAPublicKey rSAPublicKey = (RSAPublicKey)arg0;
-            return new RSAPublicKeySpec(rSAPublicKey.getModulus(), rSAPublicKey.getPublicExponent());
-        }
-        if (arg1.isAssignableFrom(RSAPrivateKeySpec.class) && arg0 instanceof RSAPrivateKey) {
-            RSAPrivateKey rSAPrivateKey = (RSAPrivateKey)arg0;
-            return new RSAPrivateKeySpec(rSAPrivateKey.getModulus(), rSAPrivateKey.getPrivateExponent());
-        }
-        if (arg1.isAssignableFrom(RSAPrivateCrtKeySpec.class) && arg0 instanceof RSAPrivateCrtKey) {
-            RSAPrivateCrtKey rSAPrivateCrtKey = (RSAPrivateCrtKey)arg0;
-            return new RSAPrivateCrtKeySpec(rSAPrivateCrtKey.getModulus(), rSAPrivateCrtKey.getPublicExponent(), rSAPrivateCrtKey.getPrivateExponent(), rSAPrivateCrtKey.getPrimeP(), rSAPrivateCrtKey.getPrimeQ(), rSAPrivateCrtKey.getPrimeExponentP(), rSAPrivateCrtKey.getPrimeExponentQ(), rSAPrivateCrtKey.getCrtCoefficient());
-        }
-        return super.engineGetKeySpec(arg0, arg1);
-    }
+   @Override
+   public KeySpec engineGetKeySpec(Key key, Class oclass) throws InvalidKeySpecException {
+      if (oclass.isAssignableFrom(RSAPublicKeySpec.class) && key instanceof RSAPublicKey) {
+         RSAPublicKey rsapublickey = (RSAPublicKey)key;
+         return new RSAPublicKeySpec(rsapublickey.getModulus(), rsapublickey.getPublicExponent());
+      } else if (oclass.isAssignableFrom(RSAPrivateKeySpec.class) && key instanceof RSAPrivateKey) {
+         RSAPrivateKey rsaprivatekey = (RSAPrivateKey)key;
+         return new RSAPrivateKeySpec(rsaprivatekey.getModulus(), rsaprivatekey.getPrivateExponent());
+      } else if (oclass.isAssignableFrom(RSAPrivateCrtKeySpec.class) && key instanceof RSAPrivateCrtKey) {
+         RSAPrivateCrtKey rsaprivatecrtkey = (RSAPrivateCrtKey)key;
+         return new RSAPrivateCrtKeySpec(
+            rsaprivatecrtkey.getModulus(),
+            rsaprivatecrtkey.getPublicExponent(),
+            rsaprivatecrtkey.getPrivateExponent(),
+            rsaprivatecrtkey.getPrimeP(),
+            rsaprivatecrtkey.getPrimeQ(),
+            rsaprivatecrtkey.getPrimeExponentP(),
+            rsaprivatecrtkey.getPrimeExponentQ(),
+            rsaprivatecrtkey.getCrtCoefficient()
+         );
+      } else {
+         return super.engineGetKeySpec(key, oclass);
+      }
+   }
 
-    @Override
-    public PublicKey cfr_renamed_1226(sprdce arg0) throws IOException {
-        sprtzd sprtzd2 = arg0.cfr_renamed_593().cfr_renamed_593();
-        if (spremc.cfr_renamed_2475(sprtzd2)) {
-            return new sprhjc(arg0);
-        }
-        throw new IOException(new StringBuilder().insert(0, sprprc.cfr_renamed_9("thrkgmalx$|`pjamsmpv5")).append(sprtzd2).append(sprfbp.cfr_renamed_9("=vs?vzd?spi?oz~pzqtlx{")).toString());
-    }
+   @Override
+   public PublicKey spr_u233B_/* $VF was: spr⌻ */(sprdce sprdce) throws IOException {
+      sprtzd sprtzd;
+      if (spremc.spr_u222E__u2022_/* $VF was: spr∮• */(sprtzd = sprdce.spr_u250F_/* $VF was: spr┏ */().spr_u250F_/* $VF was: spr┏ */())) {
+         return new sprhjc(sprdce);
+      } else {
+         throw new IOException(
+            new StringBuilder()
+               .insert(0, sprprc.spr_u2156__u201C_/* $VF was: spr⅖“ */("thrkgmalx$|`pjamsmpv5"))
+               .append(sprtzd)
+               .append(sprfbp.spr_u2156__u201C_/* $VF was: spr⅖“ */("=vs?vzd?spi?oz~pzqtlx{"))
+               .toString()
+         );
+      }
+   }
 
-    @Override
-    public PrivateKey cfr_renamed_1228(sprmke arg0) throws IOException {
-        sprtzd sprtzd2 = arg0.cfr_renamed_1254().cfr_renamed_593();
-        if (spremc.cfr_renamed_2475(sprtzd2)) {
-            sprlbe sprlbe2 = sprlbe.cfr_renamed_23(arg0.cfr_renamed_1229());
-            if (sprlbe2.cfr_renamed_2304().intValue() == 0) {
-                return new sprnic(sprlbe2);
-            }
-            return new sprylc(arg0);
-        }
-        throw new IOException(new StringBuilder().insert(0, sprprc.cfr_renamed_9("thrkgmalx$|`pjamsmpv5")).append(sprtzd2).append(sprfbp.cfr_renamed_9("=vs?vzd?spi?oz~pzqtlx{")).toString());
-    }
+   @Override
+   public PrivateKey spr_u2328_/* $VF was: spr⌨ */(sprmke sprmke) throws IOException {
+      sprtzd sprtzd;
+      if (spremc.spr_u222E__u2022_/* $VF was: spr∮• */(sprtzd = sprmke.spr_u25D1__u21C7_/* $VF was: spr◑⇇ */().spr_u250F_/* $VF was: spr┏ */())) {
+         sprlbe sprlbe;
+         return (sprlbe = com.spire.presentation.packages.sprlbe.spr_u2531__u201C_/* $VF was: spr┱“ */(sprmke.spr_u2518__u21C7_/* $VF was: spr┘⇇ */())).spr_u2154__u21C7_/* $VF was: spr⅔⇇ */().intValue() == 0
+            ? new sprnic(sprlbe)
+            : new sprylc(sprmke);
+      } else {
+         throw new IOException(
+            new StringBuilder()
+               .insert(0, sprprc.spr_u2156__u201C_/* $VF was: spr⅖“ */("thrkgmalx$|`pjamsmpv5"))
+               .append(sprtzd)
+               .append(sprfbp.spr_u2156__u201C_/* $VF was: spr⅖“ */("=vs?vzd?spi?oz~pzqtlx{"))
+               .toString()
+         );
+      }
+   }
 
-    /*
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    @Override
-    public PrivateKey engineGeneratePrivate(KeySpec arg0) throws InvalidKeySpecException {
-        if (arg0 instanceof PKCS8EncodedKeySpec) {
+   @Override
+   public PrivateKey engineGeneratePrivate(KeySpec keyspec) throws InvalidKeySpecException {
+      if (keyspec instanceof PKCS8EncodedKeySpec) {
+         try {
+            return this.spr_u2328_/* $VF was: spr⌨ */(sprmke.spr_u2531__u201C_/* $VF was: spr┱“ */(((PKCS8EncodedKeySpec)keyspec).getEncoded()));
+         } catch (Exception exception1) {
             try {
-                return this.cfr_renamed_1228(sprmke.cfr_renamed_23(((PKCS8EncodedKeySpec)arg0).getEncoded()));
+               return new sprylc(sprlbe.spr_u2531__u201C_/* $VF was: spr┱“ */(((PKCS8EncodedKeySpec)keyspec).getEncoded()));
+            } catch (Exception exception) {
+               throw new sprpjc(
+                  new StringBuilder().insert(0, sprprc.spr_u2156__u201C_/* $VF was: spr⅖“ */("q{ewhp$ak5tgkvafw5op}5weav>5")).append(exception1.toString()).toString(),
+                  exception1
+               );
             }
-            catch (Exception exception) {
-                try {
-                    return new sprylc(sprlbe.cfr_renamed_23(((PKCS8EncodedKeySpec)arg0).getEncoded()));
-                }
-                catch (Exception exception2) {
-                    throw new sprpjc(new StringBuilder().insert(0, sprprc.cfr_renamed_9("q{ewhp$ak5tgkvafw5op}5weav>5")).append(exception.toString()).toString(), exception);
-                }
-            }
-        }
-        if (arg0 instanceof RSAPrivateCrtKeySpec) {
-            return new sprylc((RSAPrivateCrtKeySpec)arg0);
-        }
-        if (arg0 instanceof RSAPrivateKeySpec) {
-            return new sprnic((RSAPrivateKeySpec)arg0);
-        }
-        throw new InvalidKeySpecException(new StringBuilder().insert(0, sprfbp.cfr_renamed_9("Hqvqrhs?VzdLmz~?ifmz'?")).append(arg0.getClass().getName()).toString());
-    }
+         }
+      } else if (keyspec instanceof RSAPrivateCrtKeySpec) {
+         return new sprylc((RSAPrivateCrtKeySpec)keyspec);
+      } else if (keyspec instanceof RSAPrivateKeySpec) {
+         return new sprnic((RSAPrivateKeySpec)keyspec);
+      } else {
+         throw new InvalidKeySpecException(
+            new StringBuilder().insert(0, sprfbp.spr_u2156__u201C_/* $VF was: spr⅖“ */("Hqvqrhs?VzdLmz~?ifmz'?")).append(keyspec.getClass().getName()).toString()
+         );
+      }
+   }
 }
-

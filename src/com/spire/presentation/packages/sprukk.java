@@ -1,58 +1,40 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprgo;
-import com.spire.presentation.packages.sprjfk;
-import com.spire.presentation.packages.sprmr;
-import com.spire.presentation.packages.sproze;
-import com.spire.presentation.packages.sprpxe;
-import com.spire.presentation.packages.sprrgk;
-import com.spire.presentation.packages.sprtpk;
-import com.spire.presentation.packages.sprxik;
-import com.spire.presentation.packages.sprybl;
 import java.security.SecureRandom;
 
 public class sprukk {
-    private SecureRandom cfr_renamed_2;
-    private sprgo cfr_renamed_3;
-    private byte[] cfr_renamed_4;
+   private SecureRandom spr_u203C_;
+   private sprgo spr_u201D_;
+   private byte[] spr_u2031_;
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprukk(SecureRandom secureRandom, boolean bl) {
-        void arg1;
-        this.cfr_renamed_2 = secureRandom;
-        sprukk sprukk2 = this;
-        this.cfr_renamed_3 = new sprjfk(this.cfr_renamed_2, (boolean)arg1);
-    }
+   public sprukk(SecureRandom securerandom, boolean i) {
+      this.spr_u203C_ = securerandom;
+      this.spr_u201D_ = new sprjfk(this.spr_u203C_, (boolean)i);
+   }
 
-    public sprukk cfr_renamed_9949(byte[] arg0) {
-        this.cfr_renamed_4 = sproze.cfr_renamed_158(arg0);
-        return this;
-    }
+   public sprukk spr_u2018__u2446_/* $VF was: spr‘⑆ */(byte[] abyte) {
+      this.spr_u2031_ = sproze.spr_u2592__u201D_/* $VF was: spr▒” */(abyte);
+      return this;
+   }
 
-    public sprukk(sprgo sprgo2) {
-        sprukk sprukk2 = this;
-        sprukk2.cfr_renamed_2 = null;
-        sprukk2.cfr_renamed_3 = sprgo2;
-    }
+   public sprukk(sprgo sprgo) {
+      this.spr_u203C_ = null;
+      this.spr_u201D_ = sprgo;
+   }
 
-    public sprxik cfr_renamed_9950(sprmr arg0, sprtpk arg1, boolean arg2) {
-        if (this.cfr_renamed_4 == null) {
-            this.cfr_renamed_4 = new byte[arg0.cfr_renamed_1195()];
-            sprpxe.cfr_renamed_450(System.currentTimeMillis(), this.cfr_renamed_4, 0);
-        }
-        arg0.cfr_renamed_5535(true, arg1);
-        sprukk sprukk2 = this;
-        sprmr sprmr2 = arg0;
-        return new sprxik(this.cfr_renamed_2, new sprrgk(sprmr2, sprukk2.cfr_renamed_4, sprukk2.cfr_renamed_3.cfr_renamed_576(sprmr2.cfr_renamed_1195() * 8)), arg2);
-    }
+   public sprxik spr_u201C__u2446_/* $VF was: spr“⑆ */(sprmr sprmr, sprtpk sprtpk, boolean i) {
+      if (this.spr_u2031_ == null) {
+         byte[] abyte = new byte[sprmr.spr_u257C_/* $VF was: spr╼ */()];
+         boolean flag = true;
+         this.spr_u2031_ = abyte;
+         sprpxe.spr_u232B__u201D_/* $VF was: spr⌫” */(System.currentTimeMillis(), this.spr_u2031_, 0);
+      }
 
-    public sprukk() {
-        this(sprybl.cfr_renamed_2794(), false);
-    }
+      sprmr.spr_u25A8__uFEFF__u2014_/* $VF was: spr▨﻿— */(true, sprtpk);
+      return new sprxik(this.spr_u203C_, new sprrgk(sprmr, this.spr_u2031_, this.spr_u201D_.spr_u2534_/* $VF was: spr┴ */(sprmr.spr_u257C_/* $VF was: spr╼ */() * 8)), (boolean)i);
+   }
+
+   public sprukk() {
+      this(sprybl.spr_u21C6__uFEFF__u2014_/* $VF was: spr⇆﻿— */(), false);
+   }
 }
-

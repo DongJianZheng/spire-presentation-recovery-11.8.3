@@ -1,182 +1,202 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.spralm;
-import com.spire.presentation.packages.sprchl;
-import com.spire.presentation.packages.sprhfm;
-import com.spire.presentation.packages.sprhrm;
-import com.spire.presentation.packages.sprklm;
-import com.spire.presentation.packages.sprlem;
-import com.spire.presentation.packages.sprlfm;
-import com.spire.presentation.packages.sprnam;
-import com.spire.presentation.packages.spruan;
-import com.spire.presentation.packages.sprvrz;
-import com.spire.presentation.packages.sprwbm;
-import com.spire.presentation.packages.sprynm;
-import com.spire.presentation.packages.sprzkl;
 import java.util.Enumeration;
 import java.util.Vector;
 
 public class sprnhm {
-    private static /* synthetic */ void cfr_renamed_4442(Vector arg0, Enumeration arg1) {
-        Enumeration enumeration = arg1;
-        while (enumeration.hasMoreElements()) {
-            Enumeration enumeration2 = arg1;
-            enumeration = enumeration2;
-            arg0.addElement(enumeration2.nextElement());
-        }
-    }
+   public static sprzkl spr_u2539__u244A_/* $VF was: spr┹⑊ */(sprlem sprlem) {
+      sprzkl sprzkl = sprwbm.spr_u2539__u244A_/* $VF was: spr┹⑊ */(sprlem);
+      if (null == sprzkl) {
+         sprzkl = sprnam.spr_u2539__u244A_/* $VF was: spr┹⑊ */(sprlem);
+      }
 
-    public static sprzkl cfr_renamed_7814(sprlem arg0) {
-        sprzkl sprzkl2 = sprwbm.cfr_renamed_7814(arg0);
-        if (null == sprzkl2) {
-            sprzkl2 = sprnam.cfr_renamed_7814(arg0);
-        }
-        if (null == sprzkl2) {
-            sprzkl2 = sprlfm.cfr_renamed_7814(arg0);
-        }
-        if (null == sprzkl2) {
-            sprzkl2 = spruan.cfr_renamed_7814(arg0);
-        }
-        if (null == sprzkl2) {
-            sprzkl2 = spralm.cfr_renamed_7814(arg0);
-        }
-        if (null == sprzkl2) {
-            sprzkl2 = sprklm.cfr_renamed_7814(arg0);
-        }
-        return sprzkl2;
-    }
+      if (null == sprzkl) {
+         sprzkl = sprlfm.spr_u2539__u244A_/* $VF was: spr┹⑊ */(sprlem);
+      }
 
-    public static sprhfm cfr_renamed_7994(sprlem arg0) {
-        sprhfm sprhfm2 = sprwbm.cfr_renamed_7994(arg0);
-        if (sprhfm2 == null) {
-            sprhfm2 = sprnam.cfr_renamed_7994(arg0);
-        }
-        if (sprhfm2 == null) {
-            sprhfm2 = sprlfm.cfr_renamed_7994(arg0);
-        }
-        if (sprhfm2 == null) {
-            sprhfm2 = spruan.cfr_renamed_7994(arg0);
-        }
-        if (sprhfm2 == null) {
-            sprhfm2 = spralm.cfr_renamed_9184(arg0);
-        }
-        if (sprhfm2 == null) {
-            sprhfm2 = sprklm.cfr_renamed_7994(arg0);
-        }
-        return sprhfm2;
-    }
+      if (null == sprzkl) {
+         sprzkl = spruan.spr_u2539__u244A_/* $VF was: spr┹⑊ */(sprlem);
+      }
 
-    public static sprzkl cfr_renamed_8048(String arg0) {
-        sprzkl sprzkl2 = sprwbm.cfr_renamed_8048(arg0);
-        if (null == sprzkl2) {
-            sprzkl2 = sprnam.cfr_renamed_8048(arg0);
-        }
-        if (null == sprzkl2) {
-            sprzkl2 = sprynm.cfr_renamed_8048(arg0);
-        }
-        if (null == sprzkl2) {
-            sprzkl2 = sprlfm.cfr_renamed_8048(arg0);
-        }
-        if (null == sprzkl2) {
-            sprzkl2 = spruan.cfr_renamed_8048(arg0);
-        }
-        if (null == sprzkl2) {
-            sprzkl2 = spralm.cfr_renamed_8048(arg0);
-        }
-        if (null == sprzkl2) {
-            sprzkl2 = sprklm.cfr_renamed_8048(arg0);
-        }
-        return sprzkl2;
-    }
+      if (null == sprzkl) {
+         sprzkl = spralm.spr_u2539__u244A_/* $VF was: spr┹⑊ */(sprlem);
+      }
 
-    public static sprhfm cfr_renamed_1837(String arg0) {
-        sprhfm sprhfm2 = sprwbm.cfr_renamed_1837(arg0);
-        if (sprhfm2 == null) {
-            sprhfm2 = sprnam.cfr_renamed_1837(arg0);
-        }
-        if (sprhfm2 == null) {
-            sprhfm2 = sprynm.cfr_renamed_1837(arg0);
-        }
-        if (sprhfm2 == null) {
-            sprhfm2 = sprlfm.cfr_renamed_1837(arg0);
-        }
-        if (sprhfm2 == null) {
-            sprhfm2 = spruan.cfr_renamed_1837(arg0);
-        }
-        if (sprhfm2 == null) {
-            sprhfm2 = spralm.cfr_renamed_9183(arg0);
-        }
-        if (sprhfm2 == null) {
-            sprhfm2 = sprklm.cfr_renamed_1837(arg0);
-        }
-        return sprhfm2;
-    }
+      if (null == sprzkl) {
+         sprzkl = sprklm.spr_u2539__u244A_/* $VF was: spr┹⑊ */(sprlem);
+      }
 
-    public static String cfr_renamed_7555(sprlem arg0) {
-        String string = sprwbm.cfr_renamed_7555(arg0);
-        if (string == null) {
-            string = sprnam.cfr_renamed_7555(arg0);
-        }
-        if (string == null) {
-            string = sprynm.cfr_renamed_7555(arg0);
-        }
-        if (string == null) {
-            string = sprlfm.cfr_renamed_7555(arg0);
-        }
-        if (string == null) {
-            string = spruan.cfr_renamed_7555(arg0);
-        }
-        if (string == null) {
-            string = spralm.cfr_renamed_7555(arg0);
-        }
-        if (string == null) {
-            string = sprklm.cfr_renamed_7555(arg0);
-        }
-        if (string == null) {
-            string = sprchl.cfr_renamed_7555(arg0);
-        }
-        return string;
-    }
+      return sprzkl;
+   }
 
-    public static Enumeration cfr_renamed_289() {
-        Vector vector = new Vector();
-        sprnhm.cfr_renamed_4442(vector, sprwbm.cfr_renamed_289());
-        sprnhm.cfr_renamed_4442(vector, sprnam.cfr_renamed_289());
-        sprnhm.cfr_renamed_4442(vector, sprynm.cfr_renamed_289());
-        sprnhm.cfr_renamed_4442(vector, sprlfm.cfr_renamed_289());
-        sprnhm.cfr_renamed_4442(vector, spruan.cfr_renamed_289());
-        sprnhm.cfr_renamed_4442(vector, spralm.cfr_renamed_289());
-        sprnhm.cfr_renamed_4442(vector, sprklm.cfr_renamed_289());
-        return vector.elements();
-    }
+   public static sprhfm spr_u2510__u2449_/* $VF was: spr┐⑉ */(sprlem sprlem) {
+      sprhfm sprhfm;
+      if ((sprhfm = sprwbm.spr_u2510__u2449_/* $VF was: spr┐⑉ */(sprlem)) == null) {
+         sprhfm = sprnam.spr_u2510__u2449_/* $VF was: spr┐⑉ */(sprlem);
+      }
 
-    public static sprlem cfr_renamed_2103(String arg0) {
-        sprlem sprlem2 = sprwbm.cfr_renamed_2103(arg0);
-        if (sprlem2 == null) {
-            sprlem2 = sprnam.cfr_renamed_2103(arg0);
-        }
-        if (sprlem2 == null) {
-            sprlem2 = sprynm.cfr_renamed_2103(arg0);
-        }
-        if (sprlem2 == null) {
-            sprlem2 = sprlfm.cfr_renamed_2103(arg0);
-        }
-        if (sprlem2 == null) {
-            sprlem2 = spruan.cfr_renamed_2103(arg0);
-        }
-        if (sprlem2 == null) {
-            sprlem2 = spralm.cfr_renamed_2103(arg0);
-        }
-        if (sprlem2 == null) {
-            sprlem2 = sprklm.cfr_renamed_2103(arg0);
-        }
-        if (sprlem2 == null && arg0.equals(sprvrz.cfr_renamed_9("h/y,nh>o:c"))) {
-            sprlem2 = sprhrm.cfr_renamed_2;
-        }
-        return sprlem2;
-    }
+      if (sprhfm == null) {
+         sprhfm = sprlfm.spr_u2510__u2449_/* $VF was: spr┐⑉ */(sprlem);
+      }
+
+      if (sprhfm == null) {
+         sprhfm = spruan.spr_u2510__u2449_/* $VF was: spr┐⑉ */(sprlem);
+      }
+
+      if (sprhfm == null) {
+         sprhfm = spralm.spr_u21A0__u2501_/* $VF was: spr↠━ */(sprlem);
+      }
+
+      if (sprhfm == null) {
+         sprhfm = sprklm.spr_u2510__u2449_/* $VF was: spr┐⑉ */(sprlem);
+      }
+
+      return sprhfm;
+   }
+
+   public static sprzkl spr_u2544__u2449_/* $VF was: spr╄⑉ */(String s) {
+      sprzkl sprzkl = sprwbm.spr_u2544__u2449_/* $VF was: spr╄⑉ */(s);
+      if (null == sprzkl) {
+         sprzkl = sprnam.spr_u2544__u2449_/* $VF was: spr╄⑉ */(s);
+      }
+
+      if (null == sprzkl) {
+         sprzkl = sprynm.spr_u2544__u2449_/* $VF was: spr╄⑉ */(s);
+      }
+
+      if (null == sprzkl) {
+         sprzkl = sprlfm.spr_u2544__u2449_/* $VF was: spr╄⑉ */(s);
+      }
+
+      if (null == sprzkl) {
+         sprzkl = spruan.spr_u2544__u2449_/* $VF was: spr╄⑉ */(s);
+      }
+
+      if (null == sprzkl) {
+         sprzkl = spralm.spr_u2544__u2449_/* $VF was: spr╄⑉ */(s);
+      }
+
+      if (null == sprzkl) {
+         sprzkl = sprklm.spr_u2544__u2449_/* $VF was: spr╄⑉ */(s);
+      }
+
+      return sprzkl;
+   }
+
+   public static sprhfm spr_u2507__u06E9_/* $VF was: spr┇۩ */(String s) {
+      sprhfm sprhfm;
+      if ((sprhfm = sprwbm.spr_u2507__u06E9_/* $VF was: spr┇۩ */(s)) == null) {
+         sprhfm = sprnam.spr_u2507__u06E9_/* $VF was: spr┇۩ */(s);
+      }
+
+      if (sprhfm == null) {
+         sprhfm = sprynm.spr_u2507__u06E9_/* $VF was: spr┇۩ */(s);
+      }
+
+      if (sprhfm == null) {
+         sprhfm = sprlfm.spr_u2507__u06E9_/* $VF was: spr┇۩ */(s);
+      }
+
+      if (sprhfm == null) {
+         sprhfm = spruan.spr_u2507__u06E9_/* $VF was: spr┇۩ */(s);
+      }
+
+      if (sprhfm == null) {
+         sprhfm = spralm.spr_u2122__u2501_/* $VF was: spr™━ */(s);
+      }
+
+      if (sprhfm == null) {
+         sprhfm = sprklm.spr_u2507__u06E9_/* $VF was: spr┇۩ */(s);
+      }
+
+      return sprhfm;
+   }
+
+   public static String spr_u251E__u233C_/* $VF was: spr┞⌼ */(sprlem sprlem) {
+      String s;
+      if ((s = sprwbm.spr_u251E__u233C_/* $VF was: spr┞⌼ */(sprlem)) == null) {
+         s = sprnam.spr_u251E__u233C_/* $VF was: spr┞⌼ */(sprlem);
+      }
+
+      if (s == null) {
+         s = sprynm.spr_u251E__u233C_/* $VF was: spr┞⌼ */(sprlem);
+      }
+
+      if (s == null) {
+         s = sprlfm.spr_u251E__u233C_/* $VF was: spr┞⌼ */(sprlem);
+      }
+
+      if (s == null) {
+         s = spruan.spr_u251E__u233C_/* $VF was: spr┞⌼ */(sprlem);
+      }
+
+      if (s == null) {
+         s = spralm.spr_u251E__u233C_/* $VF was: spr┞⌼ */(sprlem);
+      }
+
+      if (s == null) {
+         s = sprklm.spr_u251E__u233C_/* $VF was: spr┞⌼ */(sprlem);
+      }
+
+      if (s == null) {
+         s = sprchl.spr_u251E__u233C_/* $VF was: spr┞⌼ */(sprlem);
+      }
+
+      return s;
+   }
+
+   public static Enumeration spr_u2542__u2019_/* $VF was: spr╂’ */() {
+      Vector vector = new Vector();
+      spr_u215A__u21A0_/* $VF was: spr⅚↠ */(vector, sprwbm.spr_u2542__u2019_/* $VF was: spr╂’ */());
+      spr_u215A__u21A0_/* $VF was: spr⅚↠ */(vector, sprnam.spr_u2542__u2019_/* $VF was: spr╂’ */());
+      spr_u215A__u21A0_/* $VF was: spr⅚↠ */(vector, sprynm.spr_u2542__u2019_/* $VF was: spr╂’ */());
+      spr_u215A__u21A0_/* $VF was: spr⅚↠ */(vector, sprlfm.spr_u2542__u2019_/* $VF was: spr╂’ */());
+      spr_u215A__u21A0_/* $VF was: spr⅚↠ */(vector, spruan.spr_u2542__u2019_/* $VF was: spr╂’ */());
+      spr_u215A__u21A0_/* $VF was: spr⅚↠ */(vector, spralm.spr_u2542__u2019_/* $VF was: spr╂’ */());
+      spr_u215A__u21A0_/* $VF was: spr⅚↠ */(vector, sprklm.spr_u2542__u2019_/* $VF was: spr╂’ */());
+      return vector.elements();
+   }
+
+   public static sprlem spr_u215B__u2031_/* $VF was: spr⅛‱ */(String s) {
+      sprlem sprlem;
+      if ((sprlem = sprwbm.spr_u215B__u2031_/* $VF was: spr⅛‱ */(s)) == null) {
+         sprlem = sprnam.spr_u215B__u2031_/* $VF was: spr⅛‱ */(s);
+      }
+
+      if (sprlem == null) {
+         sprlem = sprynm.spr_u215B__u2031_/* $VF was: spr⅛‱ */(s);
+      }
+
+      if (sprlem == null) {
+         sprlem = sprlfm.spr_u215B__u2031_/* $VF was: spr⅛‱ */(s);
+      }
+
+      if (sprlem == null) {
+         sprlem = spruan.spr_u215B__u2031_/* $VF was: spr⅛‱ */(s);
+      }
+
+      if (sprlem == null) {
+         sprlem = spralm.spr_u215B__u2031_/* $VF was: spr⅛‱ */(s);
+      }
+
+      if (sprlem == null) {
+         sprlem = sprklm.spr_u215B__u2031_/* $VF was: spr⅛‱ */(s);
+      }
+
+      if (sprlem == null && s.equals(sprvrz.spr_u2156__u201C_/* $VF was: spr⅖“ */("h/y,nh>o:c"))) {
+         sprlem = sprhrm.spr_u203C_;
+      }
+
+      return sprlem;
+   }
+
+   private static void spr_u215A__u21A0_(Vector arg0, Enumeration arg1) {
+      Enumeration var10000 = arg1;
+
+      while(var10000.hasMoreElements()) {
+         var10000 = arg1;
+         arg0.addElement(arg1.nextElement());
+      }
+
+   }
 }
-

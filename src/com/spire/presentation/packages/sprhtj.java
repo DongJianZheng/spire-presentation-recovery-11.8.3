@@ -1,46 +1,30 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprgn;
-import com.spire.presentation.packages.sproze;
-import com.spire.presentation.packages.sprpug;
-import com.spire.presentation.packages.sprwq;
+public class sprhtj implements sprwq {
+   private final char[] spr_u201D_;
+   private final sprgn spr_u2031_;
 
-public class sprhtj
-implements sprwq {
-    private final char[] cfr_renamed_3;
-    private final sprgn cfr_renamed_4;
+   @Override
+   public String getAlgorithm() {
+      return sprpug.spr_u2156__u201C_/* $VF was: spr⅖“ */("hZs\\~*");
+   }
 
-    @Override
-    public String getAlgorithm() {
-        return sprpug.cfr_renamed_9("hZs\\~*");
-    }
+   @Override
+   public String getFormat() {
+      return this.spr_u2031_.spr_u2583_/* $VF was: spr▃ */();
+   }
 
-    @Override
-    public String getFormat() {
-        return this.cfr_renamed_4.cfr_renamed_324();
-    }
+   public sprhtj(char[] achar, sprgn sprgn) {
+      this.spr_u201D_ = sproze.spr_u2580__u2046_/* $VF was: spr▀⁆ */(achar);
+      this.spr_u2031_ = sprgn;
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprhtj(char[] cArray, sprgn sprgn2) {
-        void arg0;
-        sprhtj sprhtj2 = this;
-        sprhtj2.cfr_renamed_3 = sproze.cfr_renamed_1106((char[])arg0);
-        sprhtj2.cfr_renamed_4 = sprgn2;
-    }
+   public char[] spr_u2522_/* $VF was: spr┢ */() {
+      return this.spr_u201D_;
+   }
 
-    public char[] cfr_renamed_1601() {
-        return this.cfr_renamed_3;
-    }
-
-    @Override
-    public byte[] getEncoded() {
-        sprhtj sprhtj2 = this;
-        return sprhtj2.cfr_renamed_4.cfr_renamed_9492(sprhtj2.cfr_renamed_3);
-    }
+   @Override
+   public byte[] getEncoded() {
+      return this.spr_u2031_.spr_u2524__u2013_/* $VF was: spr┤– */(this.spr_u201D_);
+   }
 }
-

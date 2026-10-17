@@ -1,64 +1,58 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprgf;
-import com.spire.presentation.packages.sprgxf;
-import com.spire.presentation.packages.sprsag;
-import com.spire.presentation.packages.spruin;
-import com.spire.presentation.packages.sprvei;
+public class sprmwf extends sprsag implements sprgf {
+   @Override
+   public int spr_u257E_/* $VF was: spr╾ */(byte[] abyte, int i) {
+      byte[] abyte2 = new byte[64];
+      boolean flag = true;
+      byte[] abyte1 = abyte2;
+      this.spr_u215E__u2242_/* $VF was: spr⅞≂ */(abyte1);
+      spr_u250A__u2243_/* $VF was: spr┊≃ */(abyte1, 8, this.spr_u2026_, 8, abyte, i, 8);
+      spr_u250A__u2243_/* $VF was: spr┊≃ */(abyte1, 24, this.spr_u2026_, 24, abyte, i + 8, 16);
+      spr_u250A__u2243_/* $VF was: spr┊≃ */(abyte1, 48, this.spr_u2026_, 48, abyte, i + 24, 8);
+      this.spr_u2504_/* $VF was: spr┄ */();
+      return abyte1.length;
+   }
 
-public class sprmwf
-extends sprsag
-implements sprgf {
-    @Override
-    public int cfr_renamed_1219(byte[] arg0, int arg1) {
-        byte[] byArray;
-        byte[] byArray2 = byArray = new byte[64];
-        this.cfr_renamed_6018(byArray);
-        sprmwf.cfr_renamed_6041(byArray, 8, this.cfr_renamed_1, 8, arg0, arg1, 8);
-        sprmwf.cfr_renamed_6041(byArray2, 24, this.cfr_renamed_1, 24, arg0, arg1 + 8, 16);
-        sprmwf.cfr_renamed_6041(byArray, 48, this.cfr_renamed_1, 48, arg0, arg1 + 24, 8);
-        this.cfr_renamed_41();
-        return byArray2.length;
-    }
+   @Override
+   public void spr_u244A_/* $VF was: spr⑊ */(byte i) {
+      if (this.spr_u203C_ > 63) {
+         throw new IllegalArgumentException(
+            spruin.spr_u2156__u201C_/* $VF was: spr⅖“ */("l\nl\u0004tEq\u000bh\u0010lE{\u0004v\u000bw\u00118\u0007}Eu\nj\u00008\u0011p\u0004vE.Q8\u0007a\u0011}\u0016")
+         );
+      }
 
-    @Override
-    public void cfr_renamed_1221(byte arg0) {
-        if (this.cfr_renamed_2 > 63) {
-            throw new IllegalArgumentException(spruin.cfr_renamed_9("l\nl\u0004tEq\u000bh\u0010lE{\u0004v\u000bw\u00118\u0007}Eu\nj\u00008\u0011p\u0004vE.Q8\u0007a\u0011}\u0016"));
-        }
-        this.cfr_renamed_1[this.cfr_renamed_2++] = arg0;
-    }
+      this.spr_u2026_[this.spr_u203C_++] = (byte)i;
+   }
 
-    @Override
-    public String cfr_renamed_1315() {
-        return sprvei.cfr_renamed_9("N2t2m2U~3b4");
-    }
+   @Override
+   public String spr_u2589_/* $VF was: spr▉ */() {
+      return sprvei.spr_u2156__u201C_/* $VF was: spr⅖“ */("N2t2m2U~3b4");
+   }
 
-    @Override
-    public void cfr_renamed_41() {
-        super.cfr_renamed_41();
-    }
+   @Override
+   public void spr_u2504_/* $VF was: spr┄ */() {
+      super.spr_u2504_/* $VF was: spr┄ */();
+   }
 
-    public sprmwf(sprgxf sprgxf2) {
-        this.cfr_renamed_3 = sprgxf2.cfr_renamed_3;
-    }
+   public sprmwf(sprgxf sprgxf) {
+      this.spr_u201D_ = sprgxf.spr_u201D_;
+   }
 
-    @Override
-    public void cfr_renamed_1197(byte[] arg0, int arg1, int arg2) {
-        if (this.cfr_renamed_2 > 64 - arg2) {
-            throw new IllegalArgumentException(spruin.cfr_renamed_9("l\nl\u0004tEq\u000bh\u0010lE{\u0004v\u000bw\u00118\u0007}Eu\nj\u00008\u0011p\u0004vE.Q8\u0007a\u0011}\u0016"));
-        }
-        sprmwf sprmwf2 = this;
-        System.arraycopy(arg0, arg1, sprmwf2.cfr_renamed_1, sprmwf2.cfr_renamed_2, arg2);
-        this.cfr_renamed_2 += arg2;
-    }
+   @Override
+   public void spr_u2449_/* $VF was: spr⑉ */(byte[] abyte, int i, int j) {
+      if (this.spr_u203C_ > 64 - j) {
+         throw new IllegalArgumentException(
+            spruin.spr_u2156__u201C_/* $VF was: spr⅖“ */("l\nl\u0004tEq\u000bh\u0010lE{\u0004v\u000bw\u00118\u0007}Eu\nj\u00008\u0011p\u0004vE.Q8\u0007a\u0011}\u0016")
+         );
+      }
 
-    @Override
-    public int cfr_renamed_1218() {
-        return 32;
-    }
+      System.arraycopy(abyte, i, this.spr_u2026_, this.spr_u203C_, j);
+      this.spr_u203C_ += j;
+   }
+
+   @Override
+   public int spr_u2522__uFEFF__u2014_/* $VF was: spr┢﻿— */() {
+      return 32;
+   }
 }
-

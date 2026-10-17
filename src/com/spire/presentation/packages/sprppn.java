@@ -1,45 +1,31 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprcno;
-import com.spire.presentation.packages.spriy;
-import com.spire.presentation.packages.sprnin;
-import com.spire.presentation.packages.sprtea;
-
 @sprtea
-public class sprppn
-extends sprnin {
-    private sprcno cfr_renamed_3;
-    private int cfr_renamed_4 = 95;
+public class sprppn extends sprnin {
+   private sprcno spr_u201D_;
+   private int spr_u2031_ = 95;
 
-    public int cfr_renamed_13404() {
-        return this.cfr_renamed_4;
-    }
+   public int spr_u2022__u2508_/* $VF was: spr•┈ */() {
+      return this.spr_u2031_;
+   }
 
-    public void cfr_renamed_13408(int arg0) {
-        if (arg0 < 0 || arg0 > 100) {
-            throw new IllegalArgumentException("value");
-        }
-        this.cfr_renamed_4 = arg0;
-    }
+   public void spr_u3004__u2507_/* $VF was: spr〄┇ */(int i) {
+      if (i >= 0 && i <= 100) {
+         this.spr_u2031_ = i;
+      } else {
+         throw new IllegalArgumentException("value");
+      }
+   }
 
-    public sprcno cfr_renamed_13104() {
-        return this.cfr_renamed_3;
-    }
+   public sprcno spr_u2588__u2507_/* $VF was: spr█┇ */() {
+      return this.spr_u201D_;
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprppn(spriy spriy2) {
-        void arg0;
-        sprppn sprppn2 = this;
-        this.cfr_renamed_3 = new sprcno((spriy)arg0);
-    }
+   public sprppn(spriy spriy) {
+      this.spr_u201D_ = new sprcno(spriy);
+   }
 
-    public void cfr_renamed_13191(sprcno arg0) {
-        this.cfr_renamed_3 = arg0;
-    }
+   public void spr_u203B__u2508_/* $VF was: spr※┈ */(sprcno sprcno) {
+      this.spr_u201D_ = sprcno;
+   }
 }
-

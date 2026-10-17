@@ -1,46 +1,41 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprlie;
 import java.util.Enumeration;
 import java.util.Hashtable;
 
 public class spryde {
-    public int cfr_renamed_4;
+   public int spr_u2031_ = 0;
 
-    public int cfr_renamed_4690() {
-        return this.cfr_renamed_4;
-    }
+   public int spr_u2528__u21C7_/* $VF was: spr┨⇇ */() {
+      return this.spr_u2031_;
+   }
 
-    public spryde() {
-        this.cfr_renamed_4 = 0;
-    }
+   public spryde() {
+   }
 
-    public String cfr_renamed_4691(Hashtable arg0) {
-        sprlie sprlie2 = new sprlie(this, " ");
-        Enumeration enumeration = arg0.keys();
-        while (enumeration.hasMoreElements()) {
-            Integer n = (Integer)enumeration.nextElement();
-            if (!this.cfr_renamed_4692(n)) continue;
-            sprlie2.cfr_renamed_4693((String)arg0.get(n));
-        }
-        return sprlie2.toString();
-    }
+   public String spr_u2508__u21C6_/* $VF was: spr┈⇆ */(Hashtable hashtable) {
+      sprlie sprlie = new sprlie(this, " ");
+      Enumeration enumeration = hashtable.keys();
 
-    public boolean cfr_renamed_4692(int arg0) {
-        return (this.cfr_renamed_4 & arg0) != 0;
-    }
+      while (enumeration.hasMoreElements()) {
+         Integer integer = (Integer)enumeration.nextElement();
+         if (this.spr_u233B__u21C6_/* $VF was: spr⌻⇆ */(integer)) {
+            sprlie.spr_u2518__uFEFF__u2014_/* $VF was: spr┘﻿— */((String)hashtable.get(integer));
+         }
+      }
 
-    public void cfr_renamed_4694(int arg0) {
-        this.cfr_renamed_4 |= arg0;
-    }
+      return sprlie.toString();
+   }
 
-    public spryde(int n) {
-        spryde spryde2 = this;
-        spryde2.cfr_renamed_4 = 0;
-        spryde2.cfr_renamed_4 = n;
-    }
+   public boolean spr_u233B__u21C6_/* $VF was: spr⌻⇆ */(int i) {
+      return (this.spr_u2031_ & i) != 0;
+   }
+
+   public void spr_u257D__u21C7_/* $VF was: spr╽⇇ */(int i) {
+      this.spr_u2031_ |= i;
+   }
+
+   public spryde(int i) {
+      this.spr_u2031_ = i;
+   }
 }
-

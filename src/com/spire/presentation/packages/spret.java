@@ -1,11 +1,5 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprddm;
-
 public interface spret {
-    public sprddm cfr_renamed_10659(sprddm var1);
+   sprddm spr_u201C__u00AC_/* $VF was: spr“¬ */(sprddm sprddm);
 }
-

@@ -1,40 +1,49 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
 public class sprokk {
-    public Object cfr_renamed_4;
+   public Object spr_u2031_;
 
-    public String toString() {
-        return this.cfr_renamed_4.toString();
-    }
+   @Override
+   public String toString() {
+      return this.spr_u2031_.toString();
+   }
 
-    public static String cfr_renamed_9(String s) {
-        int n = s.length();
-        int n2 = n - 1;
-        char[] cArray = new char[n];
-        int n3 = 2 ^ 5;
-        int cfr_ignored_0 = (3 ^ 5) << 4 ^ (2 ^ 5);
-        int n4 = n2;
-        int n5 = (3 ^ 5) << 4 ^ 5 << 1;
-        while (n4 >= 0) {
-            int n6 = n2--;
-            cArray[n6] = (char)(s.charAt(n6) ^ n5);
-            if (n2 < 0) break;
-            int n7 = n2--;
-            cArray[n7] = (char)(s.charAt(n7) ^ n3);
-            n4 = n2;
-        }
-        return new String(cArray);
-    }
+   public static String spr_u2156__u201C_/* $VF was: spr⅖“ */(String s) {
+      int j1 = (3 ^ 5) << 4 ^ 2 ^ 5;
+      int k1 = (3 ^ 5) << 4 ^ 5 << 1;
+      int l1 = 2 ^ 5;
+      int i2 = s.length();
+      char[] achar1 = new char[i2];
+      boolean flag = true;
+      int j;
+      int l = j = i2 - 1;
+      char[] achar = achar1;
+      int k = l1;
+      j1 = l;
+      int i = k1;
 
-    public sprokk(Object object) {
-        this.cfr_renamed_4 = object;
-    }
+      while (j1 >= 0) {
+         k1 = j;
+         int i1 = s.charAt(j);
+         j--;
+         achar[k1] = (char)(i1 ^ i);
+         if (j < 0) {
+            break;
+         }
 
-    public Object cfr_renamed_2539() {
-        return this.cfr_renamed_4;
-    }
+         i1 = j--;
+         achar[i1] = (char)(s.charAt(i1) ^ k);
+         j1 = j;
+      }
+
+      return new String(achar);
+   }
+
+   public sprokk(Object object) {
+      this.spr_u2031_ = object;
+   }
+
+   public Object spr_u253D__u2031_/* $VF was: spr┽‱ */() {
+      return this.spr_u2031_;
+   }
 }
-

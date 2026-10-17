@@ -1,131 +1,119 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.spriy;
-import com.spire.presentation.packages.sprtea;
-
 @sprtea
-public class sprcno
-implements Cloneable {
-    private spriy cfr_renamed_0;
-    private int cfr_renamed_1;
-    private boolean cfr_renamed_2;
-    private int cfr_renamed_3;
-    private boolean cfr_renamed_4;
+public class sprcno implements Cloneable {
+   private spriy spr_u2020_;
+   private int spr_u2026_ = 0;
+   private boolean spr_u203C_;
+   private int spr_u201D_ = 0;
+   private boolean spr_u2031_ = true;
 
-    public spriy cfr_renamed_13400() {
-        return this.cfr_renamed_0;
-    }
+   public spriy spr_u244A__u00A9_/* $VF was: spr⑊© */() {
+      return this.spr_u2020_;
+   }
 
-    public sprcno() {
-        sprcno sprcno2 = this;
-        sprcno sprcno3 = this;
-        sprcno3.cfr_renamed_1 = 0;
-        sprcno3.cfr_renamed_3 = 0;
-        sprcno2.cfr_renamed_4 = true;
-        sprcno2.cfr_renamed_2 = true;
-    }
+   public sprcno() {
+      this.spr_u203C_ = true;
+   }
 
-    public static String cfr_renamed_9(String s) {
-        int n = s.length();
-        int n2 = n - 1;
-        char[] cArray = new char[n];
-        int n3 = 5 << 4 ^ 5;
-        int cfr_ignored_0 = 2 << 3 ^ (3 ^ 5);
-        int n4 = n2;
-        int n5 = (2 ^ 5) << 3 ^ (3 ^ 5);
-        while (n4 >= 0) {
-            int n6 = n2--;
-            cArray[n6] = (char)(s.charAt(n6) ^ n5);
-            if (n2 < 0) break;
-            int n7 = n2--;
-            cArray[n7] = (char)(s.charAt(n7) ^ n3);
-            n4 = n2;
-        }
-        return new String(cArray);
-    }
+   public static String spr_u2156__u201C_/* $VF was: spr⅖“ */(String s) {
+      int k1 = (2 ^ 5) << 3 ^ 3 ^ 5;
+      int l1 = 2 << 3 ^ 3 ^ 5;
+      int i2 = 5 << 4 ^ 5;
+      int j2 = s.length();
+      char[] achar1 = new char[j2];
+      boolean flag = true;
+      int j;
+      int i1 = j = j2 - 1;
+      char[] achar = achar1;
+      int k = i2;
+      int l = i1;
+      int i = k1;
 
-    public int cfr_renamed_12682() {
-        return this.cfr_renamed_3;
-    }
+      while (l >= 0) {
+         l1 = j;
+         int j1 = s.charAt(j);
+         j--;
+         achar[l1] = (char)(j1 ^ i);
+         if (j < 0) {
+            break;
+         }
 
-    @sprtea
-    public boolean cfr_renamed_16788() {
-        return this.cfr_renamed_12682() == 0;
-    }
+         j1 = j--;
+         achar[j1] = (char)(s.charAt(j1) ^ k);
+         l = j;
+      }
 
-    public void cfr_renamed_12727(int arg0) {
-        this.cfr_renamed_3 = arg0;
-    }
+      return new String(achar);
+   }
 
-    @sprtea
-    public sprcno cfr_renamed_12099() {
-        return (sprcno)this.cfr_renamed_12100();
-    }
+   public int spr_u3027__u00AC_/* $VF was: spr〧¬ */() {
+      return this.spr_u201D_;
+   }
 
-    public void cfr_renamed_16700(boolean arg0) {
-        this.cfr_renamed_2 = arg0;
-    }
+   @sprtea
+   public boolean spr_u244A__u2519_/* $VF was: spr⑊┙ */() {
+      return this.spr_u3027__u00AC_/* $VF was: spr〧¬ */() == 0;
+   }
 
-    @sprtea
-    public boolean cfr_renamed_16818() {
-        return this.cfr_renamed_16819() == 0 || this.cfr_renamed_16819() == 1;
-    }
+   public void spr_u2538__u00A9_/* $VF was: spr┸© */(int i) {
+      this.spr_u201D_ = i;
+   }
 
-    @sprtea
-    public boolean cfr_renamed_16820() {
-        return this.cfr_renamed_16819() == 0;
-    }
+   @sprtea
+   public sprcno spr_u322E__u20DE__u2013_/* $VF was: spr㈮⃞– */() {
+      return (sprcno)this.spr_u201C__u2503_/* $VF was: spr“┃ */();
+   }
 
-    @sprtea
-    public boolean cfr_renamed_16821() {
-        return this.cfr_renamed_12682() == 0 || this.cfr_renamed_12682() == 1;
-    }
+   public void spr_u2588__u2515_/* $VF was: spr█┕ */(boolean i) {
+      this.spr_u203C_ = (boolean)i;
+   }
 
-    /*
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    public Object cfr_renamed_12100() {
-        try {
-            return this.clone();
-        }
-        catch (CloneNotSupportedException cloneNotSupportedException) {
-            throw new IllegalStateException(cloneNotSupportedException);
-        }
-    }
+   @sprtea
+   public boolean spr_u3028__u2515_/* $VF was: spr〨┕ */() {
+      return this.spr_u25A2__u2519_/* $VF was: spr▢┙ */() == 0 || this.spr_u25A2__u2519_/* $VF was: spr▢┙ */() == 1;
+   }
 
-    public boolean cfr_renamed_16227() {
-        return this.cfr_renamed_2;
-    }
+   @sprtea
+   public boolean spr_u2521__u2519_/* $VF was: spr┡┙ */() {
+      return this.spr_u25A2__u2519_/* $VF was: spr▢┙ */() == 0;
+   }
 
-    public int cfr_renamed_16819() {
-        return this.cfr_renamed_1;
-    }
+   @sprtea
+   public boolean spr_u2579__u2519_/* $VF was: spr╹┙ */() {
+      return this.spr_u3027__u00AC_/* $VF was: spr〧¬ */() == 0 || this.spr_u3027__u00AC_/* $VF was: spr〧¬ */() == 1;
+   }
 
-    public void cfr_renamed_16822(boolean arg0) {
-        this.cfr_renamed_4 = arg0;
-    }
+   public Object spr_u201C__u2503_/* $VF was: spr“┃ */() {
+      try {
+         return this.clone();
+      } catch (CloneNotSupportedException clonenotsupportedexception) {
+         throw new IllegalStateException(clonenotsupportedexception);
+      }
+   }
 
-    public sprcno(spriy spriy2) {
-        sprcno sprcno2 = this;
-        sprcno sprcno3 = this;
-        this.cfr_renamed_1 = 0;
-        sprcno3.cfr_renamed_3 = 0;
-        sprcno3.cfr_renamed_4 = true;
-        sprcno2.cfr_renamed_2 = true;
-        sprcno2.cfr_renamed_0 = spriy2;
-    }
+   public boolean spr_u2157__u2513_/* $VF was: spr⅗┓ */() {
+      return this.spr_u203C_;
+   }
 
-    public void cfr_renamed_16699(int arg0) {
-        this.cfr_renamed_1 = arg0;
-    }
+   public int spr_u25A2__u2519_/* $VF was: spr▢┙ */() {
+      return this.spr_u2026_;
+   }
 
-    public boolean cfr_renamed_16786() {
-        return this.cfr_renamed_4;
-    }
+   public void spr_u253A__u2519_/* $VF was: spr┺┙ */(boolean i) {
+      this.spr_u2031_ = (boolean)i;
+   }
+
+   public sprcno(spriy spriy) {
+      this.spr_u203C_ = true;
+      this.spr_u2020_ = spriy;
+   }
+
+   public void spr_u322E__u20DE__u2519_/* $VF was: spr㈮⃞┙ */(int i) {
+      this.spr_u2026_ = i;
+   }
+
+   public boolean spr_u2446__u2519_/* $VF was: spr⑆┙ */() {
+      return this.spr_u2031_;
+   }
 }
-

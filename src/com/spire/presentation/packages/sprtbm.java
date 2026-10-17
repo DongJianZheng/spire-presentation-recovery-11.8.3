@@ -1,6 +1,3 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
 import java.io.ByteArrayInputStream;
@@ -10,29 +7,24 @@ import java.io.InputStream;
 import java.nio.channels.FileChannel;
 
 public class sprtbm {
-    private static final long cfr_renamed_4 = Runtime.getRuntime().maxMemory();
+   private static final long spr_u2031_ = Runtime.getRuntime().maxMemory();
 
-    public static int cfr_renamed_4582(InputStream arg0) {
-        if (arg0 instanceof ByteArrayInputStream) {
-            return ((ByteArrayInputStream)arg0).available();
-        }
-        if (arg0 instanceof FileInputStream) {
-            try {
-                long l;
-                FileChannel fileChannel = ((FileInputStream)arg0).getChannel();
-                long l2 = l = fileChannel != null ? fileChannel.size() : Integer.MAX_VALUE;
-                if (l < Integer.MAX_VALUE) {
-                    return (int)l;
-                }
+   public static int spr_u2594__u21C6_/* $VF was: spr▔⇆ */(InputStream inputstream) {
+      if (inputstream instanceof ByteArrayInputStream) {
+         return ((ByteArrayInputStream)inputstream).available();
+      }
+
+      if (inputstream instanceof FileInputStream) {
+         try {
+            FileChannel filechannel;
+            long i = (filechannel = ((FileInputStream)inputstream).getChannel()) != null ? filechannel.size() : 2147483647L;
+            if (i < 2147483647L) {
+               return (int)i;
             }
-            catch (IOException iOException) {
-                // empty catch block
-            }
-        }
-        if (cfr_renamed_4 > Integer.MAX_VALUE) {
-            return Integer.MAX_VALUE;
-        }
-        return (int)cfr_renamed_4;
-    }
+         } catch (IOException ioexception) {
+         }
+      }
+
+      return spr_u2031_ > 2147483647L ? Integer.MAX_VALUE : (int)spr_u2031_;
+   }
 }
-

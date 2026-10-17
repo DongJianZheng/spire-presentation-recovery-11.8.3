@@ -1,162 +1,139 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
+
 
 import com.spire.presentation.packages.sprmwd;
 import com.spire.presentation.packages.sprphd;
+import java.security.GeneralSecurityException;
 import java.io.FilterInputStream;
 import java.io.IOException;
 import java.io.InputStream;
-import java.security.GeneralSecurityException;
 import javax.crypto.Cipher;
 
-public class sprjuc
-extends FilterInputStream {
-    private int cfr_renamed_91;
-    private int cfr_renamed_0;
-    private boolean cfr_renamed_1;
-    private final Cipher cfr_renamed_2;
-    private final byte[] cfr_renamed_3;
-    private byte[] cfr_renamed_4;
+public class sprjuc extends FilterInputStream {
+   private int spr_u2018_;
+   private int spr_u2020_;
+   private boolean spr_u2026_;
+   private final Cipher spr_u203C_;
+   private final byte[] spr_u201D_;
+   private byte[] spr_u2031_;
 
-    @Override
-    public int read() throws IOException {
-        sprjuc sprjuc2 = this;
-        if (sprjuc2.cfr_renamed_91 >= sprjuc2.cfr_renamed_0 && this.cfr_renamed_2518() < 0) {
+   @Override
+   public int read() throws IOException {
+      return this.spr_u2018_ >= this.spr_u2020_ && this.spr_u2444__u2022_/* $VF was: spr⑄• */() < 0 ? -1 : this.spr_u2031_[this.spr_u2018_++] & 0xFF;
+   }
+
+   @Override
+   public long skip(long i) throws IOException {
+      if (i <= 0L) {
+         return 0L;
+      }
+
+      int j = (int)Math.min(i, this.available());
+      this.spr_u2018_ += j;
+      return j;
+   }
+
+   // $VF: Could not verify finally blocks. A semaphore variable has been added to preserve control flow.
+   // Please report this to the Vineflower issue tracker, at https://github.com/Vineflower/vineflower/issues with a copy of the class file (if you have the rights to distribute it!)
+   @Override
+   public void close() throws IOException {
+      boolean flag = false /* VF: Semaphore variable */;
+
+      try {
+         flag = true;
+         this.in.close();
+         flag = false;
+      } finally {
+         if (flag) {
+            if (!this.spr_u2026_) {
+               this.spr_u2588__u2031_/* $VF was: spr█‱ */();
+            }
+         }
+      }
+
+      sprjuc sprjuc;
+      if (!this.spr_u2026_) {
+         sprjuc = this;
+         this.spr_u2588__u2031_/* $VF was: spr█‱ */();
+      } else {
+         sprjuc = this;
+      }
+
+      sprjuc.spr_u2020_ = this.spr_u2018_ = 0;
+   }
+
+   @Override
+   public int read(byte[] abyte, int i, int j) throws IOException {
+      if (this.spr_u2018_ >= this.spr_u2020_ && this.spr_u2444__u2022_/* $VF was: spr⑄• */() < 0) {
+         return -1;
+      }
+
+      int k = Math.min(j, this.available());
+      System.arraycopy(this.spr_u2031_, this.spr_u2018_, abyte, i, k);
+      this.spr_u2018_ += k;
+      return k;
+   }
+
+   @Override
+   public boolean markSupported() {
+      return false;
+   }
+
+   @Override
+   public void mark(int i) {
+   }
+
+   @Override
+   public int available() throws IOException {
+      return this.spr_u2020_ - this.spr_u2018_;
+   }
+
+   @Override
+   public void reset() throws IOException {
+   }
+
+   public sprjuc(InputStream inputstream, Cipher cipher) {
+      super(inputstream);
+      byte[] abyte = new byte[512];
+      boolean flag = true;
+      this.spr_u201D_ = abyte;
+      this.spr_u2026_ = false;
+      this.spr_u203C_ = cipher;
+   }
+
+   private /* synthetic */ int spr_u2444__u2022_() throws IOException {
+        if (this.spr_u2026_) {
             return -1;
         }
-        return this.cfr_renamed_4[this.cfr_renamed_91++] & 0xFF;
-    }
-
-    private /* synthetic */ int cfr_renamed_2518() throws IOException {
-        if (this.cfr_renamed_1) {
-            return -1;
-        }
-        this.cfr_renamed_91 = 0;
-        this.cfr_renamed_0 = 0;
-        while (this.cfr_renamed_0 == 0) {
+        this.spr_u2018_ = 0;
+        this.spr_u2020_ = 0;
+        while (this.spr_u2020_ == 0) {
             sprjuc sprjuc2 = this;
-            int n = sprjuc2.in.read(sprjuc2.cfr_renamed_3);
+            int n = sprjuc2.in.read(sprjuc2.spr_u201D_);
             if (n == -1) {
                 sprjuc sprjuc3 = this;
-                sprjuc3.cfr_renamed_4 = sprjuc3.cfr_renamed_2519();
-                if (sprjuc3.cfr_renamed_4 == null || this.cfr_renamed_4.length == 0) {
+                sprjuc3.spr_u2031_ = sprjuc3.spr_u2588__u2031_();
+                if (sprjuc3.spr_u2031_ == null || this.spr_u2031_.length == 0) {
                     return -1;
                 }
-                this.cfr_renamed_0 = this.cfr_renamed_4.length;
-                return this.cfr_renamed_0;
+                this.spr_u2020_ = this.spr_u2031_.length;
+                return this.spr_u2020_;
             }
             sprjuc sprjuc4 = this;
-            this.cfr_renamed_4 = sprjuc4.cfr_renamed_2.update(this.cfr_renamed_3, 0, n);
-            if (sprjuc4.cfr_renamed_4 == null) continue;
-            this.cfr_renamed_0 = this.cfr_renamed_4.length;
+            this.spr_u2031_ = sprjuc4.spr_u203C_.update(this.spr_u201D_, 0, n);
+            if (sprjuc4.spr_u2031_ == null) continue;
+            this.spr_u2020_ = this.spr_u2031_.length;
         }
-        return this.cfr_renamed_0;
+        return this.spr_u2020_;
     }
 
-    @Override
-    public long skip(long arg0) throws IOException {
-        int n;
-        if (arg0 <= 0L) {
-            return 0L;
-        }
-        int n2 = n = (int)Math.min(arg0, (long)this.available());
-        this.cfr_renamed_91 += n2;
-        return n2;
-    }
-
-    /*
-     * WARNING - Removed try catching itself - possible behaviour change.
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    @Override
-    public void close() throws IOException {
-        block4: {
-            sprjuc sprjuc2;
-            block3: {
-                sprjuc sprjuc3;
-                try {
-                    this.in.close();
-                    if (this.cfr_renamed_1) break block3;
-                    sprjuc3 = this;
-                }
-                catch (Throwable throwable) {
-                    if (!this.cfr_renamed_1) {
-                        this.cfr_renamed_2519();
-                    }
-                    throw throwable;
-                }
-                sprjuc2 = sprjuc3;
-                sprjuc3.cfr_renamed_2519();
-                break block4;
-            }
-            sprjuc2 = this;
-        }
-        this.cfr_renamed_91 = 0;
-        sprjuc2.cfr_renamed_0 = 0;
-    }
-
-    @Override
-    public int read(byte[] arg0, int arg1, int arg2) throws IOException {
-        sprjuc sprjuc2 = this;
-        if (sprjuc2.cfr_renamed_91 >= sprjuc2.cfr_renamed_0 && this.cfr_renamed_2518() < 0) {
-            return -1;
-        }
-        int n = Math.min(arg2, this.available());
-        sprjuc sprjuc3 = this;
-        System.arraycopy(sprjuc3.cfr_renamed_4, sprjuc3.cfr_renamed_91, arg0, arg1, n);
-        int n2 = n;
-        sprjuc3.cfr_renamed_91 += n2;
-        return n2;
-    }
-
-    @Override
-    public boolean markSupported() {
-        return false;
-    }
-
-    @Override
-    public void mark(int arg0) {
-    }
-
-    /*
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    private /* synthetic */ byte[] cfr_renamed_2519() throws sprphd {
+   private /* synthetic */ byte[] spr_u2588__u2031_() throws sprphd {
         try {
-            this.cfr_renamed_1 = true;
-            return this.cfr_renamed_2.doFinal();
+            this.spr_u2026_ = true;
+            return this.spr_u203C_.doFinal();
         }
         catch (GeneralSecurityException generalSecurityException) {
-            throw new sprphd(sprmwd.cfr_renamed_9("\u0018q/l/#;j3b1j.j3d}`4s5f/"), generalSecurityException);
+            throw new sprphd(sprmwd.spr_u2156__u201C_((String)"\u0018q/l/#;j3b1j.j3d}`4s5f/"), (Throwable)generalSecurityException);
         }
     }
-
-    @Override
-    public int available() throws IOException {
-        sprjuc sprjuc2 = this;
-        return sprjuc2.cfr_renamed_0 - sprjuc2.cfr_renamed_91;
-    }
-
-    @Override
-    public void reset() throws IOException {
-    }
-
-    /*
-     * WARNING - void declaration
-     */
-    public sprjuc(InputStream inputStream, Cipher cipher) {
-        void arg0;
-        sprjuc sprjuc2 = this;
-        super((InputStream)arg0);
-        this.cfr_renamed_3 = new byte[512];
-        sprjuc2.cfr_renamed_1 = false;
-        sprjuc2.cfr_renamed_2 = cipher;
-    }
 }
-

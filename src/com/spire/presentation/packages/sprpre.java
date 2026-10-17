@@ -1,14 +1,5 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprhd;
-import com.spire.presentation.packages.sprhve;
-import com.spire.presentation.packages.sprnica;
-import com.spire.presentation.packages.sprnkha;
-import com.spire.presentation.packages.sprug;
-import com.spire.presentation.packages.sprzqe;
 import java.security.InvalidAlgorithmParameterException;
 import java.security.cert.CertSelector;
 import java.security.cert.CertStore;
@@ -22,295 +13,293 @@ import java.util.Iterator;
 import java.util.List;
 import java.util.Set;
 
-public class sprpre
-extends PKIXParameters {
-    private Set cfr_renamed_102;
-    private boolean cfr_renamed_93;
-    private Set cfr_renamed_86;
-    private Set cfr_renamed_152;
-    public static final int cfr_renamed_112 = 1;
-    private Set cfr_renamed_119;
-    private int cfr_renamed_91;
-    private boolean cfr_renamed_0;
-    private List cfr_renamed_1;
-    private sprhd cfr_renamed_2;
-    private List cfr_renamed_3;
-    public static final int cfr_renamed_4 = 0;
+/** @deprecated */
+public class sprpre extends PKIXParameters {
+   private Set spr_u2022_;
+   private boolean spr_u00AE_;
+   private Set spr_u00A9_;
+   private Set spr_u2019_;
+   public static final int spr_u00B6_ = 1;
+   private Set spr_u201C_;
+   private int spr_u2018_ = 0;
+   private boolean spr_u2020_ = false;
+   private List spr_u2026_ = new ArrayList();
+   private sprhd spr_u203C_;
+   private List spr_u201D_ = new ArrayList();
+   public static final int spr_u2031_ = 0;
 
-    public void cfr_renamed_388(Set arg0) {
-        if (arg0 == null) {
-            this.cfr_renamed_86.clear();
-            return;
-        }
-        Iterator iterator = arg0.iterator();
-        while (iterator.hasNext()) {
-            if (iterator.next() instanceof TrustAnchor) continue;
-            throw new ClassCastException(new StringBuilder().insert(0, sprnica.cfr_renamed_9("c\u0011N]G\u0011G\u0010G\u0013V\u000e\u0002\u0012D]Q\u0018V]O\bQ\t\u0002\u001fG]M\u001b\u0002\t[\rG]")).append(TrustAnchor.class.getName()).append(".").toString());
-        }
-        sprpre sprpre2 = this;
-        sprpre2.cfr_renamed_86.clear();
-        sprpre2.cfr_renamed_86.addAll(arg0);
-    }
+   public void spr_u322C__u20DD__u201D_/* $VF was: spr㈬⃝” */(Set set) {
+      if (set == null) {
+         this.spr_u00A9_.clear();
+      } else {
+         Iterator iterator = set.iterator();
 
-    public Set cfr_renamed_395() {
-        return Collections.unmodifiableSet(this.cfr_renamed_152);
-    }
-
-    public void cfr_renamed_5089(sprug arg0) {
-        this.cfr_renamed_5090(arg0);
-    }
-
-    /*
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    public static sprpre cfr_renamed_382(PKIXParameters arg0) {
-        sprpre sprpre2;
-        try {
-            sprpre2 = new sprpre((Set)arg0.getTrustAnchors());
-        }
-        catch (Exception exception) {
-            throw new RuntimeException(exception.getMessage());
-        }
-        sprpre2.cfr_renamed_383(arg0);
-        return sprpre2;
-    }
-
-    public Set cfr_renamed_392() {
-        return Collections.unmodifiableSet(this.cfr_renamed_86);
-    }
-
-    public Set cfr_renamed_378() {
-        return Collections.unmodifiableSet(this.cfr_renamed_119);
-    }
-
-    public List cfr_renamed_385() {
-        return Collections.unmodifiableList(new ArrayList(this.cfr_renamed_1));
-    }
-
-    public List cfr_renamed_377() {
-        return Collections.unmodifiableList(this.cfr_renamed_3);
-    }
-
-    public void cfr_renamed_387(boolean arg0) {
-        this.cfr_renamed_93 = arg0;
-    }
-
-    public sprhd cfr_renamed_397() {
-        if (this.cfr_renamed_2 != null) {
-            return (sprhd)this.cfr_renamed_2.clone();
-        }
-        return null;
-    }
-
-    public void cfr_renamed_379(Set arg0) {
-        if (arg0 == null) {
-            this.cfr_renamed_102.clear();
-            return;
-        }
-        Iterator iterator = arg0.iterator();
-        while (iterator.hasNext()) {
-            if (iterator.next() instanceof sprzqe) continue;
-            throw new ClassCastException(new StringBuilder().insert(0, sprnkha.cfr_renamed_9("\u0019`4,=`=a=b,\u007fxc>,+i,,5y+xxn=,7jxx!|=,")).append(sprzqe.class.getName()).append(".").toString());
-        }
-        sprpre sprpre2 = this;
-        sprpre2.cfr_renamed_102.clear();
-        sprpre2.cfr_renamed_102.addAll(arg0);
-    }
-
-    @Override
-    public void setTargetCertConstraints(CertSelector arg0) {
-        CertSelector certSelector = arg0;
-        super.setTargetCertConstraints(certSelector);
-        if (certSelector != null) {
-            this.cfr_renamed_2 = sprhve.cfr_renamed_173((X509CertSelector)arg0);
-            return;
-        }
-        this.cfr_renamed_2 = null;
-    }
-
-    public void cfr_renamed_389(int arg0) {
-        this.cfr_renamed_91 = arg0;
-    }
-
-    public void cfr_renamed_5090(sprug arg0) {
-        if (arg0 != null) {
-            this.cfr_renamed_3.add(arg0);
-        }
-    }
-
-    public void cfr_renamed_390(boolean arg0) {
-        this.cfr_renamed_0 = arg0;
-    }
-
-    public void cfr_renamed_386(Set arg0) {
-        if (arg0 == null) {
-            this.cfr_renamed_152.clear();
-            return;
-        }
-        Iterator iterator = arg0.iterator();
-        while (iterator.hasNext()) {
-            if (iterator.next() instanceof String) continue;
-            throw new ClassCastException(sprnica.cfr_renamed_9("<N\u0011\u0002\u0018N\u0018O\u0018L\tQ]M\u001b\u0002\u000eG\t\u0002\u0010W\u000eV]@\u0018\u0002\u0012D]V\u0004R\u0018\u0002.V\u000fK\u0013ES"));
-        }
-        sprpre sprpre2 = this;
-        sprpre2.cfr_renamed_152.clear();
-        sprpre2.cfr_renamed_152.addAll(arg0);
-    }
-
-    /*
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    @Override
-    public Object clone() {
-        sprpre sprpre2;
-        try {
-            sprpre2 = new sprpre((Set)this.getTrustAnchors());
-        }
-        catch (Exception exception) {
-            throw new RuntimeException(exception.getMessage());
-        }
-        sprpre2.cfr_renamed_383(this);
-        return sprpre2;
-    }
-
-    public boolean cfr_renamed_391() {
-        return this.cfr_renamed_0;
-    }
-
-    public void cfr_renamed_384(Set arg0) {
-        if (arg0 == null) {
-            this.cfr_renamed_119.clear();
-            return;
-        }
-        Iterator iterator = arg0.iterator();
-        while (iterator.hasNext()) {
-            if (iterator.next() instanceof String) continue;
-            throw new ClassCastException(sprnkha.cfr_renamed_9("M4`xi4i5i6x+,7jx\u007f=xxa-\u007f,,:ixc>,,u(ix_,~1b?\""));
-        }
-        sprpre sprpre2 = this;
-        sprpre2.cfr_renamed_119.clear();
-        sprpre2.cfr_renamed_119.addAll(arg0);
-    }
-
-    public boolean cfr_renamed_374() {
-        return this.cfr_renamed_93;
-    }
-
-    public void setCertStores(List arg0) {
-        if (arg0 != null) {
-            Iterator iterator;
-            Iterator iterator2 = iterator = arg0.iterator();
-            while (iterator2.hasNext()) {
-                this.addCertStore((CertStore)iterator.next());
-                iterator2 = iterator;
+         while (iterator.hasNext()) {
+            if (!(iterator.next() instanceof TrustAnchor)) {
+               throw new ClassCastException(
+                  new StringBuilder()
+                     .insert(
+                        0,
+                        sprnica.spr_u2156__u201C_/* $VF was: spr⅖“ */(
+                           "c\u0011N]G\u0011G\u0010G\u0013V\u000e\u0002\u0012D]Q\u0018V]O\bQ\t\u0002\u001fG]M\u001b\u0002\t[\rG]"
+                        )
+                     )
+                     .append(TrustAnchor.class.getName())
+                     .append(".")
+                     .toString()
+               );
             }
-        }
-    }
+         }
 
-    public Set cfr_renamed_393() {
-        return Collections.unmodifiableSet(this.cfr_renamed_102);
-    }
+         this.spr_u00A9_.clear();
+         this.spr_u00A9_.addAll(set);
+      }
+   }
 
-    public void cfr_renamed_5091(sprug arg0) {
-        if (arg0 != null) {
-            this.cfr_renamed_1.add(arg0);
-        }
-    }
+   public Set spr_u2508__u2021_/* $VF was: spr┈‡ */() {
+      return Collections.unmodifiableSet(this.spr_u2019_);
+   }
 
-    public void cfr_renamed_5092(sprhd arg0) {
-        if (arg0 != null) {
-            this.cfr_renamed_2 = (sprhd)arg0.clone();
-            return;
-        }
-        this.cfr_renamed_2 = null;
-    }
+   /** @deprecated */
+   public void spr_u2527__u222C_/* $VF was: spr┧∬ */(sprug sprug) {
+      this.spr_u2507__u222D_/* $VF was: spr┇∭ */(sprug);
+   }
 
-    public int cfr_renamed_376() {
-        return this.cfr_renamed_91;
-    }
+   public static sprpre spr_u21C7__u201D_/* $VF was: spr⇇” */(PKIXParameters pkixparameters) {
+      sprpre sprpre;
+      try {
+         sprpre = new sprpre(pkixparameters.getTrustAnchors());
+      } catch (Exception exception) {
+         throw new RuntimeException(exception.getMessage());
+      }
 
-    public void cfr_renamed_375(List arg0) {
-        if (arg0 == null) {
-            sprpre sprpre2 = this;
-            sprpre2.cfr_renamed_1 = new ArrayList();
-            return;
-        }
-        Iterator iterator = arg0.iterator();
-        while (iterator.hasNext()) {
-            if (iterator.next() instanceof sprug) continue;
-            throw new ClassCastException(sprnica.cfr_renamed_9("<N\u0011\u0002\u0018N\u0018O\u0018L\tQ]M\u001b\u0002\u0011K\u000eV]O\bQ\t\u0002\u001fG]M\u001b\u0002\t[\rG]A\u0012OSQ\rK\u000fGSR\u000eO\u0012F\u0018NSQ\u0018A\bP\u0014V\u0004\f\bV\u0014NSq\tM\u000fGS"));
-        }
-        this.cfr_renamed_1 = new ArrayList(arg0);
-    }
+      sprpre.spr_u232D__u201D_/* $VF was: spr⌭” */(pkixparameters);
+      return sprpre;
+   }
 
-    public sprpre(Set arg0) throws InvalidAlgorithmParameterException {
-        sprpre sprpre2 = this;
-        sprpre sprpre3 = this;
-        super(arg0);
-        sprpre3.cfr_renamed_91 = 0;
-        sprpre3.cfr_renamed_0 = false;
-        sprpre sprpre4 = this;
-        sprpre2.cfr_renamed_1 = new ArrayList();
-        sprpre4.cfr_renamed_3 = new ArrayList();
-        sprpre2.cfr_renamed_86 = new HashSet();
-        sprpre2.cfr_renamed_152 = new HashSet();
-        sprpre2.cfr_renamed_119 = new HashSet();
-        sprpre2.cfr_renamed_102 = new HashSet();
-    }
+   public Set spr_u2507__u201D_/* $VF was: spr┇” */() {
+      return Collections.unmodifiableSet(this.spr_u00A9_);
+   }
 
-    /*
-     * WARNING - void declaration
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    public void cfr_renamed_383(PKIXParameters pKIXParameters) {
-        void arg0;
-        sprpre sprpre2 = this;
-        void v1 = arg0;
-        sprpre sprpre3 = this;
-        void v3 = arg0;
-        sprpre sprpre4 = this;
-        void v5 = arg0;
-        sprpre sprpre5 = this;
-        sprpre5.setDate(arg0.getDate());
-        sprpre5.setCertPathCheckers(arg0.getCertPathCheckers());
-        this.setCertStores((List)v5.getCertStores());
-        sprpre4.setAnyPolicyInhibited(v5.isAnyPolicyInhibited());
-        sprpre4.setExplicitPolicyRequired(arg0.isExplicitPolicyRequired());
-        this.setPolicyMappingInhibited(v3.isPolicyMappingInhibited());
-        sprpre3.setRevocationEnabled(v3.isRevocationEnabled());
-        sprpre3.setInitialPolicies(arg0.getInitialPolicies());
-        this.setPolicyQualifiersRejected(v1.getPolicyQualifiersRejected());
-        sprpre2.setSigProvider(v1.getSigProvider());
-        sprpre2.setTargetCertConstraints(pKIXParameters.getTargetCertConstraints());
-        try {
-            this.setTrustAnchors(arg0.getTrustAnchors());
-        }
-        catch (Exception exception) {
-            throw new RuntimeException(exception.getMessage());
-        }
-        if (arg0 instanceof sprpre) {
-            sprpre sprpre6 = (sprpre)arg0;
-            sprpre sprpre7 = this;
-            sprpre sprpre8 = sprpre6;
-            this.cfr_renamed_91 = sprpre6.cfr_renamed_91;
-            this.cfr_renamed_0 = sprpre8.cfr_renamed_0;
-            sprpre7.cfr_renamed_93 = sprpre8.cfr_renamed_93;
-            sprpre7.cfr_renamed_2 = sprpre6.cfr_renamed_2 == null ? null : (sprhd)sprpre6.cfr_renamed_2.clone();
-            sprpre sprpre9 = this;
-            sprpre sprpre10 = this;
-            sprpre9.cfr_renamed_1 = new ArrayList(sprpre6.cfr_renamed_1);
-            sprpre10.cfr_renamed_3 = new ArrayList(sprpre6.cfr_renamed_3);
-            sprpre9.cfr_renamed_86 = new HashSet(sprpre6.cfr_renamed_86);
-            sprpre9.cfr_renamed_119 = new HashSet(sprpre6.cfr_renamed_119);
-            sprpre9.cfr_renamed_152 = new HashSet(sprpre6.cfr_renamed_152);
-            sprpre9.cfr_renamed_102 = new HashSet(sprpre6.cfr_renamed_102);
-        }
-    }
+   public Set spr_u258F__u201D_/* $VF was: spr▏” */() {
+      return Collections.unmodifiableSet(this.spr_u201C_);
+   }
+
+   public List spr_u25A5__u201D_/* $VF was: spr▥” */() {
+      return Collections.unmodifiableList(new ArrayList(this.spr_u2026_));
+   }
+
+   public List spr_u250C__u2021_/* $VF was: spr┌‡ */() {
+      return Collections.unmodifiableList(this.spr_u201D_);
+   }
+
+   public void spr_u2158__u201D_/* $VF was: spr⅘” */(boolean i) {
+      this.spr_u00AE_ = (boolean)i;
+   }
+
+   public sprhd spr_u2515__u201D_/* $VF was: spr┕” */() {
+      return this.spr_u203C_ != null ? (sprhd)this.spr_u203C_.clone() : null;
+   }
+
+   public void spr_u21AE__u2021_/* $VF was: spr↮‡ */(Set set) {
+      if (set == null) {
+         this.spr_u2022_.clear();
+      } else {
+         Iterator iterator = set.iterator();
+
+         while (iterator.hasNext()) {
+            if (!(iterator.next() instanceof sprzqe)) {
+               throw new ClassCastException(
+                  new StringBuilder()
+                     .insert(0, sprnkha.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u0019`4,=`=a=b,\u007fxc>,+i,,5y+xxn=,7jxx!|=,"))
+                     .append(sprzqe.class.getName())
+                     .append(".")
+                     .toString()
+               );
+            }
+         }
+
+         this.spr_u2022_.clear();
+         this.spr_u2022_.addAll(set);
+      }
+   }
+
+   @Override
+   public void setTargetCertConstraints(CertSelector certselector) {
+      super.setTargetCertConstraints(certselector);
+      if (certselector != null) {
+         this.spr_u203C_ = sprhve.spr_u2522__u201C_/* $VF was: spr┢“ */((X509CertSelector)certselector);
+      } else {
+         this.spr_u203C_ = null;
+      }
+   }
+
+   public void spr_u2506__u2021_/* $VF was: spr┆‡ */(int i) {
+      this.spr_u2018_ = i;
+   }
+
+   /** @deprecated */
+   public void spr_u2507__u222D_/* $VF was: spr┇∭ */(sprug sprug) {
+      if (sprug != null) {
+         this.spr_u201D_.add(sprug);
+      }
+   }
+
+   public void spr_u2020__u2021_/* $VF was: spr†‡ */(boolean i) {
+      this.spr_u2020_ = (boolean)i;
+   }
+
+   public void spr_u00A7__u2021_/* $VF was: spr§‡ */(Set set) {
+      if (set == null) {
+         this.spr_u2019_.clear();
+      } else {
+         Iterator iterator = set.iterator();
+
+         while (iterator.hasNext()) {
+            if (!(iterator.next() instanceof String)) {
+               throw new ClassCastException(
+                  sprnica.spr_u2156__u201C_/* $VF was: spr⅖“ */(
+                     "<N\u0011\u0002\u0018N\u0018O\u0018L\tQ]M\u001b\u0002\u000eG\t\u0002\u0010W\u000eV]@\u0018\u0002\u0012D]V\u0004R\u0018\u0002.V\u000fK\u0013ES"
+                  )
+               );
+            }
+         }
+
+         this.spr_u2019_.clear();
+         this.spr_u2019_.addAll(set);
+      }
+   }
+
+   @Override
+   public Object clone() {
+      sprpre sprpre;
+      try {
+         sprpre = new sprpre(this.getTrustAnchors());
+      } catch (Exception exception) {
+         throw new RuntimeException(exception.getMessage());
+      }
+
+      sprpre.spr_u232D__u201D_/* $VF was: spr⌭” */(this);
+      return sprpre;
+   }
+
+   public boolean spr_u25A6__u201D_/* $VF was: spr▦” */() {
+      return this.spr_u2020_;
+   }
+
+   public void spr_u2446__u2021_/* $VF was: spr⑆‡ */(Set set) {
+      if (set == null) {
+         this.spr_u201C_.clear();
+      } else {
+         Iterator iterator = set.iterator();
+
+         while (iterator.hasNext()) {
+            if (!(iterator.next() instanceof String)) {
+               throw new ClassCastException(sprnkha.spr_u2156__u201C_/* $VF was: spr⅖“ */("M4`xi4i5i6x+,7jx\u007f=xxa-\u007f,,:ixc>,,u(ix_,~1b?\""));
+            }
+         }
+
+         this.spr_u201C_.clear();
+         this.spr_u201C_.addAll(set);
+      }
+   }
+
+   public boolean spr_u2526__u2021_/* $VF was: spr┦‡ */() {
+      return this.spr_u00AE_;
+   }
+
+   @Override
+   public void setCertStores(List list) {
+      Iterator iterator;
+      if (list != null) {
+         for (Iterator iterator1 = iterator = list.iterator(); iterator1.hasNext(); iterator1 = iterator) {
+            this.addCertStore((CertStore)iterator.next());
+         }
+      }
+   }
+
+   public Set spr_u2579__u201D_/* $VF was: spr╹” */() {
+      return Collections.unmodifiableSet(this.spr_u2022_);
+   }
+
+   public void spr_u2026__u222D_/* $VF was: spr…∭ */(sprug sprug) {
+      if (sprug != null) {
+         this.spr_u2026_.add(sprug);
+      }
+   }
+
+   public void spr_u222F__u222C_/* $VF was: spr∯∬ */(sprhd sprhd) {
+      if (sprhd != null) {
+         this.spr_u203C_ = (sprhd)sprhd.clone();
+      } else {
+         this.spr_u203C_ = null;
+      }
+   }
+
+   public int spr_u2516__u201D_/* $VF was: spr┖” */() {
+      return this.spr_u2018_;
+   }
+
+   public void spr_u250F__u2021_/* $VF was: spr┏‡ */(List list) {
+      if (list == null) {
+         this.spr_u2026_ = new ArrayList();
+      } else {
+         Iterator iterator = list.iterator();
+
+         while (iterator.hasNext()) {
+            if (!(iterator.next() instanceof sprug)) {
+               throw new ClassCastException(
+                  sprnica.spr_u2156__u201C_/* $VF was: spr⅖“ */(
+                     "<N\u0011\u0002\u0018N\u0018O\u0018L\tQ]M\u001b\u0002\u0011K\u000eV]O\bQ\t\u0002\u001fG]M\u001b\u0002\t[\rG]A\u0012OSQ\rK\u000fGSR\u000eO\u0012F\u0018NSQ\u0018A\bP\u0014V\u0004\f\bV\u0014NSq\tM\u000fGS"
+                  )
+               );
+            }
+         }
+
+         this.spr_u2026_ = new ArrayList(list);
+      }
+   }
+
+   public sprpre(Set set) throws InvalidAlgorithmParameterException {
+      super(set);
+      this.spr_u00A9_ = new HashSet();
+      this.spr_u2019_ = new HashSet();
+      this.spr_u201C_ = new HashSet();
+      this.spr_u2022_ = new HashSet();
+   }
+
+   public void spr_u232D__u201D_/* $VF was: spr⌭” */(PKIXParameters pkixparameters) {
+      this.setDate(pkixparameters.getDate());
+      this.setCertPathCheckers(pkixparameters.getCertPathCheckers());
+      this.setCertStores(pkixparameters.getCertStores());
+      this.setAnyPolicyInhibited(pkixparameters.isAnyPolicyInhibited());
+      this.setExplicitPolicyRequired(pkixparameters.isExplicitPolicyRequired());
+      this.setPolicyMappingInhibited(pkixparameters.isPolicyMappingInhibited());
+      this.setRevocationEnabled(pkixparameters.isRevocationEnabled());
+      this.setInitialPolicies(pkixparameters.getInitialPolicies());
+      this.setPolicyQualifiersRejected(pkixparameters.getPolicyQualifiersRejected());
+      this.setSigProvider(pkixparameters.getSigProvider());
+      this.setTargetCertConstraints(pkixparameters.getTargetCertConstraints());
+
+      try {
+         this.setTrustAnchors(pkixparameters.getTrustAnchors());
+      } catch (Exception exception) {
+         throw new RuntimeException(exception.getMessage());
+      }
+
+      if (pkixparameters instanceof sprpre) {
+         sprpre sprprex;
+         sprpre sprprex__local292_17 = sprprex = (sprpre)pkixparameters;
+         this.spr_u2018_ = sprprex__local292_17.spr_u2018_;
+         this.spr_u2020_ = sprprex__local292_17.spr_u2020_;
+         this.spr_u00AE_ = sprprex__local292_17.spr_u00AE_;
+         this.spr_u203C_ = sprprex__local292_17.spr_u203C_ == null ? null : (sprhd)sprprex__local292_17.spr_u203C_.clone();
+         this.spr_u2026_ = new ArrayList(sprprex__local292_17.spr_u2026_);
+         this.spr_u201D_ = new ArrayList(sprprex__local292_17.spr_u201D_);
+         this.spr_u00A9_ = new HashSet(sprprex__local292_17.spr_u00A9_);
+         this.spr_u201C_ = new HashSet(sprprex__local292_17.spr_u201C_);
+         this.spr_u2019_ = new HashSet(sprprex__local292_17.spr_u2019_);
+         this.spr_u2022_ = new HashSet(sprprex__local292_17.spr_u2022_);
+      }
+   }
 }
-

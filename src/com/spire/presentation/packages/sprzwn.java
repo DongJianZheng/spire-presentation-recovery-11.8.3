@@ -1,24 +1,14 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.spreen;
-import com.spire.presentation.packages.sprjun;
-import com.spire.presentation.packages.sprtea;
-import com.spire.presentation.packages.sprwfp;
-
 @sprtea
-public class sprzwn
-extends sprjun {
-    @Override
-    public void cfr_renamed_4924(byte[] arg0, int arg1, int arg2) {
-        sprwfp.cfr_renamed_12183(arg0, arg1, arg2, super.cfr_renamed_470(), 1);
-    }
+public class sprzwn extends sprjun {
+   @Override
+   public void spr_u215F__u00A9_/* $VF was: spr⅟© */(byte[] abyte, int i, int j) {
+      sprwfp.spr_u21A0__u2504_/* $VF was: spr↠┄ */(abyte, i, j, super.spr_u233C_/* $VF was: spr⌼ */(), 1);
+   }
 
-    @sprtea
-    public sprzwn(spreen arg0) {
-        super(arg0);
-    }
+   @sprtea
+   public sprzwn(spreen spreen) {
+      super(spreen);
+   }
 }
-

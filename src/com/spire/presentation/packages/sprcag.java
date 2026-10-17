@@ -1,64 +1,73 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
 public class sprcag {
-    public int cfr_renamed_6891(byte[] arg0, int arg1) {
-        int n = 0;
-        n = this.cfr_renamed_6964(arg0[arg1 + 0]) << 0 | this.cfr_renamed_6964(arg0[arg1 + 1]) << 8 | this.cfr_renamed_6964(arg0[arg1 + 2]) << 16 | this.cfr_renamed_6964(arg0[arg1 + 3]) << 24;
-        return n;
-    }
+   public int spr_u2538__u2328_/* $VF was: spr┸⌨ */(byte[] abyte, int i) {
+      boolean flag = false;
+      return this.spr_u258A__u2247_/* $VF was: spr▊≇ */(abyte[i + 0]) << 0
+         | this.spr_u258A__u2247_/* $VF was: spr▊≇ */(abyte[i + 1]) << 8
+         | this.spr_u258A__u2247_/* $VF was: spr▊≇ */(abyte[i + 2]) << 16
+         | this.spr_u258A__u2247_/* $VF was: spr▊≇ */(abyte[i + 3]) << 24;
+   }
 
-    public byte[] cfr_renamed_6894(int arg0) {
-        byte[] byArray;
-        byte[] byArray2 = byArray = new byte[4];
-        byArray[0] = (byte)(arg0 >>> 0);
-        byArray[1] = (byte)(arg0 >>> 8);
-        byArray2[2] = (byte)(arg0 >>> 16);
-        byArray[3] = (byte)(arg0 >>> 24);
-        return byArray2;
-    }
+   public byte[] spr_u25CF__u2247_/* $VF was: spr●≇ */(int i) {
+      byte[] abyte1 = new byte[4];
+      boolean flag = true;
+      byte[] abyte = abyte1;
+      abyte[0] = (byte)(i >>> 0);
+      abyte[1] = (byte)(i >>> 8);
+      abyte[2] = (byte)(i >>> 16);
+      abyte[3] = (byte)(i >>> 24);
+      return abyte;
+   }
 
-    public long cfr_renamed_6889(byte[] arg0, int arg1) {
-        long l = 0L;
-        l = this.cfr_renamed_6965(arg0[arg1 + 0]) << 0 | this.cfr_renamed_6965(arg0[arg1 + 1]) << 8 | this.cfr_renamed_6965(arg0[arg1 + 2]) << 16 | this.cfr_renamed_6965(arg0[arg1 + 3]) << 24 | this.cfr_renamed_6965(arg0[arg1 + 4]) << 32 | this.cfr_renamed_6965(arg0[arg1 + 5]) << 40 | this.cfr_renamed_6965(arg0[arg1 + 6]) << 48 | this.cfr_renamed_6965(arg0[arg1 + 7]) << 56;
-        return l;
-    }
+   public long spr_u2153__u2247_/* $VF was: spr⅓≇ */(byte[] abyte, int i) {
+      long j = 0L;
+      return this.spr_u2593__u2328_/* $VF was: spr▓⌨ */(abyte[i + 0]) << 0
+         | this.spr_u2593__u2328_/* $VF was: spr▓⌨ */(abyte[i + 1]) << 8
+         | this.spr_u2593__u2328_/* $VF was: spr▓⌨ */(abyte[i + 2]) << 16
+         | this.spr_u2593__u2328_/* $VF was: spr▓⌨ */(abyte[i + 3]) << 24
+         | this.spr_u2593__u2328_/* $VF was: spr▓⌨ */(abyte[i + 4]) << 32
+         | this.spr_u2593__u2328_/* $VF was: spr▓⌨ */(abyte[i + 5]) << 40
+         | this.spr_u2593__u2328_/* $VF was: spr▓⌨ */(abyte[i + 6]) << 48
+         | this.spr_u2593__u2328_/* $VF was: spr▓⌨ */(abyte[i + 7]) << 56;
+   }
 
-    public int[] cfr_renamed_6890(byte[] arg0, int arg1, int arg2) {
-        int n;
-        int[] nArray = new int[arg2];
-        int n2 = n = 0;
-        while (n2 < arg2) {
-            int n3 = n;
-            int n4 = this.cfr_renamed_6891(arg0, arg1 + 4 * n);
-            nArray[n3] = n4;
-            n2 = ++n;
-        }
-        return nArray;
-    }
+   public int[] spr_u2542__u2247_/* $VF was: spr╂≇ */(byte[] abyte, int i, int j) {
+      int[] aint1 = new int[j];
+      int j1 = 1;
+      int[] aint = aint1;
 
-    public byte[] cfr_renamed_6892(long arg0) {
-        byte[] byArray;
-        byte[] byArray2 = byArray = new byte[8];
-        byArray[0] = (byte)(arg0 >>> 0);
-        byArray[1] = (byte)(arg0 >>> 8);
-        byArray[2] = (byte)(arg0 >>> 16);
-        byArray[3] = (byte)(arg0 >>> 24);
-        byArray[4] = (byte)(arg0 >>> 32);
-        byArray[5] = (byte)(arg0 >>> 40);
-        byArray2[6] = (byte)(arg0 >>> 48);
-        byArray[7] = (byte)(arg0 >>> 56);
-        return byArray2;
-    }
+      int k;
+      for (int l = k = 0; l < j; l = k) {
+         int i1 = k;
+         j1 = this.spr_u2538__u2328_/* $VF was: spr┸⌨ */(abyte, i + 4 * k);
+         k++;
+         aint[i1] = j1;
+      }
 
-    private /* synthetic */ long cfr_renamed_6965(byte arg0) {
-        return (long)arg0 & 0xFFL;
-    }
+      return aint;
+   }
 
-    private /* synthetic */ int cfr_renamed_6964(byte arg0) {
-        return arg0 & 0xFF;
-    }
+   public byte[] spr_u222D__u2328_/* $VF was: spr∭⌨ */(long i) {
+      byte[] abyte1 = new byte[8];
+      boolean flag = true;
+      byte[] abyte = abyte1;
+      abyte[0] = (byte)(i >>> 0);
+      abyte[1] = (byte)(i >>> 8);
+      abyte[2] = (byte)(i >>> 16);
+      abyte[3] = (byte)(i >>> 24);
+      abyte[4] = (byte)(i >>> 32);
+      abyte[5] = (byte)(i >>> 40);
+      abyte[6] = (byte)(i >>> 48);
+      abyte[7] = (byte)(i >>> 56);
+      return abyte;
+   }
+
+   private long spr_u2593__u2328_(byte arg0) {
+      return (long)arg0 & 255L;
+   }
+
+   private int spr_u258A__u2247_(byte arg0) {
+      return arg0 & 255;
+   }
 }
-

@@ -1,30 +1,22 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprblk;
-import com.spire.presentation.packages.sprdgk;
-import com.spire.presentation.packages.spridc;
-import com.spire.presentation.packages.sprirm;
-import com.spire.presentation.packages.sprpfk;
+public class sprdmk extends sprblk {
+   public sprdgk spr_u2513__u2022_/* $VF was: spr┓• */() {
+      return new sprdgk(this.spr_u2031_.spr_u2513__u2022_/* $VF was: spr┓• */());
+   }
 
-public class sprdmk
-extends sprblk {
-    public sprdgk cfr_renamed_592() {
-        return new sprdgk(this.cfr_renamed_4.cfr_renamed_592());
-    }
+   public sprdmk(sprirm sprirm) throws sprpfk {
+      super(sprirm);
+      this.spr_u250C__u2022_/* $VF was: spr┌• */();
+   }
 
-    public sprdmk(sprirm arg0) throws sprpfk {
-        sprdmk sprdmk2 = this;
-        super(arg0);
-        sprdmk2.cfr_renamed_2612();
-    }
-
-    private /* synthetic */ void cfr_renamed_2612() throws sprpfk {
-        if (this.cfr_renamed_4.cfr_renamed_592() == null) {
-            throw new sprpfk(spridc.cfr_renamed_9("\r|\ny\u001bO8_,Y=\u0004-K=KgG,Y:K.O\u0000G9X D=\n:B&_%NiH,\n:Z,I L O-\n/E;\n\ni\u0019niY,X?C*O"));
-        }
-    }
+   private void spr_u250C__u2022_() throws com.spire.presentation.packages.sprpfk {
+      com.spire.presentation.packages.sprirm recoveredValue0 = ((com.spire.presentation.packages.sprblk)(this)).spr_u2031_;
+      com.spire.presentation.packages.sprdim recoveredValue1 = ((com.spire.presentation.packages.sprirm)(recoveredValue0)).spr_u2513__u2022_();
+      if (!(recoveredValue1 != null)) {
+         com.spire.presentation.packages.sprpfk recoveredValue5 = new com.spire.presentation.packages.sprpfk((java.lang.String)((com.spire.presentation.packages.spridc.spr_u2156__u201C_((java.lang.String)(("\r|\ny\u001bO8_,Y=\u0004-K=KgG,Y:K.O\u0000G9X D=\n:B&_%NiH,\n:Z,I L O-\n/E;\n\ni\u0019niY,X?C*O"))))));
+         throw recoveredValue5;
+      }
+      return;
+   }
 }
-

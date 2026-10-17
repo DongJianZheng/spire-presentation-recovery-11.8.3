@@ -1,23 +1,16 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprj;
-import com.spire.presentation.packages.sprtzd;
-
 public interface sprr {
-    public static final String cfr_renamed_1 = "threadLocalEcImplicitlyCa";
-    public static final String cfr_renamed_2 = "threadLocalDhDefaultParams";
-    public static final String cfr_renamed_3 = "DhDefaultParams";
-    public static final String cfr_renamed_4 = "ecImplicitlyCa";
+   String spr_u2026_ = "threadLocalEcImplicitlyCa";
+   String spr_u203C_ = "threadLocalDhDefaultParams";
+   String spr_u201D_ = "DhDefaultParams";
+   String spr_u2031_ = "ecImplicitlyCa";
 
-    public void cfr_renamed_1261(sprtzd var1, sprj var2);
+   void spr_u2501_/* $VF was: spr━ */(sprtzd sprtzd, sprj sprj);
 
-    public void cfr_renamed_1262(String var1, Object var2);
+   void spr_u246B_/* $VF was: spr⑫ */(String s, Object object);
 
-    public boolean cfr_renamed_127(String var1, String var2);
+   boolean spr_u233E_/* $VF was: spr⌾ */(String s, String s1);
 
-    public void cfr_renamed_1260(String var1, String var2);
+   void spr_u232E_/* $VF was: spr⌮ */(String s, String s1);
 }
-

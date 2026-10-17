@@ -1,45 +1,26 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprdsp;
-import com.spire.presentation.packages.sprtea;
-import com.spire.presentation.packages.spruyo;
-import com.spire.presentation.packages.sprwpo;
-import com.spire.presentation.packages.spryap;
-
 @sprtea
-public class sprpyo
-extends spryap {
-    private int cfr_renamed_96;
-    private int cfr_renamed_137;
+public class sprpyo extends spryap {
+   private int spr_uFE3B_;
+   private int spr_u00A7_;
 
-    @Override
-    public boolean cfr_renamed_18404() {
-        return this.cfr_renamed_96 == 3 && this.cfr_renamed_137 == 0;
-    }
+   @Override
+   public boolean spr_u2519__u251D_/* $VF was: spr┙┝ */() {
+      return this.spr_uFE3B_ == 3 && this.spr_u00A7_ == 0;
+   }
 
-    @Override
-    public sprwpo[] cfr_renamed_18627() {
-        sprwpo[] sprwpoArray = new sprwpo[1];
-        sprpyo sprpyo2 = this;
-        sprpyo sprpyo3 = this;
-        sprwpoArray[0] = new spruyo(sprpyo2.cfr_renamed_96, sprpyo2.cfr_renamed_137, (sprdsp)sprpyo3.cfr_renamed_137, sprpyo3.cfr_renamed_2);
-        return sprwpoArray;
-    }
+   @Override
+   public com.spire.presentation.packages.sprwpo[] spr_u2503__u251D_() {
+      com.spire.presentation.packages.sprwpo[] recoveredValue0 = new com.spire.presentation.packages.sprwpo[1];
+      com.spire.presentation.packages.spruyo recoveredValue6 = new com.spire.presentation.packages.spruyo((int)((((com.spire.presentation.packages.sprpyo)(this)).spr_uFE3B_)), (int)((((com.spire.presentation.packages.sprpyo)(this)).spr_u00A7_)), (com.spire.presentation.packages.sprdsp)((((com.spire.presentation.packages.spryap)(this)).spr_u00A7_)), (int)((((com.spire.presentation.packages.spryap)(this)).spr_u203C_)));
+      ((java.lang.Object[])(recoveredValue0))[0] = recoveredValue6;
+      return (com.spire.presentation.packages.sprwpo[])(recoveredValue0);
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprpyo(sprdsp sprdsp2, int n, int n2, int n3) {
-        void arg2;
-        void arg1;
-        void arg0;
-        sprpyo sprpyo2 = this;
-        super((sprdsp)arg0, (int)arg1);
-        sprpyo2.cfr_renamed_96 = arg2;
-        sprpyo2.cfr_renamed_137 = n3;
-    }
+   public sprpyo(sprdsp sprdsp, int i, int j, int k) {
+      super(sprdsp, i);
+      this.spr_uFE3B_ = j;
+      this.spr_u00A7_ = k;
+   }
 }
-

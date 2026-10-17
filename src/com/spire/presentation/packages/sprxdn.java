@@ -1,29 +1,18 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprqt;
-import com.spire.presentation.packages.sprtea;
-
 @sprtea
-public class sprxdn
-implements sprqt {
-    public static sprxdn cfr_renamed_4 = new sprxdn();
+public class sprxdn implements sprqt {
+   public static sprxdn spr_u2031_ = new sprxdn();
 
-    private /* synthetic */ sprxdn() {
-    }
+   @Override
+   public void spr_u257B__u2013_/* $VF was: spr╻– */(int i, int j, String s, Object object) {
+   }
 
-    @Override
-    public void cfr_renamed_12475(int arg0, int arg1, String arg2, Object arg3) {
-    }
+   @Override
+   public void spr_u2449__u00AC_/* $VF was: spr⑉¬ */(int i, int j, String s, Object object, Object object1) {
+   }
 
-    @Override
-    public void cfr_renamed_12476(int arg0, int arg1, String arg2, Object arg3, Object arg4) {
-    }
-
-    @Override
-    public void cfr_renamed_12477(int arg0, int arg1, String arg2) {
-    }
+   @Override
+   public void spr_u251A__u2013_/* $VF was: spr┚– */(int i, int j, String s) {
+   }
 }
-

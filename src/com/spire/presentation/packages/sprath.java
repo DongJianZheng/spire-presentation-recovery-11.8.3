@@ -1,46 +1,36 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprzi;
+public class sprath implements sprzi {
+   private boolean spr_u2026_ = false;
+   private boolean spr_u203C_;
+   private boolean spr_u201D_ = false;
+   public static final String spr_u2031_ = "bc_validity";
 
-public class sprath
-implements sprzi {
-    private boolean cfr_renamed_1;
-    private boolean cfr_renamed_2;
-    private boolean cfr_renamed_3;
-    public static final String cfr_renamed_4 = "bc_validity";
+   public void spr_u3027__u233B_/* $VF was: spr〧⌻ */() {
+      this.spr_u2026_ = true;
+   }
 
-    public void cfr_renamed_8653() {
-        this.cfr_renamed_1 = true;
-    }
+   public void spr_u2440__u233B_/* $VF was: spr⑀⌻ */() {
+      this.spr_u201D_ = true;
+   }
 
-    public void cfr_renamed_8654() {
-        this.cfr_renamed_3 = true;
-    }
+   public boolean spr_u224B__u233B_/* $VF was: spr≋⌻ */() {
+      return this.spr_u2026_;
+   }
 
-    public boolean cfr_renamed_8655() {
-        return this.cfr_renamed_1;
-    }
+   public void spr_u233B__u233B_/* $VF was: spr⌻⌻ */() {
+      this.spr_u203C_ = true;
+   }
 
-    public void cfr_renamed_8656() {
-        this.cfr_renamed_2 = true;
-    }
+   public boolean spr_u2243__u233C_/* $VF was: spr≃⌼ */() {
+      return this.spr_u201D_;
+   }
 
-    public boolean cfr_renamed_8657() {
-        return this.cfr_renamed_3;
-    }
+   public sprath() {
+      this.spr_u203C_ = false;
+   }
 
-    public sprath() {
-        sprath sprath2 = this;
-        this.cfr_renamed_1 = false;
-        sprath2.cfr_renamed_3 = false;
-        sprath2.cfr_renamed_2 = false;
-    }
-
-    public boolean cfr_renamed_8658() {
-        return this.cfr_renamed_2;
-    }
+   public boolean spr_u250C__u233C_/* $VF was: spr┌⌼ */() {
+      return this.spr_u203C_;
+   }
 }
-

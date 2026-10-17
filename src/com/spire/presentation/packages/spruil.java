@@ -1,60 +1,42 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprddm;
-import com.spire.presentation.packages.sprdml;
-import com.spire.presentation.packages.sprdsm;
-import com.spire.presentation.packages.sprghl;
-import com.spire.presentation.packages.sprlem;
-import com.spire.presentation.packages.sprowl;
-import com.spire.presentation.packages.sprpil;
 import java.security.Provider;
 import java.security.PublicKey;
 import java.security.SecureRandom;
 import java.security.cert.CertificateEncodingException;
 import java.security.cert.X509Certificate;
 
-public class spruil
-extends sprdml {
-    public spruil(byte[] arg0, PublicKey arg1, sprlem arg2) {
-        byte[] byArray = arg0;
-        super(arg0, (sprghl)new sprpil(arg1, arg2));
-    }
+public class spruil extends sprdml {
+   public spruil(byte[] abyte, PublicKey publickey, sprlem sprlem) {
+      super(abyte, new sprpil(publickey, sprlem));
+   }
 
-    public spruil cfr_renamed_10724(sprddm arg0) {
-        ((sprpil)this.cfr_renamed_3).cfr_renamed_10724(arg0);
-        return this;
-    }
+   public spruil spr_u322D__u20DF__u246B_/* $VF was: spr㈭⃟⑫ */(sprddm sprddm) {
+      ((sprpil)this.spr_u201D_).spr_u322D__u20DF__u246B_/* $VF was: spr㈭⃟⑫ */(sprddm);
+      return this;
+   }
 
-    public spruil cfr_renamed_1555(SecureRandom arg0) {
-        ((sprpil)this.cfr_renamed_3).cfr_renamed_1555(arg0);
-        return this;
-    }
+   public spruil spr_u2159__u2042_/* $VF was: spr⅙⁂ */(SecureRandom securerandom) {
+      ((sprpil)this.spr_u201D_).spr_u2159__u2042_/* $VF was: spr⅙⁂ */(securerandom);
+      return this;
+   }
 
-    public spruil cfr_renamed_1498(Provider arg0) {
-        ((sprpil)this.cfr_renamed_3).cfr_renamed_1498(arg0);
-        return this;
-    }
+   public spruil spr_u3180__u2042_/* $VF was: sprㆀ⁂ */(Provider provider) {
+      ((sprpil)this.spr_u201D_).spr_u3180__u2042_/* $VF was: sprㆀ⁂ */(provider);
+      return this;
+   }
 
-    public spruil cfr_renamed_7451(sprlem arg0, String arg1) {
-        ((sprpil)this.cfr_renamed_3).cfr_renamed_7451(arg0, arg1);
-        return this;
-    }
+   public spruil spr_u06E9__u2326_/* $VF was: spr۩⌦ */(sprlem sprlem, String s) {
+      ((sprpil)this.spr_u201D_).spr_u06E9__u2326_/* $VF was: spr۩⌦ */(sprlem, s);
+      return this;
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public spruil(X509Certificate x509Certificate, sprlem sprlem2) throws CertificateEncodingException {
-        super(new sprdsm(new sprowl((X509Certificate)arg0).cfr_renamed_568()), (sprghl)new sprpil(arg0.getPublicKey(), (sprlem)arg1));
-        void arg1;
-        void arg0;
-    }
+   public spruil(X509Certificate x509certificate, sprlem sprlem) throws CertificateEncodingException {
+      super(new sprdsm(new sprowl(x509certificate).spr_u2509__u201D_/* $VF was: spr┉” */()), new sprpil(x509certificate.getPublicKey(), sprlem));
+   }
 
-    public spruil cfr_renamed_1499(String arg0) {
-        ((sprpil)this.cfr_renamed_3).cfr_renamed_1499(arg0);
-        return this;
-    }
+   public spruil spr_u253B__u2042_/* $VF was: spr┻⁂ */(String s) {
+      ((sprpil)this.spr_u201D_).spr_u253B__u2042_/* $VF was: spr┻⁂ */(s);
+      return this;
+   }
 }
-

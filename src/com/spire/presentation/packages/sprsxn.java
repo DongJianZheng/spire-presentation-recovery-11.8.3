@@ -1,58 +1,34 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprewn;
-import com.spire.presentation.packages.sprfy;
-import com.spire.presentation.packages.sprgdo;
-import com.spire.presentation.packages.sprpun;
-import com.spire.presentation.packages.sprpyn;
-import com.spire.presentation.packages.sprqvn;
-import com.spire.presentation.packages.sprraia;
-import com.spire.presentation.packages.sprtea;
-import com.spire.presentation.packages.sprunfa;
-import com.spire.presentation.packages.sprxgk;
-import com.spire.presentation.packages.spryjn;
-
 @sprtea
-public class sprsxn
-extends sprewn {
-    private sprpun cfr_renamed_4;
+public class sprsxn extends sprewn {
+   private sprpun spr_u2031_;
 
-    @Override
-    public void cfr_renamed_14295(sprfy arg0) {
-        sprsxn sprsxn2 = this;
-        super.cfr_renamed_14295(arg0);
-        sprsxn2.cfr_renamed_4.cfr_renamed_14291(arg0);
-    }
+   @Override
+   public void spr_u2026__u250C_/* $VF was: spr…┌ */(sprfy sprfy) {
+      super.spr_u2026__u250C_/* $VF was: spr…┌ */(sprfy);
+      this.spr_u2031_.spr_u258E__u250C_/* $VF was: spr▎┌ */(sprfy);
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    @Override
-    public void cfr_renamed_14285(spryjn spryjn2) {
-        void arg0;
-        void v0 = arg0;
-        void v1 = arg0;
-        v1.cfr_renamed_14086();
-        v1.cfr_renamed_14057(sprxgk.cfr_renamed_9(",ezAf"), sprunfa.cfr_renamed_9("Kr\u000bZ\u0010"));
-        v0.cfr_renamed_14057(sprxgk.cfr_renamed_9("\u001ePDaEzAf"), sprunfa.cfr_renamed_9("K`\u0016A\u0001`\u001dD\u0001"));
-        Object[] objectArray = new Object[1];
-        objectArray[0] = this.cfr_renamed_14857();
-        v0.cfr_renamed_14057(sprxgk.cfr_renamed_9(",sbBfwl_w"), sprraia.cfr_renamed_11562(sprunfa.cfr_renamed_9("\u001b\u001f\u0004\u0019"), objectArray));
-        sprsxn sprsxn2 = this;
-        void v4 = arg0;
-        sprsxn2.cfr_renamed_4572().cfr_renamed_14843((spryjn)v4);
-        void v5 = arg0;
-        sprsxn2.cfr_renamed_14371().cfr_renamed_14858((spryjn)v5);
-        v4.cfr_renamed_14057(sprxgk.cfr_renamed_9(",wl_wufB`CjAw^q"), this.cfr_renamed_4.cfr_renamed_4570());
-        v5.cfr_renamed_14061();
-    }
+   @Override
+   public void spr_u2582__u250C_/* $VF was: spr▂┌ */(spryjn spryjn) {
+      spryjn.spr_u251B__u250A_/* $VF was: spr┛┊ */();
+      spryjn.spr_u2544__u250A_/* $VF was: spr╄┊ */(sprxgk.spr_u2156__u201C_/* $VF was: spr⅖“ */(",ezAf"), sprunfa.spr_u2156__u201C_/* $VF was: spr⅖“ */("Kr\u000bZ\u0010"));
+      spryjn.spr_u2544__u250A_/* $VF was: spr╄┊ */(sprxgk.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u001ePDaEzAf"), sprunfa.spr_u2156__u201C_/* $VF was: spr⅖“ */("K`\u0016A\u0001`\u001dD\u0001"));
+      String s = sprxgk.spr_u2156__u201C_/* $VF was: spr⅖“ */(",sbBfwl_w");
+      String s1 = sprunfa.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u001b\u001f\u0004\u0019");
+      Object[] aobject = new Object[1];
+      boolean flag = true;
+      aobject[0] = this.spr_u215C__u250C_/* $VF was: spr⅜┌ */();
+      spryjn.spr_u2544__u250A_/* $VF was: spr╄┊ */(s, sprraia.spr_u215C__u2031__uFEFF__u2014_/* $VF was: spr⅜‱﻿— */(s1, aobject));
+      this.spr_u2122__u00AE_/* $VF was: spr™® */().spr_u2531__u2510_/* $VF was: spr┱┐ */(spryjn);
+      this.spr_u2022__u250D_/* $VF was: spr•┍ */().spr_u3027__u2510_/* $VF was: spr〧┐ */(spryjn);
+      spryjn.spr_u2544__u250A_/* $VF was: spr╄┊ */(sprxgk.spr_u2156__u201C_/* $VF was: spr⅖“ */(",wl_wufB`CjAw^q"), this.spr_u2031_.spr_u2528__u00A9_/* $VF was: spr┨© */());
+      spryjn.spr_u2502__u250B_/* $VF was: spr│┋ */();
+   }
 
-    public sprsxn(sprgdo arg0, boolean arg1, boolean arg2, sprqvn arg3) {
-        super(arg0, arg1, arg2, new sprpyn(), arg3);
-        this.cfr_renamed_4 = new sprpun(arg0, this, arg3);
-    }
+   public sprsxn(sprgdo sprgdo, boolean i, boolean j, sprqvn sprqvn) {
+      super(sprgdo, (boolean)i, (boolean)j, new sprpyn(), sprqvn);
+      this.spr_u2031_ = new sprpun(sprgdo, this, sprqvn);
+   }
 }
-

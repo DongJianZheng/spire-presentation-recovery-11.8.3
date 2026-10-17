@@ -1,20 +1,5 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprbqd;
-import com.spire.presentation.packages.sprije;
-import com.spire.presentation.packages.sprkee;
-import com.spire.presentation.packages.sprlqd;
-import com.spire.presentation.packages.sprnld;
-import com.spire.presentation.packages.sproen;
-import com.spire.presentation.packages.sprqn;
-import com.spire.presentation.packages.sprqrd;
-import com.spire.presentation.packages.sprryca;
-import com.spire.presentation.packages.sprxue;
-import com.spire.presentation.packages.sprypd;
-import com.spire.presentation.packages.sprzxd;
 import java.security.GeneralSecurityException;
 import java.security.Key;
 import java.security.Provider;
@@ -22,78 +7,67 @@ import javax.crypto.Cipher;
 import javax.crypto.spec.IvParameterSpec;
 import javax.crypto.spec.SecretKeySpec;
 
-public abstract class sprnwd
-implements sprqn {
-    public sprzxd cfr_renamed_1;
-    private int cfr_renamed_2;
-    private char[] cfr_renamed_4;
+public abstract class sprnwd implements sprqn {
+   public sprzxd spr_u2026_;
+   private int spr_u203C_ = 1;
+   private char[] spr_u2031_;
 
-    public sprnwd(char[] cArray) {
-        sprnwd sprnwd2 = this;
-        sprnwd2.cfr_renamed_2 = 1;
-        sprnwd sprnwd3 = this;
-        sprnwd2.cfr_renamed_1 = new sprzxd(new sprypd());
-        sprnwd2.cfr_renamed_4 = cArray;
-    }
+   public sprnwd(char[] achar) {
+      this.spr_u2026_ = new sprzxd(new sprypd());
+      this.spr_u2031_ = achar;
+   }
 
-    @Override
-    public char[] cfr_renamed_1601() {
-        return this.cfr_renamed_4;
-    }
+   @Override
+   public char[] spr_u2522_/* $VF was: spr┢ */() {
+      return this.spr_u2031_;
+   }
 
-    @Override
-    public byte[] cfr_renamed_3222(byte[] arg0, sprije arg1, int arg2) throws sprlqd {
-        sprryca sprryca2;
-        sprkee sprkee2 = sprkee.cfr_renamed_23(arg1.cfr_renamed_284());
-        sprryca sprryca3 = sprryca2 = new sprryca();
-        sprryca3.cfr_renamed_1515(arg0, sprkee2.cfr_renamed_1477(), sprkee2.cfr_renamed_1478().intValue());
-        return ((sprnld)sprryca3.cfr_renamed_249(arg2)).cfr_renamed_1521();
-    }
+   @Override
+   public byte[] spr_u2528__uFEFF__u2014_/* $VF was: spr┨﻿— */(byte[] abyte, sprije sprije, int i) throws sprlqd {
+      sprkee sprkee = com.spire.presentation.packages.sprkee.spr_u2531__u201C_/* $VF was: spr┱“ */(sprije.spr_u25D1_/* $VF was: spr◑ */());
+      sprryca sprryca = new sprryca();
+      sprryca.spr_u2508__u2031_/* $VF was: spr┈‱ */(abyte, sprkee.spr_u2501__u2031_/* $VF was: spr━‱ */(), sprkee.spr_u25A7__u2030_/* $VF was: spr▧‰ */().intValue());
+      return ((sprnld)sprryca.spr_u2122__u2031_/* $VF was: spr™‱ */(i)).spr_u2447_/* $VF was: spr⑇ */();
+   }
 
-    @Override
-    public int cfr_renamed_3233() {
-        return this.cfr_renamed_2;
-    }
+   @Override
+   public int spr_u2031__uFEFF__u2014_/* $VF was: spr‱﻿— */() {
+      return this.spr_u203C_;
+   }
 
-    public sprnwd cfr_renamed_4012(int arg0) {
-        this.cfr_renamed_2 = arg0;
-        return this;
-    }
+   public sprnwd spr_u2533__u21A1_/* $VF was: spr┳↡ */(int i) {
+      this.spr_u203C_ = i;
+      return this;
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprnwd cfr_renamed_1498(Provider provider) {
-        void arg0;
-        this.cfr_renamed_1 = new sprzxd(new sprqrd((Provider)arg0));
-        return this;
-    }
+   public sprnwd spr_u3180__u2042_/* $VF was: sprㆀ⁂ */(Provider provider) {
+      this.spr_u2026_ = new sprzxd(new sprqrd(provider));
+      return this;
+   }
 
-    /*
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    public Key cfr_renamed_4041(sprije arg0, sprije arg1, byte[] arg2, byte[] arg3) throws sprlqd {
-        Cipher cipher = this.cfr_renamed_1.cfr_renamed_4040(arg0.cfr_renamed_593());
-        try {
-            IvParameterSpec ivParameterSpec = new IvParameterSpec(sprxue.cfr_renamed_23(arg0.cfr_renamed_284()).cfr_renamed_186());
-            Cipher cipher2 = cipher;
-            cipher2.init(4, (Key)new SecretKeySpec(arg2, cipher.getAlgorithm()), ivParameterSpec);
-            return cipher2.unwrap(arg3, arg1.cfr_renamed_593().cfr_renamed_19(), 3);
-        }
-        catch (GeneralSecurityException generalSecurityException) {
-            throw new sprlqd(new StringBuilder().insert(0, sproen.cfr_renamed_9("Ss^|_f\u0010bB}SwCa\u0010q_|Dw^f\u0010w^qBk@fY}^2[wI(\u0010")).append(generalSecurityException.getMessage()).toString(), generalSecurityException);
-        }
-    }
+      public java.security.Key spr_u2541__u21A1_(com.spire.presentation.packages.sprije arg0, com.spire.presentation.packages.sprije arg1, byte[] arg2, byte[] arg3) throws com.spire.presentation.packages.sprlqd {
+      com.spire.presentation.packages.sprzxd recoveredValue0 = ((com.spire.presentation.packages.sprnwd)(this)).spr_u2026_;
+      com.spire.presentation.packages.sprtzd recoveredValue1 = ((com.spire.presentation.packages.sprije)(arg0)).spr_u250F_();
+      javax.crypto.Cipher recoveredValue2 = ((com.spire.presentation.packages.sprzxd)(recoveredValue0)).spr_u257B__u21A0_((com.spire.presentation.packages.sprtzd)(recoveredValue1));
+      javax.crypto.Cipher recoveredValue3 = recoveredValue2;
+      try {
+         javax.crypto.spec.IvParameterSpec recoveredValue8 = new javax.crypto.spec.IvParameterSpec((byte[])((((com.spire.presentation.packages.sprxue)((com.spire.presentation.packages.sprxue.spr_u2531__u201C_((java.lang.Object)((((com.spire.presentation.packages.sprije)(arg0)).spr_u25D1_())))))).spr_u222D__u21C6_())));
+         javax.crypto.spec.IvParameterSpec recoveredValue9 = recoveredValue8;
+         javax.crypto.spec.SecretKeySpec recoveredValue12 = new javax.crypto.spec.SecretKeySpec((byte[])(arg2), (java.lang.String)((((javax.crypto.Cipher)(recoveredValue3)).getAlgorithm())));
+         ((javax.crypto.Cipher)(recoveredValue3)).init((int)(4), (java.security.Key)(recoveredValue12), (java.security.spec.AlgorithmParameterSpec)(recoveredValue9));
+         com.spire.presentation.packages.sprtzd recoveredValue13 = ((com.spire.presentation.packages.sprije)(arg1)).spr_u250F_();
+         java.lang.String recoveredValue14 = ((com.spire.presentation.packages.sprtzd)(recoveredValue13)).spr_u2539__u2018_();
+         java.security.Key recoveredValue15 = ((javax.crypto.Cipher)(recoveredValue3)).unwrap((byte[])(arg3), (java.lang.String)(recoveredValue14), (int)(3));
+         return (java.security.Key)(recoveredValue15);
+      } catch (java.security.GeneralSecurityException recoveredValue16) {
+         com.spire.presentation.packages.sprlqd recoveredValue26 = new com.spire.presentation.packages.sprlqd((java.lang.String)((((java.lang.StringBuilder)((((java.lang.StringBuilder)((((java.lang.StringBuilder)((new java.lang.StringBuilder()))).insert((int)(0), (java.lang.String)((com.spire.presentation.packages.sproen.spr_u2156__u201C_((java.lang.String)(("Ss^|_f\u0010bB}SwCa\u0010q_|Dw^f\u0010w^qBk@fY}^2[wI(\u0010"))))))))).append((java.lang.String)((((java.security.GeneralSecurityException)(recoveredValue16)).getMessage())))))).toString())), (java.lang.Exception)(recoveredValue16));
+         throw recoveredValue26;
+      }
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprnwd cfr_renamed_1499(String string) {
-        void arg0;
-        this.cfr_renamed_1 = new sprzxd(new sprbqd((String)arg0));
-        return this;
-    }
+
+   public sprnwd spr_u253B__u2042_/* $VF was: spr┻⁂ */(String s) {
+      this.spr_u2026_ = new sprzxd(new sprbqd(s));
+      return this;
+   }
 }
-

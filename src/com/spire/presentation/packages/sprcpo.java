@@ -1,54 +1,46 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
-
-import com.spire.presentation.packages.sprhio;
-import com.spire.presentation.packages.sproup;
-import com.spire.presentation.packages.sprtea;
 
 @sprtea
 public class sprcpo {
-    private int cfr_renamed_4;
+   private int spr_u2031_;
 
-    public boolean cfr_renamed_16584(int arg0) {
-        return sproup.cfr_renamed_16714(this.cfr_renamed_4, 1 << 15 - arg0);
-    }
+   public boolean spr_u2019__u2514_/* $VF was: spr’└ */(int i) {
+      return sproup.spr_u203C__u252B_/* $VF was: spr‼┫ */(this.spr_u2031_, 1 << 15 - i);
+   }
 
-    public sprcpo() {
-    }
+   public sprcpo() {
+   }
 
-    public boolean cfr_renamed_12123() {
-        return this.cfr_renamed_16584(1);
-    }
+   public boolean spr_u250D__u2502_/* $VF was: spr┍│ */() {
+      return this.spr_u2019__u2514_/* $VF was: spr’└ */(1);
+   }
 
-    public int cfr_renamed_16591(int arg0, int arg1) {
-        return ((this.cfr_renamed_4 & 0xFFFF) << arg0 & 0xFFFF) >> 15 - (arg1 - arg0);
-    }
+   public int spr_u2503__u2518_/* $VF was: spr┃┘ */(int i, int j) {
+      return ((this.spr_u2031_ & 65535) << i & 65535) >> 15 - (j - i);
+   }
 
-    public int cfr_renamed_97() {
-        return this.cfr_renamed_4;
-    }
+   public int spr_u2540_/* $VF was: spr╀ */() {
+      return this.spr_u2031_;
+   }
 
-    public void cfr_renamed_16641(sprhio arg0) {
-        this.cfr_renamed_4 = arg0.cfr_renamed_13218();
-    }
+   public void spr_u322D__u20DF__u2514_/* $VF was: spr㈭⃟└ */(sprhio sprhio) {
+      this.spr_u2031_ = sprhio.spr_u201C__u2514_/* $VF was: spr“└ */();
+   }
 
-    @sprtea
-    public sprcpo(int n) {
-        this.cfr_renamed_4 = n;
-    }
+   @sprtea
+   public sprcpo(int i) {
+      this.spr_u2031_ = i;
+   }
 
-    public boolean cfr_renamed_16656() {
-        return this.cfr_renamed_16584(3);
-    }
+   public boolean spr_u21C7__u2514_/* $VF was: spr⇇└ */() {
+      return this.spr_u2019__u2514_/* $VF was: spr’└ */(3);
+   }
 
-    public boolean cfr_renamed_16582() {
-        return this.cfr_renamed_16584(4);
-    }
+   public boolean spr_u258E__u2514_/* $VF was: spr▎└ */() {
+      return this.spr_u2019__u2514_/* $VF was: spr’└ */(4);
+   }
 
-    public int cfr_renamed_90() {
-        return this.cfr_renamed_16591(8, 15);
-    }
+   public int spr_u2517__u21C6_/* $VF was: spr┗⇆ */() {
+      return this.spr_u2503__u2518_/* $VF was: spr┃┘ */(8, 15);
+   }
 }
-

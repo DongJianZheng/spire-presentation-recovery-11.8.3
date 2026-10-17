@@ -1,50 +1,27 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprcko;
-import com.spire.presentation.packages.sprcx;
-import com.spire.presentation.packages.sprdmo;
-import com.spire.presentation.packages.sprgeja;
-import com.spire.presentation.packages.spriy;
-import com.spire.presentation.packages.sprmx;
-import com.spire.presentation.packages.sprofo;
-import com.spire.presentation.packages.sprphja;
-import com.spire.presentation.packages.sprtea;
-import com.spire.presentation.packages.spryr;
-
 @sprtea
-public class sprffo
-implements sprcx {
-    private spriy cfr_renamed_3;
-    private sprcko cfr_renamed_4;
+public class sprffo implements sprcx {
+   private spriy spr_u201D_;
+   private sprcko spr_u2031_;
 
-    @Override
-    public spryr cfr_renamed_16777() {
-        return this.cfr_renamed_4;
-    }
+   @Override
+   public spryr spr_u2529__u00AC_/* $VF was: spr┩¬ */() {
+      return this.spr_u2031_;
+   }
 
-    @Override
-    public sprmx cfr_renamed_16778() {
-        return new sprofo();
-    }
+   @Override
+   public sprmx spr_u2541__u00AC_/* $VF was: spr╁¬ */() {
+      return new sprofo();
+   }
 
-    @Override
-    public spriy cfr_renamed_13400() {
-        return this.cfr_renamed_3;
-    }
+   @Override
+   public spriy spr_u244A__u00A9_/* $VF was: spr⑊© */() {
+      return this.spr_u201D_;
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprffo(sprphja sprphja2, sprgeja sprgeja2, sprdmo sprdmo2, spriy spriy2) {
-        void arg2;
-        void arg1;
-        void arg0;
-        this.cfr_renamed_3 = spriy2;
-        sprffo sprffo2 = this;
-        this.cfr_renamed_4 = new sprcko((sprphja)arg0, (sprgeja)arg1, (sprdmo)arg2);
-    }
+   public sprffo(sprphja sprphja, sprgeja sprgeja, sprdmo sprdmo, spriy spriy) {
+      this.spr_u201D_ = spriy;
+      this.spr_u2031_ = new sprcko(sprphja, sprgeja, sprdmo);
+   }
 }
-

@@ -1,0 +1,7 @@
+{
+  "status": "PASS",
+  "exit": 0,
+  "stdout": "empty.pptx original=com.spire.presentation.packages.sprwdda:exception source=com.spire.presentation.packages.sprwdda:exception\ntruncated.pptx original=com.spire.presentation.packages.sprmqaa:Unknown file format. source=com.spire.presentation.packages.sprmqaa:Unknown file format.\nrandom.bin original=com.spire.presentation.packages.sprmqaa:Unknown file format. source=com.spire.presentation.packages.sprmqaa:Unknown file format.\nxml.pptx original=com.spire.presentation.packages.sprmqaa:Unknown file format. source=com.spire.presentation.packages.sprmqaa:Unknown file format.\nmissing.pptx original=com.spire.presentation.packages.spreeja:Can't find file: /Users/lifengyuan/Documents/ai/spire-pptx/recovery-work/analysis/invalid-inputs-r3628/missing.pptx. source=com.spire.presentation.packages.spreeja:Can't find file: /Users/lifengyuan/Documents/ai/spire-pptx/recovery-work/analysis/invalid-inputs-r3628/missing.pptx.\nPASS5 invalid input contracts\n",
+  "stderr": "",
+  "scope": "5 finite loadFromFile invalid cases;exact exception type/message and successful disposal;not broad adversarial coverage"
+}

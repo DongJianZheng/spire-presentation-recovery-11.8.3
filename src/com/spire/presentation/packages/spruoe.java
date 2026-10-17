@@ -1,68 +1,81 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.spra;
-import com.spire.presentation.packages.sprbne;
-import com.spire.presentation.packages.sprkra;
-import com.spire.presentation.packages.sprooe;
-import com.spire.presentation.packages.sprpse;
-import com.spire.presentation.packages.sprvva;
+public class spruoe extends sprkra {
+   private sprbne spr_u2031_;
 
-public class spruoe
-extends sprkra {
-    private sprbne cfr_renamed_4;
+   @Override
+   public sprvva spr_u201C_/* $VF was: spr“ */() {
+      return this.spr_u2031_;
+   }
 
-    @Override
-    public sprvva cfr_renamed_119() {
-        return this.cfr_renamed_4;
-    }
+   public static com.spire.presentation.packages.spruoe spr_u2531__u201C_(java.lang.Object arg0) {
+      boolean recoveredValue0 = (arg0 instanceof com.spire.presentation.packages.spruoe);
+      if ((recoveredValue0 ? 1 : 0) == 0) {
+         if (arg0 == null) {
+            return (com.spire.presentation.packages.spruoe)(null);
+         } else {
+            com.spire.presentation.packages.spruoe recoveredValue3 = new com.spire.presentation.packages.spruoe((com.spire.presentation.packages.sprbne)((com.spire.presentation.packages.sprbne.spr_u2531__u201C_((java.lang.Object)(arg0)))));
+            return (com.spire.presentation.packages.spruoe)(recoveredValue3);
+         }
+      } else {
+         com.spire.presentation.packages.spruoe recoveredValue4 = (com.spire.presentation.packages.spruoe)(arg0);
+         return (com.spire.presentation.packages.spruoe)(recoveredValue4);
+      }
+   }
 
-    public static spruoe cfr_renamed_23(Object arg0) {
-        if (arg0 instanceof spruoe) {
-            return (spruoe)arg0;
-        }
-        if (arg0 != null) {
-            return new spruoe(sprbne.cfr_renamed_23(arg0));
-        }
-        return null;
-    }
+   public sprooe[][] spr_u2587__u222B_/* $VF was: spr▇∫ */() {
+      sprooe[][] asprooe2 = new sprooe[this.spr_u2031_.spr_u2339_/* $VF was: spr⌹ */()][];
+      boolean flag = true;
+      sprooe[][] asprooe = asprooe2;
 
-    private /* synthetic */ spruoe(sprbne sprbne2) {
-        this.cfr_renamed_4 = sprbne2;
-    }
+      int i;
+      for (int j = i = 0; j != asprooe.length; j = i) {
+         int k = i;
+         sprooe[] asprooe1 = spr_u258F__u21C6_/* $VF was: spr▏⇆ */((sprbne)this.spr_u2031_.spr_u2026__u222B_/* $VF was: spr…∫ */(i));
+         i++;
+         asprooe[k] = asprooe1;
+      }
 
-    public sprooe[][] cfr_renamed_4855() {
-        int n;
-        sprooe[][] sprooeArray = new sprooe[this.cfr_renamed_4.cfr_renamed_84()][];
-        int n2 = n = 0;
-        while (n2 != sprooeArray.length) {
-            int n3 = n++;
-            sprooeArray[n3] = spruoe.cfr_renamed_4856((sprbne)this.cfr_renamed_4.cfr_renamed_85(n3));
-            n2 = n;
-        }
-        return sprooeArray;
-    }
+      return asprooe;
+   }
 
-    private static /* synthetic */ sprooe[] cfr_renamed_4856(sprbne arg0) {
-        int n;
-        sprooe[] sprooeArray = new sprooe[arg0.cfr_renamed_84()];
-        int n2 = n = 0;
-        while (n2 != sprooeArray.length) {
-            int n3 = n++;
-            sprooeArray[n3] = sprooe.cfr_renamed_23(arg0.cfr_renamed_85(n3));
-            n2 = n;
-        }
-        return sprooeArray;
-    }
+   
 
-    /*
-     * WARNING - void declaration
-     */
-    public spruoe(sprooe sprooe2) {
-        this(new sprpse(new sprpse((spra)arg0)));
-        void arg0;
-    }
+   private static com.spire.presentation.packages.sprooe[] spr_u258F__u21C6_(com.spire.presentation.packages.sprbne arg0) {
+      int recoveredValue0 = ((com.spire.presentation.packages.sprbne)(arg0)).spr_u2339_();
+      com.spire.presentation.packages.sprooe[] recoveredValue1 = new com.spire.presentation.packages.sprooe[recoveredValue0];
+      com.spire.presentation.packages.sprooe[] recoveredValue2 = recoveredValue1;
+      int recoveredValue3 = 0;
+      int recoveredValue4 = (int)(recoveredValue3);
+      int recoveredValue5 = (int)(0);
+      looprecoveredValue6: while (true) {
+         int recoveredValue7 = recoveredValue2.length;
+         if (recoveredValue5 == recoveredValue7) {
+            return (com.spire.presentation.packages.sprooe[])(recoveredValue2);
+         } else {
+            com.spire.presentation.packages.spra recoveredValue8 = ((com.spire.presentation.packages.sprbne)(arg0)).spr_u2026__u222B_((int)(recoveredValue4));
+            com.spire.presentation.packages.sprooe recoveredValue9 = com.spire.presentation.packages.sprooe.spr_u2531__u201C_((java.lang.Object)(recoveredValue8));
+            int recoveredValue10 = recoveredValue4 + (1);
+            ((java.lang.Object[])(recoveredValue2))[recoveredValue4] = recoveredValue9;
+            int recoveredValue11 = (int)(recoveredValue10);
+            int recoveredValue12 = (int)(recoveredValue10);
+            recoveredValue4 = recoveredValue11;
+            recoveredValue5 = recoveredValue12;
+            continue looprecoveredValue6;
+         }
+      }
+   }
+
+
+   private spruoe(com.spire.presentation.packages.sprbne arg0) {
+      super();
+      this.spr_u2031_ = arg0;
+      return;
+   }
+
+   public spruoe(com.spire.presentation.packages.sprooe arg0) {
+      com.spire.presentation.packages.sprpse recoveredValue3 = new com.spire.presentation.packages.sprpse((com.spire.presentation.packages.spra)((new com.spire.presentation.packages.sprpse((com.spire.presentation.packages.spra)(arg0)))));
+      this((com.spire.presentation.packages.sprbne)(recoveredValue3));
+      return;
+   }
 }
-

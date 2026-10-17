@@ -1,36 +1,25 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
-
-import com.spire.presentation.packages.sprtea;
 
 @sprtea
 public class sprslo {
-    private String cfr_renamed_2;
-    @sprtea
-    public static sprslo cfr_renamed_3 = new sprslo("ofd", "");
-    private String cfr_renamed_4;
+   private String spr_u203C_;
+   @sprtea
+   public static sprslo spr_u201D_ = new sprslo("ofd", "");
+   private String spr_u2031_;
 
-    @sprtea
-    public String cfr_renamed_4651() {
-        return this.cfr_renamed_2;
-    }
+   @sprtea
+   public String spr_u250A__u21C7_/* $VF was: spr┊⇇ */() {
+      return this.spr_u203C_;
+   }
 
-    @sprtea
-    public String cfr_renamed_12281() {
-        return this.cfr_renamed_4;
-    }
+   @sprtea
+   public String spr_u258D__u250F_/* $VF was: spr▍┏ */() {
+      return this.spr_u2031_;
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    @sprtea
-    public sprslo(String string, String string2) {
-        void arg0;
-        sprslo sprslo2 = this;
-        sprslo2.cfr_renamed_4 = arg0;
-        sprslo2.cfr_renamed_2 = string2;
-    }
+   @sprtea
+   public sprslo(String s, String s1) {
+      this.spr_u2031_ = s;
+      this.spr_u203C_ = s1;
+   }
 }
-

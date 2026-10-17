@@ -1,61 +1,67 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprkqa;
-import com.spire.presentation.packages.sprula;
-
 public abstract class sprnra {
-    public static final char cfr_renamed_119 = 'I';
-    public static final char cfr_renamed_91 = 'Z';
-    public int cfr_renamed_0;
-    public static final char cfr_renamed_1 = 'L';
-    public static final char cfr_renamed_2 = 'U';
-    public int cfr_renamed_3;
-    public static final char cfr_renamed_4 = 'R';
+   public static final char spr_u201C_ = 'I';
+   public static final char spr_u2018_ = 'Z';
+   public int spr_u2020_;
+   public static final char spr_u2026_ = 'L';
+   public static final char spr_u203C_ = 'U';
+   public int spr_u201D_;
+   public static final char spr_u2031_ = 'R';
 
-    public abstract sprula cfr_renamed_880(sprula var1);
+   public abstract sprula spr_u2553__u2046_/* $VF was: spr╓⁆ */(sprula sprula);
 
-    public abstract sprnra cfr_renamed_875();
+   public abstract sprnra spr_u2586__u2021_/* $VF was: spr▆‡ */();
 
-    public abstract String toString();
+   @Override
+   public abstract String toString();
 
-    public abstract sprula cfr_renamed_881(sprula var1);
+   public abstract sprula spr_u203C__u2046_/* $VF was: spr‼⁆ */(sprula sprula);
 
-    public abstract boolean cfr_renamed_805();
+   public abstract boolean spr_u21AE_/* $VF was: spr↮ */();
 
-    public abstract sprnra cfr_renamed_879(sprkqa var1);
+   public abstract sprnra spr_u2590__u2020_/* $VF was: spr▐† */(sprkqa sprkqa);
 
-    public static String cfr_renamed_9(String s) {
-        int n = s.length();
-        int n2 = n - 1;
-        char[] cArray = new char[n];
-        int n3 = (3 ^ 5) << 3 ^ 1;
-        int cfr_ignored_0 = 4 << 4 ^ (3 << 2 ^ 1);
-        int n4 = n2;
-        int n5 = (3 ^ 5) << 4 ^ (2 ^ 5) << 1;
-        while (n4 >= 0) {
-            int n6 = n2--;
-            cArray[n6] = (char)(s.charAt(n6) ^ n5);
-            if (n2 < 0) break;
-            int n7 = n2--;
-            cArray[n7] = (char)(s.charAt(n7) ^ n3);
-            n4 = n2;
-        }
-        return new String(cArray);
-    }
+   public static String spr_u2156__u201C_/* $VF was: spr⅖“ */(String s) {
+      int j1 = 4 << 4 ^ 3 << 2 ^ 1;
+      int k1 = (3 ^ 5) << 4 ^ (2 ^ 5) << 1;
+      int l1 = (3 ^ 5) << 3 ^ 1;
+      int i2 = s.length();
+      char[] achar1 = new char[i2];
+      boolean flag = true;
+      int j;
+      int l = j = i2 - 1;
+      char[] achar = achar1;
+      int k = l1;
+      j1 = l;
+      int i = k1;
 
-    public abstract sprnra cfr_renamed_882(sprnra var1);
+      while (j1 >= 0) {
+         k1 = j;
+         int i1 = s.charAt(j);
+         j--;
+         achar[k1] = (char)(i1 ^ i);
+         if (j < 0) {
+            break;
+         }
 
-    public int cfr_renamed_883() {
-        return this.cfr_renamed_0;
-    }
+         i1 = j--;
+         achar[i1] = (char)(s.charAt(i1) ^ k);
+         j1 = j;
+      }
 
-    public abstract byte[] cfr_renamed_91();
+      return new String(achar);
+   }
 
-    public int cfr_renamed_884() {
-        return this.cfr_renamed_3;
-    }
+   public abstract sprnra spr_u257F__u2046_/* $VF was: spr╿⁆ */(sprnra sprnra);
+
+   public int spr_u21AE__u2046_/* $VF was: spr↮⁆ */() {
+      return this.spr_u2020_;
+   }
+
+   public abstract byte[] spr_u2018_/* $VF was: spr‘ */();
+
+   public int spr_u2546__u2046_/* $VF was: spr╆⁆ */() {
+      return this.spr_u201D_;
+   }
 }
-

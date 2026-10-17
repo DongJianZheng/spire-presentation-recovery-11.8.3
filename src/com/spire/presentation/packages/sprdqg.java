@@ -1,79 +1,66 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprjaz;
-import com.spire.presentation.packages.sprkaq;
-import com.spire.presentation.packages.sprvpg;
-
 public class sprdqg {
-    public static int cfr_renamed_7047(int arg0, int arg1, sprvpg arg2) {
-        int n = arg2.cfr_renamed_7048();
-        int n2 = 8380417;
-        if (arg0 <= n || arg0 > n2 - n || arg0 == n2 - n && arg1 == 0) {
-            return 0;
-        }
-        return 1;
-    }
+   public static int spr_u2519__u2328_/* $VF was: spr┙⌨ */(int i, int j, sprvpg sprvpg) {
+      int k = sprvpg.spr_u2326__u2328_/* $VF was: spr⌦⌨ */();
+      int l = 8380417;
+      return i > k && i <= l - k && (i != l - k || j != 0) ? 1 : 0;
+   }
 
-    public static int cfr_renamed_7049(int arg0, int arg1, int arg2) {
-        int[] nArray = sprdqg.cfr_renamed_7050(arg0, arg2);
-        int n = nArray[0];
-        int n2 = nArray[1];
-        if (arg1 == 0) {
-            return n2;
-        }
-        if (arg2 == 261888) {
-            if (n > 0) {
-                return n2 + 1 & 0xF;
-            }
-            return n2 - 1 & 0xF;
-        }
-        if (arg2 == 95232) {
-            if (n > 0) {
-                if (n2 == 43) {
-                    return 0;
-                }
-                return n2 + 1;
-            }
-            if (n2 == 0) {
-                return 43;
-            }
-            return n2 - 1;
-        }
-        throw new RuntimeException(sprkaq.cfr_renamed_9("8k\u0000w\b9(x\u0002t\u000e+N"));
-    }
+   public static int spr_u254B__u2247_/* $VF was: spr╋≇ */(int i, int j, int k) {
+      int[] aint = spr_u2556__u2328_/* $VF was: spr╖⌨ */(i, k);
+      int l = aint[0];
+      int i1 = aint[1];
+      if (j == 0) {
+         return i1;
+      }
 
-    public static int[] cfr_renamed_7051(int arg0) {
-        int[] nArray;
-        int[] nArray2 = nArray = new int[2];
-        nArray2[0] = arg0 + 4096 - 1 >> 13;
-        nArray[1] = arg0 - (nArray[0] << 13);
-        return nArray2;
-    }
+      if (k == 261888) {
+         return l > 0 ? i1 + 1 & 15 : i1 - 1 & 15;
+      }
 
-    public static int[] cfr_renamed_7050(int arg0, int arg1) {
-        int n;
-        int n2;
-        int n3 = arg0 + 127 >> 7;
-        if (arg1 == 261888) {
-            n3 = n3 * 1025 + 0x200000 >> 22;
-            n3 &= 0xF;
-            n2 = arg0;
-        } else if (arg1 == 95232) {
-            int n4 = n3 = n3 * 11275 + 0x800000 >> 24;
-            n3 = n4 ^ 43 - n3 >> 31 & n4;
-            n2 = arg0;
-        } else {
-            throw new RuntimeException(sprjaz.cfr_renamed_9("\u0018J V(\u0018\bY\"U.\nn"));
-        }
-        int n5 = n = n2 - n3 * 2 * arg1;
-        n = n5 - (0x3FF000 - n5 >> 31 & 0x7FE001);
-        int[] nArray = new int[2];
-        nArray[0] = n;
-        nArray[1] = n3;
-        return nArray;
-    }
+      if (k == 95232) {
+         if (l > 0) {
+            return i1 == 43 ? 0 : i1 + 1;
+         } else {
+            return i1 == 0 ? 43 : i1 - 1;
+         }
+      } else {
+         throw new RuntimeException(sprkaq.spr_u2156__u201C_/* $VF was: spr⅖“ */("8k\u0000w\b9(x\u0002t\u000e+N"));
+      }
+   }
+
+   public static int[] spr_u2557__u2328_/* $VF was: spr╗⌨ */(int i) {
+      int[] aint1 = new int[2];
+      boolean flag = true;
+      int[] aint = aint1;
+      aint[0] = i + 4096 - 1 >> 13;
+      aint[1] = i - (aint[0] << 13);
+      return aint;
+   }
+
+   public static int[] spr_u2556__u2328_/* $VF was: spr╖⌨ */(int i, int j) {
+      int k = i + 127 >> 7;
+      int i1;
+      if (j == 261888) {
+         k = k * 1025 + 2097152 >> 22 & 15;
+         i1 = i;
+      } else {
+         if (j != 95232) {
+            throw new RuntimeException(sprjaz.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u0018J V(\u0018\bY\"U.\nn"));
+         }
+
+         k = k * 11275 + 8388608 >> 24;
+         k ^= 43 - k >> 31 & k;
+         i1 = i;
+      }
+
+      int l = i1 - k * 2 * j;
+      l -= 4190208 - l >> 31 & 8380417;
+      int[] aint = new int[2];
+      boolean flag = true;
+      aint[0] = l;
+      aint[1] = k;
+      return aint;
+   }
 }
-

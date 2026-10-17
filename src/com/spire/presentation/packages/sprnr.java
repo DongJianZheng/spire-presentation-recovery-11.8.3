@@ -1,29 +1,11 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprknb;
-import com.spire.presentation.packages.sprlem;
-import com.spire.presentation.packages.sprxbaa;
-
 public interface sprnr {
-    public static final sprlem cfr_renamed_119;
-    public static final sprlem cfr_renamed_91;
-    public static final sprlem cfr_renamed_0;
-    public static final sprlem cfr_renamed_1;
-    public static final sprlem cfr_renamed_2;
-    public static final sprlem cfr_renamed_3;
-    public static final sprlem cfr_renamed_4;
-
-    static {
-        cfr_renamed_4 = new sprlem(sprxbaa.cfr_renamed_9("pMrMwMpMuMpMrRp"));
-        cfr_renamed_2 = cfr_renamed_4.cfr_renamed_1436(sprknb.cfr_renamed_9("\\\u0001@\u0003"));
-        cfr_renamed_0 = cfr_renamed_4.cfr_renamed_1436(sprxbaa.cfr_renamed_9("QpMp"));
-        cfr_renamed_91 = cfr_renamed_4.cfr_renamed_1436(sprknb.cfr_renamed_9("\\\u0000@\u0003"));
-        cfr_renamed_3 = cfr_renamed_4.cfr_renamed_1436(sprxbaa.cfr_renamed_9("QpMu"));
-        cfr_renamed_119 = cfr_renamed_4.cfr_renamed_1436(sprknb.cfr_renamed_9("\\\u0000@\u0006"));
-        cfr_renamed_1 = cfr_renamed_4.cfr_renamed_1436(sprxbaa.cfr_renamed_9("sRoRq"));
-    }
+   sprlem spr_u201C_ = sprnr.spr_u2031_.spr_uFE34__u21AE_/* $VF was: spr︴↮ */(sprknb.spr_u2156__u201C_/* $VF was: spr⅖“ */("\\\u0000@\u0006"));
+   sprlem spr_u2018_ = sprnr.spr_u2031_.spr_uFE34__u21AE_/* $VF was: spr︴↮ */(sprknb.spr_u2156__u201C_/* $VF was: spr⅖“ */("\\\u0000@\u0003"));
+   sprlem spr_u2020_ = sprnr.spr_u2031_.spr_uFE34__u21AE_/* $VF was: spr︴↮ */(sprxbaa.spr_u2156__u201C_/* $VF was: spr⅖“ */("QpMp"));
+   sprlem spr_u2026_ = sprnr.spr_u2031_.spr_uFE34__u21AE_/* $VF was: spr︴↮ */(sprxbaa.spr_u2156__u201C_/* $VF was: spr⅖“ */("sRoRq"));
+   sprlem spr_u203C_ = sprnr.spr_u2031_.spr_uFE34__u21AE_/* $VF was: spr︴↮ */(sprknb.spr_u2156__u201C_/* $VF was: spr⅖“ */("\\\u0001@\u0003"));
+   sprlem spr_u201D_ = sprnr.spr_u2031_.spr_uFE34__u21AE_/* $VF was: spr︴↮ */(sprxbaa.spr_u2156__u201C_/* $VF was: spr⅖“ */("QpMu"));
+   sprlem spr_u2031_ = new sprlem(sprxbaa.spr_u2156__u201C_/* $VF was: spr⅖“ */("pMrMwMpMuMpMrRp"));
 }
-

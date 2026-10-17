@@ -1,39 +1,28 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprdt;
-import com.spire.presentation.packages.sprlem;
-import com.spire.presentation.packages.sprqo;
-import com.spire.presentation.packages.sprvfk;
-import com.spire.presentation.packages.sprvws;
 import java.util.HashMap;
 import java.util.Map;
 
 public final class sprwpi {
-    private static Map<sprlem, String> cfr_renamed_3 = new HashMap<sprlem, String>();
-    private static Map<String, sprlem> cfr_renamed_4 = new HashMap<String, sprlem>();
+   private static Map<sprlem, String> spr_u201D_ = new HashMap<>();
+   private static Map<String, sprlem> spr_u2031_ = new HashMap<>();
 
-    private /* synthetic */ sprwpi() {
-    }
+   static {
+      spr_u201D_.put(sprqo.spr_u00AC_, sprvfk.spr_u2156__u201C_/* $VF was: spr⅖“ */("c3r[uJ"));
+      spr_u201D_.put(sprqo.spr_uFEFF__u2014_, sprvws.spr_u2156__u201C_/* $VF was: spr⅖“ */("?/;"));
+      spr_u201D_.put(sprqo.spr_u232D_, sprvfk.spr_u2156__u201C_/* $VF was: spr⅖“ */("[\u000b\\"));
+      spr_u201D_.put(sprqo.spr_u2022_, sprvws.spr_u2156__u201C_/* $VF was: spr⅖“ */("?/9"));
+      spr_u201D_.put(sprqo.spr_u2046_, sprvfk.spr_u2156__u201C_/* $VF was: spr⅖“ */("[\u000bZ"));
+      spr_u201D_.put(sprdt.spr_u2020_, sprvws.spr_u2156__u201C_/* $VF was: spr⅖“ */("*C(C7/ "));
+      spr_u2031_.put(sprvfk.spr_u2156__u201C_/* $VF was: spr⅖“ */("[\u000b_"), sprqo.spr_uFEFF__u2014_);
+      spr_u2031_.put(sprvws.spr_u2156__u201C_/* $VF was: spr⅖“ */("?/8"), sprqo.spr_u232D_);
+      spr_u2031_.put(sprvfk.spr_u2156__u201C_/* $VF was: spr⅖“ */("[\u000b]"), sprqo.spr_u2022_);
+      spr_u2031_.put(sprvws.spr_u2156__u201C_/* $VF was: spr⅖“ */("?/>"), sprqo.spr_u2046_);
+      spr_u2031_.put(sprvfk.spr_u2156__u201C_/* $VF was: spr⅖“ */("NgLgS\u000bD"), sprdt.spr_u2020_);
+   }
 
-    public static /* synthetic */ Map cfr_renamed_2413() {
-        return cfr_renamed_4;
-    }
-
-    static {
-        cfr_renamed_3.put(sprqo.cfr_renamed_114, sprvfk.cfr_renamed_9("c3r[uJ"));
-        cfr_renamed_3.put(sprqo.cfr_renamed_145, sprvws.cfr_renamed_9("?/;"));
-        cfr_renamed_3.put(sprqo.cfr_renamed_724, sprvfk.cfr_renamed_9("[\u000b\\"));
-        cfr_renamed_3.put(sprqo.cfr_renamed_102, sprvws.cfr_renamed_9("?/9"));
-        cfr_renamed_3.put(sprqo.cfr_renamed_79, sprvfk.cfr_renamed_9("[\u000bZ"));
-        cfr_renamed_3.put(sprdt.cfr_renamed_0, sprvws.cfr_renamed_9("*C(C7/ "));
-        cfr_renamed_4.put(sprvfk.cfr_renamed_9("[\u000b_"), sprqo.cfr_renamed_145);
-        cfr_renamed_4.put(sprvws.cfr_renamed_9("?/8"), sprqo.cfr_renamed_724);
-        cfr_renamed_4.put(sprvfk.cfr_renamed_9("[\u000b]"), sprqo.cfr_renamed_102);
-        cfr_renamed_4.put(sprvws.cfr_renamed_9("?/>"), sprqo.cfr_renamed_79);
-        cfr_renamed_4.put(sprvfk.cfr_renamed_9("NgLgS\u000bD"), sprdt.cfr_renamed_0);
-    }
+   
+       public static /* synthetic */ Map spr_u2584__u2022_() {
+           return spr_u2031_;
+       }
 }
-

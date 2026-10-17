@@ -1,123 +1,120 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprbud;
-import com.spire.presentation.packages.sprcj;
-import com.spire.presentation.packages.sprcwd;
-import com.spire.presentation.packages.sprgle;
-import com.spire.presentation.packages.sprlje;
-import com.spire.presentation.packages.sprqwd;
-import com.spire.presentation.packages.sprsce;
-import com.spire.presentation.packages.sprskea;
-import com.spire.presentation.packages.sprvva;
-import com.spire.presentation.packages.sprwue;
-import com.spire.presentation.packages.sprxrc;
-import com.spire.presentation.packages.spryje;
 import java.io.ByteArrayInputStream;
 import java.io.IOException;
 import java.io.InputStream;
 
 public class sprqtd {
-    public static final int cfr_renamed_119 = 5;
-    private spryje cfr_renamed_91;
-    public static final int cfr_renamed_0 = 2;
-    public static final int cfr_renamed_1 = 6;
-    public static final int cfr_renamed_2 = 0;
-    public static final int cfr_renamed_3 = 3;
-    public static final int cfr_renamed_4 = 1;
+   public static final int spr_u201C_ = 5;
+   private spryje spr_u2018_;
+   public static final int spr_u2020_ = 2;
+   public static final int spr_u2026_ = 6;
+   public static final int spr_u203C_ = 0;
+   public static final int spr_u201D_ = 3;
+   public static final int spr_u2031_ = 1;
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprqtd(InputStream inputStream) throws IOException {
-        this(new sprgle((InputStream)arg0));
-        void arg0;
-    }
+   
 
-    public int cfr_renamed_648() {
-        return this.cfr_renamed_91.cfr_renamed_4115().cfr_renamed_97().intValue();
-    }
+   public int spr_u2591__u201D_/* $VF was: spr░” */() {
+      return this.spr_u2018_.spr_u2529__u21C6_/* $VF was: spr┩⇆ */().spr_u2540_/* $VF was: spr╀ */().intValue();
+   }
 
-    public boolean equals(Object arg0) {
-        if (arg0 == this) {
-            return true;
-        }
-        if (!(arg0 instanceof sprqtd)) {
-            return false;
-        }
-        sprqtd sprqtd2 = (sprqtd)arg0;
-        return this.cfr_renamed_91.equals(sprqtd2.cfr_renamed_91);
-    }
+   @Override
+   public boolean equals(Object object) {
+      if (object == this) {
+         return true;
+      }
 
-    public spryje cfr_renamed_568() {
-        return this.cfr_renamed_91;
-    }
+      if (!(object instanceof sprqtd)) {
+         return false;
+      }
 
-    /*
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    public Object cfr_renamed_4284() throws sprbud {
-        sprlje sprlje2 = this.cfr_renamed_91.cfr_renamed_4285();
-        if (sprlje2 == null) {
-            return null;
-        }
-        if (!sprlje2.cfr_renamed_4286().equals(sprcj.cfr_renamed_3)) {
-            return sprlje2.cfr_renamed_3262();
-        }
-        try {
-            sprvva sprvva2 = sprvva.cfr_renamed_184(sprlje2.cfr_renamed_3262().cfr_renamed_186());
-            return new sprcwd(sprsce.cfr_renamed_23(sprvva2));
-        }
-        catch (Exception exception) {
-            throw new sprbud(new StringBuilder().insert(0, sprskea.cfr_renamed_9("kVtFwAv\u0004\u007fAxK\u007fMuC;KyN~Go\u001e;")).append(exception).toString(), exception);
-        }
-    }
+      sprqtd sprqtd = (sprqtd)object;
+      return this.spr_u2018_.equals(sprqtd.spr_u2018_);
+   }
 
-    public sprqtd(spryje spryje2) {
-        this.cfr_renamed_91 = spryje2;
-    }
+   public spryje spr_u2509__u201D_/* $VF was: spr┉” */() {
+      return this.spr_u2018_;
+   }
 
-    /*
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    private /* synthetic */ sprqtd(sprgle arg0) throws IOException {
-        try {
-            this.cfr_renamed_91 = spryje.cfr_renamed_23(arg0.cfr_renamed_24());
-        }
-        catch (IllegalArgumentException illegalArgumentException) {
-            throw new sprqwd(new StringBuilder().insert(0, sprxrc.cfr_renamed_9("RUSRPFRQ[\u0014MQLDPZLQ\u0005\u0014")).append(illegalArgumentException.getMessage()).toString(), illegalArgumentException);
-        }
-        catch (ClassCastException classCastException) {
-            throw new sprqwd(new StringBuilder().insert(0, sprskea.cfr_renamed_9("IzH}KiI~@;V~WkKuW~\u001e;")).append(classCastException.getMessage()).toString(), classCastException);
-        }
-        catch (sprwue sprwue2) {
-            throw new sprqwd(new StringBuilder().insert(0, sprxrc.cfr_renamed_9("RUSRPFRQ[\u0014MQLDPZLQ\u0005\u0014")).append(sprwue2.getMessage()).toString(), sprwue2);
-        }
-        if (this.cfr_renamed_91 == null) {
-            throw new sprqwd(sprskea.cfr_renamed_9("IzH}KiI~@;V~WkKuW~\u001e;Jt\u0004iAhTtJhA;@zPz\u0004}KnJ\u007f"));
-        }
-    }
+   public Object spr_u25A5__u21AE_/* $VF was: spr▥↮ */() throws sprbud {
+      sprlje sprlje;
+      if ((sprlje = this.spr_u2018_.spr_u252C__u21C7_/* $VF was: spr┬⇇ */()) == null) {
+         return null;
+      }
 
-    public byte[] cfr_renamed_91() throws IOException {
-        return this.cfr_renamed_91.cfr_renamed_91();
-    }
+      if (sprlje.spr_u2595__u21C7_/* $VF was: spr▕⇇ */().equals(sprcj.spr_u201D_)) {
+         try {
+            sprvva sprvva = com.spire.presentation.packages.sprvva.spr_u25D1__u2019_/* $VF was: spr◑’ */(sprlje.spr_u2502__uFE34_/* $VF was: spr│︴ */().spr_u222D__u21C6_/* $VF was: spr∭⇆ */());
+            return new sprcwd(sprsce.spr_u2531__u201C_/* $VF was: spr┱“ */(sprvva));
+         } catch (Exception exception) {
+            throw new sprbud(
+               new StringBuilder().insert(0, sprskea.spr_u2156__u201C_/* $VF was: spr⅖“ */("kVtFwAv\u0004\u007fAxK\u007fMuC;KyN~Go\u001e;")).append(exception).toString(),
+               exception
+            );
+         }
+      } else {
+         return sprlje.spr_u2502__uFE34_/* $VF was: spr│︴ */();
+      }
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprqtd(byte[] byArray) throws IOException {
-        this(new ByteArrayInputStream((byte[])arg0));
-        void arg0;
-    }
+   
 
-    public int hashCode() {
-        return this.cfr_renamed_91.hashCode();
-    }
+   public byte[] spr_u2018_/* $VF was: spr‘ */() throws IOException {
+      return this.spr_u2018_.spr_u2018_/* $VF was: spr‘ */();
+   }
+
+   
+
+   @Override
+   public int hashCode() {
+      return this.spr_u2018_.hashCode();
+   }
+
+
+   public sprqtd(java.io.InputStream arg0) throws java.io.IOException {
+      com.spire.presentation.packages.sprgle recoveredValue1 = new com.spire.presentation.packages.sprgle((java.io.InputStream)(arg0));
+      this((com.spire.presentation.packages.sprgle)(recoveredValue1));
+      return;
+   }
+
+   public sprqtd(com.spire.presentation.packages.spryje arg0) {
+      super();
+      this.spr_u2018_ = arg0;
+      return;
+   }
+
+   private sprqtd(com.spire.presentation.packages.sprgle arg0) throws java.io.IOException {
+      super();
+      tryExitrecoveredValue0: {
+try {
+         com.spire.presentation.packages.sprvva recoveredValue1 = ((com.spire.presentation.packages.sprgle)(arg0)).spr_u2500__uFEFF__u2014_();
+         com.spire.presentation.packages.spryje recoveredValue2 = com.spire.presentation.packages.spryje.spr_u2531__u201C_((java.lang.Object)(recoveredValue1));
+         this.spr_u2018_ = recoveredValue2;
+         
+         break tryExitrecoveredValue0;
+      } catch (java.lang.IllegalArgumentException recoveredValue4) {
+         com.spire.presentation.packages.sprqwd recoveredValue14 = new com.spire.presentation.packages.sprqwd((java.lang.String)((((java.lang.StringBuilder)((((java.lang.StringBuilder)((((java.lang.StringBuilder)((new java.lang.StringBuilder()))).insert((int)(0), (java.lang.String)((com.spire.presentation.packages.sprxrc.spr_u2156__u201C_((java.lang.String)(("RUSRPFRQ[\u0014MQLDPZLQ\u0005\u0014"))))))))).append((java.lang.String)((((java.lang.IllegalArgumentException)(recoveredValue4)).getMessage())))))).toString())), (java.lang.Throwable)(recoveredValue4));
+         throw recoveredValue14;
+      } catch (java.lang.ClassCastException recoveredValue15) {
+         com.spire.presentation.packages.sprqwd recoveredValue25 = new com.spire.presentation.packages.sprqwd((java.lang.String)((((java.lang.StringBuilder)((((java.lang.StringBuilder)((((java.lang.StringBuilder)((new java.lang.StringBuilder()))).insert((int)(0), (java.lang.String)((com.spire.presentation.packages.sprskea.spr_u2156__u201C_((java.lang.String)(("IzH}KiI~@;V~WkKuW~\u001e;"))))))))).append((java.lang.String)((((java.lang.ClassCastException)(recoveredValue15)).getMessage())))))).toString())), (java.lang.Throwable)(recoveredValue15));
+         throw recoveredValue25;
+      } catch (com.spire.presentation.packages.sprwue recoveredValue26) {
+         com.spire.presentation.packages.sprqwd recoveredValue36 = new com.spire.presentation.packages.sprqwd((java.lang.String)((((java.lang.StringBuilder)((((java.lang.StringBuilder)((((java.lang.StringBuilder)((new java.lang.StringBuilder()))).insert((int)(0), (java.lang.String)((com.spire.presentation.packages.sprxrc.spr_u2156__u201C_((java.lang.String)(("RUSRPFRQ[\u0014MQLDPZLQ\u0005\u0014"))))))))).append((java.lang.String)((((com.spire.presentation.packages.sprwue)(recoveredValue26)).getMessage())))))).toString())), (java.lang.Throwable)(recoveredValue26));
+         throw recoveredValue36;
+      }
+      }
+      com.spire.presentation.packages.spryje recoveredValue37 = ((com.spire.presentation.packages.sprqtd)(this)).spr_u2018_;
+      if (!(recoveredValue37 != null)) {
+         com.spire.presentation.packages.sprqwd recoveredValue41 = new com.spire.presentation.packages.sprqwd((java.lang.String)((com.spire.presentation.packages.sprskea.spr_u2156__u201C_((java.lang.String)(("IzH}KiI~@;V~WkKuW~\u001e;Jt\u0004iAhTtJhA;@zPz\u0004}KnJ\u007f"))))));
+         throw recoveredValue41;
+      }
+      return;
+   }
+
+   public sprqtd(byte[] arg0) throws java.io.IOException {
+      java.io.ByteArrayInputStream recoveredValue1 = new java.io.ByteArrayInputStream((byte[])(arg0));
+      this((java.io.InputStream)(recoveredValue1));
+      return;
+   }
 }
-

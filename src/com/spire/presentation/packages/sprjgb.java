@@ -1,7 +1,5 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
+
 
 import com.spire.presentation.packages.sprbbe;
 import com.spire.presentation.packages.sprdg;
@@ -16,79 +14,51 @@ import com.spire.presentation.packages.sprtzd;
 import java.io.ByteArrayOutputStream;
 import java.io.IOException;
 import java.io.OutputStream;
+public class sprjgb implements sprq {
+   public static final sprtzd spr_u2022_ = sprm.spr_u2520_;
+   public static final sprtzd spr_u00AE_ = sprdg.spr_u2022_;
+   private sproa spr_u00A9_;
+   public static final sprtzd spr_u2019_ = sprm.spr_u21AE_;
+   public static final sprtzd spr_u00B6_ = sprm.spr_u2528_;
+   public static final sprtzd spr_u201C_ = sprm.spr_u201C_;
+   public static final sprtzd spr_u2018_ = sprm.spr_u2513_;
+   public static final sprtzd spr_u2020_ = sprdg.spr_u224C_;
+   public static final sprtzd spr_u2026_ = sprdg.spr_u2019_;
+   public static final sprtzd spr_u203C_ = sprm.spr_u251E_;
+   private sprmke spr_u201D_;
+   public static final sprtzd spr_u2031_ = sprm.spr_u246B_;
 
-public class sprjgb
-implements sprq {
-    public static final sprtzd cfr_renamed_102;
-    public static final sprtzd cfr_renamed_93;
-    private sproa cfr_renamed_86;
-    public static final sprtzd cfr_renamed_152;
-    public static final sprtzd cfr_renamed_112;
-    public static final sprtzd cfr_renamed_119;
-    public static final sprtzd cfr_renamed_91;
-    public static final sprtzd cfr_renamed_0;
-    public static final sprtzd cfr_renamed_1;
-    public static final sprtzd cfr_renamed_2;
-    private sprmke cfr_renamed_3;
-    public static final sprtzd cfr_renamed_4;
+   public sprjgb(sprmke sprmke, sproa sproa) {
+      this.spr_u201D_ = sprmke;
+      this.spr_u00A9_ = sproa;
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprjgb(sprmke sprmke2, sproa sproa2) {
-        void arg0;
-        sprjgb sprjgb2 = this;
-        sprjgb2.cfr_renamed_3 = arg0;
-        sprjgb2.cfr_renamed_86 = sproa2;
-    }
+   @Override
+   public sprpva spr_u2023_/* $VF was: spr‣ */() throws sprqla {
+      return this.spr_u00A9_ != null ? this.spr_u2530__u2042_/* $VF was: spr┰⁂ */(this.spr_u201D_, this.spr_u00A9_) : this.spr_u2530__u2042_/* $VF was: spr┰⁂ */(this.spr_u201D_, null);
+   }
 
-    @Override
-    public sprpva cfr_renamed_31() throws sprqla {
-        if (this.cfr_renamed_86 != null) {
-            sprjgb sprjgb2 = this;
-            return sprjgb2.cfr_renamed_1590(this.cfr_renamed_3, sprjgb2.cfr_renamed_86);
-        }
-        sprjgb sprjgb3 = this;
-        return sprjgb3.cfr_renamed_1590(sprjgb3.cfr_renamed_3, null);
-    }
-
-    static {
-        cfr_renamed_0 = sprdg.cfr_renamed_287;
-        cfr_renamed_1 = sprdg.cfr_renamed_152;
-        cfr_renamed_93 = sprdg.cfr_renamed_102;
-        cfr_renamed_4 = sprm.cfr_renamed_1262;
-        cfr_renamed_112 = sprm.cfr_renamed_813;
-        cfr_renamed_91 = sprm.cfr_renamed_1480;
-        cfr_renamed_152 = sprm.cfr_renamed_805;
-        cfr_renamed_2 = sprm.cfr_renamed_613;
-        cfr_renamed_119 = sprm.cfr_renamed_119;
-        cfr_renamed_102 = sprm.cfr_renamed_1512;
-    }
-
-    /*
-     * WARNING - Removed back jump from a try to a catch block - possible behaviour change.
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    private /* synthetic */ sprpva cfr_renamed_1590(sprmke arg0, sproa arg1) throws sprqla {
-        try {
-            byte[] byArray = arg0.cfr_renamed_91();
-            if (arg1 == null) {
-                return new sprpva("PRIVATE KEY", byArray);
-            }
-        }
-        catch (IOException iOException) {
-            throw new sprqla(new StringBuilder().insert(0, sprfpf.cfr_renamed_9("v,b o'#6lbs0l!f1pbf,`-g'gbh'zbg#w#9b")).append(iOException.getMessage()).toString(), iOException);
-        }
-        {
-            ByteArrayOutputStream byteArrayOutputStream = new ByteArrayOutputStream();
-            OutputStream outputStream = arg1.cfr_renamed_1442(byteArrayOutputStream);
-            outputStream.write(arg0.cfr_renamed_91());
-            outputStream.close();
-            sprbbe sprbbe2 = new sprbbe(arg1.cfr_renamed_615(), byteArrayOutputStream.toByteArray());
-            return new sprpva("ENCRYPTED PRIVATE KEY", sprbbe2.cfr_renamed_91());
-        }
-    }
+   private com.spire.presentation.packages.sprpva spr_u2530__u2042_(com.spire.presentation.packages.sprmke arg0, com.spire.presentation.packages.sproa arg1) throws com.spire.presentation.packages.sprqla {
+      try {
+         byte[] recoveredValue0 = ((com.spire.presentation.packages.sprmke)(arg0)).spr_u2018_();
+         byte[] recoveredValue1 = recoveredValue0;
+         if (!(arg1 != null)) {
+            com.spire.presentation.packages.sprpva recoveredValue4 = new com.spire.presentation.packages.sprpva((java.lang.String)(("PRIVATE KEY")), (byte[])(recoveredValue1));
+            return (com.spire.presentation.packages.sprpva)(recoveredValue4);
+         }
+         java.io.ByteArrayOutputStream recoveredValue6 = new java.io.ByteArrayOutputStream();
+         java.io.ByteArrayOutputStream recoveredValue7 = recoveredValue6;
+         java.io.OutputStream recoveredValue8 = ((com.spire.presentation.packages.sproa)(arg1)).spr_u2440_((java.io.OutputStream)(recoveredValue7));
+         byte[] recoveredValue9 = ((com.spire.presentation.packages.sprmke)(arg0)).spr_u2018_();
+         ((java.io.OutputStream)(recoveredValue8)).write((byte[])(recoveredValue9));
+         ((java.io.OutputStream)(recoveredValue8)).close();
+         com.spire.presentation.packages.sprbbe recoveredValue13 = new com.spire.presentation.packages.sprbbe((com.spire.presentation.packages.sprije)((((com.spire.presentation.packages.sproa)(arg1)).spr_u250C_())), (byte[])((((java.io.ByteArrayOutputStream)(recoveredValue7)).toByteArray())));
+         com.spire.presentation.packages.sprbbe recoveredValue14 = recoveredValue13;
+         com.spire.presentation.packages.sprpva recoveredValue18 = new com.spire.presentation.packages.sprpva((java.lang.String)(("ENCRYPTED PRIVATE KEY")), (byte[])((((com.spire.presentation.packages.sprbbe)(recoveredValue14)).spr_u2018_())));
+         return (com.spire.presentation.packages.sprpva)(recoveredValue18);
+      } catch (java.io.IOException recoveredValue19) {
+         com.spire.presentation.packages.sprqla recoveredValue29 = new com.spire.presentation.packages.sprqla((java.lang.String)((((java.lang.StringBuilder)((((java.lang.StringBuilder)((((java.lang.StringBuilder)((new java.lang.StringBuilder()))).insert((int)(0), (java.lang.String)((com.spire.presentation.packages.sprfpf.spr_u2156__u201C_((java.lang.String)(("v,b o'#6lbs0l!f1pbf,`-g'gbh'zbg#w#9b"))))))))).append((java.lang.String)((((java.io.IOException)(recoveredValue19)).getMessage())))))).toString())), (java.lang.Throwable)(recoveredValue19));
+         throw recoveredValue29;
+      }
+   }
 }
-

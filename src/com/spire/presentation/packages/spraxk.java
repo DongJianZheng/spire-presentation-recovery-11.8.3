@@ -1,61 +1,43 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprbj;
-import com.spire.presentation.packages.sproze;
-import com.spire.presentation.packages.sprpek;
-import com.spire.presentation.packages.sprtpk;
+public final class spraxk implements sprbj {
+   private final byte[] spr_u2026_;
+   private final sprpek spr_u203C_;
+   private final sprtpk spr_u201D_;
+   private final boolean spr_u2031_;
 
-public final class spraxk
-implements sprbj {
-    private final byte[] cfr_renamed_1;
-    private final sprpek cfr_renamed_2;
-    private final sprtpk cfr_renamed_3;
-    private final boolean cfr_renamed_4;
+   public boolean spr_u258E__u233E_/* $VF was: spr▎⌾ */() {
+      return this.spr_u2031_;
+   }
 
-    public boolean cfr_renamed_9208() {
-        return this.cfr_renamed_4;
-    }
+   public sprpek spr_u2556__u233E_/* $VF was: spr╖⌾ */() {
+      return this.spr_u203C_;
+   }
 
-    public sprpek cfr_renamed_9209() {
-        return this.cfr_renamed_2;
-    }
+   public spraxk(sprtpk sprtpk, int i, byte[] abyte) {
+      this(sprtpk, i, abyte, false);
+   }
 
-    public spraxk(sprtpk arg0, int arg1, byte[] arg2) {
-        this(arg0, arg1, arg2, false);
-    }
+   public byte[] spr_u252C__uFE34_/* $VF was: spr┬︴ */() {
+      return sproze.spr_u2592__u201D_/* $VF was: spr▒” */(this.spr_u2026_);
+   }
 
-    public byte[] cfr_renamed_3339() {
-        return sproze.cfr_renamed_158(this.cfr_renamed_1);
-    }
+   public spraxk(sprtpk sprtpk, int i, byte[] abyte, boolean j) {
+      this(sprtpk, new sprpek(i), abyte, (boolean)j);
+   }
 
-    public spraxk(sprtpk arg0, int arg1, byte[] arg2, boolean arg3) {
-        this(arg0, new sprpek(arg1), arg2, arg3);
-    }
+   public sprtpk spr_u2447_/* $VF was: spr⑇ */() {
+      return this.spr_u201D_;
+   }
 
-    public sprtpk cfr_renamed_1521() {
-        return this.cfr_renamed_3;
-    }
+   public spraxk(sprtpk sprtpk, sprpek sprpek, byte[] abyte, boolean i) {
+      this.spr_u201D_ = sprtpk;
+      this.spr_u203C_ = sprpek;
+      this.spr_u2026_ = sproze.spr_u2592__u201D_/* $VF was: spr▒” */(abyte);
+      this.spr_u2031_ = (boolean)i;
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public spraxk(sprtpk sprtpk2, sprpek sprpek2, byte[] byArray, boolean bl) {
-        void arg2;
-        void arg1;
-        void arg0;
-        spraxk spraxk2 = this;
-        spraxk spraxk3 = this;
-        spraxk3.cfr_renamed_3 = arg0;
-        spraxk3.cfr_renamed_2 = arg1;
-        spraxk2.cfr_renamed_1 = sproze.cfr_renamed_158((byte[])arg2);
-        spraxk2.cfr_renamed_4 = bl;
-    }
-
-    public int cfr_renamed_9210() {
-        return this.cfr_renamed_2.cfr_renamed_9210();
-    }
+   public int spr_u00A7__u2013_/* $VF was: spr§– */() {
+      return this.spr_u203C_.spr_u00A7__u2013_/* $VF was: spr§– */();
+   }
 }
-

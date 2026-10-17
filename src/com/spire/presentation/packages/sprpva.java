@@ -1,52 +1,39 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprq;
-import com.spire.presentation.packages.sprqla;
 import java.util.ArrayList;
 import java.util.Collections;
 import java.util.List;
 
-public class sprpva
-implements sprq {
-    private List cfr_renamed_1;
-    private byte[] cfr_renamed_2;
-    private String cfr_renamed_3;
-    private static final List cfr_renamed_4 = Collections.unmodifiableList(new ArrayList());
+public class sprpva implements sprq {
+   private List spr_u2026_;
+   private byte[] spr_u203C_;
+   private String spr_u201D_;
+   private static final List spr_u2031_ = Collections.unmodifiableList(new ArrayList());
 
-    public byte[] cfr_renamed_480() {
-        return this.cfr_renamed_2;
-    }
+   public byte[] spr_uFE34__uFEFF__u2014_/* $VF was: spr︴﻿— */() {
+      return this.spr_u203C_;
+   }
 
-    @Override
-    public sprpva cfr_renamed_31() throws sprqla {
-        return this;
-    }
+   @Override
+   public sprpva spr_u2023_/* $VF was: spr‣ */() throws sprqla {
+      return this;
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprpva(String string, List list, byte[] byArray) {
-        void arg1;
-        void arg0;
-        sprpva sprpva2 = this;
-        this.cfr_renamed_3 = arg0;
-        sprpva2.cfr_renamed_1 = Collections.unmodifiableList(arg1);
-        sprpva2.cfr_renamed_2 = byArray;
-    }
+   public sprpva(String s, List list, byte[] abyte) {
+      this.spr_u201D_ = s;
+      this.spr_u2026_ = Collections.unmodifiableList(list);
+      this.spr_u203C_ = abyte;
+   }
 
-    public sprpva(String arg0, byte[] arg1) {
-        this(arg0, cfr_renamed_4, arg1);
-    }
+   public sprpva(String s, byte[] abyte) {
+      this(s, spr_u2031_, abyte);
+   }
 
-    public String cfr_renamed_324() {
-        return this.cfr_renamed_3;
-    }
+   public String spr_u2583_/* $VF was: spr▃ */() {
+      return this.spr_u201D_;
+   }
 
-    public List cfr_renamed_479() {
-        return this.cfr_renamed_1;
-    }
+   public List spr_u2540__u201D_/* $VF was: spr╀” */() {
+      return this.spr_u2026_;
+   }
 }
-

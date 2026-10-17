@@ -1,36 +1,26 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
 import java.util.Date;
 
 public class sprosb {
-    public int cfr_renamed_1;
-    public static final int cfr_renamed_2 = 12;
-    public static final int cfr_renamed_3 = 11;
-    public Date cfr_renamed_4;
+   public int spr_u2026_ = 11;
+   public static final int spr_u203C_ = 12;
+   public static final int spr_u201D_ = 11;
+   public Date spr_u2031_ = null;
 
-    public void cfr_renamed_2333(Date arg0) {
-        this.cfr_renamed_4 = arg0;
-    }
+   public void spr_u222B__u2030_/* $VF was: spr∫‰ */(Date date) {
+      this.spr_u2031_ = date;
+   }
 
-    public Date cfr_renamed_2139() {
-        return this.cfr_renamed_4;
-    }
+   public Date spr_u2504__u2030_/* $VF was: spr┄‰ */() {
+      return this.spr_u2031_;
+   }
 
-    public void cfr_renamed_2164(int arg0) {
-        this.cfr_renamed_1 = arg0;
-    }
+   public void spr_u322B__u20E1__u2030_/* $VF was: spr㈫⃡‰ */(int i) {
+      this.spr_u2026_ = i;
+   }
 
-    public int cfr_renamed_2161() {
-        return this.cfr_renamed_1;
-    }
-
-    public sprosb() {
-        sprosb sprosb2 = this;
-        sprosb2.cfr_renamed_1 = 11;
-        sprosb2.cfr_renamed_4 = null;
-    }
+   public int spr_u250C__u2030_/* $VF was: spr┌‰ */() {
+      return this.spr_u2026_;
+   }
 }
-

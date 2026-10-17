@@ -1,37 +1,19 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprch;
-import com.spire.presentation.packages.sprgi;
-import com.spire.presentation.packages.sprhtd;
-import com.spire.presentation.packages.sprije;
-import com.spire.presentation.packages.sprixd;
-import com.spire.presentation.packages.sprkne;
-import com.spire.presentation.packages.sprle;
-import com.spire.presentation.packages.sprlh;
-import com.spire.presentation.packages.sprlqd;
-import com.spire.presentation.packages.sprurd;
-import com.spire.presentation.packages.sprxne;
 import java.io.IOException;
 
-public class sprxyd
-extends sprurd {
-    private sprxne cfr_renamed_4;
+public class sprxyd extends sprurd {
+   private sprxne spr_u2031_;
 
-    public sprxyd(sprxne sprxne2, sprije sprije2, sprch sprch2, sprgi sprgi2) {
-        super(sprxne2.cfr_renamed_4000(), sprije2, sprch2, sprgi2);
-        this.cfr_renamed_4 = sprxne2;
-        sprkne sprkne2 = this.cfr_renamed_4.cfr_renamed_4036();
-        sprxyd sprxyd2 = this;
-        sprxyd2.cfr_renamed_0 = new sprhtd(sprkne2.cfr_renamed_327().cfr_renamed_186());
-    }
+   public sprxyd(sprxne sprxne, sprije sprije, sprch sprch, sprgi sprgi) {
+      super(sprxne.spr_u2586__u21A0_/* $VF was: spr▆↠ */(), sprije, sprch, sprgi);
+      this.spr_u2031_ = sprxne;
+      sprkne sprkne = sprxne.spr_u2541__u222B_/* $VF was: spr╁∫ */();
+      this.spr_u2020_ = new sprhtd(sprkne.spr_u2589__u201C_/* $VF was: spr▉“ */().spr_u222D__u21C6_/* $VF was: spr∭⇆ */());
+   }
 
-    @Override
-    public sprixd cfr_renamed_3999(sprlh arg0) throws sprlqd, IOException {
-        sprxyd sprxyd2 = this;
-        return ((sprle)arg0).cfr_renamed_3244(sprxyd2.cfr_renamed_3, sprxyd2.cfr_renamed_1, this.cfr_renamed_4.cfr_renamed_4010().cfr_renamed_186());
-    }
+   @Override
+   public sprixd spr_u2518__u21A0_/* $VF was: spr┘↠ */(sprlh sprlh) throws sprlqd, IOException {
+      return ((sprle)sprlh).spr_u2584_/* $VF was: spr▄ */(this.spr_u201D_, this.spr_u2026_, this.spr_u2031_.spr_u3180__u21C6_/* $VF was: sprㆀ⇆ */().spr_u222D__u21C6_/* $VF was: spr∭⇆ */());
+   }
 }
-

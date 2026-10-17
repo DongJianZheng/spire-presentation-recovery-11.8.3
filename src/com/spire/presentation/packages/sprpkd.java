@@ -1,279 +1,421 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.spraed;
-import com.spire.presentation.packages.sprakd;
-import com.spire.presentation.packages.sprh;
-import com.spire.presentation.packages.sprjkd;
-import com.spire.presentation.packages.sprpdd;
-import com.spire.presentation.packages.sprpjd;
-import com.spire.presentation.packages.sprsfy;
-import com.spire.presentation.packages.sprt;
-import com.spire.presentation.packages.spruyda;
-import com.spire.presentation.packages.sprzra;
 import java.math.BigInteger;
 import java.util.Vector;
 
-public class sprpkd
-implements sprh {
-    private static BigInteger cfr_renamed_91;
-    private static BigInteger cfr_renamed_0;
-    private boolean cfr_renamed_1;
-    private boolean cfr_renamed_2;
-    private sprakd cfr_renamed_3;
-    private Vector[] cfr_renamed_4;
+public class sprpkd implements sprh {
+   private static BigInteger spr_u2018_ = BigInteger.valueOf(1L);
+   private static BigInteger spr_u2020_ = BigInteger.valueOf(0L);
+   private boolean spr_u2026_;
+   private boolean spr_u203C_;
+   private sprakd spr_u201D_;
+   private Vector[] spr_u2031_ = null;
 
-    @Override
-    public byte[] cfr_renamed_1337(byte[] arg0, int arg1, int arg2) throws sprpjd {
-        int n;
-        byte[] byArray;
-        if (this.cfr_renamed_3 == null) {
-            throw new IllegalStateException(sprsfy.cfr_renamed_9("\t\u0014$\u0016&\u0016/\u0010\u0014\u0001\"\u0007)U\"\u001b \u001c)\u0010g\u001b(\u0001g\u001c)\u001c3\u001c&\u0019.\u0006\"\u0011"));
-        }
-        if (arg2 > this.cfr_renamed_1344() + 1) {
-            throw new sprjkd(spruyda.cfr_renamed_9("aAxZ|\u000f|@g\u000fdNzHm\u000fn@z\u000fFNkLiL`J%||JzA(La_`Jz\u0001\u0002"));
-        }
-        if (!this.cfr_renamed_1 && arg2 < this.cfr_renamed_1344()) {
-            throw new sprpjd(sprsfy.cfr_renamed_9("\u0005\u0019(\u0016,9\"\u001b \u0001/U#\u001a\"\u0006g\u001b(\u0001g\u0018&\u0001$\u001dg\u0018(\u00112\u00192\u0006g\u0013(\u0007g;&\u0016$\u0014$\u001d\"X\u0014\u0001\"\u0007)U$\u001c7\u001d\"\u0007i\u007f"));
-        }
-        if (arg1 != 0 || arg2 != arg0.length) {
-            byArray = new byte[arg2];
-            System.arraycopy(arg0, arg1, byArray, 0, arg2);
-        } else {
-            byArray = arg0;
-        }
-        BigInteger bigInteger = new BigInteger(1, byArray);
-        if (this.cfr_renamed_2) {
-            System.out.println(new StringBuilder().insert(0, spruyda.cfr_renamed_9("aAxZ|\u000fi\\(maHAA|JoJz\u0015(")).append(bigInteger).toString());
-        }
-        if (this.cfr_renamed_1) {
-            byte[] byArray2 = this.cfr_renamed_3646(bigInteger);
-            return byArray2;
-        }
-        Vector<BigInteger> vector = new Vector<BigInteger>();
-        sprpdd sprpdd2 = (sprpdd)this.cfr_renamed_3;
-        Vector vector2 = sprpdd2.cfr_renamed_3346();
-        int n2 = n = 0;
-        while (n2 < vector2.size()) {
-            BigInteger bigInteger2 = bigInteger.modPow(sprpdd2.cfr_renamed_3347().divide((BigInteger)vector2.elementAt(n)), sprpdd2.cfr_renamed_2295());
-            sprpkd sprpkd2 = this;
-            Vector vector3 = sprpkd2.cfr_renamed_4[n];
-            if (sprpkd2.cfr_renamed_4[n].size() != ((BigInteger)vector2.elementAt(n)).intValue()) {
-                if (this.cfr_renamed_2) {
-                    System.out.println(new StringBuilder().insert(0, sprsfy.cfr_renamed_9("%5\u001c*\u0010g\u001c4U")).append(vector2.elementAt(n)).append(spruyda.cfr_renamed_9("\u0003(Cg@cZx\u000f|NjCm\u000f`N{\u000f{FrJ(")).append(vector3.size()).toString());
-                }
-                throw new sprpjd(new StringBuilder().insert(0, sprsfy.cfr_renamed_9("\u0002\u00075\u001a5U.\u001bg\u0019(\u001a,\u00007U\u0006\u00075\u0014>U!\u001a5U")).append(((BigInteger)vector2.elementAt(n)).intValue()).append(spruyda.cfr_renamed_9("\u0015(|aUm\u000feF{Bi[kG&\u000fMWxJk[mK(nz]iVDF{[(Xa[`\u000fdJfH|G(")).append(((BigInteger)vector2.elementAt(n)).intValue()).append(sprsfy.cfr_renamed_9("U%\u00003U!\u001a2\u001b#U\u0006\u00075\u0014>9.\u00063U(\u0013g\u0019\"\u001b \u0001/U")).append(this.cfr_renamed_4[n].size()).toString());
+   @Override
+   public byte[] spr_u250A_/* $VF was: spr┊ */(byte[] abyte, int i, int j) throws sprpjd {
+      if (this.spr_u201D_ == null) {
+         throw new IllegalStateException(
+            sprsfy.spr_u2156__u201C_/* $VF was: spr⅖“ */(
+               "\t\u0014$\u0016&\u0016/\u0010\u0014\u0001\"\u0007)U\"\u001b \u001c)\u0010g\u001b(\u0001g\u001c)\u001c3\u001c&\u0019.\u0006\"\u0011"
+            )
+         );
+      }
+
+      if (j > this.spr_u2507_/* $VF was: spr┇ */() + 1) {
+         throw new sprjkd(spruyda.spr_u2156__u201C_/* $VF was: spr⅖“ */("aAxZ|\u000f|@g\u000fdNzHm\u000fn@z\u000fFNkLiL`J%||JzA(La_`Jz\u0001\u0002"));
+      }
+
+      if (!this.spr_u2026_ && j < this.spr_u2507_/* $VF was: spr┇ */()) {
+         throw new sprpjd(
+            sprsfy.spr_u2156__u201C_/* $VF was: spr⅖“ */(
+               "\u0005\u0019(\u0016,9\"\u001b \u0001/U#\u001a\"\u0006g\u001b(\u0001g\u0018&\u0001$\u001dg\u0018(\u00112\u00192\u0006g\u0013(\u0007g;&\u0016$\u0014$\u001d\"X\u0014\u0001\"\u0007)U$\u001c7\u001d\"\u0007i\u007f"
+            )
+         );
+      }
+
+      byte[] abyte1;
+      if (i == 0 && j == abyte.length) {
+         abyte1 = abyte;
+      } else {
+         byte[] abyte2 = new byte[j];
+         boolean flag = true;
+         abyte1 = abyte2;
+         System.arraycopy(abyte, i, abyte1, 0, j);
+      }
+
+      BigInteger biginteger = new BigInteger(1, abyte1);
+      if (this.spr_u203C_) {
+         System.out.println(new StringBuilder().insert(0, spruyda.spr_u2156__u201C_/* $VF was: spr⅖“ */("aAxZ|\u000fi\\(maHAA|JoJz\u0015(")).append(biginteger).toString());
+      }
+
+      if (this.spr_u2026_) {
+         return this.spr_u251B__uFE3C_/* $VF was: spr┛︼ */(biginteger);
+      }
+
+      Vector vector = new Vector();
+      sprpdd sprpdd;
+      Vector vector1 = (sprpdd = (sprpdd)this.spr_u201D_).spr_u25A7__uFE34_/* $VF was: spr▧︴ */();
+
+      int k;
+      for (int j1 = k = 0; j1 < vector1.size(); j1 = k) {
+         BigInteger biginteger1 = biginteger.modPow(
+            sprpdd.spr_u2518__uFE34_/* $VF was: spr┘︴ */().divide((BigInteger)vector1.elementAt(k)), sprpdd.spr_u2542__uFE3B_/* $VF was: spr╂︻ */()
+         );
+         Vector vector2 = this.spr_u2031_[k];
+         if (this.spr_u2031_[k].size() != ((BigInteger)vector1.elementAt(k)).intValue()) {
+            if (this.spr_u203C_) {
+               System.out
+                  .println(
+                     new StringBuilder()
+                        .insert(0, sprsfy.spr_u2156__u201C_/* $VF was: spr⅖“ */("%5\u001c*\u0010g\u001c4U"))
+                        .append(vector1.elementAt(k))
+                        .append(spruyda.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u0003(Cg@cZx\u000f|NjCm\u000f`N{\u000f{FrJ("))
+                        .append(vector2.size())
+                        .toString()
+                  );
             }
-            int n3 = vector3.indexOf(bigInteger2);
-            if (n3 == -1) {
-                if (this.cfr_renamed_2) {
-                    int n4;
-                    System.out.println(new StringBuilder().insert(0, spruyda.cfr_renamed_9("nk[}Nd\u000fx]aBm\u000fa\\(")).append(vector2.elementAt(n)).toString());
-                    System.out.println(new StringBuilder().insert(0, sprsfy.cfr_renamed_9("1\"\u00165\f7\u0001\"\u0011g\u0003&\u00192\u0010g\u001c4U")).append(bigInteger2).toString());
-                    System.out.println(new StringBuilder().insert(0, spruyda.cfr_renamed_9("D@gD}_DF{[(Ig](")).append(vector2.elementAt(n)).append(sprsfy.cfr_renamed_9("U0\u001c3\u001dg\u0006.\u000f\"U")).append(this.cfr_renamed_4[n].size()).append(spruyda.cfr_renamed_9("(F{\u0015(")).toString());
-                    int n5 = n4 = 0;
-                    while (n5 < this.cfr_renamed_4[n].size()) {
-                        System.out.println(this.cfr_renamed_4[n].elementAt(n4++));
-                        n5 = n4;
-                    }
-                }
-                throw new sprpjd(sprsfy.cfr_renamed_9("9(\u001a,\u00007U!\u0014.\u0019\"\u0011"));
+
+            throw new sprpjd(
+               new StringBuilder()
+                  .insert(0, sprsfy.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u0002\u00075\u001a5U.\u001bg\u0019(\u001a,\u00007U\u0006\u00075\u0014>U!\u001a5U"))
+                  .append(((BigInteger)vector1.elementAt(k)).intValue())
+                  .append(spruyda.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u0015(|aUm\u000feF{Bi[kG&\u000fMWxJk[mK(nz]iVDF{[(Xa[`\u000fdJfH|G("))
+                  .append(((BigInteger)vector1.elementAt(k)).intValue())
+                  .append(sprsfy.spr_u2156__u201C_/* $VF was: spr⅖“ */("U%\u00003U!\u001a2\u001b#U\u0006\u00075\u0014>9.\u00063U(\u0013g\u0019\"\u001b \u0001/U"))
+                  .append(this.spr_u2031_[k].size())
+                  .toString()
+            );
+         }
+
+         int l;
+         if ((l = vector2.indexOf(biginteger1)) == -1) {
+            if (this.spr_u203C_) {
+               System.out
+                  .println(
+                     new StringBuilder().insert(0, spruyda.spr_u2156__u201C_/* $VF was: spr⅖“ */("nk[}Nd\u000fx]aBm\u000fa\\(")).append(vector1.elementAt(k)).toString()
+                  );
+               System.out
+                  .println(
+                     new StringBuilder()
+                        .insert(0, sprsfy.spr_u2156__u201C_/* $VF was: spr⅖“ */("1\"\u00165\f7\u0001\"\u0011g\u0003&\u00192\u0010g\u001c4U"))
+                        .append(biginteger1)
+                        .toString()
+                  );
+               System.out
+                  .println(
+                     new StringBuilder()
+                        .insert(0, spruyda.spr_u2156__u201C_/* $VF was: spr⅖“ */("D@gD}_DF{[(Ig]("))
+                        .append(vector1.elementAt(k))
+                        .append(sprsfy.spr_u2156__u201C_/* $VF was: spr⅖“ */("U0\u001c3\u001dg\u0006.\u000f\"U"))
+                        .append(this.spr_u2031_[k].size())
+                        .append(spruyda.spr_u2156__u201C_/* $VF was: spr⅖“ */("(F{\u0015("))
+                        .toString()
+                  );
+
+               int i1;
+               for (int k1 = i1 = 0; k1 < this.spr_u2031_[k].size(); k1 = i1) {
+                  System.out.println(this.spr_u2031_[k].elementAt(i1++));
+               }
             }
-            vector.addElement(BigInteger.valueOf(n3));
-            n2 = ++n;
-        }
-        BigInteger bigInteger3 = sprpkd.cfr_renamed_3647(vector, vector2);
-        byte[] byArray3 = bigInteger3.toByteArray();
-        return byArray3;
-    }
 
-    public void cfr_renamed_3648(boolean arg0) {
-        this.cfr_renamed_2 = arg0;
-    }
+            throw new sprpjd(sprsfy.spr_u2156__u201C_/* $VF was: spr⅖“ */("9(\u001a,\u00007U!\u0014.\u0019\"\u0011"));
+         }
 
-    static {
-        cfr_renamed_0 = BigInteger.valueOf(0L);
-        cfr_renamed_91 = BigInteger.valueOf(1L);
-    }
+         k++;
+         vector.addElement(BigInteger.valueOf(l));
+      }
 
-    public byte[] cfr_renamed_3646(BigInteger arg0) {
-        sprpkd sprpkd2 = this;
-        byte[] byArray = sprpkd2.cfr_renamed_3.cfr_renamed_2295().toByteArray();
-        sprzra.cfr_renamed_492(byArray, (byte)0);
-        byte[] byArray2 = sprpkd2.cfr_renamed_3.cfr_renamed_1145().modPow(arg0, this.cfr_renamed_3.cfr_renamed_2295()).toByteArray();
-        System.arraycopy(byArray2, 0, byArray, byArray.length - byArray2.length, byArray2.length);
-        if (this.cfr_renamed_2) {
-            System.out.println(new StringBuilder().insert(0, spruyda.cfr_renamed_9("MAk]q_|Jl\u000f~NdZm\u000fa\\2\u000f(")).append(new BigInteger(byArray)).toString());
-        }
-        return byArray;
-    }
+      return spr_u2547__uFE3C_/* $VF was: spr╇︼ */(vector, vector1).toByteArray();
+   }
 
-    public sprpkd() {
-        sprpkd sprpkd2 = this;
-        sprpkd2.cfr_renamed_4 = null;
-        sprpkd2.cfr_renamed_2 = false;
-    }
+   public void spr_u2031__uFE3C_/* $VF was: spr‱︼ */(boolean i) {
+      this.spr_u203C_ = (boolean)i;
+   }
 
-    public byte[] cfr_renamed_3649(byte[] arg0) throws sprpjd {
-        if (this.cfr_renamed_2) {
-            System.out.println();
-        }
-        if (arg0.length > this.cfr_renamed_1344()) {
-            byte[] byArray;
-            sprpkd sprpkd2 = this;
-            int n = sprpkd2.cfr_renamed_1344();
-            int n2 = sprpkd2.cfr_renamed_1339();
-            if (sprpkd2.cfr_renamed_2) {
-                System.out.println(new StringBuilder().insert(0, sprsfy.cfr_renamed_9("<)\u00052\u0001g\u0017+\u001a$\u001e4\u001c=\u0010g\u001c4OgU")).append(n).append(spruyda.cfr_renamed_9("\u000fjV|J{")).toString());
-                System.out.println(new StringBuilder().insert(0, sprsfy.cfr_renamed_9(":2\u00017\u00003U%\u0019(\u0016,\u0006.\u000f\"U.\u0006}U")).append(n2).append(spruyda.cfr_renamed_9("\u000fjV|J{")).toString());
-                System.out.println(new StringBuilder().insert(0, sprsfy.cfr_renamed_9("1&\u0001&U/\u00144U+\u0010)\u00123\u001d}[i[iU")).append(arg0.length).append(spruyda.cfr_renamed_9("\u000fjV|J{")).toString());
+   public byte[] spr_u251B__uFE3C_/* $VF was: spr┛︼ */(BigInteger biginteger) {
+      byte[] abyte;
+      sprzra.spr_u21C7__u2021_/* $VF was: spr⇇‡ */(abyte = this.spr_u201D_.spr_u2542__uFE3B_/* $VF was: spr╂︻ */().toByteArray(), (byte)0);
+      byte[] abyte1;
+      System.arraycopy(
+         abyte1 = this.spr_u201D_.spr_u2584__u2020_/* $VF was: spr▄† */().modPow(biginteger, this.spr_u201D_.spr_u2542__uFE3B_/* $VF was: spr╂︻ */()).toByteArray(),
+         0,
+         abyte,
+         abyte.length - abyte1.length,
+         abyte1.length
+      );
+      if (this.spr_u203C_) {
+         System.out
+            .println(
+               new StringBuilder()
+                  .insert(0, spruyda.spr_u2156__u201C_/* $VF was: spr⅖“ */("MAk]q_|Jl\u000f~NdZm\u000fa\\2\u000f("))
+                  .append(new BigInteger(abyte))
+                  .toString()
+            );
+      }
+
+      return abyte;
+   }
+
+   public sprpkd() {
+      this.spr_u203C_ = false;
+   }
+
+   public byte[] spr_u258F__uFE3C_/* $VF was: spr▏︼ */(byte[] abyte) throws sprpjd {
+      if (this.spr_u203C_) {
+         System.out.println();
+      }
+
+      if (abyte.length > this.spr_u2507_/* $VF was: spr┇ */()) {
+         int i = this.spr_u2507_/* $VF was: spr┇ */();
+         int j = this.spr_u2502_/* $VF was: spr│ */();
+         if (this.spr_u203C_) {
+            System.out
+               .println(
+                  new StringBuilder()
+                     .insert(0, sprsfy.spr_u2156__u201C_/* $VF was: spr⅖“ */("<)\u00052\u0001g\u0017+\u001a$\u001e4\u001c=\u0010g\u001c4OgU"))
+                     .append(i)
+                     .append(spruyda.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u000fjV|J{"))
+                     .toString()
+               );
+            System.out
+               .println(
+                  new StringBuilder()
+                     .insert(0, sprsfy.spr_u2156__u201C_/* $VF was: spr⅖“ */(":2\u00017\u00003U%\u0019(\u0016,\u0006.\u000f\"U.\u0006}U"))
+                     .append(j)
+                     .append(spruyda.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u000fjV|J{"))
+                     .toString()
+               );
+            System.out
+               .println(
+                  new StringBuilder()
+                     .insert(0, sprsfy.spr_u2156__u201C_/* $VF was: spr⅖“ */("1&\u0001&U/\u00144U+\u0010)\u00123\u001d}[i[iU"))
+                     .append(abyte.length)
+                     .append(spruyda.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u000fjV|J{"))
+                     .toString()
+               );
+         }
+
+         int k = 0;
+         int l = 0;
+         byte[] abyte4 = new byte[(abyte.length / i + 1) * j];
+         boolean flag = true;
+         byte[] abyte1 = abyte4;
+
+         while (k < abyte.length) {
+            byte[] abyte2;
+            sprpkd sprpkd;
+            if (k + i < abyte.length) {
+               sprpkd = this;
+               abyte2 = this.spr_u250A_/* $VF was: spr┊ */(abyte, k, i);
+               k += i;
+            } else {
+               abyte2 = this.spr_u250A_/* $VF was: spr┊ */(abyte, k, abyte.length - k);
+               k += abyte.length - k;
+               sprpkd = this;
             }
-            int n3 = 0;
-            int n4 = 0;
-            byte[] byArray2 = new byte[(arg0.length / n + 1) * n2];
-            while (n3 < arg0.length) {
-                sprpkd sprpkd3;
-                if (n3 + n < arg0.length) {
-                    sprpkd sprpkd4 = this;
-                    sprpkd3 = sprpkd4;
-                    byArray = sprpkd4.cfr_renamed_1337(arg0, n3, n);
-                    n3 += n;
-                } else {
-                    byArray = this.cfr_renamed_1337(arg0, n3, arg0.length - n3);
-                    n3 += arg0.length - n3;
-                    sprpkd3 = this;
-                }
-                if (sprpkd3.cfr_renamed_2) {
-                    System.out.println(new StringBuilder().insert(0, sprsfy.cfr_renamed_9("\u001b\"\u0002g\u0011&\u0001&\u0005(\u0006g\u001c4U")).append(n3).toString());
-                }
-                if (byArray != null) {
-                    System.arraycopy(byArray, 0, byArray2, n4, byArray.length);
-                    n4 += byArray.length;
-                    continue;
-                }
-                if (this.cfr_renamed_2) {
-                    System.out.println(spruyda.cfr_renamed_9("La_`Jz\u000fzJ|ZzAmK(A}Cd"));
-                }
-                throw new sprpjd(sprsfy.cfr_renamed_9("$\u001c7\u001d\"\u0007g\u0007\"\u00012\u0007)\u0010#U)\u0000+\u0019"));
-            }
-            byArray = new byte[n4];
-            System.arraycopy(byArray2, 0, byArray, 0, n4);
-            if (this.cfr_renamed_2) {
-                System.out.println(new StringBuilder().insert(0, spruyda.cfr_renamed_9("]m[}]fFfH(")).append(byArray.length).append(sprsfy.cfr_renamed_9("g\u0017>\u0001\"\u0006")).toString());
-            }
-            return byArray;
-        }
-        if (this.cfr_renamed_2) {
-            System.out.println(spruyda.cfr_renamed_9("Ki[i\u000f{FrJ(F{\u000fdJ{\\([`Jf\u000faAxZ|\u000fjCgLc\u000f{FrJ$\u000fx]gLm\\{FfH(Ka]mL|Cq"));
-        }
-        return this.cfr_renamed_1337(arg0, 0, arg0.length);
-    }
 
-    @Override
-    public int cfr_renamed_1344() {
-        if (this.cfr_renamed_1) {
-            return (this.cfr_renamed_3.cfr_renamed_3348() + 7) / 8 - 1;
-        }
-        return this.cfr_renamed_3.cfr_renamed_2295().toByteArray().length;
-    }
-
-    /*
-     * WARNING - void declaration
-     */
-    @Override
-    public void cfr_renamed_1217(boolean bl, sprt sprt2) {
-        sprt arg1;
-        void arg0;
-        this.cfr_renamed_1 = arg0;
-        if (sprt2 instanceof spraed) {
-            arg1 = ((spraed)arg1).cfr_renamed_284();
-        }
-        this.cfr_renamed_3 = (sprakd)arg1;
-        if (!this.cfr_renamed_1) {
-            int n;
-            if (this.cfr_renamed_2) {
-                System.out.println(sprsfy.cfr_renamed_9("6(\u001b4\u00015\u0000$\u0001.\u001b U+\u001a(\u001e2\u0005g45\u0007&\f"));
+            if (sprpkd.spr_u203C_) {
+               System.out
+                  .println(
+                     new StringBuilder()
+                        .insert(0, sprsfy.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u001b\"\u0002g\u0011&\u0001&\u0005(\u0006g\u001c4U"))
+                        .append(k)
+                        .toString()
+                  );
             }
-            sprpdd sprpdd2 = (sprpdd)this.cfr_renamed_3;
-            Vector vector = sprpdd2.cfr_renamed_3346();
-            this.cfr_renamed_4 = new Vector[vector.size()];
-            int n2 = n = 0;
-            while (n2 < vector.size()) {
-                int n3;
-                BigInteger bigInteger = (BigInteger)vector.elementAt(n);
-                int n4 = bigInteger.intValue();
-                sprpkd sprpkd2 = this;
-                sprpkd2.cfr_renamed_4[n] = new Vector();
-                sprpkd2.cfr_renamed_4[n].addElement(cfr_renamed_91);
-                if (sprpkd2.cfr_renamed_2) {
-                    System.out.println(new StringBuilder().insert(0, spruyda.cfr_renamed_9("lgA{[zZk[aAo\u000fd@gD}_(nz]iVDF{[(Ig](")).append(n4).toString());
-                }
-                BigInteger bigInteger2 = cfr_renamed_0;
-                int n5 = n3 = 1;
-                while (n5 < n4) {
-                    bigInteger2 = bigInteger2.add(sprpdd2.cfr_renamed_3347());
-                    BigInteger bigInteger3 = bigInteger2.divide(bigInteger);
-                    this.cfr_renamed_4[n].addElement(sprpdd2.cfr_renamed_1145().modPow(bigInteger3, sprpdd2.cfr_renamed_2295()));
-                    n5 = ++n3;
-                }
-                n2 = ++n;
+
+            if (abyte2 == null) {
+               if (this.spr_u203C_) {
+                  System.out.println(spruyda.spr_u2156__u201C_/* $VF was: spr⅖“ */("La_`Jz\u000fzJ|ZzAmK(A}Cd"));
+               }
+
+               throw new sprpjd(sprsfy.spr_u2156__u201C_/* $VF was: spr⅖“ */("$\u001c7\u001d\"\u0007g\u0007\"\u00012\u0007)\u0010#U)\u0000+\u0019"));
             }
-        }
-    }
 
-    public byte[] cfr_renamed_3650(byte[] arg0, byte[] arg1) throws sprpjd {
-        if (this.cfr_renamed_1) {
-            if (arg0.length > this.cfr_renamed_1339() || arg1.length > this.cfr_renamed_1339()) {
-                throw new sprpjd(sprsfy.cfr_renamed_9("7+\u001a$\u001e\u000b\u0010)\u00123\u001dg\u0001(\u001ag\u0019&\u0007 \u0010g\u0013(\u0007g\u0006.\u00187\u0019\"U&\u0011#\u001c3\u001c(\u001bi\u007f"));
+            System.arraycopy(abyte2, 0, abyte1, l, abyte2.length);
+            l += abyte2.length;
+         }
+
+         abyte4 = new byte[l];
+         flag = true;
+         byte[] abyte3 = abyte4;
+         System.arraycopy(abyte1, 0, abyte3, 0, l);
+         if (this.spr_u203C_) {
+            System.out
+               .println(
+                  new StringBuilder()
+                     .insert(0, spruyda.spr_u2156__u201C_/* $VF was: spr⅖“ */("]m[}]fFfH("))
+                     .append(abyte3.length)
+                     .append(sprsfy.spr_u2156__u201C_/* $VF was: spr⅖“ */("g\u0017>\u0001\"\u0006"))
+                     .toString()
+               );
+         }
+
+         return abyte3;
+      } else {
+         if (this.spr_u203C_) {
+            System.out
+               .println(spruyda.spr_u2156__u201C_/* $VF was: spr⅖“ */("Ki[i\u000f{FrJ(F{\u000fdJ{\\([`Jf\u000faAxZ|\u000fjCgLc\u000f{FrJ$\u000fx]gLm\\{FfH(Ka]mL|Cq"));
+         }
+
+         return this.spr_u250A_/* $VF was: spr┊ */(abyte, 0, abyte.length);
+      }
+   }
+
+   @Override
+   public int spr_u2507_/* $VF was: spr┇ */() {
+      return this.spr_u2026_ ? (this.spr_u201D_.spr_u2326__uFE3B_/* $VF was: spr⌦︻ */() + 7) / 8 - 1 : this.spr_u201D_.spr_u2542__uFE3B_/* $VF was: spr╂︻ */().toByteArray().length;
+   }
+
+   @Override
+   public void spr_u2510_/* $VF was: spr┐ */(boolean i, sprt sprt) {
+      this.spr_u2026_ = (boolean)i;
+      if (sprt instanceof spraed) {
+         sprt = ((spraed)sprt).spr_u25D1_/* $VF was: spr◑ */();
+      }
+
+      this.spr_u201D_ = (sprakd)sprt;
+      if (!this.spr_u2026_) {
+         if (this.spr_u203C_) {
+            System.out.println(sprsfy.spr_u2156__u201C_/* $VF was: spr⅖“ */("6(\u001b4\u00015\u0000$\u0001.\u001b U+\u001a(\u001e2\u0005g45\u0007&\f"));
+         }
+
+         sprpdd sprpdd;
+         Vector vector = (sprpdd = (sprpdd)this.spr_u201D_).spr_u25A7__uFE34_/* $VF was: spr▧︴ */();
+         Vector[] avector = new Vector[vector.size()];
+         boolean flag = true;
+         this.spr_u2031_ = avector;
+
+         int j;
+         for (int j1 = j = 0; j1 < vector.size(); j1 = ++j) {
+            BigInteger biginteger;
+            int k = (biginteger = (BigInteger)vector.elementAt(j)).intValue();
+            this.spr_u2031_[j] = new Vector();
+            this.spr_u2031_[j].addElement(spr_u2018_);
+            if (this.spr_u203C_) {
+               System.out
+                  .println(new StringBuilder().insert(0, spruyda.spr_u2156__u201C_/* $VF was: spr⅖“ */("lgA{[zZk[aAo\u000fd@gD}_(nz]iVDF{[(Ig](")).append(k).toString());
             }
-        } else if (arg0.length > this.cfr_renamed_1344() || arg1.length > this.cfr_renamed_1344()) {
-            throw new sprpjd(spruyda.cfr_renamed_9("JCgLccmAo[`\u000f|@g\u000fdNzHm\u000fn@z\u000f{Fe_dJ(NlKa[a@f\u0001\u0002"));
-        }
-        BigInteger bigInteger = new BigInteger(1, arg0);
-        BigInteger bigInteger2 = new BigInteger(1, arg1);
-        BigInteger bigInteger3 = bigInteger.multiply(bigInteger2);
-        bigInteger3 = bigInteger3.mod(this.cfr_renamed_3.cfr_renamed_2295());
-        if (this.cfr_renamed_2) {
-            System.out.println(new StringBuilder().insert(0, sprsfy.cfr_renamed_9("$]*DnU&\u0006g7.\u0012\u000e\u001b3\u0010 \u00105Oi[i[i[iU")).append(bigInteger).toString());
-            System.out.println(new StringBuilder().insert(0, spruyda.cfr_renamed_9("L B:\u0006(N{\u000fJFoff[mHm]2\u0001&\u0001&\u0001&\u0001(")).append(bigInteger2).toString());
-            System.out.println(new StringBuilder().insert(0, sprsfy.cfr_renamed_9("$]*Dn_$]*GnP)UzU$]*Dl\u0018u\\b\u001b}U")).append(bigInteger3).toString());
-        }
-        byte[] byArray = this.cfr_renamed_3.cfr_renamed_2295().toByteArray();
-        sprzra.cfr_renamed_492(byArray, (byte)0);
-        System.arraycopy(bigInteger3.toByteArray(), 0, byArray, byArray.length - bigInteger3.toByteArray().length, bigInteger3.toByteArray().length);
-        return byArray;
-    }
 
-    private static /* synthetic */ BigInteger cfr_renamed_3647(Vector arg0, Vector arg1) {
-        int n;
-        BigInteger bigInteger = cfr_renamed_0;
-        BigInteger bigInteger2 = cfr_renamed_91;
-        int n2 = n = 0;
-        while (n2 < arg1.size()) {
-            Object e = arg1.elementAt(n);
-            bigInteger2 = bigInteger2.multiply((BigInteger)e);
-            n2 = ++n;
-        }
-        int n3 = n = 0;
-        while (n3 < arg1.size()) {
-            BigInteger bigInteger3 = (BigInteger)arg1.elementAt(n);
-            BigInteger bigInteger4 = bigInteger2.divide(bigInteger3);
-            BigInteger bigInteger5 = bigInteger4.multiply(bigInteger4.modInverse(bigInteger3));
-            bigInteger5 = bigInteger5.multiply((BigInteger)arg0.elementAt(n));
-            bigInteger = bigInteger.add(bigInteger5);
-            n3 = ++n;
-        }
-        return bigInteger.mod(bigInteger2);
-    }
+            BigInteger biginteger1 = spr_u2020_;
 
-    @Override
-    public int cfr_renamed_1339() {
-        if (this.cfr_renamed_1) {
-            return this.cfr_renamed_3.cfr_renamed_2295().toByteArray().length;
-        }
-        return (this.cfr_renamed_3.cfr_renamed_3348() + 7) / 8 - 1;
-    }
+            int l;
+            for (int i1 = l = 1; i1 < k; i1 = l) {
+               BigInteger biginteger2 = (biginteger1 = biginteger1.add(sprpdd.spr_u2518__uFE34_/* $VF was: spr┘︴ */())).divide(biginteger);
+               Vector vector1 = this.spr_u2031_[j];
+               BigInteger biginteger3 = sprpdd.spr_u2584__u2020_/* $VF was: spr▄† */();
+               l++;
+               vector1.addElement(biginteger3.modPow(biginteger2, sprpdd.spr_u2542__uFE3B_/* $VF was: spr╂︻ */()));
+            }
+         }
+      }
+   }
+
+   public byte[] spr_u2046__uFE3C_/* $VF was: spr⁆︼ */(byte[] abyte, byte[] abyte1) throws sprpjd {
+      if (this.spr_u2026_) {
+         if (abyte.length > this.spr_u2502_/* $VF was: spr│ */() || abyte1.length > this.spr_u2502_/* $VF was: spr│ */()) {
+            throw new sprpjd(
+               sprsfy.spr_u2156__u201C_/* $VF was: spr⅖“ */(
+                  "7+\u001a$\u001e\u000b\u0010)\u00123\u001dg\u0001(\u001ag\u0019&\u0007 \u0010g\u0013(\u0007g\u0006.\u00187\u0019\"U&\u0011#\u001c3\u001c(\u001bi\u007f"
+               )
+            );
+         }
+      } else if (abyte.length > this.spr_u2507_/* $VF was: spr┇ */() || abyte1.length > this.spr_u2507_/* $VF was: spr┇ */()) {
+         throw new sprpjd(spruyda.spr_u2156__u201C_/* $VF was: spr⅖“ */("JCgLccmAo[`\u000f|@g\u000fdNzHm\u000fn@z\u000f{Fe_dJ(NlKa[a@f\u0001\u0002"));
+      }
+
+      BigInteger biginteger = new BigInteger(1, abyte);
+      BigInteger biginteger1 = new BigInteger(1, abyte1);
+      BigInteger biginteger2 = biginteger.multiply(biginteger1).mod(this.spr_u201D_.spr_u2542__uFE3B_/* $VF was: spr╂︻ */());
+      if (this.spr_u203C_) {
+         System.out
+            .println(
+               new StringBuilder()
+                  .insert(0, sprsfy.spr_u2156__u201C_/* $VF was: spr⅖“ */("$]*DnU&\u0006g7.\u0012\u000e\u001b3\u0010 \u00105Oi[i[i[iU"))
+                  .append(biginteger)
+                  .toString()
+            );
+         System.out
+            .println(
+               new StringBuilder()
+                  .insert(0, spruyda.spr_u2156__u201C_/* $VF was: spr⅖“ */("L B:\u0006(N{\u000fJFoff[mHm]2\u0001&\u0001&\u0001&\u0001("))
+                  .append(biginteger1)
+                  .toString()
+            );
+         System.out
+            .println(new StringBuilder().insert(0, sprsfy.spr_u2156__u201C_/* $VF was: spr⅖“ */("$]*Dn_$]*GnP)UzU$]*Dl\u0018u\\b\u001b}U")).append(biginteger2).toString());
+      }
+
+      byte[] abyte2 = this.spr_u201D_.spr_u2542__uFE3B_/* $VF was: spr╂︻ */().toByteArray();
+      sprzra.spr_u21C7__u2021_/* $VF was: spr⇇‡ */(abyte2, (byte)0);
+      System.arraycopy(biginteger2.toByteArray(), 0, abyte2, abyte2.length - biginteger2.toByteArray().length, biginteger2.toByteArray().length);
+      return abyte2;
+   }
+
+   @Override
+   public int spr_u2502_/* $VF was: spr│ */() {
+      return this.spr_u2026_ ? this.spr_u201D_.spr_u2542__uFE3B_/* $VF was: spr╂︻ */().toByteArray().length : (this.spr_u201D_.spr_u2326__uFE3B_/* $VF was: spr⌦︻ */() + 7) / 8 - 1;
+   }
+
+   private static java.math.BigInteger spr_u2547__uFE3C_(java.util.Vector arg0, java.util.Vector arg1) {
+      java.math.BigInteger recoveredValue0 = com.spire.presentation.packages.sprpkd.spr_u2020_;
+      java.math.BigInteger recoveredValue1 = recoveredValue0;
+      java.math.BigInteger recoveredValue2 = com.spire.presentation.packages.sprpkd.spr_u2018_;
+      java.math.BigInteger recoveredValue3 = recoveredValue2;
+      int recoveredValue4 = 0;
+      java.math.BigInteger recoveredValue5 = (java.math.BigInteger)(recoveredValue3);
+      int recoveredValue6 = (int)(recoveredValue4);
+      int recoveredValue7 = (int)(0);
+      looprecoveredValue8: while (true) {
+         int recoveredValue9 = ((java.util.Vector)(arg1)).size();
+         if (recoveredValue7 >= recoveredValue9) {
+            int recoveredValue10 = 0;
+            java.math.BigInteger recoveredValue11 = (java.math.BigInteger)(recoveredValue1);
+            int recoveredValue12 = (int)(recoveredValue10);
+            int recoveredValue13 = (int)(0);
+            looprecoveredValue14: while (true) {
+               int recoveredValue15 = ((java.util.Vector)(arg1)).size();
+               if (recoveredValue13 >= recoveredValue15) {
+                  java.math.BigInteger recoveredValue16 = ((java.math.BigInteger)(recoveredValue11)).mod((java.math.BigInteger)(recoveredValue5));
+                  return (java.math.BigInteger)(recoveredValue16);
+               } else {
+                  java.lang.Object recoveredValue17 = ((java.util.Vector)(arg1)).elementAt((int)(recoveredValue12));
+                  java.math.BigInteger recoveredValue18 = (java.math.BigInteger)(recoveredValue17);
+                  java.math.BigInteger recoveredValue19 = recoveredValue18;
+                  java.math.BigInteger recoveredValue20 = ((java.math.BigInteger)(recoveredValue5)).divide((java.math.BigInteger)(recoveredValue19));
+                  java.math.BigInteger recoveredValue21 = ((java.math.BigInteger)(recoveredValue20)).modInverse((java.math.BigInteger)(recoveredValue19));
+                  java.math.BigInteger recoveredValue22 = ((java.math.BigInteger)(recoveredValue20)).multiply((java.math.BigInteger)(recoveredValue21));
+                  java.math.BigInteger recoveredValue23 = recoveredValue22;
+                  java.lang.Object recoveredValue24 = ((java.util.Vector)(arg0)).elementAt((int)(recoveredValue12));
+                  java.math.BigInteger recoveredValue25 = (java.math.BigInteger)(recoveredValue24);
+                  java.math.BigInteger recoveredValue26 = ((java.math.BigInteger)(recoveredValue22)).multiply((java.math.BigInteger)(recoveredValue25));
+                  java.math.BigInteger recoveredValue27 = recoveredValue26;
+                  int recoveredValue28 = recoveredValue12 + (1);
+                  java.math.BigInteger recoveredValue29 = ((java.math.BigInteger)(recoveredValue11)).add((java.math.BigInteger)(recoveredValue27));
+                  java.math.BigInteger recoveredValue30 = recoveredValue29;
+                  java.math.BigInteger recoveredValue31 = (java.math.BigInteger)(recoveredValue30);
+                  int recoveredValue32 = (int)(recoveredValue28);
+                  int recoveredValue33 = (int)(recoveredValue28);
+                  recoveredValue11 = recoveredValue31;
+                  recoveredValue12 = recoveredValue32;
+                  recoveredValue13 = recoveredValue33;
+                  continue looprecoveredValue14;
+               }
+            }
+         } else {
+            java.lang.Object recoveredValue34 = ((java.util.Vector)(arg1)).elementAt((int)(recoveredValue6));
+            int recoveredValue35 = recoveredValue6 + (1);
+            java.math.BigInteger recoveredValue36 = (java.math.BigInteger)(recoveredValue34);
+            java.math.BigInteger recoveredValue37 = ((java.math.BigInteger)(recoveredValue5)).multiply((java.math.BigInteger)(recoveredValue36));
+            java.math.BigInteger recoveredValue38 = recoveredValue37;
+            java.math.BigInteger recoveredValue39 = (java.math.BigInteger)(recoveredValue38);
+            int recoveredValue40 = (int)(recoveredValue35);
+            int recoveredValue41 = (int)(recoveredValue35);
+            recoveredValue5 = recoveredValue39;
+            recoveredValue6 = recoveredValue40;
+            recoveredValue7 = recoveredValue41;
+            continue looprecoveredValue8;
+         }
+      }
+   }
 }
-

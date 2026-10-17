@@ -1,28 +1,11 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprdl;
-import com.spire.presentation.packages.sprlem;
-
 public interface sprqy {
-    public static final sprlem cfr_renamed_119;
-    public static final sprlem cfr_renamed_91;
-    public static final sprlem cfr_renamed_0;
-    public static final sprlem cfr_renamed_1;
-    public static final sprlem cfr_renamed_2;
-    public static final sprlem cfr_renamed_3;
-    public static final sprlem cfr_renamed_4;
-
-    static {
-        cfr_renamed_91 = sprdl.cfr_renamed_125;
-        cfr_renamed_0 = sprdl.cfr_renamed_31;
-        cfr_renamed_119 = sprdl.cfr_renamed_3055;
-        cfr_renamed_4 = sprdl.cfr_renamed_1442;
-        cfr_renamed_3 = sprdl.cfr_renamed_1219;
-        cfr_renamed_2 = sprdl.cfr_renamed_953;
-        cfr_renamed_1 = sprdl.cfr_renamed_499;
-    }
+   sprlem spr_u201C_ = sprdl.spr_u25D0__uFEFF__u2014_;
+   sprlem spr_u2018_ = sprdl.spr_u2476_;
+   sprlem spr_u2020_ = sprdl.spr_u2023_;
+   sprlem spr_u2026_ = sprdl.spr_u222B_;
+   sprlem spr_u203C_ = sprdl.spr_u222E_;
+   sprlem spr_u201D_ = sprdl.spr_u257E_;
+   sprlem spr_u2031_ = sprdl.spr_u2440_;
 }
-

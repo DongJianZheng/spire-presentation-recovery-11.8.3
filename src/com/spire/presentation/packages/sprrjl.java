@@ -1,55 +1,44 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprbj;
-import com.spire.presentation.packages.sprov;
-import com.spire.presentation.packages.sprril;
-import com.spire.presentation.packages.sprsfk;
-import com.spire.presentation.packages.spruek;
-import com.spire.presentation.packages.spruy;
-import com.spire.presentation.packages.spryye;
-import com.spire.presentation.packages.sprzgl;
-import com.spire.presentation.packages.sprzkaa;
 import java.math.BigInteger;
 
-public class sprrjl
-implements spruy {
-    private sprov cfr_renamed_2;
-    private int cfr_renamed_3 = 0;
-    private spryye cfr_renamed_4;
+public class sprrjl implements spruy {
+   private sprov spr_u203C_;
+   private int spr_u201D_ = 0;
+   private spryye spr_u2031_;
 
-    @Override
-    public void cfr_renamed_5692(sprbj arg0) {
-        sprrjl sprrjl2;
-        if (arg0 instanceof spruek) {
-            sprrjl sprrjl3 = this;
-            sprrjl3.cfr_renamed_3 = 32;
-            sprrjl2 = this;
-            sprrjl3.cfr_renamed_2 = new sprzgl();
-        } else if (arg0 instanceof sprsfk) {
-            sprrjl2 = this;
-            this.cfr_renamed_3 = 56;
-            this.cfr_renamed_2 = new sprril();
-        } else {
-            throw new IllegalArgumentException(sprzkaa.cfr_renamed_9("c%q`a3(.m)|(m2(\u0018:u=q1`f/z`Pt<x"));
-        }
-        sprrjl2.cfr_renamed_4 = (spryye)arg0;
-        this.cfr_renamed_2.cfr_renamed_5692(arg0);
-    }
+   @Override
+   public void spr_u2547__u2013_/* $VF was: spr╇– */(sprbj sprbj) {
+      sprrjl sprrjl;
+      if (sprbj instanceof spruek) {
+         this.spr_u201D_ = 32;
+         sprrjl = this;
+         this.spr_u203C_ = new sprzgl();
+      } else {
+         if (!(sprbj instanceof sprsfk)) {
+            throw new IllegalArgumentException(sprzkaa.spr_u2156__u201C_/* $VF was: spr⅖“ */("c%q`a3(.m)|(m2(\u0018:u=q1`f/z`Pt<x"));
+         }
 
-    @Override
-    public BigInteger cfr_renamed_5695(sprbj arg0) {
-        sprrjl sprrjl2 = this;
-        byte[] byArray = new byte[sprrjl2.cfr_renamed_3];
-        sprrjl2.cfr_renamed_2.cfr_renamed_8006(arg0, byArray, 0);
-        return new BigInteger(1, byArray);
-    }
+         sprrjl = this;
+         this.spr_u201D_ = 56;
+         this.spr_u203C_ = new sprril();
+      }
 
-    @Override
-    public int cfr_renamed_1938() {
-        return this.cfr_renamed_3;
-    }
+      sprrjl.spr_u2031_ = (spryye)sprbj;
+      this.spr_u203C_.spr_u2547__u2013_/* $VF was: spr╇– */(sprbj);
+   }
+
+   @Override
+   public BigInteger spr_u2531__u2013_/* $VF was: spr┱– */(sprbj sprbj) {
+      byte[] abyte1 = new byte[this.spr_u201D_];
+      boolean flag = true;
+      byte[] abyte = abyte1;
+      this.spr_u203C_.spr_u2540__u2013_/* $VF was: spr╀– */(sprbj, abyte, 0);
+      return new BigInteger(1, abyte);
+   }
+
+   @Override
+   public int spr_u2588_/* $VF was: spr█ */() {
+      return this.spr_u201D_;
+   }
 }
-

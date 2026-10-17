@@ -1,156 +1,195 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprco;
-import com.spire.presentation.packages.sprebz;
-import com.spire.presentation.packages.sprgxm;
-import com.spire.presentation.packages.sprizm;
-import com.spire.presentation.packages.sprml;
-import com.spire.presentation.packages.sprnvm;
-import com.spire.presentation.packages.sproen;
-import com.spire.presentation.packages.sproze;
-import com.spire.presentation.packages.sprqbn;
-import com.spire.presentation.packages.sprtza;
-import com.spire.presentation.packages.sprxgf;
 import java.io.IOException;
 
-public abstract class sprian
-extends sprxgf
-implements sprml {
-    public final byte[] cfr_renamed_2;
-    public static final sprqbn cfr_renamed_3 = new sprgxm(sprian.class, 28);
-    private static final char[] cfr_renamed_4;
+public abstract class sprian extends sprxgf implements sprml {
+   public final byte[] spr_u203C_;
+   public static final sprqbn spr_u201D_ = new sprgxm(sprian.class, 28);
+   private static final char[] spr_u2031_;
 
-    public final byte[] cfr_renamed_186() {
-        return sproze.cfr_renamed_158(this.cfr_renamed_2);
-    }
+   public final byte[] spr_u222D__u21C6_/* $VF was: spr∭⇆ */() {
+      return sproze.spr_u2592__u201D_/* $VF was: spr▒” */(this.spr_u203C_);
+   }
 
-    public static sprian cfr_renamed_23(Object arg0) {
-        sprxgf sprxgf2;
-        if (arg0 == null || arg0 instanceof sprian) {
-            return (sprian)arg0;
-        }
-        if (arg0 instanceof sprco && (sprxgf2 = ((sprco)arg0).cfr_renamed_119()) instanceof sprian) {
-            return (sprian)sprxgf2;
-        }
-        if (arg0 instanceof byte[]) {
+   public static sprian spr_u2531__u201C_/* $VF was: spr┱“ */(Object object) {
+      if (object != null && !(object instanceof sprian)) {
+         sprxgf sprxgf;
+         if (object instanceof sprco && (sprxgf = ((sprco)object).spr_u201C_/* $VF was: spr“ */()) instanceof sprian) {
+            return (sprian)sprxgf;
+         }
+
+         if (object instanceof byte[]) {
             try {
-                return (sprian)cfr_renamed_3.cfr_renamed_184((byte[])arg0);
+               return (sprian)spr_u201D_.spr_u25D1__u2019_/* $VF was: spr◑’ */((byte[])object);
+            } catch (Exception exception) {
+               throw new IllegalArgumentException(
+                  new StringBuilder()
+                     .insert(0, sprtza.spr_u2156__u201C_/* $VF was: spr⅖“ */("u8s9t?~103b$\u007f$01u\"Y8c\"q8s3*v"))
+                     .append(exception.toString())
+                     .toString()
+               );
             }
-            catch (Exception exception) {
-                throw new IllegalArgumentException(new StringBuilder().insert(0, sprtza.cfr_renamed_9("u8s9t?~103b$\u007f$01u\"Y8c\"q8s3*v")).append(exception.toString()).toString());
+         } else {
+            throw new IllegalArgumentException(
+               new StringBuilder()
+                  .insert(
+                     0,
+                     sprebz.spr_u2156__u201C_/* $VF was: spr⅖“ */(
+                        "\u0010]\u0015T\u001eP\u0015\u0011\u0016S\u0013T\u001aEYX\u0017\u0011\u001eT\rx\u0017B\rP\u0017R\u001c\u000bY"
+                     )
+                  )
+                  .append(object.getClass().getName())
+                  .toString()
+            );
+         }
+      } else {
+         return (sprian)object;
+      }
+   }
+
+   @Override
+   public final void spr_u25A2__u222D_/* $VF was: spr▢∭ */(sproen sproen, boolean i) throws IOException {
+      sproen.spr_u2510__u2502_/* $VF was: spr┐│ */((boolean)i, 28, this.spr_u203C_);
+   }
+
+   static {
+      char[] achar = new char[16];
+      boolean flag = true;
+      achar[0] = '0';
+      achar[1] = '1';
+      achar[2] = '2';
+      achar[3] = '3';
+      achar[4] = '4';
+      achar[5] = '5';
+      achar[6] = '6';
+      achar[7] = '7';
+      achar[8] = '8';
+      achar[9] = '9';
+      achar[10] = 'A';
+      achar[11] = 'B';
+      achar[12] = 'C';
+      achar[13] = 'D';
+      achar[14] = 'E';
+      achar[15] = 'F';
+      spr_u2031_ = achar;
+   }
+
+   public static sprian spr_u2557__u222D_/* $VF was: spr╗∭ */(byte[] abyte) {
+      return new sprizm(abyte, false);
+   }
+
+   @Override
+   public final boolean spr_u25CD__u222D_/* $VF was: spr◍∭ */() {
+      return false;
+   }
+
+   @Override
+   public final boolean spr_u2528__u222D_/* $VF was: spr┨∭ */(sprxgf sprxgf) {
+      if (!(sprxgf instanceof sprian)) {
+         return false;
+      }
+
+      sprian sprian = (sprian)sprxgf;
+      return sproze.spr_u2520__u201D_/* $VF was: spr┠” */(this.spr_u203C_, sprian.spr_u203C_);
+   }
+
+   public sprian(byte[] abyte, boolean i) {
+      this.spr_u203C_ = i ? sproze.spr_u2592__u201D_/* $VF was: spr▒” */(abyte) : abyte;
+   }
+
+   @Override
+   public String toString() {
+      return this.spr_u2327_/* $VF was: spr⌧ */();
+   }
+
+   @Override
+   public final String spr_u2327_/* $VF was: spr⌧ */() {
+      int i = this.spr_u203C_.length;
+      StringBuffer stringbuffer;
+      (stringbuffer = new StringBuffer(3 + 2 * (sproen.spr_u215F__u2501_/* $VF was: spr⅟━ */(i) + i))).append(sprtza.spr_u2156__u201C_/* $VF was: spr⅖“ */("u!\u0015"));
+      spr_u2521__u2502_/* $VF was: spr┡│ */(stringbuffer, i);
+      int j = 0;
+
+      for (int k = j; k < i; k = j) {
+         spr_u3020__u2502_/* $VF was: spr〠│ */(stringbuffer, this.spr_u203C_[j++]);
+      }
+
+      return stringbuffer.toString();
+   }
+
+   public static sprian spr_u250B__u222D_/* $VF was: spr┋∭ */(sprnvm sprnvm, boolean i) {
+      return (sprian)spr_u201D_.spr_u253E__u2502_/* $VF was: spr┾│ */(sprnvm, (boolean)i);
+   }
+
+   @Override
+   public final int hashCode() {
+      return sproze.spr_u06E9__u2021_/* $VF was: spr۩‡ */(this.spr_u203C_);
+   }
+
+   @Override
+   public final int spr_u2578__u222E_/* $VF was: spr╸∮ */(boolean i) {
+      return sproen.spr_u25A4__u2502_/* $VF was: spr▤│ */((boolean)i, this.spr_u203C_.length);
+   }
+
+   private static void spr_u3020__u2502_(java.lang.StringBuffer arg0, int arg1) {
+      char[] recoveredValue0 = com.spire.presentation.packages.sprian.spr_u2031_;
+      int recoveredValue1 = (arg1 >>> 4);
+      int recoveredValue2 = (recoveredValue1 & 15);
+      char recoveredValue3 = recoveredValue0[recoveredValue2];
+      java.lang.StringBuffer recoveredValue4 = ((java.lang.StringBuffer)(arg0)).append((char)(recoveredValue3));
+      char[] recoveredValue5 = com.spire.presentation.packages.sprian.spr_u2031_;
+      int recoveredValue6 = (arg1 & 15);
+      char recoveredValue7 = recoveredValue5[recoveredValue6];
+      java.lang.StringBuffer recoveredValue8 = ((java.lang.StringBuffer)(arg0)).append((char)(recoveredValue7));
+      return;
+   }
+
+   private static void spr_u2521__u2502_(java.lang.StringBuffer arg0, int arg1) {
+      if (arg1 >= 128) {
+         byte[] recoveredValue0 = new byte[5];
+         byte[] recoveredValue1 = recoveredValue0;
+         int recoveredValue2 = 5;
+         int recoveredValue3 = (int)(arg1);
+         int recoveredValue4 = (int)(recoveredValue2);
+         looprecoveredValue5: while (true) {
+            int recoveredValue6 = recoveredValue4 + (-1);
+            byte recoveredValue7 = (byte)(recoveredValue3);
+            recoveredValue1[recoveredValue6] = recoveredValue7;
+            int recoveredValue8 = (recoveredValue3 >>> 8);
+            int recoveredValue9 = recoveredValue8;
+            if (recoveredValue8 != 0) {
+               int recoveredValue10 = (int)(recoveredValue9);
+               int recoveredValue11 = (int)(recoveredValue6);
+               recoveredValue3 = recoveredValue10;
+               recoveredValue4 = recoveredValue11;
+               continue looprecoveredValue5;
+            } else {
+               int recoveredValue12 = recoveredValue1.length;
+               int recoveredValue13 = recoveredValue6 + (-1);
+               int recoveredValue14 = (recoveredValue12 - recoveredValue6);
+               int recoveredValue15 = recoveredValue14;
+               int recoveredValue16 = (128 | recoveredValue15);
+               byte recoveredValue17 = (byte)(recoveredValue16);
+               recoveredValue1[recoveredValue13] = recoveredValue17;
+               int recoveredValue18 = (int)(recoveredValue13);
+               looprecoveredValue19: while (true) {
+                  byte recoveredValue20 = recoveredValue1[recoveredValue18];
+                  com.spire.presentation.packages.sprian.spr_u3020__u2502_((java.lang.StringBuffer)(arg0), (int)(recoveredValue20));
+                  int recoveredValue21 = recoveredValue18 + (1);
+                  int recoveredValue22 = recoveredValue1.length;
+                  if (recoveredValue21 < recoveredValue22) {
+                     int recoveredValue23 = (int)(recoveredValue21);
+                     recoveredValue18 = recoveredValue23;
+                     continue looprecoveredValue19;
+                  } else {
+                     return;
+                  }
+               }
             }
-        }
-        throw new IllegalArgumentException(new StringBuilder().insert(0, sprebz.cfr_renamed_9("\u0010]\u0015T\u001eP\u0015\u0011\u0016S\u0013T\u001aEYX\u0017\u0011\u001eT\rx\u0017B\rP\u0017R\u001c\u000bY")).append(arg0.getClass().getName()).toString());
-    }
-
-    @Override
-    public final void cfr_renamed_11218(sproen arg0, boolean arg1) throws IOException {
-        arg0.cfr_renamed_11219(arg1, 28, this.cfr_renamed_2);
-    }
-
-    static {
-        char[] cArray = new char[16];
-        cArray[0] = 48;
-        cArray[1] = 49;
-        cArray[2] = 50;
-        cArray[3] = 51;
-        cArray[4] = 52;
-        cArray[5] = 53;
-        cArray[6] = 54;
-        cArray[7] = 55;
-        cArray[8] = 56;
-        cArray[9] = 57;
-        cArray[10] = 65;
-        cArray[11] = 66;
-        cArray[12] = 67;
-        cArray[13] = 68;
-        cArray[14] = 69;
-        cArray[15] = 70;
-        cfr_renamed_4 = cArray;
-    }
-
-    public static sprian cfr_renamed_11295(byte[] arg0) {
-        return new sprizm(arg0, false);
-    }
-
-    @Override
-    public final boolean cfr_renamed_11277() {
-        return false;
-    }
-
-    @Override
-    public final boolean cfr_renamed_11432(sprxgf arg0) {
-        if (!(arg0 instanceof sprian)) {
-            return false;
-        }
-        sprian sprian2 = (sprian)arg0;
-        return sproze.cfr_renamed_92(this.cfr_renamed_2, sprian2.cfr_renamed_2);
-    }
-
-    private static /* synthetic */ void cfr_renamed_11475(StringBuffer arg0, int arg1) {
-        arg0.append(cfr_renamed_4[arg1 >>> 4 & 0xF]);
-        arg0.append(cfr_renamed_4[arg1 & 0xF]);
-    }
-
-    /*
-     * WARNING - void declaration
-     */
-    public sprian(byte[] byArray, boolean bl) {
-        void arg0;
-        this.cfr_renamed_2 = (byte[])(bl ? sproze.cfr_renamed_158((byte[])arg0) : arg0);
-    }
-
-    private static /* synthetic */ void cfr_renamed_11476(StringBuffer arg0, int arg1) {
-        if (arg1 < 128) {
-            sprian.cfr_renamed_11475(arg0, arg1);
-            return;
-        }
-        byte[] byArray = new byte[5];
-        int n = 5;
-        do {
-            byArray[--n] = (byte)arg1;
-        } while ((arg1 >>>= 8) != 0);
-        int n2 = byArray.length - n--;
-        byArray[n] = (byte)(0x80 | n2);
-        do {
-            sprian.cfr_renamed_11475(arg0, byArray[n]);
-        } while (++n < byArray.length);
-    }
-
-    public String toString() {
-        return this.cfr_renamed_314();
-    }
-
-    @Override
-    public final String cfr_renamed_314() {
-        int n = this.cfr_renamed_2.length;
-        StringBuffer stringBuffer = new StringBuffer(3 + 2 * (sproen.cfr_renamed_11275(n) + n));
-        stringBuffer.append(sprtza.cfr_renamed_9("u!\u0015"));
-        sprian.cfr_renamed_11476(stringBuffer, n);
-        int n2 = 0;
-        int n3 = n2;
-        while (n3 < n) {
-            sprian.cfr_renamed_11475(stringBuffer, this.cfr_renamed_2[n2++]);
-            n3 = n2;
-        }
-        return stringBuffer.toString();
-    }
-
-    public static sprian cfr_renamed_5085(sprnvm arg0, boolean arg1) {
-        return (sprian)cfr_renamed_3.cfr_renamed_11433(arg0, arg1);
-    }
-
-    @Override
-    public final int hashCode() {
-        return sproze.cfr_renamed_95(this.cfr_renamed_2);
-    }
-
-    @Override
-    public final int cfr_renamed_11213(boolean arg0) {
-        return sproen.cfr_renamed_11214(arg0, this.cfr_renamed_2.length);
-    }
+         }
+      } else {
+         com.spire.presentation.packages.sprian.spr_u3020__u2502_((java.lang.StringBuffer)(arg0), (int)(arg1));
+         return;
+      }
+   }
 }
-

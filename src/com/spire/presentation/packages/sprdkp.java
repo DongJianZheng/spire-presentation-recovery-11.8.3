@@ -1,41 +1,31 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
-
-import com.spire.presentation.packages.sprtea;
 
 @sprtea
 public class sprdkp {
-    public sprdkp cfr_renamed_91;
-    public sprdkp cfr_renamed_0;
-    public sprdkp cfr_renamed_1;
-    public int cfr_renamed_2;
-    public long cfr_renamed_3;
-    public int cfr_renamed_4;
+   public sprdkp spr_u2018_;
+   public sprdkp spr_u2020_;
+   public sprdkp spr_u2026_;
+   public int spr_u203C_;
+   public long spr_u201D_;
+   public int spr_u2031_;
 
-    public boolean cfr_renamed_19148() {
-        return this.cfr_renamed_0 == null || this.cfr_renamed_1 == null;
-    }
+   public boolean spr_u2545__u2526_/* $VF was: spr╅┦ */() {
+      return this.spr_u2020_ == null || this.spr_u2026_ == null;
+   }
 
-    public void cfr_renamed_19149() {
-        if (this.cfr_renamed_19148()) {
-            return;
-        }
-        sprdkp sprdkp2 = this;
-        sprdkp2.cfr_renamed_0.cfr_renamed_19149();
-        sprdkp2.cfr_renamed_1.cfr_renamed_19149();
-        sprdkp2.cfr_renamed_3 = sprdkp2.cfr_renamed_0.cfr_renamed_3 + this.cfr_renamed_1.cfr_renamed_3;
-    }
+   public void spr_u258A__u2526_/* $VF was: spr▊┦ */() {
+      if (!this.spr_u2545__u2526_/* $VF was: spr╅┦ */()) {
+         this.spr_u2020_.spr_u258A__u2526_/* $VF was: spr▊┦ */();
+         this.spr_u2026_.spr_u258A__u2526_/* $VF was: spr▊┦ */();
+         this.spr_u201D_ = this.spr_u2020_.spr_u201D_ + this.spr_u2026_.spr_u201D_;
+      }
+   }
 
-    public void cfr_renamed_19150(sprdkp arg0) {
-        this.cfr_renamed_0 = arg0;
-        arg0.cfr_renamed_91 = this;
-    }
+   public void spr_u3181__u2526_/* $VF was: sprㆁ┦ */(sprdkp sprdkp) {
+      (this.spr_u2020_ = sprdkp).spr_u2018_ = this;
+   }
 
-    public void cfr_renamed_19151(sprdkp arg0) {
-        this.cfr_renamed_1 = arg0;
-        arg0.cfr_renamed_91 = this;
-    }
+   public void spr_u25CD__u2526_/* $VF was: spr◍┦ */(sprdkp sprdkp) {
+      (this.spr_u2026_ = sprdkp).spr_u2018_ = this;
+   }
 }
-

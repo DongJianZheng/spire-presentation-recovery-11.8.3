@@ -1,72 +1,48 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprcyg;
-import com.spire.presentation.packages.sprid;
-import com.spire.presentation.packages.sprjzg;
-import com.spire.presentation.packages.sprkhi;
-import com.spire.presentation.packages.sprkxg;
-import com.spire.presentation.packages.sprmrg;
-import com.spire.presentation.packages.sprqj;
-import com.spire.presentation.packages.sprrul;
-import com.spire.presentation.packages.sprtqg;
-import com.spire.presentation.packages.sprxil;
 import java.security.Provider;
 
-public class spravg
-implements sprqj {
-    private sprmrg cfr_renamed_2;
-    private sprcyg cfr_renamed_3;
-    private sprjzg cfr_renamed_4;
+public class spravg implements sprqj {
+   private sprmrg spr_u203C_;
+   private sprcyg spr_u201D_ = new sprcyg(new sprrul());
+   private sprjzg spr_u2031_;
 
-    public static /* synthetic */ sprmrg cfr_renamed_7986(spravg arg0) {
-        return arg0.cfr_renamed_2;
-    }
+   @Override
+   public sprid spr_u21AE__u2013_/* $VF was: spr↮– */(int i, int j) throws sprtqg {
+      return new sprkxg(this, i, j);
+   }
 
-    @Override
-    public sprid cfr_renamed_2658(int arg0, int arg1) throws sprtqg {
-        return new sprkxg(this, arg0, arg1);
-    }
+   public spravg spr_u253B__u2042_/* $VF was: spr┻⁂ */(String s) {
+      this.spr_u201D_ = new sprcyg(new sprxil(s));
+      this.spr_u2031_.spr_u253B__u2042_/* $VF was: spr┻⁂ */(s);
+      this.spr_u203C_.spr_u253B__u2042_/* $VF was: spr┻⁂ */(s);
+      return this;
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public spravg cfr_renamed_1499(String string) {
-        void arg0;
-        this.cfr_renamed_3 = new sprcyg(new sprxil(string));
-        spravg spravg2 = this;
-        this.cfr_renamed_4.cfr_renamed_1499(string);
-        spravg2.cfr_renamed_2.cfr_renamed_1499((String)arg0);
-        return spravg2;
-    }
+   public spravg() {
+      this.spr_u203C_ = new sprmrg();
+      this.spr_u2031_ = new sprjzg();
+   }
 
-    public static /* synthetic */ sprjzg cfr_renamed_7987(spravg arg0) {
-        return arg0.cfr_renamed_4;
-    }
+   public spravg spr_u3180__u2042_/* $VF was: sprㆀ⁂ */(Provider provider) {
+      this.spr_u201D_ = new sprcyg(new sprkhi(provider));
+      this.spr_u2031_.spr_u3180__u2042_/* $VF was: sprㆀ⁂ */(provider);
+      this.spr_u203C_.spr_u3180__u2042_/* $VF was: sprㆀ⁂ */(provider);
+      return this;
+   }
 
-    public spravg() {
-        spravg spravg2 = this;
-        this.cfr_renamed_3 = new sprcyg(new sprrul());
-        spravg2.cfr_renamed_2 = new sprmrg();
-        this.cfr_renamed_4 = new sprjzg();
-    }
+   public static com.spire.presentation.packages.sprmrg spr_u2541__u2326_(com.spire.presentation.packages.spravg arg0) {
+      com.spire.presentation.packages.sprmrg recoveredValue0 = arg0.spr_u203C_;
+      return recoveredValue0;
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public spravg cfr_renamed_1498(Provider provider) {
-        void arg0;
-        this.cfr_renamed_3 = new sprcyg(new sprkhi(provider));
-        spravg spravg2 = this;
-        this.cfr_renamed_4.cfr_renamed_1498(provider);
-        spravg2.cfr_renamed_2.cfr_renamed_1498((Provider)arg0);
-        return spravg2;
-    }
+   public static com.spire.presentation.packages.sprjzg spr_u2509__u2326_(com.spire.presentation.packages.spravg arg0) {
+      com.spire.presentation.packages.sprjzg recoveredValue0 = arg0.spr_u2031_;
+      return recoveredValue0;
+   }
 
-    public static /* synthetic */ sprcyg cfr_renamed_7988(spravg arg0) {
-        return arg0.cfr_renamed_3;
-    }
+   public static com.spire.presentation.packages.sprcyg spr_u251D__u232B_(com.spire.presentation.packages.spravg arg0) {
+      com.spire.presentation.packages.sprcyg recoveredValue0 = arg0.spr_u201D_;
+      return recoveredValue0;
+   }
 }
-

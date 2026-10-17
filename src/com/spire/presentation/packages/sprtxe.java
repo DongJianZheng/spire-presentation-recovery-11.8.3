@@ -1,111 +1,107 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprjj;
-import com.spire.presentation.packages.sprlhf;
-import com.spire.presentation.packages.sprohf;
-import com.spire.presentation.packages.sproze;
-import com.spire.presentation.packages.sprqgf;
-import com.spire.presentation.packages.sprri;
 import java.util.ArrayList;
 import java.util.List;
 
-public class sprtxe
-implements sprri {
-    private List<List<byte[]>> cfr_renamed_4;
+public class sprtxe implements sprri {
+   private List<List<byte[]>> spr_u2031_;
 
-    @Override
-    public sprqgf[] cfr_renamed_5327(sprjj arg0, sprqgf arg1, int arg2) {
-        ArrayList<sprqgf> arrayList = new ArrayList<sprqgf>();
-        byte[] byArray = sprohf.cfr_renamed_5317(arg0, arg1);
-        arrayList.add(arg1);
-        int n = 0;
-        int n2 = n;
-        while (n2 < this.cfr_renamed_4.size() - 1) {
-            ArrayList<sprqgf> arrayList2;
-            int n3;
-            Object object;
-            block6: {
-                if (arg2 == this.cfr_renamed_4.get(n).size() - 1) {
-                    sprtxe sprtxe2 = this;
-                    while (true) {
-                        object = sprtxe2.cfr_renamed_4.get(n + 1);
-                        List<byte[]> list = object;
-                        if (!sproze.cfr_renamed_92(byArray, list.get(list.size() - 1))) {
-                            n3 = arg2;
-                            break block6;
-                        }
-                        arg2 = this.cfr_renamed_4.get(++n).size() - 1;
-                        sprtxe2 = this;
-                    }
-                }
-                n3 = arg2;
+   @Override
+   public sprqgf[] spr_u251A__uFEFF__u2014_/* $VF was: spr┚﻿— */(sprjj sprjj, sprqgf sprqgf, int i) {
+      ArrayList arraylist = new ArrayList();
+      byte[] abyte = sprohf.spr_u2247__u222D_/* $VF was: spr≇∭ */(sprjj, sprqgf);
+      arraylist.add(sprqgf);
+      int j = 0;
+
+      for (int k = j; k < this.spr_u2031_.size() - 1; k = j) {
+         if (i != this.spr_u2031_.get(j).size() - 1) {
+            k = i;
+         } else {
+            sprtxe sprtxe = this;
+
+            while (true) {
+               List list = sprtxe.spr_u2031_.get(j + 1);
+               if (!sproze.spr_u2520__u201D_/* $VF was: spr┠” */(abyte, (byte[])list.get(list.size() - 1))) {
+                  k = i;
+                  break;
+               }
+
+               j++;
+               i = this.spr_u2031_.get(j).size() - 1;
+               sprtxe = this;
             }
-            sprtxe sprtxe3 = this;
-            if ((n3 & 1) == 0) {
-                object = sprtxe3.cfr_renamed_4.get(n).get(arg2 + 1);
-                arrayList2 = arrayList;
-            } else {
-                object = sprtxe3.cfr_renamed_4.get(n).get(arg2 - 1);
-                arrayList2 = arrayList;
+         }
+
+         byte[] abyte1;
+         ArrayList arraylist1;
+         if ((k & 1) == 0) {
+            abyte1 = this.spr_u2031_.get(j).get(i + 1);
+            arraylist1 = arraylist;
+         } else {
+            abyte1 = this.spr_u2031_.get(j).get(i - 1);
+            arraylist1 = arraylist;
+         }
+
+         arraylist1.add(new sprqgf(abyte1));
+         abyte = sprohf.spr_u252E__u222C_/* $VF was: spr┮∬ */(sprjj, abyte, abyte1);
+         j++;
+         i /= 2;
+      }
+
+      sprqgf[] asprqgf = new sprqgf[0];
+      boolean flag = true;
+      return (com.spire.presentation.packages.sprqgf[])arraylist.toArray(asprqgf);
+   }
+
+   @Override
+   public byte[] spr_u00AE__uFEFF__u2014_/* $VF was: spr®﻿— */(sprjj sprjj, sprqgf[] asprqgf) {
+      sprlhf sprlhf = new sprlhf();
+
+      int i;
+      for (int j = i = 0; j < asprqgf.length; j = i) {
+         byte[] abyte = sprohf.spr_u2247__u222D_/* $VF was: spr≇∭ */(sprjj, asprqgf[i]);
+         i++;
+         sprlhf.spr_uFEFF__u2014__u222D_/* $VF was: spr﻿—∭ */(abyte);
+      }
+
+      List list = sprlhf.spr_u2031__u222D_/* $VF was: spr‱∭ */();
+      this.spr_u2031_ = new ArrayList<>();
+      this.spr_u2031_.add(list);
+      if (list.size() > 1) {
+         do {
+            ArrayList arraylist = new ArrayList(list.size() / 2 + 1);
+
+            byte b0;
+            for (byte b1 = b0 = 0; b1 <= list.size() - 2; b1 = b0) {
+               byte[] abyte1 = (byte[])list.get(b0);
+               byte[] abyte2 = (byte[])list.get(b0 + 1);
+               b0 += 2;
+               arraylist.add(sprohf.spr_u252E__u222C_/* $VF was: spr┮∬ */(sprjj, abyte1, abyte2));
             }
-            arrayList2.add(new sprqgf((byte[])object));
-            byArray = sprohf.cfr_renamed_5324(arg0, byArray, (byte[])object);
-            arg2 /= 2;
-            n2 = ++n;
-        }
-        return arrayList.toArray(new sprqgf[0]);
-    }
 
-    @Override
-    public byte[] cfr_renamed_3217(sprjj arg0, sprqgf[] arg1) {
-        Object object;
-        int n;
-        sprlhf sprlhf2 = new sprlhf();
-        int n2 = n = 0;
-        while (n2 < arg1.length) {
-            object = sprohf.cfr_renamed_5317(arg0, arg1[n]);
-            sprlhf2.cfr_renamed_5314((byte[])object);
-            n2 = ++n;
-        }
-        Object object2 = sprlhf2.cfr_renamed_5312();
-        this.cfr_renamed_4 = new ArrayList<List<byte[]>>();
-        List<byte[]> list = object2;
-        this.cfr_renamed_4.add(list);
-        if (list.size() > 1) {
-            do {
-                int n3;
-                object = new ArrayList(object2.size() / 2 + 1);
-                int n4 = n3 = 0;
-                while (n4 <= object2.size() - 2) {
-                    object.add(sprohf.cfr_renamed_5324(arg0, object2.get(n3 += 2), object2.get(n3 + 1)));
-                    n4 = n3;
-                }
-                if (object2.size() % 2 == 1) {
-                    List<byte[]> list2 = object2;
-                    object.add(list2.get(list2.size() - 1));
-                }
-                this.cfr_renamed_4.add((List<byte[]>)object);
-                object2 = object;
-            } while (object2.size() > 1);
-        }
-        return object2.get(0);
-    }
+            if (list.size() % 2 == 1) {
+               arraylist.add(list.get(list.size() - 1));
+            }
 
-    @Override
-    public byte[] cfr_renamed_3235(sprjj arg0, sprqgf[] arg1) {
-        int n;
-        byte[] byArray = sprohf.cfr_renamed_5317(arg0, arg1[0]);
-        int n2 = n = 1;
-        while (n2 < arg1.length) {
-            sprjj sprjj2 = arg0;
-            sprqgf sprqgf2 = arg1[n];
-            byArray = sprohf.cfr_renamed_5324(sprjj2, byArray, sprohf.cfr_renamed_5317(sprjj2, sprqgf2));
-            n2 = ++n;
-        }
-        return byArray;
-    }
+            this.spr_u2031_.add(arraylist);
+            list = arraylist;
+         } while (list.size() > 1);
+      }
+
+      return (byte[])list.get(0);
+   }
+
+   @Override
+   public byte[] spr_u258B__uFEFF__u2014_/* $VF was: spr▋﻿— */(sprjj sprjj, sprqgf[] asprqgf) {
+      byte[] abyte = sprohf.spr_u2247__u222D_/* $VF was: spr≇∭ */(sprjj, asprqgf[0]);
+
+      int i;
+      for (int j = i = 1; j < asprqgf.length; j = i) {
+         sprqgf sprqgf = asprqgf[i];
+         i++;
+         abyte = sprohf.spr_u252E__u222C_/* $VF was: spr┮∬ */(sprjj, abyte, sprohf.spr_u2247__u222D_/* $VF was: spr≇∭ */(sprjj, sprqgf));
+      }
+
+      return abyte;
+   }
 }
-

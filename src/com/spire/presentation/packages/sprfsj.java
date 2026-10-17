@@ -1,17 +1,7 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
 public class sprfsj {
-    public static int cfr_renamed_9372(int arg0) {
-        if (arg0 <= 1024) {
-            return 80;
-        }
-        return 96 + 16 * ((arg0 - 1) / 1024);
-    }
-
-    private /* synthetic */ sprfsj() {
-    }
+   public static int spr_u2031__u233E_/* $VF was: spr‱⌾ */(int i) {
+      return i <= 1024 ? 80 : 96 + 16 * ((i - 1) / 1024);
+   }
 }
-

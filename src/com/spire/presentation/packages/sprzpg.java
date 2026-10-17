@@ -1,40 +1,28 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprddm;
-import com.spire.presentation.packages.sprhjg;
-import com.spire.presentation.packages.sprlok;
-import com.spire.presentation.packages.sprpl;
-import com.spire.presentation.packages.sprplk;
-import com.spire.presentation.packages.sprqgk;
-import com.spire.presentation.packages.sprve;
-import com.spire.presentation.packages.sprvhm;
-import com.spire.presentation.packages.sprvm;
-import com.spire.presentation.packages.sprwhg;
-import com.spire.presentation.packages.spryye;
 import java.io.IOException;
 
-public class sprzpg
-extends sprwhg {
-    private sprve cfr_renamed_4;
+public class sprzpg extends sprwhg {
+   private sprve spr_u2031_;
 
-    @Override
-    public sprvm cfr_renamed_7483(sprddm arg0) throws sprhjg {
-        sprzpg sprzpg2 = this;
-        sprddm sprddm2 = sprzpg2.cfr_renamed_4.cfr_renamed_7475(arg0);
-        sprpl sprpl2 = sprzpg2.cfr_renamed_4.cfr_renamed_5279(sprddm2);
-        return new sprlok(new sprplk(), sprpl2);
-    }
+   @Override
+   public com.spire.presentation.packages.sprvm spr_u25CD__u2326_(com.spire.presentation.packages.sprddm arg0) throws com.spire.presentation.packages.sprhjg {
+      com.spire.presentation.packages.sprve recoveredValue0 = ((com.spire.presentation.packages.sprzpg)(this)).spr_u2031_;
+      com.spire.presentation.packages.sprddm recoveredValue1 = ((com.spire.presentation.packages.sprve)(recoveredValue0)).spr_u2588__u2013_((com.spire.presentation.packages.sprddm)(arg0));
+      com.spire.presentation.packages.sprddm recoveredValue2 = recoveredValue1;
+      com.spire.presentation.packages.sprej recoveredValue3 = ((com.spire.presentation.packages.sprwhg)(this)).spr_u2031_;
+      com.spire.presentation.packages.sprpl recoveredValue4 = ((com.spire.presentation.packages.sprej)(recoveredValue3)).spr_u2013__u00AC_((com.spire.presentation.packages.sprddm)(recoveredValue2));
+      com.spire.presentation.packages.sprpl recoveredValue5 = recoveredValue4;
+      com.spire.presentation.packages.sprlok recoveredValue9 = new com.spire.presentation.packages.sprlok((com.spire.presentation.packages.sprmw)((new com.spire.presentation.packages.sprplk())), (com.spire.presentation.packages.sprgf)(recoveredValue5));
+      return (com.spire.presentation.packages.sprvm)(recoveredValue9);
+   }
 
-    public sprzpg(sprve sprve2) {
-        this.cfr_renamed_4 = sprve2;
-    }
+   public sprzpg(sprve sprve) {
+      this.spr_u2031_ = sprve;
+   }
 
-    @Override
-    public spryye cfr_renamed_7482(sprvhm arg0) throws IOException {
-        return sprqgk.cfr_renamed_5660(arg0);
-    }
+   @Override
+   public spryye spr_u21A0__u232B_/* $VF was: spr↠⌫ */(sprvhm sprvhm) throws IOException {
+      return sprqgk.spr_u2536__u222F_/* $VF was: spr┶∯ */(sprvhm);
+   }
 }
-

@@ -1,121 +1,66 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprbxm;
-import com.spire.presentation.packages.sprfan;
-import com.spire.presentation.packages.sprfcn;
-import com.spire.presentation.packages.sprgbf;
-import com.spire.presentation.packages.sprgen;
-import com.spire.presentation.packages.sprgzm;
-import com.spire.presentation.packages.sprhan;
-import com.spire.presentation.packages.sprian;
-import com.spire.presentation.packages.spridn;
-import com.spire.presentation.packages.sprjfn;
-import com.spire.presentation.packages.sprjzm;
-import com.spire.presentation.packages.sprkgn;
-import com.spire.presentation.packages.sprktm;
-import com.spire.presentation.packages.sprlem;
-import com.spire.presentation.packages.sproug;
-import com.spire.presentation.packages.sprpan;
-import com.spire.presentation.packages.sprpfn;
-import com.spire.presentation.packages.sprqbn;
-import com.spire.presentation.packages.sprqvg;
-import com.spire.presentation.packages.sprszm;
-import com.spire.presentation.packages.sprtwm;
-import com.spire.presentation.packages.sprupm;
-import com.spire.presentation.packages.spruwm;
-import com.spire.presentation.packages.sprwfn;
-import com.spire.presentation.packages.sprwzm;
-import com.spire.presentation.packages.sprxcn;
-
 public final class sprlan {
-    private /* synthetic */ sprlan() {
-    }
+   public static sprqbn spr_u2534_/* $VF was: spr┴ */(int i) {
+      switch (i) {
+         case 1:
 
-    /*
-     * Enabled aggressive block sorting
-     */
-    public static sprqbn cfr_renamed_576(int arg0) {
-        switch (arg0) {
-            case 1: {
-                return sprbxm.cfr_renamed_0;
-            }
-            case 2: {
-                return sprktm.cfr_renamed_1;
-            }
-            case 3: {
-                return sprgbf.cfr_renamed_2;
-            }
-            case 4: {
-                return sproug.cfr_renamed_2;
-            }
-            case 5: {
-                return sprfan.cfr_renamed_4;
-            }
-            case 6: {
-                return sprlem.cfr_renamed_1;
-            }
-            case 7: {
-                return sprtwm.cfr_renamed_4;
-            }
-            case 8: {
-                return sprgzm.cfr_renamed_91;
-            }
-            case 10: {
-                return sprqvg.cfr_renamed_4;
-            }
-            case 12: {
-                return sprkgn.cfr_renamed_4;
-            }
-            case 13: {
-                return sprjzm.cfr_renamed_3;
-            }
-            case 16: {
-                return sprszm.cfr_renamed_3;
-            }
-            case 17: {
-                return spridn.cfr_renamed_4;
-            }
-            case 18: {
-                return sprhan.cfr_renamed_4;
-            }
-            case 19: {
-                return sprpfn.cfr_renamed_3;
-            }
-            case 20: {
-                return sprwfn.cfr_renamed_4;
-            }
-            case 21: {
-                return sprxcn.cfr_renamed_3;
-            }
-            case 22: {
-                return sprupm.cfr_renamed_3;
-            }
-            case 23: {
-                return sprgen.cfr_renamed_3;
-            }
-            case 24: {
-                return sprjfn.cfr_renamed_4;
-            }
-            case 25: {
-                return spruwm.cfr_renamed_3;
-            }
-            case 26: {
-                return sprpan.cfr_renamed_4;
-            }
-            case 27: {
-                return sprwzm.cfr_renamed_4;
-            }
-            case 28: {
-                return sprian.cfr_renamed_3;
-            }
-            case 30: {
-                return sprfcn.cfr_renamed_3;
-            }
-        }
-        return null;
-    }
+            return sprbxm.spr_u2020_;
+         case 2:
+            return sprktm.spr_u2026_;
+         case 3:
+            return sprgbf.spr_u203C_;
+         case 4:
+            return sproug.spr_u203C_;
+         case 5:
+            return sprfan.spr_u2031_;
+         case 6:
+            return sprlem.spr_u2026_;
+         case 7:
+            return sprtwm.spr_u2031_;
+         case 8:
+            return sprgzm.spr_u2018_;
+         case 9:
+         case 11:
+         case 14:
+         case 15:
+         case 29:
+         default:
+            return null;
+         case 10:
+            return sprqvg.spr_u2031_;
+         case 12:
+            return sprkgn.spr_u2031_;
+         case 13:
+            return sprjzm.spr_u201D_;
+         case 16:
+            return sprszm.spr_u201D_;
+         case 17:
+            return spridn.spr_u2031_;
+         case 18:
+            return sprhan.spr_u2031_;
+         case 19:
+            return sprpfn.spr_u201D_;
+         case 20:
+            return sprwfn.spr_u2031_;
+         case 21:
+            return sprxcn.spr_u201D_;
+         case 22:
+            return sprupm.spr_u201D_;
+         case 23:
+            return sprgen.spr_u201D_;
+         case 24:
+            return sprjfn.spr_u2031_;
+         case 25:
+            return spruwm.spr_u201D_;
+         case 26:
+            return sprpan.spr_u2031_;
+         case 27:
+            return sprwzm.spr_u2031_;
+         case 28:
+            return sprian.spr_u201D_;
+         case 30:
+            return sprfcn.spr_u201D_;
+      }
+   }
 }
-

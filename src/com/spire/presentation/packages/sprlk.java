@@ -1,15 +1,9 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprvcg;
-
 public interface sprlk {
-    public byte[] cfr_renamed_5712(sprvcg var1);
+   byte[] spr_u2046__u2013_/* $VF was: spr⁆– */(sprvcg sprvcg);
 
-    public long cfr_renamed_5649();
+   long spr_u2514__uFEFF__u2014_/* $VF was: spr└﻿— */();
 
-    public sprvcg cfr_renamed_5709();
+   sprvcg spr_u06E9__u00AC_/* $VF was: spr۩¬ */();
 }
-

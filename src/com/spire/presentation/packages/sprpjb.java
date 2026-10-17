@@ -1,41 +1,31 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
 import java.security.cert.CertStoreParameters;
 import java.util.Collection;
 
-public class sprpjb
-implements CertStoreParameters {
-    private Collection cfr_renamed_3;
-    private boolean cfr_renamed_4;
+public class sprpjb implements CertStoreParameters {
+   private Collection spr_u201D_;
+   private boolean spr_u2031_;
 
-    @Override
-    public Object clone() {
-        return this;
-    }
+   @Override
+   public Object clone() {
+      return this;
+   }
 
-    public Collection cfr_renamed_2283() {
-        return this.cfr_renamed_3;
-    }
+   public Collection spr_u2592__u2022_/* $VF was: spr▒• */() {
+      return this.spr_u201D_;
+   }
 
-    public boolean cfr_renamed_2282() {
-        return this.cfr_renamed_4;
-    }
+   public boolean spr_u2591__u2022_/* $VF was: spr░• */() {
+      return this.spr_u2031_;
+   }
 
-    public sprpjb(Collection arg0) {
-        this(arg0, true);
-    }
+   public sprpjb(Collection collection) {
+      this(collection, true);
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprpjb(Collection collection, boolean bl) {
-        void arg0;
-        sprpjb sprpjb2 = this;
-        sprpjb2.cfr_renamed_3 = arg0;
-        sprpjb2.cfr_renamed_4 = bl;
-    }
+   public sprpjb(Collection collection, boolean i) {
+      this.spr_u201D_ = collection;
+      this.spr_u2031_ = (boolean)i;
+   }
 }
-

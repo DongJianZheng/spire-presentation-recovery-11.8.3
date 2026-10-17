@@ -1,70 +1,63 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprapb;
-import com.spire.presentation.packages.sprpib;
-import com.spire.presentation.packages.sprrlb;
-import com.spire.presentation.packages.sprtb;
 import java.math.BigInteger;
 
 public class sprvib {
-    public static final String cfr_renamed_4 = "bc_fixed_point";
+   public static final String spr_u2031_ = "bc_fixed_point";
 
-    public static int cfr_renamed_1937(sprpib arg0) {
-        BigInteger bigInteger = arg0.cfr_renamed_1932();
-        if (bigInteger == null) {
-            return arg0.cfr_renamed_1938() + 1;
-        }
-        return bigInteger.bitLength();
-    }
+   public static int spr_u2503__u2031_/* $VF was: spr┃‱ */(sprpib sprpib) {
+      BigInteger biginteger;
+      return (biginteger = sprpib.spr_u252D__u2013_/* $VF was: spr┭– */()) == null ? sprpib.spr_u2588_/* $VF was: spr█ */() + 1 : biginteger.bitLength();
+   }
 
-    public static sprapb cfr_renamed_1939(sprrlb arg0, int arg1) {
-        sprpib sprpib2 = arg0.cfr_renamed_1769();
-        int n = 1 << arg1;
-        sprapb sprapb2 = sprvib.cfr_renamed_1940(sprpib2.cfr_renamed_1784(arg0, cfr_renamed_4));
-        sprrlb[] sprrlbArray = sprapb2.cfr_renamed_1777();
-        if (sprrlbArray == null || sprrlbArray.length < n) {
-            int n2;
-            int n3 = (sprvib.cfr_renamed_1937(sprpib2) + arg1 - 1) / arg1;
-            sprrlb[] sprrlbArray2 = new sprrlb[arg1];
-            sprrlbArray2[0] = arg0;
-            int n4 = n2 = 1;
-            while (n4 < arg1) {
-                sprrlbArray2[++n2] = sprrlbArray2[n2 - 1].cfr_renamed_1771(n3);
-                n4 = n2;
+   public static sprapb spr_u2013__u2031_/* $VF was: spr–‱ */(sprrlb sprrlb, int i) {
+      sprpib sprpib = sprrlb.spr_u00AC__u203C_/* $VF was: spr¬‼ */();
+      int j = 1 << i;
+      sprapb sprapb;
+      sprrlb[] asprrlb;
+      if ((asprrlb = (sprapb = spr_u25A4__u2030_/* $VF was: spr▤‰ */(sprpib.spr_u2550__u203C_/* $VF was: spr═‼ */(sprrlb, "bc_fixed_point"))).spr_u2023__u203C_/* $VF was: spr‣‼ */()) == null
+         || asprrlb.length < j) {
+         int k = (spr_u2503__u2031_/* $VF was: spr┃‱ */(sprpib) + i - 1) / i;
+         sprrlb[] asprrlb2 = new sprrlb[i];
+         boolean flag = true;
+         sprrlb[] asprrlb1 = asprrlb2;
+         int l1 = 1;
+         asprrlb1[0] = sprrlb;
+
+         for (int l = 1; l1 < i; l1 = l) {
+            int k2 = l;
+            sprrlb sprrlbx = asprrlb1[l - 1].spr_u25D1__u203B_/* $VF was: spr◑※ */(k);
+            l++;
+            asprrlb1[k2] = sprrlbx;
+         }
+
+         sprpib.spr_u222B__u203C_/* $VF was: spr∫‼ */(asprrlb1);
+         asprrlb2 = new sprrlb[j];
+         flag = true;
+         asprrlb = asprrlb2;
+         asprrlb[0] = sprpib.spr_u252D__u203C_/* $VF was: spr┭‼ */();
+
+         int k1;
+         for (int i2 = k1 = i - 1; i2 >= 0; i2 = --k1) {
+            sprrlb sprrlbx = asprrlb1[k1];
+            int i1;
+            int j1 = i1 = 1 << k1;
+
+            for (int j2 = j1; j2 < j; j2 = j1 += i1 << 1) {
+               asprrlb[j1] = asprrlb[j1 - i1].spr_u2500__u203C_/* $VF was: spr─‼ */(sprrlbx);
             }
-            sprpib2.cfr_renamed_1805(sprrlbArray2);
-            sprrlbArray = new sprrlb[n];
-            sprrlbArray[0] = sprpib2.cfr_renamed_1770();
-            int n5 = n2 = arg1 - 1;
-            while (n5 >= 0) {
-                int n6;
-                int n7;
-                sprrlb sprrlb2 = sprrlbArray2[n2];
-                int n8 = n7 = (n6 = 1 << n2);
-                while (n8 < n) {
-                    int n9 = n7;
-                    sprrlbArray[n9] = sprrlbArray[n7 - n6].cfr_renamed_1772(sprrlb2);
-                    n8 = n9 + (n6 << 1);
-                }
-                n5 = --n2;
-            }
-            sprapb sprapb3 = sprapb2;
-            sprpib2.cfr_renamed_1805(sprrlbArray);
-            sprapb3.cfr_renamed_1801(sprrlbArray);
-            sprapb3.cfr_renamed_1941(arg1);
-            sprpib2.cfr_renamed_1789(arg0, cfr_renamed_4, sprapb2);
-        }
-        return sprapb2;
-    }
+         }
 
-    public static sprapb cfr_renamed_1940(sprtb arg0) {
-        if (arg0 != null && arg0 instanceof sprapb) {
-            return (sprapb)arg0;
-        }
-        return new sprapb();
-    }
+         sprpib.spr_u222B__u203C_/* $VF was: spr∫‼ */(asprrlb);
+         sprapb.spr_u2510__u203C_/* $VF was: spr┐‼ */(asprrlb);
+         sprapb.spr_u2504__u00A7_/* $VF was: spr┄§ */(i);
+         sprpib.spr_u257E__u203B_/* $VF was: spr╾※ */(sprrlb, "bc_fixed_point", sprapb);
+      }
+
+      return sprapb;
+   }
+
+   public static sprapb spr_u25A4__u2030_/* $VF was: spr▤‰ */(sprtb sprtb) {
+      return sprtb != null && sprtb instanceof sprapb ? (sprapb)sprtb : new sprapb();
+   }
 }
-

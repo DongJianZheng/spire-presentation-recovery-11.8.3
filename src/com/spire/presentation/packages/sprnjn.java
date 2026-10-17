@@ -1,160 +1,165 @@
-/*
- * Decompiled with CFR 0.152.
- * 
- * Could not load the following classes:
- *  com.sun.jna.Pointer
- *  com.sun.jna.ptr.IntByReference
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprawja;
-import com.spire.presentation.packages.sprcln;
-import com.spire.presentation.packages.spreica;
-import com.spire.presentation.packages.sprfu;
-import com.spire.presentation.packages.sprghha;
-import com.spire.presentation.packages.sprjqn;
-import com.spire.presentation.packages.sprmmn;
-import com.spire.presentation.packages.sprmqn;
-import com.spire.presentation.packages.sprtea;
 import com.sun.jna.Pointer;
-import com.sun.jna.ptr.IntByReference;
 
 @sprtea
-public class sprnjn
-extends sprcln {
-    public int cfr_renamed_4690() {
-        return sprfu.cfr_renamed_4.hb_buffer_get_flags(this.cfr_renamed_12977());
-    }
+public class sprnjn extends sprcln {
+   public int spr_u2528__u21C7_/* $VF was: spr┨⇇ */() {
+      return sprfu.spr_u2031_.hb_buffer_get_flags(this.spr_u2157__u00AC_/* $VF was: spr⅗¬ */());
+   }
 
-    public void cfr_renamed_13003(char[] arg0, int arg1, int arg2, int arg3) {
-        if (arg2 < 0) {
-            throw new sprawja("itemOffset", "ItemOffset must be non negative.");
-        }
-        if (this.cfr_renamed_806() != 0 && this.cfr_renamed_696() != 1) {
-            throw new spreica("Non empty buffer's ContentType must be of type Unicode.");
-        }
-        if (this.cfr_renamed_696() == 2) {
-            throw new spreica("ContentType must not be of type Glyphs");
-        }
-        sprfu.cfr_renamed_4.hb_buffer_add_utf16(this.cfr_renamed_12977(), arg0, arg1, arg2, arg3);
-    }
+   public void spr_u2503__u2506_/* $VF was: spr┃┆ */(char[] achar, int i, int j, int k) {
+      if (j < 0) {
+         throw new sprawja("itemOffset", "ItemOffset must be non negative.");
+      }
 
-    private /* synthetic */ sprmmn[] cfr_renamed_13004() {
-        IntByReference intByReference = new IntByReference();
-        Pointer pointer = sprfu.cfr_renamed_4.hb_buffer_get_glyph_positions(this.cfr_renamed_12977(), intByReference);
-        int n = intByReference.getValue();
-        return (sprmmn[])new sprmmn(pointer).toArray(n);
-    }
+      if (this.spr_u2031__u2013_/* $VF was: spr‱– */() != 0 && this.spr_u322C__u20DD__uFEFF__u2014_/* $VF was: spr㈬⃝﻿— */() != 1) {
+         throw new spreica("Non empty buffer's ContentType must be of type Unicode.");
+      }
 
-    public sprnjn(Pointer arg0) {
-        super(arg0);
-    }
+      if (this.spr_u322C__u20DD__uFEFF__u2014_/* $VF was: spr㈬⃝﻿— */() == 2) {
+         throw new spreica("ContentType must not be of type Glyphs");
+      }
 
-    public int cfr_renamed_12994() {
-        return sprfu.cfr_renamed_4.hb_buffer_get_direction(this.cfr_renamed_12977());
-    }
+      sprfu.spr_u2031_.hb_buffer_add_utf16(this.spr_u2157__u00AC_/* $VF was: spr⅗¬ */(), achar, i, j, k);
+   }
 
-    public void cfr_renamed_13005(int arg0) {
-        sprfu.cfr_renamed_4.hb_buffer_set_cluster_level(this.cfr_renamed_12977(), arg0);
-    }
+   public sprnjn(Pointer pointer) {
+      super(pointer);
+   }
 
-    public int cfr_renamed_13006() {
-        return sprfu.cfr_renamed_4.hb_buffer_get_cluster_level(this.cfr_renamed_12977());
-    }
+   public int spr_u3181__u2506_/* $VF was: sprㆁ┆ */() {
+      return sprfu.spr_u2031_.hb_buffer_get_direction(this.spr_u2157__u00AC_/* $VF was: spr⅗¬ */());
+   }
 
-    public sprmmn[] cfr_renamed_13007() {
-        return this.cfr_renamed_13004();
-    }
+   public void spr_u2514__u2506_/* $VF was: spr└┆ */(int i) {
+      sprfu.spr_u2031_.hb_buffer_set_cluster_level(this.spr_u2157__u00AC_/* $VF was: spr⅗¬ */(), i);
+   }
 
-    public sprnjn() {
-        this(sprfu.cfr_renamed_4.hb_buffer_create());
-    }
+   public int spr_u2584__u2506_/* $VF was: spr▄┆ */() {
+      return sprfu.spr_u2031_.hb_buffer_get_cluster_level(this.spr_u2157__u00AC_/* $VF was: spr⅗¬ */());
+   }
 
-    public String toString() {
-        int n;
-        sprghha sprghha2 = new sprghha();
-        sprmqn[] sprmqnArray = this.cfr_renamed_13008();
-        int n2 = n = 0;
-        while (n2 < sprmqnArray.length) {
-            sprghha2.cfr_renamed_13009(sprmqnArray[n++].toString());
-            n2 = n;
-        }
-        return sprghha2.toString();
-    }
+   public com.spire.presentation.packages.sprmmn[] spr_u21A1__u2506_() {
+      com.spire.presentation.packages.sprmmn[] recoveredValue0 = this.spr_u2157__u2506_();
+      return (com.spire.presentation.packages.sprmmn[])(recoveredValue0);
+   }
 
-    public int cfr_renamed_806() {
-        return sprfu.cfr_renamed_4.hb_buffer_get_length(this.cfr_renamed_12977());
-    }
+   public sprnjn() {
+      this(sprfu.spr_u2031_.hb_buffer_create());
+   }
 
-    @Override
-    public void cfr_renamed_12974() {
-        if (this.cfr_renamed_12977() != Pointer.NULL) {
-            sprfu.cfr_renamed_4.hb_buffer_destroy(this.cfr_renamed_12977());
-        }
-    }
+   @Override
+   public String toString() {
+      sprghha sprghha = new sprghha();
+      sprmqn[] asprmqn = this.spr_u2516__u2506_/* $VF was: spr┖┆ */();
 
-    private /* synthetic */ sprmqn[] cfr_renamed_13010() {
-        IntByReference intByReference = new IntByReference();
-        Pointer pointer = sprfu.cfr_renamed_4.hb_buffer_get_glyph_infos(this.cfr_renamed_12977(), intByReference);
-        int n = intByReference.getValue();
-        return (sprmqn[])new sprmqn(pointer).toArray(n);
-    }
+      int i;
+      for (int j = i = 0; j < asprmqn.length; j = i) {
+         sprghha.spr_u2519__u21C7__uFEFF__u2014_/* $VF was: spr┙⇇﻿— */(asprmqn[i++].toString());
+      }
 
-    public void cfr_renamed_13011(int arg0) {
-        sprfu.cfr_renamed_4.hb_buffer_set_length(this.cfr_renamed_12977(), arg0);
-    }
+      return sprghha.toString();
+   }
 
-    public void cfr_renamed_12997() {
-        sprnjn sprnjn2 = this;
-        sprnjn2.cfr_renamed_12973(sprfu.cfr_renamed_4.hb_buffer_reference(sprnjn2.cfr_renamed_12977()));
-    }
+   public int spr_u2031__u2013_/* $VF was: spr‱– */() {
+      return sprfu.spr_u2031_.hb_buffer_get_length(this.spr_u2157__u00AC_/* $VF was: spr⅗¬ */());
+   }
 
-    public void cfr_renamed_13012(String arg0) {
-        this.cfr_renamed_13013(arg0, 0, -1);
-    }
+   @Override
+   public void spr_u00A7__u2506_/* $VF was: spr§┆ */() {
+      if (this.spr_u2157__u00AC_/* $VF was: spr⅗¬ */() != Pointer.NULL) {
+         sprfu.spr_u2031_.hb_buffer_destroy(this.spr_u2157__u00AC_/* $VF was: spr⅗¬ */());
+      }
+   }
 
-    public void cfr_renamed_13014(int arg0) {
-        sprfu.cfr_renamed_4.hb_buffer_set_content_type(this.cfr_renamed_12977(), arg0);
-    }
+   public void spr_u215B__u2505_/* $VF was: spr⅛┅ */(int i) {
+      sprfu.spr_u2031_.hb_buffer_set_length(this.spr_u2157__u00AC_/* $VF was: spr⅗¬ */(), i);
+   }
 
-    public void cfr_renamed_13013(String arg0, int arg1, int arg2) {
-        this.cfr_renamed_13003(arg0.toCharArray(), arg0.length(), arg1, arg2);
-    }
+   public void spr_u215C__u2506_/* $VF was: spr⅜┆ */() {
+      this.spr_u2122__u2507_/* $VF was: spr™┇ */(sprfu.spr_u2031_.hb_buffer_reference(this.spr_u2157__u00AC_/* $VF was: spr⅗¬ */()));
+   }
 
-    public sprjqn cfr_renamed_13015() {
-        return sprjqn.cfr_renamed_12972(sprfu.cfr_renamed_4.hb_buffer_get_script(this.cfr_renamed_12977()));
-    }
+   public void spr_u00A9__u2506_/* $VF was: spr©┆ */(String s) {
+      this.spr_u2020__u2506_/* $VF was: spr†┆ */(s, 0, -1);
+   }
 
-    public void cfr_renamed_13016(int arg0) {
-        sprfu.cfr_renamed_4.hb_buffer_set_direction(this.cfr_renamed_12977(), arg0);
-    }
+   public void spr_u201C__u2507_/* $VF was: spr“┇ */(int i) {
+      sprfu.spr_u2031_.hb_buffer_set_content_type(this.spr_u2157__u00AC_/* $VF was: spr⅗¬ */(), i);
+   }
 
-    public sprmqn[] cfr_renamed_13008() {
-        return this.cfr_renamed_13010();
-    }
+   public void spr_u2020__u2506_/* $VF was: spr†┆ */(String s, int i, int j) {
+      this.spr_u2503__u2506_/* $VF was: spr┃┆ */(s.toCharArray(), s.length(), i, j);
+   }
 
-    public int cfr_renamed_696() {
-        return sprfu.cfr_renamed_4.hb_buffer_get_content_type(this.cfr_renamed_12977());
-    }
+   public sprjqn spr_u2247__u2506_/* $VF was: spr≇┆ */() {
+      return sprjqn.spr_u2504__u2506_/* $VF was: spr┄┆ */(sprfu.spr_u2031_.hb_buffer_get_script(this.spr_u2157__u00AC_/* $VF was: spr⅗¬ */()));
+   }
 
-    public void cfr_renamed_13017(sprjqn arg0) {
-        sprfu.cfr_renamed_4.hb_buffer_set_script(this.cfr_renamed_12977(), sprjqn.cfr_renamed_12971(arg0));
-    }
+   public void spr_u2531__u2506_/* $VF was: spr┱┆ */(int i) {
+      sprfu.spr_u2031_.hb_buffer_set_direction(this.spr_u2157__u00AC_/* $VF was: spr⅗¬ */(), i);
+   }
 
-    public void cfr_renamed_13018() {
-        if (this.cfr_renamed_696() != 1) {
-            throw new spreica("ContentType must be of type Unicode.");
-        }
-        sprfu.cfr_renamed_4.hb_buffer_guess_segment_properties(this.cfr_renamed_12977());
-    }
+   public com.spire.presentation.packages.sprmqn[] spr_u2516__u2506_() {
+      com.spire.presentation.packages.sprmqn[] recoveredValue0 = this.spr_u322B__u20E1__u2506_();
+      return (com.spire.presentation.packages.sprmqn[])(recoveredValue0);
+   }
 
-    @Override
-    public void cfr_renamed_11540(boolean arg0) {
-        super.cfr_renamed_11540(arg0);
-    }
+   public int spr_u322C__u20DD__uFEFF__u2014_/* $VF was: spr㈬⃝﻿— */() {
+      return sprfu.spr_u2031_.hb_buffer_get_content_type(this.spr_u2157__u00AC_/* $VF was: spr⅗¬ */());
+   }
 
-    public void cfr_renamed_13019(int arg0) {
-        sprfu.cfr_renamed_4.hb_buffer_set_flags(this.cfr_renamed_12977(), arg0);
-    }
+   public void spr_u2440__u2507_/* $VF was: spr⑀┇ */(sprjqn sprjqn) {
+      sprfu.spr_u2031_.hb_buffer_set_script(this.spr_u2157__u00AC_/* $VF was: spr⅗¬ */(), sprjqn.spr_u25A5__u2506_/* $VF was: spr▥┆ */(sprjqn));
+   }
+
+   public void spr_u201D__u2506_/* $VF was: spr”┆ */() {
+      if (this.spr_u322C__u20DD__uFEFF__u2014_/* $VF was: spr㈬⃝﻿— */() != 1) {
+         throw new spreica("ContentType must be of type Unicode.");
+      }
+
+      sprfu.spr_u2031_.hb_buffer_guess_segment_properties(this.spr_u2157__u00AC_/* $VF was: spr⅗¬ */());
+   }
+
+   @Override
+   public void spr_u257A__u2502_/* $VF was: spr╺│ */(boolean i) {
+      super.spr_u257A__u2502_/* $VF was: spr╺│ */((boolean)i);
+   }
+
+   public void spr_u2247__u2507_/* $VF was: spr≇┇ */(int i) {
+      sprfu.spr_u2031_.hb_buffer_set_flags(this.spr_u2157__u00AC_/* $VF was: spr⅗¬ */(), i);
+   }
+
+   private com.spire.presentation.packages.sprmmn[] spr_u2157__u2506_() {
+      com.sun.jna.ptr.IntByReference recoveredValue1 = new com.sun.jna.ptr.IntByReference();
+      com.sun.jna.ptr.IntByReference recoveredValue2 = recoveredValue1;
+      com.spire.presentation.packages.sprfu recoveredValue3 = com.spire.presentation.packages.sprfu.spr_u2031_;
+      com.sun.jna.Pointer recoveredValue4 = ((com.spire.presentation.packages.sprnjn)(this)).spr_u2157__u00AC_();
+      com.sun.jna.Pointer recoveredValue5 = ((com.spire.presentation.packages.sprfu)(recoveredValue3)).hb_buffer_get_glyph_positions((com.sun.jna.Pointer)(recoveredValue4), (com.sun.jna.ptr.IntByReference)(recoveredValue2));
+      com.sun.jna.Pointer recoveredValue6 = recoveredValue5;
+      int recoveredValue7 = ((com.sun.jna.ptr.IntByReference)(recoveredValue2)).getValue();
+      int recoveredValue8 = recoveredValue7;
+      com.spire.presentation.packages.sprmmn recoveredValue10 = new com.spire.presentation.packages.sprmmn((com.sun.jna.Pointer)(recoveredValue6));
+      com.sun.jna.Structure[] recoveredValue11 = ((com.spire.presentation.packages.sprmmn)(recoveredValue10)).toArray((int)(recoveredValue8));
+      com.spire.presentation.packages.sprmmn[] recoveredValue12 = (com.spire.presentation.packages.sprmmn[])((java.lang.Object)(recoveredValue11));
+      com.spire.presentation.packages.sprmmn[] recoveredValue13 = (com.spire.presentation.packages.sprmmn[])((java.lang.Object)(recoveredValue12));
+      return (com.spire.presentation.packages.sprmmn[])(recoveredValue13);
+   }
+
+   private com.spire.presentation.packages.sprmqn[] spr_u322B__u20E1__u2506_() {
+      com.sun.jna.ptr.IntByReference recoveredValue1 = new com.sun.jna.ptr.IntByReference();
+      com.sun.jna.ptr.IntByReference recoveredValue2 = recoveredValue1;
+      com.spire.presentation.packages.sprfu recoveredValue3 = com.spire.presentation.packages.sprfu.spr_u2031_;
+      com.sun.jna.Pointer recoveredValue4 = ((com.spire.presentation.packages.sprnjn)(this)).spr_u2157__u00AC_();
+      com.sun.jna.Pointer recoveredValue5 = ((com.spire.presentation.packages.sprfu)(recoveredValue3)).hb_buffer_get_glyph_infos((com.sun.jna.Pointer)(recoveredValue4), (com.sun.jna.ptr.IntByReference)(recoveredValue2));
+      com.sun.jna.Pointer recoveredValue6 = recoveredValue5;
+      int recoveredValue7 = ((com.sun.jna.ptr.IntByReference)(recoveredValue2)).getValue();
+      int recoveredValue8 = recoveredValue7;
+      com.spire.presentation.packages.sprmqn recoveredValue10 = new com.spire.presentation.packages.sprmqn((com.sun.jna.Pointer)(recoveredValue6));
+      com.sun.jna.Structure[] recoveredValue11 = ((com.spire.presentation.packages.sprmqn)(recoveredValue10)).toArray((int)(recoveredValue8));
+      com.spire.presentation.packages.sprmqn[] recoveredValue12 = (com.spire.presentation.packages.sprmqn[])((java.lang.Object)(recoveredValue11));
+      com.spire.presentation.packages.sprmqn[] recoveredValue13 = (com.spire.presentation.packages.sprmqn[])((java.lang.Object)(recoveredValue12));
+      return (com.spire.presentation.packages.sprmqn[])(recoveredValue13);
+   }
 }
-

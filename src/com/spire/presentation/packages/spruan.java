@@ -1,103 +1,84 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprczm;
-import com.spire.presentation.packages.sprdvh;
-import com.spire.presentation.packages.sprfim;
-import com.spire.presentation.packages.sprfqe;
-import com.spire.presentation.packages.sprgxh;
-import com.spire.presentation.packages.sprhfm;
-import com.spire.presentation.packages.sprkoe;
-import com.spire.presentation.packages.sprlem;
-import com.spire.presentation.packages.sprmt;
-import com.spire.presentation.packages.sprzkl;
-import com.spire.presentation.packages.sprzyo;
 import java.math.BigInteger;
+
 import java.util.Enumeration;
 import java.util.Hashtable;
 
 public class spruan {
-    public static final Hashtable cfr_renamed_1;
-    public static final Hashtable cfr_renamed_2;
-    public static final Hashtable cfr_renamed_3;
-    public static sprzkl cfr_renamed_4;
+   public static final Hashtable spr_u2026_ = new Hashtable();
+   public static final Hashtable spr_u203C_ = new Hashtable();
+   public static final Hashtable spr_u201D_ = new Hashtable();
+   public static sprzkl spr_u2031_ = new sprczm();
 
-    public static sprzkl cfr_renamed_7814(sprlem arg0) {
-        return (sprzkl)cfr_renamed_1.get(arg0);
-    }
+   public static sprzkl spr_u2539__u244A_/* $VF was: spr┹⑊ */(sprlem sprlem) {
+      return (sprzkl)spr_u2026_.get(sprlem);
+   }
 
-    static {
-        cfr_renamed_4 = new sprczm();
-        cfr_renamed_2 = new Hashtable();
-        cfr_renamed_1 = new Hashtable();
-        cfr_renamed_3 = new Hashtable();
-        spruan.cfr_renamed_11117(sprzyo.cfr_renamed_9("h\u001d~}\u001byX~"), sprmt.cfr_renamed_4, cfr_renamed_4);
-    }
+   static {
+      spr_u2103__u2500_/* $VF was: spr℃─ */(sprzyo.spr_u2156__u201C_/* $VF was: spr⅖“ */("h\u001d~}\u001byX~"), sprmt.spr_u2031_, spr_u2031_);
+   }
 
-    public static sprhfm cfr_renamed_1837(String arg0) {
-        sprlem sprlem2 = spruan.cfr_renamed_2103(arg0);
-        if (sprlem2 == null) {
-            return null;
-        }
-        return spruan.cfr_renamed_7994(sprlem2);
-    }
+   public static sprhfm spr_u2507__u06E9_/* $VF was: spr┇۩ */(String s) {
+      sprlem sprlem;
+      return (sprlem = spr_u215B__u2031_/* $VF was: spr⅛‱ */(s)) == null ? null : spr_u2510__u2449_/* $VF was: spr┐⑉ */(sprlem);
+   }
 
-    public static sprzkl cfr_renamed_8048(String arg0) {
-        sprlem sprlem2 = spruan.cfr_renamed_2103(arg0);
-        if (sprlem2 == null) {
-            return null;
-        }
-        return spruan.cfr_renamed_7814(sprlem2);
-    }
+   public static sprzkl spr_u2544__u2449_/* $VF was: spr╄⑉ */(String s) {
+      sprlem sprlem;
+      return (sprlem = spr_u215B__u2031_/* $VF was: spr⅛‱ */(s)) == null ? null : spr_u2539__u244A_/* $VF was: spr┹⑊ */(sprlem);
+   }
 
-    public static /* synthetic */ sprgxh cfr_renamed_11118(sprgxh arg0) {
-        return arg0;
-    }
+   public static String spr_u251E__u233C_/* $VF was: spr┞⌼ */(sprlem sprlem) {
+      return (String)spr_u201D_.get(sprlem);
+   }
 
-    public static String cfr_renamed_7555(sprlem arg0) {
-        return (String)cfr_renamed_3.get(arg0);
-    }
+   public static sprhfm spr_u2510__u2449_/* $VF was: spr┐⑉ */(sprlem sprlem) {
+      sprzkl sprzkl;
+      return (sprzkl = spr_u2539__u244A_/* $VF was: spr┹⑊ */(sprlem)) == null ? null : sprzkl.spr_u25D1_/* $VF was: spr◑ */();
+   }
 
-    public static /* synthetic */ sprfim cfr_renamed_11119(sprgxh arg0, String arg1) {
-        return spruan.cfr_renamed_10462(arg0, arg1);
-    }
+   public static void spr_u2103__u2500_/* $VF was: spr℃─ */(String s, sprlem sprlem, sprzkl sprzkl) {
+      spr_u203C_.put(sprkoe.spr_u2578__u201D_/* $VF was: spr╸” */(s), sprlem);
+      spr_u201D_.put(sprlem, s);
+      spr_u2026_.put(sprlem, sprzkl);
+   }
 
-    public static /* synthetic */ BigInteger cfr_renamed_2408(String arg0) {
-        return spruan.cfr_renamed_4592(arg0);
-    }
+   public static Enumeration spr_u2542__u2019_/* $VF was: spr╂’ */() {
+      return spr_u201D_.elements();
+   }
 
-    public static sprhfm cfr_renamed_7994(sprlem arg0) {
-        sprzkl sprzkl2 = spruan.cfr_renamed_7814(arg0);
-        if (sprzkl2 == null) {
-            return null;
-        }
-        return sprzkl2.cfr_renamed_284();
-    }
+   public static sprlem spr_u215B__u2031_/* $VF was: spr⅛‱ */(String s) {
+      return (sprlem)spr_u203C_.get(sprkoe.spr_u2578__u201D_/* $VF was: spr╸” */(s));
+   }
 
-    private static /* synthetic */ sprfim cfr_renamed_10462(sprgxh arg0, String arg1) {
-        sprfim sprfim2 = new sprfim(arg0, sprfqe.cfr_renamed_5217(arg1));
-        sprdvh.cfr_renamed_8641(sprfim2.cfr_renamed_2322());
-        return sprfim2;
-    }
 
-    public static void cfr_renamed_11117(String arg0, sprlem arg1, sprzkl arg2) {
-        cfr_renamed_2.put(sprkoe.cfr_renamed_425(arg0), arg1);
-        cfr_renamed_3.put(arg1, arg0);
-        cfr_renamed_1.put(arg1, arg2);
-    }
+   public static BigInteger spr_u2339__u2022_/* $VF was: spr⌹• */(String value) {
+      return spr_u2503__u21C6_/* $VF was: spr┃⇆ */(value);
+   }
 
-    public static Enumeration cfr_renamed_289() {
-        return cfr_renamed_3.elements();
-    }
+   private static BigInteger spr_u2503__u21C6_/* $VF was: spr┃⇆ */(String value) {
+      return new BigInteger(1, sprfqe.spr_uFE3B__u222D_(value));
+   }
 
-    private static /* synthetic */ BigInteger cfr_renamed_4592(String arg0) {
-        return new BigInteger(1, sprfqe.cfr_renamed_5217(arg0));
-    }
+   
+       private static sprgxh spr_u250D__u2449_/* $VF was: spr┍⑉ */(sprgxh value) {
+      return value;
+   }
 
-    public static sprlem cfr_renamed_2103(String arg0) {
-        return (sprlem)cfr_renamed_2.get(sprkoe.cfr_renamed_425(arg0));
-    }
+   public static sprgxh spr_u2588__u2501_/* $VF was: spr█━ */(sprgxh value) {
+      return spr_u250D__u2449_/* $VF was: spr┍⑉ */(value);
+   }
+
+   
+       public static /* synthetic */ sprfim spr_u2517__u2501_(sprgxh arg0, String arg1) {
+           return spruan.spr_u21A1__u244A_(arg0, arg1);
+       }
+
+   
+       private static /* synthetic */ sprfim spr_u21A1__u244A_(sprgxh arg0, String arg1) {
+           sprfim sprfim2 = new sprfim(arg0, sprfqe.spr_uFE3B__u222D_((String)arg1));
+           sprdvh.spr_u246B__u233C_((spreuh)sprfim2.spr_u25A8__u21A0_());
+           return sprfim2;
+       }
 }
-

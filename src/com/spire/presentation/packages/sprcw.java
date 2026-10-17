@@ -1,15 +1,7 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprddl;
-import com.spire.presentation.packages.sprmr;
+public interface sprcw extends sprmr {
+   int spr_u215C__u2013_/* $VF was: spr⅜– */(byte[] abyte, int i, int j, byte[] abyte1, int k) throws sprddl, IllegalStateException;
 
-public interface sprcw
-extends sprmr {
-    public int cfr_renamed_10004(byte[] var1, int var2, int var3, byte[] var4, int var5) throws sprddl, IllegalStateException;
-
-    public int cfr_renamed_10005();
+   int spr_u2109__uFEFF__u2014_/* $VF was: spr℉﻿— */();
 }
-

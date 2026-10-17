@@ -7,16 +7,16 @@ import com.spire.presentation.packages.sprtea;
 
 @sprtea
 public final class sprfto {
-    public int cfr_renamed_0;
-    public int cfr_renamed_1;
-    public int cfr_renamed_2;
-    public int cfr_renamed_3;
-    public int cfr_renamed_4;
+    public int spr_u2020_;
+    public int spr_u2026_;
+    public int spr_u203C_;
+    public int spr_u201D_;
+    public int spr_u2031_;
 
     public sprfto() {
     }
 
-    public static String cfr_renamed_9(String s) {
+    public static String spr_u2156__u201C_(String s) {
         int n = s.length();
         int n2 = n - 1;
         char[] cArray = new char[n];
@@ -38,15 +38,15 @@ public final class sprfto {
     public sprfto(int n, int n2, int n3, int n4, int n5) {
         sprfto sprfto2 = this;
         sprfto sprfto3 = this;
-        this.cfr_renamed_3 = n;
-        sprfto3.cfr_renamed_2 = n2;
-        sprfto3.cfr_renamed_0 = n3;
-        sprfto2.cfr_renamed_4 = n4;
-        sprfto2.cfr_renamed_1 = n5;
+        this.spr_u201D_ = n;
+        sprfto3.spr_u203C_ = n2;
+        sprfto3.spr_u2020_ = n3;
+        sprfto2.spr_u2031_ = n4;
+        sprfto2.spr_u2026_ = n5;
     }
 
-    public boolean cfr_renamed_18838() {
-        return (this.cfr_renamed_1 & 0xFFFF & 1) != 0;
+    public boolean spr_u2522__u251E_() {
+        return (this.spr_u2026_ & 0xFFFF & 1) != 0;
     }
 }
 

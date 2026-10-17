@@ -1,7 +1,5 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
+
 
 import com.spire.presentation.packages.sprdso;
 import com.spire.presentation.packages.sprhxo;
@@ -17,82 +15,94 @@ import java.util.Iterator;
 
 @sprtea
 public class sprazo {
-    public static void cfr_renamed_13285(sprhxo arg0, boolean arg1) {
-        sprhxo sprhxo2 = arg0;
-        sprazo.cfr_renamed_17124(sprhxo2, sprhxo2.cfr_renamed_13276(), "", arg1);
-        sprwvn sprwvn2 = new sprwvn();
-        for (sprqyo sprqyo2 : sprhxo2.cfr_renamed_13274()) {
-            if (sprqyo2.cfr_renamed_13276().cfr_renamed_11861() <= 0) continue;
-            sprovja.cfr_renamed_11658(sprwvn2, sprqyo2);
-        }
-        Iterator iterator = sprwvn2.iterator();
-        Iterator iterator2 = iterator;
-        while (iterator2.hasNext()) {
-            sprqyo sprqyo2;
-            sprqyo2 = (sprqyo)iterator.next();
-            iterator2 = iterator;
-            sprazo.cfr_renamed_17124(arg0, sprqyo2.cfr_renamed_13276(), sprqyo2.cfr_renamed_313(), arg1);
-        }
-    }
+   public static void spr_u25D1__u2515_/* $VF was: spr◑┕ */(sprhxo sprhxo, boolean i) {
+      spr_u25A0__u2515_/* $VF was: spr■┕ */(sprhxo, sprhxo.spr_u258A__u2516_/* $VF was: spr▊┖ */(), "", (boolean)i);
+      sprwvn sprwvn = new sprwvn();
+      Iterator iterator = sprhxo.spr_u257D__u2516_/* $VF was: spr╽┖ */().iterator();
 
-    private /* synthetic */ sprazo() {
-    }
+      while (iterator.hasNext()) {
+         sprqyo sprqyox;
+         if ((sprqyox = (sprqyo)iterator.next()).spr_u258A__u2516_/* $VF was: spr▊┖ */().spr_u2593__u00AC_/* $VF was: spr▓¬ */() > 0) {
+            sprovja.spr_u2122__u2446__uFEFF__u2014_/* $VF was: spr™⑆﻿— */(sprwvn, sprqyox);
+         }
+      }
 
-    public static String cfr_renamed_9(String s) {
-        int n = s.length();
-        int n2 = n - 1;
-        char[] cArray = new char[n];
-        int n3 = 2 << 3 ^ 4;
-        int cfr_ignored_0 = (2 ^ 5) << 3 ^ (3 ^ 5);
-        int n4 = n2;
-        int n5 = 4 << 3;
-        while (n4 >= 0) {
-            int n6 = n2--;
-            cArray[n6] = (char)(s.charAt(n6) ^ n5);
-            if (n2 < 0) break;
-            int n7 = n2--;
-            cArray[n7] = (char)(s.charAt(n7) ^ n3);
-            n4 = n2;
-        }
-        return new String(cArray);
-    }
+      Iterator iterator1 = iterator = sprwvn.iterator();
 
-    private static /* synthetic */ void cfr_renamed_17124(sprhxo arg0, sprdso arg1, String arg2, boolean arg3) {
+      while (iterator1.hasNext()) {
+         sprqyo sprqyo = (sprqyo)iterator.next();
+         iterator1 = iterator;
+         spr_u25A0__u2515_/* $VF was: spr■┕ */(sprhxo, sprqyo.spr_u258A__u2516_/* $VF was: spr▊┖ */(), sprqyo.spr_u232D__uFEFF__u2014_/* $VF was: spr⌭﻿— */(), (boolean)i);
+      }
+   }
+
+   public static String spr_u2156__u201C_/* $VF was: spr⅖“ */(String s) {
+      int j1 = (2 ^ 5) << 3 ^ 3 ^ 5;
+      int k1 = 4 << 3;
+      int l1 = 2 << 3 ^ 4;
+      int i2 = s.length();
+      char[] achar1 = new char[i2];
+      boolean flag = true;
+      int j;
+      int l = j = i2 - 1;
+      char[] achar = achar1;
+      int k = l1;
+      j1 = l;
+      int i = k1;
+
+      while (j1 >= 0) {
+         k1 = j;
+         int i1 = s.charAt(j);
+         j--;
+         achar[k1] = (char)(i1 ^ i);
+         if (j < 0) {
+            break;
+         }
+
+         i1 = j--;
+         achar[i1] = (char)(s.charAt(i1) ^ k);
+         j1 = j;
+      }
+
+      return new String(achar);
+   }
+
+   public static String spr_u2581__u2519_/* $VF was: spr▁┙ */(String s) {
+      int i = s.lastIndexOf(47);
+      String s1 = s.substring(0, 0 + i + 1);
+      String s2 = s.substring(i + 1);
+      String s3 = spriho.spr_u2156__u201C_/* $VF was: spr⅖“ */("B>Du\bsf|\\bJ!B<D KkU}");
+      Object[] aobject = new Object[3];
+      boolean flag = true;
+      aobject[0] = s1.startsWith("/") ? "" : "/";
+      aobject[1] = s1;
+      aobject[2] = s2;
+      return sprraia.spr_u215C__u2031__uFEFF__u2014_/* $VF was: spr⅜‱﻿— */(s3, aobject);
+   }
+
+   private static /* synthetic */ void spr_u25A0__u2515_(sprhxo arg0, sprdso arg1, String arg2, boolean arg3) {
         Iterator iterator;
         sprwin sprwin2;
-        sprqyo sprqyo2 = new sprqyo(sprazo.cfr_renamed_17125(arg2), "application/vnd.openxmlformats-package.relationships+xml");
-        sprwin sprwin3 = sprwin2 = new sprwin(sprqyo2.cfr_renamed_13232(), arg3);
-        sprwin3.cfr_renamed_12458("Relationships");
-        sprwin3.cfr_renamed_12405("xmlns", "http://schemas.openxmlformats.org/package/2006/relationships");
+        sprqyo sprqyo2 = new sprqyo(sprazo.spr_u2581__u2519_(arg2), "application/vnd.openxmlformats-package.relationships+xml");
+        sprwin sprwin3 = sprwin2 = new sprwin(sprqyo2.spr_u25D1__u250D_(), arg3);
+        sprwin3.spr_u2594__u00AC_("Relationships");
+        sprwin3.spr_u253B__u00A9_("xmlns", "http://schemas.openxmlformats.org/package/2006/relationships");
         Iterator iterator2 = iterator = arg1.iterator();
         while (iterator2.hasNext()) {
             sprwro sprwro2 = (sprwro)iterator.next();
             sprwin sprwin4 = sprwin2;
-            sprwin2.cfr_renamed_12423("Relationship");
-            sprwin4.cfr_renamed_12405("Id", sprwro2.cfr_renamed_19());
-            sprwin4.cfr_renamed_12405("Type", sprwro2.cfr_renamed_324());
+            sprwin2.spr_u2541__u00A9_("Relationship");
+            sprwin4.spr_u253B__u00A9_("Id", sprwro2.spr_u2539__u2018_());
+            sprwin4.spr_u253B__u00A9_("Type", sprwro2.spr_u2583_());
             sprwro sprwro3 = sprwro2;
-            sprwin4.cfr_renamed_12405("Target", sprwro3.cfr_renamed_4750());
-            if (sprwro3.cfr_renamed_17126()) {
-                sprwin2.cfr_renamed_12405("TargetMode", "External");
+            sprwin4.spr_u253B__u00A9_("Target", sprwro3.spr_u2504__u21C7_());
+            if (sprwro3.spr_u250C__u251A_()) {
+                sprwin2.spr_u253B__u00A9_("TargetMode", "External");
             }
-            sprwin2.cfr_renamed_12439();
+            sprwin2.spr_u2109__u00AC_();
             iterator2 = iterator;
         }
-        sprwin2.cfr_renamed_12453();
-        arg0.cfr_renamed_13274().cfr_renamed_13275(sprqyo2);
-    }
-
-    public static String cfr_renamed_17125(String arg0) {
-        String string = arg0;
-        int n = string.lastIndexOf(47);
-        String string2 = string.substring(0, 0 + (n + 1));
-        String string3 = string.substring(n + 1);
-        Object[] objectArray = new Object[3];
-        objectArray[0] = string2.startsWith("/") ? "" : "/";
-        objectArray[1] = string2;
-        objectArray[2] = string3;
-        return sprraia.cfr_renamed_11562(spriho.cfr_renamed_9("B>Du\bsf|\\bJ!B<D KkU}"), objectArray);
+        sprwin2.spr_u322E__u20DE__u00AC_();
+        arg0.spr_u257D__u2516_().spr_u2154__u2516_(sprqyo2);
     }
 }
-

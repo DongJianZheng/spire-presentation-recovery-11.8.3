@@ -1,117 +1,113 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
-
-import com.spire.presentation.packages.sprrgga;
-import com.spire.presentation.packages.sprtea;
 
 @sprtea
 public class sprfap {
-    private short cfr_renamed_1;
-    private short cfr_renamed_2;
-    private short cfr_renamed_3;
-    private short cfr_renamed_4;
+   private short spr_u2026_;
+   private short spr_u203C_;
+   private short spr_u201D_;
+   private short spr_u2031_;
 
-    public void cfr_renamed_18645(short arg0) {
-        this.cfr_renamed_1 = arg0;
-    }
+   public void spr_u2122__u251D_/* $VF was: spr™┝ */(short i) {
+      this.spr_u2026_ = (short)i;
+   }
 
-    public static String cfr_renamed_9(String s) {
-        int n = s.length();
-        int n2 = n - 1;
-        char[] cArray = new char[n];
-        int n3 = (3 ^ 5) << 3 ^ 3;
-        int cfr_ignored_0 = (2 ^ 5) << 4 ^ 2 << 1;
-        int n4 = n2;
-        int n5 = (3 ^ 5) << 3 ^ 4;
-        while (n4 >= 0) {
-            int n6 = n2--;
-            cArray[n6] = (char)(s.charAt(n6) ^ n5);
-            if (n2 < 0) break;
-            int n7 = n2--;
-            cArray[n7] = (char)(s.charAt(n7) ^ n3);
-            n4 = n2;
-        }
-        return new String(cArray);
-    }
+   public static String spr_u2156__u201C_/* $VF was: spr⅖“ */(String s) {
+      int k1 = (3 ^ 5) << 3 ^ 4;
+      int l1 = (2 ^ 5) << 4 ^ 2 << 1;
+      int i2 = (3 ^ 5) << 3 ^ 3;
+      int j2 = s.length();
+      char[] achar1 = new char[j2];
+      boolean flag = true;
+      int j;
+      int i1 = j = j2 - 1;
+      char[] achar = achar1;
+      int k = i2;
+      int l = i1;
+      int i = k1;
 
-    public short cfr_renamed_14887() {
-        return this.cfr_renamed_2;
-    }
+      while (l >= 0) {
+         l1 = j;
+         int j1 = s.charAt(j);
+         j--;
+         achar[l1] = (char)(j1 ^ i);
+         if (j < 0) {
+            break;
+         }
 
-    public sprfap() {
-    }
+         j1 = j--;
+         achar[j1] = (char)(s.charAt(j1) ^ k);
+         l = j;
+      }
 
-    public void cfr_renamed_18646(short arg0) {
-        this.cfr_renamed_3 = arg0;
-    }
+      return new String(achar);
+   }
 
-    public void cfr_renamed_18647(short arg0) {
-        this.cfr_renamed_4 = arg0;
-    }
+   public short spr_u2527__u2524_/* $VF was: spr┧┤ */() {
+      return this.spr_u203C_;
+   }
 
-    public short cfr_renamed_13341() {
-        return this.cfr_renamed_1;
-    }
+   public sprfap() {
+   }
 
-    public void cfr_renamed_18648(short arg0, short arg1, short arg2, short arg3) {
-        sprfap sprfap2 = this;
-        sprfap2.cfr_renamed_2 = sprrgga.cfr_renamed_18292(sprfap2.cfr_renamed_2, arg0);
-        sprfap2.cfr_renamed_4 = sprrgga.cfr_renamed_18292(sprfap2.cfr_renamed_4, arg1);
-        sprfap2.cfr_renamed_1 = sprrgga.cfr_renamed_13324(sprfap2.cfr_renamed_1, arg2);
-        sprfap2.cfr_renamed_3 = sprrgga.cfr_renamed_13324(sprfap2.cfr_renamed_3, arg3);
-    }
+   public void spr_u2524__u251D_/* $VF was: spr┤┝ */(short i) {
+      this.spr_u201D_ = (short)i;
+   }
 
-    public short cfr_renamed_14888() {
-        return this.cfr_renamed_4;
-    }
+   public void spr_u201D__u251D_/* $VF was: spr”┝ */(short i) {
+      this.spr_u2031_ = (short)i;
+   }
 
-    public sprfap(int arg0, int arg1, int arg2, int arg3) {
-        this((short)arg0, (short)arg1, (short)arg2, (short)arg3);
-    }
+   public short spr_u2109__u2513_/* $VF was: spr℉┓ */() {
+      return this.spr_u2026_;
+   }
 
-    public short cfr_renamed_14889() {
-        return this.cfr_renamed_3;
-    }
+   public void spr_u258D__u2524_/* $VF was: spr▍┤ */(short i, short j, short k, short l) {
+      this.spr_u203C_ = sprrgga.spr_u00AE__u203B__uFEFF__u2014_/* $VF was: spr®※﻿— */(this.spr_u203C_, (short)i);
+      this.spr_u2031_ = sprrgga.spr_u00AE__u203B__uFEFF__u2014_/* $VF was: spr®※﻿— */(this.spr_u2031_, (short)j);
+      this.spr_u2026_ = sprrgga.spr_u2556__u2042__uFEFF__u2014_/* $VF was: spr╖⁂﻿— */(this.spr_u2026_, (short)k);
+      this.spr_u201D_ = sprrgga.spr_u2556__u2042__uFEFF__u2014_/* $VF was: spr╖⁂﻿— */(this.spr_u201D_, (short)l);
+   }
 
-    public boolean cfr_renamed_29() {
-        return this.cfr_renamed_2 == 0 && this.cfr_renamed_4 == 0 && this.cfr_renamed_1 == 0 && this.cfr_renamed_3 == 0;
-    }
+   public short spr_u250E__u2524_/* $VF was: spr┎┤ */() {
+      return this.spr_u2031_;
+   }
 
-    public short cfr_renamed_13487() {
-        return this.cfr_renamed_1;
-    }
+   public sprfap(int i, int j, int k, int l) {
+      this((short)i, (short)j, (short)k, (short)l);
+   }
 
-    public short cfr_renamed_13429() {
-        return this.cfr_renamed_4;
-    }
+   public short spr_uFEFF__u2014__u2524_/* $VF was: spr﻿—┤ */() {
+      return this.spr_u201D_;
+   }
 
-    public void cfr_renamed_18649(short arg0) {
-        this.cfr_renamed_2 = arg0;
-    }
+   public boolean spr_u250A__u2013_/* $VF was: spr┊– */() {
+      return this.spr_u203C_ == 0 && this.spr_u2031_ == 0 && this.spr_u2026_ == 0 && this.spr_u201D_ == 0;
+   }
 
-    public short cfr_renamed_13342() {
-        return this.cfr_renamed_3;
-    }
+   public short spr_u2544__u251C_/* $VF was: spr╄├ */() {
+      return this.spr_u2026_;
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprfap(short s, short s2, short s3, short s4) {
-        void arg2;
-        void arg1;
-        void arg0;
-        sprfap sprfap2 = this;
-        sprfap sprfap3 = this;
-        sprfap3.cfr_renamed_2 = arg0;
-        sprfap3.cfr_renamed_4 = arg1;
-        sprfap2.cfr_renamed_1 = arg2;
-        sprfap2.cfr_renamed_3 = s4;
-    }
+   public short spr_u2518__u250A_/* $VF was: spr┘┊ */() {
+      return this.spr_u2031_;
+   }
 
-    public short cfr_renamed_13430() {
-        return this.cfr_renamed_2;
-    }
+   public void spr_u258C__u251D_/* $VF was: spr▌┝ */(short i) {
+      this.spr_u203C_ = (short)i;
+   }
+
+   public short spr_u250E__u250A_/* $VF was: spr┎┊ */() {
+      return this.spr_u201D_;
+   }
+
+   public sprfap(short i, short j, short k, short l) {
+      this.spr_u203C_ = (short)i;
+      this.spr_u2031_ = (short)j;
+      this.spr_u2026_ = (short)k;
+      this.spr_u201D_ = (short)l;
+   }
+
+   public short spr_u2580__u2509_/* $VF was: spr▀┉ */() {
+      return this.spr_u203C_;
+   }
 }
-

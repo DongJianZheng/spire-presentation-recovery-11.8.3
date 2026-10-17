@@ -1,53 +1,31 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprbgb;
-import com.spire.presentation.packages.spreya;
-import com.spire.presentation.packages.sprh;
-import com.spire.presentation.packages.sprhgb;
-import com.spire.presentation.packages.sprije;
-import com.spire.presentation.packages.sprm;
-import com.spire.presentation.packages.sprmfb;
-import com.spire.presentation.packages.sprpjd;
-import com.spire.presentation.packages.sprtzd;
-import com.spire.presentation.packages.sprzyfa;
+public abstract class sprubb extends sprbgb {
+   private sprhgb spr_u2031_;
 
-public abstract class sprubb
-extends sprbgb {
-    private sprhgb cfr_renamed_4;
+   public sprubb(sprije sprije, sprhgb sprhgb) {
+      super(sprije);
+      this.spr_u2031_ = sprhgb;
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprubb(sprije sprije2, sprhgb sprhgb2) {
-        super((sprije)arg0);
-        void arg0;
-        this.cfr_renamed_4 = sprhgb2;
-    }
+   public abstract sprh spr_u2444__u203B_/* $VF was: spr⑄※ */(sprtzd sprtzd);
 
-    public abstract sprh cfr_renamed_1584(sprtzd var1);
+   @Override
+   public spreya spr_u251C_/* $VF was: spr├ */(sprije sprije, byte[] abyte) throws sprmfb {
+      sprh sprh;
+      (sprh = this.spr_u2444__u203B_/* $VF was: spr⑄※ */(this.spr_u250C_/* $VF was: spr┌ */().spr_u250F_/* $VF was: spr┏ */())).spr_u2510_/* $VF was: spr┐ */(false, this.spr_u2031_);
 
-    /*
-     * WARNING - Removed back jump from a try to a catch block - possible behaviour change.
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    @Override
-    public spreya cfr_renamed_1534(sprije arg0, byte[] arg1) throws sprmfb {
-        sprubb sprubb2 = this;
-        sprh sprh2 = sprubb2.cfr_renamed_1584(sprubb2.cfr_renamed_615().cfr_renamed_593());
-        sprh2.cfr_renamed_1217(false, this.cfr_renamed_4);
-        try {
-            byte[] byArray = sprh2.cfr_renamed_1337(arg1, 0, arg1.length);
-            if (!arg0.cfr_renamed_593().equals(sprm.cfr_renamed_1262)) return new spreya(arg0, byArray);
-            return new spreya(arg0, byArray);
-        }
-        catch (sprpjd sprpjd2) {
-            throw new sprmfb(new StringBuilder().insert(0, sprzyfa.cfr_renamed_9("\u001e1\n=\u0007:K+\u0004\u007f\u0019:\b0\u001d:\u0019\u007f\u0018:\b-\u000e+K4\u000e&Q\u007f")).append(sprpjd2.getMessage()).toString(), sprpjd2);
-        }
-    }
+      try {
+         byte[] abyte1 = sprh.spr_u250A_/* $VF was: spr┊ */(abyte, 0, abyte.length);
+         return sprije.spr_u250F_/* $VF was: spr┏ */().equals(sprm.spr_u246B_) ? new spreya(sprije, abyte1) : new spreya(sprije, abyte1);
+      } catch (sprpjd sprpjd) {
+         throw new sprmfb(
+            new StringBuilder()
+               .insert(0, sprzyfa.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u001e1\n=\u0007:K+\u0004\u007f\u0019:\b0\u001d:\u0019\u007f\u0018:\b-\u000e+K4\u000e&Q\u007f"))
+               .append(sprpjd.getMessage())
+               .toString(),
+            sprpjd
+         );
+      }
+   }
 }
-

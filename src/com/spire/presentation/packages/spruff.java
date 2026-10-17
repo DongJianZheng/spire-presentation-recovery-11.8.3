@@ -1,53 +1,37 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprajp;
-import com.spire.presentation.packages.sprhvf;
-import com.spire.presentation.packages.sprkoe;
-import com.spire.presentation.packages.sprqyy;
 import java.security.spec.AlgorithmParameterSpec;
 import java.util.HashMap;
 import java.util.Map;
 
-public class spruff
-implements AlgorithmParameterSpec {
-    private static Map cfr_renamed_112;
-    public static final spruff cfr_renamed_119;
-    public static final spruff cfr_renamed_91;
-    public static final spruff cfr_renamed_0;
-    public static final spruff cfr_renamed_1;
-    private final String cfr_renamed_2;
-    public static final spruff cfr_renamed_3;
-    public static final spruff cfr_renamed_4;
+public class spruff implements AlgorithmParameterSpec {
+      private spruff(sprhvf parameters) {
+      this.spr_u203C_ = parameters.spr_u232D__uFEFF__u2014_();
+   }
 
-    public String cfr_renamed_313() {
-        return this.cfr_renamed_2;
-    }
+   private static Map spr_u00B6_ = new HashMap();
+   public static final spruff spr_u201C_ = new spruff(sprhvf.spr_u00B6_);
+   public static final spruff spr_u2018_ = new spruff(sprhvf.spr_u00A9_);
+   public static final spruff spr_u2020_ = new spruff(sprhvf.spr_u00AC_);
+   public static final spruff spr_u2026_ = new spruff(sprhvf.spr_uFE3B_);
+   private final String spr_u203C_;
+   public static final spruff spr_u201D_ = new spruff(sprhvf.spr_u2019_);
+   public static final spruff spr_u2031_ = new spruff(sprhvf.spr_u203C_);
 
-    static {
-        cfr_renamed_0 = new spruff(sprhvf.cfr_renamed_114);
-        cfr_renamed_4 = new spruff(sprhvf.cfr_renamed_2);
-        cfr_renamed_119 = new spruff(sprhvf.cfr_renamed_112);
-        cfr_renamed_3 = new spruff(sprhvf.cfr_renamed_152);
-        cfr_renamed_91 = new spruff(sprhvf.cfr_renamed_86);
-        cfr_renamed_1 = new spruff(sprhvf.cfr_renamed_96);
-        cfr_renamed_112 = new HashMap();
-        cfr_renamed_112.put(sprqyy.cfr_renamed_9("RqNpPuN3\t6"), cfr_renamed_0);
-        cfr_renamed_112.put(sprajp.cfr_renamed_9("(v4w*r45p3"), cfr_renamed_4);
-        cfr_renamed_112.put(sprqyy.cfr_renamed_9("RqNpPuN=\t2"), cfr_renamed_119);
-        cfr_renamed_112.put(sprajp.cfr_renamed_9("(v4w*r4;s1"), cfr_renamed_3);
-        cfr_renamed_112.put(sprqyy.cfr_renamed_9("kHwIiLw\r5\r6"), cfr_renamed_91);
-        cfr_renamed_112.put(sprajp.cfr_renamed_9("l2p3n6pw0q5"), cfr_renamed_1);
-    }
+   public String spr_u232D__uFEFF__u2014_/* $VF was: spr⌭﻿— */() {
+      return this.spr_u203C_;
+   }
 
-    public static spruff cfr_renamed_5644(String arg0) {
-        return (spruff)cfr_renamed_112.get(sprkoe.cfr_renamed_425(arg0));
-    }
+   static {
+      spr_u00B6_.put(sprqyy.spr_u2156__u201C_/* $VF was: spr⅖“ */("RqNpPuN3\t6"), spr_u2020_);
+      spr_u00B6_.put(sprajp.spr_u2156__u201C_/* $VF was: spr⅖“ */("(v4w*r45p3"), spr_u2031_);
+      spr_u00B6_.put(sprqyy.spr_u2156__u201C_/* $VF was: spr⅖“ */("RqNpPuN=\t2"), spr_u201C_);
+      spr_u00B6_.put(sprajp.spr_u2156__u201C_/* $VF was: spr⅖“ */("(v4w*r4;s1"), spr_u201D_);
+      spr_u00B6_.put(sprqyy.spr_u2156__u201C_/* $VF was: spr⅖“ */("kHwIiLw\r5\r6"), spr_u2018_);
+      spr_u00B6_.put(sprajp.spr_u2156__u201C_/* $VF was: spr⅖“ */("l2p3n6pw0q5"), spr_u2026_);
+   }
 
-    private /* synthetic */ spruff(sprhvf sprhvf2) {
-        this.cfr_renamed_2 = sprhvf2.cfr_renamed_313();
-    }
+   public static spruff spr_u322B__u20E1__u222F_/* $VF was: spr㈫⃡∯ */(String s) {
+      return (spruff)spr_u00B6_.get(sprkoe.spr_u2578__u201D_/* $VF was: spr╸” */(s));
+   }
 }
-

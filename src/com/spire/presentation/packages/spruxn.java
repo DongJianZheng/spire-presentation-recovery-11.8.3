@@ -1,47 +1,34 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprdsp;
-import com.spire.presentation.packages.sprpxn;
-import com.spire.presentation.packages.sprtea;
-import com.spire.presentation.packages.sprvqo;
-
 @sprtea
-public class spruxn
-extends sprpxn {
-    @Override
-    public sprdsp cfr_renamed_13484() {
-        return this.cfr_renamed_14856().cfr_renamed_13484();
-    }
+public class spruxn extends sprpxn {
+   @Override
+   public sprdsp spr_u232B__u2510_/* $VF was: spr⌫┐ */() {
+      return this.spr_u21A1__u250D_/* $VF was: spr↡┍ */().spr_u232B__u2510_/* $VF was: spr⌫┐ */();
+   }
 
-    public spruxn(sprvqo arg0) {
-        super(arg0);
-    }
+   public spruxn(sprvqo sprvqo) {
+      super(sprvqo);
+   }
 
-    @Override
-    public int cfr_renamed_14862(int arg0) {
-        Object object = this.cfr_renamed_14856().cfr_renamed_13323().cfr_renamed_576(arg0);
-        if (object != null) {
-            return (Integer)object;
-        }
-        return 0;
-    }
+   @Override
+   public int spr_u2339__u2510_/* $VF was: spr⌹┐ */(int i) {
+      Object object;
+      return (object = this.spr_u21A1__u250D_/* $VF was: spr↡┍ */().spr_u2153__u251D_/* $VF was: spr⅓┝ */().spr_u2534_/* $VF was: spr┴ */(i)) != null ? (Integer)object : 0;
+   }
 
-    @Override
-    public sprdsp cfr_renamed_14855() {
-        int n;
-        sprdsp sprdsp2 = new sprdsp(this.cfr_renamed_14856().cfr_renamed_13323().cfr_renamed_11861());
-        int n2 = n = 0;
-        while (n2 < this.cfr_renamed_14856().cfr_renamed_13323().cfr_renamed_11861()) {
-            spruxn spruxn2 = this;
-            int n3 = spruxn2.cfr_renamed_14856().cfr_renamed_13323().cfr_renamed_7861(n);
-            int n4 = (Integer)spruxn2.cfr_renamed_14856().cfr_renamed_13323().cfr_renamed_13485(n);
-            sprdsp2.cfr_renamed_12962(n4, n3);
-            n2 = ++n;
-        }
-        return sprdsp2;
-    }
+   @Override
+   public sprdsp spr_u3020__u2510_/* $VF was: spr〠┐ */() {
+      sprdsp sprdsp = new sprdsp(this.spr_u21A1__u250D_/* $VF was: spr↡┍ */().spr_u2153__u251D_/* $VF was: spr⅓┝ */().spr_u2593__u00AC_/* $VF was: spr▓¬ */());
+
+      int i;
+      for (int l = i = 0; l < this.spr_u21A1__u250D_/* $VF was: spr↡┍ */().spr_u2153__u251D_/* $VF was: spr⅓┝ */().spr_u2593__u00AC_/* $VF was: spr▓¬ */(); l = i) {
+         int j = this.spr_u21A1__u250D_/* $VF was: spr↡┍ */().spr_u2153__u251D_/* $VF was: spr⅓┝ */().spr_u2153__u2326_/* $VF was: spr⅓⌦ */(i);
+         int k = (Integer)this.spr_u21A1__u250D_/* $VF was: spr↡┍ */().spr_u2153__u251D_/* $VF was: spr⅓┝ */().spr_u253C__u250D_/* $VF was: spr┼┍ */(i);
+         i++;
+         sprdsp.spr_u222F__u2506_/* $VF was: spr∯┆ */(k, j);
+      }
+
+      return sprdsp;
+   }
 }
-

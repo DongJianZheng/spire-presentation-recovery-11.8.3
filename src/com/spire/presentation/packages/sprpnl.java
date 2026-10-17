@@ -1,108 +1,94 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sproze;
 import java.io.IOException;
 import java.io.OutputStream;
 
 public class sprpnl {
-    public boolean cfr_renamed_1;
-    public byte[] cfr_renamed_2;
-    public boolean cfr_renamed_3;
-    public int cfr_renamed_4;
+   public boolean spr_u2026_;
+   public byte[] spr_u203C_;
+   public boolean spr_u201D_;
+   public int spr_u2031_;
 
-    public byte[] cfr_renamed_2609() {
-        return this.cfr_renamed_2;
-    }
+   public byte[] spr_u2534__u00AE_/* $VF was: spr┴® */() {
+      return this.spr_u203C_;
+   }
 
-    public boolean equals(Object arg0) {
-        if (arg0 == this) {
-            return true;
-        }
-        if (arg0 instanceof sprpnl) {
-            sprpnl sprpnl2 = (sprpnl)arg0;
-            if (this.cfr_renamed_4 == sprpnl2.cfr_renamed_4 && this.cfr_renamed_3 == sprpnl2.cfr_renamed_3) {
-                return sproze.cfr_renamed_92(this.cfr_renamed_2, sprpnl2.cfr_renamed_2);
-            }
-        }
-        return false;
-    }
+   @Override
+   public boolean equals(Object object) {
+      if (object == this) {
+         return true;
+      }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprpnl(int n, boolean bl, boolean bl2, byte[] byArray) {
-        void arg2;
-        void arg1;
-        void arg0;
-        sprpnl sprpnl2 = this;
-        sprpnl sprpnl3 = this;
-        sprpnl3.cfr_renamed_4 = arg0;
-        sprpnl3.cfr_renamed_3 = arg1;
-        sprpnl2.cfr_renamed_1 = arg2;
-        sprpnl2.cfr_renamed_2 = byArray;
-    }
+      if (object instanceof sprpnl) {
+         sprpnl sprpnl = (sprpnl)object;
+         if (this.spr_u2031_ == sprpnl.spr_u2031_ && this.spr_u201D_ == sprpnl.spr_u201D_) {
+            return sproze.spr_u2520__u201D_/* $VF was: spr┠” */(this.spr_u203C_, sprpnl.spr_u203C_);
+         }
+      }
 
-    public void cfr_renamed_2623(OutputStream arg0) throws IOException {
-        OutputStream outputStream;
-        sprpnl sprpnl2;
-        int n = this.cfr_renamed_2.length + 1;
-        if (this.cfr_renamed_1) {
-            sprpnl2 = this;
-            OutputStream outputStream2 = arg0;
-            int n2 = n;
-            OutputStream outputStream3 = arg0;
-            outputStream3.write(255);
-            outputStream3.write((byte)(n >> 24));
-            arg0.write((byte)(n2 >> 16));
-            outputStream2.write((byte)(n2 >> 8));
-            outputStream2.write((byte)n);
-        } else if (n < 192) {
-            sprpnl2 = this;
-            arg0.write((byte)n);
-        } else if (n <= 8383) {
-            sprpnl2 = this;
-            OutputStream outputStream4 = arg0;
-            outputStream4.write((byte)(((n -= 192) >> 8 & 0xFF) + 192));
-            outputStream4.write((byte)n);
-        } else {
-            OutputStream outputStream5 = arg0;
-            int n3 = n;
-            OutputStream outputStream6 = arg0;
-            arg0.write(255);
-            outputStream6.write((byte)(n >> 24));
-            outputStream6.write((byte)(n >> 16));
-            outputStream5.write((byte)(n3 >> 8));
-            outputStream5.write((byte)n3);
-            sprpnl2 = this;
-        }
-        OutputStream outputStream7 = arg0;
-        if (sprpnl2.cfr_renamed_3) {
-            outputStream7.write(0x80 | this.cfr_renamed_4);
-            outputStream = arg0;
-        } else {
-            outputStream7.write(this.cfr_renamed_4);
-            outputStream = arg0;
-        }
-        outputStream.write(this.cfr_renamed_2);
-    }
+      return false;
+   }
 
-    public int cfr_renamed_324() {
-        return this.cfr_renamed_4;
-    }
+   public sprpnl(int i, boolean j, boolean k, byte[] abyte) {
+      this.spr_u2031_ = i;
+      this.spr_u201D_ = (boolean)j;
+      this.spr_u2026_ = (boolean)k;
+      this.spr_u203C_ = abyte;
+   }
 
-    public int hashCode() {
-        return (this.cfr_renamed_3 ? 1 : 0) + 7 * this.cfr_renamed_4 + 49 * sproze.cfr_renamed_95(this.cfr_renamed_2);
-    }
+   public void spr_u251C__u2023_/* $VF was: spr├‣ */(OutputStream outputstream) throws IOException {
+      int i = this.spr_u203C_.length + 1;
+      sprpnl sprpnl;
+      if (this.spr_u2026_) {
+         sprpnl = this;
+         outputstream.write(255);
+         outputstream.write((byte)(i >> 24));
+         outputstream.write((byte)(i >> 16));
+         outputstream.write((byte)(i >> 8));
+         outputstream.write((byte)i);
+      } else if (i < 192) {
+         sprpnl = this;
+         outputstream.write((byte)i);
+      } else if (i <= 8383) {
+         sprpnl = this;
+         i -= 192;
+         outputstream.write((byte)((i >> 8 & 0xFF) + 192));
+         outputstream.write((byte)i);
+      } else {
+         outputstream.write(255);
+         outputstream.write((byte)(i >> 24));
+         outputstream.write((byte)(i >> 16));
+         outputstream.write((byte)(i >> 8));
+         outputstream.write((byte)i);
+         sprpnl = this;
+      }
 
-    public boolean cfr_renamed_7592() {
-        return this.cfr_renamed_1;
-    }
+      OutputStream outputstream1;
+      if (sprpnl.spr_u201D_) {
+         outputstream.write(128 | this.spr_u2031_);
+         outputstream1 = outputstream;
+      } else {
+         outputstream.write(this.spr_u2031_);
+         outputstream1 = outputstream;
+      }
 
-    public boolean cfr_renamed_101() {
-        return this.cfr_renamed_3;
-    }
+      outputstream1.write(this.spr_u203C_);
+   }
+
+   public int spr_u2583_/* $VF was: spr▃ */() {
+      return this.spr_u2031_;
+   }
+
+   @Override
+   public int hashCode() {
+      return (this.spr_u201D_ ? 1 : 0) + 7 * this.spr_u2031_ + 49 * sproze.spr_u06E9__u2021_/* $VF was: spr۩‡ */(this.spr_u203C_);
+   }
+
+   public boolean spr_u21C6__u2476_/* $VF was: spr⇆⑶ */() {
+      return this.spr_u2026_;
+   }
+
+   public boolean spr_u2013__u21C7_/* $VF was: spr–⇇ */() {
+      return this.spr_u201D_;
+   }
 }
-

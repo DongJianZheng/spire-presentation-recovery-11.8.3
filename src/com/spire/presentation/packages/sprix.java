@@ -1,11 +1,5 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprmnk;
-
 public interface sprix {
-    public void cfr_renamed_9760(sprmnk var1);
+   void spr_u2528__u2013_/* $VF was: spr┨– */(sprmnk sprmnk);
 }
-

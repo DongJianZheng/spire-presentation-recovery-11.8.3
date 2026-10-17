@@ -1,39 +1,25 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprrzo;
-import com.spire.presentation.packages.sprtea;
-import com.spire.presentation.packages.sprujo;
-import com.spire.presentation.packages.sprvvja;
-import com.spire.presentation.packages.sprzhp;
-
 @sprtea
-public class sprzfp
-extends sprzhp {
-    @sprtea
-    public int[] cfr_renamed_4;
+public class sprzfp extends sprzhp {
+   @sprtea
+   public int[] spr_u2031_;
 
-    public static sprzfp cfr_renamed_18882(sprujo arg0) {
-        sprujo sprujo2 = arg0;
-        int[] nArray = sprrzo.cfr_renamed_18661(sprujo2, sprujo2.cfr_renamed_13218() & 0xFFFF);
-        new sprzfp().cfr_renamed_4 = nArray;
-        return new sprzfp();
-    }
+   public static sprzfp spr_u250D__u2525_/* $VF was: spr┍┥ */(sprujo sprujo) {
+      int[] aint = sprrzo.spr_u00AC__u251D_/* $VF was: spr¬┝ */(sprujo, sprujo.spr_u201C__u2514_/* $VF was: spr“└ */() & 65535);
+      sprzfp sprzfp = new sprzfp();
+      sprzfp.spr_u2031_ = aint;
+      return sprzfp;
+   }
 
-    @Override
-    public Iterable cfr_renamed_18766() {
-        return sprvvja.cfr_renamed_11609(this.cfr_renamed_4);
-    }
+   @Override
+   public Iterable spr_u2546__u2525_/* $VF was: spr╆┥ */() {
+      return sprvvja.spr_u2243__u2158_/* $VF was: spr≃⅘ */(this.spr_u2031_);
+   }
 
-    @Override
-    public int cfr_renamed_18872(int arg0) {
-        int n = sprvvja.cfr_renamed_18923(sprvvja.cfr_renamed_11609(this.cfr_renamed_4), arg0);
-        if (n < 0) {
-            return -1;
-        }
-        return n;
-    }
+   @Override
+   public int spr_u2520__u2525_/* $VF was: spr┠┥ */(int i) {
+      int j;
+      return (j = sprvvja.spr_u2504__u244A__uFEFF__u2014_/* $VF was: spr┄⑊﻿— */(sprvvja.spr_u2243__u2158_/* $VF was: spr≃⅘ */(this.spr_u2031_), i)) < 0 ? -1 : j;
+   }
 }
-

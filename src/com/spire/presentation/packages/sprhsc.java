@@ -1,13 +1,7 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprfyc;
-
 public class sprhsc {
-    public byte[] cfr_renamed_3045(int arg0, boolean arg1) {
-        return new sprfyc(this, null).cfr_renamed_3045(arg0, arg1);
-    }
+   public byte[] spr_u2512__uFE34_/* $VF was: spr┒︴ */(int i, boolean j) {
+      return new sprfyc(this, null).spr_u2512__uFE34_/* $VF was: spr┒︴ */(i, (boolean)j);
+   }
 }
-

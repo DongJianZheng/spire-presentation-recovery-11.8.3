@@ -1,32 +1,22 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprifm;
-import com.spire.presentation.packages.sprjah;
-import com.spire.presentation.packages.sprkfm;
-import com.spire.presentation.packages.sprmam;
-import com.spire.presentation.packages.sprpik;
 import java.io.IOException;
 
-public class sprwem
-extends sprkfm {
-    public sprwem(sprifm arg0, int arg1, sprpik arg2, byte[] arg3, byte[] arg4) {
-        super(arg0, arg1, arg2, arg3, arg4);
-    }
+public class sprwem extends sprkfm {
+   public sprwem(sprifm sprifm, int i, sprpik sprpik, byte[] abyte, byte[] abyte1) {
+      super(sprifm, i, sprpik, abyte, abyte1);
+   }
 
-    public sprwem(sprmam arg0) throws IOException {
-        super(arg0);
-    }
+   public sprwem(sprmam sprmam) throws IOException {
+      super(sprmam);
+   }
 
-    @Override
-    public void cfr_renamed_11038(sprjah arg0) throws IOException {
-        arg0.cfr_renamed_11039(7, this.cfr_renamed_7661());
-    }
+   @Override
+   public void spr_u2504__u2013_/* $VF was: spr┄– */(sprjah sprjah) throws IOException {
+      sprjah.spr_u2515__u232C_/* $VF was: spr┕⌬ */(7, this.spr_uFE3B__u2500_/* $VF was: spr︻─ */());
+   }
 
-    public sprwem(sprifm arg0, int arg1, int arg2, sprpik arg3, byte[] arg4, byte[] arg5) {
-        super(arg0, arg1, arg2, arg3, arg4, arg5);
-    }
+   public sprwem(sprifm sprifm, int i, int j, sprpik sprpik, byte[] abyte, byte[] abyte1) {
+      super(sprifm, i, j, sprpik, abyte, abyte1);
+   }
 }
-

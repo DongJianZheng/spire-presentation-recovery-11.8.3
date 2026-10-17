@@ -1,69 +1,77 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
 public class spruaf {
-    public static final int cfr_renamed_3 = 4;
-    public static final int cfr_renamed_4 = 32;
+   public static final int spr_u201D_ = 4;
+   public static final int spr_u2031_ = 32;
 
-    public static Integer cfr_renamed_279(int arg0) {
-        return arg0;
-    }
+   public static Integer spr_u2449__u201D_/* $VF was: spr⑉” */(int i) {
+      return i;
+   }
 
-    public static int cfr_renamed_5201(int arg0) {
-        return Integer.numberOfLeadingZeros(arg0);
-    }
+   public static int spr_u2444__u222C_/* $VF was: spr⑄∬ */(int i) {
+      return Integer.numberOfLeadingZeros(i);
+   }
 
-    public static int cfr_renamed_931(int arg0) {
-        return Integer.bitCount(arg0);
-    }
+   public static int spr_u2551__u2021_/* $VF was: spr║‡ */(int i) {
+      return Integer.bitCount(i);
+   }
 
-    public static int cfr_renamed_493(int arg0, int arg1) {
-        return Integer.rotateRight(arg0, arg1);
-    }
+   public static int spr_u2550__u201D_/* $VF was: spr═” */(int i, int j) {
+      return Integer.rotateRight(i, j);
+   }
 
-    public static String cfr_renamed_9(String s) {
-        int n = s.length();
-        int n2 = n - 1;
-        char[] cArray = new char[n];
-        int n3 = 1 << 3 ^ 3;
-        int cfr_ignored_0 = (3 ^ 5) << 3 ^ (3 ^ 5);
-        int n4 = n2;
-        int n5 = 2 ^ 5;
-        while (n4 >= 0) {
-            int n6 = n2--;
-            cArray[n6] = (char)(s.charAt(n6) ^ n5);
-            if (n2 < 0) break;
-            int n7 = n2--;
-            cArray[n7] = (char)(s.charAt(n7) ^ n3);
-            n4 = n2;
-        }
-        return new String(cArray);
-    }
+   public static String spr_u2156__u201C_/* $VF was: spr⅖“ */(String s) {
+      int j1 = (3 ^ 5) << 3 ^ 3 ^ 5;
+      int k1 = 2 ^ 5;
+      int l1 = 1 << 3 ^ 3;
+      int i2 = s.length();
+      char[] achar1 = new char[i2];
+      boolean flag = true;
+      int j;
+      int l = j = i2 - 1;
+      char[] achar = achar1;
+      int k = l1;
+      j1 = l;
+      int i = k1;
 
-    public static int cfr_renamed_5202(int arg0) {
-        return Integer.reverseBytes(arg0);
-    }
+      while (j1 >= 0) {
+         k1 = j;
+         int i1 = s.charAt(j);
+         j--;
+         achar[k1] = (char)(i1 ^ i);
+         if (j < 0) {
+            break;
+         }
 
-    public static int cfr_renamed_5203(int arg0) {
-        return Integer.numberOfTrailingZeros(arg0);
-    }
+         i1 = j--;
+         achar[i1] = (char)(s.charAt(i1) ^ k);
+         j1 = j;
+      }
 
-    public static int cfr_renamed_5204(int arg0) {
-        return Integer.highestOneBit(arg0);
-    }
+      return new String(achar);
+   }
 
-    public static int cfr_renamed_494(int arg0, int arg1) {
-        return Integer.rotateLeft(arg0, arg1);
-    }
+   public static int spr_u2122__u222D_/* $VF was: spr™∭ */(int i) {
+      return Integer.reverseBytes(i);
+   }
 
-    public static int cfr_renamed_5205(int arg0) {
-        return Integer.reverse(arg0);
-    }
+   public static int spr_u2506__u222D_/* $VF was: spr┆∭ */(int i) {
+      return Integer.numberOfTrailingZeros(i);
+   }
 
-    public static int cfr_renamed_5206(int arg0) {
-        return Integer.lowestOneBit(arg0);
-    }
+   public static int spr_u233C__u222C_/* $VF was: spr⌼∬ */(int i) {
+      return Integer.highestOneBit(i);
+   }
+
+   public static int spr_u00AE__u2021_/* $VF was: spr®‡ */(int i, int j) {
+      return Integer.rotateLeft(i, j);
+   }
+
+   public static int spr_u2046__u222C_/* $VF was: spr⁆∬ */(int i) {
+      return Integer.reverse(i);
+   }
+
+   public static int spr_u2031__u222C_/* $VF was: spr‱∬ */(int i) {
+      return Integer.lowestOneBit(i);
+   }
 }
-

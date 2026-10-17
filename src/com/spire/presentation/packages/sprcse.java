@@ -1,131 +1,223 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprcpe;
-import com.spire.presentation.packages.sprdki;
-import com.spire.presentation.packages.sprndm;
-import com.spire.presentation.packages.sprrbm;
-import com.spire.presentation.packages.sprrr;
-import com.spire.presentation.packages.sprrzm;
-import com.spire.presentation.packages.sprxbaa;
-import com.spire.presentation.packages.spryno;
-import com.spire.presentation.packages.sprzth;
 import java.io.IOException;
 import java.security.cert.CertificateEncodingException;
 import java.security.cert.CertificateParsingException;
 import java.security.cert.X509Certificate;
 
 public class sprcse {
-    private X509Certificate cfr_renamed_2;
-    private X509Certificate cfr_renamed_3;
-    private final sprrr cfr_renamed_4;
+   private X509Certificate spr_u203C_;
+   private X509Certificate spr_u201D_;
+   private final sprrr spr_u2031_ = new sprdki();
 
-    public boolean equals(Object arg0) {
-        boolean bl;
-        sprcse sprcse2;
-        if (arg0 == null) {
-            return false;
-        }
-        if (!(arg0 instanceof sprcse)) {
-            return false;
-        }
-        sprcse sprcse3 = (sprcse)arg0;
-        boolean bl2 = true;
-        boolean bl3 = true;
-        if (this.cfr_renamed_3 != null) {
-            sprcse sprcse4 = this;
-            sprcse2 = sprcse4;
-            bl3 = sprcse4.cfr_renamed_3.equals(sprcse3.cfr_renamed_3);
-        } else {
-            if (sprcse3.cfr_renamed_3 != null) {
-                bl3 = false;
+   @Override
+   public boolean equals(java.lang.Object arg0) {
+      if (arg0 != null) {
+         boolean recoveredValue0 = (arg0 instanceof com.spire.presentation.packages.sprcse);
+         if ((recoveredValue0 ? 1 : 0) != 0) {
+            com.spire.presentation.packages.sprcse recoveredValue1 = (com.spire.presentation.packages.sprcse)(arg0);
+            com.spire.presentation.packages.sprcse recoveredValue2 = recoveredValue1;
+            int recoveredValue3 = 1;
+            int recoveredValue4 = 1;
+            java.security.cert.X509Certificate recoveredValue5 = this.spr_u201D_;
+            if (recoveredValue5 == null) {
+               java.security.cert.X509Certificate recoveredValue6 = recoveredValue2.spr_u201D_;
+               if (recoveredValue6 == null) {
+                  java.security.cert.X509Certificate recoveredValue7 = this.spr_u203C_;
+                  if (recoveredValue7 == null) {
+                     java.security.cert.X509Certificate recoveredValue8 = recoveredValue2.spr_u203C_;
+                     if (recoveredValue8 == null) {
+                        if (recoveredValue4 == 0) {
+                           return ((0 & 1) != 0);
+                        } else {
+                           if (recoveredValue3 == 0) {
+                              return ((0 & 1) != 0);
+                           } else {
+                              return ((1 & 1) != 0);
+                           }
+                        }
+                     } else {
+                        int recoveredValue9 = 0;
+                        if (recoveredValue4 == 0) {
+                           return ((0 & 1) != 0);
+                        } else {
+                           if (recoveredValue9 == 0) {
+                              return ((0 & 1) != 0);
+                           } else {
+                              return ((1 & 1) != 0);
+                           }
+                        }
+                     }
+                  } else {
+                     java.security.cert.X509Certificate recoveredValue10 = this.spr_u203C_;
+                     java.security.cert.X509Certificate recoveredValue11 = recoveredValue2.spr_u203C_;
+                     boolean recoveredValue12 = ((java.security.cert.X509Certificate)(recoveredValue10)).equals((java.lang.Object)(recoveredValue11));
+                     boolean recoveredValue13 = recoveredValue12;
+                     if (recoveredValue4 == 0) {
+                        return ((0 & 1) != 0);
+                     } else {
+                        if ((recoveredValue13 ? 1 : 0) == 0) {
+                           return ((0 & 1) != 0);
+                        } else {
+                           return ((1 & 1) != 0);
+                        }
+                     }
+                  }
+               } else {
+                  int recoveredValue14 = 0;
+                  java.security.cert.X509Certificate recoveredValue15 = this.spr_u203C_;
+                  if (recoveredValue15 == null) {
+                     java.security.cert.X509Certificate recoveredValue16 = recoveredValue2.spr_u203C_;
+                     if (recoveredValue16 == null) {
+                        if (recoveredValue14 == 0) {
+                           return ((0 & 1) != 0);
+                        } else {
+                           if (recoveredValue3 == 0) {
+                              return ((0 & 1) != 0);
+                           } else {
+                              return ((1 & 1) != 0);
+                           }
+                        }
+                     } else {
+                        int recoveredValue17 = 0;
+                        if (recoveredValue14 == 0) {
+                           return ((0 & 1) != 0);
+                        } else {
+                           if (recoveredValue17 == 0) {
+                              return ((0 & 1) != 0);
+                           } else {
+                              return ((1 & 1) != 0);
+                           }
+                        }
+                     }
+                  } else {
+                     java.security.cert.X509Certificate recoveredValue18 = this.spr_u203C_;
+                     java.security.cert.X509Certificate recoveredValue19 = recoveredValue2.spr_u203C_;
+                     boolean recoveredValue20 = ((java.security.cert.X509Certificate)(recoveredValue18)).equals((java.lang.Object)(recoveredValue19));
+                     boolean recoveredValue21 = recoveredValue20;
+                     if (recoveredValue14 == 0) {
+                        return ((0 & 1) != 0);
+                     } else {
+                        if ((recoveredValue21 ? 1 : 0) == 0) {
+                           return ((0 & 1) != 0);
+                        } else {
+                           return ((1 & 1) != 0);
+                        }
+                     }
+                  }
+               }
+            } else {
+               java.security.cert.X509Certificate recoveredValue22 = this.spr_u201D_;
+               java.security.cert.X509Certificate recoveredValue23 = recoveredValue2.spr_u201D_;
+               boolean recoveredValue24 = ((java.security.cert.X509Certificate)(recoveredValue22)).equals((java.lang.Object)(recoveredValue23));
+               boolean recoveredValue25 = recoveredValue24;
+               java.security.cert.X509Certificate recoveredValue26 = this.spr_u203C_;
+               if (recoveredValue26 == null) {
+                  java.security.cert.X509Certificate recoveredValue27 = recoveredValue2.spr_u203C_;
+                  if (recoveredValue27 == null) {
+                     if ((recoveredValue25 ? 1 : 0) == 0) {
+                        return ((0 & 1) != 0);
+                     } else {
+                        if (recoveredValue3 == 0) {
+                           return ((0 & 1) != 0);
+                        } else {
+                           return ((1 & 1) != 0);
+                        }
+                     }
+                  } else {
+                     int recoveredValue28 = 0;
+                     if ((recoveredValue25 ? 1 : 0) == 0) {
+                        return ((0 & 1) != 0);
+                     } else {
+                        if (recoveredValue28 == 0) {
+                           return ((0 & 1) != 0);
+                        } else {
+                           return ((1 & 1) != 0);
+                        }
+                     }
+                  }
+               } else {
+                  java.security.cert.X509Certificate recoveredValue29 = this.spr_u203C_;
+                  java.security.cert.X509Certificate recoveredValue30 = recoveredValue2.spr_u203C_;
+                  boolean recoveredValue31 = ((java.security.cert.X509Certificate)(recoveredValue29)).equals((java.lang.Object)(recoveredValue30));
+                  boolean recoveredValue32 = recoveredValue31;
+                  if ((recoveredValue25 ? 1 : 0) == 0) {
+                     return ((0 & 1) != 0);
+                  } else {
+                     if ((recoveredValue32 ? 1 : 0) == 0) {
+                        return ((0 & 1) != 0);
+                     } else {
+                        return ((1 & 1) != 0);
+                     }
+                  }
+               }
             }
-            sprcse2 = this;
-        }
-        if (sprcse2.cfr_renamed_2 != null) {
-            bl2 = this.cfr_renamed_2.equals(sprcse3.cfr_renamed_2);
-            bl = bl3;
-        } else {
-            if (sprcse3.cfr_renamed_2 != null) {
-                bl2 = false;
-            }
-            bl = bl3;
-        }
-        return bl && bl2;
-    }
+         } else {
+            return ((0 & 1) != 0);
+         }
+      } else {
+         return ((0 & 1) != 0);
+      }
+   }
 
-    public X509Certificate cfr_renamed_178() {
-        return this.cfr_renamed_2;
-    }
+   public X509Certificate spr_u322C__u20DD__u2019_/* $VF was: spr㈬⃝’ */() {
+      return this.spr_u203C_;
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprcse(sprrbm sprrbm2) throws CertificateParsingException {
-        void arg0;
-        sprcse sprcse2 = this;
-        sprcse2.cfr_renamed_4 = new sprdki();
-        if (sprrbm2.cfr_renamed_177() != null) {
-            this.cfr_renamed_3 = new sprzth(arg0.cfr_renamed_177());
-        }
-        if (arg0.cfr_renamed_178() != null) {
-            this.cfr_renamed_2 = new sprzth(arg0.cfr_renamed_178());
-        }
-    }
+   public sprcse(sprrbm sprrbm) throws CertificateParsingException {
+      if (sprrbm.spr_u2594__u00A7_/* $VF was: spr▔§ */() != null) {
+         this.spr_u201D_ = new sprzth(sprrbm.spr_u2594__u00A7_/* $VF was: spr▔§ */());
+      }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprcse(X509Certificate x509Certificate, X509Certificate x509Certificate2) {
-        void arg0;
-        sprcse sprcse2 = this;
-        sprcse sprcse3 = this;
-        sprcse3.cfr_renamed_4 = new sprdki();
-        sprcse2.cfr_renamed_3 = arg0;
-        sprcse2.cfr_renamed_2 = x509Certificate2;
-    }
+      if (sprrbm.spr_u322C__u20DD__u2019_/* $VF was: spr㈬⃝’ */() != null) {
+         this.spr_u203C_ = new sprzth(sprrbm.spr_u322C__u20DD__u2019_/* $VF was: spr㈬⃝’ */());
+      }
+   }
 
-    /*
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    public byte[] cfr_renamed_91() throws CertificateEncodingException {
-        sprndm sprndm2 = null;
-        sprndm sprndm3 = null;
-        try {
-            if (this.cfr_renamed_3 != null && (sprndm2 = sprndm.cfr_renamed_23(new sprrzm(this.cfr_renamed_3.getEncoded()).cfr_renamed_24())) == null) {
-                throw new CertificateEncodingException(sprxbaa.cfr_renamed_9("\u0016/\u0002#\u000f$C5\fa\u0004$\u0017a\u0006/\u0000.\u0007(\r&C'\f3C'\f3\u0014 \u0011%"));
-            }
-            if (this.cfr_renamed_2 != null && (sprndm3 = sprndm.cfr_renamed_23(new sprrzm(this.cfr_renamed_2.getEncoded()).cfr_renamed_24())) == null) {
-                throw new CertificateEncodingException(spryno.cfr_renamed_9("f(r$\u007f#32|ft#gfv(p)w/}!3 |434v0v4`#"));
-            }
-            return new sprrbm(sprndm2, sprndm3).cfr_renamed_104("DER");
-        }
-        catch (IllegalArgumentException illegalArgumentException) {
-            throw new sprcpe(illegalArgumentException.toString(), illegalArgumentException);
-        }
-        catch (IOException iOException) {
-            throw new sprcpe(iOException.toString(), iOException);
-        }
-    }
+   public sprcse(X509Certificate x509certificate, X509Certificate x509certificate1) {
+      this.spr_u201D_ = x509certificate;
+      this.spr_u203C_ = x509certificate1;
+   }
 
-    public int hashCode() {
-        int n = -1;
-        if (this.cfr_renamed_3 != null) {
-            n ^= this.cfr_renamed_3.hashCode();
-        }
-        if (this.cfr_renamed_2 != null) {
-            n *= 17;
-            n ^= this.cfr_renamed_2.hashCode();
-        }
-        return n;
-    }
+   public byte[] spr_u2018_/* $VF was: spr‘ */() throws CertificateEncodingException {
+      sprndm sprndmx = null;
+      sprndm sprndmx__local74_14 = null;
 
-    public X509Certificate cfr_renamed_177() {
-        return this.cfr_renamed_3;
-    }
+      try {
+         if (this.spr_u201D_ != null && (sprndmx__local74_14 = sprndm.spr_u2531__u201C_/* $VF was: spr┱“ */(new sprrzm(this.spr_u201D_.getEncoded()).spr_u2500__uFEFF__u2014_/* $VF was: spr─﻿— */())) == null) {
+            throw new CertificateEncodingException(
+               sprxbaa.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u0016/\u0002#\u000f$C5\fa\u0004$\u0017a\u0006/\u0000.\u0007(\r&C'\f3C'\f3\u0014 \u0011%")
+            );
+         } else if (this.spr_u203C_ != null && (sprndmx__local74_14 = sprndm.spr_u2531__u201C_/* $VF was: spr┱“ */(new sprrzm(this.spr_u203C_.getEncoded()).spr_u2500__uFEFF__u2014_/* $VF was: spr─﻿— */())) == null
+            )
+          {
+            throw new CertificateEncodingException(spryno.spr_u2156__u201C_/* $VF was: spr⅖“ */("f(r$\u007f#32|ft#gfv(p)w/}!3 |434v0v4`#"));
+         } else {
+            return new sprrbm(sprndmx__local74_14, sprndmx__local74_14).spr_u2339__u201C_/* $VF was: spr⌹“ */("DER");
+         }
+      } catch (IllegalArgumentException illegalargumentexception) {
+         throw new sprcpe(illegalargumentexception.toString(), illegalargumentexception);
+      } catch (IOException ioexception) {
+         throw new sprcpe(ioexception.toString(), ioexception);
+      }
+   }
+
+   @Override
+   public int hashCode() {
+      int i = -1;
+      if (this.spr_u201D_ != null) {
+         i ^= this.spr_u201D_.hashCode();
+      }
+
+      if (this.spr_u203C_ != null) {
+         int j;
+         i = (j = i * 17) ^ this.spr_u203C_.hashCode();
+      }
+
+      return i;
+   }
+
+   public X509Certificate spr_u2594__u00A7_/* $VF was: spr▔§ */() {
+      return this.spr_u201D_;
+   }
 }
-

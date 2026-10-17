@@ -1,126 +1,113 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprboj;
-import com.spire.presentation.packages.sprdua;
-import com.spire.presentation.packages.sprkqe;
-import com.spire.presentation.packages.sproze;
-import com.spire.presentation.packages.sprpxk;
-import com.spire.presentation.packages.spryye;
-import com.spire.presentation.packages.sprzmh;
 import java.io.EOFException;
 import java.io.IOException;
 import java.io.InputStream;
 import java.security.SecureRandom;
 
-public final class sprhzk
-extends spryye {
-    public static final int cfr_renamed_1 = 57;
-    private sprpxk cfr_renamed_2;
-    private final byte[] cfr_renamed_3;
-    public static final int cfr_renamed_4 = 114;
+public final class sprhzk extends spryye {
+   public static final int spr_u2026_ = 57;
+   private sprpxk spr_u203C_;
+   private final byte[] spr_u201D_;
+   public static final int spr_u2031_ = 114;
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprhzk(InputStream inputStream) throws IOException {
-        super(true);
-        void arg0;
-        this.cfr_renamed_3 = new byte[57];
-        if (57 != sprkqe.cfr_renamed_476((InputStream)arg0, this.cfr_renamed_3)) {
-            throw new EOFException(sprdua.cfr_renamed_9("&\u000b%d\u0006*\u0000+\u0016*\u0017!\u0011!\u0007d\n*C)\n \u0007(\u0006d\f\"C\u0001\u0007pW|C4\u0011-\u0015%\u0017!C/\u0006="));
-        }
-    }
+   public sprhzk(InputStream inputstream) throws IOException {
+      super(true);
+      byte[] abyte = new byte[57];
+      boolean flag = true;
+      this.spr_u201D_ = abyte;
+      if (57 != sprkqe.spr_u222F__u201D_/* $VF was: spr∯” */(inputstream, this.spr_u201D_)) {
+         throw new EOFException(
+            sprdua.spr_u2156__u201C_/* $VF was: spr⅖“ */(
+               "&\u000b%d\u0006*\u0000+\u0016*\u0017!\u0011!\u0007d\n*C)\n \u0007(\u0006d\f\"C\u0001\u0007pW|C4\u0011-\u0015%\u0017!C/\u0006="
+            )
+         );
+      }
+   }
 
-    private static /* synthetic */ byte[] cfr_renamed_9971(byte[] arg0) {
+   public byte[] spr_u2018_/* $VF was: spr‘ */() {
+      return sproze.spr_u2592__u201D_/* $VF was: spr▒” */(this.spr_u201D_);
+   }
+
+   public sprhzk(SecureRandom securerandom) {
+      super(true);
+      byte[] abyte = new byte[57];
+      boolean flag = true;
+      this.spr_u201D_ = abyte;
+      sprzmh.spr_u252B__u233A_/* $VF was: spr┫⌺ */(securerandom, this.spr_u201D_);
+   }
+
+   public void spr_u257C__u2446_/* $VF was: spr╼⑆ */(int i, byte[] abyte, byte[] abyte1, int j, int k, byte[] abyte2, int l) {
+      sprpxk sprpxk = this.spr_u00A9__u2446_/* $VF was: spr©⑆ */();
+      byte[] abyte4 = new byte[57];
+      boolean flag = true;
+      byte[] abyte3 = abyte4;
+      sprpxk.spr_u2587__u2444_/* $VF was: spr▇⑄ */(abyte3, 0);
+      switch (i) {
+         case 0:
+
+            if (null == abyte) {
+               throw new NullPointerException(sprdua.spr_u2156__u201C_/* $VF was: spr⅖“ */("D'\u0017<Dd\u0000%\r*\f0C&\u0006d\r1\u000f("));
+            } else if (abyte.length > 255) {
+               throw new IllegalArgumentException(sprboj.spr_u2156__u201C_/* $VF was: spr⅖“ */("i\\r"));
+            } else {
+               sprzmh.spr_u25A5__u2339_/* $VF was: spr▥⌹ */(this.spr_u201D_, 0, abyte3, 0, abyte, abyte1, j, k, abyte2, l);
+               return;
+            }
+         case 1:
+            if (null == abyte) {
+               throw new NullPointerException(sprdua.spr_u2156__u201C_/* $VF was: spr⅖“ */("D'\u0017<Dd\u0000%\r*\f0C&\u0006d\r1\u000f("));
+            } else if (abyte.length > 255) {
+               throw new IllegalArgumentException(sprboj.spr_u2156__u201C_/* $VF was: spr⅖“ */("i\\r"));
+            } else {
+               if (64 != k) {
+                  throw new IllegalArgumentException(sprdua.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u000e7\u0004\b\u0006*"));
+               }
+
+               sprzmh.spr_u222D__u233B_/* $VF was: spr∭⌻ */(this.spr_u201D_, 0, abyte3, 0, abyte, abyte1, j, abyte2, l);
+               return;
+            }
+         default:
+            throw new IllegalArgumentException("algorithm");
+      }
+   }
+
+   /** @deprecated */
+   public void spr_u252B__u2446_/* $VF was: spr┫⑆ */(int i, sprpxk sprpxk, byte[] abyte, byte[] abyte1, int j, int k, byte[] abyte2, int l) {
+      this.spr_u257C__u2446_/* $VF was: spr╼⑆ */(i, abyte, abyte1, j, k, abyte2, l);
+   }
+
+   public void spr_u2587__u2444_/* $VF was: spr▇⑄ */(byte[] abyte, int i) {
+      System.arraycopy(this.spr_u201D_, 0, abyte, i, 57);
+   }
+
+   public sprhzk(byte[] abyte) {
+      this(spr_u250A__u2446_/* $VF was: spr┊⑆ */(abyte), 0);
+   }
+
+   public sprpxk spr_u00A9__u2446_/* $VF was: spr©⑆ */() {
+      synchronized (this.spr_u201D_) {
+         if (null == this.spr_u203C_) {
+            this.spr_u203C_ = new sprpxk(sprzmh.spr_u2585__u233A_/* $VF was: spr▅⌺ */(this.spr_u201D_, 0));
+         }
+
+         return this.spr_u203C_;
+      }
+   }
+
+   public sprhzk(byte[] abyte, int i) {
+      super(true);
+      byte[] abyte1 = new byte[57];
+      boolean flag = true;
+      this.spr_u201D_ = abyte1;
+      System.arraycopy(abyte, i, this.spr_u201D_, 0, 57);
+   }
+
+
+       private static /* synthetic */ byte[] spr_u250A__u2446_(byte[] arg0) {
         if (arg0.length != 57) {
-            throw new IllegalArgumentException(sprboj.cfr_renamed_9("-J\u007fN-\bg]y\\*@k^o\bfMdO~@*\u001d="));
+            throw new IllegalArgumentException(sprboj.spr_u2156__u201C_("-J\u007fN-\bg]y\\*@k^o\bfMdO~@*\u001d="));
         }
         return arg0;
     }
-
-    public byte[] cfr_renamed_91() {
-        return sproze.cfr_renamed_158(this.cfr_renamed_3);
-    }
-
-    public sprhzk(SecureRandom secureRandom) {
-        sprhzk sprhzk2 = this;
-        super(true);
-        sprhzk2.cfr_renamed_3 = new byte[57];
-        sprzmh.cfr_renamed_8800(secureRandom, sprhzk2.cfr_renamed_3);
-    }
-
-    /*
-     * Enabled aggressive block sorting
-     */
-    public void cfr_renamed_9938(int arg0, byte[] arg1, byte[] arg2, int arg3, int arg4, byte[] arg5, int arg6) {
-        sprpxk sprpxk2 = this.cfr_renamed_9432();
-        byte[] byArray = new byte[57];
-        sprpxk2.cfr_renamed_8007(byArray, 0);
-        switch (arg0) {
-            case 0: {
-                if (null == arg1) {
-                    throw new NullPointerException(sprdua.cfr_renamed_9("D'\u0017<Dd\u0000%\r*\f0C&\u0006d\r1\u000f("));
-                }
-                if (arg1.length > 255) {
-                    throw new IllegalArgumentException(sprboj.cfr_renamed_9("i\\r"));
-                }
-                sprzmh.cfr_renamed_8809(this.cfr_renamed_3, 0, byArray, 0, arg1, arg2, arg3, arg4, arg5, arg6);
-                return;
-            }
-            case 1: {
-                if (null == arg1) {
-                    throw new NullPointerException(sprdua.cfr_renamed_9("D'\u0017<Dd\u0000%\r*\f0C&\u0006d\r1\u000f("));
-                }
-                if (arg1.length > 255) {
-                    throw new IllegalArgumentException(sprboj.cfr_renamed_9("i\\r"));
-                }
-                if (64 != arg4) {
-                    throw new IllegalArgumentException(sprdua.cfr_renamed_9("\u000e7\u0004\b\u0006*"));
-                }
-                sprzmh.cfr_renamed_8794(this.cfr_renamed_3, 0, byArray, 0, arg1, arg2, arg3, arg5, arg6);
-                return;
-            }
-        }
-        throw new IllegalArgumentException("algorithm");
-    }
-
-    public void cfr_renamed_9982(int arg0, sprpxk arg1, byte[] arg2, byte[] arg3, int arg4, int arg5, byte[] arg6, int arg7) {
-        this.cfr_renamed_9938(arg0, arg2, arg3, arg4, arg5, arg6, arg7);
-    }
-
-    public void cfr_renamed_8007(byte[] arg0, int arg1) {
-        System.arraycopy(this.cfr_renamed_3, 0, arg0, arg1, 57);
-    }
-
-    public sprhzk(byte[] arg0) {
-        this(sprhzk.cfr_renamed_9971(arg0), 0);
-    }
-
-    /*
-     * WARNING - Removed try catching itself - possible behaviour change.
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    public sprpxk cfr_renamed_9432() {
-        byte[] byArray = this.cfr_renamed_3;
-        synchronized (this.cfr_renamed_3) {
-            if (null == this.cfr_renamed_2) {
-                sprhzk sprhzk2 = this;
-                this.cfr_renamed_2 = new sprpxk(sprzmh.cfr_renamed_8804(this.cfr_renamed_3, 0));
-            }
-            // ** MonitorExit[var1_1] (shouldn't be in output)
-            return this.cfr_renamed_2;
-        }
-    }
-
-    public sprhzk(byte[] byArray, int n) {
-        super(true);
-        this.cfr_renamed_3 = new byte[57];
-        System.arraycopy(byArray, n, this.cfr_renamed_3, 0, 57);
-    }
 }
-

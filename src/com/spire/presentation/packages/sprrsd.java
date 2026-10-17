@@ -1,51 +1,54 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-public class sprrsd
-extends RuntimeException {
-    public Exception cfr_renamed_4;
+public class sprrsd extends RuntimeException {
+   public Exception spr_u2031_;
 
-    @Override
-    public Throwable getCause() {
-        return this.cfr_renamed_4;
-    }
+   @Override
+   public Throwable getCause() {
+      return this.spr_u2031_;
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprrsd(String string, Exception exception) {
-        super((String)arg0);
-        void arg0;
-        this.cfr_renamed_4 = exception;
-    }
+   public sprrsd(String s, Exception exception) {
+      super(s);
+      this.spr_u2031_ = exception;
+   }
 
-    public Exception cfr_renamed_584() {
-        return this.cfr_renamed_4;
-    }
+   public Exception spr_u251F__u201D_/* $VF was: spr┟” */() {
+      return this.spr_u2031_;
+   }
 
-    public static String cfr_renamed_9(String s) {
-        int n = s.length();
-        int n2 = n - 1;
-        char[] cArray = new char[n];
-        int n3 = (3 ^ 5) << 4 ^ 5 << 1;
-        int cfr_ignored_0 = 5 << 4 ^ 3 << 1;
-        int n4 = n2;
-        int n5 = 4 << 4 ^ (3 ^ 5) << 1;
-        while (n4 >= 0) {
-            int n6 = n2--;
-            cArray[n6] = (char)(s.charAt(n6) ^ n5);
-            if (n2 < 0) break;
-            int n7 = n2--;
-            cArray[n7] = (char)(s.charAt(n7) ^ n3);
-            n4 = n2;
-        }
-        return new String(cArray);
-    }
+   public static String spr_u2156__u201C_/* $VF was: spr⅖“ */(String s) {
+      int k1 = 4 << 4 ^ (3 ^ 5) << 1;
+      int l1 = 5 << 4 ^ 3 << 1;
+      int i2 = (3 ^ 5) << 4 ^ 5 << 1;
+      int j2 = s.length();
+      char[] achar1 = new char[j2];
+      boolean flag = true;
+      int j;
+      int i1 = j = j2 - 1;
+      char[] achar = achar1;
+      int k = i2;
+      int l = i1;
+      int i = k1;
 
-    public sprrsd(String arg0) {
-        super(arg0);
-    }
+      while (l >= 0) {
+         l1 = j;
+         int j1 = s.charAt(j);
+         j--;
+         achar[l1] = (char)(j1 ^ i);
+         if (j < 0) {
+            break;
+         }
+
+         j1 = j--;
+         achar[j1] = (char)(s.charAt(j1) ^ k);
+         l = j;
+      }
+
+      return new String(achar);
+   }
+
+   public sprrsd(String s) {
+      super(s);
+   }
 }
-

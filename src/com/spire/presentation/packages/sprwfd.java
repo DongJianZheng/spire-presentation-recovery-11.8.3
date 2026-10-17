@@ -1,51 +1,42 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprmf;
-import com.spire.presentation.packages.sprpjd;
-import com.spire.presentation.packages.sprqufa;
-import com.spire.presentation.packages.sprysb;
 import java.security.SecureRandom;
 
-public class sprwfd
-implements sprmf {
-    @Override
-    public int cfr_renamed_3210(byte[] arg0, int arg1) {
-        byte by = (byte)(arg0.length - arg1);
-        int n = arg1;
-        while (n < arg0.length) {
-            arg0[arg1++] = by;
-            n = arg1;
-        }
-        return by;
-    }
+public class sprwfd implements sprmf {
+   @Override
+   public int spr_u253B__uFEFF__u2014_/* $VF was: spr┻﻿— */(byte[] abyte, int i) {
+      byte b0 = (byte)(abyte.length - i);
 
-    @Override
-    public String cfr_renamed_3389() {
-        return "PKCS7";
-    }
+      for (int j = i; j < abyte.length; j = i) {
+         abyte[i++] = b0;
+      }
 
-    @Override
-    public void cfr_renamed_3251(SecureRandom arg0) throws IllegalArgumentException {
-    }
+      return b0;
+   }
 
-    @Override
-    public int cfr_renamed_3236(byte[] arg0) throws sprpjd {
-        int n;
-        int n2 = arg0[arg0.length - 1] & 0xFF;
-        if (n2 > arg0.length || n2 == 0) {
-            throw new sprpjd(sprysb.cfr_renamed_9("2\u0014&U \u0019-\u0016)U!\u001a0\u00077\u00056\u0010&"));
-        }
-        int n3 = n = 1;
-        while (n3 <= n2) {
-            if (arg0[arg0.length - n] != n2) {
-                throw new sprpjd(sprqufa.cfr_renamed_9("/\r;L=\u00000\u000f4L<\u0003-\u001e*\u001c+\t;"));
+   @Override
+   public String spr_u2544_/* $VF was: spr╄ */() {
+      return "PKCS7";
+   }
+
+   @Override
+   public void spr_u2578_/* $VF was: spr╸ */(SecureRandom securerandom) throws IllegalArgumentException {
+   }
+
+   @Override
+   public int spr_u2581_/* $VF was: spr▁ */(byte[] abyte) throws sprpjd {
+      int i;
+      if ((i = abyte[abyte.length - 1] & 255) <= abyte.length && i != 0) {
+         int j;
+         for (int k = j = 1; k <= i; k = ++j) {
+            if (abyte[abyte.length - j] != i) {
+               throw new sprpjd(sprqufa.spr_u2156__u201C_/* $VF was: spr⅖“ */("/\r;L=\u00000\u000f4L<\u0003-\u001e*\u001c+\t;"));
             }
-            n3 = ++n;
-        }
-        return n2;
-    }
-}
+         }
 
+         return i;
+      } else {
+         throw new sprpjd(sprysb.spr_u2156__u201C_/* $VF was: spr⅖“ */("2\u0014&U \u0019-\u0016)U!\u001a0\u00077\u00056\u0010&"));
+      }
+   }
+}

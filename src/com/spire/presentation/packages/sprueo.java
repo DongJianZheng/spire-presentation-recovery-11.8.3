@@ -1,41 +1,26 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprkhb;
-import com.spire.presentation.packages.sprmgo;
-import com.spire.presentation.packages.sprmjo;
-import com.spire.presentation.packages.sprnco;
-import com.spire.presentation.packages.sprssja;
-import com.spire.presentation.packages.sprtea;
-import com.spire.presentation.packages.sprvfja;
-
 @sprtea
-public class sprueo
-extends sprmjo {
-    @sprtea
-    public sprueo cfr_renamed_15851(double arg0) {
-        sprueo sprueo2 = this;
-        sprueo2.cfr_renamed_15614(sprmgo.cfr_renamed_15502(arg0));
-        return sprueo2;
-    }
+public class sprueo extends sprmjo {
+   @sprtea
+   public sprueo spr_u258E__u250F_/* $VF was: spr▎┏ */(double d0) {
+      this.spr_u258B__u2511_/* $VF was: spr▋┑ */(sprmgo.spr_u222D__u250F_/* $VF was: spr∭┏ */(d0));
+      return this;
+   }
 
-    @sprtea
-    public sprueo(double d) {
-        sprueo sprueo2 = this;
-        super(sprkhb.cfr_renamed_9("D\u000bq\t"));
-        sprueo2.cfr_renamed_15851(d);
-    }
+   @sprtea
+   public sprueo(double d0) {
+      super(sprkhb.spr_u2156__u201C_/* $VF was: spr⅖“ */("D\u000bq\t"));
+      this.spr_u258E__u250F_/* $VF was: spr▎┏ */(d0);
+   }
 
-    @sprtea
-    public sprueo(sprnco arg0) {
-        super(arg0);
-    }
+   @sprtea
+   public sprueo(sprnco sprnco) {
+      super(sprnco);
+   }
 
-    @sprtea
-    public Double cfr_renamed_97() {
-        return sprssja.cfr_renamed_13364(this.cfr_renamed_13030(), sprvfja.cfr_renamed_12042());
-    }
+   @sprtea
+   public Double spr_u2540_/* $VF was: spr╀ */() {
+      return sprssja.spr_u258C__u215A_/* $VF was: spr▌⅚ */(this.spr_u2523__u00AC_/* $VF was: spr┣¬ */(), sprvfja.spr_u2042__u2243__uFEFF__u2014_/* $VF was: spr⁂≃﻿— */());
+   }
 }
-

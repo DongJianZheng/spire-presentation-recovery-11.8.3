@@ -1,74 +1,82 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
-
-import com.spire.presentation.packages.sprmzo;
-import com.spire.presentation.packages.sprqzo;
-import com.spire.presentation.packages.sprtea;
 
 @sprtea
 public class sprxqo {
-    @sprtea
-    public short[] cfr_renamed_3;
-    @sprtea
-    public sprqzo[] cfr_renamed_4;
+   @sprtea
+   public short[] spr_u201D_;
+   @sprtea
+   public sprqzo[] spr_u2031_;
 
-    /*
-     * WARNING - void declaration
-     */
-    @sprtea
-    public sprxqo(sprmzo sprmzo2, int n, int n2) {
-        void arg1;
-        void arg2;
-        void arg0;
-        int n3;
-        this.cfr_renamed_4 = new sprqzo[n];
-        int n4 = n3 = 0;
-        while (n4 < this.cfr_renamed_4.length) {
-            this.cfr_renamed_4[n3++] = new sprqzo((sprmzo)arg0);
-            n4 = n3;
-        }
-        n3 = arg2 - arg1;
-        if (n3 > 0) {
-            int n5;
-            this.cfr_renamed_3 = new short[n3];
-            int n6 = n5 = 0;
-            while (n6 < this.cfr_renamed_3.length) {
-                this.cfr_renamed_3[n5++] = arg0.cfr_renamed_12254();
-                n6 = n5;
-            }
-        }
-    }
+   @sprtea
+   public sprxqo(sprmzo sprmzo, int i, int j) {
+      sprqzo[] asprqzo1 = new sprqzo[i];
+      boolean flag = true;
+      this.spr_u2031_ = asprqzo1;
 
-    @sprtea
-    public sprqzo cfr_renamed_18253(int arg0) {
-        if (arg0 < this.cfr_renamed_4.length) {
-            return this.cfr_renamed_4[arg0];
-        }
-        sprxqo sprxqo2 = this;
-        sprqzo sprqzo2 = sprxqo2.cfr_renamed_4[sprxqo2.cfr_renamed_4.length - 1];
-        short s = this.cfr_renamed_3[arg0 - this.cfr_renamed_4.length];
-        return new sprqzo(sprqzo2.cfr_renamed_3, s);
-    }
+      int k;
+      for (int l1 = k = 0; l1 < this.spr_u2031_.length; l1 = k) {
+         sprqzo[] asprqzo = this.spr_u2031_;
+         int j1 = k;
+         sprqzo sprqzo = new sprqzo(sprmzo);
+         k++;
+         asprqzo[j1] = sprqzo;
+      }
 
-    public static String cfr_renamed_9(String s) {
-        int n = s.length();
-        int n2 = n - 1;
-        char[] cArray = new char[n];
-        int n3 = (3 ^ 5) << 4 ^ (2 ^ 5);
-        int cfr_ignored_0 = (2 ^ 5) << 4 ^ (3 ^ 5) << 1;
-        int n4 = n2;
-        int n5 = 4 << 4 ^ (2 ^ 5);
-        while (n4 >= 0) {
-            int n6 = n2--;
-            cArray[n6] = (char)(s.charAt(n6) ^ n5);
-            if (n2 < 0) break;
-            int n7 = n2--;
-            cArray[n7] = (char)(s.charAt(n7) ^ n3);
-            n4 = n2;
-        }
-        return new String(cArray);
-    }
+      if ((k = j - i) > 0) {
+         int i1 = 0;
+         short[] ashort1 = new short[k];
+         boolean flag1 = true;
+         this.spr_u201D_ = ashort1;
+
+         for (int l = 0; i1 < this.spr_u201D_.length; i1 = l) {
+            short[] ashort = this.spr_u201D_;
+            int k1 = l;
+            short short1 = sprmzo.spr_u2592__u2503_/* $VF was: spr▒┃ */();
+            l++;
+            ashort[k1] = short1;
+         }
+      }
+   }
+
+   @sprtea
+   public sprqzo spr_u25CF__u251C_/* $VF was: spr●├ */(int i) {
+      if (i < this.spr_u2031_.length) {
+         return this.spr_u2031_[i];
+      }
+
+      sprqzo sprqzo = this.spr_u2031_[this.spr_u2031_.length - 1];
+      short short1 = this.spr_u201D_[i - this.spr_u2031_.length];
+      return new sprqzo(sprqzo.spr_u201D_, short1);
+   }
+
+   public static String spr_u2156__u201C_/* $VF was: spr⅖“ */(String s) {
+      int j1 = (2 ^ 5) << 4 ^ (3 ^ 5) << 1;
+      int k1 = 4 << 4 ^ 2 ^ 5;
+      int l1 = (3 ^ 5) << 4 ^ 2 ^ 5;
+      int i2 = s.length();
+      char[] achar1 = new char[i2];
+      boolean flag = true;
+      int j;
+      int l = j = i2 - 1;
+      char[] achar = achar1;
+      int k = l1;
+      j1 = l;
+      int i = k1;
+
+      while (j1 >= 0) {
+         k1 = j;
+         int i1 = s.charAt(j);
+         j--;
+         achar[k1] = (char)(i1 ^ i);
+         if (j < 0) {
+            break;
+         }
+
+         i1 = j--;
+         achar[i1] = (char)(s.charAt(i1) ^ k);
+         j1 = j;
+      }
+
+      return new String(achar);
+   }
 }
-

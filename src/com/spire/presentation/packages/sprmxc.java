@@ -1,85 +1,58 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.spresc;
-import com.spire.presentation.packages.sprgc;
-import com.spire.presentation.packages.spryad;
 import java.io.IOException;
 
-public class sprmxc
-implements sprgc {
-    private final spresc cfr_renamed_4;
+public class sprmxc implements sprgc {
+   private final spresc spr_u2031_;
 
-    /*
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    @Override
-    public int cfr_renamed_2633(byte[] arg0, int arg1, int arg2, int arg3) throws IOException {
-        try {
-            return this.cfr_renamed_4.cfr_renamed_2633(arg0, arg1, arg2, arg3);
-        }
-        catch (spryad spryad2) {
-            spryad spryad3 = spryad2;
-            this.cfr_renamed_4.spr\u3028\ufe34(spryad3.cfr_renamed_2909());
-            throw spryad3;
-        }
-        catch (IOException iOException) {
-            this.cfr_renamed_4.spr\u3028\ufe34((short)80);
-            throw iOException;
-        }
-        catch (RuntimeException runtimeException) {
-            this.cfr_renamed_4.spr\u3028\ufe34((short)80);
-            throw new spryad(80);
-        }
-    }
+   @Override
+   public int spr_u253F_/* $VF was: spr┿ */(byte[] abyte, int i, int j, int k) throws IOException {
+      try {
+         return this.spr_u2031_.spr_u253F_/* $VF was: spr┿ */(abyte, i, j, k);
+      } catch (spryad spryad) {
+         this.spr_u2031_.spr_u3028__uFE34_(spryad.spr_u253D__u2023_/* $VF was: spr┽‣ */());
+         throw spryad;
+      } catch (IOException ioexception) {
+         this.spr_u2031_.spr_u3028__uFE34_((short)80);
+         throw ioexception;
+      } catch (RuntimeException runtimeexception) {
+         this.spr_u2031_.spr_u3028__uFE34_((short)80);
+         throw new spryad((short)80);
+      }
+   }
 
-    /*
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    @Override
-    public void cfr_renamed_2635(byte[] arg0, int arg1, int arg2) throws IOException {
-        try {
-            this.cfr_renamed_4.cfr_renamed_2635(arg0, arg1, arg2);
-            return;
-        }
-        catch (spryad spryad2) {
-            spryad spryad3 = spryad2;
-            this.cfr_renamed_4.spr\u3028\ufe34(spryad3.cfr_renamed_2909());
-            throw spryad3;
-        }
-        catch (IOException iOException) {
-            this.cfr_renamed_4.spr\u3028\ufe34((short)80);
-            throw iOException;
-        }
-        catch (RuntimeException runtimeException) {
-            this.cfr_renamed_4.spr\u3028\ufe34((short)80);
-            throw new spryad(80);
-        }
-    }
+   @Override
+   public void spr_u2520__uFEFF__u2014_/* $VF was: spr┠﻿— */(byte[] abyte, int i, int j) throws IOException {
+      try {
+         this.spr_u2031_.spr_u2520__uFEFF__u2014_/* $VF was: spr┠﻿— */(abyte, i, j);
+      } catch (spryad spryad) {
+         this.spr_u2031_.spr_u3028__uFE34_(spryad.spr_u253D__u2023_/* $VF was: spr┽‣ */());
+         throw spryad;
+      } catch (IOException ioexception) {
+         this.spr_u2031_.spr_u3028__uFE34_((short)80);
+         throw ioexception;
+      } catch (RuntimeException runtimeexception) {
+         this.spr_u2031_.spr_u3028__uFE34_((short)80);
+         throw new spryad((short)80);
+      }
+   }
 
-    @Override
-    public void cfr_renamed_2637() throws IOException {
-        this.cfr_renamed_4.cfr_renamed_2637();
-    }
+   @Override
+   public void spr_u222C__uFEFF__u2014_/* $VF was: spr∬﻿— */() throws IOException {
+      this.spr_u2031_.spr_u222C__uFEFF__u2014_/* $VF was: spr∬﻿— */();
+   }
 
-    public sprmxc(spresc spresc2) {
-        this.cfr_renamed_4 = spresc2;
-    }
+   public sprmxc(spresc spresc) {
+      this.spr_u2031_ = spresc;
+   }
 
-    @Override
-    public int cfr_renamed_2634() throws IOException {
-        return this.cfr_renamed_4.cfr_renamed_2634();
-    }
+   @Override
+   public int spr_u224B__uFEFF__u2014_/* $VF was: spr≋﻿— */() throws IOException {
+      return this.spr_u2031_.spr_u224B__uFEFF__u2014_/* $VF was: spr≋﻿— */();
+   }
 
-    @Override
-    public int cfr_renamed_2636() throws IOException {
-        return this.cfr_renamed_4.cfr_renamed_2636();
-    }
+   @Override
+   public int spr_u2533_/* $VF was: spr┳ */() throws IOException {
+      return this.spr_u2031_.spr_u2533_/* $VF was: spr┳ */();
+   }
 }
-

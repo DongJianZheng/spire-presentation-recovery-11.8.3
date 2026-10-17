@@ -1,50 +1,50 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sproze;
-import com.spire.presentation.packages.spryye;
-
 public class sprjog {
-    private final byte[] cfr_renamed_3;
-    private final spryye cfr_renamed_4;
+   private final byte[] spr_u201D_;
+   private final spryye spr_u2031_;
 
-    public spryye cfr_renamed_1157() {
-        return this.cfr_renamed_4;
-    }
+   public spryye spr_u2157_/* $VF was: spr⅗ */() {
+      return this.spr_u2031_;
+   }
 
-    public static String cfr_renamed_9(String s) {
-        int n = s.length();
-        int n2 = n - 1;
-        char[] cArray = new char[n];
-        int n3 = 3 << 3 ^ 1;
-        int cfr_ignored_0 = 3 << 3 ^ (3 ^ 5);
-        int n4 = n2;
-        int n5 = 4 << 4 ^ (2 ^ 5);
-        while (n4 >= 0) {
-            int n6 = n2--;
-            cArray[n6] = (char)(s.charAt(n6) ^ n5);
-            if (n2 < 0) break;
-            int n7 = n2--;
-            cArray[n7] = (char)(s.charAt(n7) ^ n3);
-            n4 = n2;
-        }
-        return new String(cArray);
-    }
+   public static String spr_u2156__u201C_/* $VF was: spr⅖“ */(String s) {
+      int k1 = 4 << 4 ^ 2 ^ 5;
+      int l1 = 3 << 3 ^ 3 ^ 5;
+      int i2 = 3 << 3 ^ 1;
+      int j2 = s.length();
+      char[] achar1 = new char[j2];
+      boolean flag = true;
+      int j;
+      int i1 = j = j2 - 1;
+      char[] achar = achar1;
+      int k = i2;
+      int l = i1;
+      int i = k1;
 
-    public byte[] cfr_renamed_5694() {
-        return sproze.cfr_renamed_158(this.cfr_renamed_3);
-    }
+      while (l >= 0) {
+         l1 = j;
+         int j1 = s.charAt(j);
+         j--;
+         achar[l1] = (char)(j1 ^ i);
+         if (j < 0) {
+            break;
+         }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprjog(spryye spryye2, byte[] byArray) {
-        void arg0;
-        sprjog sprjog2 = this;
-        sprjog2.cfr_renamed_4 = arg0;
-        sprjog2.cfr_renamed_3 = sproze.cfr_renamed_158(byArray);
-    }
+         j1 = j--;
+         achar[j1] = (char)(s.charAt(j1) ^ k);
+         l = j;
+      }
+
+      return new String(achar);
+   }
+
+   public byte[] spr_u2539__u2327_/* $VF was: spr┹⌧ */() {
+      return sproze.spr_u2592__u201D_/* $VF was: spr▒” */(this.spr_u201D_);
+   }
+
+   public sprjog(spryye spryye, byte[] abyte) {
+      this.spr_u2031_ = spryye;
+      this.spr_u201D_ = sproze.spr_u2592__u201D_/* $VF was: spr▒” */(abyte);
+   }
 }
-

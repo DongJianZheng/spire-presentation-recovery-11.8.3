@@ -1,24 +1,18 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprdc;
 import java.security.KeyFactory;
 import java.security.NoSuchAlgorithmException;
 import java.security.Provider;
 
-public class spravc
-implements sprdc {
-    private final Provider cfr_renamed_4;
+public class spravc implements sprdc {
+   private final Provider spr_u2031_;
 
-    public spravc(Provider provider) {
-        this.cfr_renamed_4 = provider;
-    }
+   public spravc(Provider provider) {
+      this.spr_u2031_ = provider;
+   }
 
-    @Override
-    public KeyFactory cfr_renamed_1511(String arg0) throws NoSuchAlgorithmException {
-        return KeyFactory.getInstance(arg0, this.cfr_renamed_4);
-    }
+   @Override
+   public KeyFactory spr_u2158_/* $VF was: spr⅘ */(String s) throws NoSuchAlgorithmException {
+      return KeyFactory.getInstance(s, this.spr_u2031_);
+   }
 }
-

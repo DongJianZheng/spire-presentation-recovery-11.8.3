@@ -1,152 +1,140 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sproze;
 import java.io.IOException;
 import java.io.OutputStream;
 import java.math.BigInteger;
 
 public class sprpfh {
-    public byte[] cfr_renamed_2;
-    private static final byte[] cfr_renamed_3;
-    public int cfr_renamed_4;
+   public byte[] spr_u203C_;
+   private static final byte[] spr_u201D_;
+   public int spr_u2031_;
 
-    public void cfr_renamed_1235() {
-        this.cfr_renamed_4 += this.cfr_renamed_4 % 8;
-    }
+   public void spr_u2109__u2046_/* $VF was: spr℉⁆ */() {
+      this.spr_u2031_ = this.spr_u2031_ + this.spr_u2031_ % 8;
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public int cfr_renamed_8125(OutputStream outputStream) throws IOException {
-        void arg0;
-        sprpfh sprpfh2 = this;
-        int n = (this.cfr_renamed_4 + sprpfh2.cfr_renamed_4 % 8) / 8;
-        arg0.write(this.cfr_renamed_2, 0, n);
-        outputStream.flush();
-        sprpfh2.cfr_renamed_8486();
-        return n;
-    }
+   public int spr_u2595__u233A_/* $VF was: spr▕⌺ */(OutputStream outputstream) throws IOException {
+      int i = (this.spr_u2031_ + this.spr_u2031_ % 8) / 8;
+      outputstream.write(this.spr_u203C_, 0, i);
+      outputstream.flush();
+      this.spr_u25D0__u2339_/* $VF was: spr◐⌹ */();
+      return i;
+   }
 
-    public void cfr_renamed_8486() {
-        sproze.cfr_renamed_3408(this.cfr_renamed_2);
-        this.cfr_renamed_4 = 0;
-    }
+   public void spr_u25D0__u2339_/* $VF was: spr◐⌹ */() {
+      sproze.spr_u2579__uFE3C_/* $VF was: spr╹︼ */(this.spr_u203C_);
+      this.spr_u2031_ = 0;
+   }
 
-    public void cfr_renamed_8124(int arg0) {
-        int n;
-        boolean bl = false;
-        int n2 = n = 4;
-        while (n2 >= 0) {
-            if (!bl && (arg0 & 0xFE000000) != 0) {
-                bl = true;
-            }
-            if (bl) {
-                this.cfr_renamed_8121(n).cfr_renamed_8487(arg0, 32, 7);
-            }
-            arg0 <<= 7;
-            n2 = --n;
-        }
-    }
+   public void spr_u222B__u233B_/* $VF was: spr∫⌻ */(int i) {
+      boolean flag = false;
 
-    public sprpfh cfr_renamed_8123(long arg0, int arg1) {
-        int n;
-        int n2 = n = arg1 - 1;
-        while (n2 >= 0) {
-            int n3 = (arg0 & 1L << n) > 0L ? 1 : 0;
-            this.cfr_renamed_8121(n3);
-            n2 = --n;
-        }
-        return this;
-    }
+      int j;
+      for (int k = j = 4; k >= 0; k = j) {
+         if (!flag && (i & -33554432) != 0) {
+            flag = true;
+         }
 
-    public sprpfh cfr_renamed_8121(int arg0) {
-        sprpfh sprpfh2;
-        if (this.cfr_renamed_4 / 8 >= this.cfr_renamed_2.length) {
-            byte[] byArray = new byte[this.cfr_renamed_2.length + 4];
-            sprpfh sprpfh3 = this;
-            System.arraycopy(sprpfh3.cfr_renamed_2, 0, byArray, 0, this.cfr_renamed_4 / 8);
-            sproze.cfr_renamed_3408(sprpfh3.cfr_renamed_2);
-            sprpfh3.cfr_renamed_2 = byArray;
-        }
-        if (arg0 == 0) {
-            sprpfh sprpfh4 = this;
-            byte[] byArray = this.cfr_renamed_2;
-            sprpfh2 = sprpfh4;
-            int n = sprpfh4.cfr_renamed_4 / 8;
-            byArray[n] = (byte)(byArray[n] & ~cfr_renamed_3[this.cfr_renamed_4 % 8]);
-        } else {
-            sprpfh sprpfh5 = this;
-            sprpfh2 = sprpfh5;
-            byte[] byArray = sprpfh5.cfr_renamed_2;
-            int n = sprpfh5.cfr_renamed_4 / 8;
-            byArray[n] = (byte)(byArray[n] | cfr_renamed_3[this.cfr_renamed_4 % 8]);
-        }
-        ++sprpfh2.cfr_renamed_4;
-        return this;
-    }
+         if (flag) {
+            this.spr_u2030__u233B_/* $VF was: spr‰⌻ */(j).spr_u00A9__u233A_/* $VF was: spr©⌺ */(i, 32, 7);
+         }
 
-    public sprpfh() {
-        sprpfh sprpfh2 = this;
-        sprpfh2.cfr_renamed_2 = new byte[1];
-        sprpfh2.cfr_renamed_4 = 0;
-    }
+         j--;
+         i <<= 7;
+      }
+   }
 
-    public sprpfh cfr_renamed_8487(long arg0, int arg1, int arg2) {
-        int n;
-        int n2 = n = arg1 - 1;
-        while (n2 >= arg1 - arg2) {
-            int n3 = (arg0 & 1L << n) != 0L ? 1 : 0;
-            this.cfr_renamed_8121(n3);
-            n2 = --n;
-        }
-        return this;
-    }
+   public sprpfh spr_u2447__u233A_/* $VF was: spr⑇⌺ */(long i, int j) {
+      int k;
+      for (int i1 = k = j - 1; i1 >= 0; i1 = k) {
+         int l = (i & 1L << k) > 0L ? 1 : 0;
+         k--;
+         this.spr_u2030__u233B_/* $VF was: spr‰⌻ */(l);
+      }
 
-    static {
-        byte[] byArray = new byte[8];
-        byArray[0] = -128;
-        byArray[1] = 64;
-        byArray[2] = 32;
-        byArray[3] = 16;
-        byArray[4] = 8;
-        byArray[5] = 4;
-        byArray[6] = 2;
-        byArray[7] = 1;
-        cfr_renamed_3 = byArray;
-    }
+      return this;
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public int cfr_renamed_624(OutputStream outputStream) throws IOException {
-        void arg0;
-        sprpfh sprpfh2 = this;
-        int n = (sprpfh2.cfr_renamed_4 + sprpfh2.cfr_renamed_4 % 8) / 8;
-        arg0.write(this.cfr_renamed_2, 0, n);
-        outputStream.flush();
-        return n;
-    }
+   public sprpfh spr_u2030__u233B_/* $VF was: spr‰⌻ */(int i) {
+      if (this.spr_u2031_ / 8 >= this.spr_u203C_.length) {
+         byte[] abyte1 = new byte[this.spr_u203C_.length + 4];
+         boolean flag = true;
+         byte[] abyte = abyte1;
+         System.arraycopy(this.spr_u203C_, 0, abyte, 0, this.spr_u2031_ / 8);
+         sproze.spr_u2579__uFE3C_/* $VF was: spr╹︼ */(this.spr_u203C_);
+         this.spr_u203C_ = abyte1;
+      }
 
-    public void cfr_renamed_8488(BigInteger arg0) {
-        int n;
-        int n2 = (arg0.bitLength() + arg0.bitLength() % 8) / 8;
-        BigInteger bigInteger = BigInteger.valueOf(254L).shiftLeft(n2 * 8);
-        boolean bl = false;
-        int n3 = n = n2;
-        while (n3 >= 0) {
-            if (!bl && arg0.and(bigInteger).compareTo(BigInteger.ZERO) != 0) {
-                bl = true;
-            }
-            if (bl) {
-                BigInteger bigInteger2 = arg0.and(bigInteger).shiftRight(8 * n2 - 8);
-                this.cfr_renamed_8121(n).cfr_renamed_8487(bigInteger2.intValue(), 8, 7);
-            }
-            arg0 = arg0.shiftLeft(7);
-            n3 = --n;
-        }
-    }
+      sprpfh sprpfh;
+      if (i == 0) {
+         sprpfh = this;
+         this.spr_u203C_[this.spr_u2031_ / 8] = (byte)(this.spr_u203C_[this.spr_u2031_ / 8] & ~spr_u201D_[this.spr_u2031_ % 8]);
+      } else {
+         sprpfh = this;
+         this.spr_u203C_[this.spr_u2031_ / 8] = (byte)(this.spr_u203C_[this.spr_u2031_ / 8] | spr_u201D_[this.spr_u2031_ % 8]);
+      }
+
+      sprpfh.spr_u2031_++;
+      return this;
+   }
+
+   public sprpfh() {
+      byte[] abyte = new byte[1];
+      boolean flag = true;
+      this.spr_u203C_ = abyte;
+      this.spr_u2031_ = 0;
+   }
+
+   public sprpfh spr_u00A9__u233A_/* $VF was: spr©⌺ */(long i, int j, int k) {
+      int l;
+      for (int j1 = l = j - 1; j1 >= j - k; j1 = l) {
+         int i1 = (i & 1L << l) != 0L ? 1 : 0;
+         l--;
+         this.spr_u2030__u233B_/* $VF was: spr‰⌻ */(i1);
+      }
+
+      return this;
+   }
+
+   static {
+      byte[] abyte = new byte[8];
+      boolean flag = true;
+      abyte[0] = -128;
+      abyte[1] = 64;
+      abyte[2] = 32;
+      abyte[3] = 16;
+      abyte[4] = 8;
+      abyte[5] = 4;
+      abyte[6] = 2;
+      abyte[7] = 1;
+      spr_u201D_ = abyte;
+   }
+
+   public int spr_u21AE__uFEFF__u2014_/* $VF was: spr↮﻿— */(OutputStream outputstream) throws IOException {
+      int i = (this.spr_u2031_ + this.spr_u2031_ % 8) / 8;
+      outputstream.write(this.spr_u203C_, 0, i);
+      outputstream.flush();
+      return i;
+   }
+
+   public void spr_u25A7__u233A_/* $VF was: spr▧⌺ */(BigInteger biginteger) {
+      int i = (biginteger.bitLength() + biginteger.bitLength() % 8) / 8;
+      BigInteger biginteger1 = BigInteger.valueOf(254L).shiftLeft(i * 8);
+      boolean flag = false;
+
+      int j;
+      for (int k = j = i; k >= 0; k = j) {
+         if (!flag && biginteger.and(biginteger1).compareTo(BigInteger.ZERO) != 0) {
+            flag = true;
+         }
+
+         if (flag) {
+            BigInteger biginteger2 = biginteger.and(biginteger1).shiftRight(8 * i - 8);
+            this.spr_u2030__u233B_/* $VF was: spr‰⌻ */(j).spr_u00A9__u233A_/* $VF was: spr©⌺ */(biginteger2.intValue(), 8, 7);
+         }
+
+         j--;
+         biginteger = biginteger.shiftLeft(7);
+      }
+   }
 }
-

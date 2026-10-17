@@ -1,53 +1,35 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
 public final class sprtcf {
-    private int cfr_renamed_3;
-    private final int[] cfr_renamed_4;
+   private int spr_u201D_;
+   private final int[] spr_u2031_;
 
-    public final sprtcf cfr_renamed_461() {
-        sprtcf sprtcf2 = this;
-        return new sprtcf(sprtcf2.cfr_renamed_4, sprtcf2.cfr_renamed_3);
-    }
+   public final sprtcf spr_u2030__uFEFF__u2014_/* $VF was: spr‰﻿— */() {
+      return new sprtcf(this.spr_u2031_, this.spr_u201D_);
+   }
 
-    public final sprtcf cfr_renamed_5604(int arg0) {
-        sprtcf sprtcf2 = this;
-        return new sprtcf(sprtcf2.cfr_renamed_4, sprtcf2.cfr_renamed_3 + arg0);
-    }
+   public final sprtcf spr_u251B__u222E_/* $VF was: spr┛∮ */(int i) {
+      return new sprtcf(this.spr_u2031_, this.spr_u201D_ + i);
+   }
 
-    public final int cfr_renamed_5605(int arg0, int arg1) {
-        sprtcf sprtcf2 = this;
-        int n = arg1;
-        sprtcf2.cfr_renamed_4[sprtcf2.cfr_renamed_3 + arg0] = n;
-        return n;
-    }
+   public final int spr_u2530__u222E_/* $VF was: spr┰∮ */(int i, int j) {
+      return this.spr_u2031_[this.spr_u201D_ + i] = j;
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprtcf(int[] nArray, int n) {
-        void arg0;
-        sprtcf sprtcf2 = this;
-        sprtcf2.cfr_renamed_4 = arg0;
-        sprtcf2.cfr_renamed_3 = n;
-    }
+   public sprtcf(int[] aint, int i) {
+      this.spr_u2031_ = aint;
+      this.spr_u201D_ = i;
+   }
 
-    public final int cfr_renamed_1032(int arg0) {
-        sprtcf sprtcf2 = this;
-        return sprtcf2.cfr_renamed_4[sprtcf2.cfr_renamed_3 + arg0];
-    }
+   public final int spr_u2517__u2020_/* $VF was: spr┗† */(int i) {
+      return this.spr_u2031_[this.spr_u201D_ + i];
+   }
 
-    public final int cfr_renamed_5606(int arg0, long arg1) {
-        sprtcf sprtcf2 = this;
-        int n = (int)arg1;
-        sprtcf2.cfr_renamed_4[sprtcf2.cfr_renamed_3 + arg0] = n;
-        return n;
-    }
+   public final int spr_u2539__u222D_/* $VF was: spr┹∭ */(int i, long j) {
+      return this.spr_u2031_[this.spr_u201D_ + i] = (int)j;
+   }
 
-    public final void cfr_renamed_5607(int arg0) {
-        this.cfr_renamed_3 += arg0;
-    }
+   public final void spr_u233A__u222E_/* $VF was: spr⌺∮ */(int i) {
+      this.spr_u201D_ += i;
+   }
 }
-

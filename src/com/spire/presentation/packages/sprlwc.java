@@ -1,15 +1,5 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprbbd;
-import com.spire.presentation.packages.sprbcd;
-import com.spire.presentation.packages.sprefs;
-import com.spire.presentation.packages.sprkxc;
-import com.spire.presentation.packages.spryad;
-import com.spire.presentation.packages.sprzra;
-import com.spire.presentation.packages.sprzsc;
 import java.io.ByteArrayInputStream;
 import java.io.ByteArrayOutputStream;
 import java.io.IOException;
@@ -18,56 +8,51 @@ import java.util.Hashtable;
 import java.util.Vector;
 
 public abstract class sprlwc {
-    public final SecureRandom cfr_renamed_4;
+   public final SecureRandom spr_u2031_;
 
-    public static byte[] cfr_renamed_3110(sprbbd arg0) throws IOException {
-        ByteArrayOutputStream byteArrayOutputStream;
-        ByteArrayOutputStream byteArrayOutputStream2 = byteArrayOutputStream = new ByteArrayOutputStream();
-        arg0.cfr_renamed_2623(byteArrayOutputStream2);
-        return byteArrayOutputStream2.toByteArray();
-    }
+   public static byte[] spr_u244A__uFE34_/* $VF was: spr⑊︴ */(sprbbd sprbbd) throws IOException {
+      ByteArrayOutputStream bytearrayoutputstream = new ByteArrayOutputStream();
+      sprbbd.spr_u251C__u2023_/* $VF was: spr├‣ */(bytearrayoutputstream);
+      return bytearrayoutputstream.toByteArray();
+   }
 
-    public static void cfr_renamed_3123(int arg0, short arg1) throws IOException {
-        switch (sprzsc.cfr_renamed_2746(arg0)) {
-            case 1: 
-            case 2: {
-                throw new spryad(arg1);
-            }
-        }
-    }
+   public static void spr_u2526__uFE34_/* $VF was: spr┦︴ */(int i, short j) throws IOException {
+      switch (sprzsc.spr_u2516__u2023_/* $VF was: spr┖‣ */(i)) {
+         case 1:
+         case 2:
+            throw new spryad((short)j);
+      }
+   }
 
-    public static byte[] cfr_renamed_3109(Vector arg0) throws IOException {
-        ByteArrayOutputStream byteArrayOutputStream = new ByteArrayOutputStream();
-        sprkxc.cfr_renamed_2927(byteArrayOutputStream, arg0);
-        return byteArrayOutputStream.toByteArray();
-    }
+   public static byte[] spr_u2046__uFE3B_/* $VF was: spr⁆︻ */(Vector vector) throws IOException {
+      ByteArrayOutputStream bytearrayoutputstream = new ByteArrayOutputStream();
+      sprkxc.spr_u322D__u20DF__u2023_/* $VF was: spr㈭⃟‣ */(bytearrayoutputstream, vector);
+      return bytearrayoutputstream.toByteArray();
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprlwc(SecureRandom secureRandom) {
-        void arg0;
-        if (secureRandom == null) {
-            throw new IllegalArgumentException(sprefs.cfr_renamed_9("))k9{(k\bo4j5c}.9o4`5zzl?.4{6b"));
-        }
-        this.cfr_renamed_4 = arg0;
-    }
+   public sprlwc(SecureRandom securerandom) {
+      if (securerandom == null) {
+         throw new IllegalArgumentException(sprefs.spr_u2156__u201C_/* $VF was: spr⅖“ */("))k9{(k\bo4j5c}.9o4`5zzl?.4{6b"));
+      }
 
-    public void cfr_renamed_3119(byte[] arg0, byte[] arg1) throws IOException {
-        ByteArrayInputStream byteArrayInputStream = new ByteArrayInputStream(arg0);
-        byte[] byArray = sprzsc.cfr_renamed_2632(arg1.length, byteArrayInputStream);
-        sprkxc.cfr_renamed_2674(byteArrayInputStream);
-        if (!sprzra.cfr_renamed_559(arg1, byArray)) {
-            throw new spryad(40);
-        }
-    }
+      this.spr_u2031_ = securerandom;
+   }
 
-    public static short cfr_renamed_3124(Hashtable arg0, Hashtable arg1, short arg2) throws IOException {
-        short s = sprbcd.cfr_renamed_2930(arg1);
-        if (s >= 0 && s != sprbcd.cfr_renamed_2930(arg0)) {
-            throw new spryad(arg2);
-        }
-        return s;
-    }
+   public void spr_u25A8__uFE34_/* $VF was: spr▨︴ */(byte[] abyte, byte[] abyte1) throws IOException {
+      ByteArrayInputStream bytearrayinputstream = new ByteArrayInputStream(abyte);
+      byte[] abyte2 = sprzsc.spr_u2511__u2023_/* $VF was: spr┑‣ */(abyte1.length, bytearrayinputstream);
+      sprkxc.spr_uFE3B__uFE34_/* $VF was: spr︻︴ */(bytearrayinputstream);
+      if (!sprzra.spr_u233C__u2021_/* $VF was: spr⌼‡ */(abyte1, abyte2)) {
+         throw new spryad((short)40);
+      }
+   }
+
+   public static short spr_u2544__uFE3B_/* $VF was: spr╄︻ */(Hashtable hashtable, Hashtable hashtable1, short i) throws IOException {
+      short short1;
+      if ((short1 = sprbcd.spr_u2538__u2023_/* $VF was: spr┸‣ */(hashtable1)) >= 0 && short1 != sprbcd.spr_u2538__u2023_/* $VF was: spr┸‣ */(hashtable)) {
+         throw new spryad((short)i);
+      } else {
+         return short1;
+      }
+   }
 }
-

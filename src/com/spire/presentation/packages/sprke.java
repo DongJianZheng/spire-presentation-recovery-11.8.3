@@ -1,17 +1,12 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprwzj;
 import java.security.cert.CertPathValidatorException;
 import java.security.cert.Certificate;
 
 public interface sprke {
-    public void check(Certificate var1) throws CertPathValidatorException;
+   void check(Certificate certificate) throws CertPathValidatorException;
 
-    public void cfr_renamed_1262(String var1, Object var2);
+   void spr_u246B_/* $VF was: spr⑫ */(String s, Object object);
 
-    public void cfr_renamed_9066(sprwzj var1) throws CertPathValidatorException;
+   void spr_u2522__u2013_/* $VF was: spr┢– */(sprwzj sprwzj) throws CertPathValidatorException;
 }
-

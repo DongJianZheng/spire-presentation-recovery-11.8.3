@@ -1,16 +1,11 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprtzd;
 import java.io.OutputStream;
 
 public interface spryc {
-    public sprtzd cfr_renamed_2555();
+   sprtzd spr_u257D__uFEFF__u2014_/* $VF was: spr╽﻿— */();
 
-    public boolean cfr_renamed_1435(byte[] var1);
+   boolean spr_u2519_/* $VF was: spr┙ */(byte[] abyte);
 
-    public OutputStream cfr_renamed_470();
+   OutputStream spr_u233C_/* $VF was: spr⌼ */();
 }
-

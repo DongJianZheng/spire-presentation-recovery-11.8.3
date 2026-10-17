@@ -1,25 +1,19 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprbc;
-import com.spire.presentation.packages.sprmc;
 import java.io.IOException;
 
 public interface sprhj {
-    public void cfr_renamed_2941() throws IOException;
+   void spr_u257B__uFEFF__u2014_/* $VF was: spr╻﻿— */() throws IOException;
 
-    public void cfr_renamed_2932(short var1, short var2, String var3, Exception var4);
+   void spr_u2551_/* $VF was: spr║ */(short short1, short short2, String s, Exception exception);
 
-    public sprmc cfr_renamed_2471() throws IOException;
+   sprmc spr_u2531_/* $VF was: spr┱ */() throws IOException;
 
-    public void cfr_renamed_2854(boolean var1) throws IOException;
+   void spr_u25A2_/* $VF was: spr▢ */(boolean flag) throws IOException;
 
-    public void cfr_renamed_2948(short var1, short var2);
+   void spr_u25CF_/* $VF was: spr● */(short short1, short short2);
 
-    public boolean cfr_renamed_2865();
+   boolean spr_u2586_/* $VF was: spr▆ */();
 
-    public sprbc cfr_renamed_2860() throws IOException;
+   sprbc spr_u2503__uFEFF__u2014_/* $VF was: spr┃﻿— */() throws IOException;
 }
-

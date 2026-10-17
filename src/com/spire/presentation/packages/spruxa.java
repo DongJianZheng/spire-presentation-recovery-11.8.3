@@ -1,23 +1,16 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprccb;
-import com.spire.presentation.packages.sprkgb;
 import java.security.SecureRandom;
 
-public class spruxa
-extends sprccb {
-    private sprkgb cfr_renamed_4;
+public class spruxa extends sprccb {
+   private sprkgb spr_u2031_;
 
-    public sprkgb cfr_renamed_284() {
-        return this.cfr_renamed_4;
-    }
+   public sprkgb spr_u25D1_/* $VF was: spr◑ */() {
+      return this.spr_u2031_;
+   }
 
-    public spruxa(SecureRandom arg0, sprkgb arg1) {
-        super(arg0, arg1.cfr_renamed_1139()[arg1.cfr_renamed_1139().length - 1] - arg1.cfr_renamed_1139()[0]);
-        this.cfr_renamed_4 = arg1;
-    }
+   public spruxa(SecureRandom securerandom, sprkgb sprkgb) {
+      super(securerandom, sprkgb.spr_u2019__u2042_/* $VF was: spr’⁂ */()[sprkgb.spr_u2019__u2042_/* $VF was: spr’⁂ */().length - 1] - sprkgb.spr_u2019__u2042_/* $VF was: spr’⁂ */()[0]);
+      this.spr_u2031_ = sprkgb;
+   }
 }
-

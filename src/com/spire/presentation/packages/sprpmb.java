@@ -1,78 +1,69 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprzra;
 import java.security.spec.AlgorithmParameterSpec;
 
-public class sprpmb
-implements AlgorithmParameterSpec {
-    private int cfr_renamed_0;
-    private byte[] cfr_renamed_1;
-    private int cfr_renamed_2;
-    private byte[] cfr_renamed_3;
-    private byte[] cfr_renamed_4;
+public class sprpmb implements AlgorithmParameterSpec {
+   private int spr_u2020_;
+   private byte[] spr_u2026_;
+   private int spr_u203C_;
+   private byte[] spr_u201D_;
+   private byte[] spr_u2031_;
 
-    public byte[] cfr_renamed_2097() {
-        return sprzra.cfr_renamed_158(this.cfr_renamed_3);
-    }
+   public byte[] spr_u2527__u2030_/* $VF was: spr┧‰ */() {
+      return sprzra.spr_u2592__u201D_/* $VF was: spr▒” */(this.spr_u201D_);
+   }
 
-    public int cfr_renamed_2098() {
-        return this.cfr_renamed_0;
-    }
+   public int spr_u2539__u2030_/* $VF was: spr┹‰ */() {
+      return this.spr_u2020_;
+   }
 
-    public byte[] cfr_renamed_2099() {
-        return sprzra.cfr_renamed_158(this.cfr_renamed_4);
-    }
+   public byte[] spr_u2529__u2030_/* $VF was: spr┩‰ */() {
+      return sprzra.spr_u2592__u201D_/* $VF was: spr▒” */(this.spr_u2031_);
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprpmb(byte[] byArray, byte[] byArray2, int n, int n2, byte[] byArray3) {
-        void arg4;
-        void arg3;
-        void arg2;
-        sprpmb sprpmb2;
-        void v0;
-        void arg1;
-        if (byArray != null) {
-            void arg0;
-            this.cfr_renamed_3 = new byte[((void)arg0).length];
-            System.arraycopy(arg0, 0, this.cfr_renamed_3, 0, ((void)arg0).length);
-            v0 = arg1;
-        } else {
-            this.cfr_renamed_3 = null;
-            v0 = arg1;
-        }
-        if (v0 != null) {
-            this.cfr_renamed_4 = new byte[((void)arg1).length];
-            System.arraycopy(arg1, 0, this.cfr_renamed_4, 0, ((void)arg1).length);
-            sprpmb2 = this;
-        } else {
-            sprpmb2 = this;
-            this.cfr_renamed_4 = null;
-        }
-        sprpmb2.cfr_renamed_2 = arg2;
-        sprpmb sprpmb3 = this;
-        sprpmb3.cfr_renamed_0 = arg3;
-        sprpmb3.cfr_renamed_1 = sprzra.cfr_renamed_158((byte[])arg4);
-    }
+   public sprpmb(byte[] abyte, byte[] abyte1, int i, int j, byte[] abyte2) {
+      byte[] abyte4;
+      if (abyte != null) {
+         byte[] abyte5 = new byte[abyte.length];
+         boolean flag1 = true;
+         this.spr_u201D_ = abyte5;
+         System.arraycopy(abyte, 0, this.spr_u201D_, 0, abyte.length);
+         abyte4 = abyte1;
+      } else {
+         this.spr_u201D_ = null;
+         abyte4 = abyte1;
+      }
 
-    public sprpmb(byte[] arg0, byte[] arg1, int arg2, int arg3) {
-        this(arg0, arg1, arg2, arg3, null);
-    }
+      sprpmb sprpmb;
+      if (abyte4 != null) {
+         byte[] abyte3 = new byte[abyte1.length];
+         boolean flag = true;
+         this.spr_u2031_ = abyte3;
+         System.arraycopy(abyte1, 0, this.spr_u2031_, 0, abyte1.length);
+         sprpmb = this;
+      } else {
+         sprpmb = this;
+         this.spr_u2031_ = null;
+      }
 
-    public byte[] cfr_renamed_596() {
-        return sprzra.cfr_renamed_158(this.cfr_renamed_1);
-    }
+      sprpmb.spr_u203C_ = i;
+      this.spr_u2020_ = j;
+      this.spr_u2026_ = sprzra.spr_u2592__u201D_/* $VF was: spr▒” */(abyte2);
+   }
 
-    public int cfr_renamed_2100() {
-        return this.cfr_renamed_2;
-    }
+   public sprpmb(byte[] abyte, byte[] abyte1, int i, int j) {
+      this(abyte, abyte1, i, j, null);
+   }
 
-    public sprpmb(byte[] arg0, byte[] arg1, int arg2) {
-        this(arg0, arg1, arg2, -1);
-    }
+   public byte[] spr_u2587__u2013_/* $VF was: spr▇– */() {
+      return sprzra.spr_u2592__u201D_/* $VF was: spr▒” */(this.spr_u2026_);
+   }
+
+   public int spr_u2506__u2031_/* $VF was: spr┆‱ */() {
+      return this.spr_u203C_;
+   }
+
+   public sprpmb(byte[] abyte, byte[] abyte1, int i) {
+      this(abyte, abyte1, i, -1);
+   }
 }
-

@@ -1,7 +1,5 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
+
 
 import com.spire.presentation.packages.sprbr;
 import com.spire.presentation.packages.sprco;
@@ -18,6 +16,7 @@ import com.spire.presentation.packages.sprqo;
 import com.spire.presentation.packages.sprrsm;
 import com.spire.presentation.packages.sprszm;
 import com.spire.presentation.packages.sprwr;
+import com.spire.presentation.packages.sprxgf;
 import java.io.IOException;
 import java.security.AlgorithmParameters;
 import java.security.GeneralSecurityException;
@@ -28,81 +27,103 @@ import java.security.SignatureException;
 import java.security.spec.PSSParameterSpec;
 
 public class sprkph {
-    private static final sprfan cfr_renamed_4 = sprpen.cfr_renamed_4;
+   private static final sprfan spr_u2031_ = sprpen.spr_u2031_;
 
-    /*
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    public static void cfr_renamed_9056(Signature arg0, sprco arg1) throws NoSuchAlgorithmException, SignatureException, InvalidKeyException {
-        if (arg1 != null && !cfr_renamed_4.cfr_renamed_7476(arg1)) {
-            AlgorithmParameters algorithmParameters = AlgorithmParameters.getInstance(arg0.getAlgorithm(), arg0.getProvider());
+   public static void spr_u21C6__u233C_/* $VF was: spr⇆⌼ */(Signature signature, sprco sprco) throws NoSuchAlgorithmException, SignatureException, InvalidKeyException {
+      if (sprco != null && !spr_u2031_.spr_u2594__u222E_/* $VF was: spr▔∮ */(sprco)) {
+         AlgorithmParameters algorithmparameters = AlgorithmParameters.getInstance(signature.getAlgorithm(), signature.getProvider());
+
+         try {
+            algorithmparameters.init(sprco.spr_u201C_/* $VF was: spr“ */().spr_u2018_/* $VF was: spr‘ */());
+         } catch (IOException ioexception) {
+            throw new SignatureException(
+               new StringBuilder()
+                  .insert(
+                     0,
+                     sprgnz.spr_u2156__u201C_/* $VF was: spr⅖“ */(
+                        "559\u0002\u001f\u001f\f\u000e\u0015\u0015\u0012Z\u0018\u001f\u001f\u0015\u0018\u0013\u0012\u001d\\\n\u001d\b\u001d\u0017\u0019\u000e\u0019\b\u000f@\\"
+                     )
+                  )
+                  .append(ioexception.getMessage())
+                  .toString()
+            );
+         }
+
+         if (signature.getAlgorithm().endsWith(sprmzn.spr_u2156__u201C_/* $VF was: spr⅖“ */(" K+="))) {
             try {
-                algorithmParameters.init(arg1.cfr_renamed_119().cfr_renamed_91());
+               signature.setParameter(algorithmparameters.getParameterSpec(PSSParameterSpec.class));
+               return;
+            } catch (GeneralSecurityException generalsecurityexception) {
+               throw new SignatureException(
+                  new StringBuilder()
+                     .insert(
+                        0,
+                        sprgnz.spr_u2156__u201C_/* $VF was: spr⅖“ */(
+                           "9\u0002\u001f\u001f\f\u000e\u0015\u0015\u0012Z\u0019\u0002\b\b\u001d\u0019\b\u0013\u0012\u001d\\\n\u001d\b\u001d\u0017\u0019\u000e\u0019\b\u000f@\\"
+                        )
+                     )
+                     .append(generalsecurityexception.getMessage())
+                     .toString()
+               );
             }
-            catch (IOException iOException) {
-                throw new SignatureException(new StringBuilder().insert(0, sprgnz.cfr_renamed_9("559\u0002\u001f\u001f\f\u000e\u0015\u0015\u0012Z\u0018\u001f\u001f\u0015\u0018\u0013\u0012\u001d\\\n\u001d\b\u001d\u0017\u0019\u000e\u0019\b\u000f@\\")).append(iOException.getMessage()).toString());
-            }
-            if (arg0.getAlgorithm().endsWith(sprmzn.cfr_renamed_9(" K+="))) {
-                try {
-                    arg0.setParameter(algorithmParameters.getParameterSpec(PSSParameterSpec.class));
-                    return;
-                }
-                catch (GeneralSecurityException generalSecurityException) {
-                    throw new SignatureException(new StringBuilder().insert(0, sprgnz.cfr_renamed_9("9\u0002\u001f\u001f\f\u000e\u0015\u0015\u0012Z\u0019\u0002\b\b\u001d\u0019\b\u0013\u0012\u001d\\\n\u001d\b\u001d\u0017\u0019\u000e\u0019\b\u000f@\\")).append(generalSecurityException.getMessage()).toString());
-                }
-            }
-        }
-    }
+         }
+      }
+   }
 
-    public static String cfr_renamed_9057(sprddm arg0) {
-        sprco sprco2 = arg0.cfr_renamed_284();
-        if (sprco2 != null && !cfr_renamed_4.cfr_renamed_7476(sprco2)) {
-            if (arg0.cfr_renamed_593().cfr_renamed_5078(sprdl.cfr_renamed_3250)) {
-                sprrsm sprrsm2 = sprrsm.cfr_renamed_23(sprco2);
-                return new StringBuilder().insert(0, sprkph.cfr_renamed_9058(sprrsm2.cfr_renamed_579().cfr_renamed_593())).append(sprmzn.cfr_renamed_9("\u001ae\u0019d?_,m\u0003h K+=")).toString();
-            }
-            if (arg0.cfr_renamed_593().cfr_renamed_5078(sprbr.cfr_renamed_1)) {
-                sprszm sprszm2 = sprszm.cfr_renamed_23(sprco2);
-                return new StringBuilder().insert(0, sprkph.cfr_renamed_9058(sprlem.cfr_renamed_23(sprszm2.cfr_renamed_85(0)))).append(sprgnz.cfr_renamed_9("\u000b\u0013\b\u0012998)=")).toString();
-            }
-        }
-        return arg0.cfr_renamed_593().cfr_renamed_19();
-    }
+   public static String spr_u2528__u2327_/* $VF was: spr┨⌧ */(sprddm sprddm) {
+      sprco sprco;
+      if ((sprco = sprddm.spr_u25D1_/* $VF was: spr◑ */()) != null && !spr_u2031_.spr_u2594__u222E_/* $VF was: spr▔∮ */(sprco)) {
+         if (sprddm.spr_u250F_/* $VF was: spr┏ */().spr_u2327__u222E_/* $VF was: spr⌧∮ */(sprdl.spr_u2545_)) {
+            sprrsm sprrsm = com.spire.presentation.packages.sprrsm.spr_u2531__u201C_/* $VF was: spr┱“ */(sprco);
+            return new StringBuilder()
+               .insert(0, spr_u215E__u233B_/* $VF was: spr⅞⌻ */(sprrsm.spr_u2541__u2013_/* $VF was: spr╁– */().spr_u250F_/* $VF was: spr┏ */()))
+               .append(sprmzn.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u001ae\u0019d?_,m\u0003h K+="))
+               .toString();
+         }
 
-    private static /* synthetic */ String cfr_renamed_9058(sprlem arg0) {
-        if (sprdl.cfr_renamed_1540.cfr_renamed_5078(arg0)) {
+         if (sprddm.spr_u250F_/* $VF was: spr┏ */().spr_u2327__u222E_/* $VF was: spr⌧∮ */(sprbr.spr_u2026_)) {
+            sprszm sprszm = com.spire.presentation.packages.sprszm.spr_u2531__u201C_/* $VF was: spr┱“ */(sprco);
+            return new StringBuilder()
+               .insert(0, spr_u215E__u233B_/* $VF was: spr⅞⌻ */(sprlem.spr_u2531__u201C_/* $VF was: spr┱“ */(sprszm.spr_u2026__u222B_/* $VF was: spr…∫ */(0))))
+               .append(sprgnz.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u000b\u0013\b\u0012998)="))
+               .toString();
+         }
+      }
+
+      return sprddm.spr_u250F_/* $VF was: spr┏ */().spr_u2539__u2018_/* $VF was: spr┹‘ */();
+   }
+
+   private static /* synthetic */ String spr_u215E__u233B_(sprlem arg0) {
+        if (sprdl.spr_u258F__uFEFF__u2014_.spr_u2327__u222E_((sprxgf)arg0)) {
             return "MD5";
         }
-        if (sprgt.cfr_renamed_0.cfr_renamed_5078(arg0)) {
+        if (sprgt.spr_u2020_.spr_u2327__u222E_((sprxgf)arg0)) {
             return "SHA1";
         }
-        if (sprwr.cfr_renamed_957.cfr_renamed_5078(arg0)) {
-            return sprmzn.cfr_renamed_9(">D,>_8");
+        if (sprwr.spr_u2243_.spr_u2327__u222E_((sprxgf)arg0)) {
+            return sprmzn.spr_u2156__u201C_((String)">D,>_8");
         }
-        if (sprwr.cfr_renamed_1226.cfr_renamed_5078(arg0)) {
+        if (sprwr.spr_u233B_.spr_u2327__u222E_((sprxgf)arg0)) {
             return "SHA256";
         }
-        if (sprwr.cfr_renamed_112.cfr_renamed_5078(arg0)) {
+        if (sprwr.spr_u00B6_.spr_u2327__u222E_((sprxgf)arg0)) {
             return "SHA384";
         }
-        if (sprwr.cfr_renamed_272.cfr_renamed_5078(arg0)) {
+        if (sprwr.spr_u2013_.spr_u2327__u222E_((sprxgf)arg0)) {
             return "SHA512";
         }
-        if (spris.cfr_renamed_91.cfr_renamed_5078(arg0)) {
-            return sprgnz.cfr_renamed_9(".3,?1>MHD");
+        if (spris.spr_u2018_.spr_u2327__u222E_((sprxgf)arg0)) {
+            return sprgnz.spr_u2156__u201C_((String)".3,?1>MHD");
         }
-        if (spris.cfr_renamed_272.cfr_renamed_5078(arg0)) {
+        if (spris.spr_u2013_.spr_u2327__u222E_((sprxgf)arg0)) {
             return "RIPEMD160";
         }
-        if (spris.cfr_renamed_102.cfr_renamed_5078(arg0)) {
-            return sprmzn.cfr_renamed_9("^$\\(A)>X:");
+        if (spris.spr_u2022_.spr_u2327__u222E_((sprxgf)arg0)) {
+            return sprmzn.spr_u2156__u201C_((String)"^$\\(A)>X:");
         }
-        if (sprqo.cfr_renamed_112.cfr_renamed_5078(arg0)) {
-            return sprgnz.cfr_renamed_9("=3)(IHKM");
+        if (sprqo.spr_u00B6_.spr_u2327__u222E_((sprxgf)arg0)) {
+            return sprgnz.spr_u2156__u201C_((String)"=3)(IHKM");
         }
-        return arg0.cfr_renamed_19();
+        return arg0.spr_u2539__u2018_();
     }
 }
-

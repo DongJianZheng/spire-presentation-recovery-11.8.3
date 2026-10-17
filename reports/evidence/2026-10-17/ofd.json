@@ -1,0 +1,36 @@
+{
+  "status": "PASS",
+  "sourceRun": "canonical3624JAR-source3616",
+  "renderer": "OFDRW2.4.0 ImageExporter PNG96DPI;hostfonts profile2935",
+  "rows": [
+    {
+      "side": "original",
+      "exit": 0,
+      "pngs": 3
+    },
+    {
+      "side": "source",
+      "exit": 0,
+      "pngs": 3
+    },
+    {
+      "page": 0,
+      "exit": 0,
+      "stdout": "width=960 height=720 changedPixels=0 originalArgbSha256=e936dfc12f8880839027d2c8f0b6e58c1e802820550299e7150202b892f5e094\n",
+      "stderr": ""
+    },
+    {
+      "page": 1,
+      "exit": 0,
+      "stdout": "width=960 height=720 changedPixels=0 originalArgbSha256=df83d2061ca472a768f9514a549168a13f4253f9a3420deea20a9f74862ab5cc\n",
+      "stderr": ""
+    },
+    {
+      "page": 2,
+      "exit": 0,
+      "stdout": "width=960 height=720 changedPixels=0 originalArgbSha256=1ce4a5873f1d3a76e81624b888bd3d3d02d89b2bd89ef1caf9cabe8ed579f742\n",
+      "stderr": ""
+    }
+  ],
+  "scope": "All3visible rich OFD pages independently opened/rendered and exactARGBcompared"
+}

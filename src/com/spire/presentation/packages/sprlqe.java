@@ -1,42 +1,32 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.spra;
-import com.spire.presentation.packages.sprcme;
-import com.spire.presentation.packages.sprope;
-import com.spire.presentation.packages.sprpve;
-import com.spire.presentation.packages.sprxue;
 import java.io.IOException;
 
-public class sprlqe
-extends sprxue {
-    public sprlqe(byte[] arg0) {
-        super(arg0);
-    }
+public class sprlqe extends sprxue {
+   public sprlqe(byte[] abyte) {
+      super(abyte);
+   }
 
-    @Override
-    public int cfr_renamed_4616() {
-        return 1 + sprcme.cfr_renamed_4586(this.cfr_renamed_4.length) + this.cfr_renamed_4.length;
-    }
+   @Override
+   public int spr_u201D__u2021_/* $VF was: spr”‡ */() {
+      return 1 + sprcme.spr_u252C__u222B_/* $VF was: spr┬∫ */(this.spr_u2031_.length) + this.spr_u2031_.length;
+   }
 
-    @Override
-    public boolean cfr_renamed_4575() {
-        return false;
-    }
+   @Override
+   public boolean spr_u252F__u201D_/* $VF was: spr┯” */() {
+      return false;
+   }
 
-    public sprlqe(spra arg0) throws IOException {
-        super(arg0.cfr_renamed_119().cfr_renamed_104("DER"));
-    }
+   public sprlqe(spra spra) throws IOException {
+      super(spra.spr_u201C_/* $VF was: spr“ */().spr_u2339__u201C_/* $VF was: spr⌹“ */("DER"));
+   }
 
-    @Override
-    public void cfr_renamed_4613(sprope arg0) throws IOException {
-        arg0.cfr_renamed_4614(4, this.cfr_renamed_4);
-    }
+   @Override
+   public void spr_u2588__u201D_/* $VF was: spr█” */(sprope sprope) throws IOException {
+      sprope.spr_u2506__u222B_/* $VF was: spr┆∫ */(4, this.spr_u2031_);
+   }
 
-    public static void cfr_renamed_4792(sprpve arg0, byte[] arg1) throws IOException {
-        arg0.cfr_renamed_4614(4, arg1);
-    }
+   public static void spr_u2158__u222B_/* $VF was: spr⅘∫ */(sprpve sprpve, byte[] abyte) throws IOException {
+      sprpve.spr_u2506__u222B_/* $VF was: spr┆∫ */(4, abyte);
+   }
 }
-

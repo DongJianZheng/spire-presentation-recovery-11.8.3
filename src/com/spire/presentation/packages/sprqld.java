@@ -1,76 +1,75 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprzra;
-
 public class sprqld {
-    private int cfr_renamed_2;
-    private int cfr_renamed_3;
-    private byte[] cfr_renamed_4;
+   private int spr_u203C_;
+   private int spr_u201D_;
+   private byte[] spr_u2031_;
 
-    public int hashCode() {
-        sprqld sprqld2 = this;
-        return sprqld2.cfr_renamed_2 ^ sprzra.cfr_renamed_95(sprqld2.cfr_renamed_4);
-    }
+   @Override
+   public int hashCode() {
+      return this.spr_u203C_ ^ sprzra.spr_u06E9__u2021_/* $VF was: spr۩‡ */(this.spr_u2031_);
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprqld(byte[] byArray, int n, int n2) {
-        void arg1;
-        void arg0;
-        sprqld sprqld2 = this;
-        this.cfr_renamed_4 = arg0;
-        sprqld2.cfr_renamed_2 = arg1;
-        sprqld2.cfr_renamed_3 = n2;
-    }
+   public sprqld(byte[] abyte, int i, int j) {
+      this.spr_u2031_ = abyte;
+      this.spr_u203C_ = i;
+      this.spr_u201D_ = j;
+   }
 
-    public int cfr_renamed_3374() {
-        return this.cfr_renamed_2;
-    }
+   public int spr_u322D__u20DF__uFE3B_/* $VF was: spr㈭⃟︻ */() {
+      return this.spr_u203C_;
+   }
 
-    public boolean equals(Object arg0) {
-        if (!(arg0 instanceof sprqld)) {
-            return false;
-        }
-        sprqld sprqld2 = (sprqld)arg0;
-        if (sprqld2.cfr_renamed_2 != this.cfr_renamed_2) {
-            return false;
-        }
-        return sprzra.cfr_renamed_92(this.cfr_renamed_4, sprqld2.cfr_renamed_4);
-    }
+   @Override
+   public boolean equals(Object object) {
+      if (!(object instanceof sprqld)) {
+         return false;
+      }
 
-    public int cfr_renamed_3375() {
-        return this.cfr_renamed_3;
-    }
+      sprqld sprqld;
+      return (sprqld = (sprqld)object).spr_u203C_ != this.spr_u203C_ ? false : sprzra.spr_u2520__u201D_/* $VF was: spr┠” */(this.spr_u2031_, sprqld.spr_u2031_);
+   }
 
-    public byte[] cfr_renamed_2113() {
-        return this.cfr_renamed_4;
-    }
+   public int spr_u257D__uFE3C_/* $VF was: spr╽︼ */() {
+      return this.spr_u201D_;
+   }
 
-    public static String cfr_renamed_9(String s) {
-        int n = s.length();
-        int n2 = n - 1;
-        char[] cArray = new char[n];
-        int n3 = 2 << 3 ^ 4;
-        int cfr_ignored_0 = 4 << 4 ^ 2 << 1;
-        int n4 = n2;
-        int n5 = (3 ^ 5) << 4 ^ (2 ^ 5);
-        while (n4 >= 0) {
-            int n6 = n2--;
-            cArray[n6] = (char)(s.charAt(n6) ^ n5);
-            if (n2 < 0) break;
-            int n7 = n2--;
-            cArray[n7] = (char)(s.charAt(n7) ^ n3);
-            n4 = n2;
-        }
-        return new String(cArray);
-    }
+   public byte[] spr_u222E__u2031_/* $VF was: spr∮‱ */() {
+      return this.spr_u2031_;
+   }
 
-    public sprqld(byte[] arg0, int arg1) {
-        this(arg0, arg1, -1);
-    }
+   public static String spr_u2156__u201C_/* $VF was: spr⅖“ */(String s) {
+      int j1 = 4 << 4 ^ 2 << 1;
+      int k1 = (3 ^ 5) << 4 ^ 2 ^ 5;
+      int l1 = 2 << 3 ^ 4;
+      int i2 = s.length();
+      char[] achar1 = new char[i2];
+      boolean flag = true;
+      int j;
+      int l = j = i2 - 1;
+      char[] achar = achar1;
+      int k = l1;
+      j1 = l;
+      int i = k1;
+
+      while (j1 >= 0) {
+         k1 = j;
+         int i1 = s.charAt(j);
+         j--;
+         achar[k1] = (char)(i1 ^ i);
+         if (j < 0) {
+            break;
+         }
+
+         i1 = j--;
+         achar[i1] = (char)(s.charAt(i1) ^ k);
+         j1 = j;
+      }
+
+      return new String(achar);
+   }
+
+   public sprqld(byte[] abyte, int i) {
+      this(abyte, i, -1);
+   }
 }
-

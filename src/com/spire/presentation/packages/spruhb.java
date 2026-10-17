@@ -1,138 +1,112 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprdcb;
-import com.spire.presentation.packages.sprfbb;
-import com.spire.presentation.packages.sprjta;
-import com.spire.presentation.packages.sprkqa;
-import com.spire.presentation.packages.sprmpa;
-import com.spire.presentation.packages.sprxta;
+public class spruhb extends sprfbb {
+   private sprjta spr_u00A9_;
+   private int spr_u2019_;
+   private sprmpa spr_u00B6_;
+   private sprxta spr_u201C_;
+   private sprkqa spr_u2018_;
+   private sprxta[] spr_u2020_;
+   private String spr_u2026_;
+   private sprjta spr_u203C_;
+   private sprkqa spr_u201D_;
+   private int spr_u2031_;
 
-public class spruhb
-extends sprfbb {
-    private sprjta cfr_renamed_86;
-    private int cfr_renamed_152;
-    private sprmpa cfr_renamed_112;
-    private sprxta cfr_renamed_119;
-    private sprkqa cfr_renamed_91;
-    private sprxta[] cfr_renamed_0;
-    private String cfr_renamed_1;
-    private sprjta cfr_renamed_2;
-    private sprkqa cfr_renamed_3;
-    private int cfr_renamed_4;
+   public sprmpa spr_u2580__u2020_/* $VF was: spr▀† */() {
+      return this.spr_u00B6_;
+   }
 
-    public sprmpa cfr_renamed_845() {
-        return this.cfr_renamed_112;
-    }
+   public int spr_u2522__u2046_/* $VF was: spr┢⁆ */() {
+      return this.spr_u2031_;
+   }
 
-    public int cfr_renamed_1150() {
-        return this.cfr_renamed_4;
-    }
+   public sprkqa spr_u2534__u2046_/* $VF was: spr┴⁆ */() {
+      return this.spr_u2018_;
+   }
 
-    public sprkqa cfr_renamed_1152() {
-        return this.cfr_renamed_91;
-    }
+      public spruhb(java.lang.String arg0, int arg1, int arg2, byte[] arg3, byte[] arg4, byte[] arg5, byte[] arg6, byte[] arg7, byte[] arg8, byte[][] arg9, com.spire.presentation.packages.sprdcb arg10) {
+      super((boolean)(((1 & 1) != 0)), (com.spire.presentation.packages.sprdcb)(arg10));
+      this.spr_u2026_ = arg0;
+      this.spr_u2019_ = arg1;
+      this.spr_u2031_ = arg2;
+      com.spire.presentation.packages.sprmpa recoveredValue1 = new com.spire.presentation.packages.sprmpa((byte[])(arg3));
+      this.spr_u00B6_ = recoveredValue1;
+      com.spire.presentation.packages.sprxta recoveredValue4 = new com.spire.presentation.packages.sprxta((com.spire.presentation.packages.sprmpa)((((com.spire.presentation.packages.spruhb)(this)).spr_u00B6_)), (byte[])(arg4));
+      this.spr_u201C_ = recoveredValue4;
+      com.spire.presentation.packages.sprjta recoveredValue6 = new com.spire.presentation.packages.sprjta((byte[])(arg5));
+      this.spr_u00A9_ = recoveredValue6;
+      com.spire.presentation.packages.sprkqa recoveredValue8 = new com.spire.presentation.packages.sprkqa((byte[])(arg6));
+      this.spr_u2018_ = recoveredValue8;
+      com.spire.presentation.packages.sprkqa recoveredValue10 = new com.spire.presentation.packages.sprkqa((byte[])(arg7));
+      this.spr_u201D_ = recoveredValue10;
+      com.spire.presentation.packages.sprjta recoveredValue12 = new com.spire.presentation.packages.sprjta((byte[])(arg8));
+      this.spr_u203C_ = recoveredValue12;
+      int recoveredValue13 = arg9.length;
+      com.spire.presentation.packages.sprxta[] recoveredValue14 = new com.spire.presentation.packages.sprxta[recoveredValue13];
+      this.spr_u2020_ = recoveredValue14;
+      int recoveredValue15 = 0;
+      int recoveredValue16 = (int)(recoveredValue15);
+      int recoveredValue17 = (int)(0);
+      looprecoveredValue18: while (true) {
+         int recoveredValue19 = arg9.length;
+         if (recoveredValue17 >= recoveredValue19) {
+            return;
+         } else {
+            com.spire.presentation.packages.sprxta[] recoveredValue20 = ((com.spire.presentation.packages.spruhb)(this)).spr_u2020_;
+            com.spire.presentation.packages.sprxta recoveredValue24 = new com.spire.presentation.packages.sprxta((com.spire.presentation.packages.sprmpa)((((com.spire.presentation.packages.spruhb)(this)).spr_u00B6_)), (byte[])((arg9[recoveredValue16])));
+            int recoveredValue25 = recoveredValue16 + (1);
+            ((java.lang.Object[])(recoveredValue20))[recoveredValue16] = recoveredValue24;
+            int recoveredValue26 = (int)(recoveredValue25);
+            int recoveredValue27 = (int)(recoveredValue25);
+            recoveredValue16 = recoveredValue26;
+            recoveredValue17 = recoveredValue27;
+            continue looprecoveredValue18;
+         }
+      }
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public spruhb(String string, int n, int n2, byte[] byArray, byte[] byArray2, byte[] byArray3, byte[] byArray4, byte[] byArray5, byte[] byArray6, byte[][] byArray7, sprdcb sprdcb2) {
-        void arg9;
-        int n3;
-        void arg8;
-        void arg7;
-        void arg6;
-        void arg5;
-        void arg4;
-        void arg3;
-        void arg2;
-        void arg1;
-        void arg0;
-        void arg10;
-        spruhb spruhb2 = this;
-        spruhb spruhb3 = this;
-        spruhb spruhb4 = this;
-        super(true, (sprdcb)arg10);
-        this.cfr_renamed_1 = arg0;
-        spruhb4.cfr_renamed_152 = arg1;
-        spruhb4.cfr_renamed_4 = arg2;
-        spruhb spruhb5 = this;
-        spruhb3.cfr_renamed_112 = new sprmpa((byte[])arg3);
-        spruhb5.cfr_renamed_119 = new sprxta(this.cfr_renamed_112, (byte[])arg4);
-        spruhb3.cfr_renamed_86 = new sprjta((byte[])arg5);
-        spruhb3.cfr_renamed_91 = new sprkqa((byte[])arg6);
-        spruhb2.cfr_renamed_3 = new sprkqa((byte[])arg7);
-        spruhb2.cfr_renamed_2 = new sprjta((byte[])arg8);
-        spruhb2.cfr_renamed_0 = new sprxta[byArray7.length];
-        int n4 = n3 = 0;
-        while (n4 < ((void)arg9).length) {
-            int n5 = n3;
-            sprxta sprxta2 = new sprxta(this.cfr_renamed_112, (byte[])arg9[n3]);
-            this.cfr_renamed_0[n5] = sprxta2;
-            n4 = ++n3;
-        }
-    }
 
-    public sprkqa cfr_renamed_1151() {
-        return this.cfr_renamed_3;
-    }
+   public sprkqa spr_u2326__u2046_/* $VF was: spr⌦⁆ */() {
+      return this.spr_u201D_;
+   }
 
-    public String cfr_renamed_1143() {
-        return this.cfr_renamed_1;
-    }
+   public String spr_u00AE__u2042_/* $VF was: spr®⁂ */() {
+      return this.spr_u2026_;
+   }
 
-    public sprjta cfr_renamed_1153() {
-        return this.cfr_renamed_2;
-    }
+   public sprjta spr_u2507__u2046_/* $VF was: spr┇⁆ */() {
+      return this.spr_u203C_;
+   }
 
-    public sprjta cfr_renamed_1149() {
-        return this.cfr_renamed_86;
-    }
+   public sprjta spr_u322F__u20E0__u2046_/* $VF was: spr㈯⃠⁆ */() {
+      return this.spr_u00A9_;
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public spruhb(String string, int n, int n2, sprmpa sprmpa2, sprxta sprxta2, sprjta sprjta2, sprkqa sprkqa2, sprkqa sprkqa3, sprjta sprjta3, sprxta[] sprxtaArray, sprdcb sprdcb2) {
-        void arg8;
-        void arg7;
-        void arg6;
-        void arg5;
-        void arg4;
-        void arg3;
-        void arg1;
-        void arg2;
-        void arg0;
-        void arg10;
-        spruhb spruhb2 = this;
-        spruhb spruhb3 = this;
-        spruhb spruhb4 = this;
-        spruhb spruhb5 = this;
-        spruhb spruhb6 = this;
-        super(true, (sprdcb)arg10);
-        spruhb6.cfr_renamed_1 = arg0;
-        spruhb6.cfr_renamed_4 = arg2;
-        spruhb5.cfr_renamed_152 = arg1;
-        spruhb5.cfr_renamed_112 = arg3;
-        spruhb4.cfr_renamed_119 = arg4;
-        spruhb4.cfr_renamed_86 = arg5;
-        spruhb3.cfr_renamed_91 = arg6;
-        spruhb3.cfr_renamed_3 = arg7;
-        spruhb2.cfr_renamed_2 = arg8;
-        spruhb2.cfr_renamed_0 = sprxtaArray;
-    }
+      public spruhb(java.lang.String arg0, int arg1, int arg2, com.spire.presentation.packages.sprmpa arg3, com.spire.presentation.packages.sprxta arg4, com.spire.presentation.packages.sprjta arg5, com.spire.presentation.packages.sprkqa arg6, com.spire.presentation.packages.sprkqa arg7, com.spire.presentation.packages.sprjta arg8, com.spire.presentation.packages.sprxta[] arg9, com.spire.presentation.packages.sprdcb arg10) {
+      super((boolean)(((1 & 1) != 0)), (com.spire.presentation.packages.sprdcb)(arg10));
+      this.spr_u2026_ = arg0;
+      this.spr_u2031_ = arg2;
+      this.spr_u2019_ = arg1;
+      this.spr_u00B6_ = arg3;
+      this.spr_u201C_ = arg4;
+      this.spr_u00A9_ = arg5;
+      this.spr_u2018_ = arg6;
+      this.spr_u201D_ = arg7;
+      this.spr_u203C_ = arg8;
+      this.spr_u2020_ = arg9;
+      return;
+   }
 
-    public int cfr_renamed_1146() {
-        return this.cfr_renamed_152;
-    }
 
-    public sprxta cfr_renamed_1147() {
-        return this.cfr_renamed_119;
-    }
+   public int spr_u2444__u00AC_/* $VF was: spr⑄¬ */() {
+      return this.spr_u2019_;
+   }
 
-    public sprxta[] cfr_renamed_1148() {
-        return this.cfr_renamed_0;
-    }
+   public sprxta spr_u2242__u2042_/* $VF was: spr≂⁂ */() {
+      return this.spr_u201C_;
+   }
+
+   public sprxta[] spr_u2542__u2046_/* $VF was: spr╂⁆ */() {
+      return this.spr_u2020_;
+   }
 }
-

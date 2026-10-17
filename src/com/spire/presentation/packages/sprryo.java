@@ -1,50 +1,28 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
-
-import com.spire.presentation.packages.sprtea;
 
 @sprtea
 public final class sprryo {
-    public float cfr_renamed_119;
-    public float cfr_renamed_91;
-    public float cfr_renamed_0;
-    public static sprryo cfr_renamed_1 = new sprryo(1.0f, 0.0f, 0.0f, 1.0f, 0.0f, 0.0f);
-    public float cfr_renamed_2;
-    public float cfr_renamed_3;
-    public float cfr_renamed_4;
+   public float spr_u201C_;
+   public float spr_u2018_;
+   public float spr_u2020_;
+   public static sprryo spr_u2026_ = new sprryo(1.0F, 0.0F, 0.0F, 1.0F, 0.0F, 0.0F);
+   public float spr_u203C_;
+   public float spr_u201D_;
+   public float spr_u2031_;
 
-    public sprryo() {
-    }
+   public sprryo() {
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprryo(float f, float f2, float f3, float f4, float f5, float f6) {
-        void arg4;
-        void arg3;
-        void arg2;
-        void arg1;
-        void arg0;
-        sprryo sprryo2 = this;
-        sprryo sprryo3 = this;
-        sprryo sprryo4 = this;
-        sprryo4.cfr_renamed_4 = arg0;
-        sprryo4.cfr_renamed_119 = arg1;
-        sprryo3.cfr_renamed_3 = arg2;
-        sprryo3.cfr_renamed_0 = arg3;
-        sprryo2.cfr_renamed_91 = arg4;
-        sprryo2.cfr_renamed_2 = f6;
-    }
+   public sprryo(float f, float f1, float f2, float f3, float f4, float f5) {
+      this.spr_u2031_ = f;
+      this.spr_u201C_ = f1;
+      this.spr_u201D_ = f2;
+      this.spr_u2020_ = f3;
+      this.spr_u2018_ = f4;
+      this.spr_u203C_ = f5;
+   }
 
-    public sprryo(float arg0) {
-        sprryo sprryo2 = this;
-        this.cfr_renamed_91 = sprryo2.cfr_renamed_2 = arg0;
-        sprryo2.cfr_renamed_0 = sprryo2.cfr_renamed_2;
-        sprryo2.cfr_renamed_3 = sprryo2.cfr_renamed_2;
-        sprryo2.cfr_renamed_119 = sprryo2.cfr_renamed_2;
-        sprryo2.cfr_renamed_4 = sprryo2.cfr_renamed_2;
-    }
+   public sprryo(float f) {
+      this.spr_u2031_ = this.spr_u201C_ = this.spr_u201D_ = this.spr_u2020_ = this.spr_u2018_ = this.spr_u203C_ = f;
+   }
 }
-

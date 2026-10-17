@@ -1,22 +1,15 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprfhm;
-import com.spire.presentation.packages.sprmam;
 import java.io.IOException;
 
-public class sprvjm
-extends sprfhm {
-    public static final int cfr_renamed_4 = 57;
+public class sprvjm extends sprfhm {
+   public static final int spr_u2031_ = 57;
 
-    public sprvjm(byte[] arg0) {
-        super(57, arg0);
-    }
+   public sprvjm(byte[] abyte) {
+      super(57, abyte);
+   }
 
-    public sprvjm(sprmam arg0) throws IOException {
-        super(57, arg0);
-    }
+   public sprvjm(sprmam sprmam) throws IOException {
+      super(57, sprmam);
+   }
 }
-

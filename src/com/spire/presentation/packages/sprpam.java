@@ -1,28 +1,19 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprar;
-import com.spire.presentation.packages.sprifm;
-import com.spire.presentation.packages.sprjah;
-import com.spire.presentation.packages.sprmam;
 import java.io.IOException;
 import java.util.Date;
 
-public class sprpam
-extends sprifm {
-    public sprpam(int arg0, Date arg1, sprar arg2) {
-        super(arg0, arg1, arg2);
-    }
+public class sprpam extends sprifm {
+   public sprpam(int i, Date date, sprar sprar) {
+      super(i, date, sprar);
+   }
 
-    @Override
-    public void cfr_renamed_11038(sprjah arg0) throws IOException {
-        arg0.cfr_renamed_11039(14, this.cfr_renamed_7661());
-    }
+   @Override
+   public void spr_u2504__u2013_/* $VF was: spr┄– */(sprjah sprjah) throws IOException {
+      sprjah.spr_u2515__u232C_/* $VF was: spr┕⌬ */(14, this.spr_uFE3B__u2500_/* $VF was: spr︻─ */());
+   }
 
-    public sprpam(sprmam arg0) throws IOException {
-        super(arg0);
-    }
+   public sprpam(sprmam sprmam) throws IOException {
+      super(sprmam);
+   }
 }
-

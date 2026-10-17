@@ -1,0 +1,49 @@
+{
+  "status": "TERMINAL",
+  "rows": [
+    {
+      "format": "MP4",
+      "side": "original",
+      "exit": 0,
+      "timeout": false,
+      "imageId": "sha256:5070f8eec1e2ceb134b75c3f9d85330799667394b0e27adf98953faecad91a3d",
+      "seconds": 38.106,
+      "ffprobeExit": 0,
+      "ffmpegExit": 0,
+      "reusedOriginalEvidence": "rich-video-r3575"
+    },
+    {
+      "format": "WMV",
+      "side": "original",
+      "exit": 0,
+      "timeout": false,
+      "imageId": "sha256:5070f8eec1e2ceb134b75c3f9d85330799667394b0e27adf98953faecad91a3d",
+      "seconds": 33.108,
+      "ffprobeExit": 0,
+      "ffmpegExit": 0,
+      "reusedOriginalEvidence": "rich-video-r3575"
+    },
+    {
+      "format": "MP4",
+      "side": "source",
+      "exit": 0,
+      "timeout": false,
+      "imageId": "sha256:5070f8eec1e2ceb134b75c3f9d85330799667394b0e27adf98953faecad91a3d",
+      "seconds": 19.987,
+      "ffprobeExit": 0,
+      "ffmpegExit": 0
+    },
+    {
+      "format": "WMV",
+      "side": "source",
+      "exit": 0,
+      "timeout": false,
+      "imageId": "sha256:5070f8eec1e2ceb134b75c3f9d85330799667394b0e27adf98953faecad91a3d",
+      "seconds": 19.799,
+      "ffprobeExit": 0,
+      "ffmpegExit": 0
+    }
+  ],
+  "sourceRun": "canonical3624JAR-source3616",
+  "scope": "Fresh rich3visible slide MP4/WMV original+source,pinned Linux image/fonts,1fps1second/slide1thread;source-only mounts exclude referenceJAR;all-frame pixel comparison pending."
+}

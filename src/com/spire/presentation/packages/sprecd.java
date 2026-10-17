@@ -1,89 +1,94 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.spraed;
-import com.spire.presentation.packages.sprcfd;
-import com.spire.presentation.packages.sprpcd;
-import com.spire.presentation.packages.sprsgd;
-import com.spire.presentation.packages.sprshd;
-import com.spire.presentation.packages.sprt;
-import com.spire.presentation.packages.sprtmn;
-import com.spire.presentation.packages.spruj;
 import java.math.BigInteger;
 import java.security.SecureRandom;
 
-public class sprecd
-implements spruj {
-    public SecureRandom cfr_renamed_3;
-    public sprsgd cfr_renamed_4;
+public class sprecd implements spruj {
+   public SecureRandom spr_u201D_;
+   public sprsgd spr_u2031_;
 
-    @Override
-    public boolean cfr_renamed_2474(byte[] arg0, BigInteger arg1, BigInteger arg2) {
-        int n;
-        byte[] byArray = new byte[arg0.length];
-        int n2 = n = 0;
-        while (n2 != byArray.length) {
-            byArray[++n] = arg0[byArray.length - 1 - n];
-            n2 = n;
-        }
-        BigInteger bigInteger = new BigInteger(1, byArray);
-        sprcfd sprcfd2 = this.cfr_renamed_4.cfr_renamed_284();
-        BigInteger bigInteger2 = BigInteger.valueOf(0L);
-        if (bigInteger2.compareTo(arg1) >= 0 || sprcfd2.cfr_renamed_1604().compareTo(arg1) <= 0) {
-            return false;
-        }
-        if (bigInteger2.compareTo(arg2) >= 0 || sprcfd2.cfr_renamed_1604().compareTo(arg2) <= 0) {
-            return false;
-        }
-        BigInteger bigInteger3 = bigInteger.modPow(sprcfd2.cfr_renamed_1604().subtract(new BigInteger(sprtmn.cfr_renamed_9("x"))), sprcfd2.cfr_renamed_1604());
-        BigInteger bigInteger4 = arg2.multiply(bigInteger3).mod(sprcfd2.cfr_renamed_1604());
-        sprcfd sprcfd3 = sprcfd2;
-        BigInteger bigInteger5 = sprcfd2.cfr_renamed_1604().subtract(arg1).multiply(bigInteger3).mod(sprcfd3.cfr_renamed_1604());
-        bigInteger4 = sprcfd3.cfr_renamed_1778().modPow(bigInteger4, sprcfd2.cfr_renamed_1155());
-        bigInteger5 = ((sprpcd)this.cfr_renamed_4).spr\u3181().modPow(bigInteger5, sprcfd2.cfr_renamed_1155());
-        return bigInteger4.multiply(bigInteger5).mod(sprcfd2.cfr_renamed_1155()).mod(sprcfd2.cfr_renamed_1604()).equals(arg1);
-    }
+   @Override
+   public boolean spr_u252E_/* $VF was: spr┮ */(byte[] abyte, BigInteger biginteger, BigInteger biginteger1) {
+      byte[] abyte2 = new byte[abyte.length];
+      byte b0 = 1;
+      byte[] abyte1 = abyte2;
 
-    @Override
-    public void cfr_renamed_1217(boolean arg0, sprt arg1) {
-        if (arg0) {
-            if (arg1 instanceof spraed) {
-                spraed spraed2 = (spraed)arg1;
-                sprecd sprecd2 = this;
-                sprecd2.cfr_renamed_3 = spraed2.cfr_renamed_1295();
-                sprecd2.cfr_renamed_4 = (sprshd)spraed2.cfr_renamed_284();
-                return;
-            }
-            this.cfr_renamed_3 = new SecureRandom();
-            this.cfr_renamed_4 = (sprshd)arg1;
-            return;
-        }
-        this.cfr_renamed_4 = (sprpcd)arg1;
-    }
+      int i;
+      for (int j = i = 0; j != abyte1.length; j = i) {
+         int k = i;
+         b0 = abyte[abyte1.length - 1 - i];
+         i++;
+         abyte1[k] = b0;
+      }
 
-    @Override
-    public BigInteger[] cfr_renamed_125(byte[] arg0) {
-        BigInteger[] bigIntegerArray;
-        BigInteger bigInteger;
-        int n;
-        byte[] byArray = new byte[arg0.length];
-        int n2 = n = 0;
-        while (n2 != byArray.length) {
-            byArray[++n] = arg0[byArray.length - 1 - n];
-            n2 = n;
-        }
-        BigInteger bigInteger2 = new BigInteger(1, byArray);
-        sprcfd sprcfd2 = this.cfr_renamed_4.cfr_renamed_284();
-        while ((bigInteger = new BigInteger(sprcfd2.cfr_renamed_1604().bitLength(), this.cfr_renamed_3)).compareTo(sprcfd2.cfr_renamed_1604()) >= 0) {
-        }
-        BigInteger bigInteger3 = sprcfd2.cfr_renamed_1778().modPow(bigInteger, sprcfd2.cfr_renamed_1155()).mod(sprcfd2.cfr_renamed_1604());
-        BigInteger bigInteger4 = bigInteger.multiply(bigInteger2).add(((sprshd)this.cfr_renamed_4).cfr_renamed_1980().multiply(bigInteger3)).mod(sprcfd2.cfr_renamed_1604());
-        BigInteger[] bigIntegerArray2 = bigIntegerArray = new BigInteger[2];
-        bigIntegerArray2[0] = bigInteger3;
-        bigIntegerArray[1] = bigInteger4;
-        return bigIntegerArray2;
-    }
+      BigInteger biginteger6 = new BigInteger(1, abyte1);
+      sprcfd sprcfd = this.spr_u2031_.spr_u25D1_/* $VF was: spr◑ */();
+      BigInteger biginteger2;
+      if ((biginteger2 = BigInteger.valueOf(0L)).compareTo(biginteger) >= 0 || sprcfd.spr_u322C__u20DD_/* $VF was: spr㈬⃝ */().compareTo(biginteger) <= 0) {
+         return false;
+      } else if (biginteger2.compareTo(biginteger1) < 0 && sprcfd.spr_u322C__u20DD_/* $VF was: spr㈬⃝ */().compareTo(biginteger1) > 0) {
+         BigInteger biginteger3 = biginteger6.modPow(
+            sprcfd.spr_u322C__u20DD_/* $VF was: spr㈬⃝ */().subtract(new BigInteger(sprtmn.spr_u2156__u201C_/* $VF was: spr⅖“ */("x"))), sprcfd.spr_u322C__u20DD_/* $VF was: spr㈬⃝ */()
+         );
+         BigInteger biginteger4 = biginteger1.multiply(biginteger3).mod(sprcfd.spr_u322C__u20DD_/* $VF was: spr㈬⃝ */());
+         BigInteger biginteger5 = sprcfd.spr_u322C__u20DD_/* $VF was: spr㈬⃝ */().subtract(biginteger).multiply(biginteger3).mod(sprcfd.spr_u322C__u20DD_/* $VF was: spr㈬⃝ */());
+         biginteger4 = sprcfd.spr_u2026__u00A9_/* $VF was: spr…© */().modPow(biginteger4, sprcfd.spr_u2523__u2046_/* $VF was: spr┣⁆ */());
+         biginteger5 = ((sprpcd)this.spr_u2031_).spr_u3181_().modPow(biginteger5, sprcfd.spr_u2523__u2046_/* $VF was: spr┣⁆ */());
+         return biginteger4.multiply(biginteger5).mod(sprcfd.spr_u2523__u2046_/* $VF was: spr┣⁆ */()).mod(sprcfd.spr_u322C__u20DD_/* $VF was: spr㈬⃝ */()).equals(biginteger);
+      } else {
+         return false;
+      }
+   }
+
+   @Override
+   public void spr_u2510_/* $VF was: spr┐ */(boolean i, sprt sprt) {
+      if (i) {
+         if (sprt instanceof spraed) {
+            spraed spraedx;
+            spraed spraedx__local48_20 = spraedx = (spraed)sprt;
+            this.spr_u201D_ = spraedx__local48_20.spr_u257D__u2046_/* $VF was: spr╽⁆ */();
+            this.spr_u2031_ = (sprshd)spraedx__local48_20.spr_u25D1_/* $VF was: spr◑ */();
+         } else {
+            this.spr_u201D_ = new SecureRandom();
+            this.spr_u2031_ = (sprshd)sprt;
+         }
+      } else {
+         this.spr_u2031_ = (sprpcd)sprt;
+      }
+   }
+
+   @Override
+   public BigInteger[] spr_u2476_/* $VF was: spr⑶ */(byte[] abyte) {
+      byte[] abyte2 = new byte[abyte.length];
+      byte b0 = 1;
+      byte[] abyte1 = abyte2;
+
+      int i;
+      for (int j = i = 0; j != abyte1.length; j = i) {
+         int k = i;
+         b0 = abyte[abyte1.length - 1 - i];
+         i++;
+         abyte1[k] = b0;
+      }
+
+      BigInteger biginteger3 = new BigInteger(1, abyte1);
+      sprcfd sprcfd = this.spr_u2031_.spr_u25D1_/* $VF was: spr◑ */();
+
+      BigInteger biginteger;
+      while ((biginteger = new BigInteger(sprcfd.spr_u322C__u20DD_/* $VF was: spr㈬⃝ */().bitLength(), this.spr_u201D_)).compareTo(sprcfd.spr_u322C__u20DD_/* $VF was: spr㈬⃝ */()) >= 0) {
+      }
+
+      BigInteger biginteger1 = sprcfd.spr_u2026__u00A9_/* $VF was: spr…© */()
+         .modPow(biginteger, sprcfd.spr_u2523__u2046_/* $VF was: spr┣⁆ */())
+         .mod(sprcfd.spr_u322C__u20DD_/* $VF was: spr㈬⃝ */());
+      BigInteger biginteger2 = biginteger.multiply(biginteger3)
+         .add(((sprshd)this.spr_u2031_).spr_u2546__uFEFF__u2014_/* $VF was: spr╆﻿— */().multiply(biginteger1))
+         .mod(sprcfd.spr_u322C__u20DD_/* $VF was: spr㈬⃝ */());
+      BigInteger[] abiginteger1 = new BigInteger[2];
+      boolean flag = true;
+      BigInteger[] abiginteger = abiginteger1;
+      abiginteger[0] = biginteger1;
+      abiginteger[1] = biginteger2;
+      return abiginteger;
+   }
 }
-

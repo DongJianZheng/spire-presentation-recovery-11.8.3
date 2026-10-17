@@ -1,145 +1,86 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprboy;
-import com.spire.presentation.packages.sprbxm;
-import com.spire.presentation.packages.sprco;
-import com.spire.presentation.packages.sprkwe;
-import com.spire.presentation.packages.sprlem;
-import com.spire.presentation.packages.sproug;
-import com.spire.presentation.packages.sprxgf;
 import java.io.IOException;
 
+/** @deprecated */
 public class spryim {
-    public static final sprlem cfr_renamed_723;
-    public static final sprlem cfr_renamed_1226;
-    public static final sprlem cfr_renamed_287;
-    public sproug cfr_renamed_724;
-    public static final sprlem cfr_renamed_953;
-    public boolean cfr_renamed_133;
-    public static final sprlem cfr_renamed_185;
-    public static final sprlem spr\ufe34;
-    public static final sprlem cfr_renamed_82;
-    public static final sprlem cfr_renamed_126;
-    public static final sprlem cfr_renamed_88;
-    public static final sprlem cfr_renamed_31;
-    public static final sprlem cfr_renamed_272;
-    public static final sprlem cfr_renamed_145;
-    public static final sprlem cfr_renamed_114;
-    public static final sprlem cfr_renamed_96;
-    public static final sprlem cfr_renamed_105;
-    public static final sprlem cfr_renamed_137;
-    public static final sprlem cfr_renamed_79;
-    public static final sprlem cfr_renamed_107;
-    public static final sprlem cfr_renamed_132;
-    public static final sprlem cfr_renamed_102;
-    public static final sprlem cfr_renamed_93;
-    public static final sprlem cfr_renamed_86;
-    public static final sprlem cfr_renamed_152;
-    public static final sprlem cfr_renamed_112;
-    public static final sprlem cfr_renamed_119;
-    public static final sprlem cfr_renamed_91;
-    public static final sprlem cfr_renamed_0;
-    public static final sprlem cfr_renamed_1;
-    public static final sprlem cfr_renamed_2;
-    public static final sprlem cfr_renamed_3;
-    public static final sprlem cfr_renamed_4;
+   public static final sprlem spr_u21A0_ = new sprlem(sprkwe.spr_u2156__u201C_/* $VF was: spr⅖“ */("q2s2v2q2u2u2w2q2s"));
+   public static final sprlem spr_u233B_ = new sprlem("2.5.29.17");
+   public static final sprlem spr_u224C_ = new sprlem(sprboy.spr_u2156__u201C_/* $VF was: spr⅖“ */("|\u007f{\u007f|h`b|"));
+   public sproug spr_u232D_;
+   public static final sprlem spr_u222E_ = new sprlem(sprboy.spr_u2156__u201C_/* $VF was: spr⅖“ */("|\u007f{\u007f|h`cz"));
+   public boolean spr_u232C_;
+   public static final sprlem spr_u224B_ = new sprlem(sprboy.spr_u2156__u201C_/* $VF was: spr⅖“ */("|\u007f{\u007f|h`c\u007f"));
+   public static final sprlem spr_uFE34_ = new sprlem(sprboy.spr_u2156__u201C_/* $VF was: spr⅖“ */("``b`g```d`d`f````\u007f"));
+   public static final sprlem spr_u2042_ = new sprlem("2.5.29.35");
+   public static final sprlem spr_u2030_ = new sprlem(sprboy.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u007f\u007f}\u007fx\u007f\u007f\u007f{\u007f{\u007fy\u007f\u007f\u007f|"));
+   public static final sprlem spr_uFE3C_ = new sprlem(sprboy.spr_u2156__u201C_/* $VF was: spr⅖“ */("|\u007f{\u007f|h`d{"));
+   public static final sprlem spr_u2023_ = new sprlem("2.5.29.14");
+   public static final sprlem spr_u2013_ = new sprlem(sprboy.spr_u2156__u201C_/* $VF was: spr⅖“ */("c`d`cw\u007fw"));
+   public static final sprlem spr_uFEFF__u2014_ = new sprlem(sprkwe.spr_u2156__u201C_/* $VF was: spr⅖“ */("r2u2r%n.w"));
+   public static final sprlem spr_u00AC_ = new sprlem(sprkwe.spr_u2156__u201C_/* $VF was: spr⅖“ */("-n/n*n-n)n)n+n-n-r"));
+   public static final sprlem spr_uFE3B_ = new sprlem(sprboy.spr_u2156__u201C_/* $VF was: spr⅖“ */("|\u007f{\u007f|h`cv"));
+   public static final sprlem spr_u203B_ = new sprlem(sprboy.spr_u2156__u201C_/* $VF was: spr⅖“ */("|\u007f{\u007f|h`dz"));
+   public static final sprlem spr_u00A7_ = new sprlem(sprkwe.spr_u2156__u201C_/* $VF was: spr⅖“ */("r2u2r%n/q"));
+   public static final sprlem spr_u2046_ = new sprlem(sprkwe.spr_u2156__u201C_/* $VF was: spr⅖“ */("r2u2r%n/s"));
+   public static final sprlem spr_u2122_ = new sprlem("2.5.29.15");
+   public static final sprlem spr_u2021_ = new sprlem(sprboy.spr_u2156__u201C_/* $VF was: spr⅖“ */("|\u007f{\u007f|h``v"));
+   public static final sprlem spr_u2022_ = new sprlem(sprkwe.spr_u2156__u201C_/* $VF was: spr⅖“ */("r2u2r%n.p"));
+   public static final sprlem spr_u00AE_ = new sprlem(sprboy.spr_u2156__u201C_/* $VF was: spr⅖“ */("|\u007f{\u007f|h`b~"));
+   public static final sprlem spr_u00A9_ = new sprlem("2.5.29.19");
+   public static final sprlem spr_u2019_ = new sprlem(sprboy.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u007f\u007f}\u007fx\u007f\u007f\u007f{\u007f{\u007fy\u007f\u007f\u007fz"));
+   public static final sprlem spr_u00B6_ = new sprlem(sprkwe.spr_u2156__u201C_/* $VF was: spr⅖“ */("r2u2r%n.s"));
+   public static final sprlem spr_u201C_ = new sprlem("2.5.29.37");
+   public static final sprlem spr_u2018_ = new sprlem(sprkwe.spr_u2156__u201C_/* $VF was: spr⅖“ */("q2s2v2q2u2u2w2q2q"));
+   public static final sprlem spr_u2020_ = new sprlem(sprkwe.spr_u2156__u201C_/* $VF was: spr⅖“ */("r2u2r%n.y"));
+   public static final sprlem spr_u2026_ = new sprlem(sprkwe.spr_u2156__u201C_/* $VF was: spr⅖“ */("r2u2r%n)v"));
+   public static final sprlem spr_u203C_ = new sprlem(sprboy.spr_u2156__u201C_/* $VF was: spr⅖“ */("|\u007f{\u007f|h`bx"));
+   public static final sprlem spr_u201D_ = new sprlem(sprkwe.spr_u2156__u201C_/* $VF was: spr⅖“ */("r2u2r%n-v"));
+   public static final sprlem spr_u2031_ = new sprlem(sprkwe.spr_u2156__u201C_/* $VF was: spr⅖“ */("r2u2r%n(v"));
 
-    static {
-        cfr_renamed_272 = new sprlem(sprboy.cfr_renamed_9("c`d`cw\u007fw"));
-        cfr_renamed_31 = new sprlem("2.5.29.14");
-        cfr_renamed_107 = new sprlem("2.5.29.15");
-        cfr_renamed_3 = new sprlem(sprkwe.cfr_renamed_9("r2u2r%n-v"));
-        cfr_renamed_1226 = new sprlem("2.5.29.17");
-        cfr_renamed_132 = new sprlem(sprboy.cfr_renamed_9("|\u007f{\u007f|h``v"));
-        cfr_renamed_86 = new sprlem("2.5.29.19");
-        cfr_renamed_102 = new sprlem(sprkwe.cfr_renamed_9("r2u2r%n.p"));
-        cfr_renamed_185 = new sprlem(sprboy.cfr_renamed_9("|\u007f{\u007f|h`c\u007f"));
-        cfr_renamed_112 = new sprlem(sprkwe.cfr_renamed_9("r2u2r%n.s"));
-        cfr_renamed_953 = new sprlem(sprboy.cfr_renamed_9("|\u007f{\u007f|h`cz"));
-        cfr_renamed_145 = new sprlem(sprkwe.cfr_renamed_9("r2u2r%n.w"));
-        cfr_renamed_96 = new sprlem(sprboy.cfr_renamed_9("|\u007f{\u007f|h`cv"));
-        cfr_renamed_0 = new sprlem(sprkwe.cfr_renamed_9("r2u2r%n.y"));
-        cfr_renamed_93 = new sprlem(sprboy.cfr_renamed_9("|\u007f{\u007f|h`b~"));
-        cfr_renamed_137 = new sprlem(sprkwe.cfr_renamed_9("r2u2r%n/q"));
-        cfr_renamed_287 = new sprlem(sprboy.cfr_renamed_9("|\u007f{\u007f|h`b|"));
-        cfr_renamed_79 = new sprlem(sprkwe.cfr_renamed_9("r2u2r%n/s"));
-        cfr_renamed_82 = new sprlem("2.5.29.35");
-        cfr_renamed_2 = new sprlem(sprboy.cfr_renamed_9("|\u007f{\u007f|h`bx"));
-        cfr_renamed_119 = new sprlem("2.5.29.37");
-        cfr_renamed_4 = new sprlem(sprkwe.cfr_renamed_9("r2u2r%n(v"));
-        cfr_renamed_105 = new sprlem(sprboy.cfr_renamed_9("|\u007f{\u007f|h`dz"));
-        cfr_renamed_91 = new sprlem(sprkwe.cfr_renamed_9("q2s2v2q2u2u2w2q2q"));
-        spr\ufe34 = new sprlem(sprboy.cfr_renamed_9("``b`g```d`d`f````\u007f"));
-        cfr_renamed_114 = new sprlem(sprkwe.cfr_renamed_9("-n/n*n-n)n)n+n-n-r"));
-        cfr_renamed_126 = new sprlem(sprboy.cfr_renamed_9("\u007f\u007f}\u007fx\u007f\u007f\u007f{\u007f{\u007fy\u007f\u007f\u007f|"));
-        cfr_renamed_723 = new sprlem(sprkwe.cfr_renamed_9("q2s2v2q2u2u2w2q2s"));
-        cfr_renamed_152 = new sprlem(sprboy.cfr_renamed_9("\u007f\u007f}\u007fx\u007f\u007f\u007f{\u007f{\u007fy\u007f\u007f\u007fz"));
-        cfr_renamed_1 = new sprlem(sprkwe.cfr_renamed_9("r2u2r%n)v"));
-        cfr_renamed_88 = new sprlem(sprboy.cfr_renamed_9("|\u007f{\u007f|h`d{"));
-    }
+   public spryim(boolean i, sproug sproug) {
+      this.spr_u232C_ = (boolean)i;
+      this.spr_u232D_ = sproug;
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public spryim(boolean bl, sproug sproug2) {
-        void arg0;
-        spryim spryim2 = this;
-        spryim2.cfr_renamed_133 = arg0;
-        spryim2.cfr_renamed_724 = sproug2;
-    }
+   public sproug spr_u2540_/* $VF was: spr╀ */() {
+      return this.spr_u232D_;
+   }
 
-    public sproug cfr_renamed_97() {
-        return this.cfr_renamed_724;
-    }
+   public sprco spr_u251E__u21AE_/* $VF was: spr┞↮ */() {
+      return spr_u203C__u2501_/* $VF was: spr‼━ */(this);
+   }
 
-    public sprco cfr_renamed_372() {
-        return spryim.cfr_renamed_11124(this);
-    }
+   @Override
+   public int hashCode() {
+      return this.spr_u2013__u21C7_/* $VF was: spr–⇇ */() ? this.spr_u2540_/* $VF was: spr╀ */().hashCode() : ~this.spr_u2540_/* $VF was: spr╀ */().hashCode();
+   }
 
-    public int hashCode() {
-        if (this.cfr_renamed_101()) {
-            return this.cfr_renamed_97().hashCode();
-        }
-        return ~this.cfr_renamed_97().hashCode();
-    }
+   public boolean spr_u2013__u21C7_/* $VF was: spr–⇇ */() {
+      return this.spr_u232C_;
+   }
 
-    public boolean cfr_renamed_101() {
-        return this.cfr_renamed_133;
-    }
+   public spryim(sprbxm sprbxm, sproug sproug) {
+      this.spr_u232C_ = sprbxm.spr_u2527__u222B_/* $VF was: spr┧∫ */();
+      this.spr_u232D_ = sproug;
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public spryim(sprbxm sprbxm2, sproug sproug2) {
-        void arg0;
-        spryim spryim2 = this;
-        spryim2.cfr_renamed_133 = arg0.cfr_renamed_587();
-        spryim2.cfr_renamed_724 = sproug2;
-    }
+   @Override
+   public boolean equals(Object object) {
+      spryim spryim;
+      return !(object instanceof spryim)
+         ? false
+         : (spryim = (spryim)object).spr_u2540_/* $VF was: spr╀ */().spr_u2327__u222E_/* $VF was: spr⌧∮ */(this.spr_u2540_/* $VF was: spr╀ */())
+            && spryim.spr_u2013__u21C7_/* $VF was: spr–⇇ */() == this.spr_u2013__u21C7_/* $VF was: spr–⇇ */();
+   }
 
-    public boolean equals(Object arg0) {
-        if (!(arg0 instanceof spryim)) {
-            return false;
-        }
-        spryim spryim2 = (spryim)arg0;
-        return spryim2.cfr_renamed_97().cfr_renamed_5078(this.cfr_renamed_97()) && spryim2.cfr_renamed_101() == this.cfr_renamed_101();
-    }
-
-    /*
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    public static sprxgf cfr_renamed_11124(spryim arg0) throws IllegalArgumentException {
-        try {
-            return sprxgf.cfr_renamed_184(arg0.cfr_renamed_97().cfr_renamed_186());
-        }
-        catch (IOException iOException) {
-            throw new IllegalArgumentException(new StringBuilder().insert(0, sprkwe.cfr_renamed_9("#}.;4<#s.j%n4<%d4y.o)s.&`")).append(iOException).toString());
-        }
-    }
+   public static sprxgf spr_u203C__u2501_/* $VF was: spr‼━ */(spryim spryim) throws IllegalArgumentException {
+      try {
+         return sprxgf.spr_u25D1__u2019_/* $VF was: spr◑’ */(spryim.spr_u2540_/* $VF was: spr╀ */().spr_u222D__u21C6_/* $VF was: spr∭⇆ */());
+      } catch (IOException ioexception) {
+         throw new IllegalArgumentException(
+            new StringBuilder().insert(0, sprkwe.spr_u2156__u201C_/* $VF was: spr⅖“ */("#}.;4<#s.j%n4<%d4y.o)s.&`")).append(ioexception).toString()
+         );
+      }
+   }
 }
-

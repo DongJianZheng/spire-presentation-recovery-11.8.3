@@ -1,77 +1,68 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
+/** @deprecated */
 public class sproke {
-    private String cfr_renamed_1;
-    private StringBuffer cfr_renamed_2;
-    private char cfr_renamed_3;
-    private int cfr_renamed_4;
+   private String spr_u2026_;
+   private StringBuffer spr_u203C_ = new StringBuffer();
+   private char spr_u201D_;
+   private int spr_u2031_;
 
-    public boolean cfr_renamed_4444() {
-        sproke sproke2 = this;
-        return sproke2.cfr_renamed_4 != sproke2.cfr_renamed_1.length();
-    }
+   public boolean spr_u2031__u21AE_/* $VF was: spr‱↮ */() {
+      return this.spr_u2031_ != this.spr_u2026_.length();
+   }
 
-    public sproke(String arg0) {
-        this(arg0, ',');
-    }
+   public sproke(String s) {
+      this(s, ',');
+   }
 
-    public String cfr_renamed_4445() {
-        int n;
-        block10: {
-            sproke sproke2;
-            sproke sproke3 = this;
-            if (sproke3.cfr_renamed_4 == sproke3.cfr_renamed_1.length()) {
-                return null;
+   public String spr_u3028__u21AE_/* $VF was: spr〨↮ */() {
+      if (this.spr_u2031_ == this.spr_u2026_.length()) {
+         return null;
+      }
+
+      int i = this.spr_u2031_ + 1;
+      boolean flag = false;
+      boolean flag1 = false;
+      this.spr_u203C_.setLength(0);
+      int j = i;
+
+      while (true) {
+         if (j == this.spr_u2026_.length()) {
+            break;
+         }
+
+         char c0;
+         if ((c0 = this.spr_u2026_.charAt(i)) == '"') {
+            if (!flag1) {
+               flag = !flag;
             }
-            sproke sproke4 = this;
-            n = sproke4.cfr_renamed_4 + 1;
-            boolean bl = false;
-            boolean bl2 = false;
-            sproke4.cfr_renamed_2.setLength(0);
-            int n2 = n;
-            while (n2 != this.cfr_renamed_1.length()) {
-                char c = this.cfr_renamed_1.charAt(n);
-                if (c == '\"') {
-                    if (!bl2) {
-                        bl = !bl;
-                    }
-                    this.cfr_renamed_2.append(c);
-                    bl2 = false;
-                } else if (bl2 || bl) {
-                    this.cfr_renamed_2.append(c);
-                    bl2 = false;
-                } else if (c == '\\') {
-                    this.cfr_renamed_2.append(c);
-                    bl2 = true;
-                } else {
-                    if (c == this.cfr_renamed_3) {
-                        sproke2 = this;
-                        break block10;
-                    }
-                    this.cfr_renamed_2.append(c);
-                }
-                n2 = ++n;
-            }
-            sproke2 = this;
-        }
-        sproke2.cfr_renamed_4 = n;
-        return this.cfr_renamed_2.toString();
-    }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sproke(String string, char c) {
-        void arg0;
-        sproke sproke2 = this;
-        sproke sproke3 = this;
-        this.cfr_renamed_2 = new StringBuffer();
-        this.cfr_renamed_1 = arg0;
-        sproke2.cfr_renamed_4 = -1;
-        sproke2.cfr_renamed_3 = c;
-    }
+            this.spr_u203C_.append(c0);
+            flag1 = false;
+         } else if (flag1 || flag) {
+            this.spr_u203C_.append(c0);
+            flag1 = false;
+         } else if (c0 == '\\') {
+            this.spr_u203C_.append(c0);
+            flag1 = true;
+         } else {
+            if (c0 == this.spr_u201D_) {
+               break;
+            }
+
+            this.spr_u203C_.append(c0);
+         }
+
+         j = ++i;
+      }
+
+      this.spr_u2031_ = i;
+      return this.spr_u203C_.toString();
+   }
+
+   public sproke(String s, char i) {
+      this.spr_u2026_ = s;
+      this.spr_u2031_ = -1;
+      this.spr_u201D_ = (char)i;
+   }
 }
-

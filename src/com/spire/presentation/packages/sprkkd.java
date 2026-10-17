@@ -1,36 +1,26 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprt;
+public class sprkkd implements sprt {
+   private byte[] spr_u201D_;
+   private int spr_u2031_;
 
-public class sprkkd
-implements sprt {
-    private byte[] cfr_renamed_3;
-    private int cfr_renamed_4;
+   public int spr_u250E__uFE34_/* $VF was: spr┎︴ */() {
+      return this.spr_u2031_;
+   }
 
-    public int cfr_renamed_3344() {
-        return this.cfr_renamed_4;
-    }
+   public sprkkd(byte[] abyte, int i) {
+      byte[] abyte1 = new byte[abyte.length];
+      boolean flag = true;
+      this.spr_u201D_ = abyte1;
+      this.spr_u2031_ = i;
+      System.arraycopy(abyte, 0, this.spr_u201D_, 0, abyte.length);
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprkkd(byte[] byArray, int n) {
-        void arg0;
-        void arg1;
-        this.cfr_renamed_3 = new byte[byArray.length];
-        this.cfr_renamed_4 = arg1;
-        System.arraycopy(arg0, 0, this.cfr_renamed_3, 0, ((void)arg0).length);
-    }
+   public byte[] spr_u2447_/* $VF was: spr⑇ */() {
+      return this.spr_u201D_;
+   }
 
-    public byte[] cfr_renamed_1521() {
-        return this.cfr_renamed_3;
-    }
-
-    public sprkkd(byte[] arg0) {
-        this(arg0, arg0.length > 128 ? 1024 : arg0.length * 8);
-    }
+   public sprkkd(byte[] abyte) {
+      this(abyte, abyte.length > 128 ? 1024 : abyte.length * 8);
+   }
 }
-

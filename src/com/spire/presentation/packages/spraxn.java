@@ -1,111 +1,91 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprdz;
-import com.spire.presentation.packages.sprky;
-import com.spire.presentation.packages.sprnco;
-import com.spire.presentation.packages.sprolo;
-import com.spire.presentation.packages.sprqsn;
-import com.spire.presentation.packages.sprraia;
-import com.spire.presentation.packages.sprriia;
-import com.spire.presentation.packages.sprrob;
-import com.spire.presentation.packages.sprrzn;
-import com.spire.presentation.packages.sprsjo;
-import com.spire.presentation.packages.sprtea;
-import com.spire.presentation.packages.sprutn;
-import com.spire.presentation.packages.sprvrx;
-import com.spire.presentation.packages.sprxmo;
 import java.util.Iterator;
 
 @sprtea
-public class spraxn
-extends sprrzn
-implements sprky {
-    @sprtea
-    public sprdz cfr_renamed_13187() {
-        Iterator iterator;
-        sprdz sprdz2 = this.cfr_renamed_15477(sprrob.cfr_renamed_9("\u001a@#A>"));
-        sprvrx<sprutn> sprvrx2 = new sprvrx<sprutn>(sprdz2.size());
-        sprutn sprutn2 = null;
-        Iterator iterator2 = iterator = sprdz2.iterator();
-        while (iterator2.hasNext()) {
-            sprnco sprnco2 = (sprnco)iterator.next();
-            sprutn2 = new sprutn(sprnco2);
-            iterator2 = iterator;
-            sprvrx2.cfr_renamed_12808(sprutn2);
-        }
-        return sprvrx2;
-    }
+public class spraxn extends sprrzn implements sprky {
+   @sprtea
+   public sprdz spr_u2593__u00A7_/* $VF was: spr▓§ */() {
+      sprdz sprdz = this.spr_u21A1__u250E_/* $VF was: spr↡┎ */(sprrob.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u001a@#A>"));
+      sprvrx sprvrx = new sprvrx(sprdz.size());
+      Object object = null;
+      Iterator iterator;
+      Iterator iterator1 = iterator = sprdz.iterator();
 
-    @sprtea
-    public spraxn cfr_renamed_15643(sprutn arg0) {
-        if (arg0 == null) {
-            return this;
-        }
-        spraxn spraxn2 = this;
-        spraxn2.cfr_renamed_15271(arg0);
-        return spraxn2;
-    }
+      while (iterator1.hasNext()) {
+         sprnco sprnco = (sprnco)iterator.next();
+         object = new sprutn(sprnco);
+         iterator1 = iterator;
+         sprvrx.spr_u3028__u00AC_/* $VF was: spr〨¬ */(object);
+      }
 
-    @sprtea
-    public sprqsn cfr_renamed_15644() {
-        sprnco sprnco2 = this.cfr_renamed_15494("BackColor");
-        if (sprnco2 != null) {
-            sprnco2.cfr_renamed_15585(new sprsjo("Color", sprxmo.cfr_renamed_0));
-        }
-        if (sprnco2 == null) {
-            return null;
-        }
-        return new sprqsn(sprnco2);
-    }
+      return sprvrx;
+   }
 
-    @sprtea
-    public spraxn(sprnco arg0) {
-        super(arg0);
-    }
+   @sprtea
+   public spraxn spr_u2522__u2512_/* $VF was: spr┢┒ */(sprutn sprutn) {
+      if (sprutn == null) {
+         return this;
+      }
 
-    @sprtea
-    public spraxn(String arg0) {
-        super(arg0);
-    }
+      this.spr_u224B__u250E_/* $VF was: spr≋┎ */(sprutn);
+      return this;
+   }
 
-    @sprtea
-    public spraxn() {
-        super(sprolo.cfr_renamed_9("~\tL\u0014X\u0013]5Q\u0002"));
-    }
+   @sprtea
+   public sprqsn spr_u2515__u250F_/* $VF was: spr┕┏ */() {
+      sprnco sprnco;
+      if ((sprnco = this.spr_u2022__u250E_/* $VF was: spr•┎ */("BackColor")) != null) {
+         sprnco.spr_u25A2__u2511_/* $VF was: spr▢┑ */(new sprsjo("Color", sprxmo.spr_u2020_));
+      }
 
-    @sprtea
-    public spraxn cfr_renamed_15645(sprqsn arg0) {
-        if (arg0 == null) {
-            spraxn spraxn2 = this;
-            spraxn2.cfr_renamed_15492("BackColor");
-            return spraxn2;
-        }
-        arg0.cfr_renamed_15519("BackColor");
-        this.cfr_renamed_15555(arg0);
-        return this;
-    }
+      return sprnco == null ? null : new sprqsn(sprnco);
+   }
 
-    @sprtea
-    public Boolean cfr_renamed_15628() {
-        String string = this.cfr_renamed_15482(sprrob.cfr_renamed_9("j2[/A."));
-        if (sprriia.cfr_renamed_15321(string, null) || sprraia.cfr_renamed_12806(string).length() == 0) {
-            return false;
-        }
-        return Integer.parseInt(string) == 1;
-    }
+   @sprtea
+   public spraxn(sprnco sprnco) {
+      super(sprnco);
+   }
 
-    @sprtea
-    public spraxn cfr_renamed_15646(Boolean arg0) {
-        if (arg0 == null) {
-            spraxn spraxn2 = this;
-            spraxn2.cfr_renamed_15492(sprolo.cfr_renamed_9("|\u001eM\u0003W\u0002"));
-            return spraxn2;
-        }
-        this.cfr_renamed_15480(sprrob.cfr_renamed_9("j2[/A."), Integer.toString(arg0 != false ? 1 : 0));
-        return this;
-    }
+   @sprtea
+   public spraxn(String s) {
+      super(s);
+   }
+
+   @sprtea
+   public spraxn() {
+      super(sprolo.spr_u2156__u201C_/* $VF was: spr⅖“ */("~\tL\u0014X\u0013]5Q\u0002"));
+   }
+
+   @sprtea
+   public spraxn spr_u00A7__u250F_/* $VF was: spr§┏ */(sprqsn sprqsn) {
+      if (sprqsn == null) {
+         this.spr_u2544__u250E_/* $VF was: spr╄┎ */("BackColor");
+         return this;
+      } else {
+         sprqsn.spr_u232D__u250E_/* $VF was: spr⌭┎ */("BackColor");
+         this.spr_u2525__u250E_/* $VF was: spr┥┎ */(sprqsn);
+         return this;
+      }
+   }
+
+   @sprtea
+   public Boolean spr_u254B__u2512_/* $VF was: spr╋┒ */() {
+      String s;
+      return !sprriia.spr_u250F__u2242__uFEFF__u2014_/* $VF was: spr┏≂﻿— */(s = this.spr_u215F__u2511_/* $VF was: spr⅟┑ */(sprrob.spr_u2156__u201C_/* $VF was: spr⅖“ */("j2[/A.")), null)
+            && sprraia.spr_u2542__u222B__uFEFF__u2014_/* $VF was: spr╂∫﻿— */(s).length() != 0
+         ? Integer.parseInt(s) == 1
+         : false;
+   }
+
+   @sprtea
+   public spraxn spr_u2122__u250F_/* $VF was: spr™┏ */(Boolean obool) {
+      if (obool == null) {
+         this.spr_u2544__u250E_/* $VF was: spr╄┎ */(sprolo.spr_u2156__u201C_/* $VF was: spr⅖“ */("|\u001eM\u0003W\u0002"));
+         return this;
+      } else {
+         this.spr_u258E__u2511_/* $VF was: spr▎┑ */(sprrob.spr_u2156__u201C_/* $VF was: spr⅖“ */("j2[/A."), Integer.toString(obool ? 1 : 0));
+         return this;
+      }
+   }
 }
-

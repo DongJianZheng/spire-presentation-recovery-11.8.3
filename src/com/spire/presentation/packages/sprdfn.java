@@ -1,50 +1,34 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprco;
-import com.spire.presentation.packages.sprden;
-import com.spire.presentation.packages.sprqcn;
-import com.spire.presentation.packages.sprqp;
-import com.spire.presentation.packages.sprxgf;
 import java.io.IOException;
 
-public class sprdfn
-implements sprqp {
-    private sprden cfr_renamed_4;
+public class sprdfn implements sprqp {
+   private sprden spr_u2031_;
 
-    public sprdfn(sprden sprden2) {
-        this.cfr_renamed_4 = sprden2;
-    }
+   public sprdfn(sprden sprden) {
+      this.spr_u2031_ = sprden;
+   }
 
-    public static sprqcn cfr_renamed_11307(sprden arg0) throws IOException {
-        return new sprqcn(arg0.cfr_renamed_4789());
-    }
+   public static sprqcn spr_u2538__u2502_/* $VF was: spr┸│ */(sprden sprden) throws IOException {
+      return new sprqcn(sprden.spr_u2581__u21C6_/* $VF was: spr▁⇆ */());
+   }
 
-    @Override
-    public sprxgf cfr_renamed_2414() throws IOException {
-        return sprdfn.cfr_renamed_11307(this.cfr_renamed_4);
-    }
+   @Override
+   public sprxgf spr_u2510__uFEFF__u2014_/* $VF was: spr┐﻿— */() throws IOException {
+      return spr_u2538__u2502_/* $VF was: spr┸│ */(this.spr_u2031_);
+   }
 
-    /*
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    @Override
-    public sprxgf cfr_renamed_119() {
-        try {
-            return this.cfr_renamed_2414();
-        }
-        catch (IOException iOException) {
-            throw new IllegalStateException(iOException.getMessage());
-        }
-    }
+   @Override
+   public sprxgf spr_u201C_/* $VF was: spr“ */() {
+      try {
+         return this.spr_u2510__uFEFF__u2014_/* $VF was: spr┐﻿— */();
+      } catch (IOException ioexception) {
+         throw new IllegalStateException(ioexception.getMessage());
+      }
+   }
 
-    @Override
-    public sprco cfr_renamed_24() throws IOException {
-        return this.cfr_renamed_4.cfr_renamed_24();
-    }
+   @Override
+   public sprco spr_u2500__uFEFF__u2014_/* $VF was: spr─﻿— */() throws IOException {
+      return this.spr_u2031_.spr_u2500__uFEFF__u2014_/* $VF was: spr─﻿— */();
+   }
 }
-

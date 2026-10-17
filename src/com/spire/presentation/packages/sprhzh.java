@@ -1,6 +1,3 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
 import java.security.PrivateKey;
@@ -8,88 +5,72 @@ import java.util.Collections;
 import java.util.HashMap;
 import java.util.Map;
 
-public class sprhzh
-implements PrivateKey {
-    private final Map<String, Object> cfr_renamed_2;
-    private final PrivateKey cfr_renamed_3;
-    public static final String cfr_renamed_4 = "label";
+public class sprhzh implements PrivateKey {
+   private final Map<String, Object> spr_u203C_;
+   private final PrivateKey spr_u201D_;
+   public static final String spr_u2031_ = "label";
 
-    public String toString() {
-        if (this.cfr_renamed_2.containsKey(cfr_renamed_4)) {
-            return this.cfr_renamed_2.get(cfr_renamed_4).toString();
-        }
-        return this.cfr_renamed_3.toString();
-    }
+   @Override
+   public String toString() {
+      return this.spr_u203C_.containsKey("label") ? this.spr_u203C_.get("label").toString() : this.spr_u201D_.toString();
+   }
 
-    @Override
-    public byte[] getEncoded() {
-        return this.cfr_renamed_3.getEncoded();
-    }
+   @Override
+   public byte[] getEncoded() {
+      return this.spr_u201D_.getEncoded();
+   }
 
-    public PrivateKey cfr_renamed_1521() {
-        return this.cfr_renamed_3;
-    }
+   public PrivateKey spr_u2447_/* $VF was: spr⑇ */() {
+      return this.spr_u201D_;
+   }
 
-    public Object cfr_renamed_9194(String arg0) {
-        return this.cfr_renamed_2.get(arg0);
-    }
+   public Object spr_u2156__u233C_/* $VF was: spr⅖⌼ */(String s) {
+      return this.spr_u203C_.get(s);
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprhzh(PrivateKey privateKey, Map<String, Object> map) {
-        void arg0;
-        sprhzh sprhzh2 = this;
-        sprhzh2.cfr_renamed_3 = arg0;
-        sprhzh2.cfr_renamed_2 = map;
-    }
+   public sprhzh(PrivateKey privatekey, Map<String, Object> map) {
+      this.spr_u201D_ = privatekey;
+      this.spr_u203C_ = map;
+   }
 
-    public int hashCode() {
-        return this.cfr_renamed_3.hashCode();
-    }
+   @Override
+   public int hashCode() {
+      return this.spr_u201D_.hashCode();
+   }
 
-    public sprhzh cfr_renamed_9195(String arg0) {
-        HashMap<String, Object> hashMap = new HashMap<String, Object>(this.cfr_renamed_2);
-        hashMap.remove(arg0);
-        return new sprhzh(this.cfr_renamed_3, Collections.unmodifiableMap(hashMap));
-    }
+   public sprhzh spr_u25A6__u233C_/* $VF was: spr▦⌼ */(String s) {
+      HashMap hashmap;
+      (hashmap = new HashMap<>(this.spr_u203C_)).remove(s);
+      return new sprhzh(this.spr_u201D_, Collections.unmodifiableMap(hashmap));
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprhzh(PrivateKey privateKey, String string) {
-        void arg1;
-        void arg0;
-        sprhzh sprhzh2 = this;
-        sprhzh2.cfr_renamed_3 = arg0;
-        sprhzh2.cfr_renamed_2 = Collections.singletonMap(cfr_renamed_4, arg1);
-    }
+   public sprhzh(PrivateKey privatekey, String s) {
+      this.spr_u201D_ = privatekey;
+      this.spr_u203C_ = Collections.singletonMap("label", s);
+   }
 
-    public boolean equals(Object arg0) {
-        if (arg0 instanceof sprhzh) {
-            return this.cfr_renamed_3.equals(((sprhzh)arg0).cfr_renamed_3);
-        }
-        return this.cfr_renamed_3.equals(arg0);
-    }
+   @Override
+   public boolean equals(Object object) {
+      return object instanceof sprhzh ? this.spr_u201D_.equals(((sprhzh)object).spr_u201D_) : this.spr_u201D_.equals(object);
+   }
 
-    public Map<String, Object> cfr_renamed_9196() {
-        return this.cfr_renamed_2;
-    }
+   public Map<String, Object> spr_u258C__u233C_/* $VF was: spr▌⌼ */() {
+      return this.spr_u203C_;
+   }
 
-    @Override
-    public String getFormat() {
-        return this.cfr_renamed_3.getFormat();
-    }
+   @Override
+   public String getFormat() {
+      return this.spr_u201D_.getFormat();
+   }
 
-    @Override
-    public String getAlgorithm() {
-        return this.cfr_renamed_3.getAlgorithm();
-    }
+   @Override
+   public String getAlgorithm() {
+      return this.spr_u201D_.getAlgorithm();
+   }
 
-    public sprhzh cfr_renamed_9197(String arg0, Object arg1) {
-        HashMap<String, Object> hashMap = new HashMap<String, Object>(this.cfr_renamed_2);
-        hashMap.put(arg0, arg1);
-        return new sprhzh(this.cfr_renamed_3, Collections.unmodifiableMap(hashMap));
-    }
+   public sprhzh spr_u2247__u233E_/* $VF was: spr≇⌾ */(String s, Object object) {
+      HashMap hashmap;
+      (hashmap = new HashMap<>(this.spr_u203C_)).put(s, object);
+      return new sprhzh(this.spr_u201D_, Collections.unmodifiableMap(hashmap));
+   }
 }
-

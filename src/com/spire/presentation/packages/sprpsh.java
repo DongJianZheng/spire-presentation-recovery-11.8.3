@@ -1,31 +1,5 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprbrh;
-import com.spire.presentation.packages.sprco;
-import com.spire.presentation.packages.sprddm;
-import com.spire.presentation.packages.sprdki;
-import com.spire.presentation.packages.sprdzl;
-import com.spire.presentation.packages.sprerh;
-import com.spire.presentation.packages.sprgai;
-import com.spire.presentation.packages.sprgak;
-import com.spire.presentation.packages.sprivj;
-import com.spire.presentation.packages.sprkyh;
-import com.spire.presentation.packages.sprlem;
-import com.spire.presentation.packages.sprlhi;
-import com.spire.presentation.packages.sprmdk;
-import com.spire.presentation.packages.sprmuh;
-import com.spire.presentation.packages.sprnbm;
-import com.spire.presentation.packages.sprooh;
-import com.spire.presentation.packages.sprouaa;
-import com.spire.presentation.packages.sprpre;
-import com.spire.presentation.packages.sprrdm;
-import com.spire.presentation.packages.sprrr;
-import com.spire.presentation.packages.sprtw;
-import com.spire.presentation.packages.sprvnj;
-import com.spire.presentation.packages.sprxbi;
 import java.security.InvalidAlgorithmParameterException;
 import java.security.PublicKey;
 import java.security.cert.CertPath;
@@ -37,7 +11,6 @@ import java.security.cert.CertificateEncodingException;
 import java.security.cert.PKIXCertPathChecker;
 import java.security.cert.PKIXCertPathValidatorResult;
 import java.security.cert.PKIXParameters;
-import java.security.cert.PolicyNode;
 import java.security.cert.TrustAnchor;
 import java.security.cert.X509Certificate;
 import java.util.ArrayList;
@@ -47,304 +20,352 @@ import java.util.Iterator;
 import java.util.List;
 import java.util.Set;
 
-public class sprpsh
-extends CertPathValidatorSpi {
-    private final boolean cfr_renamed_3;
-    private final sprrr cfr_renamed_4;
+public class sprpsh extends CertPathValidatorSpi {
+   private final boolean spr_u201D_;
+   private final sprrr spr_u2031_ = new sprdki();
 
-    /*
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    public static void cfr_renamed_9131(X509Certificate arg0) throws sprlhi {
-        if (arg0 instanceof sprtw) {
-            RuntimeException runtimeException = null;
-            try {
-                if (null == ((sprtw)((Object)arg0)).cfr_renamed_9137()) throw new sprlhi(sprouaa.cfr_renamed_9("Y-M!@&\f7Cc\\1C I0_cx\u0001\u007f\u0000I1X*J*O\"X&"), runtimeException);
-                return;
-            }
-            catch (RuntimeException runtimeException2) {
-                runtimeException = runtimeException2;
-            }
-            throw new sprlhi(sprouaa.cfr_renamed_9("Y-M!@&\f7Cc\\1C I0_cx\u0001\u007f\u0000I1X*J*O\"X&"), runtimeException);
-        }
-        try {
-            sprdzl.cfr_renamed_23(arg0.getTBSCertificate());
-            return;
-        }
-        catch (CertificateEncodingException certificateEncodingException) {
-            throw new sprlhi(sprvnj.cfr_renamed_9("}BiNdI(Xg\fx^gOm_{\f\\n[om^|EnEkM|I"), certificateEncodingException);
-        }
-        catch (IllegalArgumentException illegalArgumentException) {
-            throw new sprlhi(illegalArgumentException.getMessage());
-        }
-    }
+   public static void spr_u2592__u233C_/* $VF was: spr▒⌼ */(X509Certificate x509certificate) throws sprlhi {
+      if (x509certificate instanceof sprtw) {
+         RuntimeException runtimeexception = null;
 
-    public sprpsh() {
-        this(false);
-    }
+         try {
+            if (null != ((sprtw)x509certificate).spr_u2156__uFEFF__u2014_/* $VF was: spr⅖﻿— */()) {
+               return;
+            }
+         } catch (RuntimeException runtimeexception1) {
+            runtimeexception = runtimeexception1;
+         }
 
-    @Override
-    public CertPathValidatorResult engineValidate(CertPath arg0, CertPathParameters arg1) throws CertPathValidatorException, InvalidAlgorithmParameterException {
-        CertPath certPath;
-        HashSet<String> hashSet;
-        HashSet hashSet2;
-        Iterator iterator;
-        PublicKey publicKey;
-        sprnbm sprnbm2;
-        TrustAnchor trustAnchor;
-        int n;
-        sprgak sprgak2;
-        int n2;
-        sprgak sprgak3;
-        int n3;
-        int n4;
-        TrustAnchor trustAnchor2;
-        sprgak sprgak4;
-        sprgak sprgak5;
-        Object object;
-        if (arg1 instanceof PKIXParameters) {
-            object = new sprmdk((PKIXParameters)arg1);
-            if (arg1 instanceof sprpre) {
-                sprpre sprpre2 = (sprpre)arg1;
-                ((sprmdk)object).cfr_renamed_390(sprpre2.cfr_renamed_391());
-                ((sprmdk)object).cfr_renamed_389(sprpre2.cfr_renamed_376());
-            }
-            sprgak4 = sprgak5 = ((sprmdk)object).cfr_renamed_1451();
-        } else if (arg1 instanceof sprivj) {
-            sprgak4 = sprgak5 = ((sprivj)arg1).cfr_renamed_9128();
-        } else if (arg1 instanceof sprgak) {
-            sprgak4 = sprgak5 = (sprgak)arg1;
-        } else {
-            throw new InvalidAlgorithmParameterException(new StringBuilder().insert(0, sprouaa.cfr_renamed_9("\u0013M1M.I7I1_cA6_7\f!IcMc")).append(PKIXParameters.class.getName()).append(sprvnj.cfr_renamed_9("(Ef_|MfOm\u0002")).toString());
-        }
-        if (sprgak4.cfr_renamed_9129() == null) {
-            throw new InvalidAlgorithmParameterException(sprouaa.cfr_renamed_9("X1Y0X\u0002B D,^0\f*_cB6@/\u0000cX+E0\f*_cB,XcM/@,[&HcJ,^cO&^7E%E M7E,Bc\\\"X+\f5M/E'M7E,Bm"));
-        }
-        object = arg0.getCertificates();
-        int n5 = object.size();
-        if (object.isEmpty()) {
-            throw new CertPathValidatorException(sprvnj.cfr_renamed_9("KIzXaJaOiXaCf\fxM|D(E{\fmAxXq\u0002"), null, arg0, -1);
-        }
-        Date date = new Date();
-        sprgak sprgak6 = sprgak5;
-        Date date2 = sprgai.cfr_renamed_7272(sprgak6, date);
-        Set set = sprgak6.cfr_renamed_9130();
-        try {
-            Object object2 = object;
-            trustAnchor2 = sprgai.cfr_renamed_2273((X509Certificate)object2.get(object2.size() - 1), sprgak5.cfr_renamed_9129(), sprgak5.cfr_renamed_9097());
-            if (trustAnchor2 == null) {
-                throw new CertPathValidatorException(sprouaa.cfr_renamed_9("x1Y0XcM-O+C1\f%C1\f I1X*J*O\"X*C-\f3M7DcB,XcJ,Y-Hm"), null, arg0, -1);
-            }
-            sprpsh.cfr_renamed_9131(trustAnchor2.getTrustedCert());
-        }
-        catch (sprlhi sprlhi2) {
-            throw new CertPathValidatorException(sprlhi2.getMessage(), sprlhi2.cfr_renamed_584(), arg0, object.size() - 1);
-        }
-        sprgak5 = new sprmdk(sprgak5).cfr_renamed_9132(trustAnchor2).cfr_renamed_1451();
-        int n6 = 0;
-        List[] listArray = new ArrayList[n5 + 1];
-        int n7 = n4 = 0;
-        while (n7 < listArray.length) {
-            listArray[n4++] = new ArrayList();
-            n7 = n4;
-        }
-        HashSet<String> hashSet3 = new HashSet<String>();
-        hashSet3.add("2.5.29.32.0");
-        sprbrh sprbrh2 = new sprbrh(new ArrayList(), 0, hashSet3, null, new HashSet(), "2.5.29.32.0", false);
-        listArray[0].add(sprbrh2);
-        sprerh sprerh2 = new sprerh();
-        HashSet hashSet4 = new HashSet();
-        if (sprgak5.cfr_renamed_9095()) {
-            n3 = 0;
-            sprgak3 = sprgak5;
-        } else {
-            n3 = n5 + 1;
-            sprgak3 = sprgak5;
-        }
-        if (sprgak3.cfr_renamed_9134()) {
-            n2 = 0;
-            sprgak2 = sprgak5;
-        } else {
-            n2 = n5 + 1;
-            sprgak2 = sprgak5;
-        }
-        if (sprgak2.cfr_renamed_9135()) {
-            n = 0;
-            trustAnchor = trustAnchor2;
-        } else {
-            n = n5 + 1;
-            trustAnchor = trustAnchor2;
-        }
-        X509Certificate x509Certificate = trustAnchor.getTrustedCert();
-        try {
-            if (x509Certificate != null) {
-                X509Certificate x509Certificate2 = x509Certificate;
-                sprnbm2 = sprooh.cfr_renamed_282(x509Certificate2);
-                publicKey = x509Certificate2.getPublicKey();
+         throw new sprlhi(sprouaa.spr_u2156__u201C_/* $VF was: spr⅖“ */("Y-M!@&\f7Cc\\1C I0_cx\u0001\u007f\u0000I1X*J*O\"X&"), runtimeexception);
+      } else {
+         try {
+            sprdzl.spr_u2531__u201C_/* $VF was: spr┱“ */(x509certificate.getTBSCertificate());
+         } catch (CertificateEncodingException certificateencodingexception) {
+            throw new sprlhi(sprvnj.spr_u2156__u201C_/* $VF was: spr⅖“ */("}BiNdI(Xg\fx^gOm_{\f\\n[om^|EnEkM|I"), certificateencodingexception);
+         } catch (IllegalArgumentException illegalargumentexception) {
+            throw new sprlhi(illegalargumentexception.getMessage());
+         }
+      }
+   }
+
+   public sprpsh() {
+      this(false);
+   }
+
+   @Override
+   public CertPathValidatorResult engineValidate(CertPath certpath, CertPathParameters certpathparameters) throws CertPathValidatorException, InvalidAlgorithmParameterException {
+      sprgak sprgak;
+      sprgak sprgakx;
+      if (certpathparameters instanceof PKIXParameters) {
+         sprmdk sprmdk = new sprmdk((PKIXParameters)certpathparameters);
+         if (certpathparameters instanceof sprpre) {
+            sprpre sprpre = (sprpre)certpathparameters;
+            sprmdk.spr_u2020__u2021_/* $VF was: spr†‡ */(sprpre.spr_u25A6__u201D_/* $VF was: spr▦” */());
+            sprmdk.spr_u2506__u2021_/* $VF was: spr┆‡ */(sprpre.spr_u2516__u201D_/* $VF was: spr┖” */());
+         }
+
+         sprgakx = sprgak = sprmdk.spr_u2535__u2013_/* $VF was: spr┵– */();
+      } else if (certpathparameters instanceof sprivj) {
+         sprgakx = sprgak = ((sprivj)certpathparameters).spr_u2022__u2440_/* $VF was: spr•⑀ */();
+      } else {
+         if (!(certpathparameters instanceof sprgak)) {
+            throw new InvalidAlgorithmParameterException(
+               new StringBuilder()
+                  .insert(0, sprouaa.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u0013M1M.I7I1_cA6_7\f!IcMc"))
+                  .append(PKIXParameters.class.getName())
+                  .append(sprvnj.spr_u2156__u201C_/* $VF was: spr⅖“ */("(Ef_|MfOm\u0002"))
+                  .toString()
+            );
+         }
+
+         sprgakx = sprgak = (sprgak)certpathparameters;
+      }
+
+      if (sprgakx.spr_u252B__u2440_/* $VF was: spr┫⑀ */() == null) {
+         throw new InvalidAlgorithmParameterException(
+            sprouaa.spr_u2156__u201C_/* $VF was: spr⅖“ */("X1Y0X\u0002B D,^0\f*_cB6@/\u0000cX+E0\f*_cB,XcM/@,[&HcJ,^cO&^7E%E M7E,Bc\\\"X+\f5M/E'M7E,Bm")
+         );
+      }
+
+      List list1;
+      List list2 = list1 = certpath.getCertificates();
+      int l1 = list2.size();
+      if (list2.isEmpty()) {
+         throw new CertPathValidatorException(sprvnj.spr_u2156__u201C_/* $VF was: spr⅖“ */("KIzXaJaOiXaCf\fxM|D(E{\fmAxXq\u0002"), null, certpath, -1);
+      }
+
+      Date date = new Date();
+      Date date1 = sprgai.spr_u258F__u2327_/* $VF was: spr▏⌧ */(sprgak, date);
+      Set set = sprgak.spr_u00AE__u2440_/* $VF was: spr®⑀ */();
+
+      TrustAnchor trustanchor;
+      try {
+         if ((
+               trustanchor = sprgai.spr_u2546__u201C_/* $VF was: spr╆“ */(
+                  (X509Certificate)list1.get(list1.size() - 1), sprgak.spr_u252B__u2440_/* $VF was: spr┫⑀ */(), sprgak.spr_u2031__u2440_/* $VF was: spr‱⑀ */()
+               )
+            )
+            == null) {
+            throw new CertPathValidatorException(sprouaa.spr_u2156__u201C_/* $VF was: spr⅖“ */("x1Y0XcM-O+C1\f%C1\f I1X*J*O\"X*C-\f3M7DcB,XcJ,Y-Hm"), null, certpath, -1);
+         }
+
+         spr_u2592__u233C_/* $VF was: spr▒⌼ */(trustanchor.getTrustedCert());
+      } catch (sprlhi sprlhi) {
+         throw new CertPathValidatorException(sprlhi.getMessage(), sprlhi.spr_u251F__u201D_/* $VF was: spr┟” */(), certpath, list1.size() - 1);
+      }
+
+      sprgak = new sprmdk(sprgak).spr_u232E__u2440_/* $VF was: spr⌮⑀ */(trustanchor).spr_u2535__u2013_/* $VF was: spr┵– */();
+      int i = 0;
+      ArrayList[] aarraylist1 = new ArrayList[l1 + 1];
+      boolean flag1 = true;
+      ArrayList[] aarraylist = aarraylist1;
+
+      int k;
+      for (int i2 = k = 0; i2 < aarraylist.length; i2 = k) {
+         int k2 = k;
+         ArrayList arraylist = new ArrayList();
+         k++;
+         aarraylist[k2] = arraylist;
+      }
+
+      HashSet hashset1;
+      (hashset1 = new HashSet()).add("2.5.29.32.0");
+      sprbrh sprbrh = new sprbrh(new ArrayList(), 0, hashset1, null, new HashSet(), "2.5.29.32.0", false);
+      aarraylist[0].add(sprbrh);
+      sprerh sprerh = new sprerh();
+      HashSet hashset = new HashSet();
+      int l;
+      if (sprgak.spr_u2530__u2440_/* $VF was: spr┰⑀ */()) {
+         l = 0;
+         sprgakx = sprgak;
+      } else {
+         l = l1 + 1;
+         sprgakx = sprgak;
+      }
+
+      int i1;
+      if (sprgakx.spr_u2588__u2440_/* $VF was: spr█⑀ */()) {
+         i1 = 0;
+         sprgakx = sprgak;
+      } else {
+         i1 = l1 + 1;
+         sprgakx = sprgak;
+      }
+
+      int j1;
+      TrustAnchor trustanchor1;
+      if (sprgakx.spr_u232B__u2444_/* $VF was: spr⌫⑄ */()) {
+         j1 = 0;
+         trustanchor1 = trustanchor;
+      } else {
+         j1 = l1 + 1;
+         trustanchor1 = trustanchor;
+      }
+
+      X509Certificate x509certificate = trustanchor1.getTrustedCert();
+
+      PublicKey publickey;
+      sprnbm sprnbm;
+      try {
+         if (x509certificate != null) {
+            sprnbm = sprooh.spr_u2449__u201C_/* $VF was: spr⑉“ */(x509certificate);
+            publickey = x509certificate.getPublicKey();
+         } else {
+            sprnbm = sprooh.spr_u2585__u233E_/* $VF was: spr▅⌾ */(trustanchor);
+            publickey = trustanchor.getCAPublicKey();
+         }
+      } catch (RuntimeException runtimeexception) {
+         throw new sprxbi(
+            sprvnj.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u007f}NbIkX(Cn\f|^}_|\fiBkDg^(OgYdH(BgX(Nm\f ^m\u0005mBkClIl\u0002"), runtimeexception, certpath, -1
+         );
+      }
+
+      sprddm sprddmx = null;
+
+      try {
+         sprddmx = sprgai.spr_u2121__u201C_/* $VF was: spr℡“ */(publickey);
+      } catch (CertPathValidatorException certpathvalidatorexception1) {
+         throw new sprxbi(
+            sprouaa.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u0002@$C1E7D.\f*H&B7E%E&^cC%\f3Y!@*OcG&UcC%\f7^6_7\f\"B D,^cO,Y/HcB,XcN&\f1I\"Hm"),
+            certpathvalidatorexception1,
+            certpath,
+            -1
+         );
+      }
+
+      sprlem sprlem = sprddmx.spr_u250F_/* $VF was: spr┏ */();
+      sprco sprco = sprddmx.spr_u25D1_/* $VF was: spr◑ */();
+      int k1 = l1;
+      if (sprgak.spr_u2515__u201D_/* $VF was: spr┕” */() != null && !sprgak.spr_u2515__u201D_/* $VF was: spr┕” */().spr_u2547__u2440_/* $VF was: spr╇⑀ */((X509Certificate)list1.get(0))) {
+         throw new sprxbi(
+            sprvnj.spr_u2156__u201C_/* $VF was: spr⅖“ */("\\MzKmX(Om^|EnEkM|I(Ef\fkIzXaJaOiXaCf\fxM|D(HgI{\ffC|\feM|O`\f|MzKmXKCf_|^iEfX{\u0002"), null, certpath, 0
+         );
+      }
+
+      Iterator iterator;
+      List list;
+      for (Iterator iterator1 = iterator = (list = sprgak.spr_u2042__u2444_/* $VF was: spr⁂⑄ */()).iterator(); iterator1.hasNext(); iterator1 = iterator) {
+         ((PKIXCertPathChecker)iterator.next()).init(false);
+      }
+
+      sprkyh sprkyh;
+      if (sprgak.spr_u233B__u2440_/* $VF was: spr⌻⑀ */()) {
+         sprkyh = new sprkyh(this.spr_u2031_);
+      } else {
+         sprkyh = null;
+      }
+
+      X509Certificate x509certificate1 = null;
+
+      for (int j2 = i = list1.size() - 1; j2 >= 0; j2 = --i) {
+         int j = l1 - i;
+         x509certificate1 = (X509Certificate)list1.get(i);
+         boolean flag = i == list1.size() - 1;
+
+         try {
+            spr_u2592__u233C_/* $VF was: spr▒⌼ */(x509certificate1);
+         } catch (sprlhi sprlhix) {
+            throw new CertPathValidatorException(sprlhix.getMessage(), sprlhix.spr_u251F__u201D_/* $VF was: spr┟” */(), certpath, i);
+         }
+
+         sprmuh.spr_u232C__u233B_/* $VF was: spr⌬⌻ */(certpath, sprgak, date1, sprkyh, i, publickey, flag, sprnbm, x509certificate);
+         sprmuh.spr_u2120__u233C_/* $VF was: spr℠⌼ */(certpath, i, sprerh, this.spr_u201D_);
+         sprbrh sprbrhx = sprmuh.spr_u2557__u233C_/* $VF was: spr╗⌼ */(certpath, i, hashset, sprbrh, aarraylist, i1, this.spr_u201D_);
+         sprbrh = sprmuh.spr_u2326__u233C_/* $VF was: spr⌦⌼ */(certpath, i, sprbrhx);
+         sprmuh.spr_u25A7__u233B_/* $VF was: spr▧⌻ */(certpath, i, sprbrh, l);
+         if (j != l1) {
+            if (x509certificate1 != null && x509certificate1.getVersion() == 1) {
+               if (j != 1 || !x509certificate1.equals(trustanchor.getTrustedCert())) {
+                  throw new CertPathValidatorException(
+                     sprouaa.spr_u2156__u201C_/* $VF was: spr⅖“ */("z&^0E,Bc\u001dcO&^7E%E M7I0\f M-\u000b7\f!IcY0I'\f\"_co\u0002\f,B&_m"), null, certpath, i
+                  );
+               }
             } else {
-                TrustAnchor trustAnchor3 = trustAnchor2;
-                sprnbm2 = sprooh.cfr_renamed_9126(trustAnchor3);
-                publicKey = trustAnchor3.getCAPublicKey();
-            }
-        }
-        catch (RuntimeException runtimeException) {
-            throw new sprxbi(sprvnj.cfr_renamed_9("\u007f}NbIkX(Cn\f|^}_|\fiBkDg^(OgYdH(BgX(Nm\f ^m\u0005mBkClIl\u0002"), (Throwable)runtimeException, arg0, -1);
-        }
-        sprddm sprddm2 = null;
-        try {
-            sprddm2 = sprgai.cfr_renamed_283(publicKey);
-        }
-        catch (CertPathValidatorException certPathValidatorException) {
-            throw new sprxbi(sprouaa.cfr_renamed_9("\u0002@$C1E7D.\f*H&B7E%E&^cC%\f3Y!@*OcG&UcC%\f7^6_7\f\"B D,^cO,Y/HcB,XcN&\f1I\"Hm"), (Throwable)certPathValidatorException, arg0, -1);
-        }
-        sprlem sprlem2 = sprddm2.cfr_renamed_593();
-        sprco sprco2 = sprddm2.cfr_renamed_284();
-        int n8 = n5;
-        if (sprgak5.cfr_renamed_397() != null && !sprgak5.cfr_renamed_397().cfr_renamed_9136((X509Certificate)object.get(0))) {
-            throw new sprxbi(sprvnj.cfr_renamed_9("\\MzKmX(Om^|EnEkM|I(Ef\fkIzXaJaOiXaCf\fxM|D(HgI{\ffC|\feM|O`\f|MzKmXKCf_|^iEfX{\u0002"), null, arg0, 0);
-        }
-        List list = sprgak5.cfr_renamed_9133();
-        Iterator iterator2 = iterator = list.iterator();
-        while (iterator2.hasNext()) {
-            ((PKIXCertPathChecker)iterator.next()).init(false);
-            iterator2 = iterator;
-        }
-        sprkyh sprkyh2 = sprgak5.cfr_renamed_9073() ? new sprkyh(this.cfr_renamed_4) : null;
-        X509Certificate x509Certificate3 = null;
-        int n9 = n6 = object.size() - 1;
-        while (n9 >= 0) {
-            int n10 = n5 - n6;
-            x509Certificate3 = (X509Certificate)object.get(n6);
-            boolean bl = n6 == object.size() - 1;
-            try {
-                sprpsh.cfr_renamed_9131(x509Certificate3);
-            }
-            catch (sprlhi sprlhi3) {
-                throw new CertPathValidatorException(sprlhi3.getMessage(), sprlhi3.cfr_renamed_584(), arg0, n6);
-            }
-            sprmuh.cfr_renamed_9096(arg0, sprgak5, date2, sprkyh2, n6, publicKey, bl, sprnbm2, x509Certificate);
-            CertPath certPath2 = arg0;
-            CertPath certPath3 = arg0;
-            sprmuh.cfr_renamed_9084(certPath3, n6, sprerh2, this.cfr_renamed_3);
-            sprbrh2 = sprmuh.cfr_renamed_9086(certPath2, n6, hashSet4, sprbrh2, listArray, n2, this.cfr_renamed_3);
-            sprbrh2 = sprmuh.cfr_renamed_9092(certPath3, n6, sprbrh2);
-            sprmuh.cfr_renamed_9090(certPath2, n6, sprbrh2, n3);
-            if (n10 != n5) {
-                if (x509Certificate3 != null && x509Certificate3.getVersion() == 1) {
-                    if (n10 != 1 || !x509Certificate3.equals(trustAnchor2.getTrustedCert())) {
-                        throw new CertPathValidatorException(sprouaa.cfr_renamed_9("z&^0E,Bc\u001dcO&^7E%E M7I0\f M-\u000b7\f!IcY0I'\f\"_co\u0002\f,B&_m"), null, arg0, n6);
-                    }
-                } else {
-                    CertPath certPath4;
-                    HashSet hashSet5;
-                    CertPath certPath5 = arg0;
-                    CertPath certPath6 = arg0;
-                    sprmuh.cfr_renamed_2218(certPath6, n6);
-                    sprbrh2 = sprmuh.cfr_renamed_9093(certPath5, n6, listArray, sprbrh2, n);
-                    sprmuh.cfr_renamed_9091(certPath6, n6, sprerh2);
-                    n3 = sprmuh.cfr_renamed_2197(certPath5, n6, n3);
-                    n = sprmuh.cfr_renamed_2217(certPath5, n6, n);
-                    n2 = sprmuh.cfr_renamed_2196(certPath5, n6, n2);
-                    n3 = sprmuh.cfr_renamed_2220(certPath5, n6, n3);
-                    n = sprmuh.cfr_renamed_2191(certPath5, n6, n);
-                    n2 = sprmuh.cfr_renamed_2190(certPath5, n6, n2);
-                    sprmuh.cfr_renamed_2212(certPath5, n6);
-                    n8 = sprmuh.cfr_renamed_2221(certPath5, n6, n8);
-                    n8 = sprmuh.cfr_renamed_2216(certPath5, n6, n8);
-                    sprmuh.cfr_renamed_2192(certPath5, n6);
-                    hashSet2 = x509Certificate3.getCriticalExtensionOIDs();
-                    if (hashSet2 != null) {
-                        hashSet5 = new HashSet(hashSet2);
-                        hashSet2 = hashSet5;
-                        certPath4 = arg0;
-                        hashSet2.remove(sprmuh.cfr_renamed_91);
-                        hashSet2.remove(sprmuh.cfr_renamed_2);
-                        hashSet2.remove(sprmuh.cfr_renamed_114);
-                        hashSet2.remove(sprmuh.cfr_renamed_132);
-                        hashSet2.remove(sprmuh.cfr_renamed_152);
-                        hashSet2.remove(sprmuh.cfr_renamed_112);
-                        hashSet2.remove(sprmuh.cfr_renamed_4);
-                        hashSet2.remove(sprmuh.cfr_renamed_79);
-                        hashSet2.remove(sprmuh.cfr_renamed_107);
-                        hashSet2.remove(sprmuh.cfr_renamed_105);
-                    } else {
-                        hashSet5 = new HashSet();
-                        hashSet2 = hashSet5;
-                        certPath4 = arg0;
-                    }
-                    sprmuh.cfr_renamed_2208(certPath4, n6, hashSet2, list);
-                    x509Certificate = x509Certificate3;
-                    sprnbm2 = sprooh.cfr_renamed_282(x509Certificate);
-                    try {
-                        publicKey = sprgai.cfr_renamed_7313(arg0.getCertificates(), n6, this.cfr_renamed_4);
-                    }
-                    catch (CertPathValidatorException certPathValidatorException) {
-                        throw new CertPathValidatorException(sprvnj.cfr_renamed_9("FIpX([g^cEfK(GmU(OgYdH(BgX(Nm\fzI|^aI~Il\u0002"), (Throwable)certPathValidatorException, arg0, n6);
-                    }
-                    sprddm2 = sprgai.cfr_renamed_283(publicKey);
-                    sprlem2 = sprddm2.cfr_renamed_593();
-                    sprco2 = sprddm2.cfr_renamed_284();
-                }
-            }
-            n9 = --n6;
-        }
-        n3 = sprmuh.cfr_renamed_2193(n3, x509Certificate3);
-        n3 = sprmuh.cfr_renamed_2210(arg0, n6 + 1, n3);
-        Set<String> set2 = x509Certificate3.getCriticalExtensionOIDs();
-        if (set2 != null) {
-            hashSet = new HashSet<String>(set2);
-            set2 = hashSet;
-            certPath = arg0;
-            set2.remove(sprmuh.cfr_renamed_91);
-            set2.remove(sprmuh.cfr_renamed_2);
-            set2.remove(sprmuh.cfr_renamed_114);
-            set2.remove(sprmuh.cfr_renamed_132);
-            set2.remove(sprmuh.cfr_renamed_152);
-            set2.remove(sprmuh.cfr_renamed_112);
-            set2.remove(sprmuh.cfr_renamed_4);
-            set2.remove(sprmuh.cfr_renamed_79);
-            set2.remove(sprmuh.cfr_renamed_107);
-            set2.remove(sprmuh.cfr_renamed_105);
-            set2.remove(sprmuh.cfr_renamed_137);
-            set2.remove(sprrdm.cfr_renamed_114.cfr_renamed_19());
-        } else {
-            hashSet = new HashSet<String>();
-            set2 = hashSet;
-            certPath = arg0;
-        }
-        sprmuh.cfr_renamed_2198(certPath, n6 + 1, list, set2);
-        hashSet2 = sprmuh.cfr_renamed_9094(arg0, sprgak5, set, n6 + 1, listArray, sprbrh2, hashSet4);
-        if (n3 > 0 || hashSet2 != null) {
-            return new PKIXCertPathValidatorResult(trustAnchor2, (PolicyNode)((Object)hashSet2), x509Certificate3.getPublicKey());
-        }
-        throw new CertPathValidatorException(sprouaa.cfr_renamed_9("\u0013M7Dc\\1C I0_*B$\f%M*@&HcC-\f3C/E Um"), null, arg0, n6);
-    }
+               sprmuh.spr_u222C__u2030_/* $VF was: spr∬‰ */(certpath, i);
+               sprbrh = sprmuh.spr_u00AE__u233C_/* $VF was: spr®⌼ */(certpath, i, aarraylist, sprbrh, j1);
+               sprmuh.spr_u2532__u233B_/* $VF was: spr┲⌻ */(certpath, i, sprerh);
+               l = sprmuh.spr_u25CF__u2030_/* $VF was: spr●‰ */(certpath, i, l);
+               j1 = sprmuh.spr_u2030__u2031_/* $VF was: spr‰‱ */(certpath, i, j1);
+               i1 = sprmuh.spr_u2046__u2030_/* $VF was: spr⁆‰ */(certpath, i, i1);
+               l = sprmuh.spr_u253E__u2030_/* $VF was: spr┾‰ */(certpath, i, l);
+               j1 = sprmuh.spr_u00A9__u2031_/* $VF was: spr©‱ */(certpath, i, j1);
+               i1 = sprmuh.spr_u2505__u2030_/* $VF was: spr┅‰ */(certpath, i, i1);
+               sprmuh.spr_u2531__u2030_/* $VF was: spr┱‰ */(certpath, i);
+               k1 = sprmuh.spr_u2516__u2030_/* $VF was: spr┖‰ */(certpath, i, k1);
+               k1 = sprmuh.spr_u2504__u2031_/* $VF was: spr┄‱ */(certpath, i, k1);
+               sprmuh.spr_u252D__u2030_/* $VF was: spr┭‰ */(certpath, i);
+               Set set1;
+               Set set3 = set1 = x509certificate1.getCriticalExtensionOIDs();
+               HashSet hashset2 = new HashSet();
+               CertPath certpath1;
+               if (set3 != null) {
+                  hashset2 = new HashSet(set1);
+                  set1 = hashset2;
+                  certpath1 = certpath;
+                  set1.remove(sprmuh.spr_u2018_);
+                  set1.remove(sprmuh.spr_u203C_);
+                  set1.remove(sprmuh.spr_u00AC_);
+                  set1.remove(sprmuh.spr_u2021_);
+                  set1.remove(sprmuh.spr_u2019_);
+                  set1.remove(sprmuh.spr_u00B6_);
+                  set1.remove(sprmuh.spr_u2031_);
+                  set1.remove(sprmuh.spr_u2046_);
+                  set1.remove(sprmuh.spr_u2122_);
+                  set1.remove(sprmuh.spr_u203B_);
+               } else {
+                  hashset2 = new HashSet();
+                  set1 = hashset2;
+                  certpath1 = certpath;
+               }
 
-    public static String cfr_renamed_9(String s) {
-        int n = s.length();
-        int n2 = n - 1;
-        char[] cArray = new char[n];
-        int n3 = 1 << 3 ^ 3;
-        int cfr_ignored_0 = 4 << 3 ^ 1;
-        int n4 = n2;
-        int n5 = (2 ^ 5) << 4 ^ 3 << 1;
-        while (n4 >= 0) {
-            int n6 = n2--;
-            cArray[n6] = (char)(s.charAt(n6) ^ n5);
-            if (n2 < 0) break;
-            int n7 = n2--;
-            cArray[n7] = (char)(s.charAt(n7) ^ n3);
-            n4 = n2;
-        }
-        return new String(cArray);
-    }
+               sprmuh.spr_uFE34__u2031_/* $VF was: spr︴‱ */(certpath1, i, set1, list);
+               x509certificate = x509certificate1;
+               sprnbm = sprooh.spr_u2449__u201C_/* $VF was: spr⑉“ */(x509certificate1);
 
-    public sprpsh(boolean bl) {
-        sprpsh sprpsh2 = this;
-        this.cfr_renamed_4 = new sprdki();
-        this.cfr_renamed_3 = bl;
-    }
+               try {
+                  publickey = sprgai.spr_u203B__u2326_/* $VF was: spr※⌦ */(certpath.getCertificates(), i, this.spr_u2031_);
+               } catch (CertPathValidatorException certpathvalidatorexception) {
+                  throw new CertPathValidatorException(
+                     sprvnj.spr_u2156__u201C_/* $VF was: spr⅖“ */("FIpX([g^cEfK(GmU(OgYdH(BgX(Nm\fzI|^aI~Il\u0002"), certpathvalidatorexception, certpath, i
+                  );
+               }
+
+               sprddm sprddmx__local293_23 = sprgai.spr_u2121__u201C_/* $VF was: spr℡“ */(publickey);
+               sprlem = sprddmx__local293_23.spr_u250F_/* $VF was: spr┏ */();
+               sprco = sprddmx__local293_23.spr_u25D1_/* $VF was: spr◑ */();
+            }
+         }
+      }
+
+      l = sprmuh.spr_u21AE__u2031_/* $VF was: spr↮‱ */(l, x509certificate1);
+      l = sprmuh.spr_u224B__u2031_/* $VF was: spr≋‱ */(certpath, i + 1, l);
+      Set set2;
+      Set set4 = set2 = x509certificate1.getCriticalExtensionOIDs();
+      HashSet hashset3 = new HashSet();
+      CertPath certpath2;
+      if (set4 != null) {
+         hashset3 = new HashSet(set2);
+         set2 = hashset3;
+         certpath2 = certpath;
+         set2.remove(sprmuh.spr_u2018_);
+         set2.remove(sprmuh.spr_u203C_);
+         set2.remove(sprmuh.spr_u00AC_);
+         set2.remove(sprmuh.spr_u2021_);
+         set2.remove(sprmuh.spr_u2019_);
+         set2.remove(sprmuh.spr_u00B6_);
+         set2.remove(sprmuh.spr_u2031_);
+         set2.remove(sprmuh.spr_u2046_);
+         set2.remove(sprmuh.spr_u2122_);
+         set2.remove(sprmuh.spr_u203B_);
+         set2.remove(sprmuh.spr_u00A7_);
+         set2.remove(sprrdm.spr_u00AC_.spr_u2539__u2018_/* $VF was: spr┹‘ */());
+      } else {
+         hashset3 = new HashSet();
+         set2 = hashset3;
+         certpath2 = certpath;
+      }
+
+      sprmuh.spr_u2512__u2031_/* $VF was: spr┒‱ */(certpath2, i + 1, list, set2);
+      sprbrh sprbrhx = sprmuh.spr_u257D__u233B_/* $VF was: spr╽⌻ */(certpath, sprgak, set, i + 1, aarraylist, sprbrh, hashset);
+      if (l <= 0 && sprbrhx == null) {
+         throw new CertPathValidatorException(sprouaa.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u0013M7Dc\\1C I0_*B$\f%M*@&HcC-\f3C/E Um"), null, certpath, i);
+      } else {
+         return new PKIXCertPathValidatorResult(trustanchor, sprbrhx, x509certificate1.getPublicKey());
+      }
+   }
+
+   public static String spr_u2156__u201C_/* $VF was: spr⅖“ */(String s) {
+      int k1 = (2 ^ 5) << 4 ^ 3 << 1;
+      int l1 = 4 << 3 ^ 1;
+      int i2 = 1 << 3 ^ 3;
+      int j2 = s.length();
+      char[] achar1 = new char[j2];
+      boolean flag = true;
+      int j;
+      int i1 = j = j2 - 1;
+      char[] achar = achar1;
+      int k = i2;
+      int l = i1;
+      int i = k1;
+
+      while (l >= 0) {
+         l1 = j;
+         int j1 = s.charAt(j);
+         j--;
+         achar[l1] = (char)(j1 ^ i);
+         if (j < 0) {
+            break;
+         }
+
+         j1 = j--;
+         achar[j1] = (char)(s.charAt(j1) ^ k);
+         l = j;
+      }
+
+      return new String(achar);
+   }
+
+   public sprpsh(boolean i) {
+      this.spr_u201D_ = (boolean)i;
+   }
 }
-

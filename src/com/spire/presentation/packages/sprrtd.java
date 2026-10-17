@@ -1,24 +1,18 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprmtd;
 import java.security.NoSuchProviderException;
 import java.security.cert.CertificateException;
 import java.security.cert.CertificateFactory;
 
-public class sprrtd
-extends sprmtd {
-    private final String cfr_renamed_4;
+public class sprrtd extends sprmtd {
+   private final String spr_u2031_;
 
-    @Override
-    public CertificateFactory cfr_renamed_1550(String arg0) throws CertificateException, NoSuchProviderException {
-        return CertificateFactory.getInstance(arg0, this.cfr_renamed_4);
-    }
+   @Override
+   public CertificateFactory spr_u2587_/* $VF was: spr▇ */(String s) throws CertificateException, NoSuchProviderException {
+      return CertificateFactory.getInstance(s, this.spr_u2031_);
+   }
 
-    public sprrtd(String string) {
-        this.cfr_renamed_4 = string;
-    }
+   public sprrtd(String s) {
+      this.spr_u2031_ = s;
+   }
 }
-

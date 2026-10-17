@@ -1,96 +1,81 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprahk;
-import com.spire.presentation.packages.sprbml;
-import com.spire.presentation.packages.sprhel;
-import com.spire.presentation.packages.sprhx;
-import com.spire.presentation.packages.spriil;
-import com.spire.presentation.packages.sproci;
-import com.spire.presentation.packages.sprpl;
-import com.spire.presentation.packages.sprybl;
+public class sprdll implements sprpl, sprhx {
+   public static final int spr_u2020_ = 512;
+   private sprbml spr_u2026_;
+   public static final int spr_u203C_ = 1024;
+   private final spriil spr_u201D_;
+   public static final int spr_u2031_ = 256;
 
-public class sprdll
-implements sprpl,
-sprhx {
-    public static final int cfr_renamed_0 = 512;
-    private sprbml cfr_renamed_1;
-    public static final int cfr_renamed_2 = 1024;
-    private final spriil cfr_renamed_3;
-    public static final int cfr_renamed_4 = 256;
+   public sprdll(int i, int j) {
+      this(i, j, spriil.spr_u2020_);
+   }
 
-    public sprdll(int arg0, int arg1) {
-        this(arg0, arg1, spriil.cfr_renamed_0);
-    }
+   @Override
+   public int spr_u2522__uFEFF__u2014_/* $VF was: spr┢﻿— */() {
+      return this.spr_u2026_.spr_u250F__u06E9_/* $VF was: spr┏۩ */();
+   }
 
-    @Override
-    public int cfr_renamed_1218() {
-        return this.cfr_renamed_1.cfr_renamed_3466();
-    }
+   @Override
+   public void spr_u2449_/* $VF was: spr⑉ */(byte[] abyte, int i, int j) {
+      this.spr_u2026_.spr_u2449_/* $VF was: spr⑉ */(abyte, i, j);
+   }
 
-    @Override
-    public void cfr_renamed_1197(byte[] arg0, int arg1, int arg2) {
-        this.cfr_renamed_1.cfr_renamed_1197(arg0, arg1, arg2);
-    }
+   @Override
+   public sprhx spr_u2030__uFEFF__u2014_/* $VF was: spr‰﻿— */() {
+      return new sprdll(this);
+   }
 
-    @Override
-    public sprhx cfr_renamed_461() {
-        return new sprdll(this);
-    }
+   public sprdll(sprdll sprdll) {
+      this.spr_u2026_ = new sprbml(sprdll.spr_u2026_);
+      this.spr_u201D_ = sprdll.spr_u201D_;
+      sprybl.spr_u322C__u20DD__u246B_/* $VF was: spr㈬⃝⑫ */(sprhel.spr_u2546__u2449_/* $VF was: spr╆⑉ */(this, sprdll.spr_u2522__uFEFF__u2014_/* $VF was: spr┢﻿— */() * 4, this.spr_u201D_));
+   }
 
-    public sprdll(sprdll sprdll2) {
-        sprdll sprdll3 = sprdll2;
-        sprdll sprdll4 = this;
-        this.cfr_renamed_1 = new sprbml(sprdll2.cfr_renamed_1);
-        this.cfr_renamed_3 = sprdll3.cfr_renamed_3;
-        sprdll sprdll5 = this;
-        sprybl.cfr_renamed_9170(sprhel.cfr_renamed_10472(sprdll5, sprdll3.cfr_renamed_1218() * 4, sprdll5.cfr_renamed_3));
-    }
+   @Override
+   public void spr_u2504_/* $VF was: spr┄ */() {
+      this.spr_u2026_.spr_u2504_/* $VF was: spr┄ */();
+   }
 
-    @Override
-    public void cfr_renamed_41() {
-        this.cfr_renamed_1.cfr_renamed_41();
-    }
+   public sprdll(int i, int j, spriil spriil) {
+      this.spr_u2026_ = new sprbml(i, j);
+      this.spr_u201D_ = spriil;
+      this.spr_u251C__u244A_/* $VF was: spr├⑊ */(null);
+      sprybl.spr_u322C__u20DD__u246B_/* $VF was: spr㈬⃝⑫ */(sprhel.spr_u2546__u2449_/* $VF was: spr╆⑉ */(this, this.spr_u2522__uFEFF__u2014_/* $VF was: spr┢﻿— */() * 4, spriil));
+   }
 
-    public sprdll(int arg0, int arg1, spriil arg2) {
-        sprdll sprdll2 = this;
-        sprdll sprdll3 = this;
-        sprdll3.cfr_renamed_1 = new sprbml(arg0, arg1);
-        this.cfr_renamed_3 = arg2;
-        sprdll2.cfr_renamed_10111(null);
-        sprybl.cfr_renamed_9170(sprhel.cfr_renamed_10472(sprdll2, this.cfr_renamed_1218() * 4, arg2));
-    }
+   public void spr_u251C__u244A_/* $VF was: spr├⑊ */(sprahk sprahk) {
+      this.spr_u2026_.spr_u251C__u244A_/* $VF was: spr├⑊ */(sprahk);
+   }
 
-    public void cfr_renamed_10111(sprahk arg0) {
-        this.cfr_renamed_1.cfr_renamed_10111(arg0);
-    }
+   @Override
+   public String spr_u2589_/* $VF was: spr▉ */() {
+      return new StringBuilder()
+         .insert(0, sproci.spr_u2156__u201C_/* $VF was: spr⅖“ */("\\\tj\u000baO"))
+         .append(this.spr_u2026_.spr_u257C_/* $VF was: spr╼ */() * 8)
+         .append("-")
+         .append(this.spr_u2026_.spr_u250F__u06E9_/* $VF was: spr┏۩ */() * 8)
+         .toString();
+   }
 
-    @Override
-    public String cfr_renamed_1315() {
-        return new StringBuilder().insert(0, sproci.cfr_renamed_9("\\\tj\u000baO")).append(this.cfr_renamed_1.cfr_renamed_1195() * 8).append("-").append(this.cfr_renamed_1.cfr_renamed_3466() * 8).toString();
-    }
+   @Override
+   public int spr_u257E_/* $VF was: spr╾ */(byte[] abyte, int i) {
+      return this.spr_u2026_.spr_u257E_/* $VF was: spr╾ */(abyte, i);
+   }
 
-    @Override
-    public int cfr_renamed_1219(byte[] arg0, int arg1) {
-        return this.cfr_renamed_1.cfr_renamed_1219(arg0, arg1);
-    }
+   @Override
+   public void spr_u244A_/* $VF was: spr⑊ */(byte i) {
+      this.spr_u2026_.spr_u244A_/* $VF was: spr⑊ */((byte)i);
+   }
 
-    @Override
-    public void cfr_renamed_1221(byte arg0) {
-        this.cfr_renamed_1.cfr_renamed_1221(arg0);
-    }
+   @Override
+   public int spr_u258D__uFEFF__u2014_/* $VF was: spr▍﻿— */() {
+      return this.spr_u2026_.spr_u257C_/* $VF was: spr╼ */();
+   }
 
-    @Override
-    public int cfr_renamed_3248() {
-        return this.cfr_renamed_1.cfr_renamed_1195();
-    }
-
-    @Override
-    public void cfr_renamed_5183(sprhx arg0) {
-        sprdll sprdll2 = (sprdll)arg0;
-        this.cfr_renamed_1.cfr_renamed_5183(sprdll2.cfr_renamed_1);
-    }
+   @Override
+   public void spr_u224C__u00AC_/* $VF was: spr≌¬ */(sprhx sprhx) {
+      sprdll sprdll = (sprdll)sprhx;
+      this.spr_u2026_.spr_u224C__u00AC_/* $VF was: spr≌¬ */(sprdll.spr_u2026_);
+   }
 }
-

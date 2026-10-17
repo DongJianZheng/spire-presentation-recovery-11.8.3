@@ -1,44 +1,38 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprpnl;
+public class sprcjm extends sprpnl {
+   public static final byte spr_u203C_ = 4;
+   public static final byte spr_u201D_ = 2;
+   public static final byte spr_u2031_ = 1;
 
-public class sprcjm
-extends sprpnl {
-    public static final byte cfr_renamed_2 = 4;
-    public static final byte cfr_renamed_3 = 2;
-    public static final byte cfr_renamed_4 = 1;
+   public sprcjm(boolean i, int j) {
+      super(30, (boolean)i, false, spr_u250C__u2500_/* $VF was: spr┌─ */((byte)j));
+   }
 
-    public sprcjm(boolean arg0, int arg1) {
-        super(30, arg0, false, sprcjm.cfr_renamed_11068((byte)arg1));
-    }
+   public boolean spr_u232B__u2500_/* $VF was: spr⌫─ */() {
+      return this.spr_u2514__u2476_/* $VF was: spr└⑶ */((byte)1);
+   }
 
-    private static final /* synthetic */ byte[] cfr_renamed_11068(byte arg0) {
-        byte[] byArray = new byte[1];
-        byArray[0] = arg0;
-        return byArray;
-    }
+   public sprcjm(boolean i, boolean j, byte[] abyte) {
+      super(30, (boolean)i, (boolean)j, abyte);
+   }
 
-    public boolean cfr_renamed_11069() {
-        return this.cfr_renamed_11070((byte)1);
-    }
+   public sprcjm(boolean i, byte j) {
+      super(30, (boolean)i, false, spr_u250C__u2500_/* $VF was: spr┌─ */((byte)j));
+   }
 
-    public sprcjm(boolean arg0, boolean arg1, byte[] arg2) {
-        super(30, arg0, arg1, arg2);
-    }
+   public boolean spr_u2514__u2476_/* $VF was: spr└⑶ */(byte i) {
+      return (((sprpnl)this).spr_u203C_[0] & i) != 0;
+   }
 
-    public sprcjm(boolean arg0, byte arg1) {
-        super(30, arg0, false, sprcjm.cfr_renamed_11068(arg1));
-    }
+   public byte spr_u2551__u232C_/* $VF was: spr║⌬ */() {
+      return ((sprpnl)this).spr_u203C_[0];
+   }
 
-    public boolean cfr_renamed_11070(byte arg0) {
-        return (this.cfr_renamed_2[0] & arg0) != 0;
-    }
-
-    public byte cfr_renamed_7597() {
-        return (byte)this.cfr_renamed_2[0];
-    }
+   private static final byte[] spr_u250C__u2500_(byte arg0) {
+      byte[] var10000 = new byte[1];
+      boolean var10002 = true;
+      var10000[0] = (byte)arg0;
+      return var10000;
+   }
 }
-

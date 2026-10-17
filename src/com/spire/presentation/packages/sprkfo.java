@@ -1,39 +1,29 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprcgo;
-import com.spire.presentation.packages.sprszca;
-import com.spire.presentation.packages.sprtea;
-import com.spire.presentation.packages.sprxsp;
-
 @sprtea
-public class sprkfo
-extends sprcgo {
-    private sprszca cfr_renamed_4;
+public class sprkfo extends sprcgo {
+   private sprszca spr_u2031_;
 
-    @Override
-    public String cfr_renamed_16261(byte[] arg0) {
-        return this.cfr_renamed_14565(arg0);
-    }
+   @Override
+   public String spr_u2536__u2515_/* $VF was: spr┶┕ */(byte[] abyte) {
+      return this.spr_u2532__u2518_/* $VF was: spr┲┘ */(abyte);
+   }
 
-    public sprszca cfr_renamed_16083() {
-        return this.cfr_renamed_4;
-    }
+   public sprszca spr_u2511__u2515_/* $VF was: spr┑┕ */() {
+      return this.spr_u2031_;
+   }
 
-    @Override
-    public int cfr_renamed_16232(int arg0) {
-        return this.cfr_renamed_4.cfr_renamed_15127(sprxsp.cfr_renamed_12396(arg0));
-    }
+   @Override
+   public int spr_u2505__u2515_/* $VF was: spr┅┕ */(int i) {
+      return this.spr_u2031_.spr_u232E__u215C_/* $VF was: spr⌮⅜ */(sprxsp.spr_u253A__u252A_/* $VF was: spr┺┪ */(i));
+   }
 
-    public sprkfo(sprszca sprszca2) {
-        this.cfr_renamed_4 = sprszca2;
-    }
+   public sprkfo(sprszca sprszca) {
+      this.spr_u2031_ = sprszca;
+   }
 
-    @Override
-    public String cfr_renamed_14565(byte[] arg0) {
-        return this.cfr_renamed_4.cfr_renamed_14565(arg0);
-    }
+   @Override
+   public String spr_u2532__u2518_/* $VF was: spr┲┘ */(byte[] abyte) {
+      return this.spr_u2031_.spr_u2532__u2518_/* $VF was: spr┲┘ */(abyte);
+   }
 }
-

@@ -1,112 +1,79 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprjah;
-import com.spire.presentation.packages.sprmam;
-import com.spire.presentation.packages.sprzcm;
 import java.io.ByteArrayOutputStream;
 import java.io.IOException;
 
-public class sprfdm
-extends sprzcm {
-    private int cfr_renamed_91;
-    private long cfr_renamed_0;
-    private int cfr_renamed_1;
-    private int cfr_renamed_2;
-    private int cfr_renamed_3;
-    private int cfr_renamed_4;
+public class sprfdm extends sprzcm {
+   private int spr_u2018_;
+   private long spr_u2020_;
+   private int spr_u2026_;
+   private int spr_u203C_;
+   private int spr_u201D_;
+   private int spr_u2031_;
 
-    @Override
-    public void cfr_renamed_11038(sprjah arg0) throws IOException {
-        sprjah sprjah2;
-        ByteArrayOutputStream byteArrayOutputStream = new ByteArrayOutputStream();
-        sprjah sprjah3 = sprjah2 = new sprjah(byteArrayOutputStream);
-        sprfdm sprfdm2 = this;
-        sprjah sprjah4 = sprjah2;
-        sprfdm sprfdm3 = this;
-        sprjah sprjah5 = sprjah2;
-        sprfdm sprfdm4 = this;
-        sprjah sprjah6 = sprjah2;
-        sprfdm sprfdm5 = this;
-        sprjah2.write(this.cfr_renamed_1);
-        sprjah2.write(sprfdm5.cfr_renamed_2);
-        sprjah6.write(sprfdm5.cfr_renamed_91);
-        sprjah6.write(this.cfr_renamed_3);
-        sprjah2.write((byte)(sprfdm4.cfr_renamed_0 >> 56));
-        sprjah5.write((byte)(sprfdm4.cfr_renamed_0 >> 48));
-        sprjah5.write((byte)(this.cfr_renamed_0 >> 40));
-        sprjah2.write((byte)(sprfdm3.cfr_renamed_0 >> 32));
-        sprjah4.write((byte)(sprfdm3.cfr_renamed_0 >> 24));
-        sprjah4.write((byte)(this.cfr_renamed_0 >> 16));
-        sprjah2.write((byte)(sprfdm2.cfr_renamed_0 >> 8));
-        sprjah3.write((byte)sprfdm2.cfr_renamed_0);
-        sprjah3.write(this.cfr_renamed_4);
-        sprjah3.close();
-        arg0.cfr_renamed_11039(4, byteArrayOutputStream.toByteArray());
-    }
+   @Override
+   public void spr_u2504__u2013_/* $VF was: spr┄– */(sprjah sprjah) throws IOException {
+      ByteArrayOutputStream bytearrayoutputstream = new ByteArrayOutputStream();
+      sprjah sprjahx = new sprjah(bytearrayoutputstream);
+      sprjahx.write(this.spr_u2026_);
+      sprjahx.write(this.spr_u203C_);
+      sprjahx.write(this.spr_u2018_);
+      sprjahx.write(this.spr_u201D_);
+      sprjahx.write((byte)(this.spr_u2020_ >> 56));
+      sprjahx.write((byte)(this.spr_u2020_ >> 48));
+      sprjahx.write((byte)(this.spr_u2020_ >> 40));
+      sprjahx.write((byte)(this.spr_u2020_ >> 32));
+      sprjahx.write((byte)(this.spr_u2020_ >> 24));
+      sprjahx.write((byte)(this.spr_u2020_ >> 16));
+      sprjahx.write((byte)(this.spr_u2020_ >> 8));
+      sprjahx.write((byte)this.spr_u2020_);
+      sprjahx.write(this.spr_u2031_);
+      sprjahx.close();
+      sprjah.spr_u2515__u232C_/* $VF was: spr┕⌬ */(4, bytearrayoutputstream.toByteArray());
+   }
 
-    public int cfr_renamed_2373() {
-        return this.cfr_renamed_3;
-    }
+   public int spr_u2446__u2013_/* $VF was: spr⑆– */() {
+      return this.spr_u201D_;
+   }
 
-    public int cfr_renamed_579() {
-        return this.cfr_renamed_91;
-    }
+   public int spr_u2541__u2013_/* $VF was: spr╁– */() {
+      return this.spr_u2018_;
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprfdm(int n, int n2, int n3, long l, boolean bl) {
-        void arg3;
-        void arg2;
-        void arg1;
-        void arg0;
-        sprfdm sprfdm2 = this;
-        sprfdm sprfdm3 = this;
-        sprfdm sprfdm4 = this;
-        sprfdm4.cfr_renamed_1 = 3;
-        sprfdm4.cfr_renamed_2 = arg0;
-        sprfdm3.cfr_renamed_91 = arg1;
-        sprfdm3.cfr_renamed_3 = arg2;
-        sprfdm2.cfr_renamed_0 = arg3;
-        sprfdm2.cfr_renamed_4 = bl ? 0 : 1;
-    }
+   public sprfdm(int i, int j, int k, long l, boolean i1) {
+      this.spr_u2026_ = 3;
+      this.spr_u203C_ = i;
+      this.spr_u2018_ = j;
+      this.spr_u201D_ = k;
+      this.spr_u2020_ = l;
+      this.spr_u2031_ = i1 ? 0 : 1;
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprfdm(sprmam sprmam2) throws IOException {
-        void arg0;
-        sprfdm sprfdm2 = this;
-        sprfdm sprfdm3 = this;
-        void v2 = arg0;
-        this.cfr_renamed_1 = arg0.read();
-        this.cfr_renamed_2 = v2.read();
-        this.cfr_renamed_91 = v2.read();
-        sprfdm3.cfr_renamed_3 = arg0.read();
-        this.cfr_renamed_0 |= (long)arg0.read() << 56;
-        sprfdm3.cfr_renamed_0 |= (long)arg0.read() << 48;
-        sprfdm3.cfr_renamed_0 |= (long)arg0.read() << 40;
-        sprfdm3.cfr_renamed_0 |= (long)arg0.read() << 32;
-        sprfdm3.cfr_renamed_0 |= (long)arg0.read() << 24;
-        sprfdm3.cfr_renamed_0 |= (long)arg0.read() << 16;
-        sprfdm2.cfr_renamed_0 |= (long)arg0.read() << 8;
-        sprfdm2.cfr_renamed_0 |= (long)arg0.read();
-        sprfdm2.cfr_renamed_4 = sprmam2.read();
-    }
+   public sprfdm(sprmam sprmam) throws IOException {
+      this.spr_u2026_ = sprmam.read();
+      this.spr_u203C_ = sprmam.read();
+      this.spr_u2018_ = sprmam.read();
+      this.spr_u201D_ = sprmam.read();
+      this.spr_u2020_ = this.spr_u2020_ | (long)sprmam.read() << 56;
+      this.spr_u2020_ = this.spr_u2020_ | (long)sprmam.read() << 48;
+      this.spr_u2020_ = this.spr_u2020_ | (long)sprmam.read() << 40;
+      this.spr_u2020_ = this.spr_u2020_ | (long)sprmam.read() << 32;
+      this.spr_u2020_ = this.spr_u2020_ | (long)sprmam.read() << 24;
+      this.spr_u2020_ = this.spr_u2020_ | (long)sprmam.read() << 16;
+      this.spr_u2020_ = this.spr_u2020_ | (long)sprmam.read() << 8;
+      this.spr_u2020_ = this.spr_u2020_ | sprmam.read();
+      this.spr_u2031_ = sprmam.read();
+   }
 
-    public int cfr_renamed_7576() {
-        return this.cfr_renamed_2;
-    }
+   public int spr_u2447__u2013_/* $VF was: spr⑇– */() {
+      return this.spr_u203C_;
+   }
 
-    public long cfr_renamed_7541() {
-        return this.cfr_renamed_0;
-    }
+   public long spr_u2595__u2013_/* $VF was: spr▕– */() {
+      return this.spr_u2020_;
+   }
 
-    public boolean cfr_renamed_7826() {
-        return this.cfr_renamed_4 == 1;
-    }
+   public boolean spr_u00AC__u232C_/* $VF was: spr¬⌬ */() {
+      return this.spr_u2031_ == 1;
+   }
 }
-

@@ -1,7 +1,5 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
+
 
 import com.spire.presentation.packages.sprtea;
 import com.spire.presentation.packages.sprujo;
@@ -10,62 +8,64 @@ import com.spire.presentation.packages.sprzhp;
 import java.util.Collections;
 
 @sprtea
-public class sprocp
-extends sprzhp {
-    @sprtea
-    public int[] cfr_renamed_2;
-    @sprtea
-    public int[] cfr_renamed_3;
-    @sprtea
-    public int[] cfr_renamed_4;
+public class sprocp extends sprzhp {
+   @sprtea
+   public int[] spr_u203C_;
+   @sprtea
+   public int[] spr_u201D_;
+   @sprtea
+   public int[] spr_u2031_;
 
-    public static sprocp cfr_renamed_18882(sprujo arg0) {
-        int n;
-        int n2 = arg0.cfr_renamed_13218();
-        int[] nArray = new int[n2];
-        int[] nArray2 = new int[n2];
-        int[] nArray3 = new int[n2];
-        int n3 = n = 0;
-        while (n3 < (n2 & 0xFFFF)) {
-            int n4 = n;
-            nArray[n] = arg0.cfr_renamed_13218();
-            nArray2[n4] = arg0.cfr_renamed_13218();
-            nArray3[n4] = arg0.cfr_renamed_13218();
-            n3 = ++n;
-        }
-        sprocp sprocp2 = new sprocp();
-        sprocp2.cfr_renamed_4 = nArray;
-        sprocp2.cfr_renamed_2 = nArray2;
-        sprocp2.cfr_renamed_3 = nArray3;
-        return sprocp2;
-    }
+   public static sprocp spr_u250D__u2525_/* $VF was: spr┍┥ */(sprujo sprujo) {
+      int i;
+      int[] aint3 = new int[i = sprujo.spr_u201C__u2514_/* $VF was: spr“└ */()];
+      int i1 = 1;
+      int[] aint = aint3;
+      aint3 = new int[i];
+      i1 = 1;
+      int[] aint1 = aint3;
+      aint3 = new int[i];
+      i1 = 1;
+      int[] aint2 = aint3;
 
-    @Override
-    public int cfr_renamed_18872(int arg0) {
-        int n = sprvvja.cfr_renamed_18923(sprvvja.cfr_renamed_11609(this.cfr_renamed_2), arg0);
-        int n2 = n = n < 0 ? ~n : n;
-        if (n >= this.cfr_renamed_18924() || (arg0 & 0xFFFF) < (this.cfr_renamed_4[n] & 0xFFFF)) {
-            return -1;
-        }
-        return (this.cfr_renamed_3[n] & 0xFFFF) + (arg0 & 0xFFFF) - (this.cfr_renamed_4[n] & 0xFFFF);
-    }
+      int j;
+      for (int k = j = 0; k < (i & 65535); k = j) {
+         int l = j;
+         aint[j] = sprujo.spr_u201C__u2514_/* $VF was: spr“└ */();
+         aint1[j] = sprujo.spr_u201C__u2514_/* $VF was: spr“└ */();
+         i1 = sprujo.spr_u201C__u2514_/* $VF was: spr“└ */();
+         j++;
+         aint2[l] = i1;
+      }
 
-    private /* synthetic */ int cfr_renamed_18924() {
-        return this.cfr_renamed_4.length;
-    }
+      sprocp sprocp = new sprocp();
+      sprocp.spr_u2031_ = aint;
+      sprocp.spr_u203C_ = aint1;
+      sprocp.spr_u201D_ = aint2;
+      return sprocp;
+   }
 
-    @Override
-    public Iterable cfr_renamed_18766() {
-        int n;
-        int n2 = n = 0;
-        while (n2 < this.cfr_renamed_18924()) {
-            int n3 = this.cfr_renamed_4[n];
-            if ((n3 & 0xFFFF) <= (this.cfr_renamed_2[n] & 0xFFFF)) {
-                return Collections.singleton(n3);
-            }
-            n2 = ++n;
-        }
-        return null;
+   @Override
+   public int spr_u2520__u2525_/* $VF was: spr┠┥ */(int i) {
+      int j;
+      j = (j = sprvvja.spr_u2504__u244A__uFEFF__u2014_/* $VF was: spr┄⑊﻿— */(sprvvja.spr_u2243__u2158_/* $VF was: spr≃⅘ */(this.spr_u203C_), i)) < 0 ? ~j : j;
+      return j < this.spr_u253B__u2525_/* $VF was: spr┻┥ */() && (i & 65535) >= (this.spr_u2031_[j] & 65535) ? (this.spr_u201D_[j] & 65535) + (i & 65535) - (this.spr_u2031_[j] & 65535) : -1;
+   }
+
+   @Override
+   public Iterable spr_u2546__u2525_/* $VF was: spr╆┥ */() {
+      int i;
+      for (int k = i = 0; k < this.spr_u253B__u2525_/* $VF was: spr┻┥ */(); k = ++i) {
+         int j;
+         if (((j = this.spr_u2031_[i]) & 65535) <= (this.spr_u203C_[i] & 65535)) {
+            return Collections.singleton(j);
+         }
+      }
+
+      return null;
+   }
+
+   private /* synthetic */ int spr_u253B__u2525_() {
+        return this.spr_u2031_.length;
     }
 }
-

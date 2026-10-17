@@ -1,47 +1,34 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprco;
-import com.spire.presentation.packages.sprpwm;
-import com.spire.presentation.packages.sprxgf;
 import java.io.ByteArrayOutputStream;
 import java.io.IOException;
 import java.io.OutputStream;
 
-public class sprofn
-extends sprpwm {
-    private final ByteArrayOutputStream cfr_renamed_4;
+public class sprofn extends sprpwm {
+   private final ByteArrayOutputStream spr_u2031_ = new ByteArrayOutputStream();
 
-    public void cfr_renamed_10815(sprco arg0) throws IOException {
-        arg0.cfr_renamed_119().cfr_renamed_8489(this.cfr_renamed_4, "DER");
-    }
+   public void spr_u2013__u2502_/* $VF was: spr–│ */(sprco sprco) throws IOException {
+      sprco.spr_u201C_/* $VF was: spr“ */().spr_u2512__u222D_/* $VF was: spr┒∭ */(this.spr_u2031_, "DER");
+   }
 
-    @Override
-    public OutputStream cfr_renamed_4134() {
-        return this.cfr_renamed_4;
-    }
+   @Override
+   public OutputStream spr_u2578__u21C6_/* $VF was: spr╸⇆ */() {
+      return this.spr_u2031_;
+   }
 
-    public sprofn(OutputStream outputStream, int n, boolean bl) throws IOException {
-        super(outputStream, n, bl);
-        sprofn sprofn2 = this;
-        sprofn2.cfr_renamed_4 = new ByteArrayOutputStream();
-    }
+   public sprofn(OutputStream outputstream, int i, boolean j) throws IOException {
+      super(outputstream, i, (boolean)j);
+   }
 
-    public sprofn(OutputStream outputStream) throws IOException {
-        super(outputStream);
-        sprofn sprofn2 = this;
-        sprofn2.cfr_renamed_4 = new ByteArrayOutputStream();
-    }
+   public sprofn(OutputStream outputstream) throws IOException {
+      super(outputstream);
+   }
 
-    public void cfr_renamed_2637() throws IOException {
-        sprofn sprofn2 = this;
-        sprofn2.cfr_renamed_4791(48, sprofn2.cfr_renamed_4.toByteArray());
-    }
+   public void spr_u222C__uFEFF__u2014_/* $VF was: spr∬﻿— */() throws IOException {
+      this.spr_u215F__u222B_/* $VF was: spr⅟∫ */(48, this.spr_u2031_.toByteArray());
+   }
 
-    public void cfr_renamed_10775(sprxgf arg0) throws IOException {
-        arg0.cfr_renamed_8489(this.cfr_renamed_4, "DER");
-    }
+   public void spr_u258D__u2502_/* $VF was: spr▍│ */(sprxgf sprxgf) throws IOException {
+      sprxgf.spr_u2512__u222D_/* $VF was: spr┒∭ */(this.spr_u2031_, "DER");
+   }
 }
-

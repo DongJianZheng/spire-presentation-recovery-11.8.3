@@ -1,23 +1,15 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprjt;
-import com.spire.presentation.packages.sprtea;
-
 @sprtea
-public class sprkap
-implements sprjt {
-    private static final String cfr_renamed_4 = "---";
+public class sprkap implements sprjt {
+   private static final String spr_u2031_ = "---";
 
-    @sprtea
-    public String cfr_renamed_17298() {
-        return cfr_renamed_4;
-    }
+   @sprtea
+   public String spr_u250B__u251A_/* $VF was: spr┋┚ */() {
+      return "---";
+   }
 
-    @Override
-    public void cfr_renamed_2637() {
-    }
+   @Override
+   public void spr_u222C__uFEFF__u2014_/* $VF was: spr∬﻿— */() {
+   }
 }
-

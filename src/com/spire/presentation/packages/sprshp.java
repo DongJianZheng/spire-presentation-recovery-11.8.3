@@ -1,61 +1,62 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
-
-import com.spire.presentation.packages.sprkpp;
-import com.spire.presentation.packages.sprriia;
-import com.spire.presentation.packages.sprtea;
 
 @sprtea
 public class sprshp {
-    private static final int cfr_renamed_0 = 10;
-    private byte[] cfr_renamed_1;
-    public static final byte cfr_renamed_2 = 1;
-    public static final byte cfr_renamed_3 = 0;
-    public static sprshp cfr_renamed_4 = new sprshp(new byte[10]);
+   private static final int spr_u2020_ = 10;
+   private byte[] spr_u2026_;
+   public static final byte spr_u203C_ = 1;
+   public static final byte spr_u201D_ = 0;
+   public static sprshp spr_u2031_;
 
-    public boolean cfr_renamed_19005(sprshp arg0) {
-        return sprkpp.cfr_renamed_19039(this.cfr_renamed_205(), arg0.cfr_renamed_205());
-    }
+   public boolean spr_u2501__u251F_/* $VF was: spr━┟ */(sprshp sprshp) {
+      return sprkpp.spr_u2521__u2523_/* $VF was: spr┡┣ */(this.spr_u2551__u00AC_/* $VF was: spr║¬ */(), sprshp.spr_u2551__u00AC_/* $VF was: spr║¬ */());
+   }
 
-    public byte[] cfr_renamed_205() {
-        return this.cfr_renamed_1;
-    }
+   public byte[] spr_u2551__u00AC_/* $VF was: spr║¬ */() {
+      return this.spr_u2026_;
+   }
 
-    public boolean equals(Object arg0) {
-        if (sprriia.cfr_renamed_15321(null, arg0)) {
-            return false;
-        }
-        if (sprriia.cfr_renamed_15321(this, arg0)) {
-            return true;
-        }
-        if (arg0.getClass() != this.getClass()) {
-            return false;
-        }
-        return this.cfr_renamed_19005((sprshp)arg0);
-    }
+   static {
+      byte[] abyte = new byte[10];
+      boolean flag = true;
+      spr_u2031_ = new sprshp(abyte);
+   }
 
-    public int hashCode() {
-        int n;
-        int n2 = 0;
-        byte[] byArray = this.cfr_renamed_1;
-        int n3 = this.cfr_renamed_1.length;
-        int n4 = n = 0;
-        while (n4 < n3) {
-            byte by = byArray[n];
-            n2 = n2 * 397 ^ by & 0xFF;
-            n4 = ++n;
-        }
-        return n2;
-    }
+   @Override
+   public boolean equals(Object object) {
+      if (sprriia.spr_u250F__u2242__uFEFF__u2014_/* $VF was: spr┏≂﻿— */(null, object)) {
+         return false;
+      } else if (sprriia.spr_u250F__u2242__uFEFF__u2014_/* $VF was: spr┏≂﻿— */(this, object)) {
+         return true;
+      } else {
+         return object.getClass() != this.getClass() ? false : this.spr_u2501__u251F_/* $VF was: spr━┟ */((sprshp)object);
+      }
+   }
 
-    public sprshp(byte[] byArray) {
-        byte[] arg0;
-        if (byArray == null) {
-            arg0 = new byte[10];
-        }
-        this.cfr_renamed_1 = arg0;
-    }
+   @Override
+   public int hashCode() {
+      int i = 0;
+      byte[] abyte = this.spr_u2026_;
+      int j = this.spr_u2026_.length;
+
+      int k;
+      for (int l = k = 0; l < j; l = k) {
+         byte b0 = abyte[k];
+         l = i * 397;
+         k++;
+         i = l ^ b0 & 255;
+      }
+
+      return i;
+   }
+
+   public sprshp(byte[] abyte) {
+      if (abyte == null) {
+         byte[] abyte1 = new byte[10];
+         boolean flag = true;
+         abyte = abyte1;
+      }
+
+      this.spr_u2026_ = abyte;
+   }
 }
-

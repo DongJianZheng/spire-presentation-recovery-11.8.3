@@ -1,47 +1,36 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprazo;
-import com.spire.presentation.packages.sprgf;
-import com.spire.presentation.packages.sprlem;
-import com.spire.presentation.packages.sprud;
-import com.spire.presentation.packages.sprwr;
-
 public class sprnkf {
-    public static byte[] cfr_renamed_5652(sprgf arg0) {
-        sprgf sprgf2 = arg0;
-        byte[] byArray = new byte[sprnkf.cfr_renamed_5657(sprgf2)];
-        if (sprgf2 instanceof sprud) {
-            ((sprud)arg0).cfr_renamed_1199(byArray, 0, byArray.length);
-            return byArray;
-        }
-        arg0.cfr_renamed_1219(byArray, 0);
-        return byArray;
-    }
+   public static byte[] spr_u322E__u20DE__u222F_/* $VF was: spr㈮⃞∯ */(sprgf sprgf) {
+      byte[] abyte1 = new byte[spr_u2122__u2242_/* $VF was: spr™≂ */(sprgf)];
+      boolean flag = true;
+      byte[] abyte = abyte1;
+      if (sprgf instanceof sprud) {
+         ((sprud)sprgf).spr_u2543__u2013_/* $VF was: spr╃– */(abyte, 0, abyte.length);
+         return abyte;
+      } else {
+         sprgf.spr_u257E_/* $VF was: spr╾ */(abyte, 0);
+         return abyte;
+      }
+   }
 
-    public static int cfr_renamed_5657(sprgf arg0) {
-        if (arg0 instanceof sprud) {
-            return arg0.cfr_renamed_1218() * 2;
-        }
-        return arg0.cfr_renamed_1218();
-    }
+   public static int spr_u2122__u2242_/* $VF was: spr™≂ */(sprgf sprgf) {
+      return sprgf instanceof sprud ? sprgf.spr_u2522__uFEFF__u2014_/* $VF was: spr┢﻿— */() * 2 : sprgf.spr_u2522__uFEFF__u2014_/* $VF was: spr┢﻿— */();
+   }
 
-    public static String cfr_renamed_5656(sprlem arg0) {
-        if (arg0.cfr_renamed_5078(sprwr.cfr_renamed_1226)) {
-            return "SHA256";
-        }
-        if (arg0.cfr_renamed_5078(sprwr.cfr_renamed_272)) {
-            return "SHA512";
-        }
-        if (arg0.cfr_renamed_5078(sprwr.cfr_renamed_1)) {
-            return "SHAKE128";
-        }
-        if (arg0.cfr_renamed_5078(sprwr.spr\ufe34)) {
-            return "SHAKE256";
-        }
-        throw new IllegalArgumentException(new StringBuilder().insert(0, sprazo.cfr_renamed_9("UzRqC{GzInEp\u0000pIsEgT4o]d.\u0000")).append(arg0).toString());
-    }
+   public static String spr_u00AC__u2242_/* $VF was: spr¬≂ */(sprlem sprlem) {
+      if (sprlem.spr_u2327__u222E_/* $VF was: spr⌧∮ */(sprwr.spr_u233B_)) {
+         return "SHA256";
+      } else if (sprlem.spr_u2327__u222E_/* $VF was: spr⌧∮ */(sprwr.spr_u2013_)) {
+         return "SHA512";
+      } else if (sprlem.spr_u2327__u222E_/* $VF was: spr⌧∮ */(sprwr.spr_u2026_)) {
+         return "SHAKE128";
+      } else if (sprlem.spr_u2327__u222E_/* $VF was: spr⌧∮ */(sprwr.spr_uFE34_)) {
+         return "SHAKE256";
+      } else {
+         throw new IllegalArgumentException(
+            new StringBuilder().insert(0, sprazo.spr_u2156__u201C_/* $VF was: spr⅖“ */("UzRqC{GzInEp\u0000pIsEgT4o]d.\u0000")).append(sprlem).toString()
+         );
+      }
+   }
 }
-

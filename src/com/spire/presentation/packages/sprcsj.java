@@ -1,25 +1,5 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprbgk;
-import com.spire.presentation.packages.sprbq;
-import com.spire.presentation.packages.sprcil;
-import com.spire.presentation.packages.sprdl;
-import com.spire.presentation.packages.sprepj;
-import com.spire.presentation.packages.sprgf;
-import com.spire.presentation.packages.sprhl;
-import com.spire.presentation.packages.spridc;
-import com.spire.presentation.packages.sprjp;
-import com.spire.presentation.packages.sprqpj;
-import com.spire.presentation.packages.sprsap;
-import com.spire.presentation.packages.sprsci;
-import com.spire.presentation.packages.sprvhm;
-import com.spire.presentation.packages.sprxz;
-import com.spire.presentation.packages.spryek;
-import com.spire.presentation.packages.spryye;
-import com.spire.presentation.packages.sprzg;
 import java.math.BigInteger;
 import java.security.InvalidKeyException;
 import java.security.PrivateKey;
@@ -29,155 +9,154 @@ import java.security.SignatureException;
 import java.security.SignatureSpi;
 import java.security.spec.AlgorithmParameterSpec;
 
-public class sprcsj
-extends SignatureSpi
-implements sprdl,
-sprhl {
-    private sprgf cfr_renamed_2;
-    private SecureRandom cfr_renamed_3;
-    private sprjp cfr_renamed_4;
+public class sprcsj extends SignatureSpi implements sprdl, sprhl {
+   private sprgf spr_u203C_ = new sprcil();
+   private SecureRandom spr_u201D_;
+   private sprjp spr_u2031_ = new spryek();
 
-    @Override
-    public void engineSetParameter(AlgorithmParameterSpec arg0) {
-        throw new UnsupportedOperationException(spridc.cfr_renamed_9(",D.C'O\u001aO=z(X(G,^,Xi_'Y<Z9E;^,N"));
-    }
+   @Override
+   public void engineSetParameter(AlgorithmParameterSpec algorithmparameterspec) {
+      throw new UnsupportedOperationException(spridc.spr_u2156__u201C_/* $VF was: spr⅖“ */(",D.C'O\u001aO=z(X(G,^,Xi_'Y<Z9E;^,N"));
+   }
 
-    @Override
-    public void engineUpdate(byte arg0) throws SignatureException {
-        this.cfr_renamed_2.cfr_renamed_1221(arg0);
-    }
+   @Override
+   public void engineUpdate(byte i) throws SignatureException {
+      this.spr_u203C_.spr_u244A_/* $VF was: spr⑊ */((byte)i);
+   }
 
-    @Override
-    public byte[] engineSign() throws SignatureException {
-        sprcsj sprcsj2 = this;
-        byte[] byArray = new byte[sprcsj2.cfr_renamed_2.cfr_renamed_1218()];
-        sprcsj2.cfr_renamed_2.cfr_renamed_1219(byArray, 0);
-        try {
-            byte[] byArray2;
-            byte[] byArray3 = new byte[64];
-            BigInteger[] bigIntegerArray = this.cfr_renamed_4.cfr_renamed_125(byArray);
-            byte[] byArray4 = bigIntegerArray[0].toByteArray();
-            byte[] byArray5 = bigIntegerArray[1].toByteArray();
-            if (byArray5[0] != 0) {
-                System.arraycopy(byArray5, 0, byArray3, 32 - byArray5.length, byArray5.length);
-                byArray2 = byArray4;
-            } else {
-                System.arraycopy(byArray5, 1, byArray3, 32 - (byArray5.length - 1), byArray5.length - 1);
-                byArray2 = byArray4;
+   @Override
+   public byte[] engineSign() throws SignatureException {
+      byte[] abyte5 = new byte[this.spr_u203C_.spr_u2522__uFEFF__u2014_/* $VF was: spr┢﻿— */()];
+      boolean flag1 = true;
+      byte[] abyte = abyte5;
+      this.spr_u203C_.spr_u257E_/* $VF was: spr╾ */(abyte, 0);
+
+      try {
+         byte[] abyte4 = new byte[64];
+         boolean flag = true;
+         byte[] abyte1 = abyte4;
+         BigInteger[] abiginteger = this.spr_u2031_.spr_u2476_/* $VF was: spr⑶ */(abyte);
+         byte[] abyte2 = abiginteger[0].toByteArray();
+         byte[] abyte3;
+         if ((abyte3 = abiginteger[1].toByteArray())[0] != 0) {
+            System.arraycopy(abyte3, 0, abyte1, 32 - abyte3.length, abyte3.length);
+            abyte4 = abyte2;
+         } else {
+            System.arraycopy(abyte3, 1, abyte1, 32 - (abyte3.length - 1), abyte3.length - 1);
+            abyte4 = abyte2;
+         }
+
+         if (abyte4[0] != 0) {
+            System.arraycopy(abyte2, 0, abyte1, 64 - abyte2.length, abyte2.length);
+            return abyte1;
+         } else {
+            System.arraycopy(abyte2, 1, abyte1, 64 - (abyte2.length - 1), abyte2.length - 1);
+            return abyte1;
+         }
+      } catch (Exception exception) {
+         throw new SignatureException(exception.toString());
+      }
+   }
+
+   @Override
+   public boolean engineVerify(byte[] abyte) throws SignatureException {
+      byte[] abyte5 = new byte[this.spr_u203C_.spr_u2522__uFEFF__u2014_/* $VF was: spr┢﻿— */()];
+      boolean flag1 = true;
+      byte[] abyte1 = abyte5;
+      this.spr_u203C_.spr_u257E_/* $VF was: spr╾ */(abyte1, 0);
+
+      BigInteger[] abiginteger;
+      try {
+         byte[] abyte4 = new byte[32];
+         boolean flag = true;
+         byte[] abyte2 = abyte4;
+         abyte4 = new byte[32];
+         flag = true;
+         byte[] abyte3 = abyte4;
+         System.arraycopy(abyte, 0, abyte3, 0, 32);
+         System.arraycopy(abyte, 32, abyte2, 0, 32);
+         BigInteger[] abiginteger1 = new BigInteger[2];
+         flag = true;
+         abiginteger = abiginteger1;
+         boolean flag2 = false;
+         abiginteger[0] = new BigInteger(1, abyte2);
+         abiginteger[1] = new BigInteger(1, abyte3);
+      } catch (Exception exception) {
+         throw new SignatureException(sprsap.spr_u2156__u201C_/* $VF was: spr⅖“ */("Y[NFN\tXL_FX@RN\u001cZUNRHH\\NL\u001cKE]YZ\u0012"));
+      }
+
+      return this.spr_u2031_.spr_u252E_/* $VF was: spr┮ */(abyte1, abiginteger[0], abiginteger[1]);
+   }
+
+   @Override
+   public void engineInitSign(PrivateKey privatekey, SecureRandom securerandom) throws InvalidKeyException {
+      this.spr_u201D_ = securerandom;
+      this.engineInitSign(privatekey);
+   }
+
+   /** @deprecated */
+   @Override
+   public Object engineGetParameter(String s) {
+      throw new UnsupportedOperationException(spridc.spr_u2156__u201C_/* $VF was: spr⅖“ */(",D.C'O\u001aO=z(X(G,^,Xi_'Y<Z9E;^,N"));
+   }
+
+   @Override
+   public void engineInitSign(PrivateKey privatekey) throws InvalidKeyException {
+      spryye spryye;
+      sprcsj sprcsj;
+      if (privatekey instanceof sprzg) {
+         spryye = sprqpj.spr_u222B__u2046_/* $VF was: spr∫⁆ */(privatekey);
+         sprcsj = this;
+      } else {
+         spryye = sprepj.spr_u222B__u2046_/* $VF was: spr∫⁆ */(privatekey);
+         sprcsj = this;
+      }
+
+      sprcsj.spr_u203C_.spr_u2504_/* $VF was: spr┄ */();
+      if (this.spr_u201D_ != null) {
+         boolean flag = true;
+         this.spr_u2031_.spr_u25A8__uFEFF__u2014_/* $VF was: spr▨﻿— */(true, new sprbgk(spryye, this.spr_u201D_));
+      } else {
+         this.spr_u2031_.spr_u25A8__uFEFF__u2014_/* $VF was: spr▨﻿— */(true, spryye);
+      }
+   }
+
+   /** @deprecated */
+   @Override
+   public void engineSetParameter(String s, Object object) {
+      throw new UnsupportedOperationException(sprsap.spr_u2156__u201C_/* $VF was: spr⅖“ */("LRNUGYzY]lHNHQLHLN\tIGO\\LYS[HLX"));
+   }
+
+   @Override
+   public void engineInitVerify(PublicKey publickey) throws InvalidKeyException {
+      spryye spryye;
+      sprcsj sprcsj;
+      if (publickey instanceof sprxz) {
+         spryye = sprqpj.spr_u215A__u2046_/* $VF was: spr⅚⁆ */(publickey);
+         sprcsj = this;
+      } else if (publickey instanceof sprbq) {
+         spryye = sprepj.spr_u215A__u2046_/* $VF was: spr⅚⁆ */(publickey);
+         sprcsj = this;
+      } else {
+         try {
+            if (!((publickey = sprsci.spr_u2440__u222F_/* $VF was: spr⑀∯ */(sprvhm.spr_u2531__u201C_/* $VF was: spr┱“ */(publickey.getEncoded()))) instanceof sprxz)) {
+               throw new InvalidKeyException(spridc.spr_u2156__u201C_/* $VF was: spr⅖“ */("*K'\r=\n;O*E.D Y,\n\"O0\n=S9OiC'\n\ry\b\n+K:O-\n:C.D,X"));
             }
-            if (byArray2[0] != 0) {
-                System.arraycopy(byArray4, 0, byArray3, 64 - byArray4.length, byArray4.length);
-                return byArray3;
-            }
-            System.arraycopy(byArray4, 1, byArray3, 64 - (byArray4.length - 1), byArray4.length - 1);
-            return byArray3;
-        }
-        catch (Exception exception) {
-            throw new SignatureException(exception.toString());
-        }
-    }
 
-    /*
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    @Override
-    public boolean engineVerify(byte[] arg0) throws SignatureException {
-        sprcsj sprcsj2 = this;
-        byte[] byArray = new byte[sprcsj2.cfr_renamed_2.cfr_renamed_1218()];
-        sprcsj2.cfr_renamed_2.cfr_renamed_1219(byArray, 0);
-        try {
-            byte[] byArray2 = new byte[32];
-            byte[] byArray3 = new byte[32];
-            System.arraycopy(arg0, 0, byArray3, 0, 32);
-            System.arraycopy(arg0, 32, byArray2, 0, 32);
-            BigInteger[] bigIntegerArray = new BigInteger[2];
-            bigIntegerArray[0] = new BigInteger(1, byArray2);
-            bigIntegerArray[1] = new BigInteger(1, byArray3);
-            return this.cfr_renamed_4.cfr_renamed_2474(byArray, bigIntegerArray[0], bigIntegerArray[1]);
-        }
-        catch (Exception exception) {
-            throw new SignatureException(sprsap.cfr_renamed_9("Y[NFN\tXL_FX@RN\u001cZUNRHH\\NL\u001cKE]YZ\u0012"));
-        }
-    }
+            spryye = sprqpj.spr_u215A__u2046_/* $VF was: spr⅚⁆ */(publickey);
+         } catch (Exception exception) {
+            throw new InvalidKeyException(sprsap.spr_u2156__u201C_/* $VF was: spr⅖“ */("J]G\u001b]\u001c[YJSNR@OL\u001cBYP\u001c]EYY\tUG\u001cmoh\u001cK]ZYM\u001cZUNRLN"));
+         }
 
-    /*
-     * WARNING - void declaration
-     */
-    @Override
-    public void engineInitSign(PrivateKey privateKey, SecureRandom secureRandom) throws InvalidKeyException {
-        void arg1;
-        this.cfr_renamed_3 = arg1;
-        this.engineInitSign(privateKey);
-    }
+         sprcsj = this;
+      }
 
-    @Override
-    public Object engineGetParameter(String arg0) {
-        throw new UnsupportedOperationException(spridc.cfr_renamed_9(",D.C'O\u001aO=z(X(G,^,Xi_'Y<Z9E;^,N"));
-    }
+      sprcsj.spr_u203C_.spr_u2504_/* $VF was: spr┄ */();
+      this.spr_u2031_.spr_u25A8__uFEFF__u2014_/* $VF was: spr▨﻿— */(false, spryye);
+   }
 
-    @Override
-    public void engineInitSign(PrivateKey arg0) throws InvalidKeyException {
-        sprcsj sprcsj2;
-        spryye spryye2;
-        if (arg0 instanceof sprzg) {
-            spryye2 = sprqpj.cfr_renamed_1220(arg0);
-            sprcsj2 = this;
-        } else {
-            spryye2 = sprepj.cfr_renamed_1220(arg0);
-            sprcsj2 = this;
-        }
-        sprcsj2.cfr_renamed_2.cfr_renamed_41();
-        if (this.cfr_renamed_3 != null) {
-            this.cfr_renamed_4.cfr_renamed_5535(true, new sprbgk(spryye2, this.cfr_renamed_3));
-            return;
-        }
-        this.cfr_renamed_4.cfr_renamed_5535(true, spryye2);
-    }
-
-    public sprcsj() {
-        sprcsj sprcsj2 = this;
-        this.cfr_renamed_2 = new sprcil();
-        sprcsj2.cfr_renamed_4 = new spryek();
-    }
-
-    @Override
-    public void engineSetParameter(String arg0, Object arg1) {
-        throw new UnsupportedOperationException(sprsap.cfr_renamed_9("LRNUGYzY]lHNHQLHLN\tIGO\\LYS[HLX"));
-    }
-
-    @Override
-    public void engineInitVerify(PublicKey arg0) throws InvalidKeyException {
-        sprcsj sprcsj2;
-        spryye spryye2;
-        if (arg0 instanceof sprxz) {
-            spryye2 = sprqpj.cfr_renamed_1216(arg0);
-            sprcsj2 = this;
-        } else if (arg0 instanceof sprbq) {
-            spryye2 = sprepj.cfr_renamed_1216(arg0);
-            sprcsj2 = this;
-        } else {
-            try {
-                byte[] byArray = arg0.getEncoded();
-                arg0 = sprsci.cfr_renamed_5726(sprvhm.cfr_renamed_23(byArray));
-                if (!(arg0 instanceof sprxz)) {
-                    throw new InvalidKeyException(spridc.cfr_renamed_9("*K'\r=\n;O*E.D Y,\n\"O0\n=S9OiC'\n\ry\b\n+K:O-\n:C.D,X"));
-                }
-                spryye2 = sprqpj.cfr_renamed_1216(arg0);
-            }
-            catch (Exception exception) {
-                throw new InvalidKeyException(sprsap.cfr_renamed_9("J]G\u001b]\u001c[YJSNR@OL\u001cBYP\u001c]EYY\tUG\u001cmoh\u001cK]ZYM\u001cZUNRLN"));
-            }
-            sprcsj2 = this;
-        }
-        sprcsj2.cfr_renamed_2.cfr_renamed_41();
-        this.cfr_renamed_4.cfr_renamed_5535(false, spryye2);
-    }
-
-    @Override
-    public void engineUpdate(byte[] arg0, int arg1, int arg2) throws SignatureException {
-        this.cfr_renamed_2.cfr_renamed_1197(arg0, arg1, arg2);
-    }
+   @Override
+   public void engineUpdate(byte[] abyte, int i, int j) throws SignatureException {
+      this.spr_u203C_.spr_u2449_/* $VF was: spr⑉ */(abyte, i, j);
+   }
 }
-

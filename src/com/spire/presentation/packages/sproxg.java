@@ -1,56 +1,66 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprco;
-import com.spire.presentation.packages.sprpch;
-import com.spire.presentation.packages.sprqqe;
-import com.spire.presentation.packages.sprszm;
-import com.spire.presentation.packages.sprxgf;
-import com.spire.presentation.packages.sprxxg;
-import java.util.ArrayList;
 import java.util.Collections;
-import java.util.Iterator;
 import java.util.List;
 
-public class sproxg
-extends sprqqe {
-    private final List<sprxxg> cfr_renamed_4;
+public class sproxg extends sprqqe {
+   private final List<sprxxg> spr_u2031_;
 
-    @Override
-    public sprxgf cfr_renamed_119() {
-        return sprpch.cfr_renamed_8214(this.cfr_renamed_4);
-    }
+   @Override
+   public sprxgf spr_u201C_/* $VF was: spr“ */() {
+      return sprpch.spr_u2533__u232E_/* $VF was: spr┳⌮ */(this.spr_u2031_);
+   }
 
-    private /* synthetic */ sproxg(sprszm arg0) {
-        Iterator<sprco> iterator;
-        ArrayList<sprxxg> arrayList = new ArrayList<sprxxg>();
-        Iterator<sprco> iterator2 = iterator = arg0.iterator();
-        while (iterator2.hasNext()) {
-            Iterator<sprco> iterator3 = iterator;
-            iterator2 = iterator3;
-            arrayList.add(sprxxg.cfr_renamed_23(iterator3.next()));
-        }
-        this.cfr_renamed_4 = Collections.unmodifiableList(arrayList);
-    }
+   
 
-    public sproxg(List<sprxxg> list) {
-        this.cfr_renamed_4 = Collections.unmodifiableList(list);
-    }
+   public static com.spire.presentation.packages.sproxg spr_u2531__u201C_(java.lang.Object arg0) {
+      boolean recoveredValue0 = (arg0 instanceof com.spire.presentation.packages.sproxg);
+      if ((recoveredValue0 ? 1 : 0) == 0) {
+         if (arg0 == null) {
+            return (com.spire.presentation.packages.sproxg)(null);
+         } else {
+            com.spire.presentation.packages.sproxg recoveredValue3 = new com.spire.presentation.packages.sproxg((com.spire.presentation.packages.sprszm)((com.spire.presentation.packages.sprszm.spr_u2531__u201C_((java.lang.Object)(arg0)))));
+            return (com.spire.presentation.packages.sproxg)(recoveredValue3);
+         }
+      } else {
+         com.spire.presentation.packages.sproxg recoveredValue4 = (com.spire.presentation.packages.sproxg)(arg0);
+         return (com.spire.presentation.packages.sproxg)(recoveredValue4);
+      }
+   }
 
-    public static sproxg cfr_renamed_23(Object arg0) {
-        if (arg0 instanceof sproxg) {
-            return (sproxg)arg0;
-        }
-        if (arg0 != null) {
-            return new sproxg(sprszm.cfr_renamed_23(arg0));
-        }
-        return null;
-    }
+   public List<sprxxg> spr_u201C__u232E_/* $VF was: spr“⌮ */() {
+      return this.spr_u2031_;
+   }
 
-    public List<sprxxg> cfr_renamed_8355() {
-        return this.cfr_renamed_4;
-    }
+
+   private sproxg(com.spire.presentation.packages.sprszm arg0) {
+      super();
+      java.util.ArrayList recoveredValue1 = new java.util.ArrayList();
+      java.util.ArrayList recoveredValue2 = recoveredValue1;
+      java.util.Iterator recoveredValue3 = ((com.spire.presentation.packages.sprszm)(arg0)).iterator();
+      java.util.Iterator recoveredValue4 = recoveredValue3;
+      java.util.Iterator recoveredValue5 = (java.util.Iterator)(recoveredValue3);
+      looprecoveredValue6: while (true) {
+         boolean recoveredValue7 = ((java.util.Iterator)(recoveredValue5)).hasNext();
+         if ((recoveredValue7 ? 1 : 0) == 0) {
+            java.util.List recoveredValue8 = java.util.Collections.unmodifiableList((java.util.List)(recoveredValue2));
+            this.spr_u2031_ = (java.util.List<com.spire.presentation.packages.sprxxg>)(recoveredValue8);
+            return;
+         } else {
+            java.lang.Object recoveredValue9 = ((java.util.Iterator)(recoveredValue4)).next();
+            com.spire.presentation.packages.sprxxg recoveredValue10 = com.spire.presentation.packages.sprxxg.spr_u2531__u201C_((java.lang.Object)(recoveredValue9));
+            boolean recoveredValue11 = ((java.util.ArrayList)(recoveredValue2)).add((java.lang.Object)(recoveredValue10));
+            java.util.Iterator recoveredValue12 = (java.util.Iterator)(recoveredValue4);
+            recoveredValue5 = recoveredValue12;
+            continue looprecoveredValue6;
+         }
+      }
+   }
+
+   public sproxg(java.util.List<com.spire.presentation.packages.sprxxg> arg0) {
+      super();
+      java.util.List recoveredValue0 = java.util.Collections.unmodifiableList((java.util.List)(arg0));
+      this.spr_u2031_ = (java.util.List<com.spire.presentation.packages.sprxxg>)(recoveredValue0);
+      return;
+   }
 }
-

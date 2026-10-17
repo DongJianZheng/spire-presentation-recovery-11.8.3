@@ -1,55 +1,37 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprfzo;
-import com.spire.presentation.packages.sprhhp;
-import com.spire.presentation.packages.sprifp;
-import com.spire.presentation.packages.sprigp;
-import com.spire.presentation.packages.sprtea;
-import com.spire.presentation.packages.spryw;
-
 @sprtea
-public class sprdno
-implements spryw {
-    private sprfzo cfr_renamed_2;
-    private sprifp cfr_renamed_3;
-    private static sprdno cfr_renamed_4 = new sprdno();
+public class sprdno implements spryw {
+   private sprfzo spr_u203C_;
+   private sprifp spr_u201D_ = new sprifp(this);
+   private static sprdno spr_u2031_ = new sprdno();
 
-    @Override
-    public sprhhp cfr_renamed_16789(String arg0, float arg1, int arg2, int arg3, boolean arg4) {
-        return new sprhhp(arg1, arg2, this.cfr_renamed_2);
-    }
+   @Override
+   public sprhhp spr_u2504__u00AC_/* $VF was: spr┄¬ */(String s, float f, int i, int j, boolean k) {
+      return new sprhhp(f, i, this.spr_u203C_);
+   }
 
-    @Override
-    public sprifp cfr_renamed_16790() {
-        return this.cfr_renamed_3;
-    }
+   @Override
+   public sprifp spr_u250B__u00A9_/* $VF was: spr┋© */() {
+      return this.spr_u201D_;
+   }
 
-    @Override
-    public sprfzo cfr_renamed_16270(String arg0, int arg1) {
-        return this.cfr_renamed_2;
-    }
+   @Override
+   public sprfzo spr_u2153__u00AC_/* $VF was: spr⅓¬ */(String s, int i) {
+      return this.spr_u203C_;
+   }
 
-    @Override
-    public sprhhp cfr_renamed_14804(String arg0, float arg1, int arg2) {
-        return new sprhhp(arg1, arg2, this.cfr_renamed_2);
-    }
+   @Override
+   public sprhhp spr_u2544__u00A9_/* $VF was: spr╄© */(String s, float f, int i) {
+      return new sprhhp(f, i, this.spr_u203C_);
+   }
 
-    public static sprdno cfr_renamed_13694() {
-        return cfr_renamed_4;
-    }
+   public static sprdno spr_u3020__u2515_/* $VF was: spr〠┕ */() {
+      return spr_u2031_;
+   }
 
-    @Override
-    public sprfzo cfr_renamed_16269(String arg0, int arg1) {
-        return this.cfr_renamed_2;
-    }
-
-    private /* synthetic */ sprdno() {
-        sprdno sprdno2 = this;
-        this.cfr_renamed_3 = new sprifp(this);
-        sprdno2.cfr_renamed_2 = sprigp.cfr_renamed_16791().cfr_renamed_16792("Arial", 0);
-    }
+   @Override
+   public sprfzo spr_u253A__u00AC_/* $VF was: spr┺¬ */(String s, int i) {
+      return this.spr_u203C_;
+   }
 }
-

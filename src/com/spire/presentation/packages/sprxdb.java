@@ -1,47 +1,32 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprhza;
-import com.spire.presentation.packages.sprkbb;
-import com.spire.presentation.packages.sprna;
-import com.spire.presentation.packages.sprq;
-import com.spire.presentation.packages.sprqla;
 import java.io.IOException;
 import java.io.Writer;
 
-public class sprxdb
-extends sprkbb {
-    public void cfr_renamed_1591(Object arg0) throws IOException {
-        this.cfr_renamed_1592(arg0, null);
-    }
+/** @deprecated */
+public class sprxdb extends sprkbb {
+   public void spr_u2339__u203B_/* $VF was: spr⌹※ */(Object object) throws IOException {
+      this.spr_u2534__u2042_/* $VF was: spr┴⁂ */(object, null);
+   }
 
-    @Override
-    public void cfr_renamed_481(sprq arg0) throws IOException {
-        super.cfr_renamed_481(arg0);
-    }
+   @Override
+   public void spr_u2022__u203B_/* $VF was: spr•※ */(sprq sprq) throws IOException {
+      super.spr_u2022__u203B_/* $VF was: spr•※ */(sprq);
+   }
 
-    /*
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    public void cfr_renamed_1592(Object arg0, sprna arg1) throws IOException {
-        try {
-            super.cfr_renamed_481(new sprhza(arg0, arg1));
-            return;
-        }
-        catch (sprqla sprqla2) {
-            if (sprqla2.getCause() instanceof IOException) {
-                throw (IOException)sprqla2.getCause();
-            }
-            throw sprqla2;
-        }
-    }
+   public void spr_u2534__u2042_/* $VF was: spr┴⁂ */(Object object, sprna sprna) throws IOException {
+      try {
+         super.spr_u2022__u203B_/* $VF was: spr•※ */(new sprhza(object, sprna));
+      } catch (sprqla sprqla) {
+         if (sprqla.getCause() instanceof IOException) {
+            throw (IOException)sprqla.getCause();
+         } else {
+            throw sprqla;
+         }
+      }
+   }
 
-    public sprxdb(Writer arg0) {
-        super(arg0);
-    }
+   public sprxdb(Writer writer) {
+      super(writer);
+   }
 }
-

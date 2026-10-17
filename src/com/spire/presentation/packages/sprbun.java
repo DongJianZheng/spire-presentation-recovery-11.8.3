@@ -1,125 +1,111 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.spreen;
-import com.spire.presentation.packages.sprhig;
-import com.spire.presentation.packages.sprjun;
-import com.spire.presentation.packages.sprnac;
-import com.spire.presentation.packages.sprtea;
-
 @sprtea
-public class sprbun
-extends sprjun {
-    private static final int cfr_renamed_3 = 129;
-    private static final int cfr_renamed_4 = 128;
+public class sprbun extends sprjun {
+   private static final int spr_u201D_ = 129;
+   private static final int spr_u2031_ = 128;
 
-    /*
-     * Enabled aggressive block sorting
-     */
-    @Override
-    public void cfr_renamed_4924(byte[] arg0, int arg1, int arg2) {
-        sprbun sprbun2;
-        int n;
-        byte[] byArray = new byte[128];
-        int n2 = 0;
-        int n3 = 0;
-        int n4 = 0;
-        int n5 = 0;
-        int n6 = n = 0;
-        while (n6 < arg2) {
-            int n7 = arg1 + n;
-            if (n5 != 0) {
-                n3 = arg0[n7] & 0xFF;
-                n4 = arg0[n7 - 1] & 0xFF;
-            }
-            switch (n5) {
-                case 0: {
-                    n5 = 1;
-                    n2 = 0;
-                    break;
-                }
-                case 1: {
-                    if (n3 == n4) {
-                        n5 = 3;
-                        n2 = 2;
-                        break;
-                    }
-                    n5 = 2;
-                    byArray[0] = (byte)n4;
-                    n2 = 1;
-                    break;
-                }
-                case 2: {
-                    if (n3 == n4) {
-                        this.cfr_renamed_14909(byArray, n2);
-                        n5 = 3;
-                        n2 = 2;
-                        break;
-                    }
-                    byArray[n2++] = (byte)n4;
-                    if (n2 != 128) break;
-                    this.cfr_renamed_14909(byArray, n2);
-                    n5 = 1;
-                    n2 = 0;
-                    break;
-                }
-                case 3: {
-                    if (n3 != n4) {
-                        this.cfr_renamed_14910(n4, n2);
-                        n5 = 1;
-                        n2 = 0;
-                        break;
-                    }
-                    if (++n2 != 128) break;
-                    this.cfr_renamed_14910(n3, n2);
-                    n5 = 0;
-                    break;
-                }
-                default: {
-                    throw new IllegalStateException(sprnac.cfr_renamed_9("S\u001fm\u001fi\u0006hQT=CQu\u0005g\u0005c_"));
-                }
-            }
-            n6 = ++n;
-        }
-        switch (n5) {
-            case 1: 
-            case 2: {
-                byArray[n2++] = (byte)n3;
-                sprbun sprbun3 = this;
-                sprbun2 = sprbun3;
-                sprbun3.cfr_renamed_14909(byArray, n2);
-                break;
-            }
-            case 3: {
-                sprbun sprbun4 = this;
-                sprbun2 = sprbun4;
-                sprbun4.cfr_renamed_14910(n3, n2);
-                break;
-            }
-            default: {
-                throw new IllegalStateException(sprhig.cfr_renamed_9("g\u0005Y\u0005]\u001c\\K`'wKA\u001fS\u001fWE"));
-            }
-        }
-        super.cfr_renamed_470().cfr_renamed_11594((byte)-127);
-    }
+   @Override
+   public void spr_u215F__u00A9_/* $VF was: spr⅟© */(byte[] abyte, int i, int j) {
+      byte[] abyte2 = new byte[128];
+      byte b1 = 1;
+      byte[] abyte1 = abyte2;
+      int k = 0;
+      int l = 0;
+      int i1 = 0;
+      byte b0 = 0;
 
-    @sprtea
-    public sprbun(spreen arg0) {
-        super(arg0);
-    }
+      int j1;
+      for (int l1 = j1 = 0; l1 < j; l1 = ++j1) {
+         int k1 = i + j1;
+         if (b0 != 0) {
+            l = abyte[k1] & 255;
+            i1 = abyte[k1 - 1] & 255;
+         }
 
-    private /* synthetic */ void cfr_renamed_14909(byte[] arg0, int arg1) {
-        sprbun sprbun2 = this;
-        super.cfr_renamed_470().cfr_renamed_11594((byte)(arg1 - 1));
-        super.cfr_renamed_470().cfr_renamed_4924(arg0, 0, arg1);
-    }
+         switch (b0) {
+            case 0:
 
-    private /* synthetic */ void cfr_renamed_14910(int arg0, int arg1) {
-        sprbun sprbun2 = this;
-        super.cfr_renamed_470().cfr_renamed_11594((byte)(257 - arg1));
-        super.cfr_renamed_470().cfr_renamed_11594((byte)arg0);
-    }
+               b0 = 1;
+               k = 0;
+               break;
+            case 1:
+               if (l == i1) {
+                  b0 = 3;
+                  k = 2;
+               } else {
+                  b0 = 2;
+                  abyte1[0] = (byte)i1;
+                  k = 1;
+               }
+               break;
+            case 2:
+               if (l == i1) {
+                  this.spr_u06E9__u250D_/* $VF was: spr۩┍ */(abyte1, k);
+                  b0 = 3;
+                  k = 2;
+               } else {
+                  int j2 = k;
+                  b1 = (byte)i1;
+                  k++;
+                  abyte1[j2] = b1;
+                  if (k == 128) {
+                     this.spr_u06E9__u250D_/* $VF was: spr۩┍ */(abyte1, k);
+                     b0 = 1;
+                     k = 0;
+                  }
+               }
+               break;
+            case 3:
+               if (l != i1) {
+                  this.spr_u201C__u250D_/* $VF was: spr“┍ */(i1, k);
+                  b0 = 1;
+                  k = 0;
+               } else if (++k == 128) {
+                  this.spr_u201C__u250D_/* $VF was: spr“┍ */(l, k);
+                  b0 = 0;
+               }
+               break;
+            default:
+               throw new IllegalStateException(sprnac.spr_u2156__u201C_/* $VF was: spr⅖“ */("S\u001fm\u001fi\u0006hQT=CQu\u0005g\u0005c_"));
+         }
+      }
+
+      sprbun sprbun;
+      switch (b0) {
+         case 1:
+         case 2:
+
+            int i2 = k;
+            b1 = (byte)l;
+            k++;
+            abyte1[i2] = b1;
+            sprbun = this;
+            this.spr_u06E9__u250D_/* $VF was: spr۩┍ */(abyte1, k);
+            break;
+         case 3:
+            sprbun = this;
+            this.spr_u201C__u250D_/* $VF was: spr“┍ */(l, k);
+            break;
+         default:
+            throw new IllegalStateException(sprhig.spr_u2156__u201C_/* $VF was: spr⅖“ */("g\u0005Y\u0005]\u001c\\K`'wKA\u001fS\u001fWE"));
+      }
+
+      sprbun.spr_u233C_/* $VF was: spr⌼ */().spr_u00AE__u2503_/* $VF was: spr®┃ */((byte)-127);
+   }
+
+   @sprtea
+   public sprbun(spreen spreen) {
+      super(spreen);
+   }
+
+   private void spr_u06E9__u250D_(byte[] arg0, int arg1) {
+      super.spr_u233C_().spr_u00AE__u2503_((byte)(arg1 - 1));
+      super.spr_u233C_().spr_u215F__u00A9_(arg0, 0, arg1);
+   }
+
+   private void spr_u201C__u250D_(int arg0, int arg1) {
+      super.spr_u233C_().spr_u00AE__u2503_((byte)(257 - arg1));
+      super.spr_u233C_().spr_u00AE__u2503_((byte)arg0);
+   }
 }
-

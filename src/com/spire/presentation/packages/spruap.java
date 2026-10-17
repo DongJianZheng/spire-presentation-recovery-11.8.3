@@ -1,61 +1,50 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
-
-import com.spire.presentation.packages.sprtea;
 
 @sprtea
 public class spruap {
-    private float cfr_renamed_2;
-    private float cfr_renamed_3;
-    private int cfr_renamed_4;
+   private float spr_u203C_;
+   private float spr_u201D_;
+   private int spr_u2031_;
 
-    public int cfr_renamed_17853() {
-        return this.cfr_renamed_4;
-    }
+   public int spr_u258A__u251B_/* $VF was: spr▊┛ */() {
+      return this.spr_u2031_;
+   }
 
-    public spruap() {
-        this(0, 0.5f, 0.5f);
-    }
+   public spruap() {
+      this(0, 0.5F, 0.5F);
+   }
 
-    public static boolean cfr_renamed_18009(int arg0) {
-        return arg0 == 0;
-    }
+   public static boolean spr_u2513__u251B_/* $VF was: spr┓┛ */(int i) {
+      return i == 0;
+   }
 
-    public float cfr_renamed_14012() {
-        return this.cfr_renamed_2;
-    }
+   public float spr_u25D1__u2508_/* $VF was: spr◑┈ */() {
+      return this.spr_u203C_;
+   }
 
-    public static boolean cfr_renamed_17834(float arg0) {
-        float f = 0.01f;
-        return arg0 > 0.5f - f && arg0 < 0.5f + f;
-    }
+   public static boolean spr_u2547__u251B_/* $VF was: spr╇┛ */(float f) {
+      float f1 = 0.01F;
+      return f > 0.5F - f1 && f < 0.5F + f1;
+   }
 
-    public static boolean cfr_renamed_17833(float arg0) {
-        float f = 0.01f;
-        return arg0 > 0.5f - f && arg0 < 0.5f + f;
-    }
+   public static boolean spr_u2026__u251B_/* $VF was: spr…┛ */(float f) {
+      float f1 = 0.01F;
+      return f > 0.5F - f1 && f < 0.5F + f1;
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public spruap(int n, float f, float f2) {
-        void arg2;
-        void arg1;
-        void arg0;
-        spruap spruap2 = this;
-        spruap2.cfr_renamed_4 = arg0;
-        float f3 = f > 1.0f ? 1.0f : (spruap2.cfr_renamed_2 = arg1 < 0.0f ? 0.0f : arg1);
-        this.cfr_renamed_3 = arg2 > 1.0f ? 1.0f : (arg2 < 0.0f ? 0.0f : arg2);
-    }
+   public spruap(int i, float f, float f1) {
+      this.spr_u2031_ = i;
+      this.spr_u203C_ = f > 1.0F ? 1.0F : (f < 0.0F ? 0.0F : f);
+      this.spr_u201D_ = f1 > 1.0F ? 1.0F : (f1 < 0.0F ? 0.0F : f1);
+   }
 
-    public boolean cfr_renamed_18010() {
-        return spruap.cfr_renamed_18009(this.cfr_renamed_17853()) && spruap.cfr_renamed_17833(this.cfr_renamed_14012()) && spruap.cfr_renamed_17834(this.cfr_renamed_14009());
-    }
+   public boolean spr_u250D__u2018_/* $VF was: spr┍‘ */() {
+      return spr_u2513__u251B_/* $VF was: spr┓┛ */(this.spr_u258A__u251B_/* $VF was: spr▊┛ */())
+         && spr_u2026__u251B_/* $VF was: spr…┛ */(this.spr_u25D1__u2508_/* $VF was: spr◑┈ */())
+         && spr_u2547__u251B_/* $VF was: spr╇┛ */(this.spr_u322D__u20DF__u2508_/* $VF was: spr㈭⃟┈ */());
+   }
 
-    public float cfr_renamed_14009() {
-        return this.cfr_renamed_3;
-    }
+   public float spr_u322D__u20DF__u2508_/* $VF was: spr㈭⃟┈ */() {
+      return this.spr_u201D_;
+   }
 }
-

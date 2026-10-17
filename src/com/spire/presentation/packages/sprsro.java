@@ -1,85 +1,84 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
-
-import com.spire.presentation.packages.sprfqja;
-import com.spire.presentation.packages.sprnwj;
-import com.spire.presentation.packages.sprqgp;
-import com.spire.presentation.packages.sprraia;
-import com.spire.presentation.packages.sprskea;
-import com.spire.presentation.packages.sprsuja;
-import com.spire.presentation.packages.sprtea;
-import com.spire.presentation.packages.sprtzja;
-import com.spire.presentation.packages.sprznp;
 
 @sprtea
 public class sprsro {
-    public static sprfqja cfr_renamed_16358(sprqgp arg0) {
-        return new sprfqja(arg0.cfr_renamed_12595(), arg0.cfr_renamed_12596(), arg0.cfr_renamed_12597(), arg0.cfr_renamed_12598(), arg0.cfr_renamed_12599(), arg0.cfr_renamed_12600());
-    }
+   public static sprfqja spr_u25A9__u2517_/* $VF was: spr▩┗ */(sprqgp sprqgp) {
+      return new sprfqja(
+         sprqgp.spr_u254B__u2527_/* $VF was: spr╋┧ */(),
+         sprqgp.spr_u2534__u2520_/* $VF was: spr┴┠ */(),
+         sprqgp.spr_u2578__u2520_/* $VF was: spr╸┠ */(),
+         sprqgp.spr_u2539__u2527_/* $VF was: spr┹┧ */(),
+         sprqgp.spr_u251F__u2520_/* $VF was: spr┟┠ */(),
+         sprqgp.spr_u2505__u2527_/* $VF was: spr┅┧ */()
+      );
+   }
 
-    private /* synthetic */ sprsro() {
-    }
+   public static sprqgp spr_u322E__u20DE__u2517_/* $VF was: spr㈮⃞┗ */(sprfqja sprfqja) {
+      float[] afloat = sprfqja.spr_u2247__u00A9_/* $VF was: spr≇© */();
+      return new sprqgp(afloat[0], afloat[1], afloat[2], afloat[3], afloat[4], afloat[5]);
+   }
 
-    public static sprqgp cfr_renamed_16980(sprfqja arg0) {
-        float[] fArray = arg0.cfr_renamed_12635();
-        return new sprqgp(fArray[0], fArray[1], fArray[2], fArray[3], fArray[4], fArray[5]);
-    }
+   @sprtea
+   public static boolean spr_u2122__u251A_/* $VF was: spr™┚ */(double d0, double d1, double d2) {
+      return Math.abs(d0 - d1) <= d2;
+   }
 
-    @sprtea
-    public static boolean cfr_renamed_17170(double arg0, double arg1, double arg2) {
-        return Math.abs(arg0 - arg1) <= arg2;
-    }
+   public static String spr_u250D__u2517_/* $VF was: spr┍┗ */(float f) {
+      return sprznp.spr_u3181__u252A_/* $VF was: sprㆁ┪ */(sprtzja.spr_u2159__u2446__uFEFF__u2014_/* $VF was: spr⅙⑆﻿— */(f), 0, 4, true);
+   }
 
-    public static String cfr_renamed_17685(float arg0) {
-        return sprznp.cfr_renamed_17686(sprtzja.cfr_renamed_15117(arg0), 0, 4, true);
-    }
+   public static String spr_u2019__u2517_/* $VF was: spr’┗ */(sprsuja sprsuja) {
+      String s = sprnwj.spr_u2156__u201C_/* $VF was: spr⅖“ */("6#0?mh|n");
+      Object[] aobject = new Object[2];
+      boolean flag = true;
+      aobject[0] = sprznp.spr_u3181__u252A_/* $VF was: sprㆁ┪ */(sprtzja.spr_u2159__u2446__uFEFF__u2014_/* $VF was: spr⅙⑆﻿— */(sprsuja.spr_u2546__uFEFF__u2014_/* $VF was: spr╆﻿— */()), 0, 4, true);
+      aobject[1] = sprznp.spr_u3181__u252A_/* $VF was: sprㆁ┪ */(sprtzja.spr_u2159__u2446__uFEFF__u2014_/* $VF was: spr⅙⑆﻿— */(sprsuja.spr_u3181_()), 0, 4, true);
+      return sprraia.spr_u215C__u2031__uFEFF__u2014_/* $VF was: spr⅜‱﻿— */(s, aobject);
+   }
 
-    public static String cfr_renamed_17687(sprsuja arg0) {
-        Object[] objectArray = new Object[2];
-        objectArray[0] = sprznp.cfr_renamed_17686(sprtzja.cfr_renamed_15117(arg0.cfr_renamed_1980()), 0, 4, true);
-        objectArray[1] = sprznp.cfr_renamed_17686(sprtzja.cfr_renamed_15117(arg0.spr\u3181()), 0, 4, true);
-        return sprraia.cfr_renamed_11562(sprnwj.cfr_renamed_9("6#0?mh|n"), objectArray);
-    }
+   public static String spr_u2588__u251A_/* $VF was: spr█┚ */(sprqgp sprqgp) {
+      String s = sprskea.spr_u2156__u201C_/* $VF was: spr⅖“ */("_+Y7\u0004`\u0015f\b;_)Y7\u0004`\u0017f\b;_/Y7\u0004`\u0011f");
+      Object[] aobject = new Object[6];
+      boolean flag = true;
+      aobject[0] = sprznp.spr_u3181__u252A_/* $VF was: sprㆁ┪ */(sprtzja.spr_u2159__u2446__uFEFF__u2014_/* $VF was: spr⅙⑆﻿— */(sprqgp.spr_u254B__u2527_/* $VF was: spr╋┧ */()), 0, 4, true);
+      aobject[1] = sprznp.spr_u3181__u252A_/* $VF was: sprㆁ┪ */(sprtzja.spr_u2159__u2446__uFEFF__u2014_/* $VF was: spr⅙⑆﻿— */(sprqgp.spr_u2534__u2520_/* $VF was: spr┴┠ */()), 0, 4, true);
+      aobject[2] = sprznp.spr_u3181__u252A_/* $VF was: sprㆁ┪ */(sprtzja.spr_u2159__u2446__uFEFF__u2014_/* $VF was: spr⅙⑆﻿— */(sprqgp.spr_u2578__u2520_/* $VF was: spr╸┠ */()), 0, 4, true);
+      aobject[3] = sprznp.spr_u3181__u252A_/* $VF was: sprㆁ┪ */(sprtzja.spr_u2159__u2446__uFEFF__u2014_/* $VF was: spr⅙⑆﻿— */(sprqgp.spr_u2539__u2527_/* $VF was: spr┹┧ */()), 0, 4, true);
+      aobject[4] = sprznp.spr_u3181__u252A_/* $VF was: sprㆁ┪ */(sprtzja.spr_u2159__u2446__uFEFF__u2014_/* $VF was: spr⅙⑆﻿— */(sprqgp.spr_u251F__u2520_/* $VF was: spr┟┠ */()), 0, 4, true);
+      aobject[5] = sprznp.spr_u3181__u252A_/* $VF was: sprㆁ┪ */(sprtzja.spr_u2159__u2446__uFEFF__u2014_/* $VF was: spr⅙⑆﻿— */(sprqgp.spr_u2505__u2527_/* $VF was: spr┅┧ */()), 0, 4, true);
+      return sprraia.spr_u215C__u2031__uFEFF__u2014_/* $VF was: spr⅜‱﻿— */(s, aobject);
+   }
 
-    public static String cfr_renamed_17688(sprqgp arg0) {
-        Object[] objectArray = new Object[6];
-        objectArray[0] = sprznp.cfr_renamed_17686(sprtzja.cfr_renamed_15117(arg0.cfr_renamed_12595()), 0, 4, true);
-        objectArray[1] = sprznp.cfr_renamed_17686(sprtzja.cfr_renamed_15117(arg0.cfr_renamed_12596()), 0, 4, true);
-        objectArray[2] = sprznp.cfr_renamed_17686(sprtzja.cfr_renamed_15117(arg0.cfr_renamed_12597()), 0, 4, true);
-        objectArray[3] = sprznp.cfr_renamed_17686(sprtzja.cfr_renamed_15117(arg0.cfr_renamed_12598()), 0, 4, true);
-        objectArray[4] = sprznp.cfr_renamed_17686(sprtzja.cfr_renamed_15117(arg0.cfr_renamed_12599()), 0, 4, true);
-        objectArray[5] = sprznp.cfr_renamed_17686(sprtzja.cfr_renamed_15117(arg0.cfr_renamed_12600()), 0, 4, true);
-        return sprraia.cfr_renamed_11562(sprskea.cfr_renamed_9("_+Y7\u0004`\u0015f\b;_)Y7\u0004`\u0017f\b;_/Y7\u0004`\u0011f"), objectArray);
-    }
+   @sprtea
+   public static int spr_u2159__u251A_/* $VF was: spr⅙┚ */(sprqgp sprqgp) {
+      if (sprqgp == null) {
+         return 0;
+      }
 
-    @sprtea
-    public static int cfr_renamed_15165(sprqgp arg0) {
-        if (arg0 == null) {
+      double d0 = 1.0E-5;
+      if (spr_u2122__u251A_/* $VF was: spr™┚ */(sprqgp.spr_u2534__u2520_/* $VF was: spr┴┠ */(), 0.0, d0) && spr_u2122__u251A_/* $VF was: spr™┚ */(sprqgp.spr_u2578__u2520_/* $VF was: spr╸┠ */(), 0.0, d0)) {
+         if (sprqgp.spr_u254B__u2527_/* $VF was: spr╋┧ */() > 0.0F && sprqgp.spr_u2539__u2527_/* $VF was: spr┹┧ */() > 0.0F) {
             return 0;
-        }
-        double d = 1.0E-5;
-        if (sprsro.cfr_renamed_17170(arg0.cfr_renamed_12596(), 0.0, d) && sprsro.cfr_renamed_17170(arg0.cfr_renamed_12597(), 0.0, d)) {
-            if (arg0.cfr_renamed_12595() > 0.0f && arg0.cfr_renamed_12598() > 0.0f) {
-                return 0;
-            }
-            if (arg0.cfr_renamed_12595() < 0.0f && arg0.cfr_renamed_12598() < 0.0f) {
-                return 180;
-            }
-        } else if (sprsro.cfr_renamed_17170(arg0.cfr_renamed_12595(), 0.0, d) && sprsro.cfr_renamed_17170(arg0.cfr_renamed_12598(), 0.0, d)) {
-            if (arg0.cfr_renamed_12596() < 0.0f && arg0.cfr_renamed_12597() > 0.0f) {
-                return 90;
-            }
-            if (arg0.cfr_renamed_12596() > 0.0f && arg0.cfr_renamed_12597() < 0.0f) {
-                return 270;
-            }
-        }
-        return 0;
-    }
+         }
 
-    public static String cfr_renamed_17689(double arg0) {
-        return sprznp.cfr_renamed_17686(sprtzja.cfr_renamed_17690(arg0), 0, 8, true);
-    }
+         if (sprqgp.spr_u254B__u2527_/* $VF was: spr╋┧ */() < 0.0F && sprqgp.spr_u2539__u2527_/* $VF was: spr┹┧ */() < 0.0F) {
+            return 180;
+         }
+      } else if (spr_u2122__u251A_/* $VF was: spr™┚ */(sprqgp.spr_u254B__u2527_/* $VF was: spr╋┧ */(), 0.0, d0)
+         && spr_u2122__u251A_/* $VF was: spr™┚ */(sprqgp.spr_u2539__u2527_/* $VF was: spr┹┧ */(), 0.0, d0)) {
+         if (sprqgp.spr_u2534__u2520_/* $VF was: spr┴┠ */() < 0.0F && sprqgp.spr_u2578__u2520_/* $VF was: spr╸┠ */() > 0.0F) {
+            return 90;
+         }
+
+         if (sprqgp.spr_u2534__u2520_/* $VF was: spr┴┠ */() > 0.0F && sprqgp.spr_u2578__u2520_/* $VF was: spr╸┠ */() < 0.0F) {
+            return 270;
+         }
+      }
+
+      return 0;
+   }
+
+   public static String spr_u254B__u251A_/* $VF was: spr╋┚ */(double d0) {
+      return sprznp.spr_u3181__u252A_/* $VF was: sprㆁ┪ */(sprtzja.spr_u251A__u2447__uFEFF__u2014_/* $VF was: spr┚⑇﻿— */(d0), 0, 8, true);
+   }
 }
-

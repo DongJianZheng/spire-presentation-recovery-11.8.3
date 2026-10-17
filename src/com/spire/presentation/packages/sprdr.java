@@ -1,17 +1,8 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprtea;
-import com.spire.presentation.packages.sprxt;
-import com.spire.presentation.packages.sprxy;
-
 @sprtea
-public interface sprdr
-extends sprxt {
-    public sprxy cfr_renamed_12966(String var1, int var2);
+public interface sprdr extends sprxt {
+   sprxy spr_uFE3B__u00A9_/* $VF was: spr︻© */(String s, int i);
 
-    public sprxy cfr_renamed_12967(String var1, byte[] var2, int var3);
+   sprxy spr_uFEFF__u2014__u00A9_/* $VF was: spr﻿—© */(String s, byte[] abyte, int i);
 }
-

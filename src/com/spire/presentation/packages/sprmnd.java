@@ -1,52 +1,40 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.spremo;
-import com.spire.presentation.packages.sprlc;
 import java.io.ByteArrayOutputStream;
 
-public class sprmnd
-implements sprlc {
-    private ByteArrayOutputStream cfr_renamed_4;
+public class sprmnd implements sprlc {
+   private ByteArrayOutputStream spr_u2031_ = new ByteArrayOutputStream();
 
-    @Override
-    public int cfr_renamed_1219(byte[] arg0, int arg1) {
-        byte[] byArray = this.cfr_renamed_4.toByteArray();
-        System.arraycopy(byArray, 0, arg0, arg1, byArray.length);
-        this.cfr_renamed_41();
-        return byArray.length;
-    }
+   @Override
+   public int spr_u257E_/* $VF was: spr╾ */(byte[] abyte, int i) {
+      byte[] abyte1;
+      System.arraycopy(abyte1 = this.spr_u2031_.toByteArray(), 0, abyte, i, abyte1.length);
+      this.spr_u2504_/* $VF was: spr┄ */();
+      return abyte1.length;
+   }
 
-    public sprmnd() {
-        sprmnd sprmnd2 = this;
-        sprmnd2.cfr_renamed_4 = new ByteArrayOutputStream();
-    }
+   @Override
+   public void spr_u2504_/* $VF was: spr┄ */() {
+      this.spr_u2031_.reset();
+   }
 
-    @Override
-    public void cfr_renamed_41() {
-        this.cfr_renamed_4.reset();
-    }
+   @Override
+   public void spr_u2449_/* $VF was: spr⑉ */(byte[] abyte, int i, int j) {
+      this.spr_u2031_.write(abyte, i, j);
+   }
 
-    @Override
-    public void cfr_renamed_1197(byte[] arg0, int arg1, int arg2) {
-        this.cfr_renamed_4.write(arg0, arg1, arg2);
-    }
+   @Override
+   public int spr_u2522__uFEFF__u2014_/* $VF was: spr┢﻿— */() {
+      return this.spr_u2031_.size();
+   }
 
-    @Override
-    public int cfr_renamed_1218() {
-        return this.cfr_renamed_4.size();
-    }
+   @Override
+   public void spr_u244A_/* $VF was: spr⑊ */(byte i) {
+      this.spr_u2031_.write(i);
+   }
 
-    @Override
-    public void cfr_renamed_1221(byte arg0) {
-        this.cfr_renamed_4.write(arg0);
-    }
-
-    @Override
-    public String cfr_renamed_1315() {
-        return spremo.cfr_renamed_9("\bb\n{");
-    }
+   @Override
+   public String spr_u2589_/* $VF was: spr▉ */() {
+      return spremo.spr_u2156__u201C_/* $VF was: spr⅖“ */("\bb\n{");
+   }
 }
-

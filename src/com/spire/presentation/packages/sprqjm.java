@@ -1,34 +1,32 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprgxh;
-import com.spire.presentation.packages.sprlsh;
 import java.math.BigInteger;
 
 public class sprqjm {
-    public int cfr_renamed_11112(sprlsh arg0) {
-        return (arg0.cfr_renamed_1938() + 7) / 8;
-    }
+   public int spr_u21C6__u2501_/* $VF was: spr⇆━ */(sprlsh sprlsh) {
+      return (sprlsh.spr_u2588_/* $VF was: spr█ */() + 7) / 8;
+   }
 
-    public byte[] cfr_renamed_2500(BigInteger arg0, int arg1) {
-        byte[] byArray = arg0.toByteArray();
-        if (arg1 < byArray.length) {
-            byte[] byArray2 = new byte[arg1];
-            System.arraycopy(byArray, byArray.length - byArray2.length, byArray2, 0, byArray2.length);
-            return byArray2;
-        }
-        if (arg1 > byArray.length) {
-            byte[] byArray3 = new byte[arg1];
-            System.arraycopy(byArray, 0, byArray3, byArray3.length - byArray.length, byArray.length);
-            return byArray3;
-        }
-        return byArray;
-    }
+   public byte[] spr_u250D__u21AE_/* $VF was: spr┍↮ */(BigInteger biginteger, int i) {
+      byte[] abyte = biginteger.toByteArray();
+      if (i < abyte.length) {
+         byte[] abyte3 = new byte[i];
+         boolean flag = true;
+         byte[] abyte2 = abyte3;
+         System.arraycopy(abyte, abyte.length - abyte2.length, abyte2, 0, abyte2.length);
+         return abyte2;
+      } else if (i > abyte.length) {
+         byte[] abyte4 = new byte[i];
+         boolean flag1 = true;
+         byte[] abyte1 = abyte4;
+         System.arraycopy(abyte, 0, abyte1, abyte1.length - abyte.length, abyte.length);
+         return abyte1;
+      } else {
+         return abyte;
+      }
+   }
 
-    public int cfr_renamed_9157(sprgxh arg0) {
-        return (arg0.cfr_renamed_1938() + 7) / 8;
-    }
+   public int spr_u254B__u2500_/* $VF was: spr╋─ */(sprgxh sprgxh) {
+      return (sprgxh.spr_u2588_/* $VF was: spr█ */() + 7) / 8;
+   }
 }
-

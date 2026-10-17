@@ -1,52 +1,48 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprmf;
-import com.spire.presentation.packages.sprpjd;
-import com.spire.presentation.packages.sprwmq;
 import java.security.SecureRandom;
 
-public class sprlfd
-implements sprmf {
-    @Override
-    public String cfr_renamed_3389() {
-        return sprwmq.cfr_renamed_9("QpF");
-    }
+public class sprlfd implements sprmf {
+   @Override
+   public String spr_u2544_/* $VF was: spr╄ */() {
+      return sprwmq.spr_u2156__u201C_/* $VF was: spr⅖“ */("QpF");
+   }
 
-    @Override
-    public int cfr_renamed_3236(byte[] arg0) throws sprpjd {
-        int n;
-        byte by = arg0[arg0.length - 1];
-        int n2 = n = arg0.length - 1;
-        while (n2 > 0 && arg0[n - 1] == by) {
-            n2 = --n;
-        }
-        return arg0.length - n;
-    }
+   @Override
+   public int spr_u2581_/* $VF was: spr▁ */(byte[] abyte) throws sprpjd {
+      byte b0 = abyte[abyte.length - 1];
+      int i;
+      int j = i = abyte.length - 1;
 
-    @Override
-    public void cfr_renamed_3251(SecureRandom arg0) throws IllegalArgumentException {
-    }
+      while (j > 0 && abyte[i - 1] == b0) {
+         j = --i;
+      }
 
-    @Override
-    public int cfr_renamed_3210(byte[] arg0, int arg1) {
-        int n;
-        byte by;
-        int n2 = arg0.length - arg1;
-        if (arg1 > 0) {
-            by = (byte)((arg0[arg1 - 1] & 1) == 0 ? 255 : 0);
-            n = arg1;
-        } else {
-            by = (byte)((arg0[arg0.length - 1] & 1) == 0 ? 255 : 0);
-            n = arg1;
-        }
-        while (n < arg0.length) {
-            arg0[arg1++] = by;
-            n = arg1;
-        }
-        return n2;
-    }
+      return abyte.length - i;
+   }
+
+   @Override
+   public void spr_u2578_/* $VF was: spr╸ */(SecureRandom securerandom) throws IllegalArgumentException {
+   }
+
+   @Override
+   public int spr_u253B__uFEFF__u2014_/* $VF was: spr┻﻿— */(byte[] abyte, int i) {
+      int j = abyte.length - i;
+      byte b0;
+      int k;
+      if (i > 0) {
+         b0 = (byte)((abyte[i - 1] & 1) == 0 ? 255 : 0);
+         k = i;
+      } else {
+         b0 = (byte)((abyte[abyte.length - 1] & 1) == 0 ? 255 : 0);
+         k = i;
+      }
+
+      while (k < abyte.length) {
+         abyte[i++] = b0;
+         k = i;
+      }
+
+      return j;
+   }
 }
-

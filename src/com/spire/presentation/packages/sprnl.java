@@ -1,9 +1,6 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
+/** @deprecated */
 public interface sprnl {
-    public byte[] cfr_renamed_954();
+   byte[] spr_u21C7_/* $VF was: spr⇇ */();
 }
-

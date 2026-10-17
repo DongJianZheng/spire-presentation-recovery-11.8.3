@@ -1,47 +1,29 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprgdo;
-import com.spire.presentation.packages.sprgon;
-import com.spire.presentation.packages.sprnuia;
-import com.spire.presentation.packages.sproxn;
-import com.spire.presentation.packages.sprrvn;
-import com.spire.presentation.packages.sprtea;
-import com.spire.presentation.packages.spryjn;
-
 @sprtea
-public class sprwyn
-extends sprrvn {
-    private String cfr_renamed_4;
+public class sprwyn extends sprrvn {
+   private String spr_u2031_;
 
-    @Override
-    @sprtea
-    public String cfr_renamed_14869() {
-        return sprgon.cfr_renamed_9("|;<\u0013';:\u00116N");
-    }
+   @sprtea
+   @Override
+   public String spr_u2157__u250C_/* $VF was: spr⅗┌ */() {
+      return sprgon.spr_u2156__u201C_/* $VF was: spr⅖“ */("|;<\u0013';:\u00116N");
+   }
 
-    @Override
-    @sprtea
-    public void cfr_renamed_14404(spryjn arg0) {
-        arg0.cfr_renamed_14057(sprnuia.cfr_renamed_9("8dbUcNgR"), this.cfr_renamed_4);
-    }
+   @sprtea
+   @Override
+   public void spr_u2476__u250C_/* $VF was: spr⑶┌ */(spryjn spryjn) {
+      spryjn.spr_u2544__u250A_/* $VF was: spr╄┊ */(sprnuia.spr_u2156__u201C_/* $VF was: spr⅖“ */("8dbUcNgR"), this.spr_u2031_);
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    @sprtea
-    public sprwyn(sprgdo sprgdo2, String string, sproxn sproxn2) {
-        super((sprgdo)arg0, (sproxn)arg2);
-        void arg2;
-        void arg0;
-        this.cfr_renamed_4 = string;
-    }
+   @sprtea
+   public sprwyn(sprgdo sprgdo, String s, sproxn sproxn) {
+      super(sprgdo, sproxn);
+      this.spr_u2031_ = s;
+   }
 
-    @Override
-    public void cfr_renamed_14407() {
-        this.cfr_renamed_13411().cfr_renamed_13227(this.cfr_renamed_14060());
-    }
+   @Override
+   public void spr_u2516__u250C_/* $VF was: spr┖┌ */() {
+      this.spr_u06E9__u2508_/* $VF was: spr۩┈ */().spr_u2512__u250A_/* $VF was: spr┒┊ */(this.spr_u251A__u250B_/* $VF was: spr┚┋ */());
+   }
 }
-

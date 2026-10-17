@@ -1,53 +1,50 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.spraed;
-import com.spire.presentation.packages.sprisc;
-import com.spire.presentation.packages.sprixz;
-import com.spire.presentation.packages.sprmtc;
-import com.spire.presentation.packages.sprt;
-import com.spire.presentation.packages.sprucaa;
 import java.math.BigInteger;
 import java.security.SecureRandom;
 
 public class sprmfd {
-    private static BigInteger cfr_renamed_1 = BigInteger.valueOf(0L);
-    private SecureRandom cfr_renamed_2;
-    private static BigInteger cfr_renamed_3 = BigInteger.valueOf(1L);
-    private sprmtc cfr_renamed_4;
+   private static BigInteger spr_u2026_ = BigInteger.valueOf(0L);
+   private SecureRandom spr_u203C_;
+   private static BigInteger spr_u201D_ = BigInteger.valueOf(1L);
+   private sprmtc spr_u2031_;
 
-    public BigInteger cfr_renamed_3502() {
-        BigInteger bigInteger;
-        BigInteger bigInteger2;
-        if (this.cfr_renamed_4 == null) {
-            throw new IllegalStateException(sprixz.cfr_renamed_9("EuLuPqV\u007fP0L\u007fV0K~KdKqNyQuF"));
-        }
-        BigInteger bigInteger3 = this.cfr_renamed_4.cfr_renamed_2295();
-        int n = bigInteger3.bitLength() - 1;
-        do {
-            bigInteger2 = new BigInteger(n, this.cfr_renamed_2);
-            bigInteger = bigInteger2.gcd(bigInteger3);
-        } while (bigInteger2.equals(cfr_renamed_1) || bigInteger2.equals(cfr_renamed_3) || !bigInteger.equals(cfr_renamed_3));
-        return bigInteger2;
-    }
+   public BigInteger spr_u2588__uFE3B_/* $VF was: spr█︻ */() {
+      if (this.spr_u2031_ == null) {
+         throw new IllegalStateException(sprixz.spr_u2156__u201C_/* $VF was: spr⅖“ */("EuLuPqV\u007fP0L\u007fV0K~KdKqNyQuF"));
+      }
 
-    public void cfr_renamed_1524(sprt arg0) {
-        sprmfd sprmfd2;
-        if (arg0 instanceof spraed) {
-            spraed spraed2 = (spraed)arg0;
-            this.cfr_renamed_4 = (sprmtc)spraed2.cfr_renamed_284();
-            sprmfd2 = this;
-            this.cfr_renamed_2 = spraed2.cfr_renamed_1295();
-        } else {
-            this.cfr_renamed_4 = (sprmtc)arg0;
-            sprmfd2 = this;
-            this.cfr_renamed_2 = new SecureRandom();
-        }
-        if (sprmfd2.cfr_renamed_4 instanceof sprisc) {
-            throw new IllegalArgumentException(sprucaa.cfr_renamed_9("S\u0000Z\u0000F\u0004@\nFEF\u0000E\u0010]\u0017Q\u0016\u00147g$\u0014\u0015A\u0007X\fWE_\u0000M"));
-        }
-    }
+      BigInteger biginteger;
+      int i = (biginteger = this.spr_u2031_.spr_u2542__uFE3B_/* $VF was: spr╂︻ */()).bitLength() - 1;
+
+      BigInteger biginteger1;
+      BigInteger biginteger2;
+      BigInteger biginteger3;
+      do {
+         biginteger3 = biginteger1 = new BigInteger(i, this.spr_u203C_);
+         biginteger2 = biginteger3.gcd(biginteger);
+      } while (biginteger3.equals(spr_u2026_) || biginteger1.equals(spr_u201D_) || !biginteger2.equals(spr_u201D_));
+
+      return biginteger1;
+   }
+
+   public void spr_u25A2__uFEFF__u2014_/* $VF was: spr▢﻿— */(sprt sprt) {
+      sprmfd sprmfd;
+      if (sprt instanceof spraed) {
+         spraed spraed = (spraed)sprt;
+         this.spr_u2031_ = (sprmtc)spraed.spr_u25D1_/* $VF was: spr◑ */();
+         sprmfd = this;
+         this.spr_u203C_ = spraed.spr_u257D__u2046_/* $VF was: spr╽⁆ */();
+      } else {
+         this.spr_u2031_ = (sprmtc)sprt;
+         sprmfd = this;
+         this.spr_u203C_ = new SecureRandom();
+      }
+
+      if (sprmfd.spr_u2031_ instanceof sprisc) {
+         throw new IllegalArgumentException(
+            sprucaa.spr_u2156__u201C_/* $VF was: spr⅖“ */("S\u0000Z\u0000F\u0004@\nFEF\u0000E\u0010]\u0017Q\u0016\u00147g$\u0014\u0015A\u0007X\fWE_\u0000M")
+         );
+      }
+   }
 }
-

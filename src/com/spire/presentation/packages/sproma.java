@@ -1,46 +1,33 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
 import java.security.spec.KeySpec;
 
-public class sproma
-implements KeySpec {
-    private int cfr_renamed_1;
-    private short[][] cfr_renamed_2;
-    private short[] cfr_renamed_3;
-    private short[][] cfr_renamed_4;
+public class sproma implements KeySpec {
+   private int spr_u2026_;
+   private short[][] spr_u203C_;
+   private short[] spr_u201D_;
+   private short[][] spr_u2031_;
 
-    public int cfr_renamed_1130() {
-        return this.cfr_renamed_1;
-    }
+   public int spr_u258D__u2046_/* $VF was: spr▍⁆ */() {
+      return this.spr_u2026_;
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sproma(int n, short[][] sArray, short[][] sArray2, short[] sArray3) {
-        void arg2;
-        void arg1;
-        void arg0;
-        sproma sproma2 = this;
-        sproma sproma3 = this;
-        sproma3.cfr_renamed_1 = arg0;
-        sproma3.cfr_renamed_2 = arg1;
-        sproma2.cfr_renamed_4 = arg2;
-        sproma2.cfr_renamed_3 = sArray3;
-    }
+   public sproma(int i, short[][] ashort, short[][] ashort1, short[] ashort2) {
+      this.spr_u2026_ = i;
+      this.spr_u203C_ = ashort;
+      this.spr_u2031_ = ashort1;
+      this.spr_u201D_ = ashort2;
+   }
 
-    public short[][] cfr_renamed_1131() {
-        return this.cfr_renamed_4;
-    }
+   public short[][] spr_u258E__u2046_/* $VF was: spr▎⁆ */() {
+      return this.spr_u2031_;
+   }
 
-    public short[][] cfr_renamed_1132() {
-        return this.cfr_renamed_2;
-    }
+   public short[][] spr_u257E__u2046_/* $VF was: spr╾⁆ */() {
+      return this.spr_u203C_;
+   }
 
-    public short[] cfr_renamed_1133() {
-        return this.cfr_renamed_3;
-    }
+   public short[] spr_u233E__u2042_/* $VF was: spr⌾⁂ */() {
+      return this.spr_u201D_;
+   }
 }
-

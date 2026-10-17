@@ -1,7 +1,5 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
+
 
 import com.spire.presentation.packages.sprcbaa;
 import com.spire.presentation.packages.sprchl;
@@ -18,14 +16,45 @@ import java.util.Iterator;
 import java.util.TreeSet;
 
 public class sprsgh {
-    public static void cfr_renamed_8666(sprgxh arg0) {
-        if (!sprmvh.cfr_renamed_8665(arg0)) {
-            throw new IllegalArgumentException(sprcbaa.cfr_renamed_9("Q\u007fpz\"arzkcktczkal.m`nw\"jghk`gj\"atkp.afc|cmvkpgqzkm/<\"hkknjq"));
+   public static void spr_u322C__u20DD__u2339_/* $VF was: spr㈬⃝⌹ */(sprgxh sprgxh) {
+      if (!sprmvh.spr_u2540__u233B_/* $VF was: spr╀⌻ */(sprgxh)) {
+         throw new IllegalArgumentException(sprcbaa.spr_u2156__u201C_/* $VF was: spr⅖“ */("Q\u007fpz\"arzkcktczkal.m`nw\"jghk`gj\"atkp.afc|cmvkpgqzkm/<\"hkknjq"));
+      }
+
+      spr_u251B__u233A_/* $VF was: spr┛⌺ */(sprgxh);
+   }
+
+   public static void main(String[] astring) {
+      TreeSet treeset;
+      (treeset = new TreeSet(spr_uFE34__u233A_/* $VF was: spr︴⌺ */(sprnhm.spr_u2542__u2019_/* $VF was: spr╂’ */())))
+         .addAll(spr_uFE34__u233A_/* $VF was: spr︴⌺ */(sprchl.spr_u2542__u2019_/* $VF was: spr╂’ */()));
+      Iterator iterator = treeset.iterator();
+
+      while (iterator.hasNext()) {
+         String s;
+         sprzkl sprzkl;
+         if ((sprzkl = sprchl.spr_u2544__u2449_/* $VF was: spr╄⑉ */(s = (String)iterator.next())) == null) {
+            sprzkl = sprnhm.spr_u2544__u2449_/* $VF was: spr╄⑉ */(s);
+         }
+
+         sprgxh sprgxh;
+         if (sprzkl != null && sprmvh.spr_u2540__u233B_/* $VF was: spr╀⌻ */(sprgxh = sprzkl.spr_u00AC__u203C_/* $VF was: spr¬‼ */())) {
+            System.out.print(new StringBuilder().insert(0, s).append(":").toString());
+            spr_u251B__u233A_/* $VF was: spr┛⌺ */(sprgxh);
+         }
+      }
+   }
+
+   private static /* synthetic */ void spr_u251B__u233A_(sprgxh arg0) {
+        sprlsh sprlsh2 = arg0.spr_u2158__u2042_(BigInteger.valueOf(2L));
+        sprlsh sprlsh3 = sprlsh2.spr_u2505__u203C_();
+        System.out.println(sprlsh3.spr_u2158__u203C_().toString(16).toUpperCase());
+        if (!sprlsh3.spr_u2584__u2021_().equals(sprlsh2)) {
+            throw new IllegalStateException(sprtny.spr_u2156__u201C_((String)"Jfq\u007fh\u007f\u007fsa;vgwb%edxlb|6f~`un6cwlz`r"));
         }
-        sprsgh.cfr_renamed_8667(arg0);
     }
 
-    private static /* synthetic */ ArrayList cfr_renamed_8661(Enumeration arg0) {
+   private static /* synthetic */ ArrayList spr_uFE34__u233A_(Enumeration arg0) {
         ArrayList arrayList = new ArrayList();
         Enumeration enumeration = arg0;
         while (enumeration.hasMoreElements()) {
@@ -35,31 +64,4 @@ public class sprsgh {
         }
         return arrayList;
     }
-
-    public static void main(String[] arg0) {
-        TreeSet treeSet = new TreeSet(sprsgh.cfr_renamed_8661(sprnhm.cfr_renamed_289()));
-        treeSet.addAll(sprsgh.cfr_renamed_8661(sprchl.cfr_renamed_289()));
-        Iterator iterator = treeSet.iterator();
-        while (iterator.hasNext()) {
-            sprgxh sprgxh2;
-            String string = (String)iterator.next();
-            sprzkl sprzkl2 = sprchl.cfr_renamed_8048(string);
-            if (sprzkl2 == null) {
-                sprzkl2 = sprnhm.cfr_renamed_8048(string);
-            }
-            if (sprzkl2 == null || !sprmvh.cfr_renamed_8665(sprgxh2 = sprzkl2.cfr_renamed_1769())) continue;
-            System.out.print(new StringBuilder().insert(0, string).append(":").toString());
-            sprsgh.cfr_renamed_8667(sprgxh2);
-        }
-    }
-
-    private static /* synthetic */ void cfr_renamed_8667(sprgxh arg0) {
-        sprlsh sprlsh2 = arg0.cfr_renamed_1652(BigInteger.valueOf(2L));
-        sprlsh sprlsh3 = sprlsh2.cfr_renamed_1817();
-        System.out.println(sprlsh3.cfr_renamed_1779().toString(16).toUpperCase());
-        if (!sprlsh3.cfr_renamed_1048().equals(sprlsh2)) {
-            throw new IllegalStateException(sprtny.cfr_renamed_9("Jfq\u007fh\u007f\u007fsa;vgwb%edxlb|6f~`un6cwlz`r"));
-        }
-    }
 }
-

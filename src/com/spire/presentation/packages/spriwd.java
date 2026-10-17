@@ -1,7 +1,5 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
+
 
 import com.spire.presentation.packages.sprbsa;
 import com.spire.presentation.packages.sprcge;
@@ -16,56 +14,43 @@ import com.spire.presentation.packages.sprzod;
 import java.io.ByteArrayInputStream;
 import java.io.IOException;
 import java.io.InputStream;
-
 public class spriwd {
-    private sprkte cfr_renamed_3;
-    private spron cfr_renamed_4;
+   private sprkte spr_u201D_;
+   private spron spr_u2031_;
 
-    /*
-     * WARNING - Removed back jump from a try to a catch block - possible behaviour change.
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    private /* synthetic */ byte[] cfr_renamed_4355(spred arg0) throws sprzod {
-        if (this.cfr_renamed_3.cfr_renamed_4356() != null) {
+   public char[] spr_u2502__u21AE_/* $VF was: spr│↮ */(spred spred) throws sprzod {
+      return sprywa.spr_u2102__u201D_/* $VF was: sprℂ” */(this.spr_u2519__u21AE_/* $VF was: spr┙↮ */(spred)).toCharArray();
+   }
+
+   public spriwd(sprkte sprkte, spron spron) {
+      this.spr_u201D_ = sprkte;
+      this.spr_u2031_ = spron;
+   }
+
+   public spriwd(sprkte sprkte) {
+      this.spr_u201D_ = sprkte;
+   }
+
+   public sprcyd spr_u2510__u21AE_/* $VF was: spr┐↮ */(spred spred) throws sprzod {
+      return new sprcyd(sprcge.spr_u2531__u201C_/* $VF was: spr┱“ */(this.spr_u2519__u21AE_/* $VF was: spr┙↮ */(spred)));
+   }
+
+   private /* synthetic */ byte[] spr_u2519__u21AE_(spred arg0) throws sprzod {
+        if (this.spr_u201D_.spr_u2030__u222B_() != null) {
             throw new UnsupportedOperationException();
         }
-        if (this.cfr_renamed_3.cfr_renamed_4357() != null) {
+        if (this.spr_u201D_.spr_u25CD__u21C6_() != null) {
             throw new UnsupportedOperationException();
         }
-        sprfa sprfa2 = arg0.cfr_renamed_3245(this.cfr_renamed_3.cfr_renamed_4358(), this.cfr_renamed_3.cfr_renamed_4359(), this.cfr_renamed_3.cfr_renamed_4360().cfr_renamed_81());
-        InputStream inputStream = sprfa2.cfr_renamed_1447(new ByteArrayInputStream(this.cfr_renamed_3.cfr_renamed_4361().cfr_renamed_81()));
+        sprfa sprfa2 = arg0.spr_u222B__uFEFF__u2014_(this.spr_u201D_.spr_u322D__u20DF__u222B_(), this.spr_u201D_.spr_u2524__u222B_(), this.spr_u201D_.spr_u00B6__u222B_().spr_u00A7__u00AC_());
+        InputStream inputStream = sprfa2.spr_u2508_((InputStream)new ByteArrayInputStream(this.spr_u201D_.spr_u2153__u222B_().spr_u00A7__u00AC_()));
         try {
-            byte[] byArray = sprbsa.cfr_renamed_471(inputStream);
-            if (this.cfr_renamed_4 == null) return byArray;
-            return this.cfr_renamed_4.cfr_renamed_4362(byArray);
+            byte[] byArray = sprbsa.spr_u203C__u201D_((InputStream)inputStream);
+            if (this.spr_u2031_ == null) return byArray;
+            return this.spr_u2031_.spr_u25A7__uFEFF__u2014_(byArray);
         }
         catch (IOException iOException) {
-            throw new sprzod(new StringBuilder().insert(0, sprrsq.cfr_renamed_9("\u0014u9z8`wd6f$qwp2w%m'`2pwp6`6.w")).append(iOException.getMessage()).toString(), iOException);
+            throw new sprzod(new StringBuilder().insert(0, sprrsq.spr_u2156__u201C_((String)"\u0014u9z8`wd6f$qwp2w%m'`2pwp6`6.w")).append(iOException.getMessage()).toString(), (Throwable)iOException);
         }
     }
-
-    public char[] cfr_renamed_4363(spred arg0) throws sprzod {
-        return sprywa.cfr_renamed_427(this.cfr_renamed_4355(arg0)).toCharArray();
-    }
-
-    /*
-     * WARNING - void declaration
-     */
-    public spriwd(sprkte sprkte2, spron spron2) {
-        void arg0;
-        spriwd spriwd2 = this;
-        spriwd2.cfr_renamed_3 = arg0;
-        spriwd2.cfr_renamed_4 = spron2;
-    }
-
-    public spriwd(sprkte sprkte2) {
-        this.cfr_renamed_3 = sprkte2;
-    }
-
-    public sprcyd cfr_renamed_4364(spred arg0) throws sprzod {
-        return new sprcyd(sprcge.cfr_renamed_23(this.cfr_renamed_4355(arg0)));
-    }
 }
-

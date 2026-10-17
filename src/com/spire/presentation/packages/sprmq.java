@@ -1,26 +1,19 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprddm;
-import com.spire.presentation.packages.sprlem;
-import com.spire.presentation.packages.spryhk;
 import java.io.OutputStream;
 
 public interface sprmq {
-    public sprlem cfr_renamed_9515();
+   sprlem spr_u257D__u2013_/* $VF was: spr╽– */();
 
-    public byte[] cfr_renamed_79();
+   byte[] spr_u2046_/* $VF was: spr⁆ */();
 
-    public boolean cfr_renamed_9516();
+   boolean spr_u2159__uFEFF__u2014_/* $VF was: spr⅙﻿— */();
 
-    public byte[] cfr_renamed_9517();
+   byte[] spr_u2022__u2013_/* $VF was: spr•– */();
 
-    public sprddm cfr_renamed_410();
+   sprddm spr_u2555__u2013_/* $VF was: spr╕– */();
 
-    public OutputStream cfr_renamed_470();
+   OutputStream spr_u233C_/* $VF was: spr⌼ */();
 
-    public spryhk cfr_renamed_614();
+   spryhk spr_u2514_/* $VF was: spr└ */();
 }
-

@@ -1,19 +1,10 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
-
-import com.spire.presentation.packages.spriy;
-import com.spire.presentation.packages.sprmx;
-import com.spire.presentation.packages.sprtea;
-import com.spire.presentation.packages.spryr;
 
 @sprtea
 public interface sprcx {
-    public sprmx cfr_renamed_16778();
+   sprmx spr_u2541__u00AC_/* $VF was: spr╁¬ */();
 
-    public spriy cfr_renamed_13400();
+   spriy spr_u244A__u00A9_/* $VF was: spr⑊© */();
 
-    public spryr cfr_renamed_16777();
+   spryr spr_u2529__u00AC_/* $VF was: spr┩¬ */();
 }
-

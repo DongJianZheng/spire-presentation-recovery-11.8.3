@@ -1,48 +1,33 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprcen;
-import com.spire.presentation.packages.sprfvg;
-import com.spire.presentation.packages.sproug;
-import com.spire.presentation.packages.sproze;
-import com.spire.presentation.packages.sprqqe;
-import com.spire.presentation.packages.sprrvm;
-import com.spire.presentation.packages.sprszm;
-import com.spire.presentation.packages.sprxgf;
+public class sprrhg extends sprqqe {
+   private byte[] spr_u2031_;
 
-public class sprrhg
-extends sprqqe {
-    private byte[] cfr_renamed_4;
+   public static sprrhg spr_u2531__u201C_/* $VF was: spr┱“ */(Object object) {
+      if (object instanceof sprrhg) {
+         return (sprrhg)object;
+      } else {
+         return object != null ? new sprrhg(sprszm.spr_u2531__u201C_/* $VF was: spr┱“ */(object)) : null;
+      }
+   }
 
-    public static sprrhg cfr_renamed_23(Object arg0) {
-        if (arg0 instanceof sprrhg) {
-            return (sprrhg)arg0;
-        }
-        if (arg0 != null) {
-            return new sprrhg(sprszm.cfr_renamed_23(arg0));
-        }
-        return null;
-    }
+   public sprrhg(byte[] abyte) {
+      this.spr_u2031_ = abyte;
+   }
 
-    public sprrhg(byte[] byArray) {
-        this.cfr_renamed_4 = byArray;
-    }
+   public byte[] spr_u2507__u2046_/* $VF was: spr┇⁆ */() {
+      return this.spr_u2031_;
+   }
 
-    public byte[] cfr_renamed_1153() {
-        return this.cfr_renamed_4;
-    }
+   @Override
+   public sprxgf spr_u201C_/* $VF was: spr“ */() {
+      sprrvm sprrvm = new sprrvm();
+      sprrvm.spr_u2153__u2502_/* $VF was: spr⅓│ */(new sprfvg(this.spr_u2031_));
+      return new sprcen(sprrvm);
+   }
 
-    @Override
-    public sprxgf cfr_renamed_119() {
-        sprrvm sprrvm2 = new sprrvm();
-        sprrvm2.cfr_renamed_5004(new sprfvg(this.cfr_renamed_4));
-        return new sprcen(sprrvm2);
-    }
-
-    public sprrhg(sprszm sprszm2) {
-        this.cfr_renamed_4 = sproze.cfr_renamed_158(sproug.cfr_renamed_23(sprszm2.cfr_renamed_85(0)).cfr_renamed_186());
-    }
+   /** @deprecated */
+   public sprrhg(sprszm sprszm) {
+      this.spr_u2031_ = sproze.spr_u2592__u201D_/* $VF was: spr▒” */(sproug.spr_u2531__u201C_/* $VF was: spr┱“ */(sprszm.spr_u2026__u222B_/* $VF was: spr…∫ */(0)).spr_u222D__u21C6_/* $VF was: spr∭⇆ */());
+   }
 }
-

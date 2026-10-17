@@ -1,65 +1,44 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprbpm;
-import com.spire.presentation.packages.sprddm;
-import com.spire.presentation.packages.sprdl;
-import com.spire.presentation.packages.sprekm;
-import com.spire.presentation.packages.spreul;
-import com.spire.presentation.packages.sprfvg;
-import com.spire.presentation.packages.sprfz;
-import com.spire.presentation.packages.spriom;
-import com.spire.presentation.packages.sprkum;
-import com.spire.presentation.packages.sprlem;
-import com.spire.presentation.packages.sprlyl;
-import com.spire.presentation.packages.sprnfg;
-import com.spire.presentation.packages.sprnlm;
-import com.spire.presentation.packages.sprpen;
-import com.spire.presentation.packages.sprqo;
-import com.spire.presentation.packages.sprszm;
-import com.spire.presentation.packages.sprvhm;
+public abstract class sprwkl implements sprfz {
+   private sprvhm spr_u203C_;
+   private sprlem spr_u201D_;
+   private sprlem spr_u2031_;
 
-public abstract class sprwkl
-implements sprfz {
-    private sprvhm cfr_renamed_2;
-    private sprlem cfr_renamed_3;
-    private sprlem cfr_renamed_4;
+      public sprwkl(com.spire.presentation.packages.sprlem arg0, com.spire.presentation.packages.sprvhm arg1, com.spire.presentation.packages.sprlem arg2) {
+      super();
+      this.spr_u203C_ = arg1;
+      this.spr_u201D_ = arg0;
+      this.spr_u2031_ = arg2;
+      return;
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprwkl(sprlem sprlem2, sprvhm sprvhm2, sprlem sprlem3) {
-        void arg0;
-        void arg1;
-        sprwkl sprwkl2 = this;
-        this.cfr_renamed_2 = arg1;
-        sprwkl2.cfr_renamed_3 = arg0;
-        sprwkl2.cfr_renamed_4 = sprlem3;
-    }
 
-    @Override
-    public sprbpm cfr_renamed_10668(sprnfg arg0) throws sprlyl {
-        sprwkl sprwkl2 = this;
-        sprkum sprkum2 = new sprkum(sprwkl2.cfr_renamed_10685(sprwkl2.cfr_renamed_2));
-        sprddm sprddm2 = spreul.cfr_renamed_9390(this.cfr_renamed_4.cfr_renamed_19()) || this.cfr_renamed_4.cfr_renamed_5078(sprdl.cfr_renamed_1435) ? new sprddm(this.cfr_renamed_4, sprpen.cfr_renamed_4) : (spreul.cfr_renamed_7452(this.cfr_renamed_3) ? new sprddm(this.cfr_renamed_4, new sprekm(sprqo.cfr_renamed_145)) : new sprddm(this.cfr_renamed_4));
-        sprddm sprddm3 = new sprddm(this.cfr_renamed_3, sprddm2);
-        sprwkl sprwkl3 = this;
-        sprszm sprszm2 = sprwkl3.cfr_renamed_10686(sprddm3, sprddm2, arg0);
-        byte[] byArray = sprwkl3.cfr_renamed_10687(sprddm3);
-        if (byArray != null) {
-            return new sprbpm(new sprnlm(sprkum2, new sprfvg(byArray), sprddm3, sprszm2));
-        }
-        return new sprbpm(new sprnlm(sprkum2, null, sprddm3, sprszm2));
-    }
+   @Override
+   public sprbpm spr_u233A__u2013_/* $VF was: spr⌺– */(sprnfg sprnfg) throws sprlyl {
+      sprkum sprkum = new sprkum(this.spr_u2157__u244A_/* $VF was: spr⅗⑊ */(this.spr_u203C_));
+      sprddm sprddmx;
+      if (spreul.spr_u322B__u20E1__u233E_/* $VF was: spr㈫⃡⌾ */(this.spr_u2031_.spr_u2539__u2018_/* $VF was: spr┹‘ */()) || this.spr_u2031_.spr_u2327__u222E_/* $VF was: spr⌧∮ */(sprdl.spr_u2519_)) {
+         sprddmx = new sprddm(this.spr_u2031_, sprpen.spr_u2031_);
+      } else if (spreul.spr_u3181__u2327_/* $VF was: sprㆁ⌧ */(this.spr_u201D_)) {
+         sprddmx = new sprddm(this.spr_u2031_, new sprekm(sprqo.spr_uFEFF__u2014_));
+      } else {
+         sprddmx = new sprddm(this.spr_u2031_);
+      }
 
-    public spriom cfr_renamed_10685(sprvhm arg0) {
-        return new spriom(arg0.cfr_renamed_593(), arg0.cfr_renamed_2314().cfr_renamed_81());
-    }
+      sprddm sprddmx__local26_14 = new sprddm(this.spr_u201D_, sprddmx);
+      sprszm sprszm = this.spr_u2589__u244A_/* $VF was: spr▉⑊ */(sprddmx__local26_14, sprddmx__local26_14, sprnfg);
+      byte[] abyte;
+      return (abyte = this.spr_u232D__u246B_/* $VF was: spr⌭⑫ */(sprddmx__local26_14)) != null
+         ? new sprbpm(new sprnlm(sprkum, new sprfvg(abyte), sprddmx__local26_14, sprszm))
+         : new sprbpm(new sprnlm(sprkum, null, sprddmx__local26_14, sprszm));
+   }
 
-    public abstract sprszm cfr_renamed_10686(sprddm var1, sprddm var2, sprnfg var3) throws sprlyl;
+   public spriom spr_u2157__u244A_/* $VF was: spr⅗⑊ */(sprvhm sprvhm) {
+      return new spriom(sprvhm.spr_u250F_/* $VF was: spr┏ */(), sprvhm.spr_u2153__u21A0_/* $VF was: spr⅓↠ */().spr_u00A7__u00AC_/* $VF was: spr§¬ */());
+   }
 
-    public abstract byte[] cfr_renamed_10687(sprddm var1) throws sprlyl;
+   public abstract sprszm spr_u2589__u244A_/* $VF was: spr▉⑊ */(sprddm sprddm, sprddm sprddm2, sprnfg sprnfg) throws sprlyl;
+
+   public abstract byte[] spr_u232D__u246B_/* $VF was: spr⌭⑫ */(sprddm sprddm) throws sprlyl;
 }
-

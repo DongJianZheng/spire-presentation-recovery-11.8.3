@@ -1,0 +1,9 @@
+{
+  "status": "PASS_BOUNDED_DEFAULT_TIFF",
+  "sourceRun": "canonical3624JAR-source3616",
+  "exit": 0,
+  "stdout": "frame=0 width=960 height=720 changedPixels=0 originalArgbSha256=648a1d4735d08f71f49c0feb9dc670251759cfd1f9636f0a89e7a8d84297db72\nframe=1 width=960 height=720 changedPixels=0 originalArgbSha256=2a75be83614c9b86ba42d434af20ee1765719e0aa68998a22e543cb304c270fe\nframe=2 width=960 height=720 changedPixels=0 originalArgbSha256=c7f77c33466df19471a380dfb4fe292a7fa988650df6a44b057ec37f924a11ed\nPASS frames=3\n",
+  "stderr": "",
+  "decoder": "JDK26 independent ImageIO TIFF reader",
+  "scope": "All3rich TIFFframes independently decoded;exact ARGB"
+}

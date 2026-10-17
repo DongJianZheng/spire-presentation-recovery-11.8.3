@@ -1,53 +1,43 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprbbk;
-import com.spire.presentation.packages.sprgak;
-import com.spire.presentation.packages.spritj;
 import java.security.cert.CertPathParameters;
 import java.security.cert.X509Certificate;
-import java.util.Collections;
 import java.util.Set;
 
-public class sprivj
-implements CertPathParameters {
-    private final sprgak cfr_renamed_2;
-    private final Set<X509Certificate> cfr_renamed_3;
-    private final int cfr_renamed_4;
+public class sprivj implements CertPathParameters {
+   private final sprgak spr_u203C_;
+   private final Set<X509Certificate> spr_u201D_;
+   private final int spr_u2031_;
 
-    /*
-     * WARNING - void declaration
-     */
-    private /* synthetic */ sprivj(spritj spritj2) {
-        void arg0;
-        sprivj sprivj2 = this;
-        void v1 = arg0;
-        this.cfr_renamed_2 = spritj.cfr_renamed_9480((spritj)v1);
-        sprivj2.cfr_renamed_3 = Collections.unmodifiableSet(spritj.cfr_renamed_9481((spritj)v1));
-        sprivj2.cfr_renamed_4 = spritj.cfr_renamed_9482(spritj2);
-    }
+   public Set spr_u21A1__u201D_/* $VF was: spr↡” */() {
+      return this.spr_u201D_;
+   }
 
-    public /* synthetic */ sprivj(spritj arg0, sprbbk arg1) {
-        this(arg0);
-    }
+   public int spr_u2582__u201D_/* $VF was: spr▂” */() {
+      return this.spr_u2031_;
+   }
 
-    public Set cfr_renamed_399() {
-        return this.cfr_renamed_3;
-    }
+   @Override
+   public Object clone() {
+      return this;
+   }
 
-    public int cfr_renamed_401() {
-        return this.cfr_renamed_4;
-    }
+   public sprgak spr_u2022__u2440_/* $VF was: spr•⑀ */() {
+      return this.spr_u203C_;
+   }
 
-    @Override
-    public Object clone() {
-        return this;
-    }
+   private sprivj(com.spire.presentation.packages.spritj arg0) {
+      super();
+      com.spire.presentation.packages.sprgak recoveredValue0 = com.spire.presentation.packages.spritj.spr_u224B__u2444_((com.spire.presentation.packages.spritj)(arg0));
+      this.spr_u203C_ = recoveredValue0;
+      java.util.Set recoveredValue1 = com.spire.presentation.packages.spritj.spr_u2046__u2444_((com.spire.presentation.packages.spritj)(arg0));
+      java.util.Set recoveredValue2 = java.util.Collections.unmodifiableSet((java.util.Set)(recoveredValue1));
+      this.spr_u201D_ = recoveredValue2;
+      int recoveredValue3 = com.spire.presentation.packages.spritj.spr_u2154__u2440_((com.spire.presentation.packages.spritj)(arg0));
+      this.spr_u2031_ = recoveredValue3;
+   }
 
-    public sprgak cfr_renamed_9128() {
-        return this.cfr_renamed_2;
-    }
+   public sprivj(com.spire.presentation.packages.spritj arg0, com.spire.presentation.packages.sprbbk arg1) {
+      this((com.spire.presentation.packages.spritj)(arg0));
+   }
 }
-

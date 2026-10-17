@@ -1,24 +1,14 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprddm;
-import com.spire.presentation.packages.sprlyl;
-import com.spire.presentation.packages.sprlz;
-import com.spire.presentation.packages.sprmtl;
+public interface sprzq extends sprlz {
+   int spr_u201D_ = 0;
+   int spr_u2031_ = 1;
 
-public interface sprzq
-extends sprlz {
-    public static final int cfr_renamed_3 = 0;
-    public static final int cfr_renamed_4 = 1;
+   sprmtl spr_u253C__u2013_/* $VF was: spr┼– */(sprddm sprddm, sprddm sprddm2, byte[] abyte, byte[] abyte1) throws sprlyl;
 
-    public sprmtl cfr_renamed_10671(sprddm var1, sprddm var2, byte[] var3, byte[] var4) throws sprlyl;
+   int spr_u2031__uFEFF__u2014_/* $VF was: spr‱﻿— */();
 
-    public int cfr_renamed_3233();
+   byte[] spr_u2026__u00AC_/* $VF was: spr…¬ */(int i, sprddm sprddm, int j) throws sprlyl;
 
-    public byte[] cfr_renamed_10670(int var1, sprddm var2, int var3) throws sprlyl;
-
-    public char[] cfr_renamed_1601();
+   char[] spr_u2522_/* $VF was: spr┢ */();
 }
-

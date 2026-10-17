@@ -1,16 +1,9 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprbbd;
-import com.spire.presentation.packages.sprfrc;
-import com.spire.presentation.packages.sprsj;
 import java.io.IOException;
 
 public interface sproj {
-    public sprsj cfr_renamed_3039(sprfrc var1) throws IOException;
+   sprsj spr_u252D__uFEFF__u2014_/* $VF was: spr┭﻿— */(sprfrc sprfrc) throws IOException;
 
-    public void cfr_renamed_2422(sprbbd var1) throws IOException;
+   void spr_u25A9_/* $VF was: spr▩ */(sprbbd sprbbd) throws IOException;
 }
-

@@ -1,28 +1,21 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
-
-import com.spire.presentation.packages.sprtea;
-import com.spire.presentation.packages.sprtzja;
 
 @sprtea
 public class sprmqo {
-    private byte cfr_renamed_3;
-    private byte cfr_renamed_4;
+   private byte spr_u201D_;
+   private byte spr_u2031_;
 
-    public sprmqo(short s) {
-        byte[] byArray = sprtzja.cfr_renamed_12107(s);
-        this.cfr_renamed_3 = byArray[0];
-        this.cfr_renamed_4 = byArray[0];
-    }
+   public sprmqo(short i) {
+      byte[] abyte;
+      this.spr_u201D_ = (abyte = sprtzja.spr_u3180__u2446__uFEFF__u2014_/* $VF was: sprㆀ⑆﻿— */((short)i))[0];
+      this.spr_u2031_ = abyte[0];
+   }
 
-    public byte cfr_renamed_18612() {
-        return this.cfr_renamed_3;
-    }
+   public byte spr_u258B__u2524_/* $VF was: spr▋┤ */() {
+      return this.spr_u201D_;
+   }
 
-    public byte cfr_renamed_18613() {
-        return this.cfr_renamed_4;
-    }
+   public byte spr_u203C__u251D_/* $VF was: spr‼┝ */() {
+      return this.spr_u2031_;
+   }
 }
-

@@ -1,32 +1,22 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
 import java.security.PublicKey;
 import java.security.spec.AlgorithmParameterSpec;
 
-public class sprcii
-implements AlgorithmParameterSpec {
-    private final String cfr_renamed_3;
-    private final PublicKey cfr_renamed_4;
+public class sprcii implements AlgorithmParameterSpec {
+   private final String spr_u201D_;
+   private final PublicKey spr_u2031_;
 
-    public PublicKey cfr_renamed_1157() {
-        return this.cfr_renamed_4;
-    }
+   public PublicKey spr_u2157_/* $VF was: spr⅗ */() {
+      return this.spr_u2031_;
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprcii(PublicKey publicKey, String string) {
-        void arg0;
-        sprcii sprcii2 = this;
-        sprcii2.cfr_renamed_4 = arg0;
-        sprcii2.cfr_renamed_3 = string;
-    }
+   public sprcii(PublicKey publickey, String s) {
+      this.spr_u2031_ = publickey;
+      this.spr_u201D_ = s;
+   }
 
-    public String cfr_renamed_5666() {
-        return this.cfr_renamed_3;
-    }
+   public String spr_u2593__u233C_/* $VF was: spr▓⌼ */() {
+      return this.spr_u201D_;
+   }
 }
-

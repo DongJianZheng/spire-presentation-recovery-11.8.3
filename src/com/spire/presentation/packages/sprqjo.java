@@ -1,64 +1,43 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprnco;
-import com.spire.presentation.packages.sprrzn;
-import com.spire.presentation.packages.sprtea;
-import com.spire.presentation.packages.sprudda;
-import com.spire.presentation.packages.spryho;
-
 @sprtea
-public class sprqjo
-extends sprrzn {
-    @sprtea
-    public String cfr_renamed_13190() {
-        return this.cfr_renamed_15482("Name");
-    }
+public class sprqjo extends sprrzn {
+   @sprtea
+   public String spr_u2520__u2508_/* $VF was: spr┠┈ */() {
+      return this.spr_u215F__u2511_/* $VF was: spr⅟┑ */("Name");
+   }
 
-    @sprtea
-    public sprqjo cfr_renamed_15913(spryho arg0) {
-        sprqjo sprqjo2 = this;
-        sprqjo2.cfr_renamed_15555(arg0);
-        return sprqjo2;
-    }
+   @sprtea
+   public sprqjo spr_u2517__u2513_/* $VF was: spr┗┓ */(spryho spryho) {
+      this.spr_u2525__u250E_/* $VF was: spr┥┎ */(spryho);
+      return this;
+   }
 
-    @sprtea
-    public sprqjo cfr_renamed_15914(String arg0) {
-        sprqjo sprqjo2 = this;
-        sprqjo2.cfr_renamed_15480("Name", arg0);
-        return sprqjo2;
-    }
+   @sprtea
+   public sprqjo spr_u2556__u2513_/* $VF was: spr╖┓ */(String s) {
+      this.spr_u258E__u2511_/* $VF was: spr▎┑ */("Name", s);
+      return this;
+   }
 
-    @sprtea
-    public sprqjo(sprnco arg0) {
-        super(arg0);
-    }
+   @sprtea
+   public sprqjo(sprnco sprnco) {
+      super(sprnco);
+   }
 
-    @sprtea
-    public spryho cfr_renamed_15915() {
-        sprnco sprnco2 = this.cfr_renamed_15494(sprudda.cfr_renamed_9("\u0019J.["));
-        if (sprnco2 == null) {
-            return null;
-        }
-        return new spryho(sprnco2);
-    }
+   @sprtea
+   public spryho spr_u2587__u250F_/* $VF was: spr▇┏ */() {
+      sprnco sprnco;
+      return (sprnco = this.spr_u2022__u250E_/* $VF was: spr•┎ */(sprudda.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u0019J.["))) == null ? null : new spryho(sprnco);
+   }
 
-    @sprtea
-    public sprqjo() {
-        super("Bookmark");
-    }
+   @sprtea
+   public sprqjo() {
+      super("Bookmark");
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    @sprtea
-    public sprqjo(String string, spryho spryho2) {
-        void arg1;
-        sprqjo sprqjo2 = this;
-        sprqjo2();
-        sprqjo2.cfr_renamed_15914(string).cfr_renamed_15913((spryho)arg1);
-    }
+   @sprtea
+   public sprqjo(String s, spryho spryho) {
+      this();
+      this.spr_u2556__u2513_/* $VF was: spr╖┓ */(s).spr_u2517__u2513_/* $VF was: spr┗┓ */(spryho);
+   }
 }
-

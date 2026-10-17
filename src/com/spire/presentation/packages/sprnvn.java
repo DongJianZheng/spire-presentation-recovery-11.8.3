@@ -1,86 +1,81 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
-
-import com.spire.presentation.packages.sprpaba;
-import com.spire.presentation.packages.sprtea;
-import com.spire.presentation.packages.sprzeo;
 
 @sprtea
 public final class sprnvn {
-    public static final byte cfr_renamed_1 = 0;
-    public static final int cfr_renamed_2 = 3;
-    public static final byte cfr_renamed_3 = 2;
-    public static final byte cfr_renamed_4 = 1;
+   public static final byte spr_u2026_ = 0;
+   public static final int spr_u203C_ = 3;
+   public static final byte spr_u201D_ = 2;
+   public static final byte spr_u2031_ = 1;
 
-    public static String cfr_renamed_9(String string) {
-        String s;
-        int n = s.length();
-        int n2 = n - 1;
-        char[] cArray = new char[n];
-        int n3 = 3 ^ 5;
-        int n4 = n2;
-        int n5 = 2 << 3 ^ 2;
-        while (n4 >= 0) {
-            int n6 = n2--;
-            cArray[n6] = (char)(s.charAt(n6) ^ n5);
-            if (n2 < 0) break;
-            int n7 = n2--;
-            cArray[n7] = (char)(s.charAt(n7) ^ n3);
-            n4 = n2;
-        }
-        return new String(cArray);
-    }
+   public static String spr_u2156__u201C_/* $VF was: spr⅖“ */(String s) {
+      int k1 = 2 << 3 ^ 2;
+      int l1 = 3 ^ 5;
+      int i2 = s.length();
+      char[] achar1 = new char[i2];
+      boolean flag = true;
+      int j;
+      int l = j = i2 - 1;
+      char[] achar = achar1;
+      int k = l1;
+      byte b0 = 3;
+      int j1 = l;
+      int i = k1;
 
-    public static byte cfr_renamed_5644(String arg0) {
-        if (sprzeo.cfr_renamed_9("\u000f9(a\u001e").equals(arg0)) {
-            return 0;
-        }
-        if (sprpaba.cfr_renamed_9("B?ebS").equals(arg0)) {
-            return 1;
-        }
-        if (sprzeo.cfr_renamed_9("\u000f0(a\u001e").equals(arg0)) {
-            return 2;
-        }
-        throw new IllegalArgumentException(sprpaba.cfr_renamed_9("^I`IdPe\u0007HHgHycnW\u007fO+IjJn\t"));
-    }
+      while (j1 >= 0) {
+         k1 = j;
+         int i1 = s.charAt(j);
+         j--;
+         achar[k1] = (char)(i1 ^ i);
+         if (j < 0) {
+            break;
+         }
 
-    public static String cfr_renamed_12048(byte arg0) {
-        if (0 == arg0) {
-            return sprzeo.cfr_renamed_9("\u000f9(a\u001e");
-        }
-        if (1 == arg0) {
-            return sprpaba.cfr_renamed_9("B?ebS");
-        }
-        if (2 == arg0) {
-            return sprzeo.cfr_renamed_9("\u000f0(a\u001e");
-        }
-        return sprpaba.cfr_renamed_9("reLeH|I+ddKdUOB{Sc\u0007}FgRn\t");
-    }
+         i1 = j--;
+         achar[i1] = (char)(s.charAt(i1) ^ k);
+         j1 = j;
+      }
 
-    private /* synthetic */ sprnvn() {
-    }
+      return new String(achar);
+   }
 
-    public static String cfr_renamed_12049(byte arg0) {
-        if (0 == arg0) {
-            return sprzeo.cfr_renamed_9("\u000f9(a\u001e");
-        }
-        if (1 == arg0) {
-            return sprpaba.cfr_renamed_9("B?ebS");
-        }
-        if (2 == arg0) {
-            return sprzeo.cfr_renamed_9("\u000f0(a\u001e");
-        }
-        return sprpaba.cfr_renamed_9("reLeH|I+ddKdUOB{Sc\u0007}FgRn\t");
-    }
+   public static byte spr_u322B__u20E1__u222F_/* $VF was: spr㈫⃡∯ */(String s) {
+      if (sprzeo.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u000f9(a\u001e").equals(s)) {
+         return 0;
+      } else if (sprpaba.spr_u2156__u201C_/* $VF was: spr⅖“ */("B?ebS").equals(s)) {
+         return 1;
+      } else if (sprzeo.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u000f0(a\u001e").equals(s)) {
+         return 2;
+      } else {
+         throw new IllegalArgumentException(sprpaba.spr_u2156__u201C_/* $VF was: spr⅖“ */("^I`IdPe\u0007HHgHycnW\u007fO+IjJn\t"));
+      }
+   }
 
-    public static byte[] cfr_renamed_205() {
-        byte[] byArray = new byte[3];
-        byArray[0] = 0;
-        byArray[1] = 1;
-        byArray[2] = 2;
-        return byArray;
-    }
+   public static String spr_u2020__u2503_/* $VF was: spr†┃ */(byte i) {
+      if (0 == i) {
+         return sprzeo.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u000f9(a\u001e");
+      } else if (1 == i) {
+         return sprpaba.spr_u2156__u201C_/* $VF was: spr⅖“ */("B?ebS");
+      } else {
+         return 2 == i ? sprzeo.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u000f0(a\u001e") : sprpaba.spr_u2156__u201C_/* $VF was: spr⅖“ */("reLeH|I+ddKdUOB{Sc\u0007}FgRn\t");
+      }
+   }
+
+   public static String spr_uFE34__u2503_/* $VF was: spr︴┃ */(byte i) {
+      if (0 == i) {
+         return sprzeo.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u000f9(a\u001e");
+      } else if (1 == i) {
+         return sprpaba.spr_u2156__u201C_/* $VF was: spr⅖“ */("B?ebS");
+      } else {
+         return 2 == i ? sprzeo.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u000f0(a\u001e") : sprpaba.spr_u2156__u201C_/* $VF was: spr⅖“ */("reLeH|I+ddKdUOB{Sc\u0007}FgRn\t");
+      }
+   }
+
+   public static byte[] spr_u2551__u00AC_/* $VF was: spr║¬ */() {
+      byte[] abyte = new byte[3];
+      boolean flag = true;
+      abyte[0] = 0;
+      abyte[1] = 1;
+      abyte[2] = 2;
+      return abyte;
+   }
 }
-

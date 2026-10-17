@@ -1,36 +1,21 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprgrn;
-import com.spire.presentation.packages.sprkon;
-import com.spire.presentation.packages.sprtea;
-
 @sprtea
-public class sprjpn
-extends sprkon {
-    private int cfr_renamed_4;
+public class sprjpn extends sprkon {
+   private int spr_u2031_;
 
-    /*
-     * WARNING - void declaration
-     */
-    @Override
-    public void cfr_renamed_13928(sprgrn sprgrn2) {
-        void arg0;
-        sprjpn sprjpn2 = this;
-        void v1 = arg0;
-        v1.cfr_renamed_13926(this);
-        super.cfr_renamed_13928((sprgrn)arg0);
-        v1.cfr_renamed_13927(sprjpn2);
-    }
+   @Override
+   public void spr_u2547__u00AC_/* $VF was: spr╇¬ */(sprgrn sprgrn) {
+      sprgrn.spr_u251D__u250C_/* $VF was: spr┝┌ */(this);
+      super.spr_u2547__u00AC_/* $VF was: spr╇¬ */(sprgrn);
+      sprgrn.spr_u257F__u250C_/* $VF was: spr╿┌ */(this);
+   }
 
-    public sprjpn(int n) {
-        this.cfr_renamed_4 = n;
-    }
+   public sprjpn(int i) {
+      this.spr_u2031_ = i;
+   }
 
-    public int cfr_renamed_13931() {
-        return this.cfr_renamed_4;
-    }
+   public int spr_uFE34__u2509_/* $VF was: spr︴┉ */() {
+      return this.spr_u2031_;
+   }
 }
-

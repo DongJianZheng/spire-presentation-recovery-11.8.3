@@ -1,0 +1,76 @@
+{
+  "status": "PASS",
+  "rows": [
+    {
+      "format": "HTML",
+      "bytesEqual": true,
+      "decodedContentEqual": true,
+      "originalSha256": "7d2c69c90fc6279196b884b0b9d68d92da01b51549f361373e2082627630cd3c",
+      "sourceSha256": "7d2c69c90fc6279196b884b0b9d68d92da01b51549f361373e2082627630cd3c"
+    },
+    {
+      "format": "TIFF",
+      "bytesEqual": true,
+      "decodedContentEqual": true,
+      "originalSha256": "113ba734a20833b1982090da5d1d73027c80a916c6dc650abc7ecac8c505c3e3",
+      "sourceSha256": "113ba734a20833b1982090da5d1d73027c80a916c6dc650abc7ecac8c505c3e3"
+    },
+    {
+      "format": "SVG_API",
+      "bytesEqual": true,
+      "decodedContentEqual": true,
+      "originalSha256": "e5b1af3ea9b3845b0b3c54028b56e2e88b0983e0735974b9b0b5473ce9a78528",
+      "sourceSha256": "e5b1af3ea9b3845b0b3c54028b56e2e88b0983e0735974b9b0b5473ce9a78528"
+    },
+    {
+      "format": "SVGZ_API",
+      "bytesEqual": true,
+      "decodedContentEqual": true,
+      "originalSha256": "68e4a80497336204239453eb59b6225338e152df93388ea9e2623d9e8302fbb9",
+      "sourceSha256": "68e4a80497336204239453eb59b6225338e152df93388ea9e2623d9e8302fbb9"
+    },
+    {
+      "format": "IMAGE_PNG",
+      "bytesEqual": true,
+      "decodedContentEqual": true,
+      "originalSha256": "7fb1a755e6dc99527bb5f828a51f5ff4ad23d1730e0f6dc02518db285835fdd0",
+      "sourceSha256": "7fb1a755e6dc99527bb5f828a51f5ff4ad23d1730e0f6dc02518db285835fdd0"
+    },
+    {
+      "format": "IMAGE_JPEG",
+      "bytesEqual": true,
+      "decodedContentEqual": true,
+      "originalSha256": "ecca503e24b15589940582fc858488912e598c78326d84cc40ee6faf4da3a6e8",
+      "sourceSha256": "ecca503e24b15589940582fc858488912e598c78326d84cc40ee6faf4da3a6e8"
+    },
+    {
+      "format": "IMAGE_BMP",
+      "bytesEqual": true,
+      "decodedContentEqual": true,
+      "originalSha256": "b09e96f6402881886caf5284eb314df2655eee5875490067472e24614d9a5408",
+      "sourceSha256": "b09e96f6402881886caf5284eb314df2655eee5875490067472e24614d9a5408"
+    },
+    {
+      "format": "IMAGE_GIF",
+      "bytesEqual": true,
+      "decodedContentEqual": true,
+      "originalSha256": "f35e0f509e562ace0bef9f5cd8eb42caa4fb3b47086aab149d365531b90a3f1a",
+      "sourceSha256": "f35e0f509e562ace0bef9f5cd8eb42caa4fb3b47086aab149d365531b90a3f1a"
+    },
+    {
+      "format": "IMAGE_TIFF",
+      "bytesEqual": true,
+      "decodedContentEqual": true,
+      "originalSha256": "0287d1a937ccfd731b72acd46b3aecdf9fc0c31c12a510f8de9b1f633485ac9b",
+      "sourceSha256": "0287d1a937ccfd731b72acd46b3aecdf9fc0c31c12a510f8de9b1f633485ac9b"
+    },
+    {
+      "format": "IMAGE_WBMP",
+      "bytesEqual": true,
+      "decodedContentEqual": true,
+      "originalSha256": "62eefc99c37ade4409c6dd2e18b0bbc46ef9a0e98c2369201294736c9ebc81e6",
+      "sourceSha256": "62eefc99c37ade4409c6dd2e18b0bbc46ef9a0e98c2369201294736c9ebc81e6"
+    }
+  ],
+  "scope": "FinalJARgeneratedHTML/TIFF/dedicatedSVG/SVGZ+6firstpageimagecodes bytecontent comparisons againstimmutableoriginal exports;SVGZdecompressionexcludesgzipheader. Independentpages/native36pixel matrix separate."
+}

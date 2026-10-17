@@ -1,103 +1,77 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.spralq;
-import com.spire.presentation.packages.sprayca;
-import com.spire.presentation.packages.sprdzm;
-import com.spire.presentation.packages.sprer;
-import com.spire.presentation.packages.sprigp;
-import com.spire.presentation.packages.sprraia;
-import com.spire.presentation.packages.sprrw;
-import com.spire.presentation.packages.sprsuja;
-import com.spire.presentation.packages.sprtea;
-import com.spire.presentation.packages.sprthn;
-import com.spire.presentation.packages.sprtz;
-import com.spire.presentation.packages.sprvnd;
-import com.spire.presentation.packages.sprvp;
-
 @sprtea
-public class sprzan
-extends sprdzm
-implements sprer {
-    private sprthn cfr_renamed_4;
+public class sprzan extends sprdzm implements sprer {
+   private sprthn spr_u2031_;
 
-    private /* synthetic */ float cfr_renamed_12483(sprrw arg0) {
-        return (float)arg0.cfr_renamed_12484().cfr_renamed_12485();
-    }
-
-    private static /* synthetic */ void cfr_renamed_12486(String arg0) {
-    }
-
-    /*
-     * WARNING - void declaration
-     */
-    public sprzan(sprrw sprrw2, String string, byte[] byArray, int n, double d, spralq spralq2, double d2, int n2, double d3, double d4, sprvp sprvp2, boolean bl, boolean bl2, sprigp sprigp2, boolean bl3) {
-        super((sprrw)arg0, (String)arg1, (byte[])arg2, (int)arg3, (double)arg4, (spralq)arg5, (double)arg6, (int)arg7, (double)arg9, (sprvp)arg10, (boolean)arg11, (boolean)arg12, (sprigp)arg13);
-        float f;
-        boolean bl4;
-        sprtz sprtz2;
-        void arg13;
-        void arg12;
-        void arg11;
-        void arg10;
-        void arg9;
-        void arg7;
-        void arg6;
-        void arg5;
-        void arg4;
-        void arg3;
-        void arg2;
-        void arg1;
-        void arg0;
-        if (bl2) {
-            return;
-        }
-        if (arg0 == null) {
+   public sprzan(
+      sprrw sprrw,
+      String s,
+      byte[] abyte,
+      int i,
+      double d0,
+      spralq spralq,
+      double d1,
+      int j,
+      double d2,
+      double d3,
+      sprvp sprvp,
+      boolean k,
+      boolean l,
+      sprigp sprigp,
+      boolean i1
+   ) {
+      super(sprrw, s, abyte, i, d0, spralq, d1, j, d3, sprvp, (boolean)k, (boolean)l, sprigp);
+      if (!l) {
+         if (sprrw == null) {
             throw new NullPointerException("layer");
-        }
-        if (arg2 == null) {
-            throw new NullPointerException(sprayca.cfr_renamed_9("4u\"i%"));
-        }
-        sprtz sprtz3 = (sprtz)arg0.cfr_renamed_12484().cfr_renamed_12099();
-        if (sprtz2.cfr_renamed_12485() < 0.0) {
-            sprtz sprtz4 = sprtz3;
-            sprtz4.cfr_renamed_12487(Math.abs(sprtz4.cfr_renamed_12485()));
-        }
-        float f2 = this.cfr_renamed_12483((sprrw)arg0);
-        boolean bl5 = bl4 = f < 0.0f;
-        if (bl4) {
-            f2 = Math.abs(f2);
-        }
-    }
+         }
 
-    private /* synthetic */ double cfr_renamed_12488(double arg0, sprrw arg1) {
-        return arg0 * (double)arg1.cfr_renamed_12484().cfr_renamed_12489().cfr_renamed_1778() * (double)arg1.cfr_renamed_12490().cfr_renamed_12491().cfr_renamed_1778();
-    }
+         if (abyte == null) {
+            throw new NullPointerException(sprayca.spr_u2156__u201C_/* $VF was: spr⅖“ */("4u\"i%"));
+         }
 
-    @sprtea
-    public static void cfr_renamed_12492() {
-    }
+         sprtz sprtz;
+         if ((sprtz = (sprtz)sprrw.spr_u2554__u2013_/* $VF was: spr╔– */().spr_u322E__u20DE__u2013_/* $VF was: spr㈮⃞– */()).spr_u3004__u2013_/* $VF was: spr〄– */() < 0.0) {
+            sprtz.spr_u2506__u00AC_/* $VF was: spr┆¬ */(Math.abs(sprtz.spr_u3004__u2013_/* $VF was: spr〄– */()));
+         }
 
-    private /* synthetic */ sprsuja cfr_renamed_12493(sprrw arg0) {
-        return new sprsuja(0.0f, 0.0f);
-    }
+         float f;
+         boolean flag = (f = this.spr_u2242__u2506_/* $VF was: spr≂┆ */(sprrw)) < 0.0F;
+         if (flag) {
+            f = Math.abs(f);
+         }
+      }
+   }
 
-    @Override
-    public String toString() {
-        Object[] objectArray = new Object[5];
-        objectArray[0] = this.cfr_renamed_314();
-        objectArray[1] = this.cfr_renamed_12494();
-        objectArray[2] = this.cfr_renamed_12495();
-        objectArray[3] = Float.valueOf(this.cfr_renamed_12489().cfr_renamed_3688());
-        objectArray[4] = Float.valueOf(this.cfr_renamed_12489().cfr_renamed_5958());
-        return sprraia.cfr_renamed_11562(sprvnd.cfr_renamed_9("9I\u0018T\u0004ZP\u001dHFZ@H\u0006Ji\u000fE\u001ej\u0003Y\u001eUP\u001d\u0011\f\u0017\u0006Ji\u000fE\u001eu\u000fT\rU\u001e\u0007JFX@Q\u001d\u0005[\fN\u000fI2\u0007\u0011\u000e\u0017\u0006JR\f[\u0019X\u001edPF^@"), objectArray);
-    }
+   @sprtea
+   public static void spr_u2122__u2506_/* $VF was: spr™┆ */() {
+   }
 
-    @Override
-    public Object cfr_renamed_12496() {
-        return this.cfr_renamed_4;
-    }
+   @Override
+   public String toString() {
+      String s = sprvnd.spr_u2156__u201C_/* $VF was: spr⅖“ */(
+         "9I\u0018T\u0004ZP\u001dHFZ@H\u0006Ji\u000fE\u001ej\u0003Y\u001eUP\u001d\u0011\f\u0017\u0006Ji\u000fE\u001eu\u000fT\rU\u001e\u0007JFX@Q\u001d\u0005[\fN\u000fI2\u0007\u0011\u000e\u0017\u0006JR\f[\u0019X\u001edPF^@"
+      );
+      Object[] aobject = new Object[5];
+      boolean flag = true;
+      aobject[0] = this.spr_u2327_/* $VF was: spr⌧ */();
+      aobject[1] = this.spr_u322D__u20DF__u2013_/* $VF was: spr㈭⃟– */();
+      aobject[2] = this.spr_u232E__u2013_/* $VF was: spr⌮– */();
+      aobject[3] = this.spr_u224C__u2013_/* $VF was: spr≌– */().spr_u253C__u00A9_/* $VF was: spr┼© */();
+      aobject[4] = this.spr_u224C__u2013_/* $VF was: spr≌– */().spr_u222B__u00A9_/* $VF was: spr∫© */();
+      return sprraia.spr_u215C__u2031__uFEFF__u2014_/* $VF was: spr⅜‱﻿— */(s, aobject);
+   }
+
+   @Override
+   public Object spr_u21A0__u00AC_/* $VF was: spr↠¬ */() {
+      return this.spr_u2031_;
+   }
+
+   private float spr_u2242__u2506_(com.spire.presentation.packages.sprrw arg0) {
+      com.spire.presentation.packages.sprtz recoveredValue0 = ((com.spire.presentation.packages.sprrw)(arg0)).spr_u2554__u2013_();
+      double recoveredValue1 = ((com.spire.presentation.packages.sprtz)(recoveredValue0)).spr_u3004__u2013_();
+      float recoveredValue2 = (float)(recoveredValue1);
+      return (float)(recoveredValue2);
+   }
 }
-

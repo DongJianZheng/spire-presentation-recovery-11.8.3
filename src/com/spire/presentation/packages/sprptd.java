@@ -1,47 +1,23 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.spraa;
-import com.spire.presentation.packages.sprai;
-import com.spire.presentation.packages.sprcyd;
-import com.spire.presentation.packages.sprfsd;
-import com.spire.presentation.packages.sprfya;
-import com.spire.presentation.packages.sprhgb;
-import com.spire.presentation.packages.sprka;
-import com.spire.presentation.packages.sprmhb;
-import com.spire.presentation.packages.sprza;
-
 public class sprptd {
-    private sprai cfr_renamed_1;
-    private sprmhb cfr_renamed_2;
-    private sprka cfr_renamed_3;
-    private spraa cfr_renamed_4;
+   private sprai spr_u2026_;
+   private sprmhb spr_u203C_;
+   private sprka spr_u201D_;
+   private spraa spr_u2031_;
 
-    public sprfsd cfr_renamed_1588(sprhgb arg0) throws sprfya {
-        sprptd sprptd2 = this;
-        return new sprfsd(sprptd2.cfr_renamed_1, sprptd2.cfr_renamed_3, this.cfr_renamed_2.cfr_renamed_1588(arg0), this.cfr_renamed_4);
-    }
+   public sprfsd spr_u2511__u203B_/* $VF was: spr┑※ */(sprhgb sprhgb) throws sprfya {
+      return new sprfsd(this.spr_u2026_, this.spr_u201D_, this.spr_u203C_.spr_u2511__u203B_/* $VF was: spr┑※ */(sprhgb), this.spr_u2031_);
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprptd(sprai sprai2, sprka sprka2, sprza sprza2, spraa spraa2) {
-        void arg2;
-        void arg1;
-        void arg0;
-        sprptd sprptd2 = this;
-        this.cfr_renamed_1 = arg0;
-        sprptd2.cfr_renamed_3 = arg1;
-        sprptd sprptd3 = this;
-        sprptd2.cfr_renamed_2 = new sprmhb((sprza)arg2);
-        sprptd2.cfr_renamed_4 = spraa2;
-    }
+   public sprptd(sprai sprai, sprka sprka, sprza sprza, spraa spraa) {
+      this.spr_u2026_ = sprai;
+      this.spr_u201D_ = sprka;
+      this.spr_u203C_ = new sprmhb(sprza);
+      this.spr_u2031_ = spraa;
+   }
 
-    public sprfsd cfr_renamed_1560(sprcyd arg0) throws sprfya {
-        sprptd sprptd2 = this;
-        return new sprfsd(sprptd2.cfr_renamed_1, sprptd2.cfr_renamed_3, this.cfr_renamed_2.cfr_renamed_1560(arg0), this.cfr_renamed_4);
-    }
+   public sprfsd spr_u2532_/* $VF was: spr┲ */(sprcyd sprcyd) throws sprfya {
+      return new sprfsd(this.spr_u2026_, this.spr_u201D_, this.spr_u203C_.spr_u2532_/* $VF was: spr┲ */(sprcyd), this.spr_u2031_);
+   }
 }
-

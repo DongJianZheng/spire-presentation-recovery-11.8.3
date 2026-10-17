@@ -1,19 +1,13 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprmpe;
-
 public class sprrxc {
-    private final sprmpe cfr_renamed_4;
+   private final sprmpe spr_u2031_;
 
-    public sprrxc(sprmpe sprmpe2) {
-        this.cfr_renamed_4 = sprmpe2;
-    }
+   public sprrxc(sprmpe sprmpe) {
+      this.spr_u2031_ = sprmpe;
+   }
 
-    public sprmpe cfr_renamed_568() {
-        return this.cfr_renamed_4;
-    }
+   public sprmpe spr_u2509__u201D_/* $VF was: spr┉” */() {
+      return this.spr_u2031_;
+   }
 }
-

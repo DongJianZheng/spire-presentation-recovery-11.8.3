@@ -1,41 +1,40 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
 import java.math.BigInteger;
 
 public interface spri {
-    public void cfr_renamed_951(spri var1) throws RuntimeException;
+   void spr_u232B_/* $VF was: spr⌫ */(spri spri) throws RuntimeException;
 
-    public String toString();
+   @Override
+   String toString();
 
-    public int hashCode();
+   @Override
+   int hashCode();
 
-    public boolean equals(Object var1);
+   @Override
+   boolean equals(Object object);
 
-    public spri cfr_renamed_952() throws ArithmeticException;
+   spri spr_u233A_/* $VF was: spr⌺ */() throws ArithmeticException;
 
-    public void cfr_renamed_135(spri var1) throws RuntimeException;
+   void spr_u21C6_/* $VF was: spr⇆ */(spri spri) throws RuntimeException;
 
-    public BigInteger cfr_renamed_953();
+   BigInteger spr_u222E_/* $VF was: spr∮ */();
 
-    public boolean cfr_renamed_805();
+   boolean spr_u21AE_/* $VF was: spr↮ */();
 
-    public byte[] cfr_renamed_954();
+   byte[] spr_u21C7_/* $VF was: spr⇇ */();
 
-    public boolean cfr_renamed_287();
+   boolean spr_u224C_/* $VF was: spr≌ */();
 
-    public Object clone();
+   Object clone();
 
-    public spri cfr_renamed_128(spri var1) throws RuntimeException;
+   spri spr_u2326_/* $VF was: spr⌦ */(spri spri) throws RuntimeException;
 
-    public void cfr_renamed_133(spri var1);
+   void spr_u232C_/* $VF was: spr⌬ */(spri spri);
 
-    public spri cfr_renamed_955(spri var1) throws RuntimeException;
+   spri spr_u21A1_/* $VF was: spr↡ */(spri spri) throws RuntimeException;
 
-    public spri cfr_renamed_956(spri var1) throws RuntimeException;
+   spri spr_u06E9_/* $VF was: spr۩ */(spri spri) throws RuntimeException;
 
-    public String cfr_renamed_957(int var1);
+   String spr_u2243_/* $VF was: spr≃ */(int i);
 }
-

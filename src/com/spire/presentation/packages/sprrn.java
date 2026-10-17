@@ -1,14 +1,7 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprfg;
 import java.security.PublicKey;
 
-public interface sprrn
-extends sprfg,
-PublicKey {
-    public byte[] cfr_renamed_5540();
+public interface sprrn extends sprfg, PublicKey {
+   byte[] spr_u2103__u2013_/* $VF was: spr℃– */();
 }
-

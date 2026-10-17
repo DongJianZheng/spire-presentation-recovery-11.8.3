@@ -1,26 +1,14 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprbbg;
-import com.spire.presentation.packages.spryye;
+public class sprtbg extends spryye {
+   private final sprbbg spr_u2031_;
 
-public class sprtbg
-extends spryye {
-    private final sprbbg cfr_renamed_4;
+   public sprbbg spr_u25D1_/* $VF was: spr◑ */() {
+      return this.spr_u2031_;
+   }
 
-    public sprbbg cfr_renamed_284() {
-        return this.cfr_renamed_4;
-    }
-
-    /*
-     * WARNING - void declaration
-     */
-    public sprtbg(boolean bl, sprbbg sprbbg2) {
-        super((boolean)arg0);
-        void arg0;
-        this.cfr_renamed_4 = sprbbg2;
-    }
+   public sprtbg(boolean i, sprbbg sprbbg) {
+      super((boolean)i);
+      this.spr_u2031_ = sprbbg;
+   }
 }
-

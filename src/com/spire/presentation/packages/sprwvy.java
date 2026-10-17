@@ -1,0 +1,53 @@
+package com.spire.presentation.packages;
+
+public class sprwvy extends sprtwr {
+   public static final int spr_u203C_ = 4088;
+   private int spr_u201D_;
+   public sprqjy spr_u2031_;
+
+   @Override
+   public int spr_u2449__u2543_/* $VF was: spr⑉╃ */(int i, byte[] abyte) {
+      sprtxaa.spr_u322B__u20E1__u25A5_/* $VF was: spr㈫⃡▥ */(abyte, i, this.spr_u201D_);
+      return this.spr_u222B__u2518_/* $VF was: spr∫┘ */();
+   }
+
+   @Override
+   public int spr_u2339__u2543_/* $VF was: spr⌹╃ */() {
+      return 4088;
+   }
+
+   public sprwvy(Object object, int i, int j, int k, byte[] abyte, sprqjy sprqjy) {
+      this.spr_u2026_ = i;
+      this.spr_u2031_ = sprqjy;
+      this.spr_u2019_ = object;
+      this.spr_u00AC__u2544_/* $VF was: spr¬╄ */(abyte, j, k);
+   }
+
+   @Override
+   public int spr_u222B__u2518_/* $VF was: spr∫┘ */() {
+      return 4;
+   }
+
+   public sprwvy() {
+      this.spr_u2026_ = 4088;
+   }
+
+   public sprwvy(sprqjy sprqjy) {
+      this.spr_u2026_ = 4088;
+      this.spr_u2031_ = sprqjy;
+      this.spr_u2019_ = sprqjy.spr_u222F__u2026_/* $VF was: spr∯… */().spr_u2019_;
+   }
+
+   @Override
+   public void spr_u00AC__u2544_/* $VF was: spr¬╄ */(byte[] abyte, int i, int j) {
+      this.spr_u201D_ = sprtxaa.spr_u251C__u25A5_/* $VF was: spr├▥ */(abyte, i);
+   }
+
+   public void spr_u252A__u2508_/* $VF was: spr┪┈ */(int i) {
+      this.spr_u201D_ = i;
+   }
+
+   public int spr_u25A6_/* $VF was: spr▦ */() {
+      return this.spr_u201D_;
+   }
+}

@@ -1,42 +1,31 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprhng;
-import com.spire.presentation.packages.sprmqg;
-import com.spire.presentation.packages.sprmzh;
-import com.spire.presentation.packages.sprqgk;
-import com.spire.presentation.packages.sprxfaa;
-import com.spire.presentation.packages.spryye;
 import java.io.IOException;
 
-public class sprlqg
-extends sprmqg {
-    public sprlqg(byte[] arg0) throws IOException {
-        super(arg0);
-    }
+public class sprlqg extends sprmqg {
+   public sprlqg(byte[] abyte) throws IOException {
+      super(abyte);
+   }
 
-    /*
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    public spryye cfr_renamed_1157() throws sprhng {
-        try {
-            return sprqgk.cfr_renamed_5660(this.cfr_renamed_1489());
-        }
-        catch (IOException iOException) {
-            throw new sprhng(new StringBuilder().insert(0, sprxfaa.cfr_renamed_9("d]s@s\u000fdWu]`LuFoH!DdV!JoLnKhAf\u0015!")).append(iOException.getMessage()).toString(), iOException);
-        }
-    }
+   public spryye spr_u2157_/* $VF was: spr⅗ */() throws sprhng {
+      try {
+         return sprqgk.spr_u2536__u222F_/* $VF was: spr┶∯ */(this.spr_u2503__u203B_/* $VF was: spr┃※ */());
+      } catch (IOException ioexception) {
+         throw new sprhng(
+            new StringBuilder()
+               .insert(0, sprxfaa.spr_u2156__u201C_/* $VF was: spr⅖“ */("d]s@s\u000fdWu]`LuFoH!DdV!JoLnKhAf\u0015!"))
+               .append(ioexception.getMessage())
+               .toString(),
+            ioexception
+         );
+      }
+   }
 
-    public sprlqg(sprmqg arg0) {
-        super(arg0.cfr_renamed_568());
-    }
+   public sprlqg(sprmqg sprmqg) {
+      super(sprmqg.spr_u2509__u201D_/* $VF was: spr┉” */());
+   }
 
-    public sprlqg(sprmzh arg0) {
-        super(arg0);
-    }
+   public sprlqg(sprmzh sprmzh) {
+      super(sprmzh);
+   }
 }
-

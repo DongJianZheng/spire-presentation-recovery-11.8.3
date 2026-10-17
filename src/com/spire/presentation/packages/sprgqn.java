@@ -1,82 +1,63 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprsmn;
-import com.spire.presentation.packages.sprsuja;
-import com.spire.presentation.packages.sprtea;
-import com.spire.presentation.packages.sprvjn;
-import com.spire.presentation.packages.sprwbp;
-
 @sprtea
-public class sprgqn
-extends sprvjn {
-    private boolean cfr_renamed_91;
-    private sprwbp cfr_renamed_0;
-    private int cfr_renamed_1;
-    private sprsuja cfr_renamed_2;
-    private int cfr_renamed_3;
-    private String cfr_renamed_4;
+public class sprgqn extends sprvjn {
+   private boolean spr_u2018_;
+   private sprwbp spr_u2020_;
+   private int spr_u2026_;
+   private sprsuja spr_u203C_ = sprsuja.spr_u2518__u25A0_/* $VF was: spr┘■ */();
+   private int spr_u201D_;
+   private String spr_u2031_;
 
-    public sprsuja cfr_renamed_13110() {
-        return this.cfr_renamed_2;
-    }
+   public sprsuja spr_u2505__u2509_/* $VF was: spr┅┉ */() {
+      return this.spr_u203C_;
+   }
 
-    public int cfr_renamed_13188() {
-        return this.cfr_renamed_3;
-    }
+   public int spr_u203C__u2508_/* $VF was: spr‼┈ */() {
+      return this.spr_u201D_;
+   }
 
-    public void cfr_renamed_12554(sprwbp arg0) {
-        this.cfr_renamed_0 = arg0;
-    }
+   public void spr_u2532__u2509_/* $VF was: spr┲┉ */(sprwbp sprwbp) {
+      this.spr_u2020_ = sprwbp;
+   }
 
-    public int cfr_renamed_13661() {
-        return this.cfr_renamed_1;
-    }
+   public int spr_u232E__u2509_/* $VF was: spr⌮┉ */() {
+      return this.spr_u2026_;
+   }
 
-    public String cfr_renamed_13189() {
-        return this.cfr_renamed_4;
-    }
+   public String spr_u2156__u00B6_/* $VF was: spr⅖¶ */() {
+      return this.spr_u2031_;
+   }
 
-    public void cfr_renamed_13662(boolean arg0) {
-        this.cfr_renamed_91 = arg0;
-    }
+   public void spr_u2102__u2509_/* $VF was: sprℂ┉ */(boolean i) {
+      this.spr_u2018_ = (boolean)i;
+   }
 
-    @Override
-    public void cfr_renamed_13121(sprsmn arg0) {
-        arg0.cfr_renamed_13117(this);
-    }
+   @Override
+   public void spr_u2591__u2509_/* $VF was: spr░┉ */(sprsmn sprsmn) {
+      sprsmn.spr_u252C__u2508_/* $VF was: spr┬┈ */(this);
+   }
 
-    public boolean cfr_renamed_13663() {
-        return this.cfr_renamed_91;
-    }
+   public boolean spr_u252E__u2509_/* $VF was: spr┮┉ */() {
+      return this.spr_u2018_;
+   }
 
-    public void cfr_renamed_13109(sprsuja arg0) {
-        this.cfr_renamed_2 = arg0;
-    }
+   public void spr_u257D__u2509_/* $VF was: spr╽┉ */(sprsuja sprsuja) {
+      this.spr_u203C_ = sprsuja;
+   }
 
-    public sprwbp cfr_renamed_12553() {
-        return this.cfr_renamed_0;
-    }
+   public sprwbp spr_u224C__u00B6_/* $VF was: spr≌¶ */() {
+      return this.spr_u2020_;
+   }
 
-    public void cfr_renamed_13664(int arg0) {
-        this.cfr_renamed_1 = arg0;
-    }
+   public void spr_u233E__u2509_/* $VF was: spr⌾┉ */(int i) {
+      this.spr_u2026_ = i;
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprgqn(sprsuja sprsuja2, int n, String string) {
-        void arg1;
-        void arg0;
-        sprgqn sprgqn2 = this;
-        sprgqn sprgqn3 = this;
-        this.cfr_renamed_2 = sprsuja.cfr_renamed_13377();
-        sprgqn3.cfr_renamed_91 = false;
-        sprgqn3.cfr_renamed_2 = arg0;
-        sprgqn2.cfr_renamed_3 = arg1;
-        sprgqn2.cfr_renamed_4 = string;
-    }
+   public sprgqn(sprsuja sprsuja, int i, String s) {
+      this.spr_u2018_ = false;
+      this.spr_u203C_ = sprsuja;
+      this.spr_u201D_ = i;
+      this.spr_u2031_ = s;
+   }
 }
-

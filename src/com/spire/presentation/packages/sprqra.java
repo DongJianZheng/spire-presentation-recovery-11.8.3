@@ -1,146 +1,124 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprjta;
-import com.spire.presentation.packages.sprkqa;
-import com.spire.presentation.packages.sprmpa;
-import com.spire.presentation.packages.sprroa;
-import com.spire.presentation.packages.sprsma;
-import com.spire.presentation.packages.sprxta;
 import java.security.SecureRandom;
 
 public final class sprqra {
-    private /* synthetic */ sprqra() {
-    }
+   public static sprroa spr_u2554__u2021_/* $VF was: spr╔‡ */(sprjta sprjta, SecureRandom securerandom) {
+      int i = sprjta.spr_u21AE__u2046_/* $VF was: spr↮⁆ */();
+      sprjta sprjtax = null;
+      boolean flag = false;
 
-    /*
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    public static sprroa cfr_renamed_944(sprjta arg0, SecureRandom arg1) {
-        sprjta sprjta2;
-        sprjta sprjta3;
-        sprkqa sprkqa2;
-        boolean bl;
-        int n = arg0.cfr_renamed_883();
-        sprjta sprjta4 = null;
-        boolean bl2 = false;
-        do {
-            sprkqa2 = new sprkqa(n, arg1);
-            sprjta3 = (sprjta)arg0.cfr_renamed_879(sprkqa2);
-            sprjta2 = sprjta3.cfr_renamed_945();
-            try {
-                bl2 = true;
-                sprjta4 = (sprjta)sprjta2.cfr_renamed_875();
-                bl = bl2;
-            }
-            catch (ArithmeticException arithmeticException) {
-                bl = bl2 = false;
-            }
-        } while (!bl);
-        sprjta sprjta5 = (sprjta)sprjta4.cfr_renamed_882(sprjta3);
-        sprjta sprjta6 = sprjta5.cfr_renamed_946();
-        return new sprroa(sprjta2, sprjta6, sprkqa2);
-    }
+      sprjta sprjtaxx;
+      sprjta sprjtaxxx;
+      sprkqa sprkqa;
+      boolean flag1;
+      do {
+         sprkqa = new sprkqa(i, securerandom);
+         sprjtaxxx = (sprjtaxx = (sprjta)sprjta.spr_u2590__u2020_/* $VF was: spr▐† */(sprkqa)).spr_u2159__u2046_/* $VF was: spr⅙⁆ */();
 
-    public static sprsma cfr_renamed_947(sprsma arg0, sprmpa arg1, sprxta arg2, sprxta[] arg3) {
-        int n = 1 << arg1.cfr_renamed_813();
-        sprsma sprsma2 = new sprsma(n);
-        if (!arg0.cfr_renamed_805()) {
-            int n2;
-            sprxta sprxta2;
-            sprxta sprxta3 = new sprxta(arg0.cfr_renamed_948(arg1)).cfr_renamed_868(arg2).cfr_renamed_831(1);
-            sprxta3 = sprxta3.cfr_renamed_864(arg3);
-            sprxta[] sprxtaArray = sprxta3.cfr_renamed_869(arg2);
-            sprxta sprxta4 = sprxtaArray[0].cfr_renamed_856(sprxtaArray[0]);
-            sprxta sprxta5 = sprxtaArray[1].cfr_renamed_856(sprxtaArray[1]).cfr_renamed_860(1);
-            sprxta sprxta6 = sprxta2 = sprxta4.cfr_renamed_861(sprxta5);
-            sprxta sprxta7 = sprxta6.cfr_renamed_819(arg1.cfr_renamed_817(sprxta6.cfr_renamed_853()));
-            int n3 = n2 = 0;
-            while (n3 < n) {
-                if (sprxta7.cfr_renamed_837(n2) == 0) {
-                    sprsma2.cfr_renamed_949(n2);
-                }
-                n3 = ++n2;
-            }
-        }
-        return sprsma2;
-    }
+         try {
+            flag = true;
+            sprjtax = (sprjta)sprjtaxxx.spr_u2586__u2021_/* $VF was: spr▆‡ */();
+         } catch (ArithmeticException arithmeticexception) {
+            flag1 = flag = false;
+            continue;
+         }
 
-    /*
-     * WARNING - void declaration
-     */
-    public static sprjta cfr_renamed_950(sprmpa sprmpa2, sprxta sprxta2) {
-        int n;
-        int n2;
-        void arg1;
-        int n3;
-        sprmpa arg0;
-        int n4 = arg0.cfr_renamed_813();
-        int n5 = 1 << n4;
-        int n6 = sprxta2.cfr_renamed_813();
-        int[][] nArray = new int[n6][n5];
-        int[][] nArray2 = new int[n6][n5];
-        int n7 = n3 = 0;
-        while (n7 < n5) {
-            int n8 = n3++;
-            nArray2[0][n8] = arg0.cfr_renamed_817(arg1.cfr_renamed_837(n8));
-            n7 = n3;
-        }
-        int n9 = n3 = 1;
-        while (n9 < n6) {
-            int n10 = n2 = 0;
-            while (n10 < n5) {
-                int n11 = n2;
-                int n12 = arg0.cfr_renamed_838(nArray2[n3 - 1][n11], n2);
-                nArray2[n3][n11] = n12;
-                n10 = ++n2;
+         flag1 = flag;
+      } while (!flag1);
+
+      sprjta sprjtaxxxx = ((sprjta)sprjtax.spr_u257F__u2046_/* $VF was: spr╿⁆ */(sprjtaxx)).spr_u257C__u2046_/* $VF was: spr╼⁆ */();
+      return new sprroa(sprjtaxxx, sprjtaxxxx, sprkqa);
+   }
+
+   public static sprsma spr_u2583__u2021_/* $VF was: spr▃‡ */(sprsma sprsma, sprmpa sprmpa, sprxta sprxta, sprxta[] asprxta) {
+      int i = 1 << sprmpa.spr_u2528_/* $VF was: spr┨ */();
+      sprsma sprsmax = new sprsma(i);
+      if (!sprsma.spr_u21AE_/* $VF was: spr↮ */()) {
+         sprxta[] asprxta1;
+         sprxta sprxtax = (asprxta1 = new sprxta(sprsma.spr_u2013__u2046_/* $VF was: spr–⁆ */(sprmpa))
+               .spr_u2525__u2020_/* $VF was: spr┥† */(sprxta)
+               .spr_u2242__u2020_/* $VF was: spr≂† */(1)
+               .spr_u2591__u2020_/* $VF was: spr░† */(asprxta)
+               .spr_u322C__u20DD__u2021_/* $VF was: spr㈬⃝‡ */(sprxta))[0]
+            .spr_u2540__u2020_/* $VF was: spr╀† */(asprxta1[0]);
+         sprxta sprxtaxx = asprxta1[1].spr_u2540__u2020_/* $VF was: spr╀† */(asprxta1[1]).spr_u2592__u2021_/* $VF was: spr▒‡ */(1);
+         sprxta sprxtaxxx = sprxtax.spr_u2538__u2021_/* $VF was: spr┸‡ */(sprxtaxx);
+         sprxta sprxtaxxxx = sprxtaxxx.spr_u2588__u2020_/* $VF was: spr█† */(sprmpa.spr_u232C__u2042_/* $VF was: spr⌬⁂ */(sprxtaxxx.spr_u233C__u2020_/* $VF was: spr⌼† */()));
+
+         int j;
+         for (int k = j = 0; k < i; k = ++j) {
+            if (sprxtaxxxx.spr_u2589__u2021_/* $VF was: spr▉‡ */(j) == 0) {
+               sprsmax.spr_u233A__u2046_/* $VF was: spr⌺⁆ */(j);
             }
-            n9 = ++n3;
-        }
-        int n13 = n3 = 0;
-        while (n13 < n6) {
-            int n14 = n2 = 0;
-            while (n14 < n5) {
-                int n15 = n = 0;
-                while (n15 <= n3) {
-                    int n16 = n2;
-                    int n17 = arg0.cfr_renamed_825(nArray[n3][n16], arg0.cfr_renamed_838(nArray2[n][n2], arg1.cfr_renamed_816(n6 + n - n3)));
-                    nArray[n3][n16] = n17;
-                    n15 = ++n;
-                }
-                n14 = ++n2;
+         }
+      }
+
+      return sprsmax;
+   }
+
+   public static sprjta spr_u2521__u2020_/* $VF was: spr┡† */(sprmpa sprmpa, sprxta sprxta) {
+      int i = sprmpa.spr_u2528_/* $VF was: spr┨ */();
+      int j = 1 << i;
+      int k;
+      int[][] aint = new int[k = sprxta.spr_u2528_/* $VF was: spr┨ */()][j];
+      int[][] aint1 = new int[k][j];
+
+      int l;
+      for (int l5 = l = 0; l5 < j; l5 = l) {
+         int[] aint3 = aint1[0];
+         int i6 = l;
+         int j6 = sprmpa.spr_u232C__u2042_/* $VF was: spr⌬⁂ */(sprxta.spr_u2589__u2021_/* $VF was: spr▉‡ */(l));
+         l++;
+         aint3[i6] = j6;
+      }
+
+      int i1;
+      for (int i3 = l = 1; i3 < k; i3 = ++l) {
+         for (int j3 = i1 = 0; j3 < j; j3 = i1) {
+            int[] aint4 = aint1[l];
+            int[] aint6 = aint1[l - 1];
+            int i5 = i1;
+            int j5 = sprmpa.spr_u253E__u2046_/* $VF was: spr┾⁆ */(aint6[i1], i1);
+            i1++;
+            aint4[i5] = j5;
+         }
+      }
+
+      for (int k3 = l = 0; k3 < k; k3 = ++l) {
+         int j1;
+         for (int l3 = i1 = 0; l3 < j; l3 = ++i1) {
+            for (int i4 = j1 = 0; i4 <= l; i4 = j1) {
+               int[] aint5 = aint[l];
+               int k5 = sprmpa.spr_u257D__u2020_/* $VF was: spr╽† */(
+                  aint[l][i1], sprmpa.spr_u253E__u2046_/* $VF was: spr┾⁆ */(aint1[j1][i1], sprxta.spr_u2243__u2020_/* $VF was: spr≃† */(k + j1 - l))
+               );
+               j1++;
+               aint5[i1] = k5;
             }
-            n13 = ++n3;
-        }
-        int[][] nArray3 = new int[n6 * n4][n5 + 31 >>> 5];
-        int n18 = n2 = 0;
-        while (n18 < n5) {
-            int n19;
-            n = n2 >>> 5;
-            int n20 = 1 << (n2 & 0x1F);
-            int n21 = n19 = 0;
-            while (n21 < n6) {
-                int n22;
-                int n23 = nArray[n19][n2];
-                int n24 = n22 = 0;
-                while (n24 < n4) {
-                    if ((n23 >>> n22 & 1) != 0) {
-                        int n25 = (n19 + 1) * n4 - n22 - 1;
-                        int[] nArray4 = nArray3[n25];
-                        int n26 = n;
-                        nArray4[n26] = nArray4[n26] ^ n20;
-                    }
-                    n24 = ++n22;
-                }
-                n21 = ++n19;
+         }
+      }
+
+      int[][] aint2 = new int[k * i][j + 31 >>> 5];
+
+      for (int j4 = i1 = 0; j4 < j; j4 = ++i1) {
+         int l2 = i1 >>> 5;
+         int k1 = 1 << (i1 & 31);
+
+         int l1;
+         for (int k4 = l1 = 0; k4 < k; k4 = ++l1) {
+            int i2 = aint[l1][i1];
+
+            int j2;
+            for (int l4 = j2 = 0; l4 < i; l4 = ++j2) {
+               if ((i2 >>> j2 & 1) != 0) {
+                  int k2 = (l1 + 1) * i - j2 - 1;
+                  aint2[k2][l2] = aint2[k2][l2] ^ k1;
+               }
             }
-            n18 = ++n2;
-        }
-        return new sprjta(n5, nArray3);
-    }
+         }
+      }
+
+      return new sprjta(j, aint2);
+   }
 }
-

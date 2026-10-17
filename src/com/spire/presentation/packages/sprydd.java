@@ -1,32 +1,26 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprta;
 import java.io.IOException;
 import java.io.OutputStream;
 
-public class sprydd
-extends OutputStream {
-    public sprta cfr_renamed_4;
+public class sprydd extends OutputStream {
+   public sprta spr_u2031_;
 
-    public sprta cfr_renamed_3489() {
-        return this.cfr_renamed_4;
-    }
+   public sprta spr_u203B__uFE3C_/* $VF was: spr※︼ */() {
+      return this.spr_u2031_;
+   }
 
-    @Override
-    public void write(byte[] arg0, int arg1, int arg2) throws IOException {
-        this.cfr_renamed_4.cfr_renamed_1197(arg0, arg1, arg2);
-    }
+   @Override
+   public void write(byte[] abyte, int i, int j) throws IOException {
+      this.spr_u2031_.spr_u2449_/* $VF was: spr⑉ */(abyte, i, j);
+   }
 
-    public sprydd(sprta sprta2) {
-        this.cfr_renamed_4 = sprta2;
-    }
+   public sprydd(sprta sprta) {
+      this.spr_u2031_ = sprta;
+   }
 
-    @Override
-    public void write(int arg0) throws IOException {
-        this.cfr_renamed_4.cfr_renamed_1221((byte)arg0);
-    }
+   @Override
+   public void write(int i) throws IOException {
+      this.spr_u2031_.spr_u244A_/* $VF was: spr⑊ */((byte)i);
+   }
 }
-

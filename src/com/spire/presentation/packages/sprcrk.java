@@ -1,55 +1,42 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.spratk;
-import com.spire.presentation.packages.sprfdl;
-import com.spire.presentation.packages.sprhah;
-import com.spire.presentation.packages.spriil;
-import com.spire.presentation.packages.sprjs;
-import com.spire.presentation.packages.sprkik;
-import com.spire.presentation.packages.sproh;
-import com.spire.presentation.packages.sprrkl;
-import com.spire.presentation.packages.sprshha;
-import com.spire.presentation.packages.sprybl;
 import java.math.BigInteger;
 
-public class sprcrk
-implements sproh {
-    private final sprkik cfr_renamed_2;
-    private sprjs cfr_renamed_3;
-    private final int cfr_renamed_4;
+public class sprcrk implements sproh {
+   private final sprkik spr_u203C_;
+   private sprjs spr_u201D_;
+   private final int spr_u2031_;
 
-    @Override
-    public byte[] cfr_renamed_5685(byte[] arg0) {
-        sprcrk sprcrk2 = this;
-        BigInteger bigInteger = sprcrk2.cfr_renamed_2.cfr_renamed_2295();
-        BigInteger bigInteger2 = sprcrk2.cfr_renamed_2.cfr_renamed_360();
-        BigInteger bigInteger3 = new BigInteger(1, arg0).modPow(bigInteger2, bigInteger);
-        return spratk.cfr_renamed_10123(sprcrk2.cfr_renamed_3, bigInteger, bigInteger3, this.cfr_renamed_4);
-    }
+   @Override
+   public byte[] spr_u00AC__u00AC_/* $VF was: spr¬¬ */(byte[] abyte) {
+      BigInteger biginteger = this.spr_u203C_.spr_u2542__uFE3B_/* $VF was: spr╂︻ */();
+      BigInteger biginteger1 = this.spr_u203C_.spr_u2555__uFE3B_/* $VF was: spr╕︻ */();
+      BigInteger biginteger2 = new BigInteger(1, abyte).modPow(biginteger1, biginteger);
+      return spratk.spr_u2540__u2447_/* $VF was: spr╀⑇ */(this.spr_u201D_, biginteger, biginteger2, this.spr_u2031_);
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprcrk(sprkik sprkik2, int n, sprjs sprjs2) {
-        void arg2;
-        void arg1;
-        void arg0;
-        if (!sprkik2.cfr_renamed_1352()) {
-            throw new IllegalArgumentException(sprhah.cfr_renamed_9(" \u00159\u00111\u00135G;\u0002)G\"\u0002!\u00129\u00155\u0003p\u0001?\u0015p\u0002>\u0004\"\u001e \u00139\b>"));
-        }
-        sprcrk sprcrk2 = this;
-        sprcrk2.cfr_renamed_2 = arg0;
-        sprcrk2.cfr_renamed_4 = arg1;
-        this.cfr_renamed_3 = arg2;
-        sprybl.cfr_renamed_9170(new sprfdl(sprshha.cfr_renamed_9("\u0017\u007f\u0004g A"), sprrkl.cfr_renamed_9919(this.cfr_renamed_2.cfr_renamed_2295()), arg0, spriil.cfr_renamed_152));
-    }
+   public sprcrk(sprkik sprkik, int i, sprjs sprjs) {
+      if (!sprkik.spr_uFEFF__u2014__u2046_/* $VF was: spr﻿—⁆ */()) {
+         throw new IllegalArgumentException(
+            sprhah.spr_u2156__u201C_/* $VF was: spr⅖“ */(" \u00159\u00111\u00135G;\u0002)G\"\u0002!\u00129\u00155\u0003p\u0001?\u0015p\u0002>\u0004\"\u001e \u00139\b>")
+         );
+      }
 
-    @Override
-    public int cfr_renamed_5687() {
-        return (this.cfr_renamed_2.cfr_renamed_2295().bitLength() + 7) / 8;
-    }
+      this.spr_u203C_ = sprkik;
+      this.spr_u2031_ = i;
+      this.spr_u201D_ = sprjs;
+      sprybl.spr_u322C__u20DD__u246B_/* $VF was: spr㈬⃝⑫ */(
+         new sprfdl(
+            sprshha.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u0017\u007f\u0004g A"),
+            sprrkl.spr_u2446__u246B_/* $VF was: spr⑆⑫ */(this.spr_u203C_.spr_u2542__uFE3B_/* $VF was: spr╂︻ */()),
+            sprkik,
+            spriil.spr_u2019_
+         )
+      );
+   }
+
+   @Override
+   public int spr_u3028__uFEFF__u2014_/* $VF was: spr〨﻿— */() {
+      return (this.spr_u203C_.spr_u2542__uFE3B_/* $VF was: spr╂︻ */().bitLength() + 7) / 8;
+   }
 }
-

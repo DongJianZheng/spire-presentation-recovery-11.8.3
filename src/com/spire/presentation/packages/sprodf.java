@@ -1,76 +1,74 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.spren;
-import com.spire.presentation.packages.sprggf;
-import com.spire.presentation.packages.sprjj;
-import com.spire.presentation.packages.sprohf;
 import java.util.ArrayList;
 import java.util.Arrays;
-import java.util.Collection;
 import java.util.Collections;
 import java.util.List;
 
-public class sprodf
-extends sprggf {
-    public List<spren> cfr_renamed_4;
+public class sprodf extends sprggf {
+   public List<spren> spr_u2031_;
 
-    @Override
-    public byte[] cfr_renamed_3221(sprjj arg0, byte[] arg1) {
-        List<byte[]> list = this.cfr_renamed_5364(arg0, arg1);
-        if (list.size() > 1) {
-            return sprohf.cfr_renamed_5318(arg0, list.iterator());
-        }
-        return list.get(0);
-    }
+   @Override
+   public byte[] spr_u2046__uFEFF__u2014_/* $VF was: spr⁆﻿— */(sprjj sprjj, byte[] abyte) {
+      List list;
+      return (list = this.spr_u244A__u222C_/* $VF was: spr⑊∬ */(sprjj, abyte)).size() > 1 ? sprohf.spr_u2585__u222C_/* $VF was: spr▅∬ */(sprjj, list.iterator()) : (byte[])list.get(0);
+   }
 
-    public int cfr_renamed_84() {
-        return this.cfr_renamed_4.size();
-    }
+   public int spr_u2339_/* $VF was: spr⌹ */() {
+      return this.spr_u2031_.size();
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprodf(spren ... sprenArray) {
-        void arg0;
-        sprodf sprodf2 = this;
-        sprodf2.cfr_renamed_4 = new ArrayList<spren>(((void)arg0).length);
-        this.cfr_renamed_4.addAll(Arrays.asList(arg0));
-    }
+   
 
-    @Override
-    public byte[] cfr_renamed_5328(sprjj arg0, byte[] arg1) {
-        List<byte[]> list = this.cfr_renamed_5364(arg0, arg1);
-        if (list.size() > 1) {
-            int n;
-            ArrayList<byte[]> arrayList = new ArrayList<byte[]>(list.size());
-            int n2 = n = 0;
-            while (n2 != arrayList.size()) {
-                arrayList.add(list.get(n++));
-                n2 = n;
-            }
-            return sprohf.cfr_renamed_5318(arg0, arrayList.iterator());
-        }
-        return list.get(0);
-    }
+   @Override
+   public byte[] spr_u2523__u222C_/* $VF was: spr┣∬ */(sprjj sprjj, byte[] abyte) {
+      List list;
+      if ((list = this.spr_u244A__u222C_/* $VF was: spr⑊∬ */(sprjj, abyte)).size() <= 1) {
+         return (byte[])list.get(0);
+      }
 
-    public sprodf(spren spren2) {
-        this.cfr_renamed_4 = Collections.singletonList(spren2);
-    }
+      ArrayList arraylist = new ArrayList(list.size());
 
-    public List<byte[]> cfr_renamed_5364(sprjj arg0, byte[] arg1) {
-        return sprohf.cfr_renamed_5325(arg0, this.cfr_renamed_4, arg1);
-    }
+      int i;
+      for (int j = i = 0; j != arraylist.size(); j = i) {
+         arraylist.add(list.get(i++));
+      }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprodf(List<spren> list) {
-        void arg0;
-        this.cfr_renamed_4 = new ArrayList<spren>(arg0.size());
-        this.cfr_renamed_4.addAll((Collection<spren>)arg0);
-    }
+      return sprohf.spr_u2585__u222C_/* $VF was: spr▅∬ */(sprjj, arraylist.iterator());
+   }
+
+   
+
+   public List<byte[]> spr_u244A__u222C_/* $VF was: spr⑊∬ */(sprjj sprjj, byte[] abyte) {
+      return sprohf.spr_u322C__u20DD__u222C_/* $VF was: spr㈬⃝∬ */(sprjj, this.spr_u2031_, abyte);
+   }
+
+   
+
+
+   public sprodf(com.spire.presentation.packages.spren... arg0) {
+      super();
+      java.util.ArrayList recoveredValue2 = new java.util.ArrayList((int)((arg0.length)));
+      this.spr_u2031_ = (java.util.List<com.spire.presentation.packages.spren>)(recoveredValue2);
+      java.util.List recoveredValue3 = ((com.spire.presentation.packages.sprodf)(this)).spr_u2031_;
+      java.util.List recoveredValue4 = java.util.Arrays.asList((java.lang.Object[])(arg0));
+      boolean recoveredValue5 = ((java.util.List)(recoveredValue3)).addAll((java.util.Collection)(recoveredValue4));
+      return;
+   }
+
+   public sprodf(com.spire.presentation.packages.spren arg0) {
+      super();
+      java.util.List recoveredValue0 = java.util.Collections.singletonList((java.lang.Object)(arg0));
+      this.spr_u2031_ = (java.util.List<com.spire.presentation.packages.spren>)(recoveredValue0);
+      return;
+   }
+
+   public sprodf(java.util.List<com.spire.presentation.packages.spren> arg0) {
+      super();
+      java.util.ArrayList recoveredValue2 = new java.util.ArrayList((int)((((java.util.List)(arg0)).size())));
+      this.spr_u2031_ = (java.util.List<com.spire.presentation.packages.spren>)(recoveredValue2);
+      java.util.List recoveredValue3 = ((com.spire.presentation.packages.sprodf)(this)).spr_u2031_;
+      boolean recoveredValue4 = ((java.util.List)(recoveredValue3)).addAll((java.util.Collection)(arg0));
+      return;
+   }
 }
-

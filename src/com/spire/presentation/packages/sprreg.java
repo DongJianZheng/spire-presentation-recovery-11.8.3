@@ -1,32 +1,28 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprqag;
-import com.spire.presentation.packages.sprstf;
-import com.spire.presentation.packages.sprudg;
-
 public class sprreg {
-    public final sprstf[] cfr_renamed_2;
-    public final byte[] cfr_renamed_3;
-    public final byte[] cfr_renamed_4;
+   public final sprstf[] spr_u203C_;
+   public final byte[] spr_u201D_;
+   public final byte[] spr_u2031_;
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprreg(sprqag sprqag2) {
-        int n;
-        void arg0;
-        sprreg sprreg2 = this;
-        this.cfr_renamed_4 = new byte[32];
-        sprreg2.cfr_renamed_3 = new byte[sprudg.cfr_renamed_6204(arg0.cfr_renamed_91 * 2)];
-        sprreg2.cfr_renamed_2 = new sprstf[sprqag2.cfr_renamed_91];
-        int n2 = n = 0;
-        while (n2 < this.cfr_renamed_2.length) {
-            this.cfr_renamed_2[n++] = new sprstf((sprqag)arg0);
-            n2 = n;
-        }
-    }
+   public sprreg(sprqag sprqag) {
+      byte[] abyte1 = new byte[32];
+      boolean flag2 = true;
+      this.spr_u2031_ = abyte1;
+      byte[] abyte = new byte[sprudg.spr_u2531__u2242_/* $VF was: spr┱≂ */(sprqag.spr_u2018_ * 2)];
+      boolean flag1 = true;
+      this.spr_u201D_ = abyte;
+      sprstf[] asprstf1 = new sprstf[sprqag.spr_u2018_];
+      boolean flag = true;
+      this.spr_u203C_ = asprstf1;
+
+      int i;
+      for (int k = i = 0; k < this.spr_u203C_.length; k = i) {
+         sprstf[] asprstf = this.spr_u203C_;
+         int j = i;
+         sprstf sprstf = new sprstf(sprqag);
+         i++;
+         asprstf[j] = sprstf;
+      }
+   }
 }
-

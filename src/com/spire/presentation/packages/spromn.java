@@ -1,43 +1,30 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
-
-import com.spire.presentation.packages.sprczo;
-import com.spire.presentation.packages.sprtea;
 
 @sprtea
 public class spromn {
-    private byte[] cfr_renamed_2;
-    private sprczo cfr_renamed_3;
-    private String cfr_renamed_4;
+   private byte[] spr_u203C_;
+   private sprczo spr_u201D_;
+   private String spr_u2031_;
 
-    @sprtea
-    public sprczo cfr_renamed_2773() {
-        return this.cfr_renamed_3;
-    }
+   @sprtea
+   public sprczo spr_u252F__u2013_/* $VF was: spr┯– */() {
+      return this.spr_u201D_;
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    @sprtea
-    public spromn(String string, sprczo sprczo2, byte[] byArray) {
-        void arg1;
-        void arg0;
-        spromn spromn2 = this;
-        this.cfr_renamed_4 = arg0;
-        spromn2.cfr_renamed_3 = arg1;
-        spromn2.cfr_renamed_2 = byArray;
-    }
+   @sprtea
+   public spromn(String s, sprczo sprczo, byte[] abyte) {
+      this.spr_u2031_ = s;
+      this.spr_u201D_ = sprczo;
+      this.spr_u203C_ = abyte;
+   }
 
-    @sprtea
-    public byte[] cfr_renamed_12510() {
-        return this.cfr_renamed_2;
-    }
+   @sprtea
+   public byte[] spr_u2013__u2508_/* $VF was: spr–┈ */() {
+      return this.spr_u203C_;
+   }
 
-    @sprtea
-    public String cfr_renamed_4651() {
-        return this.cfr_renamed_4;
-    }
+   @sprtea
+   public String spr_u250A__u21C7_/* $VF was: spr┊⇇ */() {
+      return this.spr_u2031_;
+   }
 }
-

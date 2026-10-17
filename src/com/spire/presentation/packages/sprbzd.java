@@ -1,28 +1,18 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprcvd;
-import com.spire.presentation.packages.sprije;
-import com.spire.presentation.packages.sprixd;
-import com.spire.presentation.packages.sprlqd;
-import com.spire.presentation.packages.sprnld;
-import com.spire.presentation.packages.sprpxd;
-import com.spire.presentation.packages.sprvpd;
-import com.spire.presentation.packages.sprzab;
+public class sprbzd extends sprpxd {
+   public sprbzd(sprzab sprzab) {
+      super(sprzab);
+   }
 
-public class sprbzd
-extends sprpxd {
-    public sprbzd(sprzab arg0) {
-        super(arg0);
-    }
+      public com.spire.presentation.packages.sprixd spr_u2584_(com.spire.presentation.packages.sprije arg0, com.spire.presentation.packages.sprije arg1, byte[] arg2) throws com.spire.presentation.packages.sprlqd {
+      com.spire.presentation.packages.sprt recoveredValue0 = ((com.spire.presentation.packages.sprbzd)(this)).spr_u2541__u21A0_((com.spire.presentation.packages.sprije)(arg0), (com.spire.presentation.packages.sprije)(arg1), (byte[])(arg2));
+      com.spire.presentation.packages.sprnld recoveredValue1 = (com.spire.presentation.packages.sprnld)((java.lang.Object)(recoveredValue0));
+      com.spire.presentation.packages.sprnld recoveredValue2 = recoveredValue1;
+      java.lang.Object recoveredValue3 = com.spire.presentation.packages.sprcvd.spr_u25A5__u21A1_((boolean)(((0 & 1) != 0)), (com.spire.presentation.packages.sprt)(recoveredValue2), (com.spire.presentation.packages.sprije)(arg1));
+      java.lang.Object recoveredValue4 = recoveredValue3;
+      com.spire.presentation.packages.sprixd recoveredValue8 = new com.spire.presentation.packages.sprixd((com.spire.presentation.packages.sprfa)((new com.spire.presentation.packages.sprvpd((com.spire.presentation.packages.sprbzd)(this), (com.spire.presentation.packages.sprije)(arg1), (java.lang.Object)(recoveredValue4)))));
+      return (com.spire.presentation.packages.sprixd)(recoveredValue8);
+   }
 
-    @Override
-    public sprixd cfr_renamed_3244(sprije arg0, sprije arg1, byte[] arg2) throws sprlqd {
-        sprnld sprnld2 = (sprnld)this.cfr_renamed_4047(arg0, arg1, arg2);
-        Object object = sprcvd.cfr_renamed_4210(false, sprnld2, arg1);
-        return new sprixd(new sprvpd(this, arg1, object));
-    }
 }
-

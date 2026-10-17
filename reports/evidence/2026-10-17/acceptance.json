@@ -1,0 +1,193 @@
+{
+  "status": "PASS_BOUNDED_ALL_34_FORMAT_ROUTES",
+  "sourceRun": "full-flow-r3616",
+  "compiler": "OpenJDK26.0.2;source/target25;JDK17.0.20.1systemimage",
+  "originalJarSha256": "c5ba7fb5b91bd099c766c4f2fbae970432753cf8a71f30d3aa70cf3a8c71ecf5",
+  "build": {
+    "status": "PASS_SOURCE_ONLY_BUILD_AND_RUNTIME_PACKAGE",
+    "sources": 25668,
+    "runtimeClasses": 25757,
+    "resources": 72,
+    "licenses": 3,
+    "entries": 25832,
+    "jar": "spire.presentation-11.8.3-source.jar",
+    "jarBytes": 67496747,
+    "sha256": "ccdeb2d8db907da05834fc4a9fe62c65b695d4be017e298313094e1ce8a8151e",
+    "canonicalClassesIdenticalToTested3615": true,
+    "onlyAddedEntrySinceJarVisualTests": "META-INF/licenses/JNA-AL2.0.txt",
+    "businessClassesAndResourcesByteIdenticalToTestedJar": true,
+    "buildOnlyAdapterExcluded": true,
+    "diagnosticReportsExcluded": true,
+    "originalOrDependencyJarsUsed": false,
+    "bytecodeMajor": 69,
+    "packagingToolSha256": "23c65ed2b2d005d61b2bc3032d3d02fe678eaeaa1720690e85643d531903be07",
+    "sourceManifestSha256": "ee5a51db5a9da192d2a7ecf214c3629a96e46b44c6a6e27c97c5255ce48775ef",
+    "metadataMapSha256": "0df493d6dc373306591db9230f23178666d5aad5dccbd320c91de405c374f38c",
+    "scope": "Fullclean sourcecompile/pruning/metadata replay3624;packaging-only notice inclusion anddiagnostic exclusion validated with ZIP exactallowlist,resources/notices/classbyteidentity. No original/dependency business classes substituted."
+  },
+  "supportedRoutes": 34,
+  "sourceOnlyNonVideoExports": 32,
+  "videoRoutes": 2,
+  "visualTolerance": 0,
+  "officePdfPages": 60,
+  "rasterPairs": 36,
+  "svgOverloadPairs": 18,
+  "videoFrames": 12,
+  "allCheckedPixelsEqual": true,
+  "ordinaryPublicProtectedCallableMissing": 0,
+  "fullABI": "INCOMPLETE:812missinginternal/synthetic/clinitmembers,941extra source-support members,PNGhierarchy compatibilityadapter",
+  "globalStrictCompleteness": "UNKNOWN:literalmarkers0 andside-effect-losing trivialbodycandidates0 over136931originalmethods;not a proof for all private methods/branches",
+  "nonHtmlVisualEvidenceReuse": "Finalsprjwaa-onlydelta:32fresh exportscopeprofiling confirms9changedmethods execute onlyHTML(37calls),0forother31routes;HTMLfreshbrowserPASS. FinalcanonicalJARclass/resources exactcontext3615 andall34JARexportpaths verified. FinalJARalsoindependently rerenderedOffice/PDF/XPS/OFD/SVG/TIFF/video. Native36/image and17reopen/18SVGoverloadproofs reusedwithunchangedexecutedbusinessCode andresourcebytes.",
+  "scope": "Two synthetic fixtures including rich3visiblepages andstyled3pageswithpage3hidden;standardvectors+finiteinvalidcases. Exact testedformat/page/frame equivalence in pinnedrenderers/fonts/platforms;not allunknowninputs/full recovery.",
+  "evidence": [
+    {
+      "name": "build-and-package.json",
+      "sha256": "7554e5c666479b0e39aec085050cb40f18791cce7e5bf4ad26b2c128b0308421",
+      "source": "recovery-work/analysis/final-package-r3647/verification.json"
+    },
+    {
+      "name": "exports-all-32.json",
+      "sha256": "665027a6353a23b98bb1f191a6dbe0054f2d852a9639f3dd0679388d593c29f8",
+      "source": "recovery-work/analysis/rich-jar-formats-r3636/results.json"
+    },
+    {
+      "name": "office-pdf-60-pages.json",
+      "sha256": "0bed24390e231a7f6063306df61fb5506cd17c7732911374ba3c3df5c89397ea",
+      "source": "recovery-work/analysis/rich-jar-office-pixels-r3642/verification.json"
+    },
+    {
+      "name": "xps.json",
+      "sha256": "e9ec1433e5bdb2941563b4aeeb45f0809f0d03640063140732a7c33d5402ca20",
+      "source": "recovery-work/analysis/rich-jar-xps-r3643/verification.json"
+    },
+    {
+      "name": "ofd.json",
+      "sha256": "5248e89c1e79877ff3f415335cb9958c50114b751c2d088f6c262090e747428f",
+      "source": "recovery-work/analysis/rich-jar-ofd-r3644/verification.json"
+    },
+    {
+      "name": "svg-svgz.json",
+      "sha256": "41359dced7da64161de22f2945904c2d6c0bcda2da4b7875ff5e515e54a7f399",
+      "source": "recovery-work/analysis/rich-jar-svg-r3645/verification.json"
+    },
+    {
+      "name": "multipage-tiff.json",
+      "sha256": "1a342aebd15d096bc25875019607ec1948d476ec83f34679913b71352bd95474",
+      "source": "recovery-work/analysis/rich-jar-tiff-r3646/verification.json"
+    },
+    {
+      "name": "html-browser.json",
+      "sha256": "97a7bdbfb4f143bf4189ada7c5b2dd802a7c6e772a43f93e290d8ddb3f93ca45",
+      "source": "output/playwright/rich-html-r3619/verification.json"
+    },
+    {
+      "name": "jar-output-content-identity.json",
+      "sha256": "cd9aec34715914a6e5da5a6c4bb24df36bbeb66763a15b4ec77ac3037ad6b01b",
+      "source": "recovery-work/analysis/jar-output-identity-r3650/verification.json"
+    },
+    {
+      "name": "image-36-pairs.json",
+      "sha256": "daaa5baff1239e9295026f693131e0cc8a3a3e246387a52f0f5f95dddf3183eb",
+      "source": "recovery-work/analysis/rich-image-routes-r3564/verification.json"
+    },
+    {
+      "name": "svg-overloads-18-pairs.json",
+      "sha256": "1733e3cf2a1d6bd7476257560f10bc1b6fa6158e17afd985d19fbb105a3d48f2",
+      "source": "recovery-work/analysis/rich-svg-overload-pixels-r3572/verification.json"
+    },
+    {
+      "name": "video-exports.json",
+      "sha256": "8ea090f4191a746e3f49f15ab9f5be404bed835709b2e1250c45597d97d4fd5e",
+      "source": "recovery-work/analysis/rich-jar-video-r3637/results.json"
+    },
+    {
+      "name": "video-12-frames.json",
+      "sha256": "946c7807685ad13d4a380d4a967e3b45679c914dfb7b5546c989d384c9c2dc08",
+      "source": "recovery-work/analysis/rich-jar-video-pixels-r3638/verification.json"
+    },
+    {
+      "name": "presentation-inputs-17.json",
+      "sha256": "180db10e67e388cf64e7b4200a6b2594e8ff8e4bb543ba3daf9299a81529409d",
+      "source": "recovery-work/analysis/rich-input-roundtrip-r3563/verification.json"
+    },
+    {
+      "name": "create-edit-hidden.json",
+      "sha256": "43cddb42a68e146d7dabf14a6dd36a6c3ea9bf037d3ced29b3d75f02d61368d4",
+      "source": "recovery-work/analysis/create-edit-hidden-r3634/verification.json"
+    },
+    {
+      "name": "invalid-inputs.json",
+      "sha256": "19d897384b55c37d51d8c777f39ea35468a1ed8d8507166a0663a02a049c6f94",
+      "source": "recovery-work/analysis/invalid-inputs-r3628/verification.json"
+    },
+    {
+      "name": "fpe-standard-repair.json",
+      "sha256": "8bd655bde1d162c143de6fb1adcf507cca23c6305bc0e03afcdb3c80a8d59200",
+      "source": "recovery-work/analysis/final-jar-fpe-r3648/verification.json"
+    },
+    {
+      "name": "base64-4128-vectors.json",
+      "sha256": "7ea3a50916bc159e4617dad74b85e8478924b2118b01a5454f05f757a9ebfc66",
+      "source": "recovery-work/analysis/base64-vectors-r3512/verification.json"
+    },
+    {
+      "name": "little-endian-10056-vectors.json",
+      "sha256": "eb2bd5f872138c43356807a6b01748427d7dae62e54fe1af6acbeb27b0145f24",
+      "source": "recovery-work/analysis/little-endian-vectors-r3557/verification.json"
+    },
+    {
+      "name": "class-link-25604.json",
+      "sha256": "c8895bb382c46552e01c3c6fdf0d835f7e47618ee156a3fedc3033b7540b14f3",
+      "source": "recovery-work/analysis/jar-class-link-r3639/verification.json"
+    },
+    {
+      "name": "enums-705.json",
+      "sha256": "b2fdcf87cd7788ee6ec979730998b926bdbb02856b6efe2805d2cbf1eeed65ae",
+      "source": "recovery-work/analysis/jar-enums-r3640/verification.json"
+    },
+    {
+      "name": "html-method-scope.json",
+      "sha256": "6eb735cd79deee011aff249f7e5c7f5e5ddd2b802a38c4020f5aacf43d3d6489",
+      "source": "recovery-work/analysis/html-method-scope-r3622/verification.json"
+    },
+    {
+      "name": "abi-contracts.json",
+      "sha256": "685222b91cd22086338cb54066b939c816a66238ede64477b6b71ea2ec92d683",
+      "source": "recovery-work/analysis/restored-abi-r3607/verification.json"
+    },
+    {
+      "name": "abi-member-inventory.json",
+      "sha256": "be9db0b3511d3042a0ab1d9eb126e338d5317ef391b6bbfe5e9ba365bcdf58ad",
+      "source": "recovery-work/analysis/restored-abi-r3607/inventory.json"
+    },
+    {
+      "name": "strict-marker-check.json",
+      "sha256": "39895f776db4e7798a131efa02ad81b2c8cfb0c88007938ddbff8b39e7ba1f07",
+      "source": "recovery-work/analysis/strict-markers-r3631/verification.json"
+    },
+    {
+      "name": "strict-trivial-body-inventory.json",
+      "sha256": "37c6d1cc48f6135dc1c6b04131dcc232f45c0c3c9449fef35ae20daab5f0ee44",
+      "source": "recovery-work/analysis/default-body-inventory-r3630/inventory.json"
+    },
+    {
+      "name": "html-source-audit.json",
+      "sha256": "0cc47c3f1ab3f2145859564f279be6beba2cdec41285dbb2324c1f4ed2a4eb84",
+      "source": "recovery-work/analysis/html-fill-source-audit-r3618/verification.json"
+    },
+    {
+      "name": "html-full-compile.json",
+      "sha256": "f9d5f303cdcd861cb46bfaef5b15bbcdc6fdb7d88f9d1982ef58338349b67752",
+      "source": "recovery-work/analysis/html-final-full-compile-r3625/verification.json"
+    },
+    {
+      "name": "documented-launcher.json",
+      "sha256": "ca82d2c764af94dd24d0b3399f7e4ea4ffa35af38336f99d428350215d9b230c",
+      "source": "recovery-work/analysis/final-launcher-r3652/verification.json"
+    },
+    {
+      "name": "build-tool-tests.txt",
+      "sha256": "63f19c8528ba9f4ebfd26ba20a2eb4d185ba0473973f928e94a366f9f4a47fea"
+    }
+  ]
+}

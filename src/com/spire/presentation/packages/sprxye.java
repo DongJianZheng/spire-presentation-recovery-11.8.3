@@ -1,455 +1,539 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprtff;
-
 public abstract class sprxye {
-    public short[] cfr_renamed_3;
-    public sprtff cfr_renamed_4;
+   public short[] spr_u201D_;
+   public sprtff spr_u2031_;
 
-    public void cfr_renamed_5395(sprxye arg0) {
-        int n;
-        int n2 = this.cfr_renamed_3.length;
-        int n3 = n = 0;
-        while (n3 < n2) {
-            sprxye sprxye2 = this;
-            int n4 = n;
-            sprxye2.cfr_renamed_3[n4] = (short)sprxye.cfr_renamed_5396(arg0.cfr_renamed_3[n4] & 0xFFFF, this.cfr_renamed_4.cfr_renamed_5397());
-            sprxye sprxye3 = this;
-            short s = (short)(sprxye2.cfr_renamed_3[n] >>> sprxye3.cfr_renamed_4.cfr_renamed_5398() - 1);
-            int n5 = n++;
-            sprxye3.cfr_renamed_3[n5] = (short)(sprxye3.cfr_renamed_3[n5] + (s << 1 - (this.cfr_renamed_4.cfr_renamed_5398() & 1)));
-            n3 = n;
-        }
-        this.cfr_renamed_5399();
-    }
+   public void spr_u21A0__u222E_/* $VF was: spr↠∮ */(sprxye sprxye) {
+      int i = this.spr_u201D_.length;
 
-    public void cfr_renamed_5400(sprxye arg0, sprxye arg1) {
-        sprxye sprxye2 = this;
-        sprxye2.cfr_renamed_5401(arg0, arg1);
-        sprxye2.cfr_renamed_5399();
-    }
+      int j;
+      for (int k = j = 0; k < i; k = j) {
+         this.spr_u201D_[j] = (short)spr_u2525__u222E_/* $VF was: spr┥∮ */(sprxye.spr_u201D_[j] & 65535, this.spr_u2031_.spr_u253B__u222D_/* $VF was: spr┻∭ */());
+         short short1 = (short)(this.spr_u201D_[j] >>> this.spr_u2031_.spr_u2026__u222E_/* $VF was: spr…∮ */() - 1);
+         short[] ashort = this.spr_u201D_;
+         int l = j;
+         short short2 = (short)(this.spr_u201D_[j] + (short1 << 1 - (this.spr_u2031_.spr_u2026__u222E_/* $VF was: spr…∮ */() & 1)));
+         j++;
+         ashort[l] = short2;
+      }
 
-    public void cfr_renamed_5402() {
-        int n;
-        int n2 = this.cfr_renamed_4.cfr_renamed_5403();
-        int n3 = n = 0;
-        while (n3 < n2) {
-            sprxye sprxye2 = this;
-            int n4 = n++;
-            sprxye2.cfr_renamed_3[n4] = (short)(sprxye2.cfr_renamed_3[n4] - this.cfr_renamed_3[n2 - 1]);
-            n3 = n;
-        }
-    }
+      this.spr_u233C__u222E_/* $VF was: spr⌼∮ */();
+   }
 
-    public void cfr_renamed_5404(byte[] arg0) {
-        byte by;
-        int n;
-        int n2 = this.cfr_renamed_3.length;
-        int n3 = n = 0;
-        while (n3 < this.cfr_renamed_4.cfr_renamed_5405() / 5) {
-            by = arg0[n];
-            sprxye sprxye2 = this;
-            this.cfr_renamed_3[5 * n + 0] = by;
-            sprxye2.cfr_renamed_3[5 * n + 1] = (short)((by & 0xFF) * 171 >>> 9);
-            sprxye2.cfr_renamed_3[5 * n + 2] = (short)((by & 0xFF) * 57 >>> 9);
-            sprxye2.cfr_renamed_3[5 * n + 3] = (short)((by & 0xFF) * 19 >>> 9);
-            int n4 = 5 * n + 4;
-            sprxye2.cfr_renamed_3[n4] = (short)((by & 0xFF) * 203 >>> 14);
-            n3 = ++n;
-        }
-        if (this.cfr_renamed_4.cfr_renamed_5405() > this.cfr_renamed_4.cfr_renamed_5405() / 5 * 5) {
-            n = this.cfr_renamed_4.cfr_renamed_5405() / 5;
-            by = arg0[n];
-            int n5 = 0;
-            while (5 * n + n5 < this.cfr_renamed_4.cfr_renamed_5405()) {
-                byte by2 = by;
-                this.cfr_renamed_3[5 * n + n5] = by2;
-                ++n5;
-                by = (byte)((by2 & 0xFF) * 171 >> 9);
+      public void spr_u201D__u222E_(com.spire.presentation.packages.sprxye arg0, com.spire.presentation.packages.sprxye arg1) {
+      ((com.spire.presentation.packages.sprxye)(this)).spr_u252D__u222D_((com.spire.presentation.packages.sprxye)(arg0), (com.spire.presentation.packages.sprxye)(arg1));
+      ((com.spire.presentation.packages.sprxye)(this)).spr_u233C__u222E_();
+      return;
+   }
+
+
+   public void spr_u2518__u222E_/* $VF was: spr┘∮ */() {
+      int i = this.spr_u2031_.spr_u2509__u222E_/* $VF was: spr┉∮ */();
+
+      int j;
+      for (int k = j = 0; k < i; k = j) {
+         int l = j;
+         short short1 = (short)(this.spr_u201D_[j] - this.spr_u201D_[i - 1]);
+         j++;
+         this.spr_u201D_[l] = short1;
+      }
+   }
+
+   public void spr_u2535__u222D_/* $VF was: spr┵∭ */(byte[] abyte) {
+      int i = this.spr_u201D_.length;
+
+      int j;
+      for (int i1 = j = 0; i1 < this.spr_u2031_.spr_u2522__u222D_/* $VF was: spr┢∭ */() / 5; i1 = j) {
+         byte b0 = abyte[j];
+         this.spr_u201D_[5 * j + 0] = b0;
+         this.spr_u201D_[5 * j + 1] = (short)((b0 & 255) * 171 >>> 9);
+         this.spr_u201D_[5 * j + 2] = (short)((b0 & 255) * 57 >>> 9);
+         this.spr_u201D_[5 * j + 3] = (short)((b0 & 255) * 19 >>> 9);
+         int j1 = 5 * j + 4;
+         short short1 = (short)((b0 & 255) * 203 >>> 14);
+         j++;
+         this.spr_u201D_[j1] = short1;
+      }
+
+      if (this.spr_u2031_.spr_u2522__u222D_/* $VF was: spr┢∭ */() > this.spr_u2031_.spr_u2522__u222D_/* $VF was: spr┢∭ */() / 5 * 5) {
+         byte b1 = abyte[j = this.spr_u2031_.spr_u2522__u222D_/* $VF was: spr┢∭ */() / 5];
+         int k = 0;
+
+         while (5 * j + k < this.spr_u2031_.spr_u2522__u222D_/* $VF was: spr┢∭ */()) {
+            this.spr_u201D_[5 * j + k] = b1;
+            int l = (b1 & 255) * 171;
+            k++;
+            b1 = (byte)(l >> 9);
+         }
+      }
+
+      this.spr_u201D_[i - 1] = 0;
+      this.spr_u233C__u222E_/* $VF was: spr⌼∮ */();
+   }
+
+   public void spr_u233C__u222E_/* $VF was: spr⌼∮ */() {
+      int i = this.spr_u2031_.spr_u2509__u222E_/* $VF was: spr┉∮ */();
+
+      int j;
+      for (int k = j = 0; k < i; k = j) {
+         short[] ashort = this.spr_u201D_;
+         int l = j;
+         short short1 = spr_u25A0__u222E_/* $VF was: spr■∮ */((short)(this.spr_u201D_[j] + 2 * this.spr_u201D_[i - 1]));
+         j++;
+         ashort[l] = short1;
+      }
+   }
+
+   public void spr_u2542__u222E_/* $VF was: spr╂∮ */(sprxye sprxye, sprxye sprxye2, sprxye sprxye3, sprxye sprxye4, sprxye sprxye5) {
+      int i = this.spr_u201D_.length;
+      int i5 = 0;
+      sprxye.spr_u201D_[0] = 1;
+
+      for (int j = 0; i5 < i; i5 = j) {
+         sprxye.spr_u201D_[j++] = 1;
+      }
+
+      int l;
+      for (int i1 = l = 0; i1 < i - 1; i1 = l) {
+         int i3 = i - 2 - l;
+         short short12 = (short)((sprxye.spr_u201D_[l] ^ sprxye.spr_u201D_[i - 1]) & 1);
+         l++;
+         sprxye.spr_u201D_[i3] = short12;
+      }
+
+      sprxye.spr_u201D_[i - 1] = 0;
+      short short1 = 1;
+
+      int k;
+      for (int j1 = k = 0; j1 < 2 * (i - 1) - 1; j1 = k) {
+         for (int k1 = l = i - 1; k1 > 0; k1 = l) {
+            int j3 = l;
+            short short6 = sprxye.spr_u201D_[l - 1];
+            l--;
+            sprxye.spr_u201D_[j3] = short6;
+         }
+
+         sprxye.spr_u201D_[0] = 0;
+         short short2 = (short)(sprxye.spr_u201D_[0] & sprxye.spr_u201D_[0]);
+         short short3;
+         short short5;
+         short1 = (short)(
+            (short5 = (short)(short1 ^ (short3 = spr_u2155__u222D_/* $VF was: spr⅕∭ */((short)(-short1), (short)(-sprxye.spr_u201D_[0]))) & (short1 ^ -short1))) + 1
+         );
+
+         for (int l1 = l = 0; l1 < i; l1 = l) {
+            short short4 = (short)(short3 & (sprxye.spr_u201D_[l] ^ sprxye.spr_u201D_[l]));
+            sprxye.spr_u201D_[l] = (short)(sprxye.spr_u201D_[l] ^ short4);
+            sprxye.spr_u201D_[l] = (short)(sprxye.spr_u201D_[l] ^ short4);
+            short4 = (short)(short3 & (sprxye.spr_u201D_[l] ^ sprxye.spr_u201D_[l]));
+            sprxye.spr_u201D_[l] = (short)(sprxye.spr_u201D_[l] ^ short4);
+            int k3 = l;
+            short short7 = (short)(sprxye.spr_u201D_[l] ^ short4);
+            l++;
+            sprxye.spr_u201D_[k3] = short7;
+         }
+
+         for (int i2 = l = 0; i2 < i; i2 = l) {
+            int l3 = l;
+            short short8 = (short)(sprxye.spr_u201D_[l] ^ short2 & sprxye.spr_u201D_[l]);
+            l++;
+            sprxye.spr_u201D_[l3] = short8;
+         }
+
+         for (int j2 = l = 0; j2 < i; j2 = l) {
+            int i4 = l;
+            short short9 = (short)(sprxye.spr_u201D_[l] ^ short2 & sprxye.spr_u201D_[l]);
+            l++;
+            sprxye.spr_u201D_[i4] = short9;
+         }
+
+         for (int k2 = l = 0; k2 < i - 1; k2 = l) {
+            int j4 = l;
+            short short10 = sprxye.spr_u201D_[l + 1];
+            l++;
+            sprxye.spr_u201D_[j4] = short10;
+         }
+
+         int k4 = i - 1;
+         k++;
+         sprxye.spr_u201D_[k4] = 0;
+      }
+
+      for (int l2 = l = 0; l2 < i - 1; l2 = l) {
+         int j5 = i - 2;
+         int l4 = l;
+         short short11 = sprxye.spr_u201D_[j5 - l];
+         l++;
+         this.spr_u201D_[l4] = short11;
+      }
+
+      this.spr_u201D_[i - 1] = 0;
+   }
+
+   public abstract void spr_u258D__u222E_/* $VF was: spr▍∮ */(sprxye sprxye);
+
+   public abstract byte[] spr_u2500__u222E_/* $VF was: spr─∮ */(int i);
+
+   public void spr_u222F__u222E_/* $VF was: spr∯∮ */() {
+      int i = this.spr_u201D_.length;
+
+      int j;
+      for (int k = j = 0; k < i; k = j) {
+         short[] ashort = this.spr_u201D_;
+         short short1 = this.spr_u201D_[j];
+         int l = j;
+         short1 = (short)(short1 | -(this.spr_u201D_[j] >>> 1) & this.spr_u2031_.spr_u253B__u222D_/* $VF was: spr┻∭ */() - 1);
+         j++;
+         ashort[l] = short1;
+      }
+   }
+
+      public void spr_u21C7__u222E_(com.spire.presentation.packages.sprxye arg0, com.spire.presentation.packages.sprxye arg1) {
+      ((com.spire.presentation.packages.sprxye)(this)).spr_u252D__u222D_((com.spire.presentation.packages.sprxye)(arg0), (com.spire.presentation.packages.sprxye)(arg1));
+      ((com.spire.presentation.packages.sprxye)(this)).spr_u2518__u222E_();
+      return;
+   }
+
+
+   public abstract void spr_u2031__u222E_/* $VF was: spr‱∮ */(byte[] abyte);
+
+   public sprxye(sprtff sprtff) {
+      short[] ashort = new short[sprtff.spr_u2509__u222E_/* $VF was: spr┉∮ */()];
+      boolean flag = true;
+      this.spr_u201D_ = ashort;
+      this.spr_u2031_ = sprtff;
+   }
+
+      public void spr_u252D__u222D_(com.spire.presentation.packages.sprxye arg0, com.spire.presentation.packages.sprxye arg1) {
+      short[] recoveredValue0 = ((com.spire.presentation.packages.sprxye)(this)).spr_u201D_;
+      int recoveredValue1 = recoveredValue0.length;
+      int recoveredValue2 = recoveredValue1;
+      int recoveredValue3 = 0;
+      int recoveredValue4 = (int)(recoveredValue3);
+      int recoveredValue5 = (int)(0);
+      looprecoveredValue6: while (true) {
+         if (recoveredValue5 >= recoveredValue2) {
+            return;
+         } else {
+            short[] recoveredValue7 = ((com.spire.presentation.packages.sprxye)(this)).spr_u201D_;
+            recoveredValue7[recoveredValue4] = (short)(0);
+            int recoveredValue8 = 1;
+            int recoveredValue9 = (int)(recoveredValue8);
+            int recoveredValue10 = (int)(1);
+            looprecoveredValue11: while (true) {
+               int recoveredValue12 = (recoveredValue2 - recoveredValue4);
+               if (recoveredValue10 >= recoveredValue12) {
+                  int recoveredValue13 = 0;
+                  int recoveredValue14 = (int)(recoveredValue13);
+                  int recoveredValue15 = (int)(0);
+                  looprecoveredValue16: while (true) {
+                     int recoveredValue17 = (recoveredValue4 + 1);
+                     if (recoveredValue15 >= recoveredValue17) {
+                        int recoveredValue18 = recoveredValue4 + (1);
+                        int recoveredValue19 = (int)(recoveredValue18);
+                        int recoveredValue20 = (int)(recoveredValue18);
+                        recoveredValue4 = recoveredValue19;
+                        recoveredValue5 = recoveredValue20;
+                        continue looprecoveredValue6;
+                     } else {
+                        short[] recoveredValue21 = ((com.spire.presentation.packages.sprxye)(this)).spr_u201D_;
+                        short recoveredValue22 = recoveredValue21[recoveredValue4];
+                        short[] recoveredValue23 = ((com.spire.presentation.packages.sprxye)(arg0)).spr_u201D_;
+                        int recoveredValue24 = (recoveredValue4 - recoveredValue14);
+                        short recoveredValue25 = recoveredValue23[recoveredValue24];
+                        short[] recoveredValue26 = ((com.spire.presentation.packages.sprxye)(arg1)).spr_u201D_;
+                        short recoveredValue27 = recoveredValue26[recoveredValue14];
+                        int recoveredValue28 = (recoveredValue25 * recoveredValue27);
+                        int recoveredValue29 = (recoveredValue22 + recoveredValue28);
+                        short recoveredValue30 = (short)(recoveredValue29);
+                        int recoveredValue31 = recoveredValue14 + (1);
+                        recoveredValue21[recoveredValue4] = recoveredValue30;
+                        int recoveredValue32 = (int)(recoveredValue31);
+                        int recoveredValue33 = (int)(recoveredValue31);
+                        recoveredValue14 = recoveredValue32;
+                        recoveredValue15 = recoveredValue33;
+                        continue looprecoveredValue16;
+                     }
+                  }
+               } else {
+                  short[] recoveredValue34 = ((com.spire.presentation.packages.sprxye)(this)).spr_u201D_;
+                  short recoveredValue35 = recoveredValue34[recoveredValue4];
+                  short[] recoveredValue36 = ((com.spire.presentation.packages.sprxye)(arg0)).spr_u201D_;
+                  int recoveredValue37 = (recoveredValue4 + recoveredValue9);
+                  short recoveredValue38 = recoveredValue36[recoveredValue37];
+                  short[] recoveredValue39 = ((com.spire.presentation.packages.sprxye)(arg1)).spr_u201D_;
+                  int recoveredValue40 = (recoveredValue2 - recoveredValue9);
+                  short recoveredValue41 = recoveredValue39[recoveredValue40];
+                  int recoveredValue42 = (recoveredValue38 * recoveredValue41);
+                  int recoveredValue43 = (recoveredValue35 + recoveredValue42);
+                  short recoveredValue44 = (short)(recoveredValue43);
+                  int recoveredValue45 = recoveredValue9 + (1);
+                  recoveredValue34[recoveredValue4] = recoveredValue44;
+                  int recoveredValue46 = (int)(recoveredValue45);
+                  int recoveredValue47 = (int)(recoveredValue45);
+                  recoveredValue9 = recoveredValue46;
+                  recoveredValue10 = recoveredValue47;
+                  continue looprecoveredValue11;
+               }
             }
-        }
-        sprxye sprxye3 = this;
-        sprxye3.cfr_renamed_3[n2 - 1] = 0;
-        sprxye3.cfr_renamed_5399();
-    }
+         }
+      }
+   }
 
-    public void cfr_renamed_5399() {
-        int n;
-        int n2 = this.cfr_renamed_4.cfr_renamed_5403();
-        int n3 = n = 0;
-        while (n3 < n2) {
-            sprxye sprxye2 = this;
-            int n4 = n++;
-            sprxye2.cfr_renamed_3[n4] = sprxye.cfr_renamed_5406((short)(sprxye2.cfr_renamed_3[n4] + 2 * this.cfr_renamed_3[n2 - 1]));
-            n3 = n;
-        }
-    }
 
-    public void cfr_renamed_5407(sprxye arg0, sprxye arg1, sprxye arg2, sprxye arg3, sprxye arg4) {
-        int n;
-        int n2;
-        int n3 = this.cfr_renamed_3.length;
-        arg4.cfr_renamed_3[0] = 1;
-        int n4 = n2 = 0;
-        while (n4 < n3) {
-            arg1.cfr_renamed_3[n2++] = 1;
-            n4 = n2;
-        }
-        int n5 = n2 = 0;
-        while (n5 < n3 - 1) {
-            int n6 = n3 - 2 - n2;
-            short s = (short)((arg0.cfr_renamed_3[n2] ^ arg0.cfr_renamed_3[n3 - 1]) & 1);
-            arg2.cfr_renamed_3[n6] = s;
-            n5 = ++n2;
-        }
-        arg2.cfr_renamed_3[n3 - 1] = 0;
-        int n7 = 1;
-        int n8 = n = 0;
-        while (n8 < 2 * (n3 - 1) - 1) {
-            int n9 = n2 = n3 - 1;
-            while (n9 > 0) {
-                sprxye sprxye2 = arg3;
-                int n10 = n2--;
-                sprxye2.cfr_renamed_3[n10] = sprxye2.cfr_renamed_3[n10 - 1];
-                n9 = n2;
+   public void spr_u2449__u222E_/* $VF was: spr⑉∮ */() {
+      int i = this.spr_u201D_.length;
+
+      int j;
+      for (int k = j = 0; k < i; k = j) {
+         this.spr_u201D_[j] = (short)spr_u2525__u222E_/* $VF was: spr┥∮ */(this.spr_u201D_[j] & 65535, this.spr_u2031_.spr_u253B__u222D_/* $VF was: spr┻∭ */());
+         short[] ashort = this.spr_u201D_;
+         int l = j;
+         short short1 = (short)(3 & (this.spr_u201D_[j] ^ this.spr_u201D_[j] >>> this.spr_u2031_.spr_u2026__u222E_/* $VF was: spr…∮ */() - 1));
+         j++;
+         ashort[l] = short1;
+      }
+   }
+
+   public byte[] spr_u215F__u222D_/* $VF was: spr⅟∭ */(int i) {
+      return this.spr_u2500__u222E_/* $VF was: spr─∮ */(i);
+   }
+
+   public static short spr_u2155__u222D_/* $VF was: spr⅕∭ */(short i, short j) {
+      return (short)((i & j) >>> 15);
+   }
+
+   public static byte spr_u253A__u222D_/* $VF was: spr┺∭ */(byte i) {
+      return (byte)((i & 0xFF) % 3);
+   }
+
+   public byte[] spr_u2504__u222E_/* $VF was: spr┄∮ */(int i) {
+      byte[] abyte1 = new byte[i];
+      boolean flag = true;
+      byte[] abyte = abyte1;
+
+      int j;
+      for (int l = j = 0; l < this.spr_u2031_.spr_u2522__u222D_/* $VF was: spr┢∭ */() / 5; l = j) {
+         byte b0 = (byte)(this.spr_u201D_[5 * j + 4] & 0xFF);
+         b0 = (byte)(3 * b0 + this.spr_u201D_[5 * j + 3] & 0xFF);
+         b0 = (byte)(3 * b0 + this.spr_u201D_[5 * j + 2] & 0xFF);
+         b0 = (byte)(3 * b0 + this.spr_u201D_[5 * j + 1] & 0xFF);
+         b0 = (byte)(3 * b0 + this.spr_u201D_[5 * j + 0] & 0xFF);
+         abyte[j++] = b0;
+      }
+
+      if (this.spr_u2031_.spr_u2522__u222D_/* $VF was: spr┢∭ */() > this.spr_u2031_.spr_u2522__u222D_/* $VF was: spr┢∭ */() / 5 * 5) {
+         j = this.spr_u2031_.spr_u2522__u222D_/* $VF was: spr┢∭ */() / 5;
+         byte b1 = 0;
+
+         int k;
+         for (int i1 = k = this.spr_u2031_.spr_u2522__u222D_/* $VF was: spr┢∭ */() - 5 * j - 1; i1 >= 0; i1 = k) {
+            int j1 = 3 * b1 + this.spr_u201D_[5 * j + k];
+            k--;
+            b1 = (byte)(j1 & 0xFF);
+         }
+
+         abyte[j] = b1;
+      }
+
+      return abyte;
+   }
+
+   public abstract void spr_u3027__u222D_/* $VF was: spr〧∭ */(sprxye sprxye);
+
+   public abstract void spr_u2527__u222D_/* $VF was: spr┧∭ */(sprxye sprxye);
+
+   public abstract void spr_u2502__u222E_/* $VF was: spr│∮ */(sprxye sprxye);
+
+   public static int spr_u2525__u222E_/* $VF was: spr┥∮ */(int i, int j) {
+      return i % j;
+   }
+
+   public void spr_u322E__u20DE__u222D_/* $VF was: spr㈮⃞∭ */(byte[] abyte) {
+      int i = this.spr_u201D_.length;
+      this.spr_u2031__u222E_/* $VF was: spr‱∮ */(abyte);
+
+      int j;
+      for (int k = j = this.spr_u201D_[i - 1] = 0; k < this.spr_u2031_.spr_u2522__u222D_/* $VF was: spr┢∭ */(); k = j) {
+         int l = i - 1;
+         short short1 = (short)(this.spr_u201D_[i - 1] - this.spr_u201D_[j]);
+         j++;
+         this.spr_u201D_[l] = short1;
+      }
+   }
+
+   public void spr_u257A__u222D_(com.spire.presentation.packages.sprxye arg0, com.spire.presentation.packages.sprxye arg1, com.spire.presentation.packages.sprxye arg2, com.spire.presentation.packages.sprxye arg3, com.spire.presentation.packages.sprxye arg4) {
+      ((com.spire.presentation.packages.sprxye)(arg1)).spr_u2527__u222D_((com.spire.presentation.packages.sprxye)(arg0));
+      this.spr_u233E__u222E_((com.spire.presentation.packages.sprxye)(arg1), (com.spire.presentation.packages.sprxye)(arg0), (com.spire.presentation.packages.sprxye)(arg2), (com.spire.presentation.packages.sprxye)(arg3), (com.spire.presentation.packages.sprxye)(arg4));
+      return;
+   }
+
+   public static short spr_u25A0__u222E_/* $VF was: spr■∮ */(short i) {
+      return (short)((i & 65535) % 3);
+   }
+
+   public void spr_u2536__u222D_/* $VF was: spr┶∭ */(sprxye sprxye, sprxye sprxye2, sprxye sprxye3, sprxye sprxye4, sprxye sprxye5) {
+      int i = this.spr_u201D_.length;
+      int i5 = 0;
+      sprxye.spr_u201D_[0] = 1;
+
+      for (int j = 0; i5 < i; i5 = j) {
+         sprxye.spr_u201D_[j++] = 1;
+      }
+
+      int l;
+      for (int i1 = l = 0; i1 < i - 1; i1 = l) {
+         short[] ashort = sprxye.spr_u201D_;
+         int i3 = i - 2 - l;
+         short short13 = spr_u25A0__u222E_/* $VF was: spr■∮ */((short)((sprxye.spr_u201D_[l] & 3) + 2 * (sprxye.spr_u201D_[i - 1] & 3)));
+         l++;
+         ashort[i3] = short13;
+      }
+
+      sprxye.spr_u201D_[i - 1] = 0;
+      short short1 = 1;
+
+      int k;
+      for (int j1 = k = 0; j1 < 2 * (i - 1) - 1; j1 = k) {
+         for (int k1 = l = i - 1; k1 > 0; k1 = l) {
+            int j3 = l;
+            short short7 = sprxye.spr_u201D_[l - 1];
+            l--;
+            sprxye.spr_u201D_[j3] = short7;
+         }
+
+         sprxye.spr_u201D_[0] = 0;
+         short short2 = spr_u253A__u222D_/* $VF was: spr┺∭ */((byte)(2 * sprxye.spr_u201D_[0] * sprxye.spr_u201D_[0]));
+         short short3;
+         short short5;
+         short1 = (short)(
+            (short5 = (short)(short1 ^ (short3 = spr_u2155__u222D_/* $VF was: spr⅕∭ */((short)(-short1), (short)(-sprxye.spr_u201D_[0]))) & (short1 ^ -short1))) + 1
+         );
+
+         for (int l1 = l = 0; l1 < i; l1 = l) {
+            short short4 = (short)(short3 & (sprxye.spr_u201D_[l] ^ sprxye.spr_u201D_[l]));
+            sprxye.spr_u201D_[l] = (short)(sprxye.spr_u201D_[l] ^ short4);
+            sprxye.spr_u201D_[l] = (short)(sprxye.spr_u201D_[l] ^ short4);
+            short4 = (short)(short3 & (sprxye.spr_u201D_[l] ^ sprxye.spr_u201D_[l]));
+            sprxye.spr_u201D_[l] = (short)(sprxye.spr_u201D_[l] ^ short4);
+            int k3 = l;
+            short short8 = (short)(sprxye.spr_u201D_[l] ^ short4);
+            l++;
+            sprxye.spr_u201D_[k3] = short8;
+         }
+
+         for (int i2 = l = 0; i2 < i; i2 = l) {
+            short[] ashort1 = sprxye.spr_u201D_;
+            int l3 = l;
+            short short9 = spr_u253A__u222D_/* $VF was: spr┺∭ */((byte)(sprxye.spr_u201D_[l] + short2 * sprxye.spr_u201D_[l]));
+            l++;
+            ashort1[l3] = short9;
+         }
+
+         for (int j2 = l = 0; j2 < i; j2 = l) {
+            short[] ashort2 = sprxye.spr_u201D_;
+            int i4 = l;
+            short short10 = spr_u253A__u222D_/* $VF was: spr┺∭ */((byte)(sprxye.spr_u201D_[l] + short2 * sprxye.spr_u201D_[l]));
+            l++;
+            ashort2[i4] = short10;
+         }
+
+         for (int k2 = l = 0; k2 < i - 1; k2 = l) {
+            int j4 = l;
+            short short11 = sprxye.spr_u201D_[l + 1];
+            l++;
+            sprxye.spr_u201D_[j4] = short11;
+         }
+
+         int k4 = i - 1;
+         k++;
+         sprxye.spr_u201D_[k4] = 0;
+      }
+
+      short short6 = sprxye.spr_u201D_[0];
+
+      for (int l2 = l = 0; l2 < i - 1; l2 = l) {
+         short[] ashort3 = this.spr_u201D_;
+         int l4 = l;
+         short short12 = spr_u253A__u222D_/* $VF was: spr┺∭ */((byte)(short6 * sprxye.spr_u201D_[i - 2 - l]));
+         l++;
+         ashort3[l4] = short12;
+      }
+
+      this.spr_u201D_[i - 1] = 0;
+   }
+
+   private void spr_u233E__u222E_(com.spire.presentation.packages.sprxye arg0, com.spire.presentation.packages.sprxye arg1, com.spire.presentation.packages.sprxye arg2, com.spire.presentation.packages.sprxye arg3, com.spire.presentation.packages.sprxye arg4) {
+      short[] recoveredValue0 = ((com.spire.presentation.packages.sprxye)(this)).spr_u201D_;
+      int recoveredValue1 = recoveredValue0.length;
+      int recoveredValue2 = recoveredValue1;
+      int recoveredValue3 = 0;
+      int recoveredValue4 = (int)(recoveredValue3);
+      int recoveredValue5 = (int)(0);
+      looprecoveredValue6: while (true) {
+         if (recoveredValue5 >= recoveredValue2) {
+            int recoveredValue7 = 0;
+            int recoveredValue8 = (int)(recoveredValue7);
+            int recoveredValue9 = (int)(0);
+            looprecoveredValue10: while (true) {
+               if (recoveredValue9 >= recoveredValue2) {
+                  ((com.spire.presentation.packages.sprxye)(arg3)).spr_u252D__u222D_((com.spire.presentation.packages.sprxye)(this), (com.spire.presentation.packages.sprxye)(arg2));
+                  short[] recoveredValue11 = ((com.spire.presentation.packages.sprxye)(arg3)).spr_u201D_;
+                  short recoveredValue12 = recoveredValue11[0];
+                  int recoveredValue13 = (recoveredValue12 + 2);
+                  short recoveredValue14 = (short)(recoveredValue13);
+                  recoveredValue11[0] = recoveredValue14;
+                  ((com.spire.presentation.packages.sprxye)(arg4)).spr_u252D__u222D_((com.spire.presentation.packages.sprxye)(arg3), (com.spire.presentation.packages.sprxye)(this));
+                  ((com.spire.presentation.packages.sprxye)(arg3)).spr_u252D__u222D_((com.spire.presentation.packages.sprxye)(arg4), (com.spire.presentation.packages.sprxye)(arg2));
+                  short[] recoveredValue15 = ((com.spire.presentation.packages.sprxye)(arg3)).spr_u201D_;
+                  short recoveredValue16 = recoveredValue15[0];
+                  int recoveredValue17 = (recoveredValue16 + 2);
+                  short recoveredValue18 = (short)(recoveredValue17);
+                  recoveredValue15[0] = recoveredValue18;
+                  ((com.spire.presentation.packages.sprxye)(this)).spr_u252D__u222D_((com.spire.presentation.packages.sprxye)(arg3), (com.spire.presentation.packages.sprxye)(arg4));
+                  ((com.spire.presentation.packages.sprxye)(arg3)).spr_u252D__u222D_((com.spire.presentation.packages.sprxye)(this), (com.spire.presentation.packages.sprxye)(arg2));
+                  short[] recoveredValue19 = ((com.spire.presentation.packages.sprxye)(arg3)).spr_u201D_;
+                  short recoveredValue20 = recoveredValue19[0];
+                  int recoveredValue21 = (recoveredValue20 + 2);
+                  short recoveredValue22 = (short)(recoveredValue21);
+                  recoveredValue19[0] = recoveredValue22;
+                  ((com.spire.presentation.packages.sprxye)(arg4)).spr_u252D__u222D_((com.spire.presentation.packages.sprxye)(arg3), (com.spire.presentation.packages.sprxye)(this));
+                  ((com.spire.presentation.packages.sprxye)(arg3)).spr_u252D__u222D_((com.spire.presentation.packages.sprxye)(arg4), (com.spire.presentation.packages.sprxye)(arg2));
+                  short[] recoveredValue23 = ((com.spire.presentation.packages.sprxye)(arg3)).spr_u201D_;
+                  short recoveredValue24 = recoveredValue23[0];
+                  int recoveredValue25 = (recoveredValue24 + 2);
+                  short recoveredValue26 = (short)(recoveredValue25);
+                  recoveredValue23[0] = recoveredValue26;
+                  ((com.spire.presentation.packages.sprxye)(this)).spr_u252D__u222D_((com.spire.presentation.packages.sprxye)(arg3), (com.spire.presentation.packages.sprxye)(arg4));
+                  return;
+               } else {
+                  short[] recoveredValue27 = ((com.spire.presentation.packages.sprxye)(this)).spr_u201D_;
+                  short[] recoveredValue28 = ((com.spire.presentation.packages.sprxye)(arg0)).spr_u201D_;
+                  short recoveredValue29 = recoveredValue28[recoveredValue8];
+                  int recoveredValue30 = recoveredValue8 + (1);
+                  recoveredValue27[recoveredValue8] = recoveredValue29;
+                  int recoveredValue31 = (int)(recoveredValue30);
+                  int recoveredValue32 = (int)(recoveredValue30);
+                  recoveredValue8 = recoveredValue31;
+                  recoveredValue9 = recoveredValue32;
+                  continue looprecoveredValue10;
+               }
             }
-            arg3.cfr_renamed_3[0] = 0;
-            short s = (short)(arg2.cfr_renamed_3[0] & arg1.cfr_renamed_3[0]);
-            short s2 = sprxye.cfr_renamed_5408((short)(-n7), -arg2.cfr_renamed_3[0]);
-            int n11 = n7;
-            short s3 = (short)(n11 ^ s2 & (n11 ^ -n11));
-            n7 = s3;
-            n7 = (short)(s3 + 1);
-            int n12 = n2 = 0;
-            while (n12 < n3) {
-                short s4 = (short)(s2 & (arg1.cfr_renamed_3[n2] ^ arg2.cfr_renamed_3[n2]));
-                int n13 = n2;
-                arg1.cfr_renamed_3[n13] = (short)(arg1.cfr_renamed_3[n13] ^ s4);
-                int n14 = n2;
-                arg2.cfr_renamed_3[n14] = (short)(arg2.cfr_renamed_3[n14] ^ s4);
-                sprxye sprxye3 = arg3;
-                s4 = (short)(s2 & (sprxye3.cfr_renamed_3[n2] ^ arg4.cfr_renamed_3[n2]));
-                int n15 = n2;
-                sprxye3.cfr_renamed_3[n15] = (short)(sprxye3.cfr_renamed_3[n15] ^ s4);
-                int n16 = n2++;
-                arg4.cfr_renamed_3[n16] = (short)(arg4.cfr_renamed_3[n16] ^ s4);
-                n12 = n2;
-            }
-            int n17 = n2 = 0;
-            while (n17 < n3) {
-                sprxye sprxye4 = arg2;
-                int n18 = n2;
-                short s5 = (short)(sprxye4.cfr_renamed_3[n18] ^ s & arg1.cfr_renamed_3[n2]);
-                sprxye4.cfr_renamed_3[n18] = s5;
-                n17 = ++n2;
-            }
-            int n19 = n2 = 0;
-            while (n19 < n3) {
-                sprxye sprxye5 = arg4;
-                int n20 = n2;
-                short s6 = (short)(sprxye5.cfr_renamed_3[n20] ^ s & arg3.cfr_renamed_3[n2]);
-                sprxye5.cfr_renamed_3[n20] = s6;
-                n19 = ++n2;
-            }
-            int n21 = n2 = 0;
-            while (n21 < n3 - 1) {
-                sprxye sprxye6 = arg2;
-                int n22 = n2++;
-                sprxye6.cfr_renamed_3[n22] = sprxye6.cfr_renamed_3[n22 + 1];
-                n21 = n2;
-            }
-            arg2.cfr_renamed_3[n3 - 1] = 0;
-            n8 = ++n;
-        }
-        int n23 = n2 = 0;
-        while (n23 < n3 - 1) {
-            int n24 = n2++;
-            this.cfr_renamed_3[n24] = arg3.cfr_renamed_3[n3 - 2 - n24];
-            n23 = n2;
-        }
-        this.cfr_renamed_3[n3 - 1] = 0;
-    }
-
-    public abstract void cfr_renamed_5409(sprxye var1);
-
-    public abstract byte[] cfr_renamed_5410(int var1);
-
-    public void cfr_renamed_5411() {
-        int n;
-        int n2 = this.cfr_renamed_3.length;
-        int n3 = n = 0;
-        while (n3 < n2) {
-            sprxye sprxye2 = this;
-            int n4 = n;
-            short s = (short)(sprxye2.cfr_renamed_3[n] | -(this.cfr_renamed_3[n4] >>> 1) & this.cfr_renamed_4.cfr_renamed_5397() - 1);
-            sprxye2.cfr_renamed_3[n4] = s;
-            n3 = ++n;
-        }
-    }
-
-    public void cfr_renamed_5412(sprxye arg0, sprxye arg1) {
-        sprxye sprxye2 = this;
-        sprxye2.cfr_renamed_5401(arg0, arg1);
-        sprxye2.cfr_renamed_5402();
-    }
-
-    public abstract void cfr_renamed_5413(byte[] var1);
-
-    /*
-     * WARNING - void declaration
-     */
-    public sprxye(sprtff sprtff2) {
-        void arg0;
-        sprxye sprxye2 = this;
-        sprxye2.cfr_renamed_3 = new short[arg0.cfr_renamed_5403()];
-        sprxye2.cfr_renamed_4 = sprtff2;
-    }
-
-    public void cfr_renamed_5401(sprxye arg0, sprxye arg1) {
-        int n;
-        int n2 = this.cfr_renamed_3.length;
-        int n3 = n = 0;
-        while (n3 < n2) {
-            int n4;
-            this.cfr_renamed_3[n] = 0;
-            int n5 = n4 = 1;
-            while (n5 < n2 - n) {
-                int n6 = n;
-                short s = (short)(this.cfr_renamed_3[n6] + arg0.cfr_renamed_3[n + n4] * arg1.cfr_renamed_3[n2 - n4]);
-                this.cfr_renamed_3[n6] = s;
-                n5 = ++n4;
-            }
-            int n7 = n4 = 0;
-            while (n7 < n + 1) {
-                int n8 = n;
-                short s = (short)(this.cfr_renamed_3[n8] + arg0.cfr_renamed_3[n - n4] * arg1.cfr_renamed_3[n4]);
-                this.cfr_renamed_3[n8] = s;
-                n7 = ++n4;
-            }
-            n3 = ++n;
-        }
-    }
-
-    public void cfr_renamed_5414() {
-        int n;
-        int n2 = this.cfr_renamed_3.length;
-        int n3 = n = 0;
-        while (n3 < n2) {
-            sprxye sprxye2 = this;
-            this.cfr_renamed_3[n] = (short)sprxye.cfr_renamed_5396(sprxye2.cfr_renamed_3[n] & 0xFFFF, this.cfr_renamed_4.cfr_renamed_5397());
-            int n4 = n;
-            short s = (short)(3 & (this.cfr_renamed_3[n4] ^ this.cfr_renamed_3[n] >>> this.cfr_renamed_4.cfr_renamed_5398() - 1));
-            sprxye2.cfr_renamed_3[n4] = s;
-            n3 = ++n;
-        }
-    }
-
-    public byte[] cfr_renamed_5415(int arg0) {
-        return this.cfr_renamed_5410(arg0);
-    }
-
-    public static short cfr_renamed_5408(short arg0, short arg1) {
-        return (short)((arg0 & arg1) >>> 15);
-    }
-
-    public static byte cfr_renamed_5416(byte arg0) {
-        return (byte)((arg0 & 0xFF) % 3);
-    }
-
-    private /* synthetic */ void cfr_renamed_5417(sprxye arg0, sprxye arg1, sprxye arg2, sprxye arg3, sprxye arg4) {
-        int n;
-        int n2 = this.cfr_renamed_3.length;
-        int n3 = n = 0;
-        while (n3 < n2) {
-            int n4 = n++;
-            arg2.cfr_renamed_3[n4] = -arg1.cfr_renamed_3[n4];
-            n3 = n;
-        }
-        int n5 = n = 0;
-        while (n5 < n2) {
-            int n6 = n++;
-            this.cfr_renamed_3[n6] = arg0.cfr_renamed_3[n6];
-            n5 = n;
-        }
-        sprxye sprxye2 = arg3;
-        sprxye sprxye3 = arg3;
-        sprxye sprxye4 = arg3;
-        arg3.cfr_renamed_5401(this, arg2);
-        sprxye4.cfr_renamed_3[0] = (short)(sprxye4.cfr_renamed_3[0] + 2);
-        arg4.cfr_renamed_5401(arg3, this);
-        sprxye4.cfr_renamed_5401(arg4, arg2);
-        sprxye3.cfr_renamed_3[0] = (short)(sprxye3.cfr_renamed_3[0] + 2);
-        this.cfr_renamed_5401(arg3, arg4);
-        sprxye3.cfr_renamed_5401(this, arg2);
-        sprxye2.cfr_renamed_3[0] = (short)(sprxye2.cfr_renamed_3[0] + 2);
-        arg4.cfr_renamed_5401(arg3, this);
-        sprxye2.cfr_renamed_5401(arg4, arg2);
-        arg3.cfr_renamed_3[0] = (short)(arg3.cfr_renamed_3[0] + 2);
-        this.cfr_renamed_5401(arg3, arg4);
-    }
-
-    public byte[] cfr_renamed_5418(int arg0) {
-        byte by;
-        int n;
-        byte[] byArray = new byte[arg0];
-        int n2 = n = 0;
-        while (n2 < this.cfr_renamed_4.cfr_renamed_5405() / 5) {
-            by = (byte)(this.cfr_renamed_3[5 * n + 4] & 0xFF);
-            by = (byte)(3 * by + this.cfr_renamed_3[5 * n + 3] & 0xFF);
-            by = (byte)(3 * by + this.cfr_renamed_3[5 * n + 2] & 0xFF);
-            by = (byte)(3 * by + this.cfr_renamed_3[5 * n + 1] & 0xFF);
-            by = (byte)(3 * by + this.cfr_renamed_3[5 * n + 0] & 0xFF);
-            byArray[n++] = by;
-            n2 = n;
-        }
-        if (this.cfr_renamed_4.cfr_renamed_5405() > this.cfr_renamed_4.cfr_renamed_5405() / 5 * 5) {
-            int n3;
-            sprxye sprxye2 = this;
-            n = sprxye2.cfr_renamed_4.cfr_renamed_5405() / 5;
-            by = 0;
-            int n4 = n3 = sprxye2.cfr_renamed_4.cfr_renamed_5405() - 5 * n - 1;
-            while (n4 >= 0) {
-                int n5 = 3 * by + this.cfr_renamed_3[5 * n + n3];
-                by = (byte)(n5 & 0xFF);
-                n4 = --n3;
-            }
-            byArray[n] = by;
-        }
-        return byArray;
-    }
-
-    public abstract void cfr_renamed_5419(sprxye var1);
-
-    public abstract void cfr_renamed_5420(sprxye var1);
-
-    public abstract void cfr_renamed_5421(sprxye var1);
-
-    public static int cfr_renamed_5396(int arg0, int arg1) {
-        return arg0 % arg1;
-    }
-
-    public void cfr_renamed_5422(byte[] arg0) {
-        int n;
-        int n2 = this.cfr_renamed_3.length;
-        sprxye sprxye2 = this;
-        sprxye2.cfr_renamed_5413(arg0);
-        sprxye2.cfr_renamed_3[n2 - 1] = 0;
-        int n3 = n = 0;
-        while (n3 < this.cfr_renamed_4.cfr_renamed_5405()) {
-            int n4 = n2 - 1;
-            short s = (short)(this.cfr_renamed_3[n4] - this.cfr_renamed_3[n]);
-            this.cfr_renamed_3[n4] = s;
-            n3 = ++n;
-        }
-    }
-
-    /*
-     * WARNING - void declaration
-     */
-    public void cfr_renamed_5423(sprxye sprxye2, sprxye sprxye3, sprxye sprxye4, sprxye sprxye5, sprxye sprxye6) {
-        void arg4;
-        void arg3;
-        void arg2;
-        void arg0;
-        void arg1;
-        void v0 = arg1;
-        v0.cfr_renamed_5420((sprxye)arg0);
-        this.cfr_renamed_5417((sprxye)v0, (sprxye)arg0, (sprxye)arg2, (sprxye)arg3, (sprxye)arg4);
-    }
-
-    public static short cfr_renamed_5406(short arg0) {
-        return (short)((arg0 & 0xFFFF) % 3);
-    }
-
-    public void cfr_renamed_5424(sprxye arg0, sprxye arg1, sprxye arg2, sprxye arg3, sprxye arg4) {
-        short s;
-        int n;
-        int n2;
-        int n3 = this.cfr_renamed_3.length;
-        arg4.cfr_renamed_3[0] = 1;
-        int n4 = n2 = 0;
-        while (n4 < n3) {
-            arg1.cfr_renamed_3[n2++] = 1;
-            n4 = n2;
-        }
-        int n5 = n2 = 0;
-        while (n5 < n3 - 1) {
-            int n6 = n3 - 2 - n2;
-            short s2 = sprxye.cfr_renamed_5406((short)((arg0.cfr_renamed_3[n2] & 3) + 2 * (arg0.cfr_renamed_3[n3 - 1] & 3)));
-            arg2.cfr_renamed_3[n6] = s2;
-            n5 = ++n2;
-        }
-        arg2.cfr_renamed_3[n3 - 1] = 0;
-        int n7 = 1;
-        int n8 = n = 0;
-        while (n8 < 2 * (n3 - 1) - 1) {
-            int n9 = n2 = n3 - 1;
-            while (n9 > 0) {
-                sprxye sprxye2 = arg3;
-                int n10 = n2--;
-                sprxye2.cfr_renamed_3[n10] = sprxye2.cfr_renamed_3[n10 - 1];
-                n9 = n2;
-            }
-            arg3.cfr_renamed_3[0] = 0;
-            s = sprxye.cfr_renamed_5416((byte)(2 * arg2.cfr_renamed_3[0] * arg1.cfr_renamed_3[0]));
-            short s3 = sprxye.cfr_renamed_5408((short)(-n7), -arg2.cfr_renamed_3[0]);
-            int n11 = n7;
-            short s4 = (short)(n11 ^ s3 & (n11 ^ -n11));
-            n7 = s4;
-            n7 = (short)(s4 + 1);
-            int n12 = n2 = 0;
-            while (n12 < n3) {
-                short s5 = (short)(s3 & (arg1.cfr_renamed_3[n2] ^ arg2.cfr_renamed_3[n2]));
-                int n13 = n2;
-                arg1.cfr_renamed_3[n13] = (short)(arg1.cfr_renamed_3[n13] ^ s5);
-                int n14 = n2;
-                arg2.cfr_renamed_3[n14] = (short)(arg2.cfr_renamed_3[n14] ^ s5);
-                sprxye sprxye3 = arg3;
-                s5 = (short)(s3 & (sprxye3.cfr_renamed_3[n2] ^ arg4.cfr_renamed_3[n2]));
-                int n15 = n2;
-                sprxye3.cfr_renamed_3[n15] = (short)(sprxye3.cfr_renamed_3[n15] ^ s5);
-                int n16 = n2++;
-                arg4.cfr_renamed_3[n16] = (short)(arg4.cfr_renamed_3[n16] ^ s5);
-                n12 = n2;
-            }
-            int n17 = n2 = 0;
-            while (n17 < n3) {
-                sprxye sprxye4 = arg2;
-                int n18 = n2;
-                short s6 = sprxye.cfr_renamed_5416((byte)(sprxye4.cfr_renamed_3[n18] + s * arg1.cfr_renamed_3[n2]));
-                sprxye4.cfr_renamed_3[n18] = s6;
-                n17 = ++n2;
-            }
-            int n19 = n2 = 0;
-            while (n19 < n3) {
-                sprxye sprxye5 = arg4;
-                int n20 = n2;
-                short s7 = sprxye.cfr_renamed_5416((byte)(sprxye5.cfr_renamed_3[n20] + s * arg3.cfr_renamed_3[n2]));
-                sprxye5.cfr_renamed_3[n20] = s7;
-                n19 = ++n2;
-            }
-            int n21 = n2 = 0;
-            while (n21 < n3 - 1) {
-                sprxye sprxye6 = arg2;
-                int n22 = n2++;
-                sprxye6.cfr_renamed_3[n22] = sprxye6.cfr_renamed_3[n22 + 1];
-                n21 = n2;
-            }
-            arg2.cfr_renamed_3[n3 - 1] = 0;
-            n8 = ++n;
-        }
-        s = arg1.cfr_renamed_3[0];
-        int n23 = n2 = 0;
-        while (n23 < n3 - 1) {
-            int n24 = n2;
-            short s8 = sprxye.cfr_renamed_5416((byte)(s * arg3.cfr_renamed_3[n3 - 2 - n2]));
-            this.cfr_renamed_3[n24] = s8;
-            n23 = ++n2;
-        }
-        this.cfr_renamed_3[n3 - 1] = 0;
-    }
+         } else {
+            short[] recoveredValue33 = ((com.spire.presentation.packages.sprxye)(arg2)).spr_u201D_;
+            short[] recoveredValue34 = ((com.spire.presentation.packages.sprxye)(arg1)).spr_u201D_;
+            short recoveredValue35 = recoveredValue34[recoveredValue4];
+            int recoveredValue36 = -(recoveredValue35);
+            short recoveredValue37 = (short)(recoveredValue36);
+            int recoveredValue38 = recoveredValue4 + (1);
+            recoveredValue33[recoveredValue4] = recoveredValue37;
+            int recoveredValue39 = (int)(recoveredValue38);
+            int recoveredValue40 = (int)(recoveredValue38);
+            recoveredValue4 = recoveredValue39;
+            recoveredValue5 = recoveredValue40;
+            continue looprecoveredValue6;
+         }
+      }
+   }
 }
-

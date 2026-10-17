@@ -1,80 +1,77 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprhse;
-import com.spire.presentation.packages.sprjqe;
-import com.spire.presentation.packages.sprkme;
-import com.spire.presentation.packages.sprlre;
-import com.spire.presentation.packages.sproje;
-import com.spire.presentation.packages.spronq;
-import com.spire.presentation.packages.sprpse;
-import com.spire.presentation.packages.sprsve;
-
 public class sprove {
-    private sprlre cfr_renamed_2;
-    private sprlre cfr_renamed_3;
-    private sprlre cfr_renamed_4;
+   private sprlre spr_u203C_;
+   private sprlre spr_u201D_;
+   private sprlre spr_u2031_ = new sprlre();
 
-    public sprjqe cfr_renamed_1451() {
-        sprlre sprlre2 = new sprlre();
-        sprlre2.cfr_renamed_49(new sprpse(this.cfr_renamed_4));
-        if (this.cfr_renamed_3.cfr_renamed_84() != 0) {
-            sprlre2.cfr_renamed_49(new sprhse(true, 0, new sprpse(this.cfr_renamed_3)));
-        }
-        if (this.cfr_renamed_2.cfr_renamed_84() != 0) {
-            sprlre2.cfr_renamed_49(new sprhse(1 != 0, 1, new sprpse(this.cfr_renamed_2)));
-        }
-        return sprjqe.cfr_renamed_23(new sprpse(sprlre2));
-    }
+   public sprjqe spr_u2535__u2013_/* $VF was: spr┵– */() {
+      sprlre sprlre = new sprlre();
+      sprlre.spr_u2557__u222B_/* $VF was: spr╗∫ */(new sprpse(this.spr_u2031_));
+      if (this.spr_u201D_.spr_u2339_/* $VF was: spr⌹ */() != 0) {
+         sprlre.spr_u2557__u222B_/* $VF was: spr╗∫ */(new sprhse(true, 0, new sprpse(this.spr_u201D_)));
+      }
 
-    public sprove cfr_renamed_4845(sproje arg0) {
-        sprove sprove2 = this;
-        sprove2.cfr_renamed_2.cfr_renamed_49(arg0);
-        return sprove2;
-    }
+      if (this.spr_u203C_.spr_u2339_/* $VF was: spr⌹ */() != 0) {
+         sprlre.spr_u2557__u222B_/* $VF was: spr╗∫ */(new sprhse(true, 1, new sprpse(this.spr_u203C_)));
+      }
 
-    public sprove() {
-        sprove sprove2 = this;
-        this.cfr_renamed_4 = new sprlre();
-        sprove2.cfr_renamed_3 = new sprlre();
-        this.cfr_renamed_2 = new sprlre();
-    }
+      return sprjqe.spr_u2531__u201C_/* $VF was: spr┱“ */(new sprpse(sprlre));
+   }
 
-    public static String cfr_renamed_9(String s) {
-        int n = s.length();
-        int n2 = n - 1;
-        char[] cArray = new char[n];
-        int n3 = 4 << 4 ^ 3 << 1;
-        int cfr_ignored_0 = (2 ^ 5) << 4;
-        int n4 = n2;
-        int n5 = 3 << 3 ^ (3 ^ 5);
-        while (n4 >= 0) {
-            int n6 = n2--;
-            cArray[n6] = (char)(s.charAt(n6) ^ n5);
-            if (n2 < 0) break;
-            int n7 = n2--;
-            cArray[n7] = (char)(s.charAt(n7) ^ n3);
-            n4 = n2;
-        }
-        return new String(cArray);
-    }
+   public sprove spr_u2544__u222B_/* $VF was: spr╄∫ */(sproje sproje) {
+      this.spr_u203C_.spr_u2557__u222B_/* $VF was: spr╗∫ */(sproje);
+      return this;
+   }
 
-    public sprove cfr_renamed_4846(sprkme arg0, sprsve arg1) {
-        if (this.cfr_renamed_4.cfr_renamed_84() != this.cfr_renamed_3.cfr_renamed_84()) {
-            throw new IllegalStateException(spronq.cfr_renamed_9("hAzAnF;TuQ;G~CXPiAh\u0015hPj@~[xP;XnFo\u0015yP;\\u\u0015xZvXt[;ZiQ~G"));
-        }
-        sprove sprove2 = this;
-        sprove2.cfr_renamed_4.cfr_renamed_49(arg0);
-        sprove2.cfr_renamed_3.cfr_renamed_49(arg1);
-        return sprove2;
-    }
+   public sprove() {
+      this.spr_u201D_ = new sprlre();
+      this.spr_u203C_ = new sprlre();
+   }
 
-    public sprove cfr_renamed_4847(sprkme arg0) {
-        sprove sprove2 = this;
-        sprove2.cfr_renamed_4.cfr_renamed_49(arg0);
-        return sprove2;
-    }
+   public static String spr_u2156__u201C_/* $VF was: spr⅖“ */(String s) {
+      int k1 = 3 << 3 ^ 3 ^ 5;
+      int l1 = (2 ^ 5) << 4;
+      int i2 = 4 << 4 ^ 3 << 1;
+      int j2 = s.length();
+      char[] achar1 = new char[j2];
+      boolean flag = true;
+      int j;
+      int i1 = j = j2 - 1;
+      char[] achar = achar1;
+      int k = i2;
+      int l = i1;
+      int i = k1;
+
+      while (l >= 0) {
+         l1 = j;
+         int j1 = s.charAt(j);
+         j--;
+         achar[l1] = (char)(j1 ^ i);
+         if (j < 0) {
+            break;
+         }
+
+         j1 = j--;
+         achar[j1] = (char)(s.charAt(j1) ^ k);
+         l = j;
+      }
+
+      return new String(achar);
+   }
+
+   public sprove spr_u2511__u222B_/* $VF was: spr┑∫ */(sprkme sprkme, sprsve sprsve) {
+      if (this.spr_u2031_.spr_u2339_/* $VF was: spr⌹ */() != this.spr_u201D_.spr_u2339_/* $VF was: spr⌹ */()) {
+         throw new IllegalStateException(spronq.spr_u2156__u201C_/* $VF was: spr⅖“ */("hAzAnF;TuQ;G~CXPiAh\u0015hPj@~[xP;XnFo\u0015yP;\\u\u0015xZvXt[;ZiQ~G"));
+      }
+
+      this.spr_u2031_.spr_u2557__u222B_/* $VF was: spr╗∫ */(sprkme);
+      this.spr_u201D_.spr_u2557__u222B_/* $VF was: spr╗∫ */(sprsve);
+      return this;
+   }
+
+   public sprove spr_u257B__u21C6_/* $VF was: spr╻⇆ */(sprkme sprkme) {
+      this.spr_u2031_.spr_u2557__u222B_/* $VF was: spr╗∫ */(sprkme);
+      return this;
+   }
 }
-

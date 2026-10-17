@@ -1,77 +1,76 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
 import java.security.SecureRandom;
 
 public class sprged {
-    private final int cfr_renamed_119;
-    public static final int cfr_renamed_91 = 2;
-    private final SecureRandom cfr_renamed_0;
-    private final int cfr_renamed_1;
-    public static final int cfr_renamed_2 = 1;
-    private final int cfr_renamed_3;
-    private final int cfr_renamed_4;
+   private final int spr_u201C_;
+   public static final int spr_u2018_ = 2;
+   private final SecureRandom spr_u2020_;
+   private final int spr_u2026_;
+   public static final int spr_u203C_ = 1;
+   private final int spr_u201D_;
+   private final int spr_u2031_;
 
-    public sprged(int arg0, int arg1, int arg2, SecureRandom arg3) {
-        this(arg0, arg1, arg2, arg3, -1);
-    }
+   public sprged(int i, int j, int k, SecureRandom securerandom) {
+      this(i, j, k, securerandom, -1);
+   }
 
-    public int cfr_renamed_3341() {
-        return this.cfr_renamed_3;
-    }
+   public int spr_u2328__uFE3B_/* $VF was: spr⌨︻ */() {
+      return this.spr_u201D_;
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprged(int n, int n2, int n3, SecureRandom secureRandom, int n4) {
-        void arg4;
-        void arg2;
-        void arg1;
-        void arg0;
-        sprged sprged2 = this;
-        sprged sprged3 = this;
-        this.cfr_renamed_1 = arg0;
-        sprged3.cfr_renamed_4 = arg1;
-        sprged3.cfr_renamed_3 = arg2;
-        sprged2.cfr_renamed_119 = arg4;
-        sprged2.cfr_renamed_0 = secureRandom;
-    }
+   public sprged(int i, int j, int k, SecureRandom securerandom, int l) {
+      this.spr_u2026_ = i;
+      this.spr_u2031_ = j;
+      this.spr_u201D_ = k;
+      this.spr_u201C_ = l;
+      this.spr_u2020_ = securerandom;
+   }
 
-    public int cfr_renamed_2331() {
-        return this.cfr_renamed_1;
-    }
+   public int spr_u2535__uFE3C_/* $VF was: spr┵︼ */() {
+      return this.spr_u2026_;
+   }
 
-    public int cfr_renamed_1146() {
-        return this.cfr_renamed_4;
-    }
+   public int spr_u2444__u00AC_/* $VF was: spr⑄¬ */() {
+      return this.spr_u2031_;
+   }
 
-    public static String cfr_renamed_9(String s) {
-        int n = s.length();
-        int n2 = n - 1;
-        char[] cArray = new char[n];
-        int n3 = 3 ^ 5;
-        int cfr_ignored_0 = (2 ^ 5) << 4 ^ 1;
-        int n4 = n2;
-        int n5 = 3 << 3 ^ 3;
-        while (n4 >= 0) {
-            int n6 = n2--;
-            cArray[n6] = (char)(s.charAt(n6) ^ n5);
-            if (n2 < 0) break;
-            int n7 = n2--;
-            cArray[n7] = (char)(s.charAt(n7) ^ n3);
-            n4 = n2;
-        }
-        return new String(cArray);
-    }
+   public static String spr_u2156__u201C_/* $VF was: spr⅖“ */(String s) {
+      int j1 = (2 ^ 5) << 4 ^ 1;
+      int k1 = 3 << 3 ^ 3;
+      int l1 = 3 ^ 5;
+      int i2 = s.length();
+      char[] achar1 = new char[i2];
+      boolean flag = true;
+      int j;
+      int l = j = i2 - 1;
+      char[] achar = achar1;
+      int k = l1;
+      j1 = l;
+      int i = k1;
 
-    public int cfr_renamed_3375() {
-        return this.cfr_renamed_119;
-    }
+      while (j1 >= 0) {
+         k1 = j;
+         int i1 = s.charAt(j);
+         j--;
+         achar[k1] = (char)(i1 ^ i);
+         if (j < 0) {
+            break;
+         }
 
-    public SecureRandom cfr_renamed_1295() {
-        return this.cfr_renamed_0;
-    }
+         i1 = j--;
+         achar[i1] = (char)(s.charAt(i1) ^ k);
+         j1 = j;
+      }
+
+      return new String(achar);
+   }
+
+   public int spr_u257D__uFE3C_/* $VF was: spr╽︼ */() {
+      return this.spr_u201C_;
+   }
+
+   public SecureRandom spr_u257D__u2046_/* $VF was: spr╽⁆ */() {
+      return this.spr_u2020_;
+   }
 }
-

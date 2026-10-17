@@ -1,7 +1,5 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
+
 
 import com.spire.presentation.packages.sprbsa;
 import com.spire.presentation.packages.sprlqd;
@@ -12,43 +10,36 @@ import java.io.IOException;
 import java.io.InputStream;
 import java.io.OutputStream;
 
-public class spropd
-implements sprrl,
-sprvi {
-    private boolean cfr_renamed_3;
-    private InputStream cfr_renamed_4;
+public class spropd implements sprrl, sprvi {
+   private boolean spr_u201D_ = false;
+   private InputStream spr_u2031_;
 
-    @Override
-    public Object cfr_renamed_480() {
-        return this.cfr_renamed_2920();
-    }
+   @Override
+   public Object spr_uFE34__uFEFF__u2014_/* $VF was: spr︴﻿— */() {
+      return this.spr_u2530__uFEFF__u2014_/* $VF was: spr┰﻿— */();
+   }
 
-    @Override
-    public InputStream cfr_renamed_2920() {
-        spropd spropd2 = this;
-        spropd2.cfr_renamed_4156();
-        return spropd2.cfr_renamed_4;
-    }
+   @Override
+   public InputStream spr_u2530__uFEFF__u2014_/* $VF was: spr┰﻿— */() {
+      this.spr_uFEFF__u2014__u21A0_/* $VF was: spr﻿—↠ */();
+      return this.spr_u2031_;
+   }
 
-    @Override
-    public void cfr_renamed_624(OutputStream arg0) throws IOException, sprlqd {
-        spropd spropd2 = this;
-        spropd2.cfr_renamed_4156();
-        sprbsa.cfr_renamed_472(spropd2.cfr_renamed_4, arg0);
-        spropd2.cfr_renamed_4.close();
-    }
+   @Override
+   public void spr_u21AE__uFEFF__u2014_/* $VF was: spr↮﻿— */(OutputStream outputstream) throws IOException, sprlqd {
+      this.spr_uFEFF__u2014__u21A0_/* $VF was: spr﻿—↠ */();
+      sprbsa.spr_u2502__u201D_/* $VF was: spr│” */(this.spr_u2031_, outputstream);
+      this.spr_u2031_.close();
+   }
 
-    public spropd(InputStream inputStream) {
-        spropd spropd2 = this;
-        spropd2.cfr_renamed_3 = false;
-        spropd2.cfr_renamed_4 = inputStream;
-    }
+   public spropd(InputStream inputstream) {
+      this.spr_u2031_ = inputstream;
+   }
 
-    private synchronized /* synthetic */ void cfr_renamed_4156() {
-        if (this.cfr_renamed_3) {
-            throw new IllegalStateException(sprugb.cfr_renamed_9("M\u001d]\u0000|?m5}#o2b5G>~%z\u0003z\"k1cpm1`pa>b).2kp{#k4.?`3k"));
+   private synchronized /* synthetic */ void spr_uFEFF__u2014__u21A0_() {
+        if (this.spr_u201D_) {
+            throw new IllegalStateException(sprugb.spr_u2156__u201C_((String)"M\u001d]\u0000|?m5}#o2b5G>~%z\u0003z\"k1cpm1`pa>b).2kp{#k4.?`3k"));
         }
-        this.cfr_renamed_3 = true;
+        this.spr_u201D_ = true;
     }
 }
-

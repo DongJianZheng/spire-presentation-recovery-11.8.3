@@ -1,117 +1,94 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprbzm;
-import com.spire.presentation.packages.sprcqq;
-import com.spire.presentation.packages.spreen;
-import com.spire.presentation.packages.sprhkaa;
-import com.spire.presentation.packages.sprpdja;
-import com.spire.presentation.packages.sprqdn;
-import com.spire.presentation.packages.sprtea;
-import com.spire.presentation.packages.sprwen;
-import com.spire.presentation.packages.sprwmr;
-
 @sprtea
-public class sprdan
-extends spreen {
-    private spreen cfr_renamed_1;
-    private sprpdja cfr_renamed_2;
-    private long cfr_renamed_3;
-    private long cfr_renamed_4;
+public class sprdan extends spreen {
+   private spreen spr_u2026_;
+   private sprpdja spr_u203C_ = new sprpdja();
+   private long spr_u201D_;
+   private long spr_u2031_;
 
-    /*
-     * WARNING - void declaration
-     */
-    @Override
-    public void cfr_renamed_4924(byte[] byArray, int n, int n2) {
-        void arg2;
-        void arg1;
-        void arg0;
-        sprdan sprdan2 = this;
-        sprdan2.cfr_renamed_1.cfr_renamed_4924((byte[])arg0, (int)arg1, (int)arg2);
-        sprdan2.cfr_renamed_4 = sprqdn.cfr_renamed_12085(byArray, (int)arg1, (int)arg2, this.cfr_renamed_4);
-        sprdan2.cfr_renamed_3 += (long)arg2;
-    }
+   @Override
+   public void spr_u215F__u00A9_/* $VF was: spr⅟© */(byte[] abyte, int i, int j) {
+      this.spr_u2026_.spr_u215F__u00A9_/* $VF was: spr⅟© */(abyte, i, j);
+      this.spr_u2031_ = sprqdn.spr_u25A5__u2502_/* $VF was: spr▥│ */(abyte, i, j, this.spr_u2031_);
+      this.spr_u201D_ += j;
+   }
 
-    @Override
-    public long cfr_renamed_11547(long arg0, int arg1) {
-        throw new sprcqq(sprwmr.cfr_renamed_9("S\u000ebFj\u0003s\u000eh\u0002'\tuFh\u0016b\u0014f\u0012n\tiFn\u0015'\bh\u0012'\u000fj\u0016k\u0003j\u0003i\u0012b\u0002)"));
-    }
+   @Override
+   public long spr_u2509__u2502_/* $VF was: spr┉│ */(long i, int j) {
+      throw new sprcqq(
+         sprwmr.spr_u2156__u201C_/* $VF was: spr⅖“ */(
+            "S\u000ebFj\u0003s\u000eh\u0002'\tuFh\u0016b\u0014f\u0012n\tiFn\u0015'\bh\u0012'\u000fj\u0016k\u0003j\u0003i\u0012b\u0002)"
+         )
+      );
+   }
 
-    private /* synthetic */ spreen cfr_renamed_12086(spreen arg0) {
-        return new sprbzm(9, arg0);
-    }
+   @Override
+   public void spr_u215C__u2501_/* $VF was: spr⅜━ */(long i) {
+      throw new sprcqq(
+         sprhkaa.spr_u2156__u201C_/* $VF was: spr⅖“ */(
+            "\\\u001amRe\u0017|\u001ag\u0016(\u001dzRg\u0002m\u0000i\u0006a\u001dfRa\u0001(\u001cg\u0006(\u001be\u0002d\u0017e\u0017f\u0006m\u0016&"
+         )
+      );
+   }
 
-    @Override
-    public void cfr_renamed_11561(long arg0) {
-        throw new sprcqq(sprhkaa.cfr_renamed_9("\\\u001amRe\u0017|\u001ag\u0016(\u001dzRg\u0002m\u0000i\u0006a\u001dfRa\u0001(\u001cg\u0006(\u001be\u0002d\u0017e\u0017f\u0006m\u0016&"));
-    }
+   public sprdan(sprwen sprwen) {
+      this.spr_u2026_ = sprwen.spr_u222D__u2502_/* $VF was: spr∭│ */(this.spr_u203C_);
+   }
 
-    public sprdan(sprwen sprwen2) {
-        sprdan sprdan2 = this;
-        this.cfr_renamed_2 = new sprpdja();
-        this.cfr_renamed_1 = sprwen2.cfr_renamed_12087(this.cfr_renamed_2);
-    }
+   @Override
+   public boolean spr_u201D__u2502_/* $VF was: spr”│ */() {
+      return this.spr_u2026_.spr_u201D__u2502_/* $VF was: spr”│ */();
+   }
 
-    @Override
-    public boolean cfr_renamed_11560() {
-        return this.cfr_renamed_1.cfr_renamed_11560();
-    }
+   @Override
+   public long spr_u25A6_/* $VF was: spr▦ */() {
+      return this.spr_u2026_.spr_u25A6_/* $VF was: spr▦ */();
+   }
 
-    @Override
-    public long cfr_renamed_3274() {
-        return this.cfr_renamed_1.cfr_renamed_3274();
-    }
+   @Override
+   public boolean spr_u251D__u2502_/* $VF was: spr┝│ */() {
+      return this.spr_u2026_.spr_u251D__u2502_/* $VF was: spr┝│ */();
+   }
 
-    @Override
-    public boolean cfr_renamed_11552() {
-        return this.cfr_renamed_1.cfr_renamed_11552();
-    }
+   public long spr_u25CD__u2501_/* $VF was: spr◍━ */() {
+      return this.spr_u2031_;
+   }
 
-    public long cfr_renamed_11599() {
-        return this.cfr_renamed_4;
-    }
+   @Override
+   public void spr_u222D__u00AE_/* $VF was: spr∭® */() {
+      this.spr_u2026_.spr_u222D__u00AE_/* $VF was: spr∭® */();
+   }
 
-    @Override
-    public void cfr_renamed_2947() {
-        this.cfr_renamed_1.cfr_renamed_2947();
-    }
+   public spreen spr_u322E__u20DE__u2501_/* $VF was: spr㈮⃞━ */() {
+      this.spr_u2026_.spr_u222C__uFEFF__u2014_/* $VF was: spr∬﻿— */();
+      return this.spr_u203C_;
+   }
 
-    private /* synthetic */ sprdan() {
-        sprdan sprdan2 = this;
-        sprdan2.cfr_renamed_2 = new sprpdja();
-        sprdan2.cfr_renamed_1 = sprdan2.cfr_renamed_12086(this.cfr_renamed_2);
-    }
+   @Override
+   public void spr_u25CF__u2501_/* $VF was: spr●━ */(long i) {
+   }
 
-    public spreen cfr_renamed_12088() {
-        sprdan sprdan2 = this;
-        sprdan2.cfr_renamed_1.cfr_renamed_2637();
-        return sprdan2.cfr_renamed_2;
-    }
+   @Override
+   public boolean spr_u2046__u2502_/* $VF was: spr⁆│ */() {
+      return this.spr_u2026_.spr_u2046__u2502_/* $VF was: spr⁆│ */();
+   }
 
-    @Override
-    public void cfr_renamed_11548(long arg0) {
-    }
+   @Override
+   public int spr_u2586__u00AC_/* $VF was: spr▆¬ */(byte[] abyte, int i, int j) {
+      throw new sprcqq(
+         sprwmr.spr_u2156__u201C_/* $VF was: spr⅖“ */(
+            "S\u000ebFj\u0003s\u000eh\u0002'\tuFh\u0016b\u0014f\u0012n\tiFn\u0015'\bh\u0012'\u000fj\u0016k\u0003j\u0003i\u0012b\u0002)"
+         )
+      );
+   }
 
-    @Override
-    public boolean cfr_renamed_11557() {
-        return this.cfr_renamed_1.cfr_renamed_11557();
-    }
+   @Override
+   public long spr_u2031__u2013_/* $VF was: spr‱– */() {
+      return this.spr_u2026_.spr_u2031__u2013_/* $VF was: spr‱– */();
+   }
 
-    @Override
-    public int cfr_renamed_11556(byte[] arg0, int arg1, int arg2) {
-        throw new sprcqq(sprwmr.cfr_renamed_9("S\u000ebFj\u0003s\u000eh\u0002'\tuFh\u0016b\u0014f\u0012n\tiFn\u0015'\bh\u0012'\u000fj\u0016k\u0003j\u0003i\u0012b\u0002)"));
-    }
-
-    @Override
-    public long cfr_renamed_806() {
-        return this.cfr_renamed_1.cfr_renamed_806();
-    }
-
-    public long cfr_renamed_12089() {
-        return this.cfr_renamed_3;
-    }
+   public long spr_u2507__u2502_/* $VF was: spr┇│ */() {
+      return this.spr_u201D_;
+   }
 }
-

@@ -1,70 +1,81 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprcen;
-import com.spire.presentation.packages.sprco;
-import com.spire.presentation.packages.sprlfh;
-import com.spire.presentation.packages.sprqqe;
-import com.spire.presentation.packages.sprrvm;
-import com.spire.presentation.packages.sprsjh;
-import com.spire.presentation.packages.sprszm;
-import com.spire.presentation.packages.sprxgf;
-import java.util.ArrayList;
 import java.util.Collections;
 import java.util.Iterator;
 import java.util.List;
 
-public class sproeh
-extends sprqqe {
-    private final List<sprlfh> cfr_renamed_4;
+public class sproeh extends sprqqe {
+   private final List<sprlfh> spr_u2031_;
 
-    public List<sprlfh> cfr_renamed_4171() {
-        return this.cfr_renamed_4;
-    }
+   public List<sprlfh> spr_u06E9__u21A0_/* $VF was: spr۩↠ */() {
+      return this.spr_u2031_;
+   }
 
-    public static sproeh cfr_renamed_23(Object arg0) {
-        if (arg0 instanceof sproeh) {
-            return (sproeh)arg0;
-        }
-        if (arg0 != null) {
-            return new sproeh(sprszm.cfr_renamed_23(arg0));
-        }
-        return null;
-    }
+   public static com.spire.presentation.packages.sproeh spr_u2531__u201C_(java.lang.Object arg0) {
+      boolean recoveredValue0 = (arg0 instanceof com.spire.presentation.packages.sproeh);
+      if ((recoveredValue0 ? 1 : 0) == 0) {
+         if (arg0 == null) {
+            return (com.spire.presentation.packages.sproeh)(null);
+         } else {
+            com.spire.presentation.packages.sproeh recoveredValue3 = new com.spire.presentation.packages.sproeh((com.spire.presentation.packages.sprszm)((com.spire.presentation.packages.sprszm.spr_u2531__u201C_((java.lang.Object)(arg0)))));
+            return (com.spire.presentation.packages.sproeh)(recoveredValue3);
+         }
+      } else {
+         com.spire.presentation.packages.sproeh recoveredValue4 = (com.spire.presentation.packages.sproeh)(arg0);
+         return (com.spire.presentation.packages.sproeh)(recoveredValue4);
+      }
+   }
 
-    public sproeh(List<sprlfh> list) {
-        this.cfr_renamed_4 = Collections.unmodifiableList(list);
-    }
+   
 
-    public static sprsjh cfr_renamed_7843() {
-        return new sprsjh();
-    }
+   public static sprsjh spr_u244A__u232C_/* $VF was: spr⑊⌬ */() {
+      return new sprsjh();
+   }
 
-    @Override
-    public sprxgf cfr_renamed_119() {
-        Iterator<sprlfh> iterator;
-        sprrvm sprrvm2 = new sprrvm();
-        Iterator<sprlfh> iterator2 = iterator = this.cfr_renamed_4.iterator();
-        while (iterator2.hasNext()) {
-            sprlfh sprlfh2 = iterator.next();
-            iterator2 = iterator;
-            sprrvm2.cfr_renamed_5004(sprlfh2);
-        }
-        return new sprcen(sprrvm2);
-    }
+   @Override
+   public sprxgf spr_u201C_/* $VF was: spr“ */() {
+      sprrvm sprrvm = new sprrvm();
+      Iterator iterator;
+      Iterator iterator1 = iterator = this.spr_u2031_.iterator();
 
-    private /* synthetic */ sproeh(sprszm arg0) {
-        Iterator<sprco> iterator;
-        ArrayList<sprlfh> arrayList = new ArrayList<sprlfh>();
-        Iterator<sprco> iterator2 = iterator = arg0.iterator();
-        while (iterator2.hasNext()) {
-            Iterator<sprco> iterator3 = iterator;
-            iterator2 = iterator3;
-            arrayList.add(sprlfh.cfr_renamed_23(iterator3.next()));
-        }
-        this.cfr_renamed_4 = Collections.unmodifiableList(arrayList);
-    }
+      while (iterator1.hasNext()) {
+         sprlfh sprlfh = (sprlfh)iterator.next();
+         iterator1 = iterator;
+         sprrvm.spr_u2153__u2502_/* $VF was: spr⅓│ */(sprlfh);
+      }
+
+      return new sprcen(sprrvm);
+   }
+
+
+   public sproeh(java.util.List<com.spire.presentation.packages.sprlfh> arg0) {
+      super();
+      java.util.List recoveredValue0 = java.util.Collections.unmodifiableList((java.util.List)(arg0));
+      this.spr_u2031_ = (java.util.List<com.spire.presentation.packages.sprlfh>)(recoveredValue0);
+      return;
+   }
+
+   private sproeh(com.spire.presentation.packages.sprszm arg0) {
+      super();
+      java.util.ArrayList recoveredValue1 = new java.util.ArrayList();
+      java.util.ArrayList recoveredValue2 = recoveredValue1;
+      java.util.Iterator recoveredValue3 = ((com.spire.presentation.packages.sprszm)(arg0)).iterator();
+      java.util.Iterator recoveredValue4 = recoveredValue3;
+      java.util.Iterator recoveredValue5 = (java.util.Iterator)(recoveredValue3);
+      looprecoveredValue6: while (true) {
+         boolean recoveredValue7 = ((java.util.Iterator)(recoveredValue5)).hasNext();
+         if ((recoveredValue7 ? 1 : 0) == 0) {
+            java.util.List recoveredValue8 = java.util.Collections.unmodifiableList((java.util.List)(recoveredValue2));
+            this.spr_u2031_ = (java.util.List<com.spire.presentation.packages.sprlfh>)(recoveredValue8);
+            return;
+         } else {
+            java.lang.Object recoveredValue9 = ((java.util.Iterator)(recoveredValue4)).next();
+            com.spire.presentation.packages.sprlfh recoveredValue10 = com.spire.presentation.packages.sprlfh.spr_u2531__u201C_((java.lang.Object)(recoveredValue9));
+            boolean recoveredValue11 = ((java.util.ArrayList)(recoveredValue2)).add((java.lang.Object)(recoveredValue10));
+            java.util.Iterator recoveredValue12 = (java.util.Iterator)(recoveredValue4);
+            recoveredValue5 = recoveredValue12;
+            continue looprecoveredValue6;
+         }
+      }
+   }
 }
-

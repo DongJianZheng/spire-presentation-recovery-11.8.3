@@ -1,81 +1,63 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprgfh;
-import com.spire.presentation.packages.sprhmy;
-import com.spire.presentation.packages.sprhr;
-import com.spire.presentation.packages.spris;
-import com.spire.presentation.packages.sprjeh;
-import com.spire.presentation.packages.sprjwj;
-import com.spire.presentation.packages.sprlem;
-import com.spire.presentation.packages.sproze;
-import com.spire.presentation.packages.sprrr;
-import com.spire.presentation.packages.sprsqaa;
-import com.spire.presentation.packages.spruih;
-import com.spire.presentation.packages.sprvhm;
-import com.spire.presentation.packages.sprxp;
-import com.spire.presentation.packages.sprzgi;
-import java.security.Key;
 import java.security.interfaces.ECPublicKey;
 import javax.crypto.Cipher;
 import javax.crypto.spec.SecretKeySpec;
 
-public class sprdyj
-implements sprxp {
-    private final byte[] cfr_renamed_2;
-    private final sprrr cfr_renamed_3;
-    private final ECPublicKey cfr_renamed_4;
+public class sprdyj implements sprxp {
+   private final byte[] spr_u203C_;
+   private final sprrr spr_u201D_;
+   private final ECPublicKey spr_u2031_;
 
-    /*
-     * WARNING - void declaration
-     */
-    private /* synthetic */ sprdyj(ECPublicKey eCPublicKey, byte[] byArray, sprrr sprrr2) {
-        void arg1;
-        void arg0;
-        sprdyj sprdyj2 = this;
-        this.cfr_renamed_4 = arg0;
-        sprdyj2.cfr_renamed_2 = arg1;
-        sprdyj2.cfr_renamed_3 = sprrr2;
-    }
+   @Override
+   public sprjeh spr_u2589__u2013_/* $VF was: spr▉– */(byte[] abyte) {
+      try {
+         Cipher cipher;
+         (cipher = this.spr_u201D_.spr_u2121_/* $VF was: spr℡ */(sprsqaa.spr_u2156__u201C_/* $VF was: spr⅖“ */("w$a9y5\u007f\u0007[\u0004Z#z1\u0000E\u0004")))
+            .init(3, this.spr_u2031_, new sprzgi(this.spr_u203C_, true));
+         byte[] abyte1 = cipher.wrap(new SecretKeySpec(abyte, sprhmy.spr_u2156__u201C_/* $VF was: spr⅖“ */("x\u001aj")));
+         int i = (this.spr_u2031_.getParams().getCurve().getField().getFieldSize() + 7) / 8;
+         sprdyj sprdyj;
+         if (abyte1[0] == 4) {
+            i = 2 * i + 1;
+            sprdyj = this;
+         } else {
+            i++;
+            sprdyj = this;
+         }
 
-    public /* synthetic */ sprdyj(ECPublicKey arg0, byte[] arg1, sprrr arg2, sprjwj arg3) {
-        this(arg0, arg1, arg2);
-    }
+         sprlem sprlem = com.spire.presentation.packages.sprlem.spr_u2531__u201C_/* $VF was: spr┱“ */(
+            sprvhm.spr_u2531__u201C_/* $VF was: spr┱“ */(sprdyj.spr_u2031_.getEncoded()).spr_u250F_/* $VF was: spr┏ */().spr_u25D1_/* $VF was: spr◑ */()
+         );
+         spruih spruih = com.spire.presentation.packages.spruih.spr_u244A__u232C_/* $VF was: spr⑊⌬ */()
+            .spr_u00AE__u232D_/* $VF was: spr®⌭ */(sprgfh.spr_u2021__u232D_/* $VF was: spr‡⌭ */(sproze.spr_u25A7__u201D_/* $VF was: spr▧” */(abyte1, 0, i)))
+            .spr_u215F__u232D_/* $VF was: spr⅟⌭ */(sproze.spr_u25A7__u201D_/* $VF was: spr▧” */(abyte1, i, i + abyte.length))
+            .spr_u2510__u232E_/* $VF was: spr┐⌮ */(sproze.spr_u25A7__u201D_/* $VF was: spr▧” */(abyte1, i + abyte.length, abyte1.length))
+            .spr_u257B__u232D_/* $VF was: spr╻⌭ */();
+         if (sprlem.spr_u2327__u222E_/* $VF was: spr⌧∮ */(sprhr.spr_u2026_)) {
+            return sprjeh.spr_u2557__u232E_/* $VF was: spr╗⌮ */(spruih);
+         } else if (sprlem.spr_u2327__u222E_/* $VF was: spr⌧∮ */(spris.spr_uFE3B_)) {
+            return sprjeh.spr_u232B__u2339_/* $VF was: spr⌫⌹ */(spruih);
+         } else {
+            throw new IllegalStateException(
+               sprsqaa.spr_u2156__u201C_/* $VF was: spr⅖“ */(
+                  "\u0002W\u0013[\u0000[\u0015\\\u0004\u0012\u001bW\t\u0012\u0013G\u0002D\u0015\u0012\u0019AP\\\u001fFPb]\u0000E\u0004P]\u0002\u00122@\u0011[\u001eB\u001f]\u001c\u0012 \u0000E\u0004\u0002\u0003"
+               )
+            );
+         }
+      } catch (Exception exception) {
+         throw new RuntimeException(exception.getMessage(), exception);
+      }
+   }
 
-    @Override
-    public sprjeh cfr_renamed_9524(byte[] arg0) {
-        spruih spruih2;
-        sprlem sprlem2;
-        block6: {
-            try {
-                sprdyj sprdyj2;
-                sprdyj sprdyj3 = this;
-                Cipher cipher = sprdyj3.cfr_renamed_3.cfr_renamed_1496(sprsqaa.cfr_renamed_9("w$a9y5\u007f\u0007[\u0004Z#z1\u0000E\u0004"));
-                cipher.init(3, (Key)this.cfr_renamed_4, new sprzgi(this.cfr_renamed_2, true));
-                byte[] byArray = cipher.wrap(new SecretKeySpec(arg0, sprhmy.cfr_renamed_9("x\u001aj")));
-                int n = (sprdyj3.cfr_renamed_4.getParams().getCurve().getField().getFieldSize() + 7) / 8;
-                if (byArray[0] == 4) {
-                    n = 2 * n + 1;
-                    sprdyj2 = this;
-                } else {
-                    sprdyj2 = this;
-                }
-                sprlem2 = sprlem.cfr_renamed_23(sprvhm.cfr_renamed_23(sprdyj2.cfr_renamed_4.getEncoded()).cfr_renamed_593().cfr_renamed_284());
-                int n2 = ++n;
-                spruih2 = spruih.cfr_renamed_7843().cfr_renamed_9525(sprgfh.cfr_renamed_8407(sproze.cfr_renamed_533(byArray, 0, n))).cfr_renamed_9526(sproze.cfr_renamed_533(byArray, n2, n2 + arg0.length)).cfr_renamed_9527(sproze.cfr_renamed_533(byArray, n + arg0.length, byArray.length)).cfr_renamed_9528();
-                if (!sprlem2.cfr_renamed_5078(sprhr.cfr_renamed_1)) break block6;
-                return sprjeh.cfr_renamed_8320(spruih2);
-            }
-            catch (Exception exception) {
-                throw new RuntimeException(exception.getMessage(), exception);
-            }
-        }
-        if (sprlem2.cfr_renamed_5078(spris.cfr_renamed_96)) {
-            return sprjeh.cfr_renamed_8321(spruih2);
-        }
-        throw new IllegalStateException(sprsqaa.cfr_renamed_9("\u0002W\u0013[\u0000[\u0015\\\u0004\u0012\u001bW\t\u0012\u0013G\u0002D\u0015\u0012\u0019AP\\\u001fFPb]\u0000E\u0004P]\u0002\u00122@\u0011[\u001eB\u001f]\u001c\u0012 \u0000E\u0004\u0002\u0003"));
-    }
+   private sprdyj(java.security.interfaces.ECPublicKey arg0, byte[] arg1, com.spire.presentation.packages.sprrr arg2) {
+      super();
+      this.spr_u2031_ = arg0;
+      this.spr_u203C_ = arg1;
+      this.spr_u201D_ = arg2;
+   }
+
+   public sprdyj(java.security.interfaces.ECPublicKey arg0, byte[] arg1, com.spire.presentation.packages.sprrr arg2, com.spire.presentation.packages.sprjwj arg3) {
+      this((java.security.interfaces.ECPublicKey)(arg0), (byte[])(arg1), (com.spire.presentation.packages.sprrr)(arg2));
+   }
 }
-

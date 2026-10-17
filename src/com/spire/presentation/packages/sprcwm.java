@@ -1,43 +1,32 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.spralq;
-import com.spire.presentation.packages.sprro;
-import com.spire.presentation.packages.sprtea;
-import com.spire.presentation.packages.sprwo;
-
 @sprtea
-public class sprcwm
-implements sprro {
-    private spralq cfr_renamed_3;
-    private int cfr_renamed_4;
+public class sprcwm implements sprro {
+   private spralq spr_u201D_;
+   private int spr_u2031_;
 
-    @Override
-    public void cfr_renamed_12764(sprwo arg0) {
-        this.cfr_renamed_3.put(arg0.getClass(), arg0);
-    }
+   @Override
+   public void spr_u257A__u2013_/* $VF was: spr╺– */(sprwo sprwo) {
+      this.spr_u201D_.put(sprwo.getClass(), sprwo);
+   }
 
-    @Override
-    public int cfr_renamed_12589() {
-        return this.cfr_renamed_4;
-    }
+   @Override
+   public int spr_u215A__uFEFF__u2014_/* $VF was: spr⅚﻿— */() {
+      return this.spr_u2031_;
+   }
 
-    @Override
-    public boolean cfr_renamed_12765(Class arg0) {
-        return this.cfr_renamed_3.containsKey(arg0);
-    }
+   @Override
+   public boolean spr_u246B__u2013_/* $VF was: spr⑫– */(Class oclass) {
+      return this.spr_u201D_.containsKey(oclass);
+   }
 
-    @Override
-    public sprwo cfr_renamed_12690(Class arg0) {
-        return (sprwo)this.cfr_renamed_3.get(arg0);
-    }
+   @Override
+   public sprwo spr_u2328__u2013_/* $VF was: spr⌨– */(Class oclass) {
+      return (sprwo)this.spr_u201D_.get(oclass);
+   }
 
-    public sprcwm(int n) {
-        this.cfr_renamed_4 = n;
-        sprcwm sprcwm2 = this;
-        this.cfr_renamed_3 = new spralq();
-    }
+   public sprcwm(int i) {
+      this.spr_u2031_ = i;
+      this.spr_u201D_ = new spralq();
+   }
 }
-

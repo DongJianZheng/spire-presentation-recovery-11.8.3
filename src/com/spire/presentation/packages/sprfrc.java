@@ -1,13 +1,5 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprkra;
-import com.spire.presentation.packages.sprsc;
-import com.spire.presentation.packages.spruhe;
-import com.spire.presentation.packages.sprvva;
-import com.spire.presentation.packages.sprzsc;
 import java.io.ByteArrayInputStream;
 import java.io.IOException;
 import java.io.InputStream;
@@ -15,98 +7,98 @@ import java.io.OutputStream;
 import java.util.Vector;
 
 public class sprfrc {
-    public short[] cfr_renamed_2;
-    public Vector cfr_renamed_3;
-    public Vector cfr_renamed_4;
+   public short[] spr_u203C_;
+   public Vector spr_u201D_;
+   public Vector spr_u2031_;
 
-    public Vector spr\u2102\ufe34() {
-        return this.cfr_renamed_4;
-    }
+   public Vector spr_u2102__uFE34_() {
+      return this.spr_u2031_;
+   }
 
-    public static sprfrc cfr_renamed_2628(sprsc arg0, InputStream arg1) throws IOException {
-        ByteArrayInputStream byteArrayInputStream;
-        int n;
-        int n2 = sprzsc.cfr_renamed_2630(arg1);
-        short[] sArray = new short[n2];
-        int n3 = n = 0;
-        while (n3 < n2) {
-            sArray[n++] = sprzsc.cfr_renamed_2630(arg1);
-            n3 = n;
-        }
-        Vector vector = null;
-        if (sprzsc.cfr_renamed_2631(arg0)) {
-            vector = sprzsc.cfr_renamed_2659(false, arg1);
-        }
-        Vector<spruhe> vector2 = new Vector<spruhe>();
-        byte[] byArray = sprzsc.cfr_renamed_2629(arg1);
-        ByteArrayInputStream byteArrayInputStream2 = byteArrayInputStream = new ByteArrayInputStream(byArray);
-        while (byteArrayInputStream2.available() > 0) {
-            ByteArrayInputStream byteArrayInputStream3 = byteArrayInputStream;
-            byteArrayInputStream2 = byteArrayInputStream3;
-            sprvva sprvva2 = sprzsc.cfr_renamed_2768(sprzsc.cfr_renamed_2629(byteArrayInputStream3));
-            vector2.addElement(spruhe.cfr_renamed_23(sprvva2));
-        }
-        return new sprfrc(sArray, vector, vector2);
-    }
+   public static sprfrc spr_u232B__uFE34_/* $VF was: spr⌫︴ */(sprsc sprsc, InputStream inputstream) throws IOException {
+      short short1;
+      short[] ashort1 = new short[short1 = sprzsc.spr_u2327__u2023_/* $VF was: spr⌧‣ */(inputstream)];
+      short short2 = 1;
+      short[] ashort = ashort1;
 
-    public Vector cfr_renamed_2882() {
-        return this.cfr_renamed_3;
-    }
+      int i;
+      for (int j = i = 0; j < short1; j = i) {
+         int k = i;
+         short2 = sprzsc.spr_u2327__u2023_/* $VF was: spr⌧‣ */(inputstream);
+         i++;
+         ashort[k] = short2;
+      }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprfrc(short[] sArray, Vector vector, Vector vector2) {
-        void arg1;
-        void arg0;
-        sprfrc sprfrc2 = this;
-        this.cfr_renamed_2 = arg0;
-        sprfrc2.cfr_renamed_3 = arg1;
-        sprfrc2.cfr_renamed_4 = vector2;
-    }
+      Vector vector1 = null;
+      if (sprzsc.spr_u2553__u2023_/* $VF was: spr╓‣ */(sprsc)) {
+         vector1 = sprzsc.spr_u215F__u2022_/* $VF was: spr⅟• */(false, inputstream);
+      }
 
-    public short[] cfr_renamed_2896() {
-        return this.cfr_renamed_2;
-    }
+      Vector vector = new Vector();
+      byte[] abyte = sprzsc.spr_u2122__u2023_/* $VF was: spr™‣ */(inputstream);
+      ByteArrayInputStream bytearrayinputstream;
+      ByteArrayInputStream bytearrayinputstream1 = bytearrayinputstream = new ByteArrayInputStream(abyte);
 
-    public void cfr_renamed_2623(OutputStream arg0) throws IOException {
-        Object object;
-        int n;
-        sprfrc sprfrc2;
-        if (this.cfr_renamed_2 == null || this.cfr_renamed_2.length == 0) {
-            sprzsc.cfr_renamed_2625(0, arg0);
-            sprfrc2 = this;
-        } else {
-            sprfrc sprfrc3 = this;
-            sprfrc2 = sprfrc3;
-            sprzsc.cfr_renamed_2706(sprfrc3.cfr_renamed_2, arg0);
-        }
-        if (sprfrc2.cfr_renamed_3 != null) {
-            sprzsc.cfr_renamed_2646(this.cfr_renamed_3, false, arg0);
-        }
-        if (this.cfr_renamed_4 == null || this.cfr_renamed_4.isEmpty()) {
-            sprzsc.cfr_renamed_2648(0, arg0);
-            return;
-        }
-        Vector<byte[]> vector = new Vector<byte[]>(this.cfr_renamed_4.size());
-        int n2 = 0;
-        int n3 = n = 0;
-        while (n3 < this.cfr_renamed_4.size()) {
-            object = (spruhe)this.cfr_renamed_4.elementAt(n);
-            byte[] byArray = ((sprkra)object).cfr_renamed_104("DER");
-            vector.addElement(byArray);
-            n2 += byArray.length + 2;
-            n3 = ++n;
-        }
-        sprzsc.cfr_renamed_2647(n2);
-        sprzsc.cfr_renamed_2648(n2, arg0);
-        int n4 = n = 0;
-        while (n4 < vector.size()) {
-            byte[] byArray = (byte[])vector.elementAt(n);
-            object = byArray;
-            sprzsc.cfr_renamed_2624(byArray, arg0);
-            n4 = ++n;
-        }
-    }
+      while (bytearrayinputstream1.available() > 0) {
+         bytearrayinputstream1 = bytearrayinputstream;
+         sprvva sprvva = sprzsc.spr_u224B__uFE34_/* $VF was: spr≋︴ */(sprzsc.spr_u2122__u2023_/* $VF was: spr™‣ */(bytearrayinputstream));
+         vector.addElement(spruhe.spr_u2531__u201C_/* $VF was: spr┱“ */(sprvva));
+      }
+
+      return new sprfrc(ashort, vector1, vector);
+   }
+
+   public Vector spr_u2513__uFE34_/* $VF was: spr┓︴ */() {
+      return this.spr_u201D_;
+   }
+
+   public sprfrc(short[] ashort, Vector vector, Vector vector1) {
+      this.spr_u203C_ = ashort;
+      this.spr_u201D_ = vector;
+      this.spr_u2031_ = vector1;
+   }
+
+   public short[] spr_u2512__uFE3B_/* $VF was: spr┒︻ */() {
+      return this.spr_u203C_;
+   }
+
+   public void spr_u251C__u2023_/* $VF was: spr├‣ */(OutputStream outputstream) throws IOException {
+      sprfrc sprfrc;
+      if (this.spr_u203C_ != null && this.spr_u203C_.length != 0) {
+         sprfrc = this;
+         sprzsc.spr_u222B__uFE34_/* $VF was: spr∫︴ */(this.spr_u203C_, outputstream);
+      } else {
+         sprzsc.spr_u21C6__u2023_/* $VF was: spr⇆‣ */(0, outputstream);
+         sprfrc = this;
+      }
+
+      if (sprfrc.spr_u201D_ != null) {
+         sprzsc.spr_u2590__u2023_/* $VF was: spr▐‣ */(this.spr_u201D_, false, outputstream);
+      }
+
+      if (this.spr_u2031_ != null && !this.spr_u2031_.isEmpty()) {
+         Vector vector = new Vector(this.spr_u2031_.size());
+         int i = 0;
+
+         int j;
+         for (int k = j = 0; k < this.spr_u2031_.size(); k = j) {
+            byte[] abyte = ((spruhe)this.spr_u2031_.elementAt(j)).spr_u2339__u201C_/* $VF was: spr⌹“ */("DER");
+            vector.addElement(abyte);
+            int i1 = abyte.length;
+            j++;
+            i += i1 + 2;
+         }
+
+         sprzsc.spr_u253C__u2023_/* $VF was: spr┼‣ */(i);
+         sprzsc.spr_u232E__u2023_/* $VF was: spr⌮‣ */(i, outputstream);
+
+         for (int l = j = 0; l < vector.size(); l = j) {
+            byte[] abyte1 = (byte[])vector.elementAt(j);
+            j++;
+            sprzsc.spr_u2440__u2023_/* $VF was: spr⑀‣ */(abyte1, outputstream);
+         }
+      } else {
+         sprzsc.spr_u232E__u2023_/* $VF was: spr⌮‣ */(0, outputstream);
+      }
+   }
 }
-

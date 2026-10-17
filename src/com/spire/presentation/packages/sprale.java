@@ -1,26 +1,5 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprajp;
-import com.spire.presentation.packages.sprbd;
-import com.spire.presentation.packages.sprboc;
-import com.spire.presentation.packages.sprcqe;
-import com.spire.presentation.packages.sprcse;
-import com.spire.presentation.packages.sprese;
-import com.spire.presentation.packages.sprfoh;
-import com.spire.presentation.packages.sprhve;
-import com.spire.presentation.packages.sprine;
-import com.spire.presentation.packages.sprivh;
-import com.spire.presentation.packages.sprkxh;
-import com.spire.presentation.packages.sprndm;
-import com.spire.presentation.packages.sprrai;
-import com.spire.presentation.packages.sprrbm;
-import com.spire.presentation.packages.sprrme;
-import com.spire.presentation.packages.sprrzm;
-import com.spire.presentation.packages.spryue;
-import com.spire.presentation.packages.spryvh;
 import java.io.ByteArrayInputStream;
 import java.io.IOException;
 import java.security.Principal;
@@ -29,14 +8,10 @@ import java.security.cert.X509CRL;
 import java.security.cert.X509Certificate;
 import java.sql.Date;
 import java.util.ArrayList;
-import java.util.Collection;
-import java.util.HashMap;
 import java.util.HashSet;
 import java.util.Iterator;
-import java.util.List;
-import java.util.Map;
 import java.util.Properties;
-import java.util.Set;
+import java.util.Map.Entry;
 import javax.naming.NamingEnumeration;
 import javax.naming.NamingException;
 import javax.naming.directory.DirContext;
@@ -45,689 +20,678 @@ import javax.naming.directory.SearchControls;
 import javax.naming.directory.SearchResult;
 import javax.security.auth.x500.X500Principal;
 
+import java.util.Collection;
+import java.util.HashMap;
+import java.util.List;
+import java.util.Map;
+import java.util.Set;
+
 public class sprale {
-    private static String cfr_renamed_112 = "com.sun.jndi.ldap.LdapCtxFactory";
-    private sprrai cfr_renamed_119;
-    private static String cfr_renamed_91 = "ignore";
-    private static final String cfr_renamed_0 = "none";
-    private static long cfr_renamed_1;
-    private static int cfr_renamed_2;
-    private static final String cfr_renamed_3 = "com.sun.jndi.url";
-    private Map cfr_renamed_4;
+   private static String spr_u00B6_ = "com.sun.jndi.ldap.LdapCtxFactory";
+   private sprrai spr_u201C_;
+   private static String spr_u2018_ = "ignore";
+   private static final String spr_u2020_ = "none";
+   private static long spr_u2026_ = 60000L;
+   private static int spr_u203C_ = 32;
+   private static final String spr_u201D_ = "com.sun.jndi.url";
+   private Map spr_u2031_ = new HashMap(spr_u203C_);
 
-    /*
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    private /* synthetic */ String cfr_renamed_5042(sprhve arg0) {
-        try {
-            byte[] byArray = arg0.getSubjectAsBytes();
-            if (byArray == null) return null;
-            return new X500Principal(byArray).getName(sprajp.cfr_renamed_9("P\u0000Aw5q;"));
-        }
-        catch (IOException iOException) {
-            throw new sprine(new StringBuilder().insert(0, sprboc.cfr_renamed_9("YB__LNUUR\u001aLHSYYIOSR]\u001cT]WY\u0000\u001c")).append(iOException.getMessage()).toString(), iOException);
-        }
-    }
+   public Collection spr_u2593__u222C_/* $VF was: spr▓∬ */(sprrme sprrme) throws sprine {
+      String[] astring = this.spr_u2595__u2019_/* $VF was: spr▕’ */(this.spr_u201C_.spr_u2247__u2022_/* $VF was: spr≇• */());
+      String[] astring1 = this.spr_u2595__u2019_/* $VF was: spr▕’ */(this.spr_u201C_.spr_u233C__u2022_/* $VF was: spr⌼• */());
+      String[] astring2 = this.spr_u2595__u2019_/* $VF was: spr▕’ */(this.spr_u201C_.spr_u2516__u2022_/* $VF was: spr┖• */());
+      Set set;
+      if ((set = this.spr_u2507__u222B_/* $VF was: spr┇∫ */(this.spr_u251F__u222C_/* $VF was: spr┟∬ */(sprrme, astring, astring1, astring2), sprrme)).size() == 0) {
+         sprrme sprrmex = new sprrme();
+         List list = this.spr_u251F__u222C_/* $VF was: spr┟∬ */(sprrmex, astring, astring1, astring2);
+         set.addAll(this.spr_u2507__u222B_/* $VF was: spr┇∫ */(list, sprrme));
+      }
 
-    public Collection cfr_renamed_5043(sprrme arg0) throws sprine {
-        String[] stringArray;
-        String[] stringArray2;
-        sprale sprale2 = this;
-        String[] stringArray3 = sprale2.cfr_renamed_211(sprale2.cfr_renamed_119.cfr_renamed_251());
-        List list = sprale2.cfr_renamed_5044(arg0, stringArray3, stringArray2 = sprale2.cfr_renamed_211(sprale2.cfr_renamed_119.cfr_renamed_252()), stringArray = sprale2.cfr_renamed_211(sprale2.cfr_renamed_119.cfr_renamed_253()));
-        Set set = sprale2.cfr_renamed_5045(list, arg0);
-        if (set.size() == 0) {
-            sprrme sprrme2 = new sprrme();
-            list = this.cfr_renamed_5044(sprrme2, stringArray3, stringArray2, stringArray);
-            set.addAll(this.cfr_renamed_5045(list, arg0));
-        }
-        return set;
-    }
+      return set;
+   }
 
-    private /* synthetic */ String cfr_renamed_209(String arg0, String arg1) {
-        String string = arg0;
-        int n = string.toLowerCase().indexOf(new StringBuilder().insert(0, arg1.toLowerCase()).append("=").toString());
-        if (n == -1) {
-            return "";
-        }
-        int n2 = (string = string.substring(n + arg1.length())).indexOf(44);
-        if (n2 == -1) {
-            n2 = string.length();
-        }
-        block0: while (true) {
-            String string2 = string;
-            while (string2.charAt(n2 - 1) == '\\') {
-                if ((n2 = string.indexOf(44, n2 + 1)) != -1) continue block0;
-                String string3 = string;
-                string2 = string3;
-                n2 = string3.length();
+   public Collection spr_u2580__u222C_/* $VF was: spr▀∬ */(spryue spryue) throws sprine {
+      String[] astring = this.spr_u2595__u2019_/* $VF was: spr▕’ */(this.spr_u201C_.spr_u2582__u2022_/* $VF was: spr▂• */());
+      String[] astring1 = this.spr_u2595__u2019_/* $VF was: spr▕’ */(this.spr_u201C_.spr_u2583__u2022_/* $VF was: spr▃• */());
+      String[] astring2 = this.spr_u2595__u2019_/* $VF was: spr▕’ */(this.spr_u201C_.spr_u257F__u2022_/* $VF was: spr╿• */());
+      Set set;
+      if ((set = this.spr_u2526__u222C_/* $VF was: spr┦∬ */(this.spr_u250E__u222D_/* $VF was: spr┎∭ */(spryue, astring, astring1, astring2), spryue)).size() == 0) {
+         spryue spryuex = new spryue();
+         List list = this.spr_u250E__u222D_/* $VF was: spr┎∭ */(spryuex, astring, astring1, astring2);
+         set.addAll(this.spr_u2526__u222C_/* $VF was: spr┦∬ */(list, spryue));
+      }
+
+      return set;
+   }
+
+   public Collection spr_u250A__u222D_/* $VF was: spr┊∭ */(sprrme sprrme) throws sprine {
+      String[] astring = this.spr_u2595__u2019_/* $VF was: spr▕’ */(this.spr_u201C_.spr_u257C__u2022_/* $VF was: spr╼• */());
+      String[] astring1 = this.spr_u2595__u2019_/* $VF was: spr▕’ */(this.spr_u201C_.spr_u2533__u2031_/* $VF was: spr┳‱ */());
+      String[] astring2 = this.spr_u2595__u2019_/* $VF was: spr▕’ */(this.spr_u201C_.spr_u2553__u2022_/* $VF was: spr╓• */());
+      Set set;
+      if ((set = this.spr_u2507__u222B_/* $VF was: spr┇∫ */(this.spr_u251F__u222C_/* $VF was: spr┟∬ */(sprrme, astring, astring1, astring2), sprrme)).size() == 0) {
+         sprrme sprrmex = new sprrme();
+         List list = this.spr_u251F__u222C_/* $VF was: spr┟∬ */(sprrmex, astring, astring1, astring2);
+         set.addAll(this.spr_u2507__u222B_/* $VF was: spr┇∫ */(list, sprrme));
+      }
+
+      return set;
+   }
+
+   public Collection spr_u21C7__u222C_/* $VF was: spr⇇∬ */(spryue spryue) throws sprine {
+      String[] astring = this.spr_u2595__u2019_/* $VF was: spr▕’ */(this.spr_u201C_.spr_u233B__u2022_/* $VF was: spr⌻• */());
+      String[] astring1 = this.spr_u2595__u2019_/* $VF was: spr▕’ */(this.spr_u201C_.spr_u257F__u2031_/* $VF was: spr╿‱ */());
+      String[] astring2 = this.spr_u2595__u2019_/* $VF was: spr▕’ */(this.spr_u201C_.spr_u2590__u2031_/* $VF was: spr▐‱ */());
+      Set set;
+      if ((set = this.spr_u2526__u222C_/* $VF was: spr┦∬ */(this.spr_u250E__u222D_/* $VF was: spr┎∭ */(spryue, astring, astring1, astring2), spryue)).size() == 0) {
+         spryue spryuex = new spryue();
+         List list = this.spr_u250E__u222D_/* $VF was: spr┎∭ */(spryuex, astring, astring1, astring2);
+         set.addAll(this.spr_u2526__u222C_/* $VF was: spr┦∬ */(list, spryue));
+      }
+
+      return set;
+   }
+
+   public Collection spr_u2534__u222C_/* $VF was: spr┴∬ */(sprhve sprhve) throws sprine {
+      String[] astring = this.spr_u2595__u2019_/* $VF was: spr▕’ */(this.spr_u201C_.spr_u2511__u2022_/* $VF was: spr┑• */());
+      String[] astring1 = this.spr_u2595__u2019_/* $VF was: spr▕’ */(this.spr_u201C_.spr_u253B__u2031_/* $VF was: spr┻‱ */());
+      String[] astring2 = this.spr_u2595__u2019_/* $VF was: spr▕’ */(this.spr_u201C_.spr_u252A__u2031_/* $VF was: spr┪‱ */());
+      Set set;
+      if ((set = this.spr_u21A0__u222D_/* $VF was: spr↠∭ */(this.spr_u2519__u222C_/* $VF was: spr┙∬ */(sprhve, astring, astring1, astring2), sprhve)).size() == 0) {
+         sprhve sprhvex = new sprhve();
+         List list = this.spr_u2519__u222C_/* $VF was: spr┙∬ */(sprhvex, astring, astring1, astring2);
+         set.addAll(this.spr_u21A0__u222D_/* $VF was: spr↠∭ */(list, sprhve));
+      }
+
+      return set;
+   }
+
+   public Collection spr_u2018__u222C_/* $VF was: spr‘∬ */(sprrme sprrme) throws sprine {
+      String[] astring = this.spr_u2595__u2019_/* $VF was: spr▕’ */(this.spr_u201C_.spr_u2589__u2031_/* $VF was: spr▉‱ */());
+      String[] astring1 = this.spr_u2595__u2019_/* $VF was: spr▕’ */(this.spr_u201C_.spr_u2327__u2022_/* $VF was: spr⌧• */());
+      String[] astring2 = this.spr_u2595__u2019_/* $VF was: spr▕’ */(this.spr_u201C_.spr_u25A8__u2022_/* $VF was: spr▨• */());
+      Set set;
+      if ((set = this.spr_u2507__u222B_/* $VF was: spr┇∫ */(this.spr_u251F__u222C_/* $VF was: spr┟∬ */(sprrme, astring, astring1, astring2), sprrme)).size() == 0) {
+         sprrme sprrmex = new sprrme();
+         List list = this.spr_u251F__u222C_/* $VF was: spr┟∬ */(sprrmex, astring, astring1, astring2);
+         set.addAll(this.spr_u2507__u222B_/* $VF was: spr┇∫ */(list, sprrme));
+      }
+
+      return set;
+   }
+
+   public Collection spr_u2586__u222C_/* $VF was: spr▆∬ */(sprcqe sprcqe) throws sprine {
+      String[] astring = this.spr_u2595__u2019_/* $VF was: spr▕’ */(this.spr_u201C_.spr_u2585__u2031_/* $VF was: spr▅‱ */());
+      String[] astring1 = this.spr_u2595__u2019_/* $VF was: spr▕’ */(this.spr_u201C_.spr_u2542__u2031_/* $VF was: spr╂‱ */());
+      String[] astring2 = this.spr_u2595__u2019_/* $VF was: spr▕’ */(this.spr_u201C_.spr_u2122__u2031_/* $VF was: spr™‱ */());
+      Set set;
+      if ((set = this.spr_u2243__u222D_/* $VF was: spr≃∭ */(this.spr_u232B__u222D_/* $VF was: spr⌫∭ */(sprcqe, astring, astring1, astring2), sprcqe)).size() == 0) {
+         sprhve sprhve = new sprhve();
+         sprcqe sprcqex = new sprcqe();
+         sprcqex.spr_u203C__u222C_/* $VF was: spr‼∬ */(sprhve);
+         sprcqex.spr_u2556__u222C_/* $VF was: spr╖∬ */(sprhve);
+         List list = this.spr_u232B__u222D_/* $VF was: spr⌫∭ */(sprcqex, astring, astring1, astring2);
+         set.addAll(this.spr_u2243__u222D_/* $VF was: spr≃∭ */(list, sprcqe));
+      }
+
+      return set;
+   }
+
+   public Collection spr_u2013__u222D_/* $VF was: spr–∭ */(sprrme sprrme) throws sprine {
+      String[] astring = this.spr_u2595__u2019_/* $VF was: spr▕’ */(this.spr_u201C_.spr_u2522__u2031_/* $VF was: spr┢‱ */());
+      String[] astring1 = this.spr_u2595__u2019_/* $VF was: spr▕’ */(this.spr_u201C_.spr_u2582__u2031_/* $VF was: spr▂‱ */());
+      String[] astring2 = this.spr_u2595__u2019_/* $VF was: spr▕’ */(this.spr_u201C_.spr_u2595__u2022_/* $VF was: spr▕• */());
+      Set set;
+      if ((set = this.spr_u2507__u222B_/* $VF was: spr┇∫ */(this.spr_u251F__u222C_/* $VF was: spr┟∬ */(sprrme, astring, astring1, astring2), sprrme)).size() == 0) {
+         sprrme sprrmex = new sprrme();
+         List list = this.spr_u251F__u222C_/* $VF was: spr┟∬ */(sprrmex, astring, astring1, astring2);
+         set.addAll(this.spr_u2507__u222B_/* $VF was: spr┇∫ */(list, sprrme));
+      }
+
+      return set;
+   }
+
+   public Collection spr_u2591__u222C_/* $VF was: spr░∬ */(spryue spryue) throws sprine {
+      String[] astring = this.spr_u2595__u2019_/* $VF was: spr▕’ */(this.spr_u201C_.spr_u2018__u2022_/* $VF was: spr‘• */());
+      String[] astring1 = this.spr_u2595__u2019_/* $VF was: spr▕’ */(this.spr_u201C_.spr_u252E__u2022_/* $VF was: spr┮• */());
+      String[] astring2 = this.spr_u2595__u2019_/* $VF was: spr▕’ */(this.spr_u201C_.spr_u2536__u2031_/* $VF was: spr┶‱ */());
+      Set set;
+      if ((set = this.spr_u2526__u222C_/* $VF was: spr┦∬ */(this.spr_u250E__u222D_/* $VF was: spr┎∭ */(spryue, astring, astring1, astring2), spryue)).size() == 0) {
+         spryue spryuex = new spryue();
+         List list = this.spr_u250E__u222D_/* $VF was: spr┎∭ */(spryuex, astring, astring1, astring2);
+         set.addAll(this.spr_u2526__u222C_/* $VF was: spr┦∬ */(list, spryue));
+      }
+
+      return set;
+   }
+
+   public Collection spr_u322E__u20DE__u222C_/* $VF was: spr㈮⃞∬ */(sprrme sprrme) throws sprine {
+      String[] astring = this.spr_u2595__u2019_/* $VF was: spr▕’ */(this.spr_u201C_.spr_u25CF__u2022_/* $VF was: spr●• */());
+      String[] astring1 = this.spr_u2595__u2019_/* $VF was: spr▕’ */(this.spr_u201C_.spr_u25A7__u2022_/* $VF was: spr▧• */());
+      String[] astring2 = this.spr_u2595__u2019_/* $VF was: spr▕’ */(this.spr_u201C_.spr_u2528__u2031_/* $VF was: spr┨‱ */());
+      Set set;
+      if ((set = this.spr_u2507__u222B_/* $VF was: spr┇∫ */(this.spr_u251F__u222C_/* $VF was: spr┟∬ */(sprrme, astring, astring1, astring2), sprrme)).size() == 0) {
+         sprrme sprrmex = new sprrme();
+         List list = this.spr_u251F__u222C_/* $VF was: spr┟∬ */(sprrmex, astring, astring1, astring2);
+         set.addAll(this.spr_u2507__u222B_/* $VF was: spr┇∫ */(list, sprrme));
+      }
+
+      return set;
+   }
+
+   public sprale(sprrai sprrai) {
+      this.spr_u201C_ = sprrai;
+   }
+
+   public Collection spr_u2593__u21C6_/* $VF was: spr▓⇆ */(sprhve sprhve) throws sprine {
+      String[] astring = this.spr_u2595__u2019_/* $VF was: spr▕’ */(this.spr_u201C_.spr_u252F__u2031_/* $VF was: spr┯‱ */());
+      String[] astring1 = this.spr_u2595__u2019_/* $VF was: spr▕’ */(this.spr_u201C_.spr_u257E__u2022_/* $VF was: spr╾• */());
+      String[] astring2 = this.spr_u2595__u2019_/* $VF was: spr▕’ */(this.spr_u201C_.spr_u25A0__u2022_/* $VF was: spr■• */());
+      Set set;
+      if ((set = this.spr_u21A0__u222D_/* $VF was: spr↠∭ */(this.spr_u2519__u222C_/* $VF was: spr┙∬ */(sprhve, astring, astring1, astring2), sprhve)).size() == 0) {
+         sprhve sprhvex = new sprhve();
+         List list = this.spr_u2519__u222C_/* $VF was: spr┙∬ */(sprhvex, astring, astring1, astring2);
+         set.addAll(this.spr_u21A0__u222D_/* $VF was: spr↠∭ */(list, sprhve));
+      }
+
+      return set;
+   }
+
+
+   // Original synthetic spr⇆∭ (Lcom/spire/presentation/packages/sprhve;)Ljava/lang/String;; Code SHA-256 8eaeb1964525f4b3ed148e8367e6aafcfe776183b4917770f027d5ba639a22d3; tier review-CFG.
+   private String spr_u21C6__u222D_/* $VF was: spr⇆∭ */(sprhve arg0) {
+      try {
+         byte[] var2;
+         return (var2 = arg0.getSubjectAsBytes()) != null ? new X500Principal(var2).getName(sprajp.spr_u2156__u201C_/* $VF was: spr⅖“ */("P\u0000Aw5q;")) : null;
+      } catch (IOException var3) {
+         throw new sprine(
+            new StringBuilder()
+               .insert(0, sprboc.spr_u2156__u201C_/* $VF was: spr⅖“ */("YB__LNUUR\u001aLHSYYIOSR]\u001cT]WY\u0000\u001c"))
+               .append(var3.getMessage())
+               .toString(),
+            var3
+         );
+      }
+   }
+
+   // Original synthetic spr⌧“ (Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;; Code SHA-256 50b7895180b80a6c03686c34c0bd0acc1ebdd36195e50dc5ddbd9ffb695fddda; tier review-CFG.
+   private String spr_u2327__u201C_/* $VF was: spr⌧“ */(String arg0, String arg1) {
+      String var3 = arg0;
+      int var4;
+      if ((var4 = arg0.toLowerCase().indexOf(new StringBuilder().insert(0, arg1.toLowerCase()).append("=").toString())) == -1) {
+         return "";
+      }
+
+      int var5;
+      if ((var5 = (var3 = var3.substring(var4 + arg1.length())).indexOf(44)) == -1) {
+         var5 = var3.length();
+      }
+
+      label37:
+      while (true) {
+         for (String var10000 = var3; var10000.charAt(var5 - 1) == '\\'; var5 = var3.length()) {
+            if ((var5 = var3.indexOf(44, var5 + 1)) != -1) {
+               continue label37;
             }
-            break;
-        }
-        string = string.substring(0, n2);
-        n = string.indexOf(61);
-        if ((string = string.substring(n + 1)).charAt(0) == ' ') {
-            string = string.substring(1);
-        }
-        if (string.startsWith(sprajp.cfr_renamed_9(" "))) {
-            string = string.substring(1);
-        }
-        if (string.endsWith(sprboc.cfr_renamed_9("\u001e"))) {
-            String string4 = string;
-            string = string4.substring(0, string4.length() - 1);
-        }
-        return string;
-    }
 
-    private /* synthetic */ String[] cfr_renamed_211(String arg0) {
-        return arg0.split(sprajp.cfr_renamed_9("^5)"));
-    }
+            var10000 = var3;
+         }
 
-    public Collection cfr_renamed_5046(spryue arg0) throws sprine {
-        String[] stringArray;
-        String[] stringArray2;
-        sprale sprale2 = this;
-        String[] stringArray3 = sprale2.cfr_renamed_211(sprale2.cfr_renamed_119.cfr_renamed_264());
-        List list = sprale2.cfr_renamed_5047(arg0, stringArray3, stringArray2 = sprale2.cfr_renamed_211(sprale2.cfr_renamed_119.cfr_renamed_265()), stringArray = sprale2.cfr_renamed_211(sprale2.cfr_renamed_119.cfr_renamed_266()));
-        Set set = sprale2.cfr_renamed_5048(list, arg0);
-        if (set.size() == 0) {
-            spryue spryue2 = new spryue();
-            list = this.cfr_renamed_5047(spryue2, stringArray3, stringArray2, stringArray);
-            set.addAll(this.cfr_renamed_5048(list, arg0));
-        }
-        return set;
-    }
+         String var8 = var3.substring(0, var5);
+         if ((var3 = var8.substring(var8.indexOf(61) + 1)).charAt(0) == ' ') {
+            var3 = var3.substring(1);
+         }
 
-    public Collection cfr_renamed_5049(sprrme arg0) throws sprine {
-        String[] stringArray;
-        String[] stringArray2;
-        sprale sprale2 = this;
-        String[] stringArray3 = sprale2.cfr_renamed_211(sprale2.cfr_renamed_119.cfr_renamed_268());
-        List list = sprale2.cfr_renamed_5044(arg0, stringArray3, stringArray2 = sprale2.cfr_renamed_211(sprale2.cfr_renamed_119.cfr_renamed_269()), stringArray = sprale2.cfr_renamed_211(sprale2.cfr_renamed_119.cfr_renamed_270()));
-        Set set = sprale2.cfr_renamed_5045(list, arg0);
-        if (set.size() == 0) {
-            sprrme sprrme2 = new sprrme();
-            list = this.cfr_renamed_5044(sprrme2, stringArray3, stringArray2, stringArray);
-            set.addAll(this.cfr_renamed_5045(list, arg0));
-        }
-        return set;
-    }
+         if (var3.startsWith(sprajp.spr_u2156__u201C_/* $VF was: spr⅖“ */(" "))) {
+            var3 = var3.substring(1);
+         }
 
-    public Collection cfr_renamed_5050(spryue arg0) throws sprine {
-        String[] stringArray;
-        String[] stringArray2;
-        sprale sprale2 = this;
-        String[] stringArray3 = sprale2.cfr_renamed_211(sprale2.cfr_renamed_119.cfr_renamed_256());
-        List list = sprale2.cfr_renamed_5047(arg0, stringArray3, stringArray2 = sprale2.cfr_renamed_211(sprale2.cfr_renamed_119.cfr_renamed_257()), stringArray = sprale2.cfr_renamed_211(sprale2.cfr_renamed_119.cfr_renamed_258()));
-        Set set = sprale2.cfr_renamed_5048(list, arg0);
-        if (set.size() == 0) {
-            spryue spryue2 = new spryue();
-            list = this.cfr_renamed_5047(spryue2, stringArray3, stringArray2, stringArray);
-            set.addAll(this.cfr_renamed_5048(list, arg0));
-        }
-        return set;
-    }
+         if (var3.endsWith(sprboc.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u001e"))) {
+            var3 = var3.substring(0, var3.length() - 1);
+         }
 
-    public Collection cfr_renamed_5051(sprhve arg0) throws sprine {
-        String[] stringArray;
-        String[] stringArray2;
-        sprale sprale2 = this;
-        String[] stringArray3 = sprale2.cfr_renamed_211(sprale2.cfr_renamed_119.cfr_renamed_228());
-        List list = sprale2.cfr_renamed_5052(arg0, stringArray3, stringArray2 = sprale2.cfr_renamed_211(sprale2.cfr_renamed_119.cfr_renamed_229()), stringArray = sprale2.cfr_renamed_211(sprale2.cfr_renamed_119.cfr_renamed_230()));
-        Set set = sprale2.cfr_renamed_5053(list, arg0);
-        if (set.size() == 0) {
-            sprhve sprhve2 = new sprhve();
-            list = this.cfr_renamed_5052(sprhve2, stringArray3, stringArray2, stringArray);
-            set.addAll(this.cfr_renamed_5053(list, arg0));
-        }
-        return set;
-    }
+         return var3;
+      }
+   }
 
-    private /* synthetic */ List cfr_renamed_5052(sprhve arg0, String[] arg1, String[] arg2, String[] arg3) throws sprine {
-        ArrayList arrayList = new ArrayList();
-        String string = null;
-        String string2 = null;
-        string = this.cfr_renamed_5042(arg0);
-        if (arg0.getSerialNumber() != null) {
-            string2 = arg0.getSerialNumber().toString();
-        }
-        if (arg0.getCertificate() != null) {
-            sprhve sprhve2 = arg0;
-            string = sprhve2.getCertificate().getSubjectX500Principal().getName(sprboc.cfr_renamed_9("n|\u007f\u000b\u000b\r\u0005"));
-            string2 = sprhve2.getCertificate().getSerialNumber().toString();
-        }
-        String string3 = null;
-        if (string != null) {
-            int n;
-            int n2 = n = 0;
-            while (n2 < arg3.length) {
-                string3 = this.cfr_renamed_209(string, arg3[n]);
-                String[] stringArray = arg2;
-                arrayList.addAll(this.cfr_renamed_222(arg2, "*" + string3 + "*", arg1));
-                n2 = ++n;
+   // Original synthetic spr▕’ (Ljava/lang/String;)[Ljava/lang/String;; Code SHA-256 aba4c453f603e8ff36d76281375dfaf3a6c586059521e37bf549bc886a772f8b; tier low-risk.
+   private String[] spr_u2595__u2019_/* $VF was: spr▕’ */(String arg0) {
+      return arg0.split(sprajp.spr_u2156__u201C_/* $VF was: spr⅖“ */("^5)"));
+   }
+
+   // Original synthetic spr┙∬ (Lcom/spire/presentation/packages/sprhve;[Ljava/lang/String;[Ljava/lang/String;[Ljava/lang/String;)Ljava/util/List;; Code SHA-256 5fa7ac630a9441f5f8bdc4764b923078f566465fc785cee9c0ee8e37cb845448; tier low-risk.
+   private List spr_u2519__u222C_/* $VF was: spr┙∬ */(sprhve arg0, String[] arg1, String[] arg2, String[] arg3) throws sprine {
+      ArrayList var5 = new ArrayList();
+      String var6 = null;
+      String var7 = null;
+      var6 = this.spr_u21C6__u222D_/* $VF was: spr⇆∭ */(arg0);
+      if (arg0.getSerialNumber() != null) {
+         var7 = arg0.getSerialNumber().toString();
+      }
+
+      if (arg0.getCertificate() != null) {
+         var6 = arg0.getCertificate().getSubjectX500Principal().getName(sprboc.spr_u2156__u201C_/* $VF was: spr⅖“ */("n|\u007f\u000b\u000b\r\u0005"));
+         var7 = arg0.getCertificate().getSerialNumber().toString();
+      }
+
+      String var8 = null;
+      int var9;
+      if (var6 != null) {
+         for (int var10000 = var9 = 0; var10000 < arg3.length; var10000 = var9) {
+            var8 = this.spr_u2327__u201C_/* $VF was: spr⌧“ */(var6, arg3[var9]);
+            String var10003 = "*" + var8 + "*";
+            var9++;
+            var5.addAll(this.spr_u3181__u201C_/* $VF was: sprㆁ“ */(arg2, var10003, arg1));
+         }
+      }
+
+      if (var7 != null && this.spr_u201C_.spr_u2550__u2022_/* $VF was: spr═• */() != null) {
+         var8 = var7;
+         var5.addAll(this.spr_u3181__u201C_/* $VF was: sprㆁ“ */(this.spr_u2595__u2019_/* $VF was: spr▕’ */(this.spr_u201C_.spr_u2550__u2022_/* $VF was: spr═• */()), var8, arg1));
+      }
+
+      if (var7 == null && var6 == null) {
+         var5.addAll(this.spr_u3181__u201C_/* $VF was: sprㆁ“ */(arg2, "*", arg1));
+      }
+
+      return var5;
+   }
+
+   // Original synthetic spr┼“ (Ljava/lang/String;Ljava/util/List;)V; Code SHA-256 ec0c700080245e0afe02b6dd83701d8569c70efc36c888123a6326c3fa6135de; tier review-CFG.
+   private synchronized void spr_u253C__u201C_/* $VF was: spr┼“ */(String arg0, List arg1) {
+      Date var3 = new Date(System.currentTimeMillis());
+      ArrayList var4 = new ArrayList();
+      var4.add(var3);
+      var4.add(arg1);
+      if (this.spr_u2031_.containsKey(arg0)) {
+         this.spr_u2031_.put(arg0, var4);
+      } else {
+         if (this.spr_u2031_.size() >= spr_u203C_) {
+            Iterator var5 = this.spr_u2031_.entrySet().iterator();
+            long var6 = var3.getTime();
+            Object var8 = null;
+
+            while (var5.hasNext()) {
+               Entry var9;
+               long var10;
+               if ((var10 = ((Date)((List)(var9 = (Entry)var5.next()).getValue()).get(0)).getTime()) < var6) {
+                  var6 = var10;
+                  var8 = var9.getKey();
+               }
             }
-        }
-        if (string2 != null && this.cfr_renamed_119.cfr_renamed_239() != null) {
-            string3 = string2;
-            sprale sprale2 = this;
-            arrayList.addAll(sprale2.cfr_renamed_222(sprale2.cfr_renamed_211(sprale2.cfr_renamed_119.cfr_renamed_239()), string3, arg1));
-        }
-        if (string2 == null && string == null) {
-            arrayList.addAll(this.cfr_renamed_222(arg2, "*", arg1));
-        }
-        return arrayList;
-    }
 
-    private synchronized /* synthetic */ void cfr_renamed_226(String arg0, List arg1) {
-        Date date = new Date(System.currentTimeMillis());
-        ArrayList<Object> arrayList = new ArrayList<Object>();
-        arrayList.add(date);
-        arrayList.add(arg1);
-        if (this.cfr_renamed_4.containsKey(arg0)) {
-            this.cfr_renamed_4.put(arg0, arrayList);
-            return;
-        }
-        if (this.cfr_renamed_4.size() >= cfr_renamed_2) {
-            Iterator iterator = this.cfr_renamed_4.entrySet().iterator();
-            long l = date.getTime();
-            Object var8_7 = null;
-            while (iterator.hasNext()) {
-                Map.Entry entry = iterator.next();
-                long l2 = ((Date)((List)entry.getValue()).get(0)).getTime();
-                if (l2 >= l) continue;
-                l = l2;
-                var8_7 = entry.getKey();
-            }
-            this.cfr_renamed_4.remove(var8_7);
-        }
-        this.cfr_renamed_4.put(arg0, arrayList);
-    }
+            this.spr_u2031_.remove(var8);
+         }
 
-    private /* synthetic */ List cfr_renamed_5044(sprrme arg0, String[] arg1, String[] arg2, String[] arg3) throws sprine {
-        Principal[] principalArray;
-        ArrayList arrayList = new ArrayList();
-        String string = null;
-        HashSet<Principal> hashSet = new HashSet<Principal>();
-        if (arg0.getIssuers() != null) {
-            hashSet.addAll(arg0.getIssuers());
-        }
-        if (arg0.getCertificateChecking() != null) {
-            hashSet.add(this.cfr_renamed_231(arg0.getCertificateChecking()));
-        }
-        if (arg0.cfr_renamed_163() != null) {
-            int n;
-            principalArray = arg0.cfr_renamed_163().cfr_renamed_102().cfr_renamed_271();
-            int n2 = n = 0;
-            while (n2 < principalArray.length) {
-                if (principalArray[n] instanceof X500Principal) {
-                    hashSet.add(principalArray[n]);
-                }
-                n2 = ++n;
-            }
-        }
-        principalArray = hashSet.iterator();
-        while (principalArray.hasNext()) {
-            int n;
-            string = ((X500Principal)principalArray.next()).getName(sprajp.cfr_renamed_9("P\u0000Aw5q;"));
-            String string2 = null;
-            int n3 = n = 0;
-            while (n3 < arg3.length) {
-                string2 = this.cfr_renamed_209(string, arg3[n]);
-                String[] stringArray = arg2;
-                arrayList.addAll(this.cfr_renamed_222(arg2, "*" + string2 + "*", arg1));
-                n3 = ++n;
-            }
-        }
-        if (string == null) {
-            arrayList.addAll(this.cfr_renamed_222(arg2, "*", arg1));
-        }
-        return arrayList;
-    }
+         this.spr_u2031_.put(arg0, var4);
+      }
+   }
 
-    public Collection cfr_renamed_5054(sprrme arg0) throws sprine {
-        String[] stringArray;
-        String[] stringArray2;
-        sprale sprale2 = this;
-        String[] stringArray3 = sprale2.cfr_renamed_211(sprale2.cfr_renamed_119.cfr_renamed_260());
-        List list = sprale2.cfr_renamed_5044(arg0, stringArray3, stringArray2 = sprale2.cfr_renamed_211(sprale2.cfr_renamed_119.cfr_renamed_261()), stringArray = sprale2.cfr_renamed_211(sprale2.cfr_renamed_119.cfr_renamed_262()));
-        Set set = sprale2.cfr_renamed_5045(list, arg0);
-        if (set.size() == 0) {
-            sprrme sprrme2 = new sprrme();
-            list = this.cfr_renamed_5044(sprrme2, stringArray3, stringArray2, stringArray);
-            set.addAll(this.cfr_renamed_5045(list, arg0));
-        }
-        return set;
-    }
+   // Original synthetic spr┟∬ (Lcom/spire/presentation/packages/sprrme;[Ljava/lang/String;[Ljava/lang/String;[Ljava/lang/String;)Ljava/util/List;; Code SHA-256 64ded46d0b2d48c5b026db54673213262d46db8b21eb388f6e471b2ae0d6531f; tier low-risk.
+   private List spr_u251F__u222C_/* $VF was: spr┟∬ */(sprrme arg0, String[] arg1, String[] arg2, String[] arg3) throws sprine {
+      ArrayList var5 = new ArrayList();
+      String var6 = null;
+      HashSet var7 = new HashSet();
+      if (arg0.getIssuers() != null) {
+         var7.addAll(arg0.getIssuers());
+      }
 
-    public Collection cfr_renamed_5055(sprcqe arg0) throws sprine {
-        String[] stringArray;
-        String[] stringArray2;
-        sprale sprale2 = this;
-        String[] stringArray3 = sprale2.cfr_renamed_211(sprale2.cfr_renamed_119.cfr_renamed_246());
-        List list = sprale2.cfr_renamed_5056(arg0, stringArray3, stringArray2 = sprale2.cfr_renamed_211(sprale2.cfr_renamed_119.cfr_renamed_248()), stringArray = sprale2.cfr_renamed_211(sprale2.cfr_renamed_119.cfr_renamed_249()));
-        Set set = sprale2.cfr_renamed_5057(list, arg0);
-        if (set.size() == 0) {
-            sprcqe sprcqe2;
-            sprhve sprhve2 = new sprhve();
-            sprcqe sprcqe3 = sprcqe2 = new sprcqe();
-            sprcqe3.cfr_renamed_5035(sprhve2);
-            sprcqe3.cfr_renamed_5034(sprhve2);
-            list = this.cfr_renamed_5056(sprcqe3, stringArray3, stringArray2, stringArray);
-            set.addAll(this.cfr_renamed_5057(list, arg0));
-        }
-        return set;
-    }
+      if (arg0.getCertificateChecking() != null) {
+         var7.add(this.spr_u00A7__u201D_/* $VF was: spr§” */(arg0.getCertificateChecking()));
+      }
 
-    private /* synthetic */ List cfr_renamed_5056(sprcqe arg0, String[] arg1, String[] arg2, String[] arg3) throws sprine {
-        ArrayList arrayList = new ArrayList();
-        String string = null;
-        if (arg0.cfr_renamed_179() != null) {
-            string = this.cfr_renamed_5042(arg0.cfr_renamed_179());
-        }
-        if (arg0.cfr_renamed_181() != null && arg0.cfr_renamed_181().cfr_renamed_177() != null) {
-            string = arg0.cfr_renamed_181().cfr_renamed_177().getSubjectX500Principal().getName(sprboc.cfr_renamed_9("n|\u007f\u000b\u000b\r\u0005"));
-        }
-        String string2 = null;
-        if (string != null) {
-            int n;
-            int n2 = n = 0;
-            while (n2 < arg3.length) {
-                string2 = this.cfr_renamed_209(string, arg3[n]);
-                String[] stringArray = arg2;
-                arrayList.addAll(this.cfr_renamed_222(arg2, "*" + string2 + "*", arg1));
-                n2 = ++n;
-            }
-        }
-        if (string == null) {
-            arrayList.addAll(this.cfr_renamed_222(arg2, "*", arg1));
-        }
-        return arrayList;
-    }
+      if (arg0.spr_u25A7__u2019_/* $VF was: spr▧’ */() != null) {
+         Principal[] var8 = arg0.spr_u25A7__u2019_/* $VF was: spr▧’ */().spr_u2022_/* $VF was: spr• */().spr_u2021__u201D_/* $VF was: spr‡” */();
 
-    public Collection cfr_renamed_5058(sprrme arg0) throws sprine {
-        String[] stringArray;
-        String[] stringArray2;
-        sprale sprale2 = this;
-        String[] stringArray3 = sprale2.cfr_renamed_211(sprale2.cfr_renamed_119.cfr_renamed_218());
-        List list = sprale2.cfr_renamed_5044(arg0, stringArray3, stringArray2 = sprale2.cfr_renamed_211(sprale2.cfr_renamed_119.cfr_renamed_220()), stringArray = sprale2.cfr_renamed_211(sprale2.cfr_renamed_119.cfr_renamed_221()));
-        Set set = sprale2.cfr_renamed_5045(list, arg0);
-        if (set.size() == 0) {
-            sprrme sprrme2 = new sprrme();
-            list = this.cfr_renamed_5044(sprrme2, stringArray3, stringArray2, stringArray);
-            set.addAll(this.cfr_renamed_5045(list, arg0));
-        }
-        return set;
-    }
+         int var9;
+         for (int var10000 = var9 = 0; var10000 < var8.length; var10000 = ++var9) {
+            if (var8[var9] instanceof X500Principal) {
+               var7.add(var8[var9]);
+            }
+         }
+      }
 
-    /*
-     * Unable to fully structure code
-     */
-    private /* synthetic */ List cfr_renamed_5047(spryue arg0, String[] arg1, String[] arg2, String[] arg3) throws sprine {
-        var5_5 = new ArrayList<E>();
-        var6_6 = null;
-        var7_7 = null;
-        var8_8 = new HashSet<String>();
-        var9_9 = null;
-        if (arg0.cfr_renamed_93() != null) {
-            if (arg0.cfr_renamed_93().cfr_renamed_114() != null) {
-                var8_8.add(arg0.cfr_renamed_93().cfr_renamed_114().toString());
-            }
-            if (arg0.cfr_renamed_93().cfr_renamed_238() != null) {
-                var9_9 = arg0.cfr_renamed_93().cfr_renamed_238();
-            }
-        }
-        if (arg0.cfr_renamed_201() != null) {
-            if (arg0.cfr_renamed_201().cfr_renamed_93().cfr_renamed_238() != null) {
-                var9_9 = arg0.cfr_renamed_201().cfr_renamed_93().cfr_renamed_238();
-            }
-            var8_8.add(arg0.cfr_renamed_201().cfr_renamed_114().toString());
-        }
-        if (var9_9 == null) ** GOTO lbl23
-        if (var9_9[0] instanceof X500Principal) {
-            var6_6 = ((X500Principal)var9_9[0]).getName(sprajp.cfr_renamed_9("P\u0000Aw5q;"));
-            v0 = arg0;
-        } else {
-            var6_6 = var9_9[0].getName();
-lbl23:
-            // 2 sources
+      Iterator var11 = var7.iterator();
 
-            v0 = arg0;
-        }
-        if (v0.cfr_renamed_114() != null) {
-            var8_8.add(arg0.cfr_renamed_114().toString());
-        }
-        var10_10 = null;
-        if (var6_6 != null) {
-            v1 = var11_11 = 0;
-            while (v1 < arg3.length) {
-                var10_10 = this.cfr_renamed_209(var6_6, arg3[var11_11]);
-                v2 = arg2;
-                var5_5.addAll(this.cfr_renamed_222(arg2, "*" + var10_10 + "*", arg1));
-                v1 = ++var11_11;
-            }
-        }
-        if (var8_8.size() > 0 && this.cfr_renamed_119.cfr_renamed_239() != null) {
-            v3 = var11_12 = var8_8.iterator();
-            while (v3.hasNext()) {
-                var7_7 = (String)var11_12.next();
-                v3 = var11_12;
-                v4 = this;
-                var5_5.addAll(v4.cfr_renamed_222(v4.cfr_renamed_211(v4.cfr_renamed_119.cfr_renamed_239()), var7_7, arg1));
-            }
-        }
-        if (var8_8.size() == 0 && var6_6 == null) {
-            var5_5.addAll(this.cfr_renamed_222(arg2, "*", arg1));
-        }
-        return var5_5;
-    }
+      while (var11.hasNext()) {
+         var6 = ((X500Principal)var11.next()).getName(sprajp.spr_u2156__u201C_/* $VF was: spr⅖“ */("P\u0000Aw5q;"));
+         Object var12 = null;
 
-    /*
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    private /* synthetic */ Set cfr_renamed_5048(List arg0, spryue arg1) throws sprine {
-        HashSet<sprbd> hashSet = new HashSet<sprbd>();
-        Iterator iterator = arg0.iterator();
-        spryvh spryvh2 = new spryvh();
-        block2: while (true) {
-            Iterator iterator2 = iterator;
-            while (true) {
-                if (!iterator2.hasNext()) {
-                    return hashSet;
-                }
-                try {
-                    spryvh2.cfr_renamed_138(new ByteArrayInputStream((byte[])iterator.next()));
-                    sprbd sprbd2 = (sprbd)spryvh2.cfr_renamed_139();
-                    if (!arg1.cfr_renamed_132(sprbd2)) continue block2;
-                    hashSet.add(sprbd2);
-                    continue block2;
-                }
-                catch (sprese sprese2) {
-                    iterator2 = iterator;
-                    continue;
-                }
-                break;
-            }
-        }
-    }
+         int var10;
+         for (int var14 = var10 = 0; var14 < arg3.length; var14 = var10) {
+            var12 = this.spr_u2327__u201C_/* $VF was: spr⌧“ */(var6, arg3[var10]);
+            String var10003 = "*" + var12 + "*";
+            var10++;
+            var5.addAll(this.spr_u3181__u201C_/* $VF was: sprㆁ“ */(arg2, var10003, arg1));
+         }
+      }
 
-    /*
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    private /* synthetic */ Set cfr_renamed_5057(List arg0, sprcqe arg1) throws sprine {
-        int n;
-        HashSet<sprcse> hashSet = new HashSet<sprcse>();
-        int n2 = n = 0;
-        while (n2 < arg0.size()) {
+      if (var6 == null) {
+         var5.addAll(this.spr_u3181__u201C_/* $VF was: sprㆁ“ */(arg2, "*", arg1));
+      }
+
+      return var5;
+   }
+
+   // Original synthetic spr⌫∭ (Lcom/spire/presentation/packages/sprcqe;[Ljava/lang/String;[Ljava/lang/String;[Ljava/lang/String;)Ljava/util/List;; Code SHA-256 267562038478d8952b191df1968de7ae65ddd36d09be4ac301cbc67d1c87f0eb; tier low-risk.
+   private List spr_u232B__u222D_/* $VF was: spr⌫∭ */(sprcqe arg0, String[] arg1, String[] arg2, String[] arg3) throws sprine {
+      ArrayList var5 = new ArrayList();
+      String var6 = null;
+      if (arg0.spr_uFEFF__u2014__u201D_/* $VF was: spr﻿—” */() != null) {
+         var6 = this.spr_u21C6__u222D_/* $VF was: spr⇆∭ */(arg0.spr_uFEFF__u2014__u201D_/* $VF was: spr﻿—” */());
+      }
+
+      if (arg0.spr_u2527__u201C_/* $VF was: spr┧“ */() != null && arg0.spr_u2527__u201C_/* $VF was: spr┧“ */().spr_u2594__u00A7_/* $VF was: spr▔§ */() != null) {
+         var6 = arg0.spr_u2527__u201C_/* $VF was: spr┧“ */()
+            .spr_u2594__u00A7_/* $VF was: spr▔§ */()
+            .getSubjectX500Principal()
+            .getName(sprboc.spr_u2156__u201C_/* $VF was: spr⅖“ */("n|\u007f\u000b\u000b\r\u0005"));
+      }
+
+      Object var7 = null;
+      int var8;
+      if (var6 != null) {
+         for (int var10000 = var8 = 0; var10000 < arg3.length; var10000 = var8) {
+            var7 = this.spr_u2327__u201C_/* $VF was: spr⌧“ */(var6, arg3[var8]);
+            String var10003 = "*" + var7 + "*";
+            var8++;
+            var5.addAll(this.spr_u3181__u201C_/* $VF was: sprㆁ“ */(arg2, var10003, arg1));
+         }
+      }
+
+      if (var6 == null) {
+         var5.addAll(this.spr_u3181__u201C_/* $VF was: sprㆁ“ */(arg2, "*", arg1));
+      }
+
+      return var5;
+   }
+
+   // Original synthetic spr┎∭ (Lcom/spire/presentation/packages/spryue;[Ljava/lang/String;[Ljava/lang/String;[Ljava/lang/String;)Ljava/util/List;; Code SHA-256 e9d82833f8ff8444e56fe446614513a15c88071b982ab54f33ca041a9e81a1a3; tier review-CFG.
+   private List spr_u250E__u222D_/* $VF was: spr┎∭ */(spryue arg0, String[] arg1, String[] arg2, String[] arg3) throws sprine {
+      ArrayList var5 = new ArrayList();
+      String var6 = null;
+      String var7 = null;
+      HashSet var8 = new HashSet();
+      Principal[] var9 = null;
+      if (arg0.spr_u00AE_/* $VF was: spr® */() != null) {
+         if (arg0.spr_u00AE_/* $VF was: spr® */().spr_u00AC_/* $VF was: spr¬ */() != null) {
+            var8.add(arg0.spr_u00AE_/* $VF was: spr® */().spr_u00AC_/* $VF was: spr¬ */().toString());
+         }
+
+         if (arg0.spr_u00AE_/* $VF was: spr® */().spr_u2529__u201D_/* $VF was: spr┩” */() != null) {
+            var9 = arg0.spr_u00AE_/* $VF was: spr® */().spr_u2529__u201D_/* $VF was: spr┩” */();
+         }
+      }
+
+      if (arg0.spr_u2582__u201C_/* $VF was: spr▂“ */() != null) {
+         if (arg0.spr_u2582__u201C_/* $VF was: spr▂“ */().spr_u00AE_/* $VF was: spr® */().spr_u2529__u201D_/* $VF was: spr┩” */() != null) {
+            var9 = arg0.spr_u2582__u201C_/* $VF was: spr▂“ */().spr_u00AE_/* $VF was: spr® */().spr_u2529__u201D_/* $VF was: spr┩” */();
+         }
+
+         var8.add(arg0.spr_u2582__u201C_/* $VF was: spr▂“ */().spr_u00AC_/* $VF was: spr¬ */().toString());
+      }
+
+      spryue var10000;
+      label65: {
+         if (var9 != null) {
+            if (var9[0] instanceof X500Principal) {
+               var6 = ((X500Principal)var9[0]).getName(sprajp.spr_u2156__u201C_/* $VF was: spr⅖“ */("P\u0000Aw5q;"));
+               var10000 = arg0;
+               break label65;
+            }
+
+            var6 = var9[0].getName();
+         }
+
+         var10000 = arg0;
+      }
+
+      if (var10000.spr_u00AC_/* $VF was: spr¬ */() != null) {
+         var8.add(arg0.spr_u00AC_/* $VF was: spr¬ */().toString());
+      }
+
+      Object var10 = null;
+      int var11;
+      if (var6 != null) {
+         for (int var15 = var11 = 0; var15 < arg3.length; var15 = var11) {
+            var10 = this.spr_u2327__u201C_/* $VF was: spr⌧“ */(var6, arg3[var11]);
+            String var10003 = "*" + var10 + "*";
+            var11++;
+            var5.addAll(this.spr_u3181__u201C_/* $VF was: sprㆁ“ */(arg2, var10003, arg1));
+         }
+      }
+
+      if (var8.size() > 0 && this.spr_u201C_.spr_u2550__u2022_/* $VF was: spr═• */() != null) {
+         Iterator var14;
+         Iterator var16 = var14 = var8.iterator();
+
+         while (var16.hasNext()) {
+            var7 = (String)var14.next();
+            var16 = var14;
+            var5.addAll(this.spr_u3181__u201C_/* $VF was: sprㆁ“ */(this.spr_u2595__u2019_/* $VF was: spr▕’ */(this.spr_u201C_.spr_u2550__u2022_/* $VF was: spr═• */()), var7, arg1));
+         }
+      }
+
+      if (var8.size() == 0 && var6 == null) {
+         var5.addAll(this.spr_u3181__u201C_/* $VF was: sprㆁ“ */(arg2, "*", arg1));
+      }
+
+      return var5;
+   }
+
+   // Original synthetic spr┦∬ (Ljava/util/List;Lcom/spire/presentation/packages/spryue;)Ljava/util/Set;; Code SHA-256 f759232148c01c7f35409385e372574f14810e335a1764e3e5e16af1a641bf2a; tier review-CFG.
+   private Set spr_u2526__u222C_/* $VF was: spr┦∬ */(List arg0, spryue arg1) throws sprine {
+      HashSet var3 = new HashSet();
+      Iterator var4 = arg0.iterator();
+      spryvh var5 = new spryvh();
+
+      label23:
+      while (true) {
+         for (Iterator var10000 = var4; var10000.hasNext(); var10000 = var4) {
             try {
-                sprcqe sprcqe2;
-                sprcse sprcse2;
-                try {
-                    sprkxh sprkxh2 = new sprkxh();
-                    sprkxh2.cfr_renamed_138(new ByteArrayInputStream((byte[])arg0.get(n)));
-                    sprcse2 = (sprcse)sprkxh2.cfr_renamed_139();
-                    sprcqe2 = arg1;
-                }
-                catch (sprese sprese2) {
-                    byte[] byArray = (byte[])arg0.get(n);
-                    byte[] byArray2 = (byte[])arg0.get(n + 1);
-                    ++n;
-                    sprcse2 = new sprcse(new sprrbm(sprndm.cfr_renamed_23(new sprrzm(byArray).cfr_renamed_24()), sprndm.cfr_renamed_23(new sprrzm(byArray2).cfr_renamed_24())));
-                    sprcqe2 = arg1;
-                }
-                if (sprcqe2.cfr_renamed_132(sprcse2)) {
-                    hashSet.add(sprcse2);
-                }
+               var5.spr_u2514__u2030_/* $VF was: spr└‰ */(new ByteArrayInputStream((byte[])var4.next()));
+               sprbd var6 = (sprbd)var5.spr_u2243__u2031_/* $VF was: spr≃‱ */();
+               if (arg1.spr_u2021_/* $VF was: spr‡ */(var6)) {
+                  var3.add(var6);
+               }
+               continue label23;
+            } catch (sprese var7) {
             }
-            catch (CertificateParsingException certificateParsingException) {
-            }
-            catch (IOException iOException) {
-                // empty catch block
-            }
-            n2 = ++n;
-        }
-        return hashSet;
-    }
+         }
 
-    /*
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    private /* synthetic */ Set cfr_renamed_5053(List arg0, sprhve arg1) throws sprine {
-        HashSet<X509Certificate> hashSet = new HashSet<X509Certificate>();
-        Iterator iterator = arg0.iterator();
-        sprfoh sprfoh2 = new sprfoh();
-        block2: while (true) {
-            Iterator iterator2 = iterator;
-            while (true) {
-                if (!iterator2.hasNext()) {
-                    return hashSet;
-                }
-                try {
-                    sprfoh2.cfr_renamed_138(new ByteArrayInputStream((byte[])iterator.next()));
-                    X509Certificate x509Certificate = (X509Certificate)sprfoh2.cfr_renamed_139();
-                    if (!arg1.cfr_renamed_132(x509Certificate)) continue block2;
-                    hashSet.add(x509Certificate);
-                    continue block2;
-                }
-                catch (Exception exception) {
-                    iterator2 = iterator;
-                    continue;
-                }
-                break;
-            }
-        }
-    }
+         return var3;
+      }
+   }
 
-    public Collection cfr_renamed_5059(spryue arg0) throws sprine {
-        String[] stringArray;
-        String[] stringArray2;
-        sprale sprale2 = this;
-        String[] stringArray3 = sprale2.cfr_renamed_211(sprale2.cfr_renamed_119.cfr_renamed_242());
-        List list = sprale2.cfr_renamed_5047(arg0, stringArray3, stringArray2 = sprale2.cfr_renamed_211(sprale2.cfr_renamed_119.cfr_renamed_243()), stringArray = sprale2.cfr_renamed_211(sprale2.cfr_renamed_119.cfr_renamed_244()));
-        Set set = sprale2.cfr_renamed_5048(list, arg0);
-        if (set.size() == 0) {
-            spryue spryue2 = new spryue();
-            list = this.cfr_renamed_5047(spryue2, stringArray3, stringArray2, stringArray);
-            set.addAll(this.cfr_renamed_5048(list, arg0));
-        }
-        return set;
-    }
+   // Original synthetic spr≃∭ (Ljava/util/List;Lcom/spire/presentation/packages/sprcqe;)Ljava/util/Set;; Code SHA-256 800cf8289e98d60b019c7b83e704e722b29ab2923272e487b03343964e56afc7; tier review-CFG.
+   private Set spr_u2243__u222D_/* $VF was: spr≃∭ */(List arg0, sprcqe arg1) throws sprine {
+      HashSet var3 = new HashSet();
 
-    /*
-     * WARNING - Removed try catching itself - possible behaviour change.
-     * Loose catch block
-     * Enabled force condition propagation
-     * Lifted jumps to return sites
-     */
-    private /* synthetic */ List cfr_renamed_222(String[] arg0, String arg1, String[] arg2) throws sprine {
-        SearchControls searchControls;
-        ArrayList arrayList;
-        int n;
-        String string = null;
-        if (arg0 == null) {
-            string = null;
-        } else {
-            int n2;
-            string = "";
-            if (arg1.equals("**")) {
-                arg1 = "*";
+      int var4;
+      for (int var10000 = var4 = 0; var10000 < arg0.size(); var10000 = ++var4) {
+         try {
+            sprcse var5;
+            label27: {
+               try {
+                  sprkxh var6 = new sprkxh();
+                  var6.spr_u2514__u2030_/* $VF was: spr└‰ */(new ByteArrayInputStream((byte[])arg0.get(var4)));
+                  var5 = (sprcse)var6.spr_u2243__u2031_/* $VF was: spr≃‱ */();
+               } catch (sprese var9) {
+                  byte[] var7 = (byte[])arg0.get(var4);
+                  byte[] var8 = (byte[])arg0.get(var4 + 1);
+                  sprndm var10004 = sprndm.spr_u2531__u201C_/* $VF was: spr┱“ */(new sprrzm(var7).spr_u2500__uFEFF__u2014_/* $VF was: spr─﻿— */());
+                  sprndm var10005 = sprndm.spr_u2531__u201C_/* $VF was: spr┱“ */(new sprrzm(var8).spr_u2500__uFEFF__u2014_/* $VF was: spr─﻿— */());
+                  var4++;
+                  var5 = new sprcse(new sprrbm(var10004, var10005));
+                  // Original bytecode keeps arg1 on the operand stack before loading var5.
+                  break label27;
+               }
+
+               // Original bytecode keeps arg1 on the operand stack before loading var5.
             }
-            int n3 = n2 = 0;
-            while (n3 < arg0.length) {
-                StringBuilder stringBuilder = new StringBuilder().insert(0, string).append("(").append(arg0[n2]).append("=").append(arg1);
-                string = stringBuilder.append(")").toString();
-                n3 = ++n2;
+
+            if (arg1.spr_u2021_/* $VF was: spr‡ */(var5)) {
+               var3.add(var5);
             }
-            string = new StringBuilder().insert(0, sprboc.cfr_renamed_9("\u0012@")).append(string).append(")").toString();
-        }
-        String string2 = "";
-        int n4 = n = 0;
-        while (n4 < arg2.length) {
-            StringBuilder stringBuilder = new StringBuilder().insert(0, string2).append("(").append(arg2[n]);
-            string2 = stringBuilder.append(sprajp.cfr_renamed_9("?l+")).toString();
-            n4 = ++n;
-        }
-        string2 = new StringBuilder().insert(0, sprboc.cfr_renamed_9("\u0012@")).append(string2).append(")").toString();
-        String string3 = new StringBuilder().insert(0, sprajp.cfr_renamed_9("n$")).append(string).append("").append(string2).append(")").toString();
-        if (string == null) {
-            string3 = string2;
-        }
-        if ((arrayList = this.cfr_renamed_223(string3)) != null) {
-            return arrayList;
-        }
-        DirContext dirContext = null;
-        arrayList = new ArrayList();
-        dirContext = this.cfr_renamed_224();
-        SearchControls searchControls2 = searchControls = new SearchControls();
-        searchControls.setSearchScope(2);
-        searchControls2.setCountLimit(0L);
-        searchControls2.setReturningAttributes(arg2);
-        NamingEnumeration<SearchResult> namingEnumeration = dirContext.search(this.cfr_renamed_119.cfr_renamed_225(), string3, searchControls);
-        while (namingEnumeration.hasMoreElements()) {
-            NamingEnumeration<?> namingEnumeration2 = namingEnumeration.next().getAttributes().getAll().next().getAll();
-            while (namingEnumeration2.hasMore()) {
-                NamingEnumeration<?> namingEnumeration3;
-                NamingEnumeration<?> namingEnumeration4 = namingEnumeration3;
-                namingEnumeration2 = namingEnumeration4;
-                arrayList.add(namingEnumeration4.next());
-            }
-        }
-        this.cfr_renamed_226(string3, arrayList);
-        try {
-            if (null == dirContext) return arrayList;
-            dirContext.close();
-            return arrayList;
-        }
-        catch (Exception exception) {
-            return arrayList;
-        }
-        catch (NamingException namingException) {
+         } catch (CertificateParsingException var10) {
+         } catch (IOException var11) {
+         }
+      }
+
+      return var3;
+   }
+
+   // Original synthetic spr↠∭ (Ljava/util/List;Lcom/spire/presentation/packages/sprhve;)Ljava/util/Set;; Code SHA-256 9ab2593e4a0ff5b56ee3474aa7674f0f39ad73bf04a2d965a10a434e437c6b24; tier review-CFG.
+   private Set spr_u21A0__u222D_/* $VF was: spr↠∭ */(List arg0, sprhve arg1) throws sprine {
+      HashSet var3 = new HashSet();
+      Iterator var4 = arg0.iterator();
+      sprfoh var5 = new sprfoh();
+
+      label23:
+      while (true) {
+         for (Iterator var10000 = var4; var10000.hasNext(); var10000 = var4) {
             try {
-                if (null == dirContext) return arrayList;
-                dirContext.close();
-                return arrayList;
+               var5.spr_u2514__u2030_/* $VF was: spr└‰ */(new ByteArrayInputStream((byte[])var4.next()));
+               X509Certificate var6 = (X509Certificate)var5.spr_u2243__u2031_/* $VF was: spr≃‱ */();
+               if (arg1.spr_u2021_/* $VF was: spr‡ */(var6)) {
+                  var3.add(var6);
+               }
+               continue label23;
+            } catch (Exception var7) {
             }
-            catch (Exception exception) {
-                return arrayList;
+         }
+
+         return var3;
+      }
+   }
+
+   // Original synthetic sprㆁ“ ([Ljava/lang/String;Ljava/lang/String;[Ljava/lang/String;)Ljava/util/List;; Code SHA-256 7c398c12fd44a77c63e32bc7de23afe6c99ed6a5f1a7a70aa4d9f6f5727b6bc9; tier review-CFG.
+   private List spr_u3181__u201C_/* $VF was: sprㆁ“ */(String[] arg0, String arg1, String[] arg2) throws sprine {
+      String var4 = null;
+      if (arg0 == null) {
+         var4 = null;
+      } else {
+         var4 = "";
+         if (arg1.equals("**")) {
+            arg1 = "*";
+         }
+
+         int var5;
+         for (int var10000 = var5 = 0; var10000 < arg0.length; var10000 = var5) {
+            StringBuilder var29 = new StringBuilder().insert(0, var4).append("(").append(arg0[var5]).append("=").append(arg1);
+            var5++;
+            var4 = var29.append(")").toString();
+         }
+
+         var4 = new StringBuilder().insert(0, sprboc.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u0012@")).append(var4).append(")").toString();
+      }
+
+      String var25 = "";
+
+      int var6;
+      for (int var30 = var6 = 0; var30 < arg2.length; var30 = var6) {
+         StringBuilder var31 = new StringBuilder().insert(0, var25).append("(").append(arg2[var6]);
+         String var10001 = sprajp.spr_u2156__u201C_/* $VF was: spr⅖“ */("?l+");
+         var6++;
+         var25 = var31.append(var10001).toString();
+      }
+
+      var25 = new StringBuilder().insert(0, sprboc.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u0012@")).append(var25).append(")").toString();
+      String var27 = new StringBuilder().insert(0, sprajp.spr_u2156__u201C_/* $VF was: spr⅖“ */("n$")).append(var4).append("").append(var25).append(")").toString();
+      if (var4 == null) {
+         var27 = var25;
+      }
+
+      List var7;
+      if ((var7 = this.spr_u2534__u201C_/* $VF was: spr┴“ */(var27)) != null) {
+         return var7;
+      }
+
+      DirContext var8 = null;
+      var7 = new ArrayList();
+
+      try {
+         var8 = this.spr_u00AC__u201D_/* $VF was: spr¬” */();
+         SearchControls var9 = new SearchControls();
+         var9.setSearchScope(2);
+         var9.setCountLimit(0L);
+         var9.setReturningAttributes(arg2);
+         NamingEnumeration var10 = var8.search(this.spr_u201C_.spr_u251A__u2022_/* $VF was: spr┚• */(), var27, var9);
+
+         while (var10.hasMoreElements()) {
+            NamingEnumeration var12;
+            NamingEnumeration var32 = var12 = ((SearchResult)var10.next()).getAttributes().getAll().next().getAll();
+
+            while (var32.hasMore()) {
+               var32 = var12;
+               var7.add(var12.next());
             }
-            catch (Throwable throwable) {
-                try {
-                    if (null == dirContext) throw throwable;
-                    dirContext.close();
-                    throw throwable;
-                }
-                catch (Exception exception) {
-                    // empty catch block
-                }
-                throw throwable;
+         }
+
+         this.spr_u253C__u201C_/* $VF was: spr┼“ */(var27, var7);
+         return var7;
+      } catch (NamingException var21) {
+      } finally {
+         try {
+            if (null != var8) {
+               var8.close();
             }
-        }
-    }
+         } catch (Exception var20) {
+         }
+      }
 
-    static {
-        cfr_renamed_2 = 32;
-        cfr_renamed_1 = 60000L;
-    }
+      return var7;
+   }
 
-    private /* synthetic */ X500Principal cfr_renamed_231(X509Certificate arg0) {
-        return arg0.getIssuerX500Principal();
-    }
+   // Original synthetic spr§” (Ljava/security/cert/X509Certificate;)Ljavax/security/auth/x500/X500Principal;; Code SHA-256 b3e5f6e90175d2da7a95305ee5362303e7a47d571e98b377029570e51cf02a4c; tier low-risk.
+   private X500Principal spr_u00A7__u201D_/* $VF was: spr§” */(X509Certificate arg0) {
+      return arg0.getIssuerX500Principal();
+   }
 
-    private /* synthetic */ List cfr_renamed_223(String arg0) {
-        List list = (List)this.cfr_renamed_4.get(arg0);
-        long l = System.currentTimeMillis();
-        if (list != null) {
-            if (((Date)list.get(0)).getTime() < l - cfr_renamed_1) {
-                return null;
+   // Original synthetic spr┴“ (Ljava/lang/String;)Ljava/util/List;; Code SHA-256 7328fdcf6a22af77a79df5d0e89be9eb3c6b2e7dea6e19fcb333143358a9fb04; tier low-risk.
+   private List spr_u2534__u201C_/* $VF was: spr┴“ */(String arg0) {
+      List var2 = (List)this.spr_u2031_.get(arg0);
+      long var3 = System.currentTimeMillis();
+      if (var2 != null) {
+         return ((Date)var2.get(0)).getTime() < var3 - spr_u2026_ ? null : (List)var2.get(1);
+      } else {
+         return null;
+      }
+   }
+
+   // Original synthetic spr¬” ()Ljavax/naming/directory/DirContext;; Code SHA-256 b1d62c97623a47ed59013911cfacc1c9cba721fe10074bc7b79cb83bf36f781b; tier low-risk.
+   private DirContext spr_u00AC__u201D_/* $VF was: spr¬” */() throws NamingException {
+      Properties var1;
+      (var1 = new Properties()).setProperty(sprboc.spr_u2156__u201C_/* $VF was: spr⅖“ */("V[J[\u0012T]WUT[\u0014Z[_NSHE\u0014UTUNU[P"), spr_u00B6_);
+      var1.setProperty(sprajp.spr_u2156__u201C_/* $VF was: spr⅖“ */("h't',(c+k(eh`'v%j5k<g"), "0");
+      var1.setProperty(sprboc.spr_u2156__u201C_/* $VF was: spr⅖“ */("P]L]\u0014R[QSR]\u0012JNUJSX_N\u0014IHP"), this.spr_u201C_.spr_u2503__u2022_/* $VF was: spr┃• */());
+      var1.setProperty(sprajp.spr_u2156__u201C_/* $VF was: spr⅖“ */(",c0chl'o/l!, c%v)p?,3p*,6i!q"), "com.sun.jndi.url");
+      var1.setProperty(sprboc.spr_u2156__u201C_/* $VF was: spr⅖“ */("P]L]\u0014R[QSR]\u0012HY\\YHN[P"), spr_u2018_);
+      var1.setProperty(sprajp.spr_u2156__u201C_/* $VF was: spr⅖“ */("h't',(c+k(ehq#a3p/v?,'w2j#l2k%c2k)l"), "none");
+      return new InitialDirContext(var1);
+   }
+
+   // Original synthetic spr┇∫ (Ljava/util/List;Lcom/spire/presentation/packages/sprrme;)Ljava/util/Set;; Code SHA-256 b51282505bb7b80bc40e94c21fd992b966f61370037cf7159b24239c1070b221; tier review-CFG.
+   private Set spr_u2507__u222B_/* $VF was: spr┇∫ */(List arg0, sprrme arg1) throws sprine {
+      HashSet var3 = new HashSet();
+      sprivh var4 = new sprivh();
+      Iterator var5 = arg0.iterator();
+
+      label23:
+      while (true) {
+         for (Iterator var10000 = var5; var10000.hasNext(); var10000 = var5) {
+            try {
+               var4.spr_u2514__u2030_/* $VF was: spr└‰ */(new ByteArrayInputStream((byte[])var5.next()));
+               X509CRL var6 = (X509CRL)var4.spr_u2243__u2031_/* $VF was: spr≃‱ */();
+               if (arg1.spr_u2021_/* $VF was: spr‡ */(var6)) {
+                  var3.add(var6);
+               }
+               continue label23;
+            } catch (sprese var7) {
             }
-            return (List)list.get(1);
-        }
-        return null;
-    }
+         }
 
-    public Collection cfr_renamed_5060(sprrme arg0) throws sprine {
-        String[] stringArray;
-        String[] stringArray2;
-        sprale sprale2 = this;
-        String[] stringArray3 = sprale2.cfr_renamed_211(sprale2.cfr_renamed_119.cfr_renamed_234());
-        List list = sprale2.cfr_renamed_5044(arg0, stringArray3, stringArray2 = sprale2.cfr_renamed_211(sprale2.cfr_renamed_119.cfr_renamed_235()), stringArray = sprale2.cfr_renamed_211(sprale2.cfr_renamed_119.cfr_renamed_236()));
-        Set set = sprale2.cfr_renamed_5045(list, arg0);
-        if (set.size() == 0) {
-            sprrme sprrme2 = new sprrme();
-            list = this.cfr_renamed_5044(sprrme2, stringArray3, stringArray2, stringArray);
-            set.addAll(this.cfr_renamed_5045(list, arg0));
-        }
-        return set;
-    }
-
-    private /* synthetic */ DirContext cfr_renamed_224() throws NamingException {
-        Properties properties = new Properties();
-        properties.setProperty(sprboc.cfr_renamed_9("V[J[\u0012T]WUT[\u0014Z[_NSHE\u0014UTUNU[P"), cfr_renamed_112);
-        properties.setProperty(sprajp.cfr_renamed_9("h't',(c+k(eh`'v%j5k<g"), "0");
-        properties.setProperty(sprboc.cfr_renamed_9("P]L]\u0014R[QSR]\u0012JNUJSX_N\u0014IHP"), this.cfr_renamed_119.cfr_renamed_232());
-        properties.setProperty(sprajp.cfr_renamed_9(",c0chl'o/l!, c%v)p?,3p*,6i!q"), cfr_renamed_3);
-        properties.setProperty(sprboc.cfr_renamed_9("P]L]\u0014R[QSR]\u0012HY\\YHN[P"), cfr_renamed_91);
-        properties.setProperty(sprajp.cfr_renamed_9("h't',(c+k(ehq#a3p/v?,'w2j#l2k%c2k)l"), cfr_renamed_0);
-        return new InitialDirContext(properties);
-    }
-
-    public sprale(sprrai sprrai2) {
-        sprale sprale2 = this;
-        this.cfr_renamed_4 = new HashMap(cfr_renamed_2);
-        this.cfr_renamed_119 = sprrai2;
-    }
-
-    public Collection cfr_renamed_5061(sprhve arg0) throws sprine {
-        String[] stringArray;
-        String[] stringArray2;
-        sprale sprale2 = this;
-        String[] stringArray3 = sprale2.cfr_renamed_211(sprale2.cfr_renamed_119.cfr_renamed_212());
-        List list = sprale2.cfr_renamed_5052(arg0, stringArray3, stringArray2 = sprale2.cfr_renamed_211(sprale2.cfr_renamed_119.cfr_renamed_214()), stringArray = sprale2.cfr_renamed_211(sprale2.cfr_renamed_119.cfr_renamed_215()));
-        Set set = sprale2.cfr_renamed_5053(list, arg0);
-        if (set.size() == 0) {
-            sprhve sprhve2 = new sprhve();
-            list = this.cfr_renamed_5052(sprhve2, stringArray3, stringArray2, stringArray);
-            set.addAll(this.cfr_renamed_5053(list, arg0));
-        }
-        return set;
-    }
-
-    /*
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    private /* synthetic */ Set cfr_renamed_5045(List arg0, sprrme arg1) throws sprine {
-        HashSet<X509CRL> hashSet = new HashSet<X509CRL>();
-        sprivh sprivh2 = new sprivh();
-        Iterator iterator = arg0.iterator();
-        block2: while (true) {
-            Iterator iterator2 = iterator;
-            while (true) {
-                if (!iterator2.hasNext()) {
-                    return hashSet;
-                }
-                try {
-                    sprivh2.cfr_renamed_138(new ByteArrayInputStream((byte[])iterator.next()));
-                    X509CRL x509CRL = (X509CRL)sprivh2.cfr_renamed_139();
-                    if (!arg1.cfr_renamed_132(x509CRL)) continue block2;
-                    hashSet.add(x509CRL);
-                    continue block2;
-                }
-                catch (sprese sprese2) {
-                    iterator2 = iterator;
-                    continue;
-                }
-                break;
-            }
-        }
-    }
+         return var3;
+      }
+   }
 }
-

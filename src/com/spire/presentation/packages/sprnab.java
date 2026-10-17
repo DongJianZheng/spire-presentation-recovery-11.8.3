@@ -1,77 +1,94 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprgoa;
-import com.spire.presentation.packages.sprjmo;
-import com.spire.presentation.packages.sprpva;
-import com.spire.presentation.packages.spryqa;
 import java.io.BufferedReader;
 import java.io.IOException;
 import java.io.Reader;
-import java.util.ArrayList;
 
-public class sprnab
-extends BufferedReader {
-    private static final String cfr_renamed_3 = "-----BEGIN ";
-    private static final String cfr_renamed_4 = "-----END ";
+public class sprnab extends BufferedReader {
+   private static final String spr_u201D_ = "-----BEGIN ";
+   private static final String spr_u2031_ = "-----END ";
 
-    public sprpva cfr_renamed_486() throws IOException {
-        String string;
-        String string2 = string = this.readLine();
-        while (string2 != null && !string.startsWith(cfr_renamed_3)) {
-            string2 = this.readLine();
-        }
-        if (string != null) {
-            string = string.substring(cfr_renamed_3.length());
-            int n = string.indexOf(45);
-            String string3 = string.substring(0, n);
-            if (n > 0) {
-                return this.cfr_renamed_487(string3);
+   public sprpva spr_u06E9__u203B_/* $VF was: spr۩※ */() throws IOException {
+      String s;
+      String s2 = s = this.readLine();
+
+      while (s2 != null && !s.startsWith("-----BEGIN ")) {
+         s2 = s = this.readLine();
+      }
+
+      if (s != null) {
+         s2 = s.substring("-----BEGIN ".length());
+         int i = s2.indexOf(45);
+         String s1 = s2.substring(0, i);
+         if (i > 0) {
+            return this.spr_u2504__u203B_/* $VF was: spr┄※ */(s1);
+         }
+      }
+
+      return null;
+   }
+
+   public sprnab(Reader reader) {
+      super(reader);
+   }
+
+   private com.spire.presentation.packages.sprpva spr_u2504__u203B_(java.lang.String arg0) throws java.io.IOException {
+      java.lang.StringBuilder recoveredValue1 = new java.lang.StringBuilder();
+      java.lang.String recoveredValue2 = "-----END ";
+      java.lang.StringBuilder recoveredValue3 = ((java.lang.StringBuilder)(recoveredValue1)).insert((int)(0), (java.lang.String)(recoveredValue2));
+      java.lang.StringBuilder recoveredValue4 = ((java.lang.StringBuilder)(recoveredValue3)).append((java.lang.String)(arg0));
+      java.lang.String recoveredValue5 = ((java.lang.StringBuilder)(recoveredValue4)).toString();
+      java.lang.String recoveredValue6 = recoveredValue5;
+      java.lang.StringBuffer recoveredValue8 = new java.lang.StringBuffer();
+      java.lang.StringBuffer recoveredValue9 = recoveredValue8;
+      java.util.ArrayList recoveredValue11 = new java.util.ArrayList();
+      java.util.ArrayList recoveredValue12 = recoveredValue11;
+      com.spire.presentation.packages.sprnab recoveredValue13 = (com.spire.presentation.packages.sprnab)(this);
+      looprecoveredValue14: while (true) {
+         java.lang.String recoveredValue15 = ((com.spire.presentation.packages.sprnab)(recoveredValue13)).readLine();
+         java.lang.String recoveredValue16 = recoveredValue15;
+         if (recoveredValue15 == null) {
+            if (!(recoveredValue16 != null)) {
+               java.io.IOException recoveredValue25 = new java.io.IOException((java.lang.String)((((java.lang.StringBuilder)((((java.lang.StringBuilder)((((java.lang.StringBuilder)((new java.lang.StringBuilder()))).insert((int)(0), (java.lang.String)(recoveredValue6))))).append((java.lang.String)((com.spire.presentation.packages.sprjmo.spr_u2156__u201C_((java.lang.String)(("*@eZ*He[dJ"))))))))).toString())));
+               throw recoveredValue25;
             }
-        }
-        return null;
-    }
-
-    public sprnab(Reader arg0) {
-        super(arg0);
-    }
-
-    private /* synthetic */ sprpva cfr_renamed_487(String arg0) throws IOException {
-        String string;
-        ArrayList<sprgoa> arrayList;
-        StringBuffer stringBuffer;
-        String string2;
-        block4: {
-            String string3;
-            string2 = new StringBuilder().insert(0, cfr_renamed_4).append(arg0).toString();
-            stringBuffer = new StringBuffer();
-            arrayList = new ArrayList<sprgoa>();
-            sprnab sprnab2 = this;
-            while ((string3 = sprnab2.readLine()) != null) {
-                if (string3.indexOf(":") >= 0) {
-                    String string4 = string3;
-                    int n = string4.indexOf(58);
-                    String string5 = string4.substring(0, n);
-                    String string6 = string4.substring(n + 1).trim();
-                    sprnab2 = this;
-                    arrayList.add(new sprgoa(string5, string6));
-                    continue;
-                }
-                if (string3.indexOf(string2) != -1) {
-                    string = string3;
-                    break block4;
-                }
-                stringBuffer.append(string3.trim());
-                sprnab2 = this;
+            com.spire.presentation.packages.sprpva recoveredValue29 = new com.spire.presentation.packages.sprpva((java.lang.String)(arg0), (java.util.List)(recoveredValue12), (byte[])((com.spire.presentation.packages.spryqa.spr_u250A__u201D_((java.lang.String)((((java.lang.StringBuffer)(recoveredValue9)).toString()))))));
+            return (com.spire.presentation.packages.sprpva)(recoveredValue29);
+         } else {
+            java.lang.String recoveredValue30 = ":";
+            int recoveredValue31 = ((java.lang.String)(recoveredValue16)).indexOf((java.lang.String)(recoveredValue30));
+            if (recoveredValue31 < 0) {
+               int recoveredValue32 = ((java.lang.String)(recoveredValue16)).indexOf((java.lang.String)(recoveredValue6));
+               if (recoveredValue32 == -1) {
+                  java.lang.String recoveredValue33 = ((java.lang.String)(recoveredValue16)).trim();
+                  java.lang.StringBuffer recoveredValue34 = ((java.lang.StringBuffer)(recoveredValue9)).append((java.lang.String)(recoveredValue33));
+                  com.spire.presentation.packages.sprnab recoveredValue35 = (com.spire.presentation.packages.sprnab)(this);
+                  recoveredValue13 = recoveredValue35;
+                  continue looprecoveredValue14;
+               } else {
+                  if (!(recoveredValue16 != null)) {
+                     java.io.IOException recoveredValue44 = new java.io.IOException((java.lang.String)((((java.lang.StringBuilder)((((java.lang.StringBuilder)((((java.lang.StringBuilder)((new java.lang.StringBuilder()))).insert((int)(0), (java.lang.String)(recoveredValue6))))).append((java.lang.String)((com.spire.presentation.packages.sprjmo.spr_u2156__u201C_((java.lang.String)(("*@eZ*He[dJ"))))))))).toString())));
+                     throw recoveredValue44;
+                  }
+                  com.spire.presentation.packages.sprpva recoveredValue48 = new com.spire.presentation.packages.sprpva((java.lang.String)(arg0), (java.util.List)(recoveredValue12), (byte[])((com.spire.presentation.packages.spryqa.spr_u250A__u201D_((java.lang.String)((((java.lang.StringBuffer)(recoveredValue9)).toString()))))));
+                  return (com.spire.presentation.packages.sprpva)(recoveredValue48);
+               }
+            } else {
+               int recoveredValue49 = ((java.lang.String)(recoveredValue16)).indexOf((int)(58));
+               int recoveredValue50 = recoveredValue49;
+               java.lang.String recoveredValue51 = ((java.lang.String)(recoveredValue16)).substring((int)(0), (int)(recoveredValue50));
+               java.lang.String recoveredValue52 = recoveredValue51;
+               int recoveredValue53 = (recoveredValue50 + 1);
+               java.lang.String recoveredValue54 = ((java.lang.String)(recoveredValue16)).substring((int)(recoveredValue53));
+               java.lang.String recoveredValue55 = ((java.lang.String)(recoveredValue54)).trim();
+               java.lang.String recoveredValue56 = recoveredValue55;
+               com.spire.presentation.packages.sprgoa recoveredValue58 = new com.spire.presentation.packages.sprgoa((java.lang.String)(recoveredValue52), (java.lang.String)(recoveredValue56));
+               boolean recoveredValue59 = ((java.util.List)(recoveredValue12)).add((java.lang.Object)(recoveredValue58));
+               com.spire.presentation.packages.sprnab recoveredValue60 = (com.spire.presentation.packages.sprnab)(this);
+               recoveredValue13 = recoveredValue60;
+               continue looprecoveredValue14;
             }
-            string = string3;
-        }
-        if (string == null) {
-            throw new IOException(new StringBuilder().insert(0, string2).append(sprjmo.cfr_renamed_9("*@eZ*He[dJ")).toString());
-        }
-        return new sprpva(arg0, arrayList, spryqa.cfr_renamed_488(stringBuffer.toString()));
-    }
+         }
+      }
+   }
 }
-

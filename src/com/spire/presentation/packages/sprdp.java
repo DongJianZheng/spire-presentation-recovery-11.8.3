@@ -1,25 +1,18 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
-
-import com.spire.presentation.packages.sprlhn;
-import com.spire.presentation.packages.sprtea;
 
 @sprtea
 public interface sprdp {
-    public String cfr_renamed_313();
+   String spr_u232D__uFEFF__u2014_/* $VF was: spr⌭﻿— */();
 
-    public void cfr_renamed_12873(Object var1) throws Exception;
+   void spr_u251B__u00AC_/* $VF was: spr┛¬ */(Object object) throws Exception;
 
-    public sprlhn cfr_renamed_324();
+   sprlhn spr_u2583_/* $VF was: spr▃ */();
 
-    public void cfr_renamed_11640(String var1);
+   void spr_u2503__u00AC_/* $VF was: spr┃¬ */(String s);
 
-    public void cfr_renamed_12809(String var1);
+   void spr_u215A__u00AC_/* $VF was: spr⅚¬ */(String s);
 
-    public String cfr_renamed_12866();
+   String spr_u2505__u00A9_/* $VF was: spr┅© */();
 
-    public Object cfr_renamed_12847() throws Exception;
+   Object spr_u322D__u20DF__u00AC_/* $VF was: spr㈭⃟¬ */() throws Exception;
 }
-

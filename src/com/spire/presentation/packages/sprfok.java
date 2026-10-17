@@ -1,181 +1,141 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprapk;
-import com.spire.presentation.packages.sprbxp;
-import com.spire.presentation.packages.sprcen;
-import com.spire.presentation.packages.sprddm;
-import com.spire.presentation.packages.sprfvg;
-import com.spire.presentation.packages.sprjn;
-import com.spire.presentation.packages.sprkqe;
-import com.spire.presentation.packages.sproug;
-import com.spire.presentation.packages.sprqsfa;
-import com.spire.presentation.packages.sprrvm;
-import com.spire.presentation.packages.sprszm;
-import com.spire.presentation.packages.sprybl;
 import java.io.BufferedInputStream;
 import java.io.File;
 import java.io.FileInputStream;
 import java.io.FileOutputStream;
 import java.io.IOException;
 import java.io.InputStream;
-import java.io.ObjectInputStream;
-import java.io.ObjectOutputStream;
 import java.io.OutputStream;
 import java.io.Serializable;
 import java.security.SecureRandom;
 
-public class sprfok
-implements sprjn,
-Serializable {
-    private transient sprddm cfr_renamed_3;
-    private transient sprapk cfr_renamed_4;
+public class sprfok implements sprjn, Serializable {
+   private transient sprddm spr_u201D_;
+   private transient sprapk spr_u2031_;
 
-    /*
-     * WARNING - void declaration
-     */
-    private /* synthetic */ void cfr_renamed_2290(ObjectInputStream objectInputStream) throws IOException, ClassNotFoundException {
-        void arg0;
-        void v0 = arg0;
-        v0.defaultReadObject();
-        this.cfr_renamed_9882((byte[])v0.readObject(), sprybl.cfr_renamed_2794());
-    }
+   public sprddm spr_u250C_/* $VF was: spr┌ */() {
+      return this.spr_u201D_;
+   }
 
-    public sprddm cfr_renamed_615() {
-        return this.cfr_renamed_3;
-    }
+   // $VF: Could not inline inconsistent finally blocks
+   // Please report this to the Vineflower issue tracker, at https://github.com/Vineflower/vineflower/issues with a copy of the class file (if you have the rights to distribute it!)
+   public static sprfok spr_u2589__u2446_/* $VF was: spr▉⑆ */(InputStream inputstream, SecureRandom securerandom) throws IOException, ClassNotFoundException {
+      if (inputstream == null) {
+         throw new NullPointerException(sprbxp.spr_u2156__u201C_/* $VF was: spr⅖“ */("m[lJ\u007fB>Iq]>CqNzFpH>Fm\u000fpZrC>Fp\u000fT@k]pNrJznrHq]w[vB"));
+      }
 
-    private /* synthetic */ void cfr_renamed_9882(byte[] arg0, SecureRandom arg1) {
-        sprszm sprszm2 = sprszm.cfr_renamed_23(arg0);
-        this.cfr_renamed_3 = sprddm.cfr_renamed_23(sprszm2.cfr_renamed_85(0));
-        sprfok sprfok2 = this;
-        sprfok2.cfr_renamed_4 = new sprapk(sproug.cfr_renamed_23(sprszm2.cfr_renamed_85(1)).cfr_renamed_186(), arg1);
-    }
+      BufferedInputStream bufferedinputstream = new BufferedInputStream(inputstream);
 
-    /*
-     * WARNING - Removed try catching itself - possible behaviour change.
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    public static sprfok cfr_renamed_9883(InputStream arg0, SecureRandom arg1) throws IOException, ClassNotFoundException {
-        if (arg0 == null) {
-            throw new NullPointerException(sprbxp.cfr_renamed_9("m[lJ\u007fB>Iq]>CqNzFpH>Fm\u000fpZrC>Fp\u000fT@k]pNrJznrHq]w[vB"));
-        }
-        BufferedInputStream bufferedInputStream = new BufferedInputStream(arg0);
-        try {
-            sprfok sprfok2 = new sprfok(sprkqe.cfr_renamed_471(bufferedInputStream), arg1);
-            return sprfok2;
-        }
-        finally {
-            ((InputStream)bufferedInputStream).close();
-        }
-    }
+      sprfok sprfok;
+      try {
+         sprfok = new sprfok(sprkqe.spr_u203C__u201D_/* $VF was: spr‼” */(bufferedinputstream), securerandom);
+      } catch (Throwable throwable) {
+         bufferedinputstream.close();
+         throw throwable;
+      }
 
-    public void cfr_renamed_9884(OutputStream arg0) throws IOException {
-        if (arg0 == null) {
-            throw new NullPointerException(sprqsfa.cfr_renamed_9("j)q,p(%/q.`=h|c3w|v(j.d;`|l/%2p0i|l2%\u0016j)w2d0`8D0b3w5q4h"));
-        }
-        arg0.write(this.cfr_renamed_91());
-    }
+      bufferedinputstream.close();
+      return sprfok;
+   }
 
-    /*
-     * WARNING - Removed try catching itself - possible behaviour change.
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    public static sprfok cfr_renamed_9885(File arg0, SecureRandom arg1) throws IOException, ClassNotFoundException {
-        if (arg0 == null) {
-            throw new NullPointerException(sprbxp.cfr_renamed_9("XFrJ>Iq]>CqNzFpH>Fm\u000fpZrC>Fp\u000fT@k]pNrJznrHq]w[vB"));
-        }
-        BufferedInputStream bufferedInputStream = new BufferedInputStream(new FileInputStream(arg0));
-        try {
-            sprfok sprfok2 = new sprfok(sprkqe.cfr_renamed_471(bufferedInputStream), arg1);
-            return sprfok2;
-        }
-        finally {
-            ((InputStream)bufferedInputStream).close();
-        }
-    }
+   public void spr_u2536__u2444_/* $VF was: spr┶⑄ */(OutputStream outputstream) throws IOException {
+      if (outputstream == null) {
+         throw new NullPointerException(sprqsfa.spr_u2156__u201C_/* $VF was: spr⅖“ */("j)q,p(%/q.`=h|c3w|v(j.d;`|l/%2p0i|l2%\u0016j)w2d0`8D0b3w5q4h"));
+      }
 
-    /*
-     * WARNING - Removed try catching itself - possible behaviour change.
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    public void cfr_renamed_9886(File arg0) throws IOException {
-        if (arg0 == null) {
-            throw new NullPointerException(sprqsfa.cfr_renamed_9(":l0`|c3w|v(j.d;`|l/%2p0i|l2%\u0016j)w2d0`8D0b3w5q4h"));
-        }
-        FileOutputStream fileOutputStream = new FileOutputStream(arg0);
-        try {
-            this.cfr_renamed_9884(fileOutputStream);
-            return;
-        }
-        finally {
-            fileOutputStream.close();
-        }
-    }
+      outputstream.write(this.spr_u2018_/* $VF was: spr‘ */());
+   }
 
-    public sprfok(byte[] arg0) {
-        this(arg0, sprybl.cfr_renamed_2794());
-    }
+   // $VF: Could not inline inconsistent finally blocks
+   // Please report this to the Vineflower issue tracker, at https://github.com/Vineflower/vineflower/issues with a copy of the class file (if you have the rights to distribute it!)
+   public static sprfok spr_u2030__u2446_/* $VF was: spr‰⑆ */(File file1, SecureRandom securerandom) throws IOException, ClassNotFoundException {
+      if (file1 == null) {
+         throw new NullPointerException(sprbxp.spr_u2156__u201C_/* $VF was: spr⅖“ */("XFrJ>Iq]>CqNzFpH>Fm\u000fpZrC>Fp\u000fT@k]pNrJznrHq]w[vB"));
+      }
 
-    @Override
-    public byte[] cfr_renamed_91() throws IOException {
-        sprrvm sprrvm2 = new sprrvm();
-        sprrvm2.cfr_renamed_5004(this.cfr_renamed_3);
-        sprrvm2.cfr_renamed_5004(new sprfvg(this.cfr_renamed_4.cfr_renamed_9881()));
-        return new sprcen(sprrvm2).cfr_renamed_91();
-    }
+      BufferedInputStream bufferedinputstream = new BufferedInputStream(new FileInputStream(file1));
 
-    public sprapk cfr_renamed_9887() {
-        return this.cfr_renamed_4;
-    }
+      sprfok sprfok;
+      try {
+         sprfok = new sprfok(sprkqe.spr_u203C__u201D_/* $VF was: spr‼” */(bufferedinputstream), securerandom);
+      } catch (Throwable throwable) {
+         bufferedinputstream.close();
+         throw throwable;
+      }
 
-    /*
-     * WARNING - void declaration
-     */
-    private /* synthetic */ void cfr_renamed_2291(ObjectOutputStream objectOutputStream) throws IOException {
-        void arg0;
-        void v0 = arg0;
-        v0.defaultWriteObject();
-        v0.writeObject(this.cfr_renamed_91());
-    }
+      bufferedinputstream.close();
+      return sprfok;
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprfok(sprddm sprddm2, sprapk sprapk2) {
-        void arg0;
-        void arg1;
-        if (sprddm2 == null) {
-            throw new NullPointerException(sprbxp.cfr_renamed_9("_Cy@lFjGsfzJp[wIwJl\u000fnNm\\{K>[q\u000fT@k]pNrJznrHq]w[vB>Fm\u000fpZrC"));
-        }
-        if (arg1 == null) {
-            throw new NullPointerException(sprqsfa.cfr_renamed_9("O3p.k=i5k;V9f)w9W=k8j1%,d/v9a|q3%\u0016j)w2d0`8D0b3w5q4h|l/%2p0i"));
-        }
-        this.cfr_renamed_4 = arg1;
-        this.cfr_renamed_3 = arg0;
-    }
+   // $VF: Could not inline inconsistent finally blocks
+   // Please report this to the Vineflower issue tracker, at https://github.com/Vineflower/vineflower/issues with a copy of the class file (if you have the rights to distribute it!)
+   public void spr_u2523__u2444_/* $VF was: spr┣⑄ */(File file1) throws IOException {
+      if (file1 == null) {
+         throw new NullPointerException(sprqsfa.spr_u2156__u201C_/* $VF was: spr⅖“ */(":l0`|c3w|v(j.d;`|l/%2p0i|l2%\u0016j)w2d0`8D0b3w5q4h"));
+      }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprfok(byte[] byArray, SecureRandom secureRandom) {
-        void arg0;
-        void arg1;
-        if (byArray == null) {
-            throw new NullPointerException(sprbxp.cfr_renamed_9("JpLqKwAy\u000fnNm\\{K>[q\u000fT@k]pNrJznrHq]w[vB>Fm\u000fpZrC"));
-        }
-        if (arg1 == null) {
-            throw new NullPointerException(sprqsfa.cfr_renamed_9("w=k8j1%,d/v9a|q3%\u0016j)w2d0`8D0b3w5q4h|l/%2p0i"));
-        }
-        this.cfr_renamed_9882((byte[])arg0, (SecureRandom)arg1);
-    }
+      FileOutputStream fileoutputstream = new FileOutputStream(file1);
+
+      try {
+         this.spr_u2536__u2444_/* $VF was: spr┶⑄ */(fileoutputstream);
+      } catch (Throwable throwable) {
+         fileoutputstream.close();
+         throw throwable;
+      }
+
+      fileoutputstream.close();
+   }
+
+   public sprfok(byte[] abyte) {
+      this(abyte, sprybl.spr_u21C6__uFEFF__u2014_/* $VF was: spr⇆﻿— */());
+   }
+
+   @Override
+   public byte[] spr_u2018_/* $VF was: spr‘ */() throws IOException {
+      sprrvm sprrvm;
+      (sprrvm = new sprrvm()).spr_u2153__u2502_/* $VF was: spr⅓│ */(this.spr_u201D_);
+      sprrvm.spr_u2153__u2502_/* $VF was: spr⅓│ */(new sprfvg(this.spr_u2031_.spr_u2476__u2446_/* $VF was: spr⑶⑆ */()));
+      return new sprcen(sprrvm).spr_u2018_/* $VF was: spr‘ */();
+   }
+
+   public sprapk spr_u2021__u2446_/* $VF was: spr‡⑆ */() {
+      return this.spr_u2031_;
+   }
+
+   public sprfok(sprddm sprddm, sprapk sprapk) {
+      if (sprddm == null) {
+         throw new NullPointerException(sprbxp.spr_u2156__u201C_/* $VF was: spr⅖“ */("_Cy@lFjGsfzJp[wIwJl\u000fnNm\\{K>[q\u000fT@k]pNrJznrHq]w[vB>Fm\u000fpZrC"));
+      }
+
+      if (sprapk == null) {
+         throw new NullPointerException(sprqsfa.spr_u2156__u201C_/* $VF was: spr⅖“ */("O3p.k=i5k;V9f)w9W=k8j1%,d/v9a|q3%\u0016j)w2d0`8D0b3w5q4h|l/%2p0i"));
+      }
+
+      this.spr_u2031_ = sprapk;
+      this.spr_u201D_ = sprddm;
+   }
+
+   public sprfok(byte[] abyte, SecureRandom securerandom) {
+      if (abyte == null) {
+         throw new NullPointerException(sprbxp.spr_u2156__u201C_/* $VF was: spr⅖“ */("JpLqKwAy\u000fnNm\\{K>[q\u000fT@k]pNrJznrHq]w[vB>Fm\u000fpZrC"));
+      }
+
+      if (securerandom == null) {
+         throw new NullPointerException(sprqsfa.spr_u2156__u201C_/* $VF was: spr⅖“ */("w=k8j1%,d/v9a|q3%\u0016j)w2d0`8D0b3w5q4h|l/%2p0i"));
+      }
+
+      this.spr_uFEFF__u2014__u2446_/* $VF was: spr﻿—⑆ */(abyte, securerandom);
+   }
+
+   private void spr_uFEFF__u2014__u2446_(byte[] arg0, java.security.SecureRandom arg1) {
+      com.spire.presentation.packages.sprszm recoveredValue0 = com.spire.presentation.packages.sprszm.spr_u2531__u201C_((java.lang.Object)(arg0));
+      com.spire.presentation.packages.sprszm recoveredValue1 = recoveredValue0;
+      com.spire.presentation.packages.sprco recoveredValue2 = ((com.spire.presentation.packages.sprszm)(recoveredValue1)).spr_u2026__u222B_((int)(0));
+      com.spire.presentation.packages.sprddm recoveredValue3 = com.spire.presentation.packages.sprddm.spr_u2531__u201C_((java.lang.Object)(recoveredValue2));
+      this.spr_u201D_ = recoveredValue3;
+      com.spire.presentation.packages.sprapk recoveredValue8 = new com.spire.presentation.packages.sprapk((byte[])((((com.spire.presentation.packages.sproug)((com.spire.presentation.packages.sproug.spr_u2531__u201C_((java.lang.Object)((((com.spire.presentation.packages.sprszm)(recoveredValue1)).spr_u2026__u222B_((int)(1)))))))).spr_u222D__u21C6_())), (java.security.SecureRandom)(arg1));
+      this.spr_u2031_ = recoveredValue8;
+      return;
+   }
 }
-

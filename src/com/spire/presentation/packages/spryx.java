@@ -1,18 +1,10 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprer;
-import com.spire.presentation.packages.sprtea;
-
 @sprtea
-public interface spryx
-extends sprer {
-    public byte cfr_renamed_12602();
+public interface spryx extends sprer {
+   byte spr_u252E__u00AC_/* $VF was: spr┮¬ */();
 
-    public void cfr_renamed_12797(byte var1);
+   void spr_u252E__u00A9_/* $VF was: spr┮© */(byte b0);
 
-    public spryx cfr_renamed_12099();
+   spryx spr_u322E__u20DE__u2013_/* $VF was: spr㈮⃞– */();
 }
-

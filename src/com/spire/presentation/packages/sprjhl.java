@@ -1,90 +1,76 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprddm;
-import com.spire.presentation.packages.sprdhl;
-import com.spire.presentation.packages.sprdul;
-import com.spire.presentation.packages.sprez;
-import com.spire.presentation.packages.sprjlg;
-import com.spire.presentation.packages.sprjrl;
-import com.spire.presentation.packages.sprlyl;
-import com.spire.presentation.packages.sprpfl;
-import com.spire.presentation.packages.sprwlp;
-import com.spire.presentation.packages.spryhg;
 import java.security.Key;
 import java.security.Provider;
 import javax.crypto.SecretKey;
 
-public abstract class sprjhl
-implements sprez {
-    public sprdul cfr_renamed_1;
-    private SecretKey cfr_renamed_2;
-    public sprdul cfr_renamed_3;
-    public boolean cfr_renamed_4;
+public abstract class sprjhl implements sprez {
+   public sprdul spr_u2026_;
+   private SecretKey spr_u203C_;
+   public sprdul spr_u201D_ = new sprdul(new sprjrl());
+   public boolean spr_u2031_;
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprjhl cfr_renamed_4045(String string) {
-        void arg0;
-        this.cfr_renamed_1 = new sprdul(new sprpfl((String)arg0));
-        return this;
-    }
+   public sprjhl spr_u253E__u21A1_/* $VF was: spr┾↡ */(String s) {
+      this.spr_u2026_ = new sprdul(new sprpfl(s));
+      return this;
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprjhl cfr_renamed_4051(Provider provider) {
-        void arg0;
-        this.cfr_renamed_1 = new sprdul(new sprdhl((Provider)arg0));
-        return this;
-    }
+   public sprjhl spr_u252A__u21A0_/* $VF was: spr┪↠ */(Provider provider) {
+      this.spr_u2026_ = new sprdul(new sprdhl(provider));
+      return this;
+   }
 
-    public sprjhl cfr_renamed_1498(Provider arg0) {
-        this.cfr_renamed_3 = new sprdul(new sprdhl(arg0));
-        this.cfr_renamed_1 = this.cfr_renamed_3;
-        return this;
-    }
+   public sprjhl spr_u3180__u2042_/* $VF was: sprㆀ⁂ */(Provider provider) {
+      this.spr_u201D_ = new sprdul(new sprdhl(provider));
+      this.spr_u2026_ = this.spr_u201D_;
+      return this;
+   }
 
-    /*
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    public Key cfr_renamed_10706(sprddm arg0, sprddm arg1, byte[] arg2) throws sprlyl {
-        sprjlg sprjlg2 = this.cfr_renamed_3.cfr_renamed_10696(arg0, this.cfr_renamed_2);
-        try {
-            sprjhl sprjhl2 = this;
-            Key key = sprjhl2.cfr_renamed_3.cfr_renamed_10707(arg1.cfr_renamed_593(), sprjlg2.cfr_renamed_7425(arg1, arg2));
-            if (sprjhl2.cfr_renamed_4) {
-                this.cfr_renamed_3.cfr_renamed_10708(arg1, key);
-            }
-            return key;
-        }
-        catch (spryhg spryhg2) {
-            throw new sprlyl(new StringBuilder().insert(0, sprwlp.cfr_renamed_9("\u0011w\u0017j\u0004{\u001d`\u001a/\u0001a\u0003}\u0015\u007f\u0004f\u001ahTd\u0011vN/")).append(spryhg2.getMessage()).toString(), spryhg2);
-        }
-    }
+      public java.security.Key spr_u2519__u246B_(com.spire.presentation.packages.sprddm arg0, com.spire.presentation.packages.sprddm arg1, byte[] arg2) throws com.spire.presentation.packages.sprlyl {
+      com.spire.presentation.packages.sprdul recoveredValue0 = ((com.spire.presentation.packages.sprjhl)(this)).spr_u201D_;
+      javax.crypto.SecretKey recoveredValue1 = ((com.spire.presentation.packages.sprjhl)(this)).spr_u203C_;
+      com.spire.presentation.packages.sprjlg recoveredValue2 = ((com.spire.presentation.packages.sprdul)(recoveredValue0)).spr_u2592__u2013_((com.spire.presentation.packages.sprddm)(arg0), (javax.crypto.SecretKey)(recoveredValue1));
+      com.spire.presentation.packages.sprjlg recoveredValue3 = recoveredValue2;
+      try {
+         com.spire.presentation.packages.sprdul recoveredValue4 = ((com.spire.presentation.packages.sprjhl)(this)).spr_u201D_;
+         com.spire.presentation.packages.sprlem recoveredValue5 = ((com.spire.presentation.packages.sprddm)(arg1)).spr_u250F_();
+         com.spire.presentation.packages.sprnfg recoveredValue6 = ((com.spire.presentation.packages.sprjlg)(recoveredValue3)).spr_u2326__u2013_((com.spire.presentation.packages.sprddm)(arg1), (byte[])(arg2));
+         java.security.Key recoveredValue7 = ((com.spire.presentation.packages.sprdul)(recoveredValue4)).spr_u2583__u244A_((com.spire.presentation.packages.sprlem)(recoveredValue5), (com.spire.presentation.packages.sprnfg)(recoveredValue6));
+         java.security.Key recoveredValue8 = recoveredValue7;
+         boolean recoveredValue9 = ((com.spire.presentation.packages.sprjhl)(this)).spr_u2031_;
+         joinrecoveredValue10: {
+   if ((recoveredValue9 ? 1 : 0) == 0) {
+            
+            break joinrecoveredValue10;
+         } else {
+            com.spire.presentation.packages.sprdul recoveredValue12 = ((com.spire.presentation.packages.sprjhl)(this)).spr_u201D_;
+            ((com.spire.presentation.packages.sprdul)(recoveredValue12)).spr_u00A9__u246B_((com.spire.presentation.packages.sprddm)(arg1), (java.security.Key)(recoveredValue8));
+            
+            break joinrecoveredValue10;
+         }
+         }
+         return (java.security.Key)(recoveredValue8);
+      } catch (com.spire.presentation.packages.spryhg recoveredValue14) {
+         com.spire.presentation.packages.sprlyl recoveredValue24 = new com.spire.presentation.packages.sprlyl((java.lang.String)((((java.lang.StringBuilder)((((java.lang.StringBuilder)((((java.lang.StringBuilder)((new java.lang.StringBuilder()))).insert((int)(0), (java.lang.String)((com.spire.presentation.packages.sprwlp.spr_u2156__u201C_((java.lang.String)(("\u0011w\u0017j\u0004{\u001d`\u001a/\u0001a\u0003}\u0015\u007f\u0004f\u001ahTd\u0011vN/"))))))))).append((java.lang.String)((((com.spire.presentation.packages.spryhg)(recoveredValue14)).getMessage())))))).toString())), (java.lang.Exception)(recoveredValue14));
+         throw recoveredValue24;
+      }
+   }
 
-    public sprjhl cfr_renamed_4050(boolean arg0) {
-        this.cfr_renamed_4 = arg0;
-        return this;
-    }
 
-    public sprjhl cfr_renamed_1499(String arg0) {
-        this.cfr_renamed_3 = new sprdul(new sprpfl(arg0));
-        this.cfr_renamed_1 = this.cfr_renamed_3;
-        return this;
-    }
+   public sprjhl spr_u253A__u21A0_/* $VF was: spr┺↠ */(boolean i) {
+      this.spr_u2031_ = (boolean)i;
+      return this;
+   }
 
-    public sprjhl(SecretKey secretKey) {
-        sprjhl sprjhl2 = this;
-        this.cfr_renamed_3 = new sprdul(new sprjrl());
-        this.cfr_renamed_1 = this.cfr_renamed_3;
-        sprjhl2.cfr_renamed_4 = false;
-        sprjhl2.cfr_renamed_2 = secretKey;
-    }
+   public sprjhl spr_u253B__u2042_/* $VF was: spr┻⁂ */(String s) {
+      this.spr_u201D_ = new sprdul(new sprpfl(s));
+      this.spr_u2026_ = this.spr_u201D_;
+      return this;
+   }
+
+   public sprjhl(SecretKey secretkey) {
+      this.spr_u2026_ = this.spr_u201D_;
+      this.spr_u2031_ = false;
+      this.spr_u203C_ = secretkey;
+   }
 }
-

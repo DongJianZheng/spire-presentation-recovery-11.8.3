@@ -1,13 +1,9 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
 public interface sprln {
-    public long cfr_renamed_3273(long var1);
+   long spr_u21A1__uFEFF__u2014_/* $VF was: spr↡﻿— */(long i);
 
-    public long cfr_renamed_3274();
+   long spr_u25A6_/* $VF was: spr▦ */();
 
-    public long cfr_renamed_3275(long var1);
+   long spr_u2156_/* $VF was: spr⅖ */(long i);
 }
-

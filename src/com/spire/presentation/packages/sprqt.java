@@ -1,16 +1,10 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
-
-import com.spire.presentation.packages.sprtea;
 
 @sprtea
 public interface sprqt {
-    public void cfr_renamed_12476(int var1, int var2, String var3, Object var4, Object var5);
+   void spr_u2449__u00AC_/* $VF was: spr⑉¬ */(int i, int j, String s, Object object, Object object1);
 
-    public void cfr_renamed_12475(int var1, int var2, String var3, Object var4);
+   void spr_u257B__u2013_/* $VF was: spr╻– */(int i, int j, String s, Object object);
 
-    public void cfr_renamed_12477(int var1, int var2, String var3);
+   void spr_u251A__u2013_/* $VF was: spr┚– */(int i, int j, String s);
 }
-

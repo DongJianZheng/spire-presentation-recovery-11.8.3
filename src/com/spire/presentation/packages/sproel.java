@@ -1,98 +1,99 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
+
 
 import com.spire.presentation.packages.spriil;
 import com.spire.presentation.packages.sprlbd;
 import com.spire.presentation.packages.sprnil;
 import com.spire.presentation.packages.sproze;
 import com.spire.presentation.packages.sprrgl;
+public class sproel extends sprnil {
+   private static final byte[] spr_u201D_;
+   private final byte[] spr_u2031_;
 
-public class sproel
-extends sprnil {
-    private static final byte[] cfr_renamed_3 = new byte[100];
-    private final byte[] cfr_renamed_4;
+   @Override
+   public int spr_u2511__u2013_(byte[] arg0, int arg1, int arg2) {
+      byte[] recoveredValue0 = ((com.spire.presentation.packages.sproel)(this)).spr_u2031_;
+      if (recoveredValue0 == null) {
+         int recoveredValue1 = super.spr_u2511__u2013_((byte[])(arg0), (int)(arg1), (int)(arg2));
+         return (int)(recoveredValue1);
+      } else {
+         boolean recoveredValue2 = ((com.spire.presentation.packages.spryhl)(this)).spr_u2031_;
+         if ((recoveredValue2 ? 1 : 0) != 0) {
+            long recoveredValue3 = (long)(arg2);
+            long recoveredValue4 = (recoveredValue3 * 8L);
+            ((com.spire.presentation.packages.sproel)(this)).spr_u2328__u06E9_((byte[])(arg0), (int)(arg1), (long)(recoveredValue4));
+            return (int)(arg2);
+         } else {
+            ((com.spire.presentation.packages.sproel)(this)).spr_u250C__u244A_((int)(0), (int)(2));
+            long recoveredValue5 = (long)(arg2);
+            long recoveredValue6 = (recoveredValue5 * 8L);
+            ((com.spire.presentation.packages.sproel)(this)).spr_u2328__u06E9_((byte[])(arg0), (int)(arg1), (long)(recoveredValue6));
+            return (int)(arg2);
+         }
+      }
+   }
 
-    @Override
-    public int cfr_renamed_6410(byte[] arg0, int arg1, int arg2) {
-        if (this.cfr_renamed_4 != null) {
-            if (this.cfr_renamed_4 == false) {
-                this.cfr_renamed_10486(0, 2);
-            }
-            this.cfr_renamed_3800(arg0, arg1, (long)arg2 * 8L);
-            return arg2;
+   public sproel(sproel sproel) {
+      super(sproel);
+      this.spr_u2031_ = sproze.spr_u2592__u201D_/* $VF was: spr▒” */(sproel.spr_u2031_);
+   }
+
+   static {
+      byte[] abyte = new byte[100];
+      boolean flag = true;
+      spr_u201D_ = abyte;
+   }
+
+   @Override
+   public String spr_u2589_/* $VF was: spr▉ */() {
+      return new StringBuilder().insert(0, sprlbd.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u0007%\f7\u000f3")).append(this.spr_u2026_).toString();
+   }
+
+   public sproel(int i, spriil spriil, byte[] abyte, byte[] abyte1) {
+      super(i, spriil);
+      if (abyte != null && abyte.length != 0 || abyte1 != null && abyte1.length != 0) {
+         this.spr_u2031_ = sproze.spr_u2584__u201D_/* $VF was: spr▄” */(
+            sprrgl.spr_u25CF__u2449_/* $VF was: spr●⑉ */(this.spr_u2020_ / 8), this.spr_u2026__u246B_/* $VF was: spr…⑫ */(abyte), this.spr_u2026__u246B_/* $VF was: spr…⑫ */(abyte1)
+         );
+         this.spr_u2046__u246B_/* $VF was: spr⁆⑫ */();
+      } else {
+         this.spr_u2031_ = null;
+      }
+   }
+
+   public sproel(int i, byte[] abyte, byte[] abyte1) {
+      this(i, spriil.spr_u2020_, abyte, abyte1);
+   }
+
+   @Override
+   public void spr_u2504_/* $VF was: spr┄ */() {
+      super.spr_u2504_/* $VF was: spr┄ */();
+      if (this.spr_u2031_ != null) {
+         this.spr_u2046__u246B_/* $VF was: spr⁆⑫ */();
+      }
+   }
+
+   private /* synthetic */ byte[] spr_u2026__u246B_(byte[] arg0) {
+        if (arg0 == null || arg0.length == 0) {
+            return sprrgl.spr_u25CF__u2449_((long)0L);
         }
-        return super.cfr_renamed_6410(arg0, arg1, arg2);
+        return sproze.spr_u2339__u2021_((byte[])sprrgl.spr_u25CF__u2449_((long)((long)arg0.length * 8L)), (byte[])arg0);
     }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sproel(sproel sproel2) {
-        super((sprnil)arg0);
-        void arg0;
-        this.cfr_renamed_4 = sproze.cfr_renamed_158(sproel2.cfr_renamed_4);
-    }
-
-    private /* synthetic */ void cfr_renamed_10532() {
+   private /* synthetic */ void spr_u2046__u246B_() {
         sproel sproel2 = this;
-        int n = sproel2.cfr_renamed_0 / 8;
+        int n = sproel2.spr_u2020_ / 8;
         sproel sproel3 = this;
-        sproel3.cfr_renamed_10507(sproel2.cfr_renamed_4, 0, sproel3.cfr_renamed_4.length);
-        int n2 = this.cfr_renamed_4.length % n;
+        sproel3.spr_u2021__u244A_(sproel2.spr_u2031_, 0, sproel3.spr_u2031_.length);
+        int n2 = this.spr_u2031_.length % n;
         if (n2 != 0) {
             int n3;
             int n4 = n3 = n - n2;
-            while (n4 > cfr_renamed_3.length) {
-                this.cfr_renamed_10507(cfr_renamed_3, 0, cfr_renamed_3.length);
-                n4 = n3 - cfr_renamed_3.length;
+            while (n4 > spr_u201D_.length) {
+                this.spr_u2021__u244A_(spr_u201D_, 0, spr_u201D_.length);
+                n4 = n3 - spr_u201D_.length;
             }
-            this.cfr_renamed_10507(cfr_renamed_3, 0, n3);
-        }
-    }
-
-    private /* synthetic */ byte[] cfr_renamed_10533(byte[] arg0) {
-        if (arg0 == null || arg0.length == 0) {
-            return sprrgl.cfr_renamed_10114(0L);
-        }
-        return sproze.cfr_renamed_543(sprrgl.cfr_renamed_10114((long)arg0.length * 8L), arg0);
-    }
-
-    @Override
-    public String cfr_renamed_1315() {
-        return new StringBuilder().insert(0, sprlbd.cfr_renamed_9("\u0007%\f7\u000f3")).append(this.cfr_renamed_1).toString();
-    }
-
-    /*
-     * WARNING - void declaration
-     */
-    public sproel(int n, spriil spriil2, byte[] byArray, byte[] byArray2) {
-        super((int)arg0, (spriil)arg1);
-        void arg3;
-        void arg2;
-        void arg1;
-        void arg0;
-        if (!(byArray != null && ((void)arg2).length != 0 || arg3 != null && ((void)arg3).length != 0)) {
-            this.cfr_renamed_4 = null;
-            return;
-        }
-        sproel sproel2 = this;
-        this.cfr_renamed_4 = sproze.cfr_renamed_527(sprrgl.cfr_renamed_10114(sproel2.cfr_renamed_0 / 8), this.cfr_renamed_10533((byte[])arg2), this.cfr_renamed_10533((byte[])arg3));
-        sproel2.cfr_renamed_10532();
-    }
-
-    public sproel(int arg0, byte[] arg1, byte[] arg2) {
-        this(arg0, spriil.cfr_renamed_0, arg1, arg2);
-    }
-
-    @Override
-    public void cfr_renamed_41() {
-        sproel sproel2 = this;
-        super.cfr_renamed_41();
-        if (sproel2.cfr_renamed_4 != null) {
-            this.cfr_renamed_10532();
+            this.spr_u2021__u244A_(spr_u201D_, 0, n3);
         }
     }
 }
-

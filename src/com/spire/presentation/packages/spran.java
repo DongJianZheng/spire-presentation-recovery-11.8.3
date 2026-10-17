@@ -1,14 +1,6 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprjej;
-import com.spire.presentation.packages.sprtzd;
-import com.spire.presentation.packages.sprxxy;
-
 public interface spran {
-    public static final sprtzd cfr_renamed_91 = new sprtzd(sprjej.cfr_renamed_9("n5l5i5n5j5j5h5n*q*"));
-    public static final sprtzd cfr_renamed_0 = new sprtzd(sprxxy.cfr_renamed_9("-x/x*x-x)x)x+x-g2d"));
+   sprtzd spr_u2018_ = new sprtzd(sprjej.spr_u2156__u201C_/* $VF was: spr⅖“ */("n5l5i5n5j5j5h5n*q*"));
+   sprtzd spr_u2020_ = new sprtzd(sprxxy.spr_u2156__u201C_/* $VF was: spr⅖“ */("-x/x*x-x)x)x+x-g2d"));
 }
-

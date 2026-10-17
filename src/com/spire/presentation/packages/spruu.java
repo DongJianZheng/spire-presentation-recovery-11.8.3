@@ -1,28 +1,19 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprco;
-import com.spire.presentation.packages.sprlem;
-import com.spire.presentation.packages.sprnbm;
-import com.spire.presentation.packages.sprxjm;
-
 public interface spruu {
-    public sprlem cfr_renamed_4531(String var1);
+   sprlem spr_u215D_/* $VF was: spr⅝ */(String s);
 
-    public String cfr_renamed_7319(sprnbm var1);
+   String spr_u2518__u2013_/* $VF was: spr┘– */(sprnbm sprnbm);
 
-    public sprco cfr_renamed_11156(sprlem var1, String var2);
+   sprco spr_u222C__u00AC_/* $VF was: spr∬¬ */(sprlem sprlem, String s);
 
-    public sprxjm[] cfr_renamed_3246(String var1);
+   sprxjm[] spr_u00B6__uFEFF__u2014_/* $VF was: spr¶﻿— */(String s);
 
-    public int cfr_renamed_11157(sprnbm var1);
+   int spr_u2505__u2013_/* $VF was: spr┅– */(sprnbm sprnbm);
 
-    public boolean cfr_renamed_11158(sprnbm var1, sprnbm var2);
+   boolean spr_u25D1__u2013_/* $VF was: spr◑– */(sprnbm sprnbm, sprnbm sprnbm2);
 
-    public String cfr_renamed_11159(sprlem var1);
+   String spr_u2023__u2013_/* $VF was: spr‣– */(sprlem sprlem);
 
-    public String[] cfr_renamed_11160(sprlem var1);
+   String[] spr_u215D__uFEFF__u2014_/* $VF was: spr⅝﻿— */(sprlem sprlem);
 }
-

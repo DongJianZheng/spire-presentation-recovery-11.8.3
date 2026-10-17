@@ -1,7 +1,5 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
+
 
 import com.spire.presentation.packages.sprca;
 import com.spire.presentation.packages.sprhn;
@@ -13,40 +11,25 @@ import com.spire.presentation.packages.sprrza;
 import com.spire.presentation.packages.sprya;
 import java.security.Provider;
 
-public class sprjdb
-implements sprya {
-    private sprhn cfr_renamed_4;
+public class sprjdb implements sprya {
+   private sprhn spr_u2031_ = new sprkvd();
 
-    public sprjdb() {
-        sprjdb sprjdb2 = this;
-        sprjdb2.cfr_renamed_4 = new sprkvd();
-    }
+   public sprjdb spr_u253B__u2042_/* $VF was: spr┻⁂ */(String s) {
+      this.spr_u2031_ = new sprrwd(s);
+      return this;
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprjdb cfr_renamed_1499(String string) {
-        void arg0;
-        this.cfr_renamed_4 = new sprrwd((String)arg0);
-        return this;
-    }
+   @Override
+   public sprca spr_u2446_/* $VF was: spr⑆ */(sprije sprije) {
+      return new sprrza(this, sprije);
+   }
 
-    public static /* synthetic */ sprhn cfr_renamed_1505(sprjdb arg0) {
-        return arg0.cfr_renamed_4;
-    }
+   public sprjdb spr_u3180__u2042_/* $VF was: sprㆀ⁂ */(Provider provider) {
+      this.spr_u2031_ = new spritd(provider);
+      return this;
+   }
 
-    @Override
-    public sprca cfr_renamed_578(sprije arg0) {
-        return new sprrza(this, arg0);
-    }
-
-    /*
-     * WARNING - void declaration
-     */
-    public sprjdb cfr_renamed_1498(Provider provider) {
-        void arg0;
-        this.cfr_renamed_4 = new spritd((Provider)arg0);
-        return this;
+   public static /* synthetic */ sprhn spr_u2582__u2042_(sprjdb arg0) {
+        return arg0.spr_u2031_;
     }
 }
-

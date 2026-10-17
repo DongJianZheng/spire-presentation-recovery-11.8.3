@@ -1,70 +1,64 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprjeka;
-import com.spire.presentation.packages.sprru;
-import com.spire.presentation.packages.sprtea;
 import java.util.Iterator;
 
 @sprtea
-public class sprhym
-implements Iterable {
-    private sprjeka cfr_renamed_4;
+public class sprhym implements Iterable {
+   private sprjeka spr_u2031_ = new sprjeka();
 
-    public int cfr_renamed_11861() {
-        return this.cfr_renamed_4.size();
-    }
+   public int spr_u2593__u00AC_/* $VF was: spr▓¬ */() {
+      return this.spr_u2031_.size();
+   }
 
-    public sprhym() {
-        sprhym sprhym2 = this;
-        sprhym2.cfr_renamed_4 = new sprjeka();
-    }
+   public void spr_u222D_/* $VF was: spr∭ */() {
+      this.spr_u2031_.spr_u222D_/* $VF was: spr∭ */();
+   }
 
-    public void cfr_renamed_722() {
-        this.cfr_renamed_4.cfr_renamed_722();
-    }
+   public sprru spr_u2579__u2506_/* $VF was: spr╹┆ */() {
+      return this.spr_u2031_.size() == 0 ? null : (sprru)this.spr_u2031_.spr_u2579__u2506_/* $VF was: spr╹┆ */();
+   }
 
-    public sprru cfr_renamed_12398() {
-        if (this.cfr_renamed_4.size() == 0) {
-            return null;
-        }
-        return (sprru)this.cfr_renamed_4.cfr_renamed_12398();
-    }
+   public sprru spr_u2153__u2506_/* $VF was: spr⅓┆ */() {
+      return this.spr_u2031_.size() == 0 ? null : (sprru)this.spr_u2031_.spr_u2153__u2506_/* $VF was: spr⅓┆ */();
+   }
 
-    public sprru cfr_renamed_12514() {
-        if (this.cfr_renamed_4.size() == 0) {
-            return null;
-        }
-        return (sprru)this.cfr_renamed_4.cfr_renamed_12514();
-    }
+   public void spr_u2476__u2507_/* $VF was: spr⑶┇ */(sprru sprru) {
+      this.spr_u2031_.spr_u252A__u2522_/* $VF was: spr┪┢ */(sprru);
+   }
 
-    public void cfr_renamed_12659(sprru arg0) {
-        this.cfr_renamed_4.cfr_renamed_12516(arg0);
-    }
+   @Override
+   public Iterator iterator() {
+      return this.spr_u2031_.iterator();
+   }
 
-    public Iterator iterator() {
-        return this.cfr_renamed_4.iterator();
-    }
+   public static String spr_u2156__u201C_/* $VF was: spr⅖“ */(String s) {
+      int j1 = (3 ^ 5) << 3;
+      int k1 = 5 << 4 ^ 2 << 2 ^ 1;
+      int l1 = (3 ^ 5) << 4 ^ 4 << 1;
+      int i2 = s.length();
+      char[] achar1 = new char[i2];
+      boolean flag = true;
+      int j;
+      int l = j = i2 - 1;
+      char[] achar = achar1;
+      int k = l1;
+      j1 = l;
+      int i = k1;
 
-    public static String cfr_renamed_9(String s) {
-        int n = s.length();
-        int n2 = n - 1;
-        char[] cArray = new char[n];
-        int n3 = (3 ^ 5) << 4 ^ 4 << 1;
-        int cfr_ignored_0 = (3 ^ 5) << 3;
-        int n4 = n2;
-        int n5 = 5 << 4 ^ (2 << 2 ^ 1);
-        while (n4 >= 0) {
-            int n6 = n2--;
-            cArray[n6] = (char)(s.charAt(n6) ^ n5);
-            if (n2 < 0) break;
-            int n7 = n2--;
-            cArray[n7] = (char)(s.charAt(n7) ^ n3);
-            n4 = n2;
-        }
-        return new String(cArray);
-    }
+      while (j1 >= 0) {
+         k1 = j;
+         int i1 = s.charAt(j);
+         j--;
+         achar[k1] = (char)(i1 ^ i);
+         if (j < 0) {
+            break;
+         }
+
+         i1 = j--;
+         achar[i1] = (char)(s.charAt(i1) ^ k);
+         j1 = j;
+      }
+
+      return new String(achar);
+   }
 }
-

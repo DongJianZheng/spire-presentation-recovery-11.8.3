@@ -1,113 +1,103 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
-
-import com.spire.presentation.packages.sprdzo;
-import com.spire.presentation.packages.sprghha;
-import com.spire.presentation.packages.sprliy;
-import com.spire.presentation.packages.sprlxo;
-import com.spire.presentation.packages.sprraia;
-import com.spire.presentation.packages.sprrgo;
-import com.spire.presentation.packages.sprtea;
-import com.spire.presentation.packages.sprtvp;
 
 @sprtea
 public class spreyo {
-    private static final int cfr_renamed_1 = 22;
-    private static final char cfr_renamed_2 = '\u05ea';
-    private static char[][] cfr_renamed_3;
-    private static final String cfr_renamed_4 = "\u05d0\u05d1\u05d2\u05d3\u05d4\u05d5\u05d6\u05d7\u05d8\u05d9\u05db\u05dc\u05de\u05e0\u05e1\u05e2\u05e4\u05e6\u05e7\u05e8\u05e9";
+   private static final int spr_u2026_ = 22;
+   private static final char spr_u203C_ = 'ת';
+   private static char[][] spr_u201D_;
+   private static final String spr_u2031_ = "אבגדהוזחטיכלמנסעפצקרש";
 
-    @sprtea
-    public static String cfr_renamed_17260(int arg0) {
-        int n;
-        if (arg0 == 0) {
-            return "";
-        }
-        arg0 = sprdzo.cfr_renamed_17277(arg0);
-        sprtvp sprtvp2 = sprlxo.cfr_renamed_17192(arg0, 1);
-        StringBuilder stringBuilder = new StringBuilder();
-        int n2 = n = sprtvp2.cfr_renamed_11861() - 1;
-        while (n2 >= 0) {
-            String string = spreyo.cfr_renamed_17283(sprtvp2, n);
-            if (string != null) {
-                StringBuilder stringBuilder2 = stringBuilder;
-                sprghha.cfr_renamed_12279(stringBuilder2, string);
-                return stringBuilder2.toString();
-            }
-            int n3 = sprtvp2.cfr_renamed_576(n);
-            if (n3 != 0) {
-                stringBuilder.append(cfr_renamed_3[n][n3 - 1]);
-            }
-            n2 = --n;
-        }
-        return stringBuilder.toString();
-    }
+   @sprtea
+   public static String spr_u2536__u2516_/* $VF was: spr┶┖ */(int i) {
+      if (i == 0) {
+         return "";
+      }
 
-    private /* synthetic */ spreyo() {
-    }
+      sprtvp sprtvp = sprlxo.spr_u2587__u2516_/* $VF was: spr▇┖ */(sprdzo.spr_u2512__u251A_/* $VF was: spr┒┚ */(i), 1);
+      StringBuilder stringbuilder = new StringBuilder();
 
-    @sprtea
-    public static String cfr_renamed_17261(int arg0) {
-        arg0 = sprdzo.cfr_renamed_17277(arg0);
-        StringBuilder stringBuilder = new StringBuilder();
-        int n = arg0 / 22;
-        sprghha.cfr_renamed_12279(stringBuilder, sprraia.cfr_renamed_11844('\u05ea', n));
-        int n2 = arg0 % 22;
-        if (n2 > 0) {
-            stringBuilder.append(cfr_renamed_4.charAt(n2 - 1));
-        }
-        return stringBuilder.toString();
-    }
+      int j;
+      for (int l = j = sprtvp.spr_u2593__u00AC_/* $VF was: spr▓¬ */() - 1; l >= 0; l = --j) {
+         String s;
+         if ((s = spr_u00AC__u251A_/* $VF was: spr¬┚ */(sprtvp, j)) != null) {
+            sprghha.spr_u2018__u21C6__uFEFF__u2014_/* $VF was: spr‘⇆﻿— */(stringbuilder, s);
+            return stringbuilder.toString();
+         }
 
-    static {
-        char[][] cArrayArray = new char[3][];
-        char[] cArray = new char[9];
-        cArray[0] = 1488;
-        cArray[1] = 1489;
-        cArray[2] = 1490;
-        cArray[3] = 1491;
-        cArray[4] = 1492;
-        cArray[5] = 1493;
-        cArray[6] = 1494;
-        cArray[7] = 1495;
-        cArray[8] = 1496;
-        cArrayArray[0] = cArray;
-        char[] cArray2 = new char[9];
-        cArray2[0] = 1497;
-        cArray2[1] = 1499;
-        cArray2[2] = 1500;
-        cArray2[3] = 1502;
-        cArray2[4] = 1504;
-        cArray2[5] = 1505;
-        cArray2[6] = 1506;
-        cArray2[7] = 1508;
-        cArray2[8] = 1510;
-        cArrayArray[1] = cArray2;
-        char[] cArray3 = new char[3];
-        cArray3[0] = 1511;
-        cArray3[1] = 1512;
-        cArray3[2] = 1513;
-        cArrayArray[2] = cArray3;
-        cfr_renamed_3 = cArrayArray;
-    }
+         int k;
+         if ((k = sprtvp.spr_u2534_/* $VF was: spr┴ */(j)) != 0) {
+            stringbuilder.append(spr_u201D_[j][k - 1]);
+         }
+      }
 
-    private static /* synthetic */ String cfr_renamed_17283(sprtvp arg0, int arg1) {
+      return stringbuilder.toString();
+   }
+
+   @sprtea
+   public static String spr_u2578__u2516_/* $VF was: spr╸┖ */(int i) {
+      i = sprdzo.spr_u2512__u251A_/* $VF was: spr┒┚ */(i);
+      StringBuilder stringbuilder = new StringBuilder();
+      int j = i / 22;
+      sprghha.spr_u2018__u21C6__uFEFF__u2014_/* $VF was: spr‘⇆﻿— */(stringbuilder, sprraia.spr_u203C__u222B__uFEFF__u2014_/* $VF was: spr‼∫﻿— */('ת', j));
+      int k = i % 22;
+      if (k > 0) {
+         stringbuilder.append("אבגדהוזחטיכלמנסעפצקרש".charAt(k - 1));
+      }
+
+      return stringbuilder.toString();
+   }
+
+   static {
+      char[][] achar3 = new char[3][];
+      boolean flag = true;
+      char[] achar = new char[9];
+      boolean flag1 = true;
+      achar[0] = 1488;
+      achar[1] = 1489;
+      achar[2] = 1490;
+      achar[3] = 1491;
+      achar[4] = 1492;
+      achar[5] = 1493;
+      achar[6] = 1494;
+      achar[7] = 1495;
+      achar[8] = 1496;
+      achar3[0] = achar;
+      char[] achar1 = new char[9];
+      flag1 = true;
+      achar1[0] = 1497;
+      achar1[1] = 1499;
+      achar1[2] = 1500;
+      achar1[3] = 1502;
+      achar1[4] = 1504;
+      achar1[5] = 1505;
+      achar1[6] = 1506;
+      achar1[7] = 1508;
+      achar1[8] = 1510;
+      achar3[1] = achar1;
+      char[] achar2 = new char[3];
+      flag1 = true;
+      achar2[0] = 1511;
+      achar2[1] = 1512;
+      achar2[2] = 1513;
+      achar3[2] = achar2;
+      spr_u201D_ = achar3;
+   }
+
+
+    private static  String spr_u00AC__u251A_(sprtvp arg0, int arg1) {
         if (arg1 != 1) {
             return null;
         }
-        int n = arg0.cfr_renamed_576(arg1);
+        int n = arg0.spr_u2534_(arg1);
         if (n == 1) {
-            n = arg0.cfr_renamed_576(arg1 - 1);
+            n = arg0.spr_u2534_(arg1 - 1);
             if (n == 5) {
-                return sprliy.cfr_renamed_9("\u05b5\u05f6");
+                return sprliy.spr_u2156__u201C_("\u05b5\u05f6");
             }
             if (n == 6) {
-                return sprrgo.cfr_renamed_9("\u05fe\u05e1");
+                return sprrgo.spr_u2156__u201C_("\u05fe\u05e1");
             }
         }
         return null;
     }
 }
-

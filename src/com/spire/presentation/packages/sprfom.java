@@ -1,60 +1,44 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprnrm;
-import com.spire.presentation.packages.sprqqe;
-import com.spire.presentation.packages.sprszm;
-import com.spire.presentation.packages.sprupm;
-import com.spire.presentation.packages.sprvhm;
-import com.spire.presentation.packages.sprxgf;
+public class sprfom extends sprqqe {
+   private sprupm spr_u203C_;
+   private sprszm spr_u201D_;
+   private sprvhm spr_u2031_;
 
-public class sprfom
-extends sprqqe {
-    private sprupm cfr_renamed_2;
-    private sprszm cfr_renamed_3;
-    private sprvhm cfr_renamed_4;
+   public sprvhm spr_u2503__u203B_/* $VF was: spr┃※ */() {
+      return this.spr_u2031_;
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    private /* synthetic */ sprfom(sprszm sprszm2) {
-        void arg0;
-        sprfom sprfom2 = this;
-        this.cfr_renamed_3 = arg0;
-        sprfom2.cfr_renamed_4 = sprvhm.cfr_renamed_23(this.cfr_renamed_3.cfr_renamed_85(0));
-        sprfom2.cfr_renamed_2 = sprupm.cfr_renamed_23(sprszm2.cfr_renamed_85(1));
-    }
+   /** @deprecated */
+   public sprnrm spr_u2525__u2031_/* $VF was: spr┥‱ */() {
+      return null != this.spr_u203C_ && !(this.spr_u203C_ instanceof sprnrm) ? new sprnrm(this.spr_u203C_.spr_u2327_/* $VF was: spr⌧ */(), false) : (sprnrm)this.spr_u203C_;
+   }
 
-    public sprvhm cfr_renamed_1489() {
-        return this.cfr_renamed_4;
-    }
+   public sprupm spr_u00A7__u2501_/* $VF was: spr§━ */() {
+      return this.spr_u203C_;
+   }
 
-    public sprnrm cfr_renamed_2366() {
-        if (null == this.cfr_renamed_2 || this.cfr_renamed_2 instanceof sprnrm) {
-            return (sprnrm)this.cfr_renamed_2;
-        }
-        return new sprnrm(this.cfr_renamed_2.cfr_renamed_314(), false);
-    }
+   @Override
+   public sprxgf spr_u201C_/* $VF was: spr“ */() {
+      return this.spr_u201D_;
+   }
 
-    public sprupm cfr_renamed_11208() {
-        return this.cfr_renamed_2;
-    }
+   public static sprfom spr_u2531__u201C_/* $VF was: spr┱“ */(Object object) {
+      if (object instanceof sprfom) {
+         return (sprfom)object;
+      } else {
+         return object != null ? new sprfom(sprszm.spr_u2531__u201C_/* $VF was: spr┱“ */(object)) : null;
+      }
+   }
 
-    @Override
-    public sprxgf cfr_renamed_119() {
-        return this.cfr_renamed_3;
-    }
-
-    public static sprfom cfr_renamed_23(Object arg0) {
-        if (arg0 instanceof sprfom) {
-            return (sprfom)arg0;
-        }
-        if (arg0 != null) {
-            return new sprfom(sprszm.cfr_renamed_23(arg0));
-        }
-        return null;
-    }
+   private sprfom(com.spire.presentation.packages.sprszm arg0) {
+      super();
+      this.spr_u201D_ = arg0;
+      com.spire.presentation.packages.sprco recoveredValue0 = arg0.spr_u2026__u222B_((int)(0));
+      com.spire.presentation.packages.sprvhm recoveredValue1 = com.spire.presentation.packages.sprvhm.spr_u2531__u201C_((java.lang.Object)(recoveredValue0));
+      this.spr_u2031_ = recoveredValue1;
+      com.spire.presentation.packages.sprco recoveredValue2 = arg0.spr_u2026__u222B_((int)(1));
+      com.spire.presentation.packages.sprupm recoveredValue3 = com.spire.presentation.packages.sprupm.spr_u2531__u201C_((java.lang.Object)(recoveredValue2));
+      this.spr_u203C_ = recoveredValue3;
+   }
 }
-

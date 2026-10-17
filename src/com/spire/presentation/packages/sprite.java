@@ -1,70 +1,81 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprkra;
-import com.spire.presentation.packages.sprune;
-import com.spire.presentation.packages.sprvva;
-import com.spire.presentation.packages.sprxvh;
-import com.spire.presentation.packages.spryte;
-import com.spire.presentation.packages.sprzdq;
 import java.math.BigInteger;
 
-public class sprite
-extends sprkra {
-    public static final sprite cfr_renamed_0;
-    private sprune cfr_renamed_1;
-    public static final sprite cfr_renamed_2;
-    public static final sprite cfr_renamed_3;
-    public static final sprite cfr_renamed_4;
+public class sprite extends sprkra {
+   public static final sprite spr_u2020_ = new sprite(2);
+   private sprune spr_u2026_;
+   public static final sprite spr_u203C_ = new sprite(1);
+   public static final sprite spr_u201D_ = new sprite(4);
+   public static final sprite spr_u2031_ = new sprite(3);
 
-    public BigInteger cfr_renamed_97() {
-        return this.cfr_renamed_1.cfr_renamed_97();
-    }
+   public BigInteger spr_u2540_/* $VF was: spr╀ */() {
+      return this.spr_u2026_.spr_u2540_/* $VF was: spr╀ */();
+   }
 
-    @Override
-    public sprvva cfr_renamed_119() {
-        return this.cfr_renamed_1;
-    }
+   @Override
+   public sprvva spr_u201C_/* $VF was: spr“ */() {
+      return this.spr_u2026_;
+   }
 
-    private /* synthetic */ sprite(sprune sprune2) {
-        this.cfr_renamed_1 = sprune2;
-    }
+   public static sprite spr_u2516__u201C_/* $VF was: spr┖“ */(spryte spryte, boolean i) {
+      return spr_u2531__u201C_/* $VF was: spr┱“ */(sprune.spr_u2516__u201C_/* $VF was: spr┖“ */(spryte, (boolean)i));
+   }
 
-    public static sprite cfr_renamed_341(spryte arg0, boolean arg1) {
-        return sprite.cfr_renamed_23(sprune.cfr_renamed_341(arg0, arg1));
-    }
+   public static com.spire.presentation.packages.sprite spr_u2531__u201C_(java.lang.Object arg0) {
+      boolean recoveredValue0 = (arg0 instanceof com.spire.presentation.packages.sprite);
+      if ((recoveredValue0 ? 1 : 0) == 0) {
+         if (arg0 == null) {
+            return (com.spire.presentation.packages.sprite)(null);
+         } else {
+            com.spire.presentation.packages.sprite recoveredValue3 = new com.spire.presentation.packages.sprite((com.spire.presentation.packages.sprune)((com.spire.presentation.packages.sprune.spr_u2531__u201C_((java.lang.Object)(arg0)))));
+            return (com.spire.presentation.packages.sprite)(recoveredValue3);
+         }
+      } else {
+         com.spire.presentation.packages.sprite recoveredValue4 = (com.spire.presentation.packages.sprite)(arg0);
+         return (com.spire.presentation.packages.sprite)(recoveredValue4);
+      }
+   }
 
-    static {
-        cfr_renamed_2 = new sprite(1);
-        cfr_renamed_0 = new sprite(2);
-        cfr_renamed_4 = new sprite(3);
-        cfr_renamed_3 = new sprite(4);
-    }
+   @Override
+   public String toString() {
+      int i = this.spr_u2026_.spr_u2540_/* $VF was: spr╀ */().intValue();
+      return new StringBuilder()
+         .insert(0, "")
+         .append(i)
+         .append(
+            i == spr_u203C_.spr_u2540_/* $VF was: spr╀ */().intValue()
+               ? sprzdq.spr_u2156__u201C_/* $VF was: spr⅖“ */("3aKf2")
+               : (
+                  i == spr_u2020_.spr_u2540_/* $VF was: spr╀ */().intValue()
+                     ? sprxvh.spr_u2156__u201C_/* $VF was: spr⅖“ */(";F@T:")
+                     : (
+                        i == spr_u2031_.spr_u2540_/* $VF was: spr╀ */().intValue()
+                           ? sprzdq.spr_u2156__u201C_/* $VF was: spr⅖“ */("\nMrPa2")
+                           : (
+                              i == spr_u201D_.spr_u2540_/* $VF was: spr╀ */().intValue()
+                                 ? sprxvh.spr_u2156__u201C_/* $VF was: spr⅖“ */("8PSCT:")
+                                 : sprzdq.spr_u2156__u201C_/* $VF was: spr⅖“ */("$")
+                           )
+                     )
+               )
+         )
+         .toString();
+   }
 
-    public static sprite cfr_renamed_23(Object arg0) {
-        if (arg0 instanceof sprite) {
-            return (sprite)arg0;
-        }
-        if (arg0 != null) {
-            return new sprite(sprune.cfr_renamed_23(arg0));
-        }
-        return null;
-    }
+   
 
-    public String toString() {
-        int n = this.cfr_renamed_1.cfr_renamed_97().intValue();
-        return new StringBuilder().insert(0, "").append(n).append(n == cfr_renamed_2.cfr_renamed_97().intValue() ? sprzdq.cfr_renamed_9("3aKf2") : (n == cfr_renamed_0.cfr_renamed_97().intValue() ? sprxvh.cfr_renamed_9(";F@T:") : (n == cfr_renamed_4.cfr_renamed_97().intValue() ? sprzdq.cfr_renamed_9("\nMrPa2") : (n == cfr_renamed_3.cfr_renamed_97().intValue() ? sprxvh.cfr_renamed_9("8PSCT:") : sprzdq.cfr_renamed_9("$"))))).toString();
-    }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprite(int n) {
-        void arg0;
-        sprite sprite2 = this;
-        sprite2.cfr_renamed_1 = new sprune((int)arg0);
-    }
+   private sprite(com.spire.presentation.packages.sprune arg0) {
+      super();
+      this.spr_u2026_ = arg0;
+      return;
+   }
+
+   public sprite(int arg0) {
+      super();
+      com.spire.presentation.packages.sprune recoveredValue1 = new com.spire.presentation.packages.sprune((int)(arg0));
+      this.spr_u2026_ = recoveredValue1;
+      return;
+   }
 }
-

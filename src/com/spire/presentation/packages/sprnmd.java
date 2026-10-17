@@ -1,37 +1,22 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprccb;
-import com.spire.presentation.packages.sprimd;
-import com.spire.presentation.packages.sprpgd;
-import com.spire.presentation.packages.sprwnd;
-import com.spire.presentation.packages.spry;
-import com.spire.presentation.packages.spryjd;
-import com.spire.presentation.packages.sprzid;
-import com.spire.presentation.packages.sprzkd;
-import com.spire.presentation.packages.sprzmd;
 import java.math.BigInteger;
 
-public class sprnmd
-implements spry {
-    private spryjd cfr_renamed_4;
+public class sprnmd implements spry {
+   private spryjd spr_u2031_;
 
-    @Override
-    public sprwnd cfr_renamed_1223() {
-        sprzid sprzid2 = sprzid.cfr_renamed_3;
-        sprpgd sprpgd2 = this.cfr_renamed_4.cfr_renamed_284();
-        sprzmd sprzmd2 = new sprzmd(sprpgd2.cfr_renamed_1155(), sprpgd2.cfr_renamed_1145(), null, sprpgd2.cfr_renamed_2331());
-        sprzid sprzid3 = sprzid2;
-        BigInteger bigInteger = sprzid3.cfr_renamed_3521(sprzmd2, this.cfr_renamed_4.cfr_renamed_1295());
-        BigInteger bigInteger2 = sprzid3.cfr_renamed_3522(sprzmd2, bigInteger);
-        return new sprwnd(new sprzkd(bigInteger2, sprpgd2), new sprimd(bigInteger, sprpgd2));
-    }
+   @Override
+   public sprwnd spr_u2503_/* $VF was: spr┃ */() {
+      sprzid sprzid = com.spire.presentation.packages.sprzid.spr_u201D_;
+      sprpgd sprpgd = this.spr_u2031_.spr_u25D1_/* $VF was: spr◑ */();
+      sprzmd sprzmd = new sprzmd(sprpgd.spr_u2523__u2046_/* $VF was: spr┣⁆ */(), sprpgd.spr_u2584__u2020_/* $VF was: spr▄† */(), null, sprpgd.spr_u2535__uFE3C_/* $VF was: spr┵︼ */());
+      BigInteger biginteger = sprzid.spr_u215A__uFE3C_/* $VF was: spr⅚︼ */(sprzmd, this.spr_u2031_.spr_u257D__u2046_/* $VF was: spr╽⁆ */());
+      BigInteger biginteger1 = sprzid.spr_u21AE__uFE3C_/* $VF was: spr↮︼ */(sprzmd, biginteger);
+      return new sprwnd(new sprzkd(biginteger1, sprpgd), new sprimd(biginteger, sprpgd));
+   }
 
-    @Override
-    public void cfr_renamed_1222(sprccb arg0) {
-        this.cfr_renamed_4 = (spryjd)arg0;
-    }
+   @Override
+   public void spr_u250D_/* $VF was: spr┍ */(sprccb sprccb) {
+      this.spr_u2031_ = (spryjd)sprccb;
+   }
 }
-

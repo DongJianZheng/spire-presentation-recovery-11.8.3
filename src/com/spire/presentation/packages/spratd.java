@@ -1,17 +1,5 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprbqd;
-import com.spire.presentation.packages.sprhtc;
-import com.spire.presentation.packages.sprije;
-import com.spire.presentation.packages.sprlqd;
-import com.spire.presentation.packages.sprqrd;
-import com.spire.presentation.packages.sprwrd;
-import com.spire.presentation.packages.sprypd;
-import com.spire.presentation.packages.sprzro;
-import com.spire.presentation.packages.sprzxd;
 import java.security.AlgorithmParameters;
 import java.security.NoSuchAlgorithmException;
 import java.security.NoSuchProviderException;
@@ -19,52 +7,36 @@ import java.security.Provider;
 import java.security.SecureRandom;
 
 public class spratd {
-    private SecureRandom cfr_renamed_3;
-    private sprzxd cfr_renamed_4;
+   private SecureRandom spr_u201D_;
+   private sprzxd spr_u2031_ = new sprzxd(new sprypd());
 
-    public spratd() {
-        spratd spratd2 = this;
-        spratd2.cfr_renamed_4 = new sprzxd(new sprypd());
-    }
+   public AlgorithmParameters spr_u252E__u21A0_/* $VF was: spr┮↠ */(sprije sprije) throws sprlqd {
+      if (sprije.spr_u25D1_/* $VF was: spr◑ */() == null) {
+         return null;
+      }
 
-    /*
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    public AlgorithmParameters cfr_renamed_4067(sprije arg0) throws sprlqd {
-        if (arg0.cfr_renamed_284() == null) {
-            return null;
-        }
-        try {
-            AlgorithmParameters algorithmParameters = this.cfr_renamed_4.cfr_renamed_4068(arg0.cfr_renamed_593());
-            sprwrd.cfr_renamed_1541(algorithmParameters, arg0.cfr_renamed_284());
-            return algorithmParameters;
-        }
-        catch (NoSuchAlgorithmException noSuchAlgorithmException) {
-            throw new sprlqd(sprhtc.cfr_renamed_9("v!{ga`s){$50t2t-p4p2f`s/g`t,r/g)a(x"), noSuchAlgorithmException);
-        }
-        catch (NoSuchProviderException noSuchProviderException) {
-            throw new sprlqd(sprzro.cfr_renamed_9("j\tgO}Ho\u0001g\f)\u0018{\u0007\u007f\u0001m\r{Ho\u0007{Hh\u0004n\u0007{\u0001}\u0000d"), noSuchProviderException);
-        }
-    }
+      try {
+         AlgorithmParameters algorithmparameters;
+         sprwrd.spr_u203C__u2022_/* $VF was: spr‼• */(
+            algorithmparameters = this.spr_u2031_.spr_u253C__u21A0_/* $VF was: spr┼↠ */(sprije.spr_u250F_/* $VF was: spr┏ */()), sprije.spr_u25D1_/* $VF was: spr◑ */()
+         );
+         return algorithmparameters;
+      } catch (NoSuchAlgorithmException nosuchalgorithmexception) {
+         throw new sprlqd(sprhtc.spr_u2156__u201C_/* $VF was: spr⅖“ */("v!{ga`s){$50t2t-p4p2f`s/g`t,r/g)a(x"), nosuchalgorithmexception);
+      } catch (NoSuchProviderException nosuchproviderexception) {
+         throw new sprlqd(
+            sprzro.spr_u2156__u201C_/* $VF was: spr⅖“ */("j\tgO}Ho\u0001g\f)\u0018{\u0007\u007f\u0001m\r{Ho\u0007{Hh\u0004n\u0007{\u0001}\u0000d"), nosuchproviderexception
+         );
+      }
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public spratd cfr_renamed_1498(Provider provider) {
-        void arg0;
-        this.cfr_renamed_4 = new sprzxd(new sprqrd((Provider)arg0));
-        return this;
-    }
+   public spratd spr_u3180__u2042_/* $VF was: sprㆀ⁂ */(Provider provider) {
+      this.spr_u2031_ = new sprzxd(new sprqrd(provider));
+      return this;
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public spratd cfr_renamed_1499(String string) {
-        void arg0;
-        this.cfr_renamed_4 = new sprzxd(new sprbqd((String)arg0));
-        return this;
-    }
+   public spratd spr_u253B__u2042_/* $VF was: spr┻⁂ */(String s) {
+      this.spr_u2031_ = new sprzxd(new sprbqd(s));
+      return this;
+   }
 }
-

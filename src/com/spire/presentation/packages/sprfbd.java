@@ -1,25 +1,19 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprivc;
-import com.spire.presentation.packages.sprkf;
-import com.spire.presentation.packages.sprlsc;
-import com.spire.presentation.packages.sproj;
 import java.io.IOException;
 
-public class sprfbd
-extends sprivc {
-    public sprkf cfr_renamed_4;
+/** @deprecated */
+public class sprfbd extends sprivc {
+   /** @deprecated */
+   public sprkf spr_u2031_;
 
-    public sprfbd(sprkf sprkf2) {
-        this.cfr_renamed_4 = sprkf2;
-    }
+   /** @deprecated */
+   public sprfbd(sprkf sprkf) {
+      this.spr_u2031_ = sprkf;
+   }
 
-    @Override
-    public sproj cfr_renamed_3036() throws IOException {
-        return new sprlsc(this.cfr_renamed_4);
-    }
+   @Override
+   public sproj spr_u201D__uFEFF__u2014_/* $VF was: spr”﻿— */() throws IOException {
+      return new sprlsc(this.spr_u2031_);
+   }
 }
-

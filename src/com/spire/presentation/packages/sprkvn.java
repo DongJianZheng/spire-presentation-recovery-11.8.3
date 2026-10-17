@@ -1,46 +1,34 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprnek;
-import com.spire.presentation.packages.sprtea;
-import com.spire.presentation.packages.sprttc;
-import com.spire.presentation.packages.sprwbp;
-import com.spire.presentation.packages.sprwzn;
-import com.spire.presentation.packages.spryjn;
-
 @sprtea
-public class sprkvn
-extends sprwzn {
-    @Override
-    @sprtea
-    public String cfr_renamed_13163(sprwbp arg0) {
-        return spryjn.cfr_renamed_14315(arg0);
-    }
+public class sprkvn extends sprwzn {
+   @sprtea
+   @Override
+   public String spr_u2588__u2508_/* $VF was: spr█┈ */(sprwbp sprwbp) {
+      return spryjn.spr_u2520__u250B_/* $VF was: spr┠┋ */(sprwbp);
+   }
 
-    @Override
-    @sprtea
-    public String cfr_renamed_14782() {
-        return sprttc.cfr_renamed_9("\r");
-    }
+   @sprtea
+   @Override
+   public String spr_u2538__u250C_/* $VF was: spr┸┌ */() {
+      return sprttc.spr_u2156__u201C_/* $VF was: spr⅖“ */("\r");
+   }
 
-    @Override
-    @sprtea
-    public int cfr_renamed_14181() {
-        return 1;
-    }
+   @sprtea
+   @Override
+   public int spr_u2540__u250B_/* $VF was: spr╀┋ */() {
+      return 1;
+   }
 
-    @Override
-    @sprtea
-    public String cfr_renamed_14083() {
-        return sprnek.cfr_renamed_9("TC\u001eq\u0012d\u001e@\tf\u0002");
-    }
+   @sprtea
+   @Override
+   public String spr_u2551__u250C_/* $VF was: spr║┌ */() {
+      return sprnek.spr_u2156__u201C_/* $VF was: spr⅖“ */("TC\u001eq\u0012d\u001e@\tf\u0002");
+   }
 
-    @Override
-    @sprtea
-    public String cfr_renamed_14783() {
-        return "g";
-    }
+   @sprtea
+   @Override
+   public String spr_u3180__u250B_/* $VF was: sprㆀ┋ */() {
+      return "g";
+   }
 }
-

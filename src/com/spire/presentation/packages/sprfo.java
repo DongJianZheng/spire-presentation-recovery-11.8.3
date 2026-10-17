@@ -1,18 +1,11 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprho;
+public interface sprfo<T> extends sprho {
+   int spr_u232E__u00AC_/* $VF was: spr⌮¬ */();
 
-public interface sprfo<T>
-extends sprho {
-    public int cfr_renamed_8159();
+   byte spr_u2583_/* $VF was: spr▃ */();
 
-    public byte cfr_renamed_324();
+   T spr_u2540_/* $VF was: spr╀ */();
 
-    public T cfr_renamed_97();
-
-    public long cfr_renamed_806();
+   long spr_u2031__u2013_/* $VF was: spr‱– */();
 }
-

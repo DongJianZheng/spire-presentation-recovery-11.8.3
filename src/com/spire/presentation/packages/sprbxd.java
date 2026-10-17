@@ -1,24 +1,14 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprbud;
-import com.spire.presentation.packages.sprdce;
-import com.spire.presentation.packages.sprpa;
-import com.spire.presentation.packages.spruhe;
-import com.spire.presentation.packages.spryyd;
 import java.security.PublicKey;
 import javax.security.auth.x500.X500Principal;
 
-public class sprbxd
-extends spryyd {
-    public sprbxd(PublicKey arg0, sprpa arg1) throws sprbud {
-        super(sprdce.cfr_renamed_23(arg0.getEncoded()), arg1);
-    }
+public class sprbxd extends spryyd {
+   public sprbxd(PublicKey publickey, sprpa sprpa) throws sprbud {
+      super(sprdce.spr_u2531__u201C_/* $VF was: spr┱“ */(publickey.getEncoded()), sprpa);
+   }
 
-    public sprbxd(X500Principal arg0) {
-        super(spruhe.cfr_renamed_23(arg0.getEncoded()));
-    }
+   public sprbxd(X500Principal x500principal) {
+      super(spruhe.spr_u2531__u201C_/* $VF was: spr┱“ */(x500principal.getEncoded()));
+   }
 }
-

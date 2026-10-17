@@ -1,47 +1,43 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprmf;
-import com.spire.presentation.packages.sprnwj;
-import com.spire.presentation.packages.sprogb;
-import com.spire.presentation.packages.sprpjd;
 import java.security.SecureRandom;
 
-public class sprpid
-implements sprmf {
-    public SecureRandom cfr_renamed_4 = null;
+public class sprpid implements sprmf {
+   public SecureRandom spr_u2031_ = null;
 
-    @Override
-    public String cfr_renamed_3389() {
-        return sprogb.cfr_renamed_9("Mh;c&");
-    }
+   @Override
+   public String spr_u2544_/* $VF was: spr╄ */() {
+      return sprogb.spr_u2156__u201C_/* $VF was: spr⅖“ */("Mh;c&");
+   }
 
-    @Override
-    public int cfr_renamed_3210(byte[] arg0, int arg1) {
-        byte by = (byte)(arg0.length - arg1);
-        int n = arg1;
-        while (n < arg0.length - 1) {
-            arg0[arg1] = this.cfr_renamed_4 == null ? (byte)0 : (byte)this.cfr_renamed_4.nextInt();
-            n = ++arg1;
-        }
-        arg0[arg1] = by;
-        return by;
-    }
+   @Override
+   public int spr_u253B__uFEFF__u2014_/* $VF was: spr┻﻿— */(byte[] abyte, int i) {
+      byte b0 = (byte)(abyte.length - i);
 
-    @Override
-    public void cfr_renamed_3251(SecureRandom arg0) throws IllegalArgumentException {
-        this.cfr_renamed_4 = arg0;
-    }
+      for (int j = i; j < abyte.length - 1; j = ++i) {
+         if (this.spr_u2031_ == null) {
+            abyte[i] = 0;
+         } else {
+            abyte[i] = (byte)this.spr_u2031_.nextInt();
+         }
+      }
 
-    @Override
-    public int cfr_renamed_3236(byte[] arg0) throws sprpjd {
-        int n = arg0[arg0.length - 1] & 0xFF;
-        if (n > arg0.length) {
-            throw new sprpjd(sprnwj.cfr_renamed_9("c,wmq!|.xmp\"a?f=g(w"));
-        }
-        return n;
-    }
+      abyte[i] = b0;
+      return b0;
+   }
+
+   @Override
+   public void spr_u2578_/* $VF was: spr╸ */(SecureRandom securerandom) throws IllegalArgumentException {
+      this.spr_u2031_ = securerandom;
+   }
+
+   @Override
+   public int spr_u2581_/* $VF was: spr▁ */(byte[] abyte) throws sprpjd {
+      int i;
+      if ((i = abyte[abyte.length - 1] & 255) > abyte.length) {
+         throw new sprpjd(sprnwj.spr_u2156__u201C_/* $VF was: spr⅖“ */("c,wmq!|.xmp\"a?f=g(w"));
+      } else {
+         return i;
+      }
+   }
 }
-

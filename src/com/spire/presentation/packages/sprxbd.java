@@ -1,46 +1,37 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprkxc;
 import java.io.IOException;
 import java.io.InputStream;
 
-public class sprxbd
-extends InputStream {
-    private sprkxc cfr_renamed_3;
-    private byte[] cfr_renamed_4;
+public class sprxbd extends InputStream {
+   private sprkxc spr_u201D_;
+   private byte[] spr_u2031_;
 
-    @Override
-    public void close() throws IOException {
-        this.cfr_renamed_3.cfr_renamed_2637();
-    }
+   @Override
+   public void close() throws IOException {
+      this.spr_u201D_.spr_u222C__uFEFF__u2014_/* $VF was: spr∬﻿— */();
+   }
 
-    @Override
-    public int available() throws IOException {
-        return this.cfr_renamed_3.cfr_renamed_2918();
-    }
+   @Override
+   public int available() throws IOException {
+      return this.spr_u201D_.spr_u222C__uFE34_/* $VF was: spr∬︴ */();
+   }
 
-    @Override
-    public int read() throws IOException {
-        sprxbd sprxbd2 = this;
-        if (sprxbd2.read(sprxbd2.cfr_renamed_4) < 0) {
-            return -1;
-        }
-        return this.cfr_renamed_4[0] & 0xFF;
-    }
+   @Override
+   public int read() throws IOException {
+      return this.read(this.spr_u2031_) < 0 ? -1 : this.spr_u2031_[0] & 0xFF;
+   }
 
-    public sprxbd(sprkxc sprkxc2) {
-        sprxbd sprxbd2 = this;
-        this.cfr_renamed_4 = new byte[1];
-        sprxbd2.cfr_renamed_3 = null;
-        sprxbd2.cfr_renamed_3 = sprkxc2;
-    }
+   public sprxbd(sprkxc sprkxc) {
+      byte[] abyte = new byte[1];
+      boolean flag = true;
+      this.spr_u2031_ = abyte;
+      this.spr_u201D_ = null;
+      this.spr_u201D_ = sprkxc;
+   }
 
-    @Override
-    public int read(byte[] arg0, int arg1, int arg2) throws IOException {
-        return this.cfr_renamed_3.cfr_renamed_2910(arg0, arg1, arg2);
-    }
+   @Override
+   public int read(byte[] abyte, int i, int j) throws IOException {
+      return this.spr_u201D_.spr_u222C__u2023_/* $VF was: spr∬‣ */(abyte, i, j);
+   }
 }
-

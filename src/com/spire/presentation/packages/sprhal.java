@@ -1,46 +1,38 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprgf;
 import java.io.FilterInputStream;
 import java.io.IOException;
 import java.io.InputStream;
 
-public class sprhal
-extends FilterInputStream {
-    public sprgf cfr_renamed_4;
+public class sprhal extends FilterInputStream {
+   public sprgf spr_u2031_;
 
-    public sprgf cfr_renamed_580() {
-        return this.cfr_renamed_4;
-    }
+   public sprgf spr_u2525_/* $VF was: spr┥ */() {
+      return this.spr_u2031_;
+   }
 
-    @Override
-    public int read() throws IOException {
-        int n = this.in.read();
-        if (n >= 0) {
-            this.cfr_renamed_4.cfr_renamed_1221((byte)n);
-        }
-        return n;
-    }
+   @Override
+   public int read() throws IOException {
+      int i;
+      if ((i = this.in.read()) >= 0) {
+         this.spr_u2031_.spr_u244A_/* $VF was: spr⑊ */((byte)i);
+      }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprhal(InputStream inputStream, sprgf sprgf2) {
-        super((InputStream)arg0);
-        void arg0;
-        this.cfr_renamed_4 = sprgf2;
-    }
+      return i;
+   }
 
-    @Override
-    public int read(byte[] arg0, int arg1, int arg2) throws IOException {
-        int n = this.in.read(arg0, arg1, arg2);
-        if (n > 0) {
-            this.cfr_renamed_4.cfr_renamed_1197(arg0, arg1, n);
-        }
-        return n;
-    }
+   public sprhal(InputStream inputstream, sprgf sprgf) {
+      super(inputstream);
+      this.spr_u2031_ = sprgf;
+   }
+
+   @Override
+   public int read(byte[] abyte, int i, int j) throws IOException {
+      int k;
+      if ((k = this.in.read(abyte, i, j)) > 0) {
+         this.spr_u2031_.spr_u2449_/* $VF was: spr⑉ */(abyte, i, k);
+      }
+
+      return k;
+   }
 }
-

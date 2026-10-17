@@ -1,31 +1,27 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprdce;
-import com.spire.presentation.packages.sprood;
 import java.io.IOException;
 
 public class sprlpd {
-    /*
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    public static byte[] cfr_renamed_4239(sprdce arg0) {
-        sprood sprood2 = new sprood();
-        byte[] byArray = new byte[sprood2.cfr_renamed_1218()];
-        byte[] byArray2 = new byte[]{};
-        try {
-            byArray2 = arg0.cfr_renamed_104("DER");
-        }
-        catch (IOException iOException) {
-            return new byte[0];
-        }
-        sprood2.cfr_renamed_1197(byArray2, 0, byArray2.length);
-        sprood2.cfr_renamed_1219(byArray, 0);
-        return byArray;
-    }
-}
+   public static byte[] spr_u2551__u21A0_/* $VF was: spr║↠ */(sprdce sprdce) {
+      sprood sprood;
+      byte[] abyte2 = new byte[(sprood = new sprood()).spr_u2522__uFEFF__u2014_/* $VF was: spr┢﻿— */()];
+      boolean flag = true;
+      byte[] abyte = abyte2;
+      abyte2 = new byte[0];
+      flag = true;
 
+      byte[] abyte1;
+      try {
+         abyte1 = sprdce.spr_u2339__u201C_/* $VF was: spr⌹“ */("DER");
+      } catch (IOException ioexception) {
+         abyte2 = new byte[0];
+         flag = true;
+         return abyte2;
+      }
+
+      sprood.spr_u2449_/* $VF was: spr⑉ */(abyte1, 0, abyte1.length);
+      sprood.spr_u257E_/* $VF was: spr╾ */(abyte, 0);
+      return abyte;
+   }
+}

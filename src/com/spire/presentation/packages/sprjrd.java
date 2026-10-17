@@ -1,22 +1,17 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprcyd;
 import java.util.HashSet;
 import java.util.Set;
 
 public class sprjrd {
-    public static Set cfr_renamed_4265(sprcyd[] arg0) {
-        int n;
-        HashSet hashSet = new HashSet();
-        int n2 = n = 0;
-        while (n2 != arg0.length) {
-            hashSet.addAll(arg0[n++].cfr_renamed_662());
-            n2 = n;
-        }
-        return hashSet;
-    }
-}
+   public static Set spr_u2046__u21A0_/* $VF was: spr⁆↠ */(sprcyd[] asprcyd) {
+      HashSet hashset = new HashSet();
 
+      int i;
+      for (int j = i = 0; j != asprcyd.length; j = i) {
+         hashset.addAll(asprcyd[i++].spr_uFEFF__u2014__u2021_/* $VF was: spr﻿—‡ */());
+      }
+
+      return hashset;
+   }
+}

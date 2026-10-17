@@ -1,93 +1,72 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.spraed;
-import com.spire.presentation.packages.sprhgb;
-import com.spire.presentation.packages.sprlc;
-import com.spire.presentation.packages.sprmnd;
-import com.spire.presentation.packages.sprt;
-import com.spire.presentation.packages.sprta;
-import com.spire.presentation.packages.sprubd;
-import com.spire.presentation.packages.spruj;
-import com.spire.presentation.packages.sprvmd;
-import com.spire.presentation.packages.sprxzc;
-import com.spire.presentation.packages.sprzsc;
-import com.spire.presentation.packages.sprzuc;
+public abstract class sprjzc extends sprxzc {
+   public abstract short spr_u2518__u203B_/* $VF was: spr┘※ */();
 
-public abstract class sprjzc
-extends sprxzc {
-    public abstract short cfr_renamed_89();
+   public sprt spr_u2595__u2023_/* $VF was: spr▕‣ */(boolean i, sprt sprt) {
+      return sprt;
+   }
 
-    public sprt cfr_renamed_3026(boolean arg0, sprt arg1) {
-        return arg1;
-    }
+   @Override
+   public sprta spr_u2019__uFEFF__u2014_/* $VF was: spr’﻿— */(sprzuc sprzuc, sprhgb sprhgb) {
+      return this.spr_u2046__uFE34_/* $VF was: spr⁆︴ */(sprzuc, false, false, sprhgb);
+   }
 
-    @Override
-    public sprta cfr_renamed_2795(sprzuc arg0, sprhgb arg1) {
-        return this.cfr_renamed_2893(arg0, false, false, arg1);
-    }
+   @Override
+   public boolean spr_u252B__uFEFF__u2014_/* $VF was: spr┫﻿— */(sprzuc sprzuc, byte[] abyte, sprhgb sprhgb, byte[] abyte1) throws sprvmd {
+      sprta sprtax = this.spr_u2046__uFE34_/* $VF was: spr⁆︴ */(sprzuc, true, false, sprhgb);
+      sprta sprtax__local18_13 = sprtax;
+      if (sprzuc == null) {
+         sprtax__local18_13.spr_u2449_/* $VF was: spr⑉ */(abyte1, 16, 20);
+      } else {
+         sprtax__local18_13.spr_u2449_/* $VF was: spr⑉ */(abyte1, 0, abyte1.length);
+      }
 
-    @Override
-    public boolean cfr_renamed_2807(sprzuc arg0, byte[] arg1, sprhgb arg2, byte[] arg3) throws sprvmd {
-        sprta sprta2;
-        sprta sprta3 = this.cfr_renamed_2893(arg0, true, false, arg2);
-        if (arg0 == null) {
-            sprta sprta4 = sprta3;
-            sprta2 = sprta4;
-            sprta4.cfr_renamed_1197(arg3, 16, 20);
-        } else {
-            sprta3.cfr_renamed_1197(arg3, 0, arg3.length);
-            sprta2 = sprta3;
-        }
-        return sprta2.cfr_renamed_1328(arg1);
-    }
+      return sprtax__local18_13.spr_u2505_/* $VF was: spr┅ */(abyte);
+   }
 
-    @Override
-    public byte[] cfr_renamed_2808(sprzuc arg0, sprhgb arg1, byte[] arg2) throws sprvmd {
-        sprta sprta2;
-        sprta sprta3 = this.cfr_renamed_2893(arg0, true, true, new spraed(arg1, this.cfr_renamed_4.cfr_renamed_2794()));
-        if (arg0 == null) {
-            sprta sprta4 = sprta3;
-            sprta2 = sprta4;
-            sprta4.cfr_renamed_1197(arg2, 16, 20);
-        } else {
-            sprta3.cfr_renamed_1197(arg2, 0, arg2.length);
-            sprta2 = sprta3;
-        }
-        return sprta2.cfr_renamed_1329();
-    }
+   @Override
+   public byte[] spr_u00A7__uFEFF__u2014_/* $VF was: spr§﻿— */(sprzuc sprzuc, sprhgb sprhgb, byte[] abyte) throws sprvmd {
+      boolean flag = true;
+      sprta sprtax = this.spr_u2046__uFE34_/* $VF was: spr⁆︴ */(sprzuc, true, true, new spraed(sprhgb, this.spr_u2031_.spr_u21C6__uFEFF__u2014_/* $VF was: spr⇆﻿— */()));
+      sprta sprtax__local34_13 = sprtax;
+      if (sprzuc == null) {
+         sprtax__local34_13.spr_u2449_/* $VF was: spr⑉ */(abyte, 16, 20);
+      } else {
+         sprtax__local34_13.spr_u2449_/* $VF was: spr⑉ */(abyte, 0, abyte.length);
+      }
 
-    public sprta cfr_renamed_2893(sprzuc arg0, boolean arg1, boolean arg2, sprt arg3) {
-        sprjzc sprjzc2;
-        boolean bl;
-        if (arg0 != null) {
-            bl = true;
-            sprjzc2 = this;
-        } else {
-            bl = false;
-            sprjzc2 = this;
-        }
-        if (bl != sprzsc.cfr_renamed_2631(sprjzc2.cfr_renamed_4)) {
-            throw new IllegalStateException();
-        }
-        if (arg0 != null && (arg0.cfr_renamed_2690() != 2 || arg0.cfr_renamed_79() != this.cfr_renamed_89())) {
-            throw new IllegalStateException();
-        }
-        short s = arg0 == null ? (short)2 : (short)arg0.cfr_renamed_2690();
-        sprlc sprlc2 = arg1 ? new sprmnd() : sprzsc.cfr_renamed_2640(s);
-        sprubd sprubd2 = new sprubd(this.cfr_renamed_2983(s), sprlc2);
-        boolean bl2 = arg2;
-        sprubd2.cfr_renamed_1217(bl2, this.cfr_renamed_3026(bl2, arg3));
-        return sprubd2;
-    }
+      return sprtax__local34_13.spr_u2511_/* $VF was: spr┑ */();
+   }
 
-    @Override
-    public sprta cfr_renamed_2809(sprzuc arg0, sprhgb arg1) {
-        return this.cfr_renamed_2893(arg0, false, true, arg1);
-    }
+   public sprta spr_u2046__uFE34_/* $VF was: spr⁆︴ */(sprzuc sprzuc, boolean i, boolean j, sprt sprt) {
+      boolean flag;
+      sprjzc sprjzc;
+      if (sprzuc != null) {
+         flag = true;
+         sprjzc = this;
+      } else {
+         flag = false;
+         sprjzc = this;
+      }
 
-    public abstract spruj cfr_renamed_2983(short var1);
+      if (flag != sprzsc.spr_u2553__u2023_/* $VF was: spr╓‣ */(sprjzc.spr_u2031_)) {
+         throw new IllegalStateException();
+      } else if (sprzuc == null || sprzuc.spr_u322B__u20E1__uFE34_/* $VF was: spr㈫⃡︴ */() == 2 && sprzuc.spr_u2046_/* $VF was: spr⁆ */() == this.spr_u2518__u203B_/* $VF was: spr┘※ */()) {
+         short short1 = sprzuc == null ? 2 : sprzuc.spr_u322B__u20E1__uFE34_/* $VF was: spr㈫⃡︴ */();
+         sprlc sprlc = i ? new sprmnd() : sprzsc.spr_u2506__u2023_/* $VF was: spr┆‣ */(short1);
+         sprubd sprubd = new sprubd(this.spr_u3027__u2023_/* $VF was: spr〧‣ */(short1), sprlc);
+         sprubd.spr_u2510_/* $VF was: spr┐ */((boolean)j, this.spr_u2595__u2023_/* $VF was: spr▕‣ */((boolean)j, sprt));
+         return sprubd;
+      } else {
+         throw new IllegalStateException();
+      }
+   }
+
+   @Override
+   public sprta spr_u253E_/* $VF was: spr┾ */(sprzuc sprzuc, sprhgb sprhgb) {
+      return this.spr_u2046__uFE34_/* $VF was: spr⁆︴ */(sprzuc, false, true, sprhgb);
+   }
+
+   public abstract spruj spr_u3027__u2023_/* $VF was: spr〧‣ */(short short1);
 }
-

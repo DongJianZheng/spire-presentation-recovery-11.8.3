@@ -1,165 +1,126 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.spra;
-import com.spire.presentation.packages.sprdce;
-import com.spire.presentation.packages.sprdqc;
-import com.spire.presentation.packages.sprije;
-import com.spire.presentation.packages.sprooe;
-import com.spire.presentation.packages.sprprca;
-import com.spire.presentation.packages.sprtk;
-import com.spire.presentation.packages.spruld;
-import com.spire.presentation.packages.sprume;
-import com.spire.presentation.packages.spruna;
-import com.spire.presentation.packages.sprzde;
 import java.io.IOException;
-import java.io.ObjectInputStream;
-import java.io.ObjectOutputStream;
 import java.math.BigInteger;
 import java.security.interfaces.DSAParams;
 import java.security.interfaces.DSAPublicKey;
 import java.security.spec.DSAParameterSpec;
 import java.security.spec.DSAPublicKeySpec;
 
-public class sprtzc
-implements DSAPublicKey {
-    private static final long cfr_renamed_2 = 1752452449903495175L;
-    private transient DSAParams cfr_renamed_3;
-    private BigInteger cfr_renamed_4;
+public class sprtzc implements DSAPublicKey {
+   private static final long spr_u203C_ = 1752452449903495175L;
+   private transient DSAParams spr_u201D_;
+   private BigInteger spr_u2031_;
 
-    /*
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    public sprtzc(sprdce arg0) {
-        sprooe sprooe2;
-        try {
-            sprooe2 = (sprooe)arg0.cfr_renamed_1227();
-        }
-        catch (IOException iOException) {
-            throw new IllegalArgumentException(spruna.cfr_renamed_9("o\u0001p\u000ej\u0006bOo\u0001`\u0000&\u001cr\u001ds\fr\u001at\n&\u0006hOB<GOv\u001ad\u0003o\f&\u0004c\u0016"));
-        }
-        this.cfr_renamed_4 = sprooe2.cfr_renamed_97();
-        if (this.cfr_renamed_2289(arg0.cfr_renamed_593().cfr_renamed_284())) {
-            sprzde sprzde2 = sprzde.cfr_renamed_23(arg0.cfr_renamed_593().cfr_renamed_284());
-            sprtzc sprtzc2 = this;
-            sprtzc2.cfr_renamed_3 = new DSAParameterSpec(sprzde2.cfr_renamed_1155(), sprzde2.cfr_renamed_1604(), sprzde2.cfr_renamed_1145());
-        }
-    }
+   public sprtzc(sprdce sprdce) {
+      sprooe sprooe;
+      try {
+         sprooe = (sprooe)sprdce.spr_u2156__u21A0_/* $VF was: spr⅖↠ */();
+      } catch (IOException ioexception) {
+         throw new IllegalArgumentException(
+            spruna.spr_u2156__u201C_/* $VF was: spr⅖“ */("o\u0001p\u000ej\u0006bOo\u0001`\u0000&\u001cr\u001ds\fr\u001at\n&\u0006hOB<GOv\u001ad\u0003o\f&\u0004c\u0016")
+         );
+      }
 
-    @Override
-    public byte[] getEncoded() {
-        if (this.cfr_renamed_3 == null) {
-            return sprdqc.cfr_renamed_1187(new sprije(sprtk.cfr_renamed_314), new sprooe(this.cfr_renamed_4));
-        }
-        return sprdqc.cfr_renamed_1187(new sprije(sprtk.cfr_renamed_314, new sprzde(this.cfr_renamed_3.getP(), this.cfr_renamed_3.getQ(), this.cfr_renamed_3.getG()).cfr_renamed_119()), new sprooe(this.cfr_renamed_4));
-    }
+      this.spr_u2031_ = sprooe.spr_u2540_/* $VF was: spr╀ */();
+      if (this.spr_u257F__u2030_/* $VF was: spr╿‰ */(sprdce.spr_u250F_/* $VF was: spr┏ */().spr_u25D1_/* $VF was: spr◑ */())) {
+         sprzde sprzde = com.spire.presentation.packages.sprzde.spr_u2531__u201C_/* $VF was: spr┱“ */(sprdce.spr_u250F_/* $VF was: spr┏ */().spr_u25D1_/* $VF was: spr◑ */());
+         this.spr_u201D_ = new DSAParameterSpec(sprzde.spr_u2523__u2046_/* $VF was: spr┣⁆ */(), sprzde.spr_u322C__u20DD_/* $VF was: spr㈬⃝ */(), sprzde.spr_u2584__u2020_/* $VF was: spr▄† */());
+      }
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprtzc(DSAPublicKey dSAPublicKey) {
-        void arg0;
-        sprtzc sprtzc2 = this;
-        sprtzc2.cfr_renamed_4 = arg0.getY();
-        sprtzc2.cfr_renamed_3 = dSAPublicKey.getParams();
-    }
+   @Override
+   public byte[] getEncoded() {
+      return this.spr_u201D_ == null
+         ? sprdqc.spr_u252B__u2046_/* $VF was: spr┫⁆ */(new sprije(sprtk.spr_u2327_), new sprooe(this.spr_u2031_))
+         : sprdqc.spr_u252B__u2046_/* $VF was: spr┫⁆ */(
+            new sprije(sprtk.spr_u2327_, new sprzde(this.spr_u201D_.getP(), this.spr_u201D_.getQ(), this.spr_u201D_.getG()).spr_u201C_/* $VF was: spr“ */()), new sprooe(this.spr_u2031_)
+         );
+   }
 
-    private /* synthetic */ boolean cfr_renamed_2289(spra arg0) {
-        return arg0 != null && !sprume.cfr_renamed_3.equals(arg0.cfr_renamed_119());
-    }
+   public sprtzc(DSAPublicKey dsapublickey) {
+      this.spr_u2031_ = dsapublickey.getY();
+      this.spr_u201D_ = dsapublickey.getParams();
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    private /* synthetic */ void cfr_renamed_2291(ObjectOutputStream objectOutputStream) throws IOException {
-        void arg0;
-        void v0 = arg0;
-        sprtzc sprtzc2 = this;
-        arg0.defaultWriteObject();
-        arg0.writeObject(sprtzc2.cfr_renamed_3.getP());
-        v0.writeObject(sprtzc2.cfr_renamed_3.getQ());
-        v0.writeObject(this.cfr_renamed_3.getG());
-    }
+   public sprtzc(DSAPublicKeySpec dsapublickeyspec) {
+      this.spr_u2031_ = dsapublickeyspec.getY();
+      this.spr_u201D_ = new DSAParameterSpec(dsapublickeyspec.getP(), dsapublickeyspec.getQ(), dsapublickeyspec.getG());
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprtzc(DSAPublicKeySpec dSAPublicKeySpec) {
-        void arg0;
-        this.cfr_renamed_4 = dSAPublicKeySpec.getY();
-        sprtzc sprtzc2 = this;
-        this.cfr_renamed_3 = new DSAParameterSpec(arg0.getP(), arg0.getQ(), arg0.getG());
-    }
+   @Override
+   public boolean equals(Object object) {
+      if (!(object instanceof DSAPublicKey)) {
+         return false;
+      }
 
-    public boolean equals(Object arg0) {
-        if (!(arg0 instanceof DSAPublicKey)) {
-            return false;
-        }
-        DSAPublicKey dSAPublicKey = (DSAPublicKey)arg0;
-        return this.getY().equals(dSAPublicKey.getY()) && this.getParams().getG().equals(dSAPublicKey.getParams().getG()) && this.getParams().getP().equals(dSAPublicKey.getParams().getP()) && this.getParams().getQ().equals(dSAPublicKey.getParams().getQ());
-    }
+      DSAPublicKey dsapublickey = (DSAPublicKey)object;
+      return this.getY().equals(dsapublickey.getY())
+         && this.getParams().getG().equals(dsapublickey.getParams().getG())
+         && this.getParams().getP().equals(dsapublickey.getParams().getP())
+         && this.getParams().getQ().equals(dsapublickey.getParams().getQ());
+   }
 
-    public int hashCode() {
-        return this.getY().hashCode() ^ this.getParams().getG().hashCode() ^ this.getParams().getP().hashCode() ^ this.getParams().getQ().hashCode();
-    }
+   @Override
+   public int hashCode() {
+      return this.getY().hashCode() ^ this.getParams().getG().hashCode() ^ this.getParams().getP().hashCode() ^ this.getParams().getQ().hashCode();
+   }
 
-    @Override
-    public String getAlgorithm() {
-        return "DSA";
-    }
+   @Override
+   public String getAlgorithm() {
+      return "DSA";
+   }
 
-    private /* synthetic */ void cfr_renamed_2290(ObjectInputStream arg0) throws IOException, ClassNotFoundException {
-        arg0.defaultReadObject();
-        sprtzc sprtzc2 = this;
-        sprtzc2.cfr_renamed_3 = new DSAParameterSpec((BigInteger)arg0.readObject(), (BigInteger)arg0.readObject(), (BigInteger)arg0.readObject());
-    }
+   public sprtzc(BigInteger biginteger, DSAParameterSpec dsaparameterspec) {
+      this.spr_u2031_ = biginteger;
+      this.spr_u201D_ = dsaparameterspec;
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprtzc(BigInteger bigInteger, DSAParameterSpec dSAParameterSpec) {
-        void arg0;
-        sprtzc sprtzc2 = this;
-        sprtzc2.cfr_renamed_4 = arg0;
-        sprtzc2.cfr_renamed_3 = dSAParameterSpec;
-    }
+   @Override
+   public String getFormat() {
+      return sprprca.spr_u2156__u201C_/* $VF was: spr⅖“ */("lx\u0001f\r");
+   }
 
-    @Override
-    public String getFormat() {
-        return sprprca.cfr_renamed_9("lx\u0001f\r");
-    }
+   @Override
+   public BigInteger getY() {
+      return this.spr_u2031_;
+   }
 
-    @Override
-    public BigInteger getY() {
-        return this.cfr_renamed_4;
-    }
+   public sprtzc(spruld spruld) {
+      this.spr_u2031_ = spruld.spr_u3181_();
+      this.spr_u201D_ = new DSAParameterSpec(
+         spruld.spr_u25D1_/* $VF was: spr◑ */().spr_u2523__u2046_/* $VF was: spr┣⁆ */(),
+         spruld.spr_u25D1_/* $VF was: spr◑ */().spr_u322C__u20DD_/* $VF was: spr㈬⃝ */(),
+         spruld.spr_u25D1_/* $VF was: spr◑ */().spr_u2584__u2020_/* $VF was: spr▄† */()
+      );
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprtzc(spruld spruld2) {
-        void arg0;
-        this.cfr_renamed_4 = spruld2.spr\u3181();
-        sprtzc sprtzc2 = this;
-        this.cfr_renamed_3 = new DSAParameterSpec(arg0.cfr_renamed_284().cfr_renamed_1155(), arg0.cfr_renamed_284().cfr_renamed_1604(), arg0.cfr_renamed_284().cfr_renamed_1145());
-    }
+   @Override
+   public String toString() {
+      StringBuffer stringbuffer = new StringBuffer();
+      String s = System.getProperty(spruna.spr_u2156__u201C_/* $VF was: spr⅖“ */("j\u0006h\n(\u001cc\u001fg\u001dg\u001bi\u001d"));
+      stringbuffer.append(sprprca.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u0012g\u0017\u0014\u0006A4X?Wv\u007f3M")).append(s);
+      stringbuffer.append(spruna.spr_u2156__u201C_/* $VF was: spr⅖“ */("O&O&O&O&O&O&\u0016<O")).append(this.getY().toString(16)).append(s);
+      return stringbuffer.toString();
+   }
 
-    public String toString() {
-        StringBuffer stringBuffer = new StringBuffer();
-        String string = System.getProperty(spruna.cfr_renamed_9("j\u0006h\n(\u001cc\u001fg\u001dg\u001bi\u001d"));
-        StringBuffer stringBuffer2 = stringBuffer;
-        stringBuffer.append(sprprca.cfr_renamed_9("\u0012g\u0017\u0014\u0006A4X?Wv\u007f3M")).append(string);
-        stringBuffer2.append(spruna.cfr_renamed_9("O&O&O&O&O&O&\u0016<O")).append(this.getY().toString(16)).append(string);
-        return stringBuffer2.toString();
-    }
+   @Override
+   public DSAParams getParams() {
+      return this.spr_u201D_;
+   }
 
-    @Override
-    public DSAParams getParams() {
-        return this.cfr_renamed_3;
-    }
+   private boolean spr_u257F__u2030_(com.spire.presentation.packages.spra arg0) {
+      if (arg0 == null) {
+         return ((0 & 1) != 0);
+      } else {
+         com.spire.presentation.packages.sprume recoveredValue0 = com.spire.presentation.packages.sprume.spr_u201D_;
+         com.spire.presentation.packages.sprvva recoveredValue1 = ((com.spire.presentation.packages.spra)(arg0)).spr_u201C_();
+         boolean recoveredValue2 = ((com.spire.presentation.packages.sprume)(recoveredValue0)).equals((java.lang.Object)(recoveredValue1));
+         if ((recoveredValue2 ? 1 : 0) != 0) {
+            return ((0 & 1) != 0);
+         } else {
+            return ((1 & 1) != 0);
+         }
+      }
+   }
 }
-

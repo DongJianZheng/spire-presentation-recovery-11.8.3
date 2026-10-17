@@ -1,0 +1,42 @@
+{
+  "status": "PASS",
+  "sourceRun": "canonical3624JAR-source3616",
+  "imageId": "sha256:5070f8eec1e2ceb134b75c3f9d85330799667394b0e27adf98953faecad91a3d",
+  "rows": [
+    {
+      "format": "MP4",
+      "width": 960,
+      "height": 720,
+      "frames": 6,
+      "changedPixels": 0,
+      "perFrameChangedPixels": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "originalRgbaSha256": "ddcfb17f407b29291a6cb801e3a687d2316387d941fc292c0cee2c334112ff2a",
+      "sourceRgbaSha256": "ddcfb17f407b29291a6cb801e3a687d2316387d941fc292c0cee2c334112ff2a"
+    },
+    {
+      "format": "WMV",
+      "width": 960,
+      "height": 720,
+      "frames": 6,
+      "changedPixels": 0,
+      "perFrameChangedPixels": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "originalRgbaSha256": "2d67e72a038259af358b366964db8e0058f23a4ede5fe1334fe91bdcaec99f19",
+      "sourceRgbaSha256": "2d67e72a038259af358b366964db8e0058f23a4ede5fe1334fe91bdcaec99f19"
+    }
+  ],
+  "scope": "Fresh3visible rich pages;allMP4/WMVframes exactRGBA,dimension/framecount identical;networknone,pinnedfonts/image,1fps1sec/slide1thread;sourceJava containers nevermountoriginalJAR."
+}

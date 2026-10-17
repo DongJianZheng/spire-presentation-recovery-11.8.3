@@ -1,15 +1,8 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
-
-import com.spire.presentation.packages.sprcap;
-import com.spire.presentation.packages.sprtea;
 
 @sprtea
 public interface sprgu {
-    public double cfr_renamed_16531(sprcap var1);
+   double spr_u252A__u00AC_/* $VF was: spr┪¬ */(sprcap sprcap);
 
-    public double cfr_renamed_16535(sprcap var1);
+   double spr_u2530__u00A9_/* $VF was: spr┰© */(sprcap sprcap);
 }
-

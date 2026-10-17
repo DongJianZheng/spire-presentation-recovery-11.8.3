@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "jarSha256": "ccdeb2d8db907da05834fc4a9fe62c65b695d4be017e298313094e1ce8a8151e",
+  "knownAnswerDirections": 48,
+  "roundtripAndByteWideScenarios": 8064,
+  "invalidCases": 26,
+  "standardAESBlocks": 234784,
+  "legacyAESBlocks": 32,
+  "stdout": "strict JVM verification: 38 methods; FPE origin=file:/Users/lifengyuan/Documents/ai/spire-pptx/build/canonical-r3624/spire.presentation-11.8.3-source.jar\nPASS standard FPE: known-answer directions=44 roundtrip/byte-wide scenarios=8064 invalid=26 AES blocks=234784; AES128/192/256, odd/even length, radix2..65536, FF1/FF3/FF3-1; original malformed-class equivalence is not claimed.\nPASS 4 NIST FF3 sample#1 known-answer directions: byte and wide encrypt/decrypt; AES128, radix10, 18 digits, 32 AES blocks; source origin and strict JVM verification checked.\n",
+  "scope": "OnlycanonicalJARplus emptyresourcefolder in isolated source loader;strict-Xverify:all;standardsrepair of4originalinvalidmethods,not originalequality"
+}

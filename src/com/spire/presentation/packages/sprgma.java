@@ -1,83 +1,64 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprb;
-import com.spire.presentation.packages.sprefs;
-import com.spire.presentation.packages.sprvjn;
 import java.io.IOException;
 import java.security.cert.Certificate;
 import java.security.cert.X509CertSelector;
 import java.security.cert.X509Certificate;
 
-public class sprgma
-extends X509CertSelector
-implements sprb {
-    @Override
-    public boolean cfr_renamed_132(Object arg0) {
-        if (!(arg0 instanceof X509Certificate)) {
-            return false;
-        }
-        X509Certificate x509Certificate = (X509Certificate)arg0;
-        return super.match(x509Certificate);
-    }
+/** @deprecated */
+public class sprgma extends X509CertSelector implements sprb {
+   @Override
+   public boolean spr_u2021_/* $VF was: spr‡ */(Object object) {
+      if (!(object instanceof X509Certificate)) {
+         return false;
+      }
 
-    @Override
-    public boolean match(Certificate arg0) {
-        return this.cfr_renamed_132(arg0);
-    }
+      X509Certificate x509certificate = (X509Certificate)object;
+      return super.match(x509certificate);
+   }
 
-    @Override
-    public Object clone() {
-        return (sprgma)super.clone();
-    }
+   @Override
+   public boolean match(Certificate certificate) {
+      return this.spr_u2021_/* $VF was: spr‡ */(certificate);
+   }
 
-    /*
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    public static sprgma cfr_renamed_173(X509CertSelector arg0) {
-        sprgma sprgma2;
-        if (arg0 == null) {
-            throw new IllegalArgumentException(sprvjn.cfr_renamed_9("]4P;Q!\u001e6L0_![uX'Q8\u001e;K9RuM0R0]!Q'"));
-        }
-        sprgma sprgma3 = sprgma2 = new sprgma();
-        X509CertSelector x509CertSelector = arg0;
-        sprgma sprgma4 = sprgma2;
-        sprgma4.setAuthorityKeyIdentifier(arg0.getAuthorityKeyIdentifier());
-        sprgma4.setBasicConstraints(arg0.getBasicConstraints());
-        sprgma2.setCertificate(x509CertSelector.getCertificate());
-        sprgma3.setCertificateValid(x509CertSelector.getCertificateValid());
-        sprgma3.setMatchAllSubjectAltNames(arg0.getMatchAllSubjectAltNames());
-        try {
-            sprgma sprgma5 = sprgma2;
-            X509CertSelector x509CertSelector2 = arg0;
-            sprgma sprgma6 = sprgma2;
-            X509CertSelector x509CertSelector3 = arg0;
-            sprgma2.setPathToNames(arg0.getPathToNames());
-            sprgma2.setExtendedKeyUsage(x509CertSelector3.getExtendedKeyUsage());
-            sprgma6.setNameConstraints(x509CertSelector3.getNameConstraints());
-            sprgma6.setPolicy(arg0.getPolicy());
-            sprgma5.setSubjectPublicKeyAlgID(x509CertSelector2.getSubjectPublicKeyAlgID());
-            sprgma5.setSubjectAlternativeNames(x509CertSelector2.getSubjectAlternativeNames());
-        }
-        catch (IOException iOException) {
-            throw new IllegalArgumentException(new StringBuilder().insert(0, sprefs.cfr_renamed_9("k(|5|zg4.*o)}?jzg4.)k6k9z5|`.")).append(iOException).toString());
-        }
-        sprgma2.setIssuer(arg0.getIssuer());
-        sprgma sprgma7 = sprgma2;
-        X509CertSelector x509CertSelector4 = arg0;
-        sprgma sprgma8 = sprgma2;
-        X509CertSelector x509CertSelector5 = arg0;
-        sprgma2.setKeyUsage(x509CertSelector5.getKeyUsage());
-        sprgma8.setPrivateKeyValid(x509CertSelector5.getPrivateKeyValid());
-        sprgma8.setSerialNumber(arg0.getSerialNumber());
-        sprgma2.setSubject(x509CertSelector4.getSubject());
-        sprgma7.setSubjectKeyIdentifier(x509CertSelector4.getSubjectKeyIdentifier());
-        sprgma7.setSubjectPublicKey(arg0.getSubjectPublicKey());
-        return sprgma7;
-    }
+   @Override
+   public Object clone() {
+      return (sprgma)super.clone();
+   }
+
+   public static sprgma spr_u2522__u201C_/* $VF was: spr┢“ */(X509CertSelector x509certselector) {
+      if (x509certselector == null) {
+         throw new IllegalArgumentException(sprvjn.spr_u2156__u201C_/* $VF was: spr⅖“ */("]4P;Q!\u001e6L0_![uX'Q8\u001e;K9RuM0R0]!Q'"));
+      }
+
+      sprgma sprgma = new sprgma();
+      sprgma.setAuthorityKeyIdentifier(x509certselector.getAuthorityKeyIdentifier());
+      sprgma.setBasicConstraints(x509certselector.getBasicConstraints());
+      sprgma.setCertificate(x509certselector.getCertificate());
+      sprgma.setCertificateValid(x509certselector.getCertificateValid());
+      sprgma.setMatchAllSubjectAltNames(x509certselector.getMatchAllSubjectAltNames());
+
+      try {
+         sprgma.setPathToNames(x509certselector.getPathToNames());
+         sprgma.setExtendedKeyUsage(x509certselector.getExtendedKeyUsage());
+         sprgma.setNameConstraints(x509certselector.getNameConstraints());
+         sprgma.setPolicy(x509certselector.getPolicy());
+         sprgma.setSubjectPublicKeyAlgID(x509certselector.getSubjectPublicKeyAlgID());
+         sprgma.setSubjectAlternativeNames(x509certselector.getSubjectAlternativeNames());
+      } catch (IOException ioexception) {
+         throw new IllegalArgumentException(
+            new StringBuilder().insert(0, sprefs.spr_u2156__u201C_/* $VF was: spr⅖“ */("k(|5|zg4.*o)}?jzg4.)k6k9z5|`.")).append(ioexception).toString()
+         );
+      }
+
+      sprgma.setIssuer(x509certselector.getIssuer());
+      sprgma.setKeyUsage(x509certselector.getKeyUsage());
+      sprgma.setPrivateKeyValid(x509certselector.getPrivateKeyValid());
+      sprgma.setSerialNumber(x509certselector.getSerialNumber());
+      sprgma.setSubject(x509certselector.getSubject());
+      sprgma.setSubjectKeyIdentifier(x509certselector.getSubjectKeyIdentifier());
+      sprgma.setSubjectPublicKey(x509certselector.getSubjectPublicKey());
+      return sprgma;
+   }
 }
-

@@ -1,155 +1,160 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprcbg;
-import com.spire.presentation.packages.spricg;
-import com.spire.presentation.packages.sprzfl;
 import java.security.SecureRandom;
 
 public class sprntf {
-    public static final int cfr_renamed_0 = 1024;
-    public static final int cfr_renamed_1 = 1824;
-    public static final int cfr_renamed_2 = 2048;
-    private static final boolean cfr_renamed_3 = false;
-    public static final int cfr_renamed_4 = 32;
+   public static final int spr_u2020_ = 1024;
+   public static final int spr_u2026_ = 1824;
+   public static final int spr_u203C_ = 2048;
+   private static final boolean spr_u201D_ = false;
+   public static final int spr_u2031_ = 32;
 
-    public static void cfr_renamed_6424(byte[] arg0) {
-        sprzfl sprzfl2;
-        sprzfl sprzfl3 = sprzfl2 = new sprzfl(256);
-        sprzfl3.cfr_renamed_1197(arg0, 0, 32);
-        sprzfl3.cfr_renamed_1219(arg0, 0);
-    }
+   public static void spr_u2154__u2243_/* $VF was: spr⅔≃ */(byte[] abyte) {
+      sprzfl sprzfl = new sprzfl(256);
+      sprzfl.spr_u2449_/* $VF was: spr⑉ */(abyte, 0, 32);
+      sprzfl.spr_u257E_/* $VF was: spr╾ */(abyte, 0);
+   }
 
-    public static void cfr_renamed_6425(short[] arg0, byte[] arg1) {
-        sprcbg.cfr_renamed_6409(arg0, arg1);
-    }
+   public static void spr_u25A0__u224B_/* $VF was: spr■≋ */(short[] ashort, byte[] abyte) {
+      sprcbg.spr_u2516__u224B_/* $VF was: spr┖≋ */(ashort, abyte);
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public static void cfr_renamed_6426(short[] sArray, short[] sArray2, byte[] byArray) {
-        int n;
-        void arg2;
-        short[] arg0;
-        sprcbg.cfr_renamed_6414(arg0, (byte[])arg2);
-        int n2 = n = 0;
-        while (n2 < 256) {
-            void arg1;
-            int n3 = 4 * n;
-            int n4 = arg2[1792 + n] & 0xFF;
-            void v1 = arg1;
-            int n5 = n3;
-            arg1[n3 + 0] = (short)(n4 & 3);
-            arg1[n5 + 1] = (short)(n4 >>> 2 & 3);
-            v1[n5 + 2] = (short)(n4 >>> 4 & 3);
-            v1[n3 + 3] = (short)(n4 >>> 6);
-            n2 = ++n;
-        }
-    }
+   public static void spr_u251B__u224B_/* $VF was: spr┛≋ */(short[] ashort, short[] ashort1, byte[] abyte) {
+      int l = 0;
+      sprcbg.spr_u2588__u2243_/* $VF was: spr█≃ */(ashort, abyte);
 
-    /*
-     * WARNING - void declaration
-     */
-    public static void cfr_renamed_6427(short[] sArray, byte[] byArray, byte[] byArray2) {
-        void arg1;
-        short[] arg0;
-        void arg2;
-        void v0 = arg2;
-        sprcbg.cfr_renamed_6414(arg0, (byte[])v0);
-        System.arraycopy(v0, 1792, arg1, 0, 32);
-    }
+      for (int i = 0; l < 256; l = i) {
+         int j = 4 * i;
+         int k = abyte[1792 + i] & 255;
+         ashort1[j + 0] = (short)(k & 3);
+         ashort1[j + 1] = (short)(k >>> 2 & 3);
+         ashort1[j + 2] = (short)(k >>> 4 & 3);
+         int i1 = j + 3;
+         short short1 = (short)(k >>> 6);
+         i++;
+         ashort1[i1] = short1;
+      }
+   }
 
-    public static void cfr_renamed_6421(SecureRandom arg0, byte[] arg1, byte[] arg2, byte[] arg3) {
-        short[] sArray;
-        short[] sArray2 = new short[1024];
-        byte[] byArray = new byte[32];
-        sprntf.cfr_renamed_6427(sArray2, byArray, arg3);
-        short[] sArray3 = new short[1024];
-        sprntf.cfr_renamed_6425(sArray3, byArray);
-        byte[] byArray2 = new byte[32];
-        arg0.nextBytes(byArray2);
-        short[] sArray4 = sArray = new short[1024];
-        sprcbg.cfr_renamed_6412(sArray4, byArray2, (byte)0);
-        sprcbg.cfr_renamed_6416(sArray);
-        short[] sArray5 = new short[1024];
-        sprcbg.cfr_renamed_6412(sArray5, byArray2, (byte)1);
-        sprcbg.cfr_renamed_6416(sArray5);
-        short[] sArray6 = new short[1024];
-        sprcbg.cfr_renamed_6415(sArray3, sArray4, sArray6);
-        sprcbg.cfr_renamed_6411(sArray6, sArray5, sArray6);
-        short[] sArray7 = new short[1024];
-        sprcbg.cfr_renamed_6415(sArray2, sArray, sArray7);
-        sprcbg.cfr_renamed_6403(sArray7);
-        short[] sArray8 = new short[1024];
-        sprcbg.cfr_renamed_6412(sArray8, byArray2, (byte)2);
-        sprcbg.cfr_renamed_6411(sArray7, sArray8, sArray7);
-        short[] sArray9 = new short[1024];
-        spricg.cfr_renamed_6428(sArray9, sArray7, byArray2, (byte)3);
-        sprntf.cfr_renamed_6429(arg2, sArray6, sArray9);
-        spricg.cfr_renamed_6430(arg1, sArray7, sArray9);
-        sprntf.cfr_renamed_6424(arg1);
-    }
+   public static void spr_u2585__u2243_/* $VF was: spr▅≃ */(short[] ashort, byte[] abyte, byte[] abyte1) {
+      sprcbg.spr_u2588__u2243_/* $VF was: spr█≃ */(ashort, abyte1);
+      System.arraycopy(abyte1, 1792, abyte, 0, 32);
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public static void cfr_renamed_6431(byte[] byArray, short[] sArray, byte[] byArray2) {
-        void arg1;
-        byte[] arg0;
-        sprcbg.cfr_renamed_6407(arg0, (short[])arg1);
-        System.arraycopy(byArray2, 0, arg0, 1792, 32);
-    }
+   public static void spr_u2587__u2243_/* $VF was: spr▇≃ */(SecureRandom securerandom, byte[] abyte, byte[] abyte1, byte[] abyte2) {
+      short[] ashort12 = new short[1024];
+      boolean flag = true;
+      short[] ashort = ashort12;
+      byte[] ashort8 = new byte[32];
+      flag = true;
+      byte[] abyte3 = (byte[])ashort8;
+      spr_u2585__u2243_/* $VF was: spr▅≃ */(ashort, abyte3, abyte2);
+      short[] ashort13 = new short[1024];
+      boolean flag1 = true;
+      short[] ashort1 = ashort13;
+      spr_u25A0__u224B_/* $VF was: spr■≋ */(ashort1, abyte3);
+      byte[] abyte5 = new byte[32];
+      boolean flag2 = true;
+      byte[] abyte4 = abyte5;
+      securerandom.nextBytes(abyte4);
+      short[] ashort9 = new short[1024];
+      flag2 = true;
+      short[] ashort2 = ashort9;
+      sprcbg.spr_u215A__u2243_/* $VF was: spr⅚≃ */(ashort2, abyte4, (byte)0);
+      sprcbg.spr_u215F__u2243_/* $VF was: spr⅟≃ */(ashort2);
+      short[] ashort10 = new short[1024];
+      boolean flag3 = true;
+      short[] ashort3 = ashort10;
+      sprcbg.spr_u215A__u2243_/* $VF was: spr⅚≃ */(ashort3, abyte4, (byte)1);
+      sprcbg.spr_u215F__u2243_/* $VF was: spr⅟≃ */(ashort3);
+      short[] ashort11 = new short[1024];
+      flag3 = true;
+      short[] ashort4 = ashort11;
+      sprcbg.spr_u252E__u224B_/* $VF was: spr┮≋ */(ashort1, ashort2, ashort11);
+      sprcbg.spr_u2528__u224B_/* $VF was: spr┨≋ */(ashort4, ashort3, ashort4);
+      ashort13 = new short[1024];
+      flag1 = true;
+      short[] ashort5 = ashort13;
+      sprcbg.spr_u252E__u224B_/* $VF was: spr┮≋ */(ashort, ashort2, ashort5);
+      sprcbg.spr_u253D__u224B_/* $VF was: spr┽≋ */(ashort5);
+      short[] ashort8__short_array_737_48 = new short[1024];
+      flag = true;
+      short[] ashort6 = ashort8__short_array_737_48;
+      sprcbg.spr_u215A__u2243_/* $VF was: spr⅚≃ */(ashort6, abyte4, (byte)2);
+      sprcbg.spr_u2528__u224B_/* $VF was: spr┨≋ */(ashort5, ashort8__short_array_737_48, ashort5);
+      ashort8__short_array_737_48 = new short[1024];
+      flag = true;
+      short[] ashort7 = ashort8__short_array_737_48;
+      spricg.spr_u257A__u2243_/* $VF was: spr╺≃ */(ashort7, ashort5, abyte4, (byte)3);
+      spr_u2590__u2243_/* $VF was: spr▐≃ */(abyte1, ashort4, ashort7);
+      spricg.spr_u2021__u224B_/* $VF was: spr‡≋ */(abyte, ashort5, ashort7);
+      spr_u2154__u2243_/* $VF was: spr⅔≃ */(abyte);
+   }
 
-    public static void cfr_renamed_6423(byte[] arg0, short[] arg1, byte[] arg2) {
-        short[] sArray = new short[1024];
-        short[] sArray2 = new short[1024];
-        sprntf.cfr_renamed_6426(sArray, sArray2, arg2);
-        short[] sArray3 = new short[1024];
-        sprcbg.cfr_renamed_6415(arg1, sArray, sArray3);
-        sprcbg.cfr_renamed_6403(sArray3);
-        spricg.cfr_renamed_6430(arg0, sArray3, sArray2);
-        sprntf.cfr_renamed_6424(arg0);
-    }
+   public static void spr_u2158__u224B_/* $VF was: spr⅘≋ */(byte[] abyte, short[] ashort, byte[] abyte1) {
+      sprcbg.spr_u222C__u224B_/* $VF was: spr∬≋ */(abyte, ashort);
+      System.arraycopy(abyte1, 0, abyte, 1792, 32);
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public static void cfr_renamed_6429(byte[] byArray, short[] sArray, short[] sArray2) {
-        int n;
-        void arg1;
-        byte[] arg0;
-        sprcbg.cfr_renamed_6407(arg0, (short[])arg1);
-        int n2 = n = 0;
-        while (n2 < 256) {
-            void arg2;
-            int n3 = 4 * n;
-            int n4 = 1792 + n;
-            arg0[n4] = (byte)(arg2[n3] | arg2[n3 + 1] << 2 | arg2[n3 + 2] << 4 | arg2[n3 + 3] << 6);
-            n2 = ++n;
-        }
-    }
+   public static void spr_u25A2__u224B_/* $VF was: spr▢≋ */(byte[] abyte, short[] ashort, byte[] abyte1) {
+      short[] ashort4 = new short[1024];
+      boolean flag = true;
+      short[] ashort1 = ashort4;
+      ashort4 = new short[1024];
+      flag = true;
+      short[] ashort2 = ashort4;
+      spr_u251B__u224B_/* $VF was: spr┛≋ */(ashort1, ashort2, abyte1);
+      ashort4 = new short[1024];
+      flag = true;
+      short[] ashort3 = ashort4;
+      sprcbg.spr_u252E__u224B_/* $VF was: spr┮≋ */(ashort, ashort1, ashort3);
+      sprcbg.spr_u253D__u224B_/* $VF was: spr┽≋ */(ashort3);
+      spricg.spr_u2021__u224B_/* $VF was: spr‡≋ */(abyte, ashort3, ashort2);
+      spr_u2154__u2243_/* $VF was: spr⅔≃ */(abyte);
+   }
 
-    public static void cfr_renamed_6420(SecureRandom arg0, byte[] arg1, short[] arg2) {
-        byte[] byArray = new byte[32];
-        SecureRandom secureRandom = arg0;
-        secureRandom.nextBytes(byArray);
-        sprntf.cfr_renamed_6424(byArray);
-        short[] sArray = new short[1024];
-        sprntf.cfr_renamed_6425(sArray, byArray);
-        byte[] byArray2 = new byte[32];
-        secureRandom.nextBytes(byArray2);
-        sprcbg.cfr_renamed_6412(arg2, byArray2, (byte)0);
-        sprcbg.cfr_renamed_6416(arg2);
-        short[] sArray2 = new short[1024];
-        sprcbg.cfr_renamed_6412(sArray2, byArray2, (byte)1);
-        sprcbg.cfr_renamed_6416(sArray2);
-        short[] sArray3 = new short[1024];
-        sprcbg.cfr_renamed_6415(sArray, arg2, sArray3);
-        short[] sArray4 = new short[1024];
-        sprcbg.cfr_renamed_6411(sArray3, sArray2, sArray4);
-        sprntf.cfr_renamed_6431(arg1, sArray4, byArray);
-    }
+   public static void spr_u2590__u2243_/* $VF was: spr▐≃ */(byte[] abyte, short[] ashort, short[] ashort1) {
+      int k = 0;
+      sprcbg.spr_u222C__u224B_/* $VF was: spr∬≋ */(abyte, ashort);
+
+      for (int i = 0; k < 256; k = i) {
+         int j = 4 * i;
+         int l = 1792 + i;
+         byte b0 = (byte)(ashort1[j] | ashort1[j + 1] << 2 | ashort1[j + 2] << 4 | ashort1[j + 3] << 6);
+         i++;
+         abyte[l] = b0;
+      }
+   }
+
+   public static void spr_u250B__u224B_/* $VF was: spr┋≋ */(SecureRandom securerandom, byte[] abyte, short[] ashort) {
+      byte[] ashort5 = new byte[32];
+      boolean flag = true;
+      byte[] abyte1 = (byte[])ashort5;
+      securerandom.nextBytes(abyte1);
+      spr_u2154__u2243_/* $VF was: spr⅔≃ */(abyte1);
+      short[] ashort6 = new short[1024];
+      boolean flag1 = true;
+      short[] ashort1 = ashort6;
+      spr_u25A0__u224B_/* $VF was: spr■≋ */(ashort1, abyte1);
+      byte[] abyte3 = new byte[32];
+      flag1 = true;
+      byte[] abyte2 = abyte3;
+      securerandom.nextBytes(abyte3);
+      sprcbg.spr_u215A__u2243_/* $VF was: spr⅚≃ */(ashort, abyte2, (byte)0);
+      sprcbg.spr_u215F__u2243_/* $VF was: spr⅟≃ */(ashort);
+      short[] ashort5__short_array_737_130 = new short[1024];
+      flag = true;
+      short[] ashort2 = ashort5__short_array_737_130;
+      sprcbg.spr_u215A__u2243_/* $VF was: spr⅚≃ */(ashort2, abyte2, (byte)1);
+      sprcbg.spr_u215F__u2243_/* $VF was: spr⅟≃ */(ashort2);
+      ashort5__short_array_737_130 = new short[1024];
+      flag = true;
+      short[] ashort3 = ashort5__short_array_737_130;
+      sprcbg.spr_u252E__u224B_/* $VF was: spr┮≋ */(ashort1, ashort, ashort3);
+      ashort5__short_array_737_130 = new short[1024];
+      flag = true;
+      short[] ashort4 = ashort5__short_array_737_130;
+      sprcbg.spr_u2528__u224B_/* $VF was: spr┨≋ */(ashort3, ashort2, ashort4);
+      spr_u2158__u224B_/* $VF was: spr⅘≋ */(abyte, ashort4, abyte1);
+   }
 }
-

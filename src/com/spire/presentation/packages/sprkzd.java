@@ -1,7 +1,5 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
+
 
 import com.spire.presentation.packages.spraa;
 import com.spire.presentation.packages.sprbod;
@@ -15,71 +13,65 @@ import com.spire.presentation.packages.sprqqd;
 import com.spire.presentation.packages.sprvre;
 import com.spire.presentation.packages.sprwme;
 import com.spire.presentation.packages.sprwxd;
-
+import com.spire.presentation.packages.sprxue;
 public class sprkzd {
-    private boolean cfr_renamed_0;
-    private sprem cfr_renamed_1;
-    private spraa cfr_renamed_2;
-    private sprn cfr_renamed_3;
-    private sprn cfr_renamed_4;
+   private boolean spr_u2020_;
+   private sprem spr_u2026_;
+   private spraa spr_u203C_;
+   private sprn spr_u201D_;
+   private sprn spr_u2031_;
 
-    public sprkzd cfr_renamed_3977(boolean arg0) {
-        this.cfr_renamed_0 = arg0;
-        return this;
-    }
+   public sprkzd spr_u2536__u21A1_/* $VF was: spr┶↡ */(boolean i) {
+      this.spr_u2020_ = (boolean)i;
+      return this;
+   }
 
-    private /* synthetic */ sprbod cfr_renamed_3978(sprqa arg0, sprwme arg1) throws sprfya {
-        if (this.cfr_renamed_0) {
+   public sprkzd spr_u2513__u21A0_/* $VF was: spr┓↠ */(sprn sprn) {
+      this.spr_u201D_ = sprn;
+      return this;
+   }
+
+   public sprkzd spr_u2523__u21A0_/* $VF was: spr┣↠ */(sprn sprn) {
+      this.spr_u2031_ = sprn;
+      return this;
+   }
+
+   public sprbod spr_uFE3C__u21A0_/* $VF was: spr︼↠ */(sprqa sprqa, sprcyd sprcyd) throws sprfya {
+      sprwme sprwme = new sprwme(new sprvre(sprcyd.spr_u2509__u201D_/* $VF was: spr┉” */()));
+      sprbod sprbod = this.spr_u2547__u21A1_/* $VF was: spr╇↡ */(sprqa, sprwme);
+      sprbod.spr_u2578__u21A1_/* $VF was: spr╸↡ */(sprcyd);
+      return sprbod;
+   }
+
+   public sprkzd(spraa spraa, sprem sprem) {
+      this.spr_u203C_ = spraa;
+      this.spr_u2026_ = sprem;
+   }
+
+   public sprkzd(spraa spraa) {
+      this(spraa, new sprwxd());
+   }
+
+   public sprbod spr_u257D__u21A0_/* $VF was: spr╽↠ */(sprqa sprqa, byte[] abyte) throws sprfya {
+      sprwme sprwme = new sprwme(new sprlqe(abyte));
+      return this.spr_u2547__u21A1_/* $VF was: spr╇↡ */(sprqa, sprwme);
+   }
+
+   private /* synthetic */ sprbod spr_u2547__u21A1_(sprqa arg0, sprwme arg1) throws sprfya {
+        if (this.spr_u2020_) {
             sprkzd sprkzd2 = this;
-            return new sprbod(arg1, arg0, sprkzd2.cfr_renamed_2, sprkzd2.cfr_renamed_1, true);
+            return new sprbod(arg1, arg0, sprkzd2.spr_u203C_, sprkzd2.spr_u2026_, true);
         }
-        if (this.cfr_renamed_3 != null || this.cfr_renamed_4 != null) {
-            if (this.cfr_renamed_3 == null) {
+        if (this.spr_u201D_ != null || this.spr_u2031_ != null) {
+            if (this.spr_u201D_ == null) {
                 sprkzd sprkzd3 = this;
-                sprkzd3.cfr_renamed_3 = new sprqqd();
+                sprkzd3.spr_u201D_ = new sprqqd();
             }
             sprkzd sprkzd4 = this;
             sprkzd sprkzd5 = this;
-            return new sprbod(arg1, arg0, sprkzd4.cfr_renamed_2, sprkzd4.cfr_renamed_1, sprkzd5.cfr_renamed_3, sprkzd5.cfr_renamed_4);
+            return new sprbod(arg1, arg0, sprkzd4.spr_u203C_, sprkzd4.spr_u2026_, sprkzd5.spr_u201D_, sprkzd5.spr_u2031_);
         }
         sprkzd sprkzd6 = this;
-        return new sprbod(arg1, arg0, sprkzd6.cfr_renamed_2, sprkzd6.cfr_renamed_1);
-    }
-
-    public sprkzd cfr_renamed_3979(sprn arg0) {
-        this.cfr_renamed_3 = arg0;
-        return this;
-    }
-
-    public sprkzd cfr_renamed_3980(sprn arg0) {
-        this.cfr_renamed_4 = arg0;
-        return this;
-    }
-
-    public sprbod cfr_renamed_3981(sprqa arg0, sprcyd arg1) throws sprfya {
-        sprwme sprwme2 = new sprwme(new sprvre(arg1.cfr_renamed_568()));
-        sprbod sprbod2 = this.cfr_renamed_3978(arg0, sprwme2);
-        sprbod2.cfr_renamed_3982(arg1);
-        return sprbod2;
-    }
-
-    /*
-     * WARNING - void declaration
-     */
-    public sprkzd(spraa spraa2, sprem sprem2) {
-        void arg0;
-        sprkzd sprkzd2 = this;
-        sprkzd2.cfr_renamed_2 = arg0;
-        sprkzd2.cfr_renamed_1 = sprem2;
-    }
-
-    public sprkzd(spraa arg0) {
-        this(arg0, new sprwxd());
-    }
-
-    public sprbod cfr_renamed_3983(sprqa arg0, byte[] arg1) throws sprfya {
-        sprwme sprwme2 = new sprwme(new sprlqe(arg1));
-        return this.cfr_renamed_3978(arg0, sprwme2);
+        return new sprbod(arg1, arg0, sprkzd6.spr_u203C_, sprkzd6.spr_u2026_);
     }
 }
-

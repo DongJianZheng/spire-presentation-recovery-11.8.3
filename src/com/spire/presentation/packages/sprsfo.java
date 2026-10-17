@@ -1,77 +1,61 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprmgo;
-import com.spire.presentation.packages.sprqio;
-import com.spire.presentation.packages.sprraia;
-import com.spire.presentation.packages.sprriia;
-import com.spire.presentation.packages.sprssja;
-import com.spire.presentation.packages.sprtea;
-import com.spire.presentation.packages.sprvfja;
-
 @sprtea
-public class sprsfo
-extends sprmgo {
-    private Double cfr_renamed_3;
-    private Double cfr_renamed_4;
+public class sprsfo extends sprmgo {
+   private Double spr_u201D_;
+   private Double spr_u2031_ = 0.0;
 
-    /*
-     * WARNING - void declaration
-     */
-    @sprtea
-    public sprsfo(double d, double d2) {
-        void arg0;
-        sprsfo sprsfo2 = this;
-        sprsfo sprsfo3 = this;
-        sprsfo3.cfr_renamed_4 = 0.0;
-        sprsfo3.cfr_renamed_3 = 0.0;
-        sprsfo2.cfr_renamed_4 = (double)arg0;
-        sprsfo2.cfr_renamed_3 = d2;
-    }
+   @sprtea
+   public sprsfo(double d0, double d1) {
+      this.spr_u201D_ = 0.0;
+      this.spr_u2031_ = d0;
+      this.spr_u201D_ = d1;
+   }
 
-    public String toString() {
-        return new StringBuilder().insert(0, sprsfo.cfr_renamed_15502(this.cfr_renamed_4)).append(" ").append(sprsfo.cfr_renamed_15502(this.cfr_renamed_3)).toString();
-    }
+   @Override
+   public String toString() {
+      return new StringBuilder().insert(0, spr_u222D__u250F_/* $VF was: spr∭┏ */(this.spr_u2031_)).append(" ").append(spr_u222D__u250F_/* $VF was: spr∭┏ */(this.spr_u201D_)).toString();
+   }
 
-    @sprtea
-    public static sprsfo cfr_renamed_141(String arg0) {
-        if (sprriia.cfr_renamed_15321(arg0, null) || sprraia.cfr_renamed_12806(arg0).length() == 0) {
-            return null;
-        }
-        String[] stringArray = sprqio.cfr_renamed_15133(arg0, " ", true);
-        if (stringArray.length != 2) {
-            return null;
-        }
-        return new sprsfo(sprssja.cfr_renamed_13364(stringArray[0], sprvfja.cfr_renamed_12042()), sprssja.cfr_renamed_13364(stringArray[1], sprvfja.cfr_renamed_12042()));
-    }
+   @sprtea
+   public static sprsfo spr_u2544__u201C_/* $VF was: spr╄“ */(String s) {
+      if (!sprriia.spr_u250F__u2242__uFEFF__u2014_/* $VF was: spr┏≂﻿— */(s, null) && sprraia.spr_u2542__u222B__uFEFF__u2014_/* $VF was: spr╂∫﻿— */(s).length() != 0) {
+         String[] astring;
+         return (astring = sprqio.spr_u2512__u2513_/* $VF was: spr┒┓ */(s, " ", true)).length != 2
+            ? null
+            : new sprsfo(
+               sprssja.spr_u258C__u215A_/* $VF was: spr▌⅚ */(astring[0], sprvfja.spr_u2042__u2243__uFEFF__u2014_/* $VF was: spr⁂≃﻿— */()),
+               sprssja.spr_u258C__u215A_/* $VF was: spr▌⅚ */(astring[1], sprvfja.spr_u2042__u2243__uFEFF__u2014_/* $VF was: spr⁂≃﻿— */())
+            );
+      } else {
+         return null;
+      }
+   }
 
-    @sprtea
-    public sprsfo cfr_renamed_15503(Double arg0) {
-        this.cfr_renamed_4 = arg0;
-        return this;
-    }
+   @sprtea
+   public sprsfo spr_u25A5__u250E_/* $VF was: spr▥┎ */(Double d0) {
+      this.spr_u2031_ = d0;
+      return this;
+   }
 
-    @sprtea
-    public Double spr\u3181() {
-        return this.cfr_renamed_3;
-    }
+   @sprtea
+   public Double spr_u3181_() {
+      return this.spr_u201D_;
+   }
 
-    @sprtea
-    public static sprsfo cfr_renamed_15776(double arg0, double arg1) {
-        return new sprsfo(arg0, arg1);
-    }
+   @sprtea
+   public static sprsfo spr_u233C__u250F_/* $VF was: spr⌼┏ */(double d0, double d1) {
+      return new sprsfo(d0, d1);
+   }
 
-    @sprtea
-    public sprsfo cfr_renamed_15501(Double arg0) {
-        this.cfr_renamed_3 = arg0;
-        return this;
-    }
+   @sprtea
+   public sprsfo spr_u2157__u2511_/* $VF was: spr⅗┑ */(Double d0) {
+      this.spr_u201D_ = d0;
+      return this;
+   }
 
-    @sprtea
-    public Double cfr_renamed_1980() {
-        return this.cfr_renamed_4;
-    }
+   @sprtea
+   public Double spr_u2546__uFEFF__u2014_/* $VF was: spr╆﻿— */() {
+      return this.spr_u2031_;
+   }
 }
-

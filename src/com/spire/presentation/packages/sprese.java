@@ -1,20 +1,15 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-public class sprese
-extends Exception {
-    public Throwable cfr_renamed_4;
+public class sprese extends Exception {
+   public Throwable spr_u2031_;
 
-    @Override
-    public Throwable getCause() {
-        return this.cfr_renamed_4;
-    }
+   @Override
+   public Throwable getCause() {
+      return this.spr_u2031_;
+   }
 
-    public sprese(String string, Throwable throwable) {
-        super((String)string);
-        this.cfr_renamed_4 = throwable;
-    }
+   public sprese(String s, Throwable throwable) {
+      super(s);
+      this.spr_u2031_ = throwable;
+   }
 }
-

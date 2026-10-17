@@ -1,7 +1,5 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
+
 
 import com.spire.presentation.packages.spreid;
 import com.spire.presentation.packages.sprff;
@@ -10,16 +8,246 @@ import com.spire.presentation.packages.sprnica;
 import com.spire.presentation.packages.sprnld;
 import com.spire.presentation.packages.sprt;
 import com.spire.presentation.packages.sprwlb;
+public class sprlkd implements sprff {
+   private int[] spr_u2020_;
+   private boolean spr_u2026_ = false;
+   private static final int spr_u203C_ = 64;
+   private static final int[] spr_u201D_;
+   private static final int spr_u2031_ = 32;
 
-public class sprlkd
-implements sprff {
-    private int[] cfr_renamed_0;
-    private boolean cfr_renamed_1;
-    private static final int cfr_renamed_2 = 64;
-    private static final int[] cfr_renamed_3;
-    private static final int cfr_renamed_4 = 32;
+   public void spr_u2501__uFE3C_/* $VF was: spr━︼ */(byte[] abyte, int i, byte[] abyte1, int j) {
+      int[] aint1 = new int[8];
+      int j1 = 1;
+      int[] aint = aint1;
+      int i1 = 0;
+      this.spr_u2503__uFE3C_/* $VF was: spr┃︼ */(abyte, aint, i, 0);
 
-    private /* synthetic */ void cfr_renamed_3569(int[] arg0, byte[] arg1, int arg2) {
+      for (int k = 0; i1 < 64; i1 = k) {
+         int l = ((aint[4] >>> 6 | aint[4] << -6) ^ (aint[4] >>> 11 | aint[4] << -11) ^ (aint[4] >>> 25 | aint[4] << -25))
+            + (aint[4] & aint[5] ^ ~aint[4] & aint[6])
+            + aint[7]
+            + spr_u201D_[k]
+            + this.spr_u2020_[k];
+         aint[7] = aint[6];
+         aint[6] = aint[5];
+         aint[5] = aint[4];
+         aint[4] = aint[3] + l;
+         aint[3] = aint[2];
+         aint[2] = aint[1];
+         aint[1] = aint[0];
+         j1 = l
+            + ((aint[0] >>> 2 | aint[0] << -2) ^ (aint[0] >>> 13 | aint[0] << -13) ^ (aint[0] >>> 22 | aint[0] << -22))
+            + (aint[0] & aint[2] ^ aint[0] & aint[3] ^ aint[2] & aint[3]);
+         k++;
+         aint[0] = j1;
+      }
+
+      this.spr_u3180__uFE3C_/* $VF was: sprㆀ︼ */(aint, abyte1, j);
+   }
+
+   @Override
+   public int spr_u2543_/* $VF was: spr╃ */(byte[] abyte, int i, byte[] abyte1, int j) throws sprjkd, IllegalStateException {
+      if (this.spr_u2020_ == null) {
+         throw new IllegalStateException(sprwlb.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u001aT(_(P{\u001c'S=\u001c R H ]%U:Y-"));
+      }
+
+      if (i + 32 > abyte.length) {
+         throw new sprjkd(sprnica.spr_u2156__u201C_/* $VF was: spr⅖“ */("K\u0013R\bV]@\bD\u001bG\u000f\u0002\tM\u0012\u0002\u000eJ\u0012P\t"));
+      }
+
+      if (j + 32 > abyte1.length) {
+         throw new spreid(sprwlb.spr_u2156__u201C_/* $VF was: spr⅖“ */("&I=L<Hi^<Z/Y;\u001c=S&\u001c:T&N="));
+      }
+
+      if (this.spr_u2026_) {
+         this.spr_u2501__uFE3C_/* $VF was: spr━︼ */(abyte, i, abyte1, j);
+      } else {
+         this.spr_u2103__uFE3C_/* $VF was: spr℃︼ */(abyte, i, abyte1, j);
+      }
+
+      return 32;
+   }
+
+   @Override
+   public int spr_u257C_/* $VF was: spr╼ */() {
+      return 32;
+   }
+
+   public void spr_u2501__u2022_/* $VF was: spr━• */(byte[] abyte) {
+      if (abyte.length != 0 && abyte.length <= 64 && abyte.length >= 16 && abyte.length % 8 == 0) {
+         this.spr_u2503__uFE3C_/* $VF was: spr┃︼ */(abyte, this.spr_u2020_, 0, 0);
+
+         int i;
+         for (int j = i = 16; j < 64; j = i) {
+            int l = this.spr_u2020_[i - 2] >>> 17;
+            int k = i;
+            l = ((l | this.spr_u2020_[i - 2] << -17) ^ (this.spr_u2020_[i - 2] >>> 19 | this.spr_u2020_[i - 2] << -19) ^ this.spr_u2020_[i - 2] >>> 10)
+               + this.spr_u2020_[i - 7]
+               + ((this.spr_u2020_[i - 15] >>> 7 | this.spr_u2020_[i - 15] << -7) ^ (this.spr_u2020_[i - 15] >>> 18 | this.spr_u2020_[i - 15] << -18) ^ this.spr_u2020_[i - 15] >>> 3)
+               + this.spr_u2020_[i - 16];
+            i++;
+            this.spr_u2020_[k] = l;
+         }
+      } else {
+         throw new IllegalArgumentException(
+            sprnica.spr_u2156__u201C_/* $VF was: spr⅖“ */(
+               ".J\u001cA\u001cNO\u000f\u0016G\u0004\u0002\u0010W\u000eV]@\u0018\u0002L\u0014]\u000f]\u0014I\u0002\u001f[\tG\u000e\u0002\u001cL\u0019\u0002\u0010W\u0011V\u0014R\u0011G]M\u001b\u0002E"
+            )
+         );
+      }
+   }
+
+   @Override
+   public String spr_u2589_/* $VF was: spr▉ */() {
+      return sprwlb.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u001aT(_(P{");
+   }
+
+   public sprlkd() {
+      this.spr_u2020_ = null;
+   }
+
+   static {
+      int[] aint = new int[64];
+      boolean flag = true;
+      aint[0] = 1116352408;
+      aint[1] = 1899447441;
+      aint[2] = -1245643825;
+      aint[3] = -373957723;
+      aint[4] = 961987163;
+      aint[5] = 1508970993;
+      aint[6] = -1841331548;
+      aint[7] = -1424204075;
+      aint[8] = -670586216;
+      aint[9] = 310598401;
+      aint[10] = 607225278;
+      aint[11] = 1426881987;
+      aint[12] = 1925078388;
+      aint[13] = -2132889090;
+      aint[14] = -1680079193;
+      aint[15] = -1046744716;
+      aint[16] = -459576895;
+      aint[17] = -272742522;
+      aint[18] = 264347078;
+      aint[19] = 604807628;
+      aint[20] = 770255983;
+      aint[21] = 1249150122;
+      aint[22] = 1555081692;
+      aint[23] = 1996064986;
+      aint[24] = -1740746414;
+      aint[25] = -1473132947;
+      aint[26] = -1341970488;
+      aint[27] = -1084653625;
+      aint[28] = -958395405;
+      aint[29] = -710438585;
+      aint[30] = 113926993;
+      aint[31] = 338241895;
+      aint[32] = 666307205;
+      aint[33] = 773529912;
+      aint[34] = 1294757372;
+      aint[35] = 1396182291;
+      aint[36] = 1695183700;
+      aint[37] = 1986661051;
+      aint[38] = -2117940946;
+      aint[39] = -1838011259;
+      aint[40] = -1564481375;
+      aint[41] = -1474664885;
+      aint[42] = -1035236496;
+      aint[43] = -949202525;
+      aint[44] = -778901479;
+      aint[45] = -694614492;
+      aint[46] = -200395387;
+      aint[47] = 275423344;
+      aint[48] = 430227734;
+      aint[49] = 506948616;
+      aint[50] = 659060556;
+      aint[51] = 883997877;
+      aint[52] = 958139571;
+      aint[53] = 1322822218;
+      aint[54] = 1537002063;
+      aint[55] = 1747873779;
+      aint[56] = 1955562222;
+      aint[57] = 2024104815;
+      aint[58] = -2067236844;
+      aint[59] = -1933114872;
+      aint[60] = -1866530822;
+      aint[61] = -1538233109;
+      aint[62] = -1090935817;
+      aint[63] = -965641998;
+      spr_u201D_ = aint;
+   }
+
+   @Override
+   public void spr_u2510_/* $VF was: spr┐ */(boolean i, sprt sprt) throws IllegalArgumentException {
+      if (!(sprt instanceof sprnld)) {
+         throw new IllegalArgumentException(
+            sprnica.spr_u2156__u201C_/* $VF was: spr⅖“ */("M\u0013N\u0004\u0002\u000eK\u0010R\u0011G]i\u0018[-C\u000fC\u0010G\tG\u000f\u0002\u0018Z\rG\u001eV\u0018FS")
+         );
+      }
+
+      this.spr_u2026_ = (boolean)i;
+      int[] aint = new int[64];
+      boolean flag = true;
+      this.spr_u2020_ = aint;
+      this.spr_u2501__u2022_/* $VF was: spr━• */(((sprnld)sprt).spr_u2447_/* $VF was: spr⑇ */());
+   }
+
+   @Override
+   public void spr_u2504_/* $VF was: spr┄ */() {
+   }
+
+   public void spr_u2103__uFE3C_/* $VF was: spr℃︼ */(byte[] abyte, int i, byte[] abyte1, int j) {
+      int[] aint1 = new int[8];
+      int j1 = 1;
+      int[] aint = aint1;
+      int i1 = 63;
+      this.spr_u2503__uFE3C_/* $VF was: spr┃︼ */(abyte, aint, i, 0);
+
+      for (int k = 63; i1 > -1; i1 = k) {
+         int l = aint[0]
+            - ((aint[1] >>> 2 | aint[1] << -2) ^ (aint[1] >>> 13 | aint[1] << -13) ^ (aint[1] >>> 22 | aint[1] << -22))
+            - (aint[1] & aint[2] ^ aint[1] & aint[3] ^ aint[2] & aint[3]);
+         aint[0] = aint[1];
+         aint[1] = aint[2];
+         aint[2] = aint[3];
+         aint[3] = aint[4] - l;
+         aint[4] = aint[5];
+         aint[5] = aint[6];
+         aint[6] = aint[7];
+         j1 = l
+            - spr_u201D_[k]
+            - this.spr_u2020_[k]
+            - ((aint[4] >>> 6 | aint[4] << -6) ^ (aint[4] >>> 11 | aint[4] << -11) ^ (aint[4] >>> 25 | aint[4] << -25))
+            - (aint[4] & aint[5] ^ ~aint[4] & aint[6]);
+         k--;
+         aint[7] = j1;
+      }
+
+      this.spr_u3180__uFE3C_/* $VF was: sprㆀ︼ */(aint, abyte1, j);
+   }
+
+   private void spr_u2503__uFE3C_(byte[] arg0, int[] arg1, int arg2, int arg3) {
+      int var5;
+      for(int var10000 = var5 = arg3; var10000 < arg0.length / 4; var10000 = var5) {
+         int var10001 = var5;
+         int var10002 = arg0[arg2] & 255;
+         ++arg2;
+         var10002 <<= 24;
+         int var10003 = arg0[arg2] & 255;
+         ++arg2;
+         var10002 |= var10003 << 16;
+         var10003 = arg0[arg2] & 255;
+         ++arg2;
+         var10002 |= var10003 << 8;
+         var10003 = arg0[arg2] & 255;
+         ++arg2;
+         var10002 |= var10003;
+         ++var5;
+         arg1[var10001] = var10002;
+      }
+
+   }
+
+   private /* synthetic */ void spr_u3180__uFE3C_(int[] arg0, byte[] arg1, int arg2) {
         int n;
         int n2 = n = 0;
         while (n2 < arg0.length) {
@@ -34,199 +262,4 @@ implements sprff {
             n2 = ++n;
         }
     }
-
-    public void cfr_renamed_3393(byte[] arg0, int arg1, byte[] arg2, int arg3) {
-        int n;
-        int[] nArray = new int[8];
-        this.cfr_renamed_3570(arg0, nArray, arg1, 0);
-        int n2 = n = 0;
-        while (n2 < 64) {
-            int[] nArray2 = nArray;
-            int[] nArray3 = nArray;
-            int n3 = ((nArray2[4] >>> 6 | nArray[4] << -6) ^ (nArray[4] >>> 11 | nArray[4] << -11) ^ (nArray[4] >>> 25 | nArray[4] << -25)) + (nArray[4] & nArray[5] ^ ~nArray[4] & nArray[6]) + nArray[7] + cfr_renamed_3[n] + this.cfr_renamed_0[n];
-            nArray3[7] = nArray[6];
-            nArray[6] = nArray[5];
-            nArray2[5] = nArray[4];
-            nArray3[4] = nArray[3] + n3;
-            nArray2[3] = nArray[2];
-            nArray3[2] = nArray[1];
-            nArray2[1] = nArray[0];
-            nArray3[0] = n3 + ((nArray[0] >>> 2 | nArray[0] << -2) ^ (nArray[0] >>> 13 | nArray[0] << -13) ^ (nArray[0] >>> 22 | nArray[0] << -22)) + (nArray[0] & nArray[2] ^ nArray[0] & nArray[3] ^ nArray[2] & nArray[3]);
-            n2 = ++n;
-        }
-        this.cfr_renamed_3569(nArray, arg2, arg3);
-    }
-
-    @Override
-    public int cfr_renamed_3064(byte[] arg0, int arg1, byte[] arg2, int arg3) throws sprjkd, IllegalStateException {
-        if (this.cfr_renamed_0 == null) {
-            throw new IllegalStateException(sprwlb.cfr_renamed_9("\u001aT(_(P{\u001c'S=\u001c R H ]%U:Y-"));
-        }
-        if (arg1 + 32 > arg0.length) {
-            throw new sprjkd(sprnica.cfr_renamed_9("K\u0013R\bV]@\bD\u001bG\u000f\u0002\tM\u0012\u0002\u000eJ\u0012P\t"));
-        }
-        if (arg3 + 32 > arg2.length) {
-            throw new spreid(sprwlb.cfr_renamed_9("&I=L<Hi^<Z/Y;\u001c=S&\u001c:T&N="));
-        }
-        if (this.cfr_renamed_1) {
-            this.cfr_renamed_3393(arg0, arg1, arg2, arg3);
-        } else {
-            this.cfr_renamed_3396(arg0, arg1, arg2, arg3);
-        }
-        return 32;
-    }
-
-    @Override
-    public int cfr_renamed_1195() {
-        return 32;
-    }
-
-    public void cfr_renamed_2402(byte[] arg0) {
-        int n;
-        if (arg0.length == 0 || arg0.length > 64 || arg0.length < 16 || arg0.length % 8 != 0) {
-            throw new IllegalArgumentException(sprnica.cfr_renamed_9(".J\u001cA\u001cNO\u000f\u0016G\u0004\u0002\u0010W\u000eV]@\u0018\u0002L\u0014]\u000f]\u0014I\u0002\u001f[\tG\u000e\u0002\u001cL\u0019\u0002\u0010W\u0011V\u0014R\u0011G]M\u001b\u0002E"));
-        }
-        this.cfr_renamed_3570(arg0, this.cfr_renamed_0, 0, 0);
-        int n2 = n = 16;
-        while (n2 < 64) {
-            sprlkd sprlkd2 = this;
-            int n3 = n;
-            int n4 = ((sprlkd2.cfr_renamed_0[n - 2] >>> 17 | this.cfr_renamed_0[n3 - 2] << -17) ^ (this.cfr_renamed_0[n - 2] >>> 19 | this.cfr_renamed_0[n - 2] << -19) ^ this.cfr_renamed_0[n - 2] >>> 10) + this.cfr_renamed_0[n - 7] + ((this.cfr_renamed_0[n - 15] >>> 7 | this.cfr_renamed_0[n - 15] << -7) ^ (this.cfr_renamed_0[n - 15] >>> 18 | this.cfr_renamed_0[n - 15] << -18) ^ this.cfr_renamed_0[n - 15] >>> 3) + this.cfr_renamed_0[n - 16];
-            sprlkd2.cfr_renamed_0[n3] = n4;
-            n2 = ++n;
-        }
-    }
-
-    @Override
-    public String cfr_renamed_1315() {
-        return sprwlb.cfr_renamed_9("\u001aT(_(P{");
-    }
-
-    public sprlkd() {
-        sprlkd sprlkd2 = this;
-        sprlkd2.cfr_renamed_1 = false;
-        sprlkd2.cfr_renamed_0 = null;
-    }
-
-    private /* synthetic */ void cfr_renamed_3570(byte[] arg0, int[] arg1, int arg2, int arg3) {
-        int n;
-        int n2 = n = arg3;
-        while (n2 < arg0.length / 4) {
-            int n3 = arg0[arg2] & 0xFF;
-            int n4 = arg0[++arg2] & 0xFF;
-            int n5 = arg0[++arg2] & 0xFF;
-            int n6 = arg0[++arg2] & 0xFF;
-            ++arg2;
-            arg1[n++] = n3 << 24 | n4 << 16 | n5 << 8 | n6;
-            n2 = n;
-        }
-    }
-
-    static {
-        int[] nArray = new int[64];
-        nArray[0] = 1116352408;
-        nArray[1] = 1899447441;
-        nArray[2] = -1245643825;
-        nArray[3] = -373957723;
-        nArray[4] = 961987163;
-        nArray[5] = 1508970993;
-        nArray[6] = -1841331548;
-        nArray[7] = -1424204075;
-        nArray[8] = -670586216;
-        nArray[9] = 310598401;
-        nArray[10] = 607225278;
-        nArray[11] = 1426881987;
-        nArray[12] = 1925078388;
-        nArray[13] = -2132889090;
-        nArray[14] = -1680079193;
-        nArray[15] = -1046744716;
-        nArray[16] = -459576895;
-        nArray[17] = -272742522;
-        nArray[18] = 264347078;
-        nArray[19] = 604807628;
-        nArray[20] = 770255983;
-        nArray[21] = 1249150122;
-        nArray[22] = 1555081692;
-        nArray[23] = 1996064986;
-        nArray[24] = -1740746414;
-        nArray[25] = -1473132947;
-        nArray[26] = -1341970488;
-        nArray[27] = -1084653625;
-        nArray[28] = -958395405;
-        nArray[29] = -710438585;
-        nArray[30] = 113926993;
-        nArray[31] = 338241895;
-        nArray[32] = 666307205;
-        nArray[33] = 773529912;
-        nArray[34] = 1294757372;
-        nArray[35] = 1396182291;
-        nArray[36] = 1695183700;
-        nArray[37] = 1986661051;
-        nArray[38] = -2117940946;
-        nArray[39] = -1838011259;
-        nArray[40] = -1564481375;
-        nArray[41] = -1474664885;
-        nArray[42] = -1035236496;
-        nArray[43] = -949202525;
-        nArray[44] = -778901479;
-        nArray[45] = -694614492;
-        nArray[46] = -200395387;
-        nArray[47] = 275423344;
-        nArray[48] = 430227734;
-        nArray[49] = 506948616;
-        nArray[50] = 659060556;
-        nArray[51] = 883997877;
-        nArray[52] = 958139571;
-        nArray[53] = 1322822218;
-        nArray[54] = 1537002063;
-        nArray[55] = 1747873779;
-        nArray[56] = 1955562222;
-        nArray[57] = 2024104815;
-        nArray[58] = -2067236844;
-        nArray[59] = -1933114872;
-        nArray[60] = -1866530822;
-        nArray[61] = -1538233109;
-        nArray[62] = -1090935817;
-        nArray[63] = -965641998;
-        cfr_renamed_3 = nArray;
-    }
-
-    @Override
-    public void cfr_renamed_1217(boolean arg0, sprt arg1) throws IllegalArgumentException {
-        if (!(arg1 instanceof sprnld)) {
-            throw new IllegalArgumentException(sprnica.cfr_renamed_9("M\u0013N\u0004\u0002\u000eK\u0010R\u0011G]i\u0018[-C\u000fC\u0010G\tG\u000f\u0002\u0018Z\rG\u001eV\u0018FS"));
-        }
-        sprlkd sprlkd2 = this;
-        sprlkd2.cfr_renamed_1 = arg0;
-        sprlkd2.cfr_renamed_0 = new int[64];
-        this.cfr_renamed_2402(((sprnld)arg1).cfr_renamed_1521());
-    }
-
-    @Override
-    public void cfr_renamed_41() {
-    }
-
-    public void cfr_renamed_3396(byte[] arg0, int arg1, byte[] arg2, int arg3) {
-        int n;
-        int[] nArray = new int[8];
-        this.cfr_renamed_3570(arg0, nArray, arg1, 0);
-        int n2 = n = 63;
-        while (n2 > -1) {
-            int[] nArray2 = nArray;
-            int[] nArray3 = nArray;
-            int n3 = nArray2[0] - ((nArray[1] >>> 2 | nArray[1] << -2) ^ (nArray[1] >>> 13 | nArray[1] << -13) ^ (nArray[1] >>> 22 | nArray[1] << -22)) - (nArray[1] & nArray[2] ^ nArray[1] & nArray[3] ^ nArray[2] & nArray[3]);
-            nArray3[0] = nArray[1];
-            nArray[1] = nArray[2];
-            nArray2[2] = nArray[3];
-            nArray3[3] = nArray[4] - n3;
-            nArray2[4] = nArray[5];
-            nArray3[5] = nArray[6];
-            nArray2[6] = nArray[7];
-            int n4 = n3 - cfr_renamed_3[n] - this.cfr_renamed_0[n] - ((nArray[4] >>> 6 | nArray[4] << -6) ^ (nArray[4] >>> 11 | nArray[4] << -11) ^ (nArray[4] >>> 25 | nArray[4] << -25)) - (nArray[4] & nArray[5] ^ ~nArray[4] & nArray[6]);
-            nArray3[7] = n4;
-            n2 = --n;
-        }
-        this.cfr_renamed_3569(nArray, arg2, arg3);
-    }
 }
-

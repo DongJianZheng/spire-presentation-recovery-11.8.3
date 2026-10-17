@@ -1,48 +1,57 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprwff;
-
 public abstract class sprcye {
-    public int cfr_renamed_4;
+   public int spr_u2031_;
 
-    public abstract boolean equals(Object var1);
+   @Override
+   public abstract boolean equals(Object object);
 
-    public abstract boolean cfr_renamed_805();
+   public abstract boolean spr_u21AE_/* $VF was: spr↮ */();
 
-    public abstract byte[] cfr_renamed_91();
+   public abstract byte[] spr_u2018_/* $VF was: spr‘ */();
 
-    public abstract int hashCode();
+   @Override
+   public abstract int hashCode();
 
-    public static String cfr_renamed_9(String s) {
-        int n = s.length();
-        int n2 = n - 1;
-        char[] cArray = new char[n];
-        int n3 = (2 ^ 5) << 4 ^ 5;
-        int cfr_ignored_0 = 2 << 3 ^ 2;
-        int n4 = n2;
-        int n5 = 5 << 4 ^ (3 ^ 5) << 1;
-        while (n4 >= 0) {
-            int n6 = n2--;
-            cArray[n6] = (char)(s.charAt(n6) ^ n5);
-            if (n2 < 0) break;
-            int n7 = n2--;
-            cArray[n7] = (char)(s.charAt(n7) ^ n3);
-            n4 = n2;
-        }
-        return new String(cArray);
-    }
+   public static String spr_u2156__u201C_/* $VF was: spr⅖“ */(String s) {
+      int k1 = 5 << 4 ^ (3 ^ 5) << 1;
+      int l1 = 2 << 3 ^ 2;
+      int i2 = (2 ^ 5) << 4 ^ 5;
+      int j2 = s.length();
+      char[] achar1 = new char[j2];
+      boolean flag = true;
+      int j;
+      int i1 = j = j2 - 1;
+      char[] achar = achar1;
+      int k = i2;
+      int l = i1;
+      int i = k1;
 
-    public abstract String toString();
+      while (l >= 0) {
+         l1 = j;
+         int j1 = s.charAt(j);
+         j--;
+         achar[l1] = (char)(j1 ^ i);
+         if (j < 0) {
+            break;
+         }
 
-    public abstract sprcye cfr_renamed_5467(sprwff var1);
+         j1 = j--;
+         achar[j1] = (char)(s.charAt(j1) ^ k);
+         l = j;
+      }
 
-    public abstract sprcye cfr_renamed_5468(sprcye var1);
+      return new String(achar);
+   }
 
-    public final int cfr_renamed_806() {
-        return this.cfr_renamed_4;
-    }
+   @Override
+   public abstract String toString();
+
+   public abstract sprcye spr_u3180__u222D_/* $VF was: sprㆀ∭ */(sprwff sprwff);
+
+   public abstract sprcye spr_u2030__u222E_/* $VF was: spr‰∮ */(sprcye sprcye);
+
+   public final int spr_u2031__u2013_/* $VF was: spr‱– */() {
+      return this.spr_u2031_;
+   }
 }
-

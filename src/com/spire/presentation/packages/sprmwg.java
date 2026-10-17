@@ -1,123 +1,102 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprar;
-import com.spire.presentation.packages.sprghm;
-import com.spire.presentation.packages.sprifm;
-import com.spire.presentation.packages.sprkhi;
-import com.spire.presentation.packages.sprnnp;
-import com.spire.presentation.packages.sprrk;
-import com.spire.presentation.packages.sprrr;
-import com.spire.presentation.packages.sprrul;
-import com.spire.presentation.packages.sprtqg;
-import com.spire.presentation.packages.sprwcm;
-import com.spire.presentation.packages.sprwhm;
-import com.spire.presentation.packages.sprwmr;
-import com.spire.presentation.packages.sprxil;
 import java.io.IOException;
 import java.security.MessageDigest;
 import java.security.NoSuchAlgorithmException;
 import java.security.NoSuchProviderException;
 import java.security.Provider;
 
-public class sprmwg
-implements sprrk {
-    private final sprrr cfr_renamed_4;
+public class sprmwg implements sprrk {
+   private final sprrr spr_u2031_;
 
-    public sprmwg cfr_renamed_1498(Provider arg0) {
-        return new sprmwg(new sprkhi(arg0));
-    }
+   private sprmwg(sprrr digest) { this.spr_u2031_ = digest; }
 
-    public sprmwg cfr_renamed_1499(String arg0) {
-        return new sprmwg(new sprxil(arg0));
-    }
 
-    private /* synthetic */ sprmwg(sprrr sprrr2) {
-        this.cfr_renamed_4 = sprrr2;
-    }
+   public sprmwg spr_u3180__u2042_/* $VF was: sprㆀ⁂ */(Provider provider) {
+      return new sprmwg(new sprkhi(provider));
+   }
 
-    /*
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    @Override
-    public byte[] cfr_renamed_7812(sprifm arg0) throws sprtqg {
-        sprifm sprifm2 = arg0;
-        sprar sprar2 = sprifm2.cfr_renamed_1521();
-        if (sprifm2.cfr_renamed_3() <= 3) {
-            sprwcm sprwcm2 = (sprwcm)sprar2;
-            try {
-                MessageDigest messageDigest = this.cfr_renamed_4.cfr_renamed_7438("MD5");
-                byte[] byArray = new sprghm(sprwcm2.cfr_renamed_2295()).cfr_renamed_91();
-                messageDigest.update(byArray, 2, byArray.length - 2);
-                byArray = new sprghm(sprwcm2.cfr_renamed_2296()).cfr_renamed_91();
-                messageDigest.update(byArray, 2, byArray.length - 2);
-                return messageDigest.digest();
-            }
-            catch (NoSuchAlgorithmException noSuchAlgorithmException) {
-                throw new sprtqg(sprnnp.cfr_renamed_9("=)0o*h8!0,~\u0005\u001a}"), noSuchAlgorithmException);
-            }
-            catch (NoSuchProviderException noSuchProviderException) {
-                throw new sprtqg(sprwmr.cfr_renamed_9("\u0005f\b \u0012'\u0000n\bcFJ\"2"), noSuchProviderException);
-            }
-            catch (IOException iOException) {
-                throw new sprtqg(new StringBuilder().insert(0, sprnnp.cfr_renamed_9("+?&y<~-0+1,;h5-'h='381&;&*;dh")).append(iOException.getMessage()).toString(), iOException);
-            }
-        }
-        if (arg0.cfr_renamed_3() == 4) {
-            try {
-                MessageDigest messageDigest;
-                byte[] byArray = arg0.cfr_renamed_7661();
-                MessageDigest messageDigest2 = messageDigest = this.cfr_renamed_4.cfr_renamed_7438("SHA1");
-                messageDigest2.update((byte)-103);
-                messageDigest2.update((byte)(byArray.length >> 8));
-                messageDigest.update((byte)byArray.length);
-                MessageDigest messageDigest3 = messageDigest;
-                messageDigest3.update(byArray);
-                return messageDigest3.digest();
-            }
-            catch (NoSuchAlgorithmException noSuchAlgorithmException) {
-                throw new sprtqg(sprwmr.cfr_renamed_9("d\u0007iAsFa\u000fi\u0002'5O'6"), noSuchAlgorithmException);
-            }
-            catch (NoSuchProviderException noSuchProviderException) {
-                throw new sprtqg(sprnnp.cfr_renamed_9("+?&y<~.7&:h\r\u0000\u001fy"), noSuchProviderException);
-            }
-            catch (IOException iOException) {
-                throw new sprtqg(new StringBuilder().insert(0, sprwmr.cfr_renamed_9("d\u0007iAsFb\bd\tc\u0003'\rb\u001f'\u0005h\u000bw\ti\u0003i\u0012t\\'")).append(iOException.getMessage()).toString(), iOException);
-            }
-        }
-        if (arg0.cfr_renamed_3() != 6) {
-            throw new sprwhm(new StringBuilder().insert(0, sprwmr.cfr_renamed_9("R\bt\u0013w\u0016h\u0014s\u0003cFW!WFl\u0003~Fq\u0003u\u0015n\ti\\'")).append(arg0.cfr_renamed_3()).toString());
-        }
-        try {
-            MessageDigest messageDigest;
-            byte[] byArray = arg0.cfr_renamed_7661();
-            MessageDigest messageDigest4 = messageDigest = this.cfr_renamed_4.cfr_renamed_7438("SHA256");
-            messageDigest4.update((byte)-101);
-            messageDigest4.update((byte)(byArray.length >> 24));
-            messageDigest.update((byte)(byArray.length >> 16));
-            messageDigest.update((byte)(byArray.length >> 8));
-            messageDigest.update((byte)byArray.length);
-            MessageDigest messageDigest5 = messageDigest;
-            messageDigest5.update(byArray);
-            return messageDigest5.digest();
-        }
-        catch (NoSuchAlgorithmException noSuchAlgorithmException) {
-            throw new sprtqg(sprnnp.cfr_renamed_9("+?&y<~.7&:h\r\u0000\u001fzk~"), noSuchAlgorithmException);
-        }
-        catch (NoSuchProviderException noSuchProviderException) {
-            throw new sprtqg(sprwmr.cfr_renamed_9("d\u0007iAsFa\u000fi\u0002'5O'5S1"), noSuchProviderException);
-        }
-        catch (IOException iOException) {
-            throw new sprtqg(new StringBuilder().insert(0, sprnnp.cfr_renamed_9("+?&y<~-0+1,;h5-'h='381&;&*;dh")).append(iOException.getMessage()).toString(), iOException);
-        }
-    }
+   public sprmwg spr_u253B__u2042_/* $VF was: spr┻⁂ */(String s) {
+      return new sprmwg(new sprxil(s));
+   }
 
-    public sprmwg() {
-        this(new sprrul());
-    }
+   @Override
+   public byte[] spr_u257E__u2013_/* $VF was: spr╾– */(sprifm sprifm) throws sprtqg {
+      sprar sprar = sprifm.spr_u2447_/* $VF was: spr⑇ */();
+      if (sprifm.spr_u201D_/* $VF was: spr” */() <= 3) {
+         sprwcm sprwcm = (sprwcm)sprar;
+
+         try {
+            MessageDigest messagedigest2 = this.spr_u2031_.spr_u25A8__u2013_/* $VF was: spr▨– */("MD5");
+            byte[] abyte1 = new sprghm(sprwcm.spr_u2542__uFE3B_/* $VF was: spr╂︻ */()).spr_u2018_/* $VF was: spr‘ */();
+            messagedigest2.update(abyte1, 2, abyte1.length - 2);
+            abyte1 = new sprghm(sprwcm.spr_u2157__uFE34_/* $VF was: spr⅗︴ */()).spr_u2018_/* $VF was: spr‘ */();
+            messagedigest2.update(abyte1, 2, abyte1.length - 2);
+            return messagedigest2.digest();
+         } catch (NoSuchAlgorithmException nosuchalgorithmexception) {
+            throw new sprtqg(sprnnp.spr_u2156__u201C_/* $VF was: spr⅖“ */("=)0o*h8!0,~\u0005\u001a}"), nosuchalgorithmexception);
+         } catch (NoSuchProviderException nosuchproviderexception) {
+            throw new sprtqg(sprwmr.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u0005f\b \u0012'\u0000n\bcFJ\"2"), nosuchproviderexception);
+         } catch (IOException ioexception) {
+            throw new sprtqg(
+               new StringBuilder().insert(0, sprnnp.spr_u2156__u201C_/* $VF was: spr⅖“ */("+?&y<~-0+1,;h5-'h='381&;&*;dh")).append(ioexception.getMessage()).toString(),
+               ioexception
+            );
+         }
+      } else if (sprifm.spr_u201D_/* $VF was: spr” */() == 4) {
+         try {
+            byte[] abyte2 = sprifm.spr_uFE3B__u2500_/* $VF was: spr︻─ */();
+            MessageDigest messagedigest1 = this.spr_u2031_.spr_u25A8__u2013_/* $VF was: spr▨– */("SHA1");
+            messagedigest1.update((byte)-103);
+            messagedigest1.update((byte)(abyte2.length >> 8));
+            messagedigest1.update((byte)abyte2.length);
+            messagedigest1.update(abyte2);
+            return messagedigest1.digest();
+         } catch (NoSuchAlgorithmException nosuchalgorithmexception1) {
+            throw new sprtqg(sprwmr.spr_u2156__u201C_/* $VF was: spr⅖“ */("d\u0007iAsFa\u000fi\u0002'5O'6"), nosuchalgorithmexception1);
+         } catch (NoSuchProviderException nosuchproviderexception1) {
+            throw new sprtqg(sprnnp.spr_u2156__u201C_/* $VF was: spr⅖“ */("+?&y<~.7&:h\r\u0000\u001fy"), nosuchproviderexception1);
+         } catch (IOException ioexception1) {
+            throw new sprtqg(
+               new StringBuilder()
+                  .insert(0, sprwmr.spr_u2156__u201C_/* $VF was: spr⅖“ */("d\u0007iAsFb\bd\tc\u0003'\rb\u001f'\u0005h\u000bw\ti\u0003i\u0012t\\'"))
+                  .append(ioexception1.getMessage())
+                  .toString(),
+               ioexception1
+            );
+         }
+      } else if (sprifm.spr_u201D_/* $VF was: spr” */() == 6) {
+         try {
+            byte[] abyte = sprifm.spr_uFE3B__u2500_/* $VF was: spr︻─ */();
+            MessageDigest messagedigest = this.spr_u2031_.spr_u25A8__u2013_/* $VF was: spr▨– */("SHA256");
+            messagedigest.update((byte)-101);
+            messagedigest.update((byte)(abyte.length >> 24));
+            messagedigest.update((byte)(abyte.length >> 16));
+            messagedigest.update((byte)(abyte.length >> 8));
+            messagedigest.update((byte)abyte.length);
+            messagedigest.update(abyte);
+            return messagedigest.digest();
+         } catch (NoSuchAlgorithmException nosuchalgorithmexception2) {
+            throw new sprtqg(sprnnp.spr_u2156__u201C_/* $VF was: spr⅖“ */("+?&y<~.7&:h\r\u0000\u001fzk~"), nosuchalgorithmexception2);
+         } catch (NoSuchProviderException nosuchproviderexception2) {
+            throw new sprtqg(sprwmr.spr_u2156__u201C_/* $VF was: spr⅖“ */("d\u0007iAsFa\u000fi\u0002'5O'5S1"), nosuchproviderexception2);
+         } catch (IOException ioexception2) {
+            throw new sprtqg(
+               new StringBuilder().insert(0, sprnnp.spr_u2156__u201C_/* $VF was: spr⅖“ */("+?&y<~-0+1,;h5-'h='381&;&*;dh")).append(ioexception2.getMessage()).toString(),
+               ioexception2
+            );
+         }
+      } else {
+         throw new sprwhm(
+            new StringBuilder()
+               .insert(0, sprwmr.spr_u2156__u201C_/* $VF was: spr⅖“ */("R\bt\u0013w\u0016h\u0014s\u0003cFW!WFl\u0003~Fq\u0003u\u0015n\ti\\'"))
+               .append(sprifm.spr_u201D_/* $VF was: spr” */())
+               .toString()
+         );
+      }
+   }
+
+   public sprmwg() {
+      this(new sprrul());
+   }
 }
-

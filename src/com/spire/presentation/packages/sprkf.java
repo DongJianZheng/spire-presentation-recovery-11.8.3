@@ -1,11 +1,6 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprcge;
-
+/** @deprecated */
 public interface sprkf {
-    public boolean cfr_renamed_3094(sprcge[] var1);
+   boolean spr_u254B__uFEFF__u2014_/* $VF was: spr╋﻿— */(sprcge[] asprcge);
 }
-

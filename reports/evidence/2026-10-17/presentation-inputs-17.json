@@ -1,0 +1,109 @@
+{
+  "status": "PASS_BOUNDED_INPUT_ROUNDTRIP",
+  "sourceRun": "full-flow-r3549+context-runtime-r3511",
+  "rows": [
+    {
+      "format": "PPT",
+      "exit": 0,
+      "timeout": false,
+      "seconds": 19.571
+    },
+    {
+      "format": "PPTX_2007",
+      "exit": 0,
+      "timeout": false,
+      "seconds": 34.214
+    },
+    {
+      "format": "PPTX_2010",
+      "exit": 0,
+      "timeout": false,
+      "seconds": 29.87
+    },
+    {
+      "format": "PPTX_2013",
+      "exit": 0,
+      "timeout": false,
+      "seconds": 27.091
+    },
+    {
+      "format": "PPSX_2007",
+      "exit": 0,
+      "timeout": false,
+      "seconds": 23.1
+    },
+    {
+      "format": "PPSX_2010",
+      "exit": 0,
+      "timeout": false,
+      "seconds": 25.513
+    },
+    {
+      "format": "PPSX_2013",
+      "exit": 0,
+      "timeout": false,
+      "seconds": 26.168
+    },
+    {
+      "format": "PPS",
+      "exit": 0,
+      "timeout": false,
+      "seconds": 11.661
+    },
+    {
+      "format": "ODP",
+      "exit": 0,
+      "timeout": false,
+      "seconds": 11.557
+    },
+    {
+      "format": "POTX",
+      "exit": 0,
+      "timeout": false,
+      "seconds": 14.531
+    },
+    {
+      "format": "PPTX_2016",
+      "exit": 0,
+      "timeout": false,
+      "seconds": 10.395
+    },
+    {
+      "format": "PPTX_2019",
+      "exit": 0,
+      "timeout": false,
+      "seconds": 11.928
+    },
+    {
+      "format": "PPSX_2016",
+      "exit": 0,
+      "timeout": false,
+      "seconds": 13.153
+    },
+    {
+      "format": "DPS",
+      "exit": 0,
+      "timeout": false,
+      "seconds": 9.478
+    },
+    {
+      "format": "DPT",
+      "exit": 0,
+      "timeout": false,
+      "seconds": 8.788
+    },
+    {
+      "format": "PPTM",
+      "exit": 0,
+      "timeout": false,
+      "seconds": 11.764
+    },
+    {
+      "format": "PPSX_2019",
+      "exit": 0,
+      "timeout": false,
+      "seconds": 11.211
+    }
+  ],
+  "scope": "17rich presentation input routes;3visiblepages withgroupedshapes,gradient,transparentPNG,table,columnchart;original sameinput vs source plus sourceoutputreopen,exact shape/text/hidden and320x240ARGB"
+}

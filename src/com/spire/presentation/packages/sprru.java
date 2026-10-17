@@ -1,50 +1,40 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprer;
-import com.spire.presentation.packages.sprtea;
-import com.spire.presentation.packages.sprtx;
-import com.spire.presentation.packages.sprvp;
-
 @sprtea
-public interface sprru
-extends sprer {
-    public void cfr_renamed_12608(float var1, float var2);
+public interface sprru extends sprer {
+   void spr_u2243__u00A9_/* $VF was: spr≃© */(float f, float f1);
 
-    public int cfr_renamed_12609();
+   int spr_u21C7__u00AC_/* $VF was: spr⇇¬ */();
 
-    public sprtx cfr_renamed_8505();
+   sprtx spr_u2122__u2013_/* $VF was: spr™– */();
 
-    public float cfr_renamed_12620();
+   float spr_u2520__u2013_/* $VF was: spr┠– */();
 
-    public void cfr_renamed_12611(float var1, float var2, float var3, float var4, float var5, float var6);
+   void spr_u2506__u2013_/* $VF was: spr┆– */(float f, float f1, float f2, float f3, float f4, float f5);
 
-    public void cfr_renamed_12591(int var1);
+   void spr_u222D__u2013_/* $VF was: spr∭– */(int i);
 
-    public void cfr_renamed_12622(float var1, float var2);
+   void spr_u250F__u2013_/* $VF was: spr┏– */(float f, float f1);
 
-    public void cfr_renamed_2637();
+   void spr_u222C__uFEFF__u2014_/* $VF was: spr∬﻿— */();
 
-    public void cfr_renamed_12610(float var1, float var2, float var3, float var4);
+   void spr_u2544__u2013_/* $VF was: spr╄– */(float f, float f1, float f2, float f3);
 
-    public void cfr_renamed_12587(sprvp var1);
+   void spr_u2339__u2013_/* $VF was: spr⌹– */(sprvp sprvp);
 
-    public sprru cfr_renamed_12099();
+   sprru spr_u322E__u20DE__u2013_/* $VF was: spr㈮⃞– */();
 
-    public boolean cfr_renamed_29();
+   boolean spr_u250A__u2013_/* $VF was: spr┊– */();
 
-    public boolean cfr_renamed_12626();
+   boolean spr_u2102__u2013_/* $VF was: sprℂ– */();
 
-    public void cfr_renamed_12623(float var1, float var2, float var3, float var4);
+   void spr_u2515__u2013_/* $VF was: spr┕– */(float f, float f1, float f2, float f3);
 
-    public boolean cfr_renamed_12627(float var1, float var2);
+   boolean spr_u3020__u2013_/* $VF was: spr〠– */(float f, float f1);
 
-    public void cfr_renamed_12607(float var1, float var2, float var3, float var4);
+   void spr_uFE3C__u00AC_/* $VF was: spr︼¬ */(float f, float f1, float f2, float f3);
 
-    public void cfr_renamed_12621(sprru var1);
+   void spr_u222F__u2013_/* $VF was: spr∯– */(sprru sprru);
 
-    public float cfr_renamed_12619();
+   float spr_u251C__u2013_/* $VF was: spr├– */();
 }
-

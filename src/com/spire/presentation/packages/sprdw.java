@@ -1,34 +1,26 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
-
-import com.spire.presentation.packages.spreu;
-import com.spire.presentation.packages.sprpq;
-import com.spire.presentation.packages.sprtea;
 
 @sprtea
 public interface sprdw {
-    public boolean cfr_renamed_16741(sprpq var1, spreu var2);
+   boolean spr_u2013__u00A9_/* $VF was: spr–© */(sprpq sprpq, spreu spreu);
 
-    public void cfr_renamed_16750(double var1);
+   void spr_u203C__u00A9_/* $VF was: spr‼© */(double d0);
 
-    public double cfr_renamed_1452();
+   double spr_u2525__uFEFF__u2014_/* $VF was: spr┥﻿— */();
 
-    public double cfr_renamed_1942();
+   double spr_u222B__u00AC_/* $VF was: spr∫¬ */();
 
-    public void cfr_renamed_16742(sprpq var1, spreu var2);
+   void spr_u2513__u00AC_/* $VF was: spr┓¬ */(sprpq sprpq, spreu spreu);
 
-    public void cfr_renamed_16751(double var1);
+   void spr_u233A__u00A9_/* $VF was: spr⌺© */(double d0);
 
-    public double cfr_renamed_1980();
+   double spr_u2546__uFEFF__u2014_/* $VF was: spr╆﻿— */();
 
-    public double cfr_renamed_12495();
+   double spr_u232E__u2013_/* $VF was: spr⌮– */();
 
-    public void cfr_renamed_16747(double var1);
+   void spr_u250D__u00AC_/* $VF was: spr┍¬ */(double d0);
 
-    public void cfr_renamed_16749(double var1);
+   void spr_u2516__u00AC_/* $VF was: spr┖¬ */(double d0);
 
-    public void cfr_renamed_16738(double var1);
+   void spr_u2327__u00A9_/* $VF was: spr⌧© */(double d0);
 }
-

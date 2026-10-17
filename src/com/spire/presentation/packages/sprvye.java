@@ -1,68 +1,67 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
 import com.spire.presentation.data.table.DataColumn;
-import com.spire.presentation.packages.sprden;
-import com.spire.presentation.packages.sprjvm;
-import com.spire.presentation.packages.sprlyl;
-import com.spire.presentation.packages.sprqp;
-import com.spire.presentation.packages.sprxll;
 import java.io.IOException;
 import java.io.InputStream;
 
 public class sprvye {
-    public InputStream cfr_renamed_3;
-    public sprjvm cfr_renamed_4;
+   public InputStream spr_u201D_;
+   public sprjvm spr_u2031_;
 
-    /*
-     * WARNING - void declaration
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    public sprvye(InputStream inputStream) throws sprlyl {
-        this.cfr_renamed_3 = inputStream;
-        try {
-            void arg0;
-            sprden sprden2 = new sprden((InputStream)arg0);
-            sprqp sprqp2 = (sprqp)sprden2.cfr_renamed_24();
-            if (sprqp2 == null) {
-                throw new sprlyl(DataColumn.cfr_renamed_9("<\u001eR\u0012\u001d\u001f\u0006\u0014\u001c\u0005R\u0017\u001d\u0004\u001c\u0015\\"));
-            }
-            this.cfr_renamed_4 = new sprjvm(sprqp2);
-            return;
-        }
-        catch (IOException iOException) {
-            throw new sprlyl(sprxll.cfr_renamed_9("\u001d\u001f\u0011(75$$=?:p&554=>3p7?:$1> ~"), iOException);
-        }
-        catch (ClassCastException classCastException) {
-            throw new sprlyl(DataColumn.cfr_renamed_9("$\u001c\u0014\n\u0001\u0017\u0012\u0006\u0014\u0016Q\u001d\u0013\u0018\u0014\u0011\u0005R\u0003\u0017\u0010\u0016\u0018\u001c\u0016R\u0012\u001d\u001f\u0006\u0014\u001c\u0005\\"), classCastException);
-        }
-    }
+   public sprvye(InputStream inputstream) throws sprlyl {
+      this.spr_u201D_ = inputstream;
 
-    public static String cfr_renamed_9(String s) {
-        int n = s.length();
-        int n2 = n - 1;
-        char[] cArray = new char[n];
-        int n3 = (3 ^ 5) << 4 ^ (3 << 2 ^ 1);
-        int cfr_ignored_0 = (3 ^ 5) << 4 ^ (2 ^ 5);
-        int n4 = n2;
-        int n5 = (2 ^ 5) << 4 ^ (3 << 2 ^ 1);
-        while (n4 >= 0) {
-            int n6 = n2--;
-            cArray[n6] = (char)(s.charAt(n6) ^ n5);
-            if (n2 < 0) break;
-            int n7 = n2--;
-            cArray[n7] = (char)(s.charAt(n7) ^ n3);
-            n4 = n2;
-        }
-        return new String(cArray);
-    }
+      try {
+         sprqp sprqp;
+         if ((sprqp = (sprqp)new sprden(inputstream).spr_u2500__uFEFF__u2014_/* $VF was: spr─﻿— */()) == null) {
+            throw new sprlyl(DataColumn.spr_u2156__u201C_/* $VF was: spr⅖“ */("<\u001eR\u0012\u001d\u001f\u0006\u0014\u001c\u0005R\u0017\u001d\u0004\u001c\u0015\\"));
+         }
 
-    public void cfr_renamed_2637() throws IOException {
-        this.cfr_renamed_3.close();
-    }
+         this.spr_u2031_ = new sprjvm(sprqp);
+      } catch (IOException ioexception) {
+         throw new sprlyl(sprxll.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u001d\u001f\u0011(75$$=?:p&554=>3p7?:$1> ~"), ioexception);
+      } catch (ClassCastException classcastexception) {
+         throw new sprlyl(
+            DataColumn.spr_u2156__u201C_/* $VF was: spr⅖“ */(
+               "$\u001c\u0014\n\u0001\u0017\u0012\u0006\u0014\u0016Q\u001d\u0013\u0018\u0014\u0011\u0005R\u0003\u0017\u0010\u0016\u0018\u001c\u0016R\u0012\u001d\u001f\u0006\u0014\u001c\u0005\\"
+            ),
+            classcastexception
+         );
+      }
+   }
+
+   public static String spr_u2156__u201C_/* $VF was: spr⅖“ */(String s) {
+      int k1 = (2 ^ 5) << 4 ^ 3 << 2 ^ 1;
+      int l1 = (3 ^ 5) << 4 ^ 2 ^ 5;
+      int i2 = (3 ^ 5) << 4 ^ 3 << 2 ^ 1;
+      int j2 = s.length();
+      char[] achar1 = new char[j2];
+      boolean flag = true;
+      int j;
+      int i1 = j = j2 - 1;
+      char[] achar = achar1;
+      int k = i2;
+      int l = i1;
+      int i = k1;
+
+      while (l >= 0) {
+         l1 = j;
+         int j1 = s.charAt(j);
+         j--;
+         achar[l1] = (char)(j1 ^ i);
+         if (j < 0) {
+            break;
+         }
+
+         j1 = j--;
+         achar[j1] = (char)(s.charAt(j1) ^ k);
+         l = j;
+      }
+
+      return new String(achar);
+   }
+
+   public void spr_u222C__uFEFF__u2014_/* $VF was: spr∬﻿— */() throws IOException {
+      this.spr_u201D_.close();
+   }
 }
-

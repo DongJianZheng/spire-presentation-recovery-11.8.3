@@ -1,44 +1,38 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprale;
-import com.spire.presentation.packages.sprhd;
-import com.spire.presentation.packages.sprine;
-import com.spire.presentation.packages.sprrai;
-import com.spire.presentation.packages.sprsvh;
-import com.spire.presentation.packages.sprtaz;
-import com.spire.presentation.packages.sprxi;
-import com.spire.presentation.packages.spryue;
 import java.util.Collection;
 import java.util.Collections;
 import java.util.HashSet;
 
-public class sprxth
-extends sprsvh {
-    private sprale cfr_renamed_4;
+public class sprxth extends sprsvh {
+   private sprale spr_u2031_;
 
-    @Override
-    public Collection cfr_renamed_5028(sprhd arg0) throws sprine {
-        if (!(arg0 instanceof spryue)) {
-            return Collections.EMPTY_SET;
-        }
-        spryue spryue2 = (spryue)arg0;
-        HashSet hashSet = new HashSet();
-        boolean bl = hashSet.addAll(this.cfr_renamed_4.cfr_renamed_5046(spryue2));
-        HashSet hashSet2 = hashSet;
-        hashSet.addAll(this.cfr_renamed_4.cfr_renamed_5050(spryue2));
-        hashSet2.addAll(this.cfr_renamed_4.cfr_renamed_5059(spryue2));
-        return hashSet2;
-    }
+   @Override
+   public Collection spr_u257A__u233B_/* $VF was: spr╺⌻ */(sprhd sprhd) throws sprine {
+      if (!(sprhd instanceof spryue)) {
+         return Collections.EMPTY_SET;
+      }
 
-    @Override
-    public void cfr_renamed_5027(sprxi arg0) {
-        if (!(arg0 instanceof sprrai)) {
-            throw new IllegalArgumentException(new StringBuilder().insert(0, sprtaz.cfr_renamed_9("sdS~SkVc@kNcUd\u001az[x[g_~_xI*W\u007fI~\u001ah_*[d\u001acTyNkTi_*Ul\u001a")).append(sprrai.class.getName()).append(".").toString());
-        }
-        this.cfr_renamed_4 = new sprale((sprrai)arg0);
-    }
+      spryue spryue = (spryue)sprhd;
+      HashSet hashset;
+      (hashset = new HashSet()).addAll(this.spr_u2031_.spr_u2580__u222C_/* $VF was: spr▀∬ */(spryue));
+      hashset.addAll(this.spr_u2031_.spr_u21C7__u222C_/* $VF was: spr⇇∬ */(spryue));
+      hashset.addAll(this.spr_u2031_.spr_u2591__u222C_/* $VF was: spr░∬ */(spryue));
+      return hashset;
+   }
+
+   @Override
+   public void spr_u253A__u233C_/* $VF was: spr┺⌼ */(sprxi sprxi) {
+      if (!(sprxi instanceof sprrai)) {
+         throw new IllegalArgumentException(
+            new StringBuilder()
+               .insert(0, sprtaz.spr_u2156__u201C_/* $VF was: spr⅖“ */("sdS~SkVc@kNcUd\u001az[x[g_~_xI*W\u007fI~\u001ah_*[d\u001acTyNkTi_*Ul\u001a"))
+               .append(sprrai.class.getName())
+               .append(".")
+               .toString()
+         );
+      }
+
+      this.spr_u2031_ = new sprale((sprrai)sprxi);
+   }
 }
-

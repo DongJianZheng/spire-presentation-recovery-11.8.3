@@ -1,53 +1,40 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprnn;
-import com.spire.presentation.packages.sprqwg;
 import java.security.PrivateKey;
 import java.security.PublicKey;
 import java.security.spec.KeySpec;
 
-public class sprarh
-implements KeySpec,
-sprnn {
-    private PublicKey cfr_renamed_3;
-    private PrivateKey cfr_renamed_4;
+public class sprarh implements KeySpec, sprnn {
+   private PublicKey spr_u201D_;
+   private PrivateKey spr_u2031_;
 
-    @Override
-    public String getAlgorithm() {
-        return sprqwg.cfr_renamed_9("\u001eW\u0004");
-    }
+   @Override
+   public String getAlgorithm() {
+      return sprqwg.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u001eW\u0004");
+   }
 
-    @Override
-    public PublicKey cfr_renamed_1224() {
-        return this.cfr_renamed_3;
-    }
+   @Override
+   public PublicKey spr_u2155_/* $VF was: spr⅕ */() {
+      return this.spr_u201D_;
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprarh(PrivateKey privateKey, PublicKey publicKey) {
-        void arg0;
-        sprarh sprarh2 = this;
-        sprarh2.cfr_renamed_4 = arg0;
-        sprarh2.cfr_renamed_3 = publicKey;
-    }
+   public sprarh(PrivateKey privatekey, PublicKey publickey) {
+      this.spr_u2031_ = privatekey;
+      this.spr_u201D_ = publickey;
+   }
 
-    @Override
-    public String getFormat() {
-        return null;
-    }
+   @Override
+   public String getFormat() {
+      return null;
+   }
 
-    @Override
-    public PrivateKey cfr_renamed_1225() {
-        return this.cfr_renamed_4;
-    }
+   @Override
+   public PrivateKey spr_u252B_/* $VF was: spr┫ */() {
+      return this.spr_u2031_;
+   }
 
-    @Override
-    public byte[] getEncoded() {
-        return null;
-    }
+   @Override
+   public byte[] getEncoded() {
+      return null;
+   }
 }
-

@@ -1,46 +1,32 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
-
-import com.spire.presentation.packages.sprlfo;
-import com.spire.presentation.packages.sprtea;
-import com.spire.presentation.packages.sprteo;
 
 @sprtea
 public class sprlho {
-    private sprteo cfr_renamed_2;
-    private sprlfo cfr_renamed_3;
-    private int cfr_renamed_4;
+   private sprteo spr_u203C_;
+   private sprlfo spr_u201D_;
+   private int spr_u2031_;
 
-    public int cfr_renamed_16719() {
-        return this.cfr_renamed_4;
-    }
+   public int spr_u2157__u2514_/* $VF was: spr⅗└ */() {
+      return this.spr_u2031_;
+   }
 
-    public sprlfo cfr_renamed_16353() {
-        return this.cfr_renamed_3;
-    }
+   public sprlfo spr_u2446__u2514_/* $VF was: spr⑆└ */() {
+      return this.spr_u201D_;
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprlho(sprlfo sprlfo2, sprteo sprteo2, int n) {
-        void arg1;
-        void arg0;
-        sprlho sprlho2 = this;
-        this.cfr_renamed_3 = arg0;
-        sprlho2.cfr_renamed_2 = arg1;
-        sprlho2.cfr_renamed_4 = n;
-    }
+   public sprlho(sprlfo sprlfo, sprteo sprteo, int i) {
+      this.spr_u201D_ = sprlfo;
+      this.spr_u203C_ = sprteo;
+      this.spr_u2031_ = i;
+   }
 
-    public void cfr_renamed_11665() {
-        if (this.cfr_renamed_3 != null) {
-            this.cfr_renamed_3.cfr_renamed_11665();
-        }
-    }
+   public void spr_u215D__u2122_/* $VF was: spr⅝™ */() {
+      if (this.spr_u201D_ != null) {
+         this.spr_u201D_.spr_u215D__u2122_/* $VF was: spr⅝™ */();
+      }
+   }
 
-    public sprteo cfr_renamed_16345() {
-        return this.cfr_renamed_2;
-    }
+   public sprteo spr_u2502__u2518_/* $VF was: spr│┘ */() {
+      return this.spr_u203C_;
+   }
 }
-

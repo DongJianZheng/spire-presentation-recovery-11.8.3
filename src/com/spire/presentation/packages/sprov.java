@@ -1,15 +1,9 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprbj;
-
 public interface sprov {
-    public void cfr_renamed_8006(sprbj var1, byte[] var2, int var3);
+   void spr_u2540__u2013_/* $VF was: spr╀– */(sprbj sprbj, byte[] abyte, int i);
 
-    public int cfr_renamed_8005();
+   int spr_u252B__u2013_/* $VF was: spr┫– */();
 
-    public void cfr_renamed_5692(sprbj var1);
+   void spr_u2547__u2013_/* $VF was: spr╇– */(sprbj sprbj);
 }
-

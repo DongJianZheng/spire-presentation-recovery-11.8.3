@@ -1,101 +1,121 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprcbn;
 import java.io.ByteArrayOutputStream;
 import java.io.IOException;
 import java.io.OutputStream;
 
-public abstract class sprpwm
-extends sprcbn {
-    private int cfr_renamed_2;
-    private boolean cfr_renamed_3;
-    private boolean cfr_renamed_4;
+public abstract class sprpwm extends sprcbn {
+   private int spr_u203C_;
+   private boolean spr_u201D_;
+   private boolean spr_u2031_ = false;
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprpwm(OutputStream outputStream, int n, boolean bl) {
-        void arg2;
-        void arg0;
-        sprpwm sprpwm2 = this;
-        sprpwm sprpwm3 = this;
-        super((OutputStream)arg0);
-        sprpwm3.cfr_renamed_4 = false;
-        sprpwm3.cfr_renamed_4 = true;
-        sprpwm2.cfr_renamed_3 = arg2;
-        sprpwm2.cfr_renamed_2 = n;
-    }
+   public sprpwm(OutputStream outputstream, int i, boolean j) {
+      super(outputstream);
+      this.spr_u2031_ = true;
+      this.spr_u201D_ = (boolean)j;
+      this.spr_u203C_ = i;
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public void cfr_renamed_4795(OutputStream outputStream, int n, byte[] byArray) throws IOException {
-        void arg2;
-        void arg1;
-        void arg0;
-        void v0 = arg0;
-        v0.write((int)arg1);
-        this.cfr_renamed_4796((OutputStream)v0, ((void)arg2).length);
-        arg0.write((byte[])arg2);
-    }
+   public void spr_u322E__u20DE__u21C6_(java.io.OutputStream arg0, int arg1, byte[] arg2) throws java.io.IOException {
+      ((java.io.OutputStream)(arg0)).write((int)(arg1));
+      int recoveredValue0 = arg2.length;
+      this.spr_u2557__u21C6_((java.io.OutputStream)(arg0), (int)(recoveredValue0));
+      ((java.io.OutputStream)(arg0)).write((byte[])(arg2));
+      return;
+   }
 
-    public void cfr_renamed_4791(int arg0, byte[] arg1) throws IOException {
-        if (this.cfr_renamed_4) {
-            sprpwm sprpwm2 = this;
-            int n = sprpwm2.cfr_renamed_2 | 0x80;
-            if (sprpwm2.cfr_renamed_3) {
-                sprpwm sprpwm3 = this;
-                int n2 = sprpwm3.cfr_renamed_2 | 0x20 | 0x80;
-                ByteArrayOutputStream byteArrayOutputStream = new ByteArrayOutputStream();
-                sprpwm3.cfr_renamed_4795(byteArrayOutputStream, arg0, arg1);
-                sprpwm3.cfr_renamed_4795((OutputStream)sprpwm3.cfr_renamed_4, n2, byteArrayOutputStream.toByteArray());
-                return;
+   public void spr_u215F__u222B_(int arg0, byte[] arg1) throws java.io.IOException {
+      boolean recoveredValue0 = ((com.spire.presentation.packages.sprpwm)(this)).spr_u2031_;
+      if ((recoveredValue0 ? 1 : 0) == 0) {
+         java.io.OutputStream recoveredValue1 = ((com.spire.presentation.packages.sprcbn)(this)).spr_u2031_;
+         ((com.spire.presentation.packages.sprpwm)(this)).spr_u322E__u20DE__u21C6_((java.io.OutputStream)(recoveredValue1), (int)(arg0), (byte[])(arg1));
+         return;
+      } else {
+         int recoveredValue2 = ((com.spire.presentation.packages.sprpwm)(this)).spr_u203C_;
+         int recoveredValue3 = (recoveredValue2 | 128);
+         int recoveredValue4 = recoveredValue3;
+         boolean recoveredValue5 = ((com.spire.presentation.packages.sprpwm)(this)).spr_u201D_;
+         if ((recoveredValue5 ? 1 : 0) == 0) {
+            int recoveredValue6 = (arg0 & 32);
+            if (recoveredValue6 == 0) {
+               java.io.OutputStream recoveredValue7 = ((com.spire.presentation.packages.sprcbn)(this)).spr_u2031_;
+               ((com.spire.presentation.packages.sprpwm)(this)).spr_u322E__u20DE__u21C6_((java.io.OutputStream)(recoveredValue7), (int)(recoveredValue4), (byte[])(arg1));
+               return;
+            } else {
+               java.io.OutputStream recoveredValue8 = ((com.spire.presentation.packages.sprcbn)(this)).spr_u2031_;
+               int recoveredValue9 = (recoveredValue4 | 32);
+               ((com.spire.presentation.packages.sprpwm)(this)).spr_u322E__u20DE__u21C6_((java.io.OutputStream)(recoveredValue8), (int)(recoveredValue9), (byte[])(arg1));
+               return;
             }
-            if ((arg0 & 0x20) != 0) {
-                sprpwm sprpwm4 = this;
-                sprpwm4.cfr_renamed_4795((OutputStream)sprpwm4.cfr_renamed_4, n | 0x20, arg1);
-                return;
-            }
-            sprpwm sprpwm5 = this;
-            sprpwm5.cfr_renamed_4795((OutputStream)sprpwm5.cfr_renamed_4, n, arg1);
+         } else {
+            int recoveredValue10 = ((com.spire.presentation.packages.sprpwm)(this)).spr_u203C_;
+            int recoveredValue11 = (recoveredValue10 | 32);
+            int recoveredValue12 = (recoveredValue11 | 128);
+            int recoveredValue13 = recoveredValue12;
+            java.io.ByteArrayOutputStream recoveredValue15 = new java.io.ByteArrayOutputStream();
+            java.io.ByteArrayOutputStream recoveredValue16 = recoveredValue15;
+            ((com.spire.presentation.packages.sprpwm)(this)).spr_u322E__u20DE__u21C6_((java.io.OutputStream)(recoveredValue15), (int)(arg0), (byte[])(arg1));
+            java.io.OutputStream recoveredValue17 = ((com.spire.presentation.packages.sprcbn)(this)).spr_u2031_;
+            byte[] recoveredValue18 = ((java.io.ByteArrayOutputStream)(recoveredValue16)).toByteArray();
+            ((com.spire.presentation.packages.sprpwm)(this)).spr_u322E__u20DE__u21C6_((java.io.OutputStream)(recoveredValue17), (int)(recoveredValue13), (byte[])(recoveredValue18));
             return;
-        }
-        sprpwm sprpwm6 = this;
-        sprpwm6.cfr_renamed_4795((OutputStream)sprpwm6.cfr_renamed_4, arg0, arg1);
-    }
+         }
+      }
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprpwm(OutputStream outputStream) {
-        super((OutputStream)arg0);
-        void arg0;
-        this.cfr_renamed_4 = false;
-    }
+   public sprpwm(OutputStream outputstream) {
+      super(outputstream);
+   }
 
-    private /* synthetic */ void cfr_renamed_4796(OutputStream arg0, int arg1) throws IOException {
-        if (arg1 > 127) {
-            int n;
-            int n2;
-            int n3 = 1;
-            int n4 = n2 = arg1;
-            while ((n2 = n4 >>> 8) != 0) {
-                n4 = n2;
-                ++n3;
+   private void spr_u2557__u21C6_(java.io.OutputStream arg0, int arg1) throws java.io.IOException {
+      if (arg1 <= 127) {
+         byte recoveredValue0 = (byte)(arg1);
+         ((java.io.OutputStream)(arg0)).write((int)(recoveredValue0));
+         return;
+      } else {
+         int recoveredValue1 = 1;
+         int recoveredValue2 = arg1;
+         int recoveredValue3 = (int)(recoveredValue1);
+         int recoveredValue4 = (int)(recoveredValue2);
+         int recoveredValue5 = (int)(arg1);
+         looprecoveredValue6: while (true) {
+            int recoveredValue7 = (recoveredValue5 >>> 8);
+            int recoveredValue8 = recoveredValue7;
+            if (recoveredValue7 == 0) {
+               int recoveredValue9 = (recoveredValue3 | 128);
+               byte recoveredValue10 = (byte)(recoveredValue9);
+               ((java.io.OutputStream)(arg0)).write((int)(recoveredValue10));
+               int recoveredValue11 = (recoveredValue3 - 1);
+               int recoveredValue12 = (recoveredValue11 * 8);
+               int recoveredValue13 = recoveredValue12;
+               int recoveredValue14 = (int)(recoveredValue13);
+               int recoveredValue15 = (int)(recoveredValue12);
+               looprecoveredValue16: while (true) {
+                  if (recoveredValue15 < 0) {
+                     return;
+                  } else {
+                     int recoveredValue17 = recoveredValue14 + (-8);
+                     int recoveredValue18 = (arg1 >> recoveredValue14);
+                     byte recoveredValue19 = (byte)(recoveredValue18);
+                     ((java.io.OutputStream)(arg0)).write((int)(recoveredValue19));
+                     int recoveredValue20 = (int)(recoveredValue17);
+                     int recoveredValue21 = (int)(recoveredValue17);
+                     recoveredValue14 = recoveredValue20;
+                     recoveredValue15 = recoveredValue21;
+                     continue looprecoveredValue16;
+                  }
+               }
+            } else {
+               int recoveredValue22 = recoveredValue3 + (1);
+               int recoveredValue23 = (int)(recoveredValue22);
+               int recoveredValue24 = (int)(recoveredValue8);
+               int recoveredValue25 = (int)(recoveredValue8);
+               recoveredValue3 = recoveredValue23;
+               recoveredValue4 = recoveredValue24;
+               recoveredValue5 = recoveredValue25;
+               continue looprecoveredValue6;
             }
-            arg0.write((byte)(n3 | 0x80));
-            int n5 = n = (n3 - 1) * 8;
-            while (n5 >= 0) {
-                int n6 = n;
-                arg0.write((byte)(arg1 >> n6));
-                n5 = n -= 8;
-            }
-        } else {
-            arg0.write((byte)arg1);
-        }
-    }
+         }
+      }
+   }
 }
-

@@ -1,7 +1,5 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
+
 
 import com.spire.presentation.packages.sprfbe;
 import com.spire.presentation.packages.sprff;
@@ -10,6 +8,7 @@ import com.spire.presentation.packages.sprhya;
 import com.spire.presentation.packages.sprknd;
 import com.spire.presentation.packages.sprko;
 import com.spire.presentation.packages.sprlid;
+import com.spire.presentation.packages.sprmf;
 import com.spire.presentation.packages.sproa;
 import com.spire.presentation.packages.sprt;
 import com.spire.presentation.packages.sprtzd;
@@ -18,68 +17,73 @@ import com.spire.presentation.packages.sprxdd;
 import java.security.SecureRandom;
 
 public class sprkhb {
-    private sprko cfr_renamed_1;
-    private sprtzd cfr_renamed_2;
-    private sprxdd cfr_renamed_3;
-    private SecureRandom cfr_renamed_4;
+   private sprko spr_u2026_;
+   private sprtzd spr_u203C_;
+   private sprxdd spr_u201D_;
+   private SecureRandom spr_u2031_;
 
-    public static /* synthetic */ sprtzd cfr_renamed_1526(sprkhb arg0) {
-        return arg0.cfr_renamed_2;
+   public sprkhb(sprtzd sprtzd, sprff sprff, sprko sprko) {
+      this.spr_u203C_ = sprtzd;
+      this.spr_u201D_ = new sprknd(sprff, new sprwfd());
+      this.spr_u2026_ = sprko;
+   }
+
+   public sproa spr_u2513_/* $VF was: spr┓ */(char[] achar) {
+      if (this.spr_u2031_ == null) {
+         this.spr_u2031_ = new SecureRandom();
+      }
+
+      byte[] abyte1 = new byte[20];
+      boolean flag = true;
+      byte[] abyte = abyte1;
+      this.spr_u2031_.nextBytes(abyte);
+      sprfbe sprfbe = new sprfbe(abyte, 1024);
+      sprt sprt = sprfhb.spr_u21AE__u203B_/* $VF was: spr↮※ */(this.spr_u203C_, this.spr_u2026_, this.spr_u201D_.spr_u257C_/* $VF was: spr╼ */(), sprfbe, achar);
+      this.spr_u201D_.spr_u2510_/* $VF was: spr┐ */(true, sprt);
+      return new sprhya(this, sprfbe, achar);
+   }
+
+   public sprkhb(sprtzd sprtzd, sprff sprff) {
+      this(sprtzd, sprff, new sprlid());
+   }
+
+   public static String spr_u2156__u201C_/* $VF was: spr⅖“ */(String s) {
+      int k1 = (3 ^ 5) << 4 ^ 2 << 1;
+      int l1 = 4 << 4 ^ 4 << 1;
+      int i2 = 3 << 3 ^ 3 ^ 5;
+      int j2 = s.length();
+      char[] achar1 = new char[j2];
+      boolean flag = true;
+      int j;
+      int i1 = j = j2 - 1;
+      char[] achar = achar1;
+      int k = i2;
+      int l = i1;
+      int i = k1;
+
+      while (l >= 0) {
+         l1 = j;
+         int j1 = s.charAt(j);
+         j--;
+         achar[l1] = (char)(j1 ^ i);
+         if (j < 0) {
+            break;
+         }
+
+         j1 = j--;
+         achar[j1] = (char)(s.charAt(j1) ^ k);
+         l = j;
+      }
+
+      return new String(achar);
+   }
+
+   public static /* synthetic */ sprtzd spr_u257F__u2042_(sprkhb arg0) {
+        return arg0.spr_u203C_;
     }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprkhb(sprtzd sprtzd2, sprff sprff2, sprko sprko2) {
-        void arg1;
-        void arg0;
-        sprkhb sprkhb2 = this;
-        sprkhb2.cfr_renamed_2 = arg0;
-        sprkhb sprkhb3 = this;
-        sprkhb2.cfr_renamed_3 = new sprknd((sprff)arg1, new sprwfd());
-        sprkhb2.cfr_renamed_1 = sprko2;
-    }
-
-    public sproa cfr_renamed_1480(char[] arg0) {
-        if (this.cfr_renamed_4 == null) {
-            sprkhb sprkhb2 = this;
-            sprkhb2.cfr_renamed_4 = new SecureRandom();
-        }
-        byte[] byArray = new byte[20];
-        sprkhb sprkhb3 = this;
-        sprkhb3.cfr_renamed_4.nextBytes(byArray);
-        sprfbe sprfbe2 = new sprfbe(byArray, 1024);
-        sprkhb sprkhb4 = this;
-        sprt sprt2 = sprfhb.cfr_renamed_1514(sprkhb3.cfr_renamed_2, this.cfr_renamed_1, sprkhb4.cfr_renamed_3.cfr_renamed_1195(), sprfbe2, arg0);
-        sprkhb4.cfr_renamed_3.cfr_renamed_1217(true, sprt2);
-        return new sprhya(this, sprfbe2, arg0);
-    }
-
-    public sprkhb(sprtzd arg0, sprff arg1) {
-        this(arg0, arg1, new sprlid());
-    }
-
-    public static /* synthetic */ sprxdd cfr_renamed_1527(sprkhb arg0) {
-        return arg0.cfr_renamed_3;
-    }
-
-    public static String cfr_renamed_9(String s) {
-        int n = s.length();
-        int n2 = n - 1;
-        char[] cArray = new char[n];
-        int n3 = 3 << 3 ^ (3 ^ 5);
-        int cfr_ignored_0 = 4 << 4 ^ 4 << 1;
-        int n4 = n2;
-        int n5 = (3 ^ 5) << 4 ^ 2 << 1;
-        while (n4 >= 0) {
-            int n6 = n2--;
-            cArray[n6] = (char)(s.charAt(n6) ^ n5);
-            if (n2 < 0) break;
-            int n7 = n2--;
-            cArray[n7] = (char)(s.charAt(n7) ^ n3);
-            n4 = n2;
-        }
-        return new String(cArray);
-    }
+   public static com.spire.presentation.packages.sprxdd spr_u2543__u203B_(com.spire.presentation.packages.sprkhb arg0) {
+      com.spire.presentation.packages.sprxdd recoveredValue0 = arg0.spr_u201D_;
+      return recoveredValue0;
+   }
 }
-

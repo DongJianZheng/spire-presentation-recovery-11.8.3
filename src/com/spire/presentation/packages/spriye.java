@@ -1,53 +1,56 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
 import java.io.IOException;
 
-public class spriye
-extends IOException {
-    public Throwable cfr_renamed_4;
+public class spriye extends IOException {
+   public Throwable spr_u2031_;
 
-    public spriye(String arg0) {
-        super(arg0);
-    }
+   public spriye(String s) {
+      super(s);
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public spriye(String string, Throwable throwable) {
-        super((String)arg0);
-        void arg0;
-        this.cfr_renamed_4 = throwable;
-    }
+   public spriye(String s, Throwable throwable) {
+      super(s);
+      this.spr_u2031_ = throwable;
+   }
 
-    public static String cfr_renamed_9(String s) {
-        int n = s.length();
-        int n2 = n - 1;
-        char[] cArray = new char[n];
-        int n3 = 1 << 3 ^ 4;
-        int cfr_ignored_0 = (3 ^ 5) << 3 ^ (2 ^ 5);
-        int n4 = n2;
-        int n5 = 5 << 3 ^ 2;
-        while (n4 >= 0) {
-            int n6 = n2--;
-            cArray[n6] = (char)(s.charAt(n6) ^ n5);
-            if (n2 < 0) break;
-            int n7 = n2--;
-            cArray[n7] = (char)(s.charAt(n7) ^ n3);
-            n4 = n2;
-        }
-        return new String(cArray);
-    }
+   public static String spr_u2156__u201C_/* $VF was: spr⅖“ */(String s) {
+      int k1 = 5 << 3 ^ 2;
+      int l1 = (3 ^ 5) << 3 ^ 2 ^ 5;
+      int i2 = 1 << 3 ^ 4;
+      int j2 = s.length();
+      char[] achar1 = new char[j2];
+      boolean flag = true;
+      int j;
+      int i1 = j = j2 - 1;
+      char[] achar = achar1;
+      int k = i2;
+      int l = i1;
+      int i = k1;
 
-    @Override
-    public Throwable getCause() {
-        return this.cfr_renamed_4;
-    }
+      while (l >= 0) {
+         l1 = j;
+         int j1 = s.charAt(j);
+         j--;
+         achar[l1] = (char)(j1 ^ i);
+         if (j < 0) {
+            break;
+         }
 
-    public Exception cfr_renamed_584() {
-        return (Exception)this.cfr_renamed_4;
-    }
+         j1 = j--;
+         achar[j1] = (char)(s.charAt(j1) ^ k);
+         l = j;
+      }
+
+      return new String(achar);
+   }
+
+   @Override
+   public Throwable getCause() {
+      return this.spr_u2031_;
+   }
+
+   public Exception spr_u251F__u201D_/* $VF was: spr┟” */() {
+      return (Exception)this.spr_u2031_;
+   }
 }
-

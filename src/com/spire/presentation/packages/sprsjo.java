@@ -1,72 +1,72 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
-
-import com.spire.presentation.packages.spresca;
-import com.spire.presentation.packages.sprslo;
-import com.spire.presentation.packages.sprtea;
-import com.spire.presentation.packages.sprxmo;
 
 @sprtea
 public class sprsjo {
-    private String cfr_renamed_3;
-    private sprslo cfr_renamed_4;
+   private String spr_u201D_;
+   private sprslo spr_u2031_;
 
-    /*
-     * WARNING - void declaration
-     */
-    @sprtea
-    public sprsjo(String string, sprslo sprslo2) {
-        void arg0;
-        sprsjo sprsjo2 = this;
-        sprsjo2.cfr_renamed_3 = arg0;
-        sprsjo2.cfr_renamed_4 = sprslo2;
-    }
+   @sprtea
+   public sprsjo(String s, sprslo sprslo) {
+      this.spr_u201D_ = s;
+      this.spr_u2031_ = sprslo;
+   }
 
-    @sprtea
-    public String cfr_renamed_313() {
-        return this.cfr_renamed_3;
-    }
+   @sprtea
+   public String spr_u232D__uFEFF__u2014_/* $VF was: spr⌭﻿— */() {
+      return this.spr_u201D_;
+   }
 
-    @sprtea
-    public sprslo cfr_renamed_15658() {
-        return this.cfr_renamed_4;
-    }
+   @sprtea
+   public sprslo spr_u257B__u2513_/* $VF was: spr╻┓ */() {
+      return this.spr_u2031_;
+   }
 
-    public static String cfr_renamed_9(String s) {
-        int n = s.length();
-        int n2 = n - 1;
-        char[] cArray = new char[n];
-        int n3 = 4 << 4 ^ (3 ^ 5) << 1;
-        int cfr_ignored_0 = 4 << 4 ^ 5 << 1;
-        int n4 = n2;
-        int n5 = 1 << 3 ^ 5;
-        while (n4 >= 0) {
-            int n6 = n2--;
-            cArray[n6] = (char)(s.charAt(n6) ^ n5);
-            if (n2 < 0) break;
-            int n7 = n2--;
-            cArray[n7] = (char)(s.charAt(n7) ^ n3);
-            n4 = n2;
-        }
-        return new String(cArray);
-    }
+   public static String spr_u2156__u201C_/* $VF was: spr⅖“ */(String s) {
+      int k1 = 1 << 3 ^ 5;
+      int l1 = 4 << 4 ^ 5 << 1;
+      int i2 = 4 << 4 ^ (3 ^ 5) << 1;
+      int j2 = s.length();
+      char[] achar1 = new char[j2];
+      boolean flag = true;
+      int j;
+      int i1 = j = j2 - 1;
+      char[] achar = achar1;
+      int k = i2;
+      int l = i1;
+      int i = k1;
 
-    @sprtea
-    public sprsjo(String arg0) {
-        this(arg0, sprxmo.cfr_renamed_0);
-    }
+      while (l >= 0) {
+         l1 = j;
+         int j1 = s.charAt(j);
+         j--;
+         achar[l1] = (char)(j1 ^ i);
+         if (j < 0) {
+            break;
+         }
 
-    public boolean equals(Object arg0) {
-        sprsjo sprsjo2 = spresca.cfr_renamed_11777(arg0, sprsjo.class);
-        if (sprsjo2 == null) {
-            return false;
-        }
-        if (this == sprsjo2) {
-            return true;
-        }
-        return this.cfr_renamed_313().equals(sprsjo2.cfr_renamed_313()) && this.cfr_renamed_15658().cfr_renamed_4651().startsWith("http://www.ofdspec.org");
-    }
+         j1 = j--;
+         achar[j1] = (char)(s.charAt(j1) ^ k);
+         l = j;
+      }
+
+      return new String(achar);
+   }
+
+   @sprtea
+   public sprsjo(String s) {
+      this(s, sprxmo.spr_u2020_);
+   }
+
+   @Override
+   public boolean equals(Object object) {
+      sprsjo sprsjo;
+      if ((sprsjo = spresca.spr_u2527__u2158_/* $VF was: spr┧⅘ */(object, sprsjo.class)) == null) {
+         return false;
+      } else {
+         return this == sprsjo
+            ? true
+            : this.spr_u232D__uFEFF__u2014_/* $VF was: spr⌭﻿— */().equals(sprsjo.spr_u232D__uFEFF__u2014_/* $VF was: spr⌭﻿— */())
+               && this.spr_u257B__u2513_/* $VF was: spr╻┓ */().spr_u250A__u21C7_/* $VF was: spr┊⇇ */().startsWith("http://www.ofdspec.org");
+      }
+   }
 }
-

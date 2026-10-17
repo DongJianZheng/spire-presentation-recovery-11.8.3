@@ -1,53 +1,30 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
-
-import com.spire.presentation.packages.sprmzo;
-import com.spire.presentation.packages.sprruo;
-import com.spire.presentation.packages.sprtea;
 
 @sprtea
 public final class sprsqo {
-    @sprtea
-    public short cfr_renamed_3;
-    @sprtea
-    public short cfr_renamed_4;
+   @sprtea
+   public short spr_u201D_;
+   @sprtea
+   public short spr_u2031_;
 
-    /*
-     * WARNING - void declaration
-     */
-    @sprtea
-    public void cfr_renamed_18252(sprruo sprruo2) {
-        void arg0;
-        void v0 = arg0;
-        v0.cfr_renamed_14639(this.cfr_renamed_3);
-        v0.cfr_renamed_14639(this.cfr_renamed_4);
-    }
+   @sprtea
+   public void spr_u2590__u251C_/* $VF was: spr▐├ */(sprruo sprruo) {
+      sprruo.spr_u2501__u2517_/* $VF was: spr━┗ */(this.spr_u201D_);
+      sprruo.spr_u2501__u2517_/* $VF was: spr━┗ */(this.spr_u2031_);
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    @sprtea
-    public sprsqo(sprmzo sprmzo2) {
-        void arg0;
-        sprsqo sprsqo2 = this;
-        sprsqo2.cfr_renamed_3 = arg0.cfr_renamed_12254();
-        sprsqo2.cfr_renamed_4 = sprmzo2.cfr_renamed_12254();
-    }
+   @sprtea
+   public sprsqo(sprmzo sprmzo) {
+      this.spr_u201D_ = sprmzo.spr_u2592__u2503_/* $VF was: spr▒┃ */();
+      this.spr_u2031_ = sprmzo.spr_u2592__u2503_/* $VF was: spr▒┃ */();
+   }
 
-    public sprsqo() {
-    }
+   public sprsqo() {
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    @sprtea
-    public sprsqo(short s, short s2) {
-        void arg0;
-        sprsqo sprsqo2 = this;
-        sprsqo2.cfr_renamed_3 = arg0;
-        sprsqo2.cfr_renamed_4 = s2;
-    }
+   @sprtea
+   public sprsqo(short i, short j) {
+      this.spr_u201D_ = (short)i;
+      this.spr_u2031_ = (short)j;
+   }
 }
-

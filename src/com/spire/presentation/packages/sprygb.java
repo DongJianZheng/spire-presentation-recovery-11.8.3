@@ -1,55 +1,44 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprafb;
-import com.spire.presentation.packages.sprjya;
+public class sprygb extends sprafb {
+   private int[] spr_u2018_;
+   private sprjya[] spr_u2020_;
+   private short[][] spr_u2026_;
+   private short[] spr_u203C_;
+   private short[][] spr_u201D_;
+   private short[] spr_u2031_;
 
-public class sprygb
-extends sprafb {
-    private int[] cfr_renamed_91;
-    private sprjya[] cfr_renamed_0;
-    private short[][] cfr_renamed_1;
-    private short[] cfr_renamed_2;
-    private short[][] cfr_renamed_3;
-    private short[] cfr_renamed_4;
+   public short[][] spr_u322D__u20DF__u2046_/* $VF was: spr㈭⃟⁆ */() {
+      return this.spr_u201D_;
+   }
 
-    public short[][] cfr_renamed_1135() {
-        return this.cfr_renamed_3;
-    }
+   public int[] spr_u2019__u2042_/* $VF was: spr’⁂ */() {
+      return this.spr_u2018_;
+   }
 
-    public int[] cfr_renamed_1139() {
-        return this.cfr_renamed_91;
-    }
+   public sprygb(short[][] ashort, short[] ashort1, short[][] ashort2, short[] ashort3, int[] aint, sprjya[] asprjya) {
+      super(true, aint[aint.length - 1] - aint[0]);
+      this.spr_u201D_ = ashort;
+      this.spr_u203C_ = ashort1;
+      this.spr_u2026_ = ashort2;
+      this.spr_u2031_ = ashort3;
+      this.spr_u2018_ = aint;
+      this.spr_u2020_ = asprjya;
+   }
 
-    public sprygb(short[][] arg0, short[] arg1, short[][] arg2, short[] arg3, int[] arg4, sprjya[] arg5) {
-        super(true, arg4[arg4.length - 1] - arg4[0]);
-        sprygb sprygb2 = this;
-        sprygb sprygb3 = this;
-        sprygb sprygb4 = this;
-        sprygb4.cfr_renamed_3 = arg0;
-        sprygb4.cfr_renamed_2 = arg1;
-        sprygb3.cfr_renamed_1 = arg2;
-        sprygb3.cfr_renamed_4 = arg3;
-        sprygb2.cfr_renamed_91 = arg4;
-        sprygb2.cfr_renamed_0 = arg5;
-    }
+   public short[] spr_u2155__u2020_/* $VF was: spr⅕† */() {
+      return this.spr_u2031_;
+   }
 
-    public short[] cfr_renamed_1138() {
-        return this.cfr_renamed_4;
-    }
+   public sprjya[] spr_u322E__u20DE__uFEFF__u2014_/* $VF was: spr㈮⃞﻿— */() {
+      return this.spr_u2020_;
+   }
 
-    public sprjya[] cfr_renamed_1134() {
-        return this.cfr_renamed_0;
-    }
+   public short[] spr_u2328__u2042_/* $VF was: spr⌨⁂ */() {
+      return this.spr_u203C_;
+   }
 
-    public short[] cfr_renamed_1136() {
-        return this.cfr_renamed_2;
-    }
-
-    public short[][] cfr_renamed_1137() {
-        return this.cfr_renamed_1;
-    }
+   public short[][] spr_u00AC__u2046_/* $VF was: spr¬⁆ */() {
+      return this.spr_u2026_;
+   }
 }
-

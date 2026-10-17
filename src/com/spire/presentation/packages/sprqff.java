@@ -1,31 +1,40 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprocf;
 import java.security.AccessController;
 import java.security.spec.AlgorithmParameterSpec;
 
 public class sprqff {
-    private static Object[] cfr_renamed_3;
-    private static Class[] cfr_renamed_4;
+   private static Object[] spr_u201D_;
+   private static Class[] spr_u2031_;
 
-    public static String cfr_renamed_5672(AlgorithmParameterSpec arg0) {
-        return (String)AccessController.doPrivileged(new sprocf(arg0));
-    }
+   public static java.lang.String spr_u2502__u222F_(java.security.spec.AlgorithmParameterSpec arg0) {
+      com.spire.presentation.packages.sprocf recoveredValue1 = new com.spire.presentation.packages.sprocf((java.security.spec.AlgorithmParameterSpec)(arg0));
+      java.lang.Object recoveredValue2 = java.security.AccessController.doPrivileged((java.security.PrivilegedAction)(recoveredValue1));
+      java.lang.String recoveredValue3 = (java.lang.String)(recoveredValue2);
+      return (java.lang.String)(recoveredValue3);
+   }
 
-    public static /* synthetic */ Class[] cfr_renamed_2413() {
-        return cfr_renamed_4;
-    }
+   static {
+      Class[] recoveredStaticArray0_0 = new Class[0];
+      boolean flag = true;
+      spr_u2031_ = recoveredStaticArray0_0;
+      Object[] recoveredStaticArray0_1 = new Object[0];
+      flag = true;
+      spr_u201D_ = recoveredStaticArray0_1;
+   }
 
-    static {
-        cfr_renamed_4 = new Class[0];
-        cfr_renamed_3 = new Object[0];
-    }
+   
+       public static /* synthetic */ Class[] spr_u2584__u2022_() {
+           return spr_u2031_;
+       }
 
-    public static /* synthetic */ Object[] cfr_renamed_3565() {
-        return cfr_renamed_3;
-    }
+   public static Object[] spr_u2587__uFE3B_() {
+      return spr_u201D_;
+   }
+
+
+   public sprqff() {
+      super();
+      return;
+   }
 }
-

@@ -1,29 +1,21 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprco;
-import com.spire.presentation.packages.sprdk;
 import java.io.IOException;
 
-public interface sprju
-extends sprco,
-sprdk {
-    public sprju cfr_renamed_11271() throws IOException;
+public interface sprju extends sprco, sprdk {
+   sprju spr_u2553__u2013_/* $VF was: spr╓– */() throws IOException;
 
-    public boolean cfr_renamed_10764(int var1);
+   boolean spr_u00AE__u00AC_/* $VF was: spr®¬ */(int i);
 
-    public boolean cfr_renamed_11239(int var1, int var2);
+   boolean spr_u2476__u2013_/* $VF was: spr⑶– */(int i, int j);
 
-    public sprju cfr_renamed_11273(int var1, int var2) throws IOException;
+   sprju spr_u201C__u2013_/* $VF was: spr“– */(int i, int j) throws IOException;
 
-    public int cfr_renamed_8120();
+   int spr_u251D__u2013_/* $VF was: spr┝– */();
 
-    public int cfr_renamed_312();
+   int spr_u2502__uFEFF__u2014_/* $VF was: spr│﻿— */();
 
-    public sprco cfr_renamed_11266(boolean var1, int var2) throws IOException;
+   sprco spr_u3027__uFEFF__u2014_/* $VF was: spr〧﻿— */(boolean flag, int i) throws IOException;
 
-    public sprco cfr_renamed_11270() throws IOException;
+   sprco spr_u251E__u2013_/* $VF was: spr┞– */() throws IOException;
 }
-

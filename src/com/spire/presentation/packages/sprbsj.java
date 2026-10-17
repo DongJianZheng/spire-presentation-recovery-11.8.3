@@ -1,39 +1,32 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprdl;
-import com.spire.presentation.packages.sprgt;
-import com.spire.presentation.packages.sprkoe;
-import com.spire.presentation.packages.sprupn;
 import java.util.HashSet;
 import java.util.Set;
 
 public class sprbsj {
-    private static final Set<String> cfr_renamed_4 = new HashSet<String>();
+   private static final Set<String> spr_u2031_ = new HashSet<>();
 
-    static {
-        cfr_renamed_4.add("DES");
-        cfr_renamed_4.add(sprupn.cfr_renamed_9("0l'l0l"));
-        cfr_renamed_4.add(sprgt.cfr_renamed_2.cfr_renamed_19());
-        cfr_renamed_4.add(sprdl.cfr_renamed_2797.cfr_renamed_19());
-        cfr_renamed_4.add(sprdl.cfr_renamed_152.cfr_renamed_19());
-    }
+   static {
+      spr_u2031_.add("DES");
+      spr_u2031_.add(sprupn.spr_u2156__u201C_/* $VF was: spr⅖“ */("0l'l0l"));
+      spr_u2031_.add(sprgt.spr_u203C_.spr_u2539__u2018_/* $VF was: spr┹‘ */());
+      spr_u2031_.add(sprdl.spr_u252F_.spr_u2539__u2018_/* $VF was: spr┹‘ */());
+      spr_u2031_.add(sprdl.spr_u2019_.spr_u2539__u2018_/* $VF was: spr┹‘ */());
+   }
 
-    public static boolean cfr_renamed_9390(String arg0) {
-        String string = sprkoe.cfr_renamed_116(arg0);
-        return cfr_renamed_4.contains(string);
-    }
+   public static boolean spr_u322B__u20E1__u233E_/* $VF was: spr㈫⃡⌾ */(String s) {
+      String s1 = sprkoe.spr_u2543__u201D_/* $VF was: spr╃” */(s);
+      return spr_u2031_.contains(s1);
+   }
 
-    public static void cfr_renamed_1520(byte[] arg0) {
-        int n;
-        int n2 = n = 0;
-        while (n2 < arg0.length) {
-            byte by = arg0[n];
-            arg0[n++] = (byte)(by & 0xFE | (by >> 1 ^ by >> 2 ^ by >> 3 ^ by >> 4 ^ by >> 5 ^ by >> 6 ^ by >> 7 ^ 1) & 1);
-            n2 = n;
-        }
-    }
+   public static void spr_u2509__u2030_/* $VF was: spr┉‰ */(byte[] abyte) {
+      int i;
+      for (int j = i = 0; j < abyte.length; j = i) {
+         byte b0 = abyte[i];
+         int k = i;
+         byte b1 = (byte)(b0 & 254 | (b0 >> 1 ^ b0 >> 2 ^ b0 >> 3 ^ b0 >> 4 ^ b0 >> 5 ^ b0 >> 6 ^ b0 >> 7 ^ 1) & 1);
+         i++;
+         abyte[k] = b1;
+      }
+   }
 }
-

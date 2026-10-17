@@ -1,102 +1,106 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprav;
-import com.spire.presentation.packages.sprppba;
-import com.spire.presentation.packages.sprqjba;
 import java.util.HashMap;
 import java.util.Map;
 
-public class sprhgk
-implements sprav {
-    private Map<Integer, Character> cfr_renamed_3;
-    private Map<Character, Integer> cfr_renamed_4;
+public class sprhgk implements sprav {
+   private Map<Integer, Character> spr_u201D_;
+   private Map<Character, Integer> spr_u2031_;
 
-    public sprhgk(String arg0) {
-        this(arg0.toCharArray());
-    }
+   public sprhgk(String s) {
+      this(s.toCharArray());
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprhgk(char[] cArray) {
-        void arg0;
-        int n;
-        sprhgk sprhgk2 = this;
-        this.cfr_renamed_4 = new HashMap<Character, Integer>();
-        sprhgk2.cfr_renamed_3 = new HashMap<Integer, Character>();
-        int n2 = n = 0;
-        while (n2 != ((void)arg0).length) {
-            if (this.cfr_renamed_4.containsKey(Character.valueOf((char)arg0[n]))) {
-                throw new IllegalArgumentException(new StringBuilder().insert(0, sprppba.cfr_renamed_9("$a0x)w!`%4+q94$q4q#`%p`}.4!x0|!v%`z4")).append((char)arg0[n]).toString());
-            }
-            this.cfr_renamed_4.put(Character.valueOf((char)arg0[n]), n);
-            this.cfr_renamed_3.put(n, Character.valueOf((char)arg0[n++]));
-            n2 = n;
-        }
-    }
+   public sprhgk(char[] achar) {
+      super();
+      int j = 0;
+      this.spr_u2031_ = new HashMap<>();
+      this.spr_u201D_ = new HashMap<>();
 
-    @Override
-    public byte[] cfr_renamed_9907(char[] arg0) {
-        byte[] byArray;
-        if (this.cfr_renamed_4.size() <= 256) {
-            int n;
-            byArray = new byte[arg0.length];
-            int n2 = n = 0;
-            while (n2 != arg0.length) {
-                int n3 = n++;
-                byArray[n3] = this.cfr_renamed_4.get(Character.valueOf(arg0[n3])).byteValue();
-                n2 = n;
-            }
-        } else {
-            int n;
-            byArray = new byte[arg0.length * 2];
-            int n4 = n = 0;
-            while (n4 != arg0.length) {
-                int n5 = this.cfr_renamed_4.get(Character.valueOf(arg0[n]));
-                byArray[n * 2] = (byte)(n5 >> 8 & 0xFF);
-                int n6 = n * 2 + 1;
-                byArray[n6] = (byte)(n5 & 0xFF);
-                n4 = ++n;
-            }
-        }
-        return byArray;
-    }
+      for (int i = 0; j != achar.length; j = i) {
+         if (this.spr_u2031_.containsKey(achar[i])) {
+            throw new IllegalArgumentException(
+               new StringBuilder().insert(0, sprppba.spr_u2156__u201C_/* $VF was: spr⅖“ */("$a0x)w!`%4+q94$q4q#`%p`}.4!x0|!v%`z4")).append(achar[i]).toString()
+            );
+         }
 
-    @Override
-    public int cfr_renamed_9210() {
-        return this.cfr_renamed_4.size();
-    }
+         this.spr_u2031_.put(achar[i], i);
+         this.spr_u201D_.put(i, achar[i++]);
+      }
+   }
 
-    @Override
-    public char[] cfr_renamed_9908(byte[] arg0) {
-        char[] cArray;
-        if (this.cfr_renamed_3.size() <= 256) {
-            int n;
-            cArray = new char[arg0.length];
-            int n2 = n = 0;
-            while (n2 != arg0.length) {
-                int n3 = n++;
-                cArray[n3] = this.cfr_renamed_3.get(arg0[n3] & 0xFF).charValue();
-                n2 = n;
-            }
-        } else {
-            int n;
-            if ((arg0.length & 1) != 0) {
-                throw new IllegalArgumentException(sprqjba.cfr_renamed_9("'R<\u00051\\'@sW2A:]sD=AsL=U&QsV'W:K4\u0005<A7\u0005?@=B'M"));
-            }
-            cArray = new char[arg0.length / 2];
-            int n4 = n = 0;
-            while (n4 != arg0.length) {
-                int n5 = n / 2;
-                char c = this.cfr_renamed_3.get(arg0[n] << 8 & 0xFF00 | arg0[n + 1] & 0xFF).charValue();
-                cArray[n5] = c;
-                n4 = n += 2;
-            }
-        }
-        return cArray;
-    }
+   @Override
+   public byte[] spr_u203C__u2013_/* $VF was: spr‼– */(char[] achar) {
+      byte[] abyte;
+      if (this.spr_u2031_.size() <= 256) {
+         byte[] abyte2 = new byte[achar.length];
+         byte b1 = 1;
+         abyte = abyte2;
+
+         int i;
+         for (int l = i = 0; l != achar.length; l = i) {
+            int k1 = i;
+            b1 = this.spr_u2031_.get(achar[i]).byteValue();
+            i++;
+            abyte[k1] = b1;
+         }
+      } else {
+         byte[] abyte1 = new byte[achar.length * 2];
+         byte b0 = 1;
+         abyte = abyte1;
+
+         int k;
+         for (int i1 = k = 0; i1 != achar.length; i1 = k) {
+            int j = this.spr_u2031_.get(achar[k]);
+            abyte[k * 2] = (byte)(j >> 8 & 0xFF);
+            int j1 = k * 2 + 1;
+            b0 = (byte)(j & 0xFF);
+            k++;
+            abyte[j1] = b0;
+         }
+      }
+
+      return abyte;
+   }
+
+   @Override
+   public int spr_u00A7__u2013_/* $VF was: spr§– */() {
+      return this.spr_u2031_.size();
+   }
+
+   @Override
+   public char[] spr_u215F__u2013_/* $VF was: spr⅟– */(byte[] abyte) {
+      char[] achar;
+      if (this.spr_u201D_.size() <= 256) {
+         char[] achar2 = new char[abyte.length];
+         char c1 = '\u0001';
+         achar = achar2;
+
+         int i;
+         for (int j = i = 0; j != abyte.length; j = i) {
+            int l = i;
+            c1 = this.spr_u201D_.get(abyte[i] & 255);
+            i++;
+            achar[l] = c1;
+         }
+      } else {
+         if ((abyte.length & 1) != 0) {
+            throw new IllegalArgumentException(sprqjba.spr_u2156__u201C_/* $VF was: spr⅖“ */("'R<\u00051\\'@sW2A:]sD=AsL=U&QsV'W:K4\u0005<A7\u0005?@=B'M"));
+         }
+
+         char[] achar1 = new char[abyte.length / 2];
+         char c0 = '\u0001';
+         achar = achar1;
+
+         byte b0;
+         for (byte b1 = b0 = 0; b1 != abyte.length; b1 = b0) {
+            int k = b0 / 2;
+            c0 = this.spr_u201D_.get(abyte[b0] << 8 & 0xFF00 | abyte[b0 + 1] & 255);
+            b0 += 2;
+            achar[k] = c0;
+         }
+      }
+
+      return achar;
+   }
 }
-

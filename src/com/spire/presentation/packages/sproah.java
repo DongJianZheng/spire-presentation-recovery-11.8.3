@@ -1,78 +1,88 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.spralo;
-import com.spire.presentation.packages.sprtqg;
-
 public class sproah {
-    public static byte[] cfr_renamed_7901(byte[] arg0) {
-        return sproah.cfr_renamed_7902(arg0, true);
-    }
+   public static byte[] spr_u2046__u232B_/* $VF was: spr⁆⌫ */(byte[] abyte) {
+      return spr_u2019__u232B_/* $VF was: spr’⌫ */(abyte, true);
+   }
 
-    private /* synthetic */ sproah() {
-    }
+   public static String spr_u2156__u201C_/* $VF was: spr⅖“ */(String s) {
+      int j1 = 3 << 3 ^ 3;
+      int k1 = (3 ^ 5) << 4 ^ 5;
+      int l1 = 5 << 4 ^ (3 ^ 5) << 1;
+      int i2 = s.length();
+      char[] achar1 = new char[i2];
+      boolean flag = true;
+      int j;
+      int l = j = i2 - 1;
+      char[] achar = achar1;
+      int k = l1;
+      j1 = l;
+      int i = k1;
 
-    public static String cfr_renamed_9(String s) {
-        int n = s.length();
-        int n2 = n - 1;
-        char[] cArray = new char[n];
-        int n3 = 5 << 4 ^ (3 ^ 5) << 1;
-        int cfr_ignored_0 = 3 << 3 ^ 3;
-        int n4 = n2;
-        int n5 = (3 ^ 5) << 4 ^ 5;
-        while (n4 >= 0) {
-            int n6 = n2--;
-            cArray[n6] = (char)(s.charAt(n6) ^ n5);
-            if (n2 < 0) break;
-            int n7 = n2--;
-            cArray[n7] = (char)(s.charAt(n7) ^ n3);
-            n4 = n2;
-        }
-        return new String(cArray);
-    }
+      while (j1 >= 0) {
+         k1 = j;
+         int i1 = s.charAt(j);
+         j--;
+         achar[k1] = (char)(i1 ^ i);
+         if (j < 0) {
+            break;
+         }
 
-    public static byte[] cfr_renamed_7902(byte[] arg0, boolean arg1) {
-        int n;
-        int n2 = arg0.length;
-        int n3 = (n2 >>> 3) + 1 << 3;
-        if (arg1) {
-            n3 = Math.max(40, n3);
-        }
-        byte by = (byte)(n3 - n2);
-        byte[] byArray = new byte[n3];
-        System.arraycopy(arg0, 0, byArray, 0, n2);
-        int n4 = n = n2;
-        while (n4 < n3) {
-            byArray[n++] = by;
-            n4 = n;
-        }
-        return byArray;
-    }
+         i1 = j--;
+         achar[i1] = (char)(s.charAt(i1) ^ k);
+         j1 = j;
+      }
 
-    public static byte[] cfr_renamed_7903(byte[] arg0) throws sprtqg {
-        int n;
-        int n2 = arg0.length;
-        byte by = arg0[n2 - 1];
-        int n3 = by & 0xFF;
-        int n4 = n2 - n3;
-        int n5 = n4 - 1;
-        int n6 = 0;
-        int n7 = n = 0;
-        while (n7 < n2) {
-            int n8 = n5 - n >> 31;
-            int n9 = by ^ arg0[n];
-            n6 |= n9 & n8;
-            n7 = ++n;
-        }
-        n6 |= n2 & 7;
-        if ((n6 |= 40 - n2 >> 31) != 0) {
-            throw new sprtqg(spralo.cfr_renamed_9("\u000bR\r\u0013\u0019R\rW\u0000]\u000e\u0013\u000f\\\u001c]\r\u0013\u0000]I@\f@\u001aZ\u0006]IW\bG\b"));
-        }
-        byte[] byArray = new byte[n4];
-        System.arraycopy(arg0, 0, byArray, 0, n4);
-        return byArray;
-    }
+      return new String(achar);
+   }
+
+   public static byte[] spr_u2019__u232B_/* $VF was: spr’⌫ */(byte[] abyte, boolean i) {
+      int j;
+      int k = ((j = abyte.length) >>> 3) + 1 << 3;
+      if (i) {
+         k = Math.max(40, k);
+      }
+
+      byte b0 = (byte)(k - j);
+      byte[] abyte2 = new byte[k];
+      boolean flag = true;
+      byte[] abyte1 = abyte2;
+      int i1 = j;
+      System.arraycopy(abyte, 0, abyte1, 0, j);
+
+      for (int l = j; i1 < k; i1 = l) {
+         abyte1[l++] = b0;
+      }
+
+      return abyte1;
+   }
+
+   public static byte[] spr_u2530__u2326_/* $VF was: spr┰⌦ */(byte[] abyte) throws sprtqg {
+      int i = abyte.length;
+      byte b0;
+      int j = (b0 = abyte[i - 1]) & 255;
+      int k;
+      int l = (k = i - j) - 1;
+      int i1 = 0;
+
+      int j1;
+      for (int l1 = j1 = 0; l1 < i; l1 = j1) {
+         int k1 = l - j1 >> 31;
+         int i2 = b0 ^ abyte[j1];
+         j1++;
+         i1 |= i2 & k1;
+      }
+
+      if (((i1 = i1 | i & 7) | 40 - i >> 31) != 0) {
+         throw new sprtqg(
+            spralo.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u000bR\r\u0013\u0019R\rW\u0000]\u000e\u0013\u000f\\\u001c]\r\u0013\u0000]I@\f@\u001aZ\u0006]IW\bG\b")
+         );
+      }
+
+      byte[] abyte2 = new byte[k];
+      boolean flag = true;
+      byte[] abyte1 = abyte2;
+      System.arraycopy(abyte, 0, abyte1, 0, k);
+      return abyte1;
+   }
 }
-

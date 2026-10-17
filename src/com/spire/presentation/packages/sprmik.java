@@ -1,36 +1,26 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprbj;
-import com.spire.presentation.packages.sprbva;
+public class sprmik implements sprbj {
+   private int spr_u201D_;
+   private byte[] spr_u2031_;
 
-public class sprmik
-implements sprbj {
-    private int cfr_renamed_3;
-    private byte[] cfr_renamed_4;
+   public byte[] spr_u2447_/* $VF was: spr⑇ */() {
+      return this.spr_u2031_;
+   }
 
-    public byte[] cfr_renamed_1521() {
-        return this.cfr_renamed_4;
-    }
+   public int spr_u2021__uFE3B_/* $VF was: spr‡︻ */() {
+      return this.spr_u201D_;
+   }
 
-    public int cfr_renamed_3343() {
-        return this.cfr_renamed_3;
-    }
+   public sprmik(byte[] abyte, int i) {
+      if (abyte.length > 255) {
+         throw new IllegalArgumentException(sprbva.spr_u2156__u201C_/* $VF was: spr⅖“ */("Aa&\u0002xGj\u0002\u007fG}EgJ3ArL3@v\u0002}M3EaGrVvP3V{C}\u0002!\u0017&"));
+      }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprmik(byte[] byArray, int n) {
-        void arg1;
-        void arg0;
-        if (byArray.length > 255) {
-            throw new IllegalArgumentException(sprbva.cfr_renamed_9("Aa&\u0002xGj\u0002\u007fG}EgJ3ArL3@v\u0002}M3EaGrVvP3V{C}\u0002!\u0017&"));
-        }
-        this.cfr_renamed_4 = new byte[((void)arg0).length];
-        this.cfr_renamed_3 = arg1;
-        System.arraycopy(arg0, 0, this.cfr_renamed_4, 0, ((void)arg0).length);
-    }
+      byte[] abyte1 = new byte[abyte.length];
+      boolean flag = true;
+      this.spr_u2031_ = abyte1;
+      this.spr_u201D_ = i;
+      System.arraycopy(abyte, 0, this.spr_u2031_, 0, abyte.length);
+   }
 }
-

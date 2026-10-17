@@ -1,142 +1,128 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.spraed;
-import com.spire.presentation.packages.sprbne;
-import com.spire.presentation.packages.sprhgb;
-import com.spire.presentation.packages.sprlc;
-import com.spire.presentation.packages.sprlre;
-import com.spire.presentation.packages.sprooe;
-import com.spire.presentation.packages.sproqda;
-import com.spire.presentation.packages.sprpse;
-import com.spire.presentation.packages.sprt;
-import com.spire.presentation.packages.sprta;
-import com.spire.presentation.packages.spruj;
-import com.spire.presentation.packages.sprvva;
-import com.spire.presentation.packages.sprytp;
 import java.io.IOException;
 import java.math.BigInteger;
 
-public class sprubd
-implements sprta {
-    private final sprlc cfr_renamed_2;
-    private final spruj cfr_renamed_3;
-    private boolean cfr_renamed_4;
+public class sprubd implements sprta {
+   private final sprlc spr_u203C_;
+   private final spruj spr_u201D_;
+   private boolean spr_u2031_;
 
-    private /* synthetic */ byte[] cfr_renamed_2516(BigInteger arg0, BigInteger arg1) throws IOException {
-        sprlre sprlre2;
-        sprlre sprlre3 = sprlre2 = new sprlre();
-        sprlre3.cfr_renamed_49(new sprooe(arg0));
-        sprlre3.cfr_renamed_49(new sprooe(arg1));
-        return new sprpse(sprlre2).cfr_renamed_104("DER");
-    }
+   public sprubd(spruj spruj, sprlc sprlc) {
+      this.spr_u203C_ = sprlc;
+      this.spr_u201D_ = spruj;
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprubd(spruj spruj2, sprlc sprlc2) {
-        void arg1;
-        sprubd sprubd2 = this;
-        sprubd2.cfr_renamed_2 = arg1;
-        sprubd2.cfr_renamed_3 = spruj2;
-    }
+   @Override
+   public void spr_u244A_/* $VF was: spr⑊ */(byte i) {
+      this.spr_u203C_.spr_u244A_/* $VF was: spr⑊ */((byte)i);
+   }
 
-    @Override
-    public void cfr_renamed_1221(byte arg0) {
-        this.cfr_renamed_2.cfr_renamed_1221(arg0);
-    }
+   @Override
+   public void spr_u2504_/* $VF was: spr┄ */() {
+      this.spr_u203C_.spr_u2504_/* $VF was: spr┄ */();
+   }
 
-    @Override
-    public void cfr_renamed_41() {
-        this.cfr_renamed_2.cfr_renamed_41();
-    }
+   @Override
+   public void spr_u2510_/* $VF was: spr┐ */(boolean i, sprt sprt) {
+      this.spr_u2031_ = (boolean)i;
+      sprhgb sprhgb;
+      boolean flag;
+      if (sprt instanceof spraed) {
+         sprhgb = (sprhgb)((spraed)sprt).spr_u25D1_/* $VF was: spr◑ */();
+         flag = (boolean)i;
+      } else {
+         sprhgb = (sprhgb)sprt;
+         flag = (boolean)i;
+      }
 
-    /*
-     * WARNING - void declaration
-     */
-    @Override
-    public void cfr_renamed_1217(boolean bl, sprt sprt2) {
-        void v0;
-        sprhgb sprhgb2;
-        void arg1;
-        void arg0;
-        this.cfr_renamed_4 = arg0;
-        if (sprt2 instanceof spraed) {
-            sprhgb2 = (sprhgb)((spraed)arg1).cfr_renamed_284();
-            v0 = arg0;
-        } else {
-            sprhgb2 = (sprhgb)arg1;
-            v0 = arg0;
-        }
-        if (v0 != false && !sprhgb2.cfr_renamed_1352()) {
-            throw new IllegalArgumentException(sproqda.cfr_renamed_9("Psdtjtd:Q\u007frojhfi#Jqsu{w\u007f#Qfc-"));
-        }
-        if (arg0 == false && sprhgb2.cfr_renamed_1352()) {
-            throw new IllegalArgumentException(sprytp.cfr_renamed_9("+U\u000fY\u001bY\u001eQ\tY\u0012^]b\u0018A\bY\u000fU\u000e\u0010-E\u001f\\\u0014S]{\u0018IS"));
-        }
-        sprubd sprubd2 = this;
-        sprubd2.cfr_renamed_41();
-        sprubd2.cfr_renamed_3.cfr_renamed_1217((boolean)arg0, (sprt)arg1);
-    }
+      if (flag && !sprhgb.spr_uFEFF__u2014__u2046_/* $VF was: spr﻿—⁆ */()) {
+         throw new IllegalArgumentException(sproqda.spr_u2156__u201C_/* $VF was: spr⅖“ */("Psdtjtd:Q\u007frojhfi#Jqsu{w\u007f#Qfc-"));
+      }
 
-    private /* synthetic */ BigInteger[] cfr_renamed_2515(byte[] arg0) throws IOException {
-        sprbne sprbne2 = (sprbne)sprvva.cfr_renamed_184(arg0);
-        BigInteger[] bigIntegerArray = new BigInteger[2];
-        bigIntegerArray[0] = ((sprooe)sprbne2.cfr_renamed_85(0)).cfr_renamed_97();
-        bigIntegerArray[1] = ((sprooe)sprbne2.cfr_renamed_85(1)).cfr_renamed_97();
-        return bigIntegerArray;
-    }
+      if (!i && sprhgb.spr_uFEFF__u2014__u2046_/* $VF was: spr﻿—⁆ */()) {
+         throw new IllegalArgumentException(
+            sprytp.spr_u2156__u201C_/* $VF was: spr⅖“ */("+U\u000fY\u001bY\u001eQ\tY\u0012^]b\u0018A\bY\u000fU\u000e\u0010-E\u001f\\\u0014S]{\u0018IS")
+         );
+      }
 
-    @Override
-    public void cfr_renamed_1197(byte[] arg0, int arg1, int arg2) {
-        this.cfr_renamed_2.cfr_renamed_1197(arg0, arg1, arg2);
-    }
+      this.spr_u2504_/* $VF was: spr┄ */();
+      this.spr_u201D_.spr_u2510_/* $VF was: spr┐ */((boolean)i, sprt);
+   }
 
-    /*
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    @Override
-    public boolean cfr_renamed_1328(byte[] arg0) {
-        if (this.cfr_renamed_4) {
-            throw new IllegalStateException(sproqda.cfr_renamed_9("^P[Gsd\u007fpnPsdtfh#tln#smswsbvjif~#|lh#lfhj|jybnjum"));
-        }
-        sprubd sprubd2 = this;
-        byte[] byArray = new byte[sprubd2.cfr_renamed_2.cfr_renamed_1218()];
-        sprubd2.cfr_renamed_2.cfr_renamed_1219(byArray, 0);
-        try {
-            sprubd sprubd3 = this;
-            BigInteger[] bigIntegerArray = sprubd3.cfr_renamed_2515(arg0);
-            return sprubd3.cfr_renamed_3.cfr_renamed_2474(byArray, bigIntegerArray[0], bigIntegerArray[1]);
-        }
-        catch (IOException iOException) {
-            return false;
-        }
-    }
+   @Override
+   public void spr_u2449_/* $VF was: spr⑉ */(byte[] abyte, int i, int j) {
+      this.spr_u203C_.spr_u2449_/* $VF was: spr⑉ */(abyte, i, j);
+   }
 
-    /*
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    @Override
-    public byte[] cfr_renamed_1329() {
-        if (!this.cfr_renamed_4) {
-            throw new IllegalStateException(sprytp.cfr_renamed_9("9c<t\u0014W\u0018C\tc\u0014W\u0013U\u000f\u0010\u0013_\t\u0010\u0014^\u0014D\u0014Q\u0011Y\u000eU\u0019\u0010\u001b_\u000f\u0010\u000eY\u001a^\u001cD\bB\u0018\u0010\u001aU\u0013U\u000fQ\tY\u0012^S"));
-        }
-        sprubd sprubd2 = this;
-        byte[] byArray = new byte[sprubd2.cfr_renamed_2.cfr_renamed_1218()];
-        sprubd2.cfr_renamed_2.cfr_renamed_1219(byArray, 0);
-        BigInteger[] bigIntegerArray = this.cfr_renamed_3.cfr_renamed_125(byArray);
-        try {
-            return this.cfr_renamed_2516(bigIntegerArray[0], bigIntegerArray[1]);
-        }
-        catch (IOException iOException) {
-            throw new IllegalStateException(sproqda.cfr_renamed_9("om{avf:wu#\u007fmyl~f:psdtbnvhf"));
-        }
-    }
+   @Override
+   public boolean spr_u2505_/* $VF was: spr┅ */(byte[] abyte) {
+      if (this.spr_u2031_) {
+         throw new IllegalStateException(sproqda.spr_u2156__u201C_/* $VF was: spr⅖“ */("^P[Gsd\u007fpnPsdtfh#tln#smswsbvjif~#|lh#lfhj|jybnjum"));
+      }
+
+      byte[] abyte2 = new byte[this.spr_u203C_.spr_u2522__uFEFF__u2014_/* $VF was: spr┢﻿— */()];
+      boolean flag = true;
+      byte[] abyte1 = abyte2;
+      this.spr_u203C_.spr_u257E_/* $VF was: spr╾ */(abyte1, 0);
+
+      try {
+         BigInteger[] abiginteger = this.spr_u2546__u2031_/* $VF was: spr╆‱ */(abyte);
+         return this.spr_u201D_.spr_u252E_/* $VF was: spr┮ */(abyte1, abiginteger[0], abiginteger[1]);
+      } catch (IOException ioexception) {
+         return false;
+      }
+   }
+
+   @Override
+   public byte[] spr_u2511_/* $VF was: spr┑ */() {
+      if (!this.spr_u2031_) {
+         throw new IllegalStateException(
+            sprytp.spr_u2156__u201C_/* $VF was: spr⅖“ */(
+               "9c<t\u0014W\u0018C\tc\u0014W\u0013U\u000f\u0010\u0013_\t\u0010\u0014^\u0014D\u0014Q\u0011Y\u000eU\u0019\u0010\u001b_\u000f\u0010\u000eY\u001a^\u001cD\bB\u0018\u0010\u001aU\u0013U\u000fQ\tY\u0012^S"
+            )
+         );
+      }
+
+      byte[] abyte1 = new byte[this.spr_u203C_.spr_u2522__uFEFF__u2014_/* $VF was: spr┢﻿— */()];
+      boolean flag = true;
+      byte[] abyte = abyte1;
+      this.spr_u203C_.spr_u257E_/* $VF was: spr╾ */(abyte, 0);
+      BigInteger[] abiginteger = this.spr_u201D_.spr_u2476_/* $VF was: spr⑶ */(abyte);
+
+      try {
+         return this.spr_u2535__u2031_/* $VF was: spr┵‱ */(abiginteger[0], abiginteger[1]);
+      } catch (IOException ioexception) {
+         throw new IllegalStateException(sproqda.spr_u2156__u201C_/* $VF was: spr⅖“ */("om{avf:wu#\u007fmyl~f:psdtbnvhf"));
+      }
+   }
+
+   private byte[] spr_u2535__u2031_(java.math.BigInteger arg0, java.math.BigInteger arg1) throws java.io.IOException {
+      com.spire.presentation.packages.sprlre recoveredValue1 = new com.spire.presentation.packages.sprlre();
+      com.spire.presentation.packages.sprlre recoveredValue2 = recoveredValue1;
+      com.spire.presentation.packages.sprooe recoveredValue4 = new com.spire.presentation.packages.sprooe((java.math.BigInteger)(arg0));
+      ((com.spire.presentation.packages.sprlre)(recoveredValue2)).spr_u2557__u222B_((com.spire.presentation.packages.spra)(recoveredValue4));
+      com.spire.presentation.packages.sprooe recoveredValue6 = new com.spire.presentation.packages.sprooe((java.math.BigInteger)(arg1));
+      ((com.spire.presentation.packages.sprlre)(recoveredValue2)).spr_u2557__u222B_((com.spire.presentation.packages.spra)(recoveredValue6));
+      com.spire.presentation.packages.sprpse recoveredValue8 = new com.spire.presentation.packages.sprpse((com.spire.presentation.packages.sprlre)(recoveredValue2));
+      java.lang.String recoveredValue9 = "DER";
+      byte[] recoveredValue10 = ((com.spire.presentation.packages.sprpse)(recoveredValue8)).spr_u2339__u201C_((java.lang.String)(recoveredValue9));
+      return (byte[])(recoveredValue10);
+   }
+
+   private java.math.BigInteger[] spr_u2546__u2031_(byte[] arg0) throws java.io.IOException {
+      com.spire.presentation.packages.sprvva recoveredValue0 = com.spire.presentation.packages.sprvva.spr_u25D1__u2019_((byte[])(arg0));
+      com.spire.presentation.packages.sprbne recoveredValue1 = (com.spire.presentation.packages.sprbne)(recoveredValue0);
+      com.spire.presentation.packages.sprbne recoveredValue2 = recoveredValue1;
+      java.math.BigInteger[] recoveredValue3 = new java.math.BigInteger[2];
+      com.spire.presentation.packages.spra recoveredValue4 = ((com.spire.presentation.packages.sprbne)(recoveredValue2)).spr_u2026__u222B_((int)(0));
+      com.spire.presentation.packages.sprooe recoveredValue5 = (com.spire.presentation.packages.sprooe)(recoveredValue4);
+      java.math.BigInteger recoveredValue6 = ((com.spire.presentation.packages.sprooe)(recoveredValue5)).spr_u2540_();
+      ((java.lang.Object[])(recoveredValue3))[0] = recoveredValue6;
+      com.spire.presentation.packages.spra recoveredValue7 = ((com.spire.presentation.packages.sprbne)(recoveredValue2)).spr_u2026__u222B_((int)(1));
+      com.spire.presentation.packages.sprooe recoveredValue8 = (com.spire.presentation.packages.sprooe)(recoveredValue7);
+      java.math.BigInteger recoveredValue9 = ((com.spire.presentation.packages.sprooe)(recoveredValue8)).spr_u2540_();
+      ((java.lang.Object[])(recoveredValue3))[1] = recoveredValue9;
+      return (java.math.BigInteger[])(recoveredValue3);
+   }
 }
-

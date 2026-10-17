@@ -1,63 +1,48 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprco;
-import com.spire.presentation.packages.sprlem;
-import com.spire.presentation.packages.sprlyl;
-import com.spire.presentation.packages.sprsv;
-import com.spire.presentation.packages.sprszm;
 import java.io.IOException;
 import java.io.OutputStream;
 import java.util.Iterator;
 
-public class sprlnl
-implements sprsv {
-    private final sprlem cfr_renamed_3;
-    private final sprco cfr_renamed_4;
+public class sprlnl implements sprsv {
+   private final sprlem spr_u201D_;
+   private final sprco spr_u2031_;
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprlnl(sprlem sprlem2, sprco sprco2) {
-        void arg0;
-        sprlnl sprlnl2 = this;
-        sprlnl2.cfr_renamed_3 = arg0;
-        sprlnl2.cfr_renamed_4 = sprco2;
-    }
+   public sprlnl(sprlem sprlem, sprco sprco) {
+      this.spr_u201D_ = sprlem;
+      this.spr_u2031_ = sprco;
+   }
 
-    @Override
-    public sprlem cfr_renamed_696() {
-        return this.cfr_renamed_3;
-    }
+   @Override
+   public sprlem spr_u322C__u20DD__uFEFF__u2014_/* $VF was: spr㈬⃝﻿— */() {
+      return this.spr_u201D_;
+   }
 
-    @Override
-    public void cfr_renamed_624(OutputStream arg0) throws IOException, sprlyl {
-        if (this.cfr_renamed_4 instanceof sprszm) {
-            Iterator<sprco> iterator;
-            sprszm sprszm2 = sprszm.cfr_renamed_23(this.cfr_renamed_4);
-            Iterator<sprco> iterator2 = iterator = sprszm2.iterator();
-            while (iterator2.hasNext()) {
-                sprco sprco2 = iterator.next();
-                iterator2 = iterator;
-                arg0.write(sprco2.cfr_renamed_119().cfr_renamed_104("DER"));
-            }
-        } else {
-            byte[] byArray = this.cfr_renamed_4.cfr_renamed_119().cfr_renamed_104("DER");
-            int n = 1;
-            byte[] byArray2 = byArray;
-            while ((byArray2[n] & 0xFF) > 127) {
-                byArray2 = byArray;
-                ++n;
-            }
-            arg0.write(byArray, ++n, byArray.length - n);
-        }
-    }
+   @Override
+   public void spr_u21AE__uFEFF__u2014_/* $VF was: spr↮﻿— */(OutputStream outputstream) throws IOException, sprlyl {
+      if (this.spr_u2031_ instanceof sprszm) {
+         Iterator iterator;
+         Iterator iterator1 = iterator = sprszm.spr_u2531__u201C_/* $VF was: spr┱“ */(this.spr_u2031_).iterator();
 
-    @Override
-    public Object cfr_renamed_480() {
-        return this.cfr_renamed_4;
-    }
+         while (iterator1.hasNext()) {
+            sprco sprco = (sprco)iterator.next();
+            iterator1 = iterator;
+            outputstream.write(sprco.spr_u201C_/* $VF was: spr“ */().spr_u2339__u201C_/* $VF was: spr⌹“ */("DER"));
+         }
+      } else {
+         byte[] abyte = this.spr_u2031_.spr_u201C_/* $VF was: spr“ */().spr_u2339__u201C_/* $VF was: spr⌹“ */("DER");
+         int i = 1;
+
+         for (byte[] abyte1 = abyte; (abyte1[i] & 255) > 127; i++) {
+            abyte1 = abyte;
+         }
+
+         outputstream.write(abyte, ++i, abyte.length - i);
+      }
+   }
+
+   @Override
+   public Object spr_uFE34__uFEFF__u2014_/* $VF was: spr︴﻿— */() {
+      return this.spr_u2031_;
+   }
 }
-

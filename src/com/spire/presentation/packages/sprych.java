@@ -1,90 +1,85 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.spryme;
 import java.io.FilterOutputStream;
 import java.io.IOException;
 import java.io.OutputStream;
 
-public class sprych
-extends FilterOutputStream {
-    private static final int cfr_renamed_91 = 54;
-    private int cfr_renamed_0 = 0;
-    private static final spryme cfr_renamed_1 = new spryme();
-    private final byte[] cfr_renamed_2;
-    private final byte[] cfr_renamed_3 = new byte[54];
-    private static final int cfr_renamed_4 = 74;
+public class sprych extends FilterOutputStream {
+   private static final int spr_u2018_ = 54;
+   private int spr_u2020_;
+   private static final spryme spr_u2026_ = new spryme();
+   private final byte[] spr_u203C_;
+   private final byte[] spr_u201D_;
+   private static final int spr_u2031_ = 74;
 
-    @Override
-    public void write(byte[] arg0, int arg1, int arg2) throws IOException {
-        int n;
-        int n2 = 54 - this.cfr_renamed_0;
-        if (arg2 < n2) {
-            sprych sprych2 = this;
-            System.arraycopy(arg0, arg1, sprych2.cfr_renamed_3, this.cfr_renamed_0, arg2);
-            sprych2.cfr_renamed_0 += arg2;
-            return;
-        }
-        int n3 = 0;
-        if (this.cfr_renamed_0 > 0) {
-            sprych sprych3 = this;
-            System.arraycopy(arg0, arg1, sprych3.cfr_renamed_3, sprych3.cfr_renamed_0, n2);
-            n3 += n2;
-            this.cfr_renamed_8528(this.cfr_renamed_3, 0);
-        }
-        int n4 = arg2;
-        while ((n = n4 - n3) >= 54) {
-            int n5 = n3;
-            n3 += 54;
-            this.cfr_renamed_8528(arg0, arg1 + n5);
-            n4 = arg2;
-        }
-        System.arraycopy(arg0, arg1 + n3, this.cfr_renamed_3, 0, n);
-        this.cfr_renamed_0 = n;
-    }
+   @Override
+   public void write(byte[] abyte, int i, int j) throws IOException {
+      int k = 54 - this.spr_u2020_;
+      if (j < k) {
+         System.arraycopy(abyte, i, this.spr_u201D_, this.spr_u2020_, j);
+         this.spr_u2020_ += j;
+      } else {
+         int l = 0;
+         if (this.spr_u2020_ > 0) {
+            System.arraycopy(abyte, i, this.spr_u201D_, this.spr_u2020_, k);
+            l += k;
+            this.spr_u258F__u233A_/* $VF was: spr▏⌺ */(this.spr_u201D_, 0);
+         }
 
-    @Override
-    public void write(byte[] arg0) throws IOException {
-        this.write(arg0, 0, arg0.length);
-    }
+         int i1;
+         for (int j1 = j; (i1 = j1 - l) >= 54; j1 = j) {
+            int k1 = l;
+            l += 54;
+            this.spr_u258F__u233A_/* $VF was: spr▏⌺ */(abyte, i + k1);
+         }
 
-    private /* synthetic */ void cfr_renamed_8528(byte[] arg0, int arg1) throws IOException {
-        cfr_renamed_1.cfr_renamed_499(arg0, arg1, 54, this.cfr_renamed_2, 0);
-        sprych sprych2 = this;
-        sprych2.out.write(sprych2.cfr_renamed_2, 0, 74);
-    }
+         System.arraycopy(abyte, i + l, this.spr_u201D_, 0, i1);
+         this.spr_u2020_ = i1;
+      }
+   }
 
-    @Override
-    public void close() throws IOException {
-        if (this.cfr_renamed_0 > 0) {
-            sprych sprych2 = this;
-            int n = cfr_renamed_1.cfr_renamed_499(this.cfr_renamed_3, 0, sprych2.cfr_renamed_0, sprych2.cfr_renamed_2, 0);
-            sprych sprych3 = this;
-            sprych3.cfr_renamed_0 = 0;
-            sprych3.cfr_renamed_2[n++] = 13;
-            sprych3.cfr_renamed_2[n++] = 10;
-            sprych3.out.write(this.cfr_renamed_2, 0, n);
-        }
-        this.out.close();
-    }
+   @Override
+   public void write(byte[] abyte) throws IOException {
+      this.write(abyte, 0, abyte.length);
+   }
 
-    @Override
-    public void write(int arg0) throws IOException {
-        this.cfr_renamed_3[this.cfr_renamed_0++] = (byte)arg0;
-        if (this.cfr_renamed_0 == 54) {
-            sprych sprych2 = this;
-            sprych2.cfr_renamed_8528(sprych2.cfr_renamed_3, 0);
-            sprych2.cfr_renamed_0 = 0;
-        }
-    }
+   @Override
+   public void close() throws IOException {
+      if (this.spr_u2020_ > 0) {
+         int i = spr_u2026_.spr_u222B_/* $VF was: spr∫ */(this.spr_u201D_, 0, this.spr_u2020_, this.spr_u203C_, 0);
+         this.spr_u2020_ = 0;
+         this.spr_u203C_[i++] = 13;
+         this.spr_u203C_[i++] = 10;
+         this.out.write(this.spr_u203C_, 0, i);
+      }
 
-    public sprych(OutputStream arg0) {
-        super(arg0);
-        this.cfr_renamed_2 = new byte[74];
-        this.cfr_renamed_2[72] = 13;
-        this.cfr_renamed_2[73] = 10;
-    }
+      this.out.close();
+   }
+
+   @Override
+   public void write(int i) throws IOException {
+      this.spr_u201D_[this.spr_u2020_++] = (byte)i;
+      if (this.spr_u2020_ == 54) {
+         this.spr_u258F__u233A_/* $VF was: spr▏⌺ */(this.spr_u201D_, 0);
+         this.spr_u2020_ = 0;
+      }
+   }
+
+   public sprych(OutputStream outputstream) {
+      super(outputstream);
+      byte[] abyte1 = new byte[54];
+      boolean flag1 = true;
+      this.spr_u201D_ = abyte1;
+      byte[] abyte = new byte[74];
+      boolean flag = true;
+      this.spr_u203C_ = abyte;
+      this.spr_u2020_ = 0;
+      this.spr_u203C_[72] = 13;
+      this.spr_u203C_[73] = 10;
+   }
+
+   private void spr_u258F__u233A_(byte[] arg0, int arg1) throws IOException {
+      spr_u2026_.spr_u222B_(arg0, arg1, 54, this.spr_u203C_, 0);
+      this.out.write(this.spr_u203C_, 0, 74);
+   }
 }
-

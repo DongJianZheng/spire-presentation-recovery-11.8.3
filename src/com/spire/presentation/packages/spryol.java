@@ -1,103 +1,67 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprcen;
-import com.spire.presentation.packages.sprcog;
-import com.spire.presentation.packages.sprddm;
-import com.spire.presentation.packages.sprgkj;
-import com.spire.presentation.packages.sprgvm;
-import com.spire.presentation.packages.sprhjg;
-import com.spire.presentation.packages.sprjj;
-import com.spire.presentation.packages.sprktm;
-import com.spire.presentation.packages.sprlj;
-import com.spire.presentation.packages.spromm;
-import com.spire.presentation.packages.sproxl;
-import com.spire.presentation.packages.sprpul;
-import com.spire.presentation.packages.sprpwl;
-import com.spire.presentation.packages.sprrvm;
-import com.spire.presentation.packages.sprtpl;
-import com.spire.presentation.packages.sprve;
-import com.spire.presentation.packages.sprxpm;
-import com.spire.presentation.packages.sprzqh;
 import java.math.BigInteger;
 import java.util.ArrayList;
 import java.util.List;
 
 public class spryol {
-    private List<sprktm> cfr_renamed_1;
-    private sprve cfr_renamed_2;
-    private List<sprxpm> cfr_renamed_3;
-    private List<sprddm> cfr_renamed_4;
+   private List<sprktm> spr_u2026_;
+   private sprve spr_u203C_;
+   private List<sprxpm> spr_u201D_ = new ArrayList<>();
+   private List<sprddm> spr_u2031_ = new ArrayList<>();
 
-    public spryol() {
-        this(new sprcog());
-    }
+   public spryol() {
+      this(new sprcog());
+   }
 
-    public spryol cfr_renamed_11027(sprtpl arg0, BigInteger arg1) {
-        return this.cfr_renamed_11028(arg0, new sprktm(arg1));
-    }
+   public spryol spr_u233A__u2500_/* $VF was: spr⌺─ */(sprtpl sprtpl, BigInteger biginteger) {
+      return this.spr_u3020__u2476_/* $VF was: spr〠⑶ */(sprtpl, new sprktm(biginteger));
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public spryol cfr_renamed_11029(sprxpm sprxpm2, sprddm sprddm2, sprktm sprktm2) {
-        void arg2;
-        boolean bl = this.cfr_renamed_3.add(sprxpm2);
-        spryol spryol2 = this;
-        this.cfr_renamed_4.add(sprddm2);
-        spryol2.cfr_renamed_1.add((sprktm)arg2);
-        return spryol2;
-    }
+   public spryol spr_u233C__u2500_/* $VF was: spr⌼─ */(sprxpm sprxpm, sprddm sprddm, sprktm sprktm) {
+      this.spr_u201D_.add(sprxpm);
+      this.spr_u2031_.add(sprddm);
+      this.spr_u2026_.add(sprktm);
+      return this;
+   }
 
-    /*
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    public sproxl cfr_renamed_11030(sprlj arg0) throws sprpwl {
-        int n;
-        sprrvm sprrvm2 = new sprrvm();
-        int n2 = n = 0;
-        while (n2 != this.cfr_renamed_3.size()) {
-            sprjj sprjj2;
-            sprxpm sprxpm2 = this.cfr_renamed_3.get(n);
-            sprktm sprktm2 = this.cfr_renamed_1.get(n);
-            spryol spryol2 = this;
-            sprddm sprddm2 = spryol2.cfr_renamed_2.cfr_renamed_7475(spryol2.cfr_renamed_4.get(n));
-            if (sprddm2 == null) {
-                throw new sprpwl(sprgkj.cfr_renamed_9("\"t/{.aas({%5 y&z3|5},5'z35%|&p2aas3z,52|&{ a4g$"));
-            }
-            try {
-                sprjj2 = arg0.cfr_renamed_5279(sprddm2);
-            }
-            catch (sprhjg sprhjg2) {
-                throw new sprpwl(new StringBuilder().insert(0, sprzqh.cfr_renamed_9("qBeNhI$Xk\fg^aMpI$HmKa_p\u0016$")).append(sprhjg2.getMessage()).toString(), sprhjg2);
-            }
-            sprpul.cfr_renamed_10955(sprxpm2, sprjj2.cfr_renamed_470());
-            sprrvm2.cfr_renamed_5004(new spromm(sprjj2.cfr_renamed_580(), sprktm2));
-            n2 = ++n;
-        }
-        return new sproxl(sprgvm.cfr_renamed_23(new sprcen(sprrvm2)), this.cfr_renamed_2);
-    }
+   public sproxl spr_u2507__u2500_/* $VF was: spr┇─ */(sprlj sprlj) throws sprpwl {
+      sprrvm sprrvm = new sprrvm();
 
-    public spryol(sprve sprve2) {
-        spryol spryol2 = this;
-        spryol spryol3 = this;
-        spryol3.cfr_renamed_3 = new ArrayList<sprxpm>();
-        spryol2.cfr_renamed_4 = new ArrayList<sprddm>();
-        spryol2.cfr_renamed_1 = new ArrayList<sprktm>();
-        spryol2.cfr_renamed_2 = sprve2;
-    }
+      int i;
+      for (int j = i = 0; j != this.spr_u201D_.size(); j = i) {
+         sprxpm sprxpm = this.spr_u201D_.get(i);
+         sprktm sprktm = this.spr_u2026_.get(i);
+         sprddm sprddm;
+         if ((sprddm = this.spr_u203C_.spr_u2588__u2013_/* $VF was: spr█– */(this.spr_u2031_.get(i))) == null) {
+            throw new sprpwl(sprgkj.spr_u2156__u201C_/* $VF was: spr⅖“ */("\"t/{.aas({%5 y&z3|5},5'z35%|&p2aas3z,52|&{ a4g$"));
+         }
 
-    /*
-     * WARNING - void declaration
-     */
-    public spryol cfr_renamed_11028(sprtpl sprtpl2, sprktm sprktm2) {
-        void arg1;
-        void arg0;
-        return this.cfr_renamed_11029(new sprxpm(arg0.cfr_renamed_568()), arg0.cfr_renamed_89(), (sprktm)arg1);
-    }
+         sprjj sprjj;
+         try {
+            sprjj = sprlj.spr_u2013__u00AC_/* $VF was: spr–¬ */(sprddm);
+         } catch (sprhjg sprhjg) {
+            throw new sprpwl(
+               new StringBuilder().insert(0, sprzqh.spr_u2156__u201C_/* $VF was: spr⅖“ */("qBeNhI$Xk\fg^aMpI$HmKa_p\u0016$")).append(sprhjg.getMessage()).toString(),
+               sprhjg
+            );
+         }
+
+         sprpul.spr_u2243__u2500_/* $VF was: spr≃─ */(sprxpm, sprjj.spr_u233C_/* $VF was: spr⌼ */());
+         byte[] abyte = sprjj.spr_u2525_/* $VF was: spr┥ */();
+         i++;
+         sprrvm.spr_u2153__u2502_/* $VF was: spr⅓│ */(new spromm(abyte, sprktm));
+      }
+
+      return new sproxl(sprgvm.spr_u2531__u201C_/* $VF was: spr┱“ */(new sprcen(sprrvm)), this.spr_u203C_);
+   }
+
+   public spryol(sprve sprve) {
+      this.spr_u2026_ = new ArrayList<>();
+      this.spr_u203C_ = sprve;
+   }
+
+   public spryol spr_u3020__u2476_/* $VF was: spr〠⑶ */(sprtpl sprtpl, sprktm sprktm) {
+      return this.spr_u233C__u2500_/* $VF was: spr⌼─ */(new sprxpm(sprtpl.spr_u2509__u201D_/* $VF was: spr┉” */()), sprtpl.spr_u2518__u203B_/* $VF was: spr┘※ */(), sprktm);
+   }
 }
-

@@ -1,11 +1,5 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprddm;
-
 public interface sprwv {
-    public String cfr_renamed_10639(sprddm var1, sprddm var2);
+   String spr_u232D__u2013_/* $VF was: spr⌭– */(sprddm sprddm, sprddm sprddm2);
 }
-

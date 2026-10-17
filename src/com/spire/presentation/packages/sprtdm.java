@@ -1,460 +1,629 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprco;
-import com.spire.presentation.packages.sprfqe;
-import com.spire.presentation.packages.sprian;
-import com.spire.presentation.packages.sprjuaa;
-import com.spire.presentation.packages.sprkoe;
-import com.spire.presentation.packages.sprlem;
-import com.spire.presentation.packages.sprljm;
-import com.spire.presentation.packages.sprmem;
-import com.spire.presentation.packages.sprml;
-import com.spire.presentation.packages.sprrle;
-import com.spire.presentation.packages.sprsjm;
-import com.spire.presentation.packages.spruu;
-import com.spire.presentation.packages.sprxgf;
-import com.spire.presentation.packages.sprxjm;
 import java.io.IOException;
 import java.util.Enumeration;
 import java.util.Hashtable;
 import java.util.Vector;
 
 public class sprtdm {
-    public static String cfr_renamed_4457(String arg0) {
-        if (arg0.indexOf("  ") < 0) {
-            return arg0;
-        }
-        StringBuffer stringBuffer = new StringBuffer();
-        char c = arg0.charAt(0);
-        stringBuffer.append(c);
-        int n = 1;
-        int n2 = n;
-        while (n2 < arg0.length()) {
-            char c2 = arg0.charAt(n);
-            if (c != ' ' || c2 != ' ') {
-                stringBuffer.append(c2);
-                c = c2;
+   public static String spr_u2507__u2031_/* $VF was: spr┇‱ */(String s) {
+      if (s.indexOf("  ") < 0) {
+         return s;
+      }
+
+      StringBuffer stringbuffer;
+      char c0;
+      (stringbuffer = new StringBuffer()).append(c0 = s.charAt(0));
+      int i = 1;
+
+      for (int j = i; j < s.length(); j = ++i) {
+         char c1 = s.charAt(i);
+         if (c0 != ' ' || c1 != ' ') {
+            stringbuffer.append(c1);
+            c0 = c1;
+         }
+      }
+
+      return stringbuffer.toString();
+   }
+
+   public static String spr_u233C__u2031_/* $VF was: spr⌼‱ */(String s) {
+      sprxgf sprxgf;
+      if (s.length() > 0 && s.charAt(0) == '#' && (sprxgf = spr_u2446__u2031_/* $VF was: spr⑆‱ */(s)) instanceof sprml) {
+         s = ((sprml)sprxgf).spr_u2327_/* $VF was: spr⌧ */();
+      }
+
+      int l;
+      if ((l = (s = sprkoe.spr_u2578__u201D_/* $VF was: spr╸” */(s)).length()) < 2) {
+         return s;
+      }
+
+      byte b0 = 0;
+      int i = l - 1;
+
+      for (byte b1 = b0; b1 < i && s.charAt(b0) == '\\' && s.charAt(b0 + 1) == ' '; b1 = b0) {
+         b0 += 2;
+      }
+
+      int j = i;
+      int k = b0 + 1;
+
+      for (int i1 = j; i1 > k && s.charAt(j - 1) == '\\' && s.charAt(j) == ' '; i1 = j) {
+         j -= 2;
+      }
+
+      if (b0 > 0 || j < i) {
+         s = s.substring(b0, j + 1);
+      }
+
+      return spr_u2507__u2031_/* $VF was: spr┇‱ */(s);
+   }
+
+   public static sprlem spr_u250D__u21C7_/* $VF was: spr┍⇇ */(String s, Hashtable hashtable) {
+      if (sprkoe.spr_u2543__u201D_/* $VF was: spr╃” */(s).startsWith(sprrle.spr_u2156__u201C_/* $VF was: spr⅖“ */("(>#Y"))) {
+         return new sprlem(s.substring(4));
+      } else if (s.charAt(0) >= '0' && s.charAt(0) <= '9') {
+         return new sprlem(s);
+      } else {
+         sprlem sprlem;
+         if ((sprlem = (sprlem)hashtable.get(sprkoe.spr_u2578__u201D_/* $VF was: spr╸” */(s))) == null) {
+            throw new IllegalArgumentException(
+               new StringBuilder()
+                  .insert(0, sprjuaa.spr_u2156__u201C_/* $VF was: spr⅖“ */("&,\u0018,\u001c5\u001db\u001c \u0019'\u00106S+\u0017b^b"))
+                  .append(s)
+                  .append(
+                     sprrle.spr_u2156__u201C_/* $VF was: spr⅖“ */(
+                        "WJW\u0017\u0016\u0014\u0004\u0002\u0013G\u0003\bW\u0003\u001e\u0014\u0003\u000e\u0019\u0000\u0002\u000e\u0004\u000f\u0012\u0003W\t\u0016\n\u0012"
+                     )
+                  )
+                  .toString()
+            );
+         } else {
+            return sprlem;
+         }
+      }
+   }
+
+   public static String[] spr_u2521__u2501_/* $VF was: spr┡━ */(sprlem sprlem, Hashtable hashtable) {
+      int i = 0;
+      Enumeration enumeration = hashtable.elements();
+
+      label28:
+      while (true) {
+         for (Enumeration enumeration2 = enumeration; enumeration2.hasMoreElements(); i++) {
+            if (!sprlem.equals(enumeration.nextElement())) {
+               continue label28;
             }
-            n2 = ++n;
-        }
-        return stringBuffer.toString();
-    }
 
-    private static /* synthetic */ boolean cfr_renamed_4558(char arg0) {
-        return '0' <= arg0 && arg0 <= '9' || 'a' <= arg0 && arg0 <= 'f' || 'A' <= arg0 && arg0 <= 'F';
-    }
+            enumeration2 = enumeration;
+         }
 
-    public static String cfr_renamed_4456(String arg0) {
-        int n;
-        sprxgf sprxgf2;
-        if (arg0.length() > 0 && arg0.charAt(0) == '#' && (sprxgf2 = sprtdm.cfr_renamed_4450(arg0)) instanceof sprml) {
-            arg0 = ((sprml)((Object)sprxgf2)).cfr_renamed_314();
-        }
-        if ((n = (arg0 = sprkoe.cfr_renamed_425(arg0)).length()) < 2) {
-            return arg0;
-        }
-        int n2 = 0;
-        int n3 = n - 1;
-        int n4 = n2;
-        while (n4 < n3 && arg0.charAt(n2) == '\\' && arg0.charAt(n2 + 1) == ' ') {
-            n4 = n2 += 2;
-        }
-        int n5 = n3;
-        int n6 = n2 + 1;
-        int n7 = n5;
-        while (n7 > n6 && arg0.charAt(n5 - 1) == '\\' && arg0.charAt(n5) == ' ') {
-            n7 = n5 -= 2;
-        }
-        if (n2 > 0 || n5 < n3) {
-            arg0 = arg0.substring(n2, n5 + 1);
-        }
-        return sprtdm.cfr_renamed_4457(arg0);
-    }
+         String[] astring1 = new String[i];
+         boolean flag = true;
+         String[] astring = astring1;
+         i = 0;
+         Enumeration enumeration1 = hashtable.keys();
 
-    public static sprlem cfr_renamed_4546(String arg0, Hashtable arg1) {
-        if (sprkoe.cfr_renamed_116(arg0).startsWith(sprrle.cfr_renamed_9("(>#Y"))) {
-            return new sprlem(arg0.substring(4));
-        }
-        if (arg0.charAt(0) >= '0' && arg0.charAt(0) <= '9') {
-            return new sprlem(arg0);
-        }
-        sprlem sprlem2 = (sprlem)arg1.get(sprkoe.cfr_renamed_425(arg0));
-        if (sprlem2 == null) {
-            throw new IllegalArgumentException(new StringBuilder().insert(0, sprjuaa.cfr_renamed_9("&,\u0018,\u001c5\u001db\u001c \u0019'\u00106S+\u0017b^b")).append(arg0).append(sprrle.cfr_renamed_9("WJW\u0017\u0016\u0014\u0004\u0002\u0013G\u0003\bW\u0003\u001e\u0014\u0003\u000e\u0019\u0000\u0002\u000e\u0004\u000f\u0012\u0003W\t\u0016\n\u0012")).toString());
-        }
-        return sprlem2;
-    }
-
-    public static String[] cfr_renamed_11172(sprlem arg0, Hashtable arg1) {
-        int n = 0;
-        String[] stringArray = arg1.elements();
-        block0: while (true) {
-            String[] stringArray2 = stringArray;
-            while (stringArray2.hasMoreElements()) {
-                if (!arg0.equals(stringArray.nextElement())) continue block0;
-                stringArray2 = stringArray;
-                ++n;
+         while (enumeration1.hasMoreElements()) {
+            String s = (String)enumeration1.nextElement();
+            if (sprlem.equals(hashtable.get(s))) {
+               astring[i++] = s;
             }
+         }
+
+         return astring;
+      }
+   }
+
+   public static void spr_u250E__u2501_/* $VF was: spr┎━ */(StringBuffer stringbuffer, sprxjm sprxjm, Hashtable hashtable) {
+      if (sprxjm.spr_u2504__u21C6_/* $VF was: spr┄⇆ */()) {
+         sprmem[] asprmem = sprxjm.spr_u2540__u21C6_/* $VF was: spr╀⇆ */();
+         boolean flag = true;
+
+         int i;
+         for (int j = i = 0; j != asprmem.length; j = i) {
+            StringBuffer stringbuffer1;
+            if (flag) {
+               flag = false;
+               stringbuffer1 = stringbuffer;
+            } else {
+               stringbuffer1 = stringbuffer;
+               stringbuffer.append('+');
+            }
+
+            spr_u2031__u2501_/* $VF was: spr‱━ */(stringbuffer1, asprmem[i++], hashtable);
+         }
+      } else if (sprxjm.spr_u2530__u21C7_/* $VF was: spr┰⇇ */() != null) {
+         spr_u2031__u2501_/* $VF was: spr‱━ */(stringbuffer, sprxjm.spr_u2530__u21C7_/* $VF was: spr┰⇇ */(), hashtable);
+      }
+   }
+
+   public static String spr_u2156__u201C_/* $VF was: spr⅖“ */(String s) {
+      int j1 = (2 ^ 5) << 4 ^ 2 << 1;
+      int k1 = (3 ^ 5) << 4 ^ (2 ^ 5) << 1;
+      int l1 = (3 ^ 5) << 3 ^ 3 ^ 5;
+      int i2 = s.length();
+      char[] achar1 = new char[i2];
+      boolean flag = true;
+      int j;
+      int l = j = i2 - 1;
+      char[] achar = achar1;
+      int k = l1;
+      j1 = l;
+      int i = k1;
+
+      while (j1 >= 0) {
+         k1 = j;
+         int i1 = s.charAt(j);
+         j--;
+         achar[k1] = (char)(i1 ^ i);
+         if (j < 0) {
             break;
-        }
-        stringArray = new String[n];
-        n = 0;
-        Enumeration enumeration = arg1.keys();
-        while (enumeration.hasMoreElements()) {
-            String string = (String)enumeration.nextElement();
-            if (!arg0.equals(arg1.get(string))) continue;
-            stringArray[n++] = string;
-        }
-        return stringArray;
-    }
+         }
 
-    private static /* synthetic */ int cfr_renamed_4556(char arg0) {
-        if ('0' <= arg0 && arg0 <= '9') {
-            return arg0 - 48;
-        }
-        if ('a' <= arg0 && arg0 <= 'f') {
-            return arg0 - 97 + 10;
-        }
-        return arg0 - 65 + 10;
-    }
+         i1 = j--;
+         achar[i1] = (char)(s.charAt(i1) ^ k);
+         j1 = j;
+      }
 
-    public static void cfr_renamed_11171(StringBuffer arg0, sprxjm arg1, Hashtable arg2) {
-        if (arg1.cfr_renamed_4539()) {
-            int n;
-            sprmem[] sprmemArray = arg1.cfr_renamed_4540();
-            boolean bl = true;
-            int n2 = n = 0;
-            while (n2 != sprmemArray.length) {
-                StringBuffer stringBuffer;
-                if (bl) {
-                    bl = false;
-                    stringBuffer = arg0;
-                } else {
-                    StringBuffer stringBuffer2 = arg0;
-                    stringBuffer = stringBuffer2;
-                    stringBuffer2.append('+');
-                }
-                sprtdm.cfr_renamed_11174(stringBuffer, sprmemArray[n++], arg2);
-                n2 = n;
+      return new String(achar);
+   }
+
+   public static String spr_u2520__u2501_/* $VF was: spr┠━ */(sprco sprco) {
+      return spr_u233C__u2031_/* $VF was: spr⌼‱ */(spr_u2593__u2500_/* $VF was: spr▓─ */(sprco));
+   }
+
+   public static sprxjm[] spr_u25D0__u2500_/* $VF was: spr◐─ */(String s, spruu spruu) {
+      sprsjm sprsjmxxxxx = new sprsjm(s);
+      sprljm sprljm = new sprljm(spruu);
+
+      while (sprsjmxxxxx.spr_u2031__u21AE_/* $VF was: spr‱↮ */()) {
+         String s1;
+         if ((s1 = sprsjmxxxxx.spr_u3028__u21AE_/* $VF was: spr〨↮ */()).indexOf(43) > 0) {
+            sprsjm sprsjmx = new sprsjm(s1, '+');
+            sprsjm sprsjmxx;
+            sprsjm sprsjmxxx = sprsjmxx = new sprsjm(sprsjmx.spr_u3028__u21AE_/* $VF was: spr〨↮ */(), '=');
+            String s4 = sprsjmxxx.spr_u3028__u21AE_/* $VF was: spr〨↮ */();
+            if (!sprsjmxxx.spr_u2031__u21AE_/* $VF was: spr‱↮ */()) {
+               throw new IllegalArgumentException(
+                  sprrle.spr_u2156__u201C_/* $VF was: spr⅖“ */(
+                     "\u0005\u0016\u0003\u001b\u001eW\u0001\u0018\u0015\u001a\u0006\u0003\u0013\u0012\u0003W\u0003\u001e\u0015\u0012\u0004\u0003\b\u0005\u001eW\u0014\u0003\u0015\u001e\t\u0010"
+                  )
+               );
             }
-        } else if (arg1.cfr_renamed_4541() != null) {
-            sprtdm.cfr_renamed_11174(arg0, arg1.cfr_renamed_4541(), arg2);
-        }
-    }
 
-    public static String cfr_renamed_9(String s) {
-        int n = s.length();
-        int n2 = n - 1;
-        char[] cArray = new char[n];
-        int n3 = (3 ^ 5) << 3 ^ (3 ^ 5);
-        int cfr_ignored_0 = (2 ^ 5) << 4 ^ 2 << 1;
-        int n4 = n2;
-        int n5 = (3 ^ 5) << 4 ^ (2 ^ 5) << 1;
-        while (n4 >= 0) {
-            int n6 = n2--;
-            cArray[n6] = (char)(s.charAt(n6) ^ n5);
-            if (n2 < 0) break;
-            int n7 = n2--;
-            cArray[n7] = (char)(s.charAt(n7) ^ n3);
-            n4 = n2;
-        }
-        return new String(cArray);
-    }
+            String s5 = sprsjmxx.spr_u3028__u21AE_/* $VF was: spr〨↮ */();
+            sprlem sprlem = spruu.spr_u215D_/* $VF was: spr⅝ */(s4.trim());
+            if (sprsjmx.spr_u2031__u21AE_/* $VF was: spr‱↮ */()) {
+               Vector vector = new Vector();
+               Vector vector1 = new Vector();
+               sprsjmxxx = sprsjmx;
+               vector.addElement(sprlem);
+               vector1.addElement(spr_u2328__u2030_/* $VF was: spr⌨‰ */(s5));
 
-    private static /* synthetic */ boolean cfr_renamed_11175(sprmem arg0, sprmem arg1) {
-        String string;
-        sprlem sprlem2;
-        if (arg0 == arg1) {
-            return true;
-        }
-        if (null == arg0 || null == arg1) {
-            return false;
-        }
-        sprlem sprlem3 = arg0.cfr_renamed_324();
-        if (!sprlem3.cfr_renamed_5078(sprlem2 = arg1.cfr_renamed_324())) {
-            return false;
-        }
-        String string2 = sprtdm.cfr_renamed_11176(arg0.cfr_renamed_97());
-        return string2.equals(string = sprtdm.cfr_renamed_11176(arg1.cfr_renamed_97()));
-    }
+               while (sprsjmxxx.spr_u2031__u21AE_/* $VF was: spr‱↮ */()) {
+                  sprsjmxxx = sprsjmxx = new sprsjm(sprsjmx.spr_u3028__u21AE_/* $VF was: spr〨↮ */(), '=');
+                  s4 = sprsjmxxx.spr_u3028__u21AE_/* $VF was: spr〨↮ */();
+                  if (!sprsjmxxx.spr_u2031__u21AE_/* $VF was: spr‱↮ */()) {
+                     throw new IllegalArgumentException(
+                        sprjuaa.spr_u2156__u201C_/* $VF was: spr⅖“ */(
+                           "\u0011#\u0017.\nb\u0015-\u0001/\u00126\u0007'\u0017b\u0017+\u0001'\u00106\u001c0\nb\u00006\u0001+\u001d%"
+                        )
+                     );
+                  }
 
-    private static /* synthetic */ String cfr_renamed_4455(String arg0) {
-        int n;
-        if (arg0.length() == 0 || arg0.indexOf(92) < 0 && arg0.indexOf(34) < 0) {
-            return arg0.trim();
-        }
-        char[] cArray = arg0.toCharArray();
-        boolean bl = false;
-        boolean bl2 = false;
-        StringBuffer stringBuffer = new StringBuffer(arg0.length());
-        int n2 = 0;
-        if (cArray[0] == '\\' && cArray[1] == '#') {
-            n2 = 2;
-            stringBuffer.append(sprjuaa.cfr_renamed_9("/a"));
-        }
-        boolean bl3 = false;
-        int n3 = 0;
-        char c = '\u0000';
-        int n4 = n = n2;
-        while (n4 != cArray.length) {
-            char c2 = cArray[n];
-            if (c2 != ' ') {
-                bl3 = true;
+                  s5 = sprsjmxx.spr_u3028__u21AE_/* $VF was: spr〨↮ */();
+                  sprlem = spruu.spr_u215D_/* $VF was: spr⅝ */(s4.trim());
+                  sprsjmxxx = sprsjmx;
+                  vector.addElement(sprlem);
+                  vector1.addElement(spr_u2328__u2030_/* $VF was: spr⌨‰ */(s5));
+               }
+
+               sprljm.spr_u2527__u2501_/* $VF was: spr┧━ */(spr_u251B__u21C7_/* $VF was: spr┛⇇ */(vector), spr_u2447__u21C7_/* $VF was: spr⑇⇇ */(vector1));
+            } else {
+               sprljm.spr_u2587__u2500_/* $VF was: spr▇─ */(sprlem, spr_u2328__u2030_/* $VF was: spr⌨‰ */(s5));
             }
-            if (c2 == '\"') {
-                if (!bl) {
-                    bl2 = !bl2;
-                } else {
-                    stringBuffer.append(c2);
-                }
-                bl = false;
-            } else if (c2 == '\\' && !bl && !bl2) {
-                bl = true;
-                n3 = stringBuffer.length();
-            } else if (c2 != ' ' || bl || bl3) {
-                if (bl && sprtdm.cfr_renamed_4558(c2)) {
-                    if (c != '\u0000') {
-                        stringBuffer.append((char)(sprtdm.cfr_renamed_4556(c) * 16 + sprtdm.cfr_renamed_4556(c2)));
-                        bl = false;
-                        c = '\u0000';
-                    } else {
-                        c = c2;
-                    }
-                } else {
-                    stringBuffer.append(c2);
-                    bl = false;
-                }
+         } else {
+            sprsjm sprsjmx;
+            sprsjm sprsjmxx = sprsjmx = new sprsjm(s1, '=');
+            String s2 = sprsjmxx.spr_u3028__u21AE_/* $VF was: spr〨↮ */();
+            if (!sprsjmxx.spr_u2031__u21AE_/* $VF was: spr‱↮ */()) {
+               throw new IllegalArgumentException(
+                  sprrle.spr_u2156__u201C_/* $VF was: spr⅖“ */(
+                     "\u0005\u0016\u0003\u001b\u001eW\u0001\u0018\u0015\u001a\u0006\u0003\u0013\u0012\u0003W\u0003\u001e\u0015\u0012\u0004\u0003\b\u0005\u001eW\u0014\u0003\u0015\u001e\t\u0010"
+                  )
+               );
             }
-            n4 = ++n;
-        }
-        if (stringBuffer.length() > 0) {
-            StringBuffer stringBuffer2 = stringBuffer;
-            while (stringBuffer2.charAt(stringBuffer.length() - 1) == ' ' && n3 != stringBuffer.length() - 1) {
-                StringBuffer stringBuffer3 = stringBuffer;
-                stringBuffer2 = stringBuffer3;
-                stringBuffer3.setLength(stringBuffer3.length() - 1);
-            }
-        }
-        return stringBuffer.toString();
-    }
 
-    public static String cfr_renamed_11176(sprco arg0) {
-        return sprtdm.cfr_renamed_4456(sprtdm.cfr_renamed_11177(arg0));
-    }
+            String s3 = sprsjmx.spr_u3028__u21AE_/* $VF was: spr〨↮ */();
+            sprlem sprlemx = spruu.spr_u215D_/* $VF was: spr⅝ */(s2.trim());
+            sprljm.spr_u2587__u2500_/* $VF was: spr▇─ */(sprlemx, spr_u2328__u2030_/* $VF was: spr⌨‰ */(s3));
+         }
+      }
 
-    private static /* synthetic */ String[] cfr_renamed_4553(Vector arg0) {
-        int n;
-        String[] stringArray = new String[arg0.size()];
-        int n2 = n = 0;
-        while (n2 != stringArray.length) {
-            int n3 = n++;
-            stringArray[n3] = (String)arg0.elementAt(n3);
-            n2 = n;
-        }
-        return stringArray;
-    }
+      return sprljm.spr_u2535__u2013_/* $VF was: spr┵– */().spr_u2525__u21C6_/* $VF was: spr┥⇆ */();
+   }
 
-    public static sprxjm[] cfr_renamed_11170(String arg0, spruu arg1) {
-        sprsjm sprsjm2 = new sprsjm(arg0);
-        sprljm sprljm2 = new sprljm(arg1);
-        while (sprsjm2.cfr_renamed_4444()) {
-            Object object;
-            String string;
-            Object object2;
-            sprsjm sprsjm3;
-            String string2 = sprsjm2.cfr_renamed_4445();
-            if (string2.indexOf(43) > 0) {
-                sprsjm3 = new sprsjm(string2, '+');
-                object2 = new sprsjm(sprsjm3.cfr_renamed_4445(), '=');
-                string = ((sprsjm)object2).cfr_renamed_4445();
-                if (!((sprsjm)object2).cfr_renamed_4444()) {
-                    throw new IllegalArgumentException(sprrle.cfr_renamed_9("\u0005\u0016\u0003\u001b\u001eW\u0001\u0018\u0015\u001a\u0006\u0003\u0013\u0012\u0003W\u0003\u001e\u0015\u0012\u0004\u0003\b\u0005\u001eW\u0014\u0003\u0015\u001e\t\u0010"));
-                }
-                object = ((sprsjm)object2).cfr_renamed_4445();
-                sprlem sprlem2 = arg1.cfr_renamed_4531(string.trim());
-                if (sprsjm3.cfr_renamed_4444()) {
-                    Vector<sprlem> vector = new Vector<sprlem>();
-                    Vector<String> vector2 = new Vector<String>();
-                    sprsjm sprsjm4 = sprsjm3;
-                    vector.addElement(sprlem2);
-                    vector2.addElement(sprtdm.cfr_renamed_4455((String)object));
-                    while (sprsjm4.cfr_renamed_4444()) {
-                        object2 = new sprsjm(sprsjm3.cfr_renamed_4445(), '=');
-                        string = ((sprsjm)object2).cfr_renamed_4445();
-                        if (!((sprsjm)object2).cfr_renamed_4444()) {
-                            throw new IllegalArgumentException(sprjuaa.cfr_renamed_9("\u0011#\u0017.\nb\u0015-\u0001/\u00126\u0007'\u0017b\u0017+\u0001'\u00106\u001c0\nb\u00006\u0001+\u001d%"));
-                        }
-                        object = ((sprsjm)object2).cfr_renamed_4445();
-                        sprlem2 = arg1.cfr_renamed_4531(string.trim());
-                        sprsjm4 = sprsjm3;
-                        vector.addElement(sprlem2);
-                        vector2.addElement(sprtdm.cfr_renamed_4455((String)object));
-                    }
-                    sprljm2.cfr_renamed_11161(sprtdm.cfr_renamed_4554(vector), sprtdm.cfr_renamed_4553(vector2));
-                    continue;
-                }
-                sprljm2.cfr_renamed_9498(sprlem2, sprtdm.cfr_renamed_4455((String)object));
-                continue;
-            }
-            sprsjm3 = new sprsjm(string2, '=');
-            object2 = sprsjm3.cfr_renamed_4445();
-            if (!sprsjm3.cfr_renamed_4444()) {
-                throw new IllegalArgumentException(sprrle.cfr_renamed_9("\u0005\u0016\u0003\u001b\u001eW\u0001\u0018\u0015\u001a\u0006\u0003\u0013\u0012\u0003W\u0003\u001e\u0015\u0012\u0004\u0003\b\u0005\u001eW\u0014\u0003\u0015\u001e\t\u0010"));
-            }
-            string = sprsjm3.cfr_renamed_4445();
-            object = arg1.cfr_renamed_4531(((String)object2).trim());
-            sprljm2.cfr_renamed_9498((sprlem)object, sprtdm.cfr_renamed_4455(string));
-        }
-        return sprljm2.cfr_renamed_1451().cfr_renamed_4544();
-    }
+   public static sprco spr_u252A__u21C6_/* $VF was: spr┪⇆ */(String s, int i) throws IOException {
+      byte[] abyte1 = new byte[(s.length() - i) / 2];
+      byte b0 = 1;
+      byte[] abyte = abyte1;
 
-    /*
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    private static /* synthetic */ sprxgf cfr_renamed_4450(String arg0) {
-        try {
-            return sprxgf.cfr_renamed_184(sprfqe.cfr_renamed_5216(arg0, 1, arg0.length() - 1));
-        }
-        catch (IOException iOException) {
-            throw new IllegalStateException(new StringBuilder().insert(0, sprjuaa.cfr_renamed_9("\u0006,\u0018,\u001c5\u001db\u0016,\u0010-\u0017+\u001d%S+\u001db\u001d#\u001e'Ib")).append(iOException).toString());
-        }
-    }
+      int j;
+      for (int k = j = 0; k != abyte.length; k = j) {
+         char c0 = s.charAt(j * 2 + i);
+         char c1 = s.charAt(j * 2 + i + 1);
+         int l = j;
+         b0 = (byte)(spr_u2533__u21C7_/* $VF was: spr┳⇇ */(c0) << 4 | spr_u2533__u21C7_/* $VF was: spr┳⇇ */(c1));
+         j++;
+         abyte[l] = b0;
+      }
 
-    public static sprco cfr_renamed_4555(String arg0, int arg1) throws IOException {
-        int n;
-        byte[] byArray = new byte[(arg0.length() - arg1) / 2];
-        int n2 = n = 0;
-        while (n2 != byArray.length) {
-            String string = arg0;
-            char c = string.charAt(n * 2 + arg1);
-            char c2 = string.charAt(n * 2 + arg1 + 1);
-            byArray[n++] = (byte)(sprtdm.cfr_renamed_4556(c) << 4 | sprtdm.cfr_renamed_4556(c2));
-            n2 = n;
-        }
-        return sprxgf.cfr_renamed_184(byArray);
-    }
+      return sprxgf.spr_u25D1__u2019_/* $VF was: spr◑’ */(abyte);
+   }
 
-    private static /* synthetic */ sprlem[] cfr_renamed_4554(Vector arg0) {
-        int n;
-        sprlem[] sprlemArray = new sprlem[arg0.size()];
-        int n2 = n = 0;
-        while (n2 != sprlemArray.length) {
-            int n3 = n++;
-            sprlemArray[n3] = (sprlem)arg0.elementAt(n3);
-            n2 = n;
-        }
-        return sprlemArray;
-    }
+      public static boolean spr_u3181__u2500_(com.spire.presentation.packages.sprxjm arg0, com.spire.presentation.packages.sprxjm arg1) {
+      int recoveredValue0 = ((com.spire.presentation.packages.sprxjm)(arg0)).spr_u2339_();
+      int recoveredValue1 = ((com.spire.presentation.packages.sprxjm)(arg1)).spr_u2339_();
+      if (!(recoveredValue0 == recoveredValue1)) {
+         return ((0 & 1) != 0);
+      }
+      com.spire.presentation.packages.sprmem[] recoveredValue2 = ((com.spire.presentation.packages.sprxjm)(arg0)).spr_u2540__u21C6_();
+      com.spire.presentation.packages.sprmem[] recoveredValue3 = recoveredValue2;
+      com.spire.presentation.packages.sprmem[] recoveredValue4 = ((com.spire.presentation.packages.sprxjm)(arg1)).spr_u2540__u21C6_();
+      com.spire.presentation.packages.sprmem[] recoveredValue5 = recoveredValue4;
+      int recoveredValue6 = recoveredValue3.length;
+      int recoveredValue7 = recoveredValue5.length;
+      if (!(recoveredValue6 == recoveredValue7)) {
+         return ((0 & 1) != 0);
+      }
+      int recoveredValue8 = 0;
+      int recoveredValue9 = (int)(recoveredValue8);
+      int recoveredValue10 = (int)(0);
+      looprecoveredValue11: while (true) {
+         int recoveredValue12 = recoveredValue3.length;
+         if (recoveredValue10 == recoveredValue12) {
+            return ((1 & 1) != 0);
+         } else {
+            com.spire.presentation.packages.sprmem recoveredValue13 = recoveredValue3[recoveredValue9];
+            com.spire.presentation.packages.sprmem recoveredValue14 = recoveredValue5[recoveredValue9];
+            boolean recoveredValue15 = com.spire.presentation.packages.sprtdm.spr_u2449__u2501_((com.spire.presentation.packages.sprmem)(recoveredValue13), (com.spire.presentation.packages.sprmem)(recoveredValue14));
+            if (!((recoveredValue15 ? 1 : 0) != 0)) {
+               return ((0 & 1) != 0);
+            }
+            int recoveredValue16 = recoveredValue9 + (1);
+            int recoveredValue17 = (int)(recoveredValue16);
+            int recoveredValue18 = (int)(recoveredValue16);
+            recoveredValue9 = recoveredValue17;
+            recoveredValue10 = recoveredValue18;
+            continue looprecoveredValue11;
+         }
+      }
+   }
 
-    public static boolean cfr_renamed_7348(sprxjm arg0, sprxjm arg1) {
-        int n;
-        sprmem[] sprmemArray;
-        if (arg0.cfr_renamed_84() != arg1.cfr_renamed_84()) {
-            return false;
-        }
-        sprmem[] sprmemArray2 = arg0.cfr_renamed_4540();
-        if (sprmemArray2.length != (sprmemArray = arg1.cfr_renamed_4540()).length) {
-            return false;
-        }
-        int n2 = n = 0;
-        while (n2 != sprmemArray2.length) {
-            if (!sprtdm.cfr_renamed_11175(sprmemArray2[n], sprmemArray[n])) {
-                return false;
-            }
-            n2 = ++n;
-        }
-        return true;
-    }
 
-    /*
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    public static String cfr_renamed_11177(sprco arg0) {
-        int n;
-        int n2;
-        StringBuffer stringBuffer;
-        StringBuffer stringBuffer2 = new StringBuffer();
-        if (arg0 instanceof sprml && !(arg0 instanceof sprian)) {
-            String string = ((sprml)((Object)arg0)).cfr_renamed_314();
-            if (string.length() > 0 && string.charAt(0) == '#') {
-                stringBuffer2.append('\\');
-            }
-            StringBuffer stringBuffer3 = stringBuffer2;
-            stringBuffer = stringBuffer3;
-            stringBuffer3.append(string);
-        } else {
-            try {
-                stringBuffer2.append('#');
-                stringBuffer2.append(sprfqe.cfr_renamed_503(arg0.cfr_renamed_119().cfr_renamed_104("DER")));
-                stringBuffer = stringBuffer2;
-            }
-            catch (IOException iOException) {
-                throw new IllegalArgumentException(sprrle.cfr_renamed_9("8\u0013\u001f\u0002\u0005G\u0001\u0006\u001b\u0012\u0012G\u001f\u0006\u0004G\u0019\bW\u0002\u0019\u0004\u0018\u0003\u0012\u0003W\u0001\u0018\u0015\u001a"));
-            }
-        }
-        int n3 = stringBuffer.length();
-        int n4 = 0;
-        if (stringBuffer2.length() >= 2 && stringBuffer2.charAt(0) == '\\' && stringBuffer2.charAt(1) == '#') {
-            n4 += 2;
-        }
-        int n5 = n4;
-        block5: while (n5 != n3) {
-            switch (stringBuffer2.charAt(n4)) {
-                case '\"': 
-                case '+': 
-                case ',': 
-                case ';': 
-                case '<': 
-                case '=': 
-                case '>': 
-                case '\\': {
-                    int n6 = n4;
-                    stringBuffer2.insert(n6, "\\");
-                    ++n3;
-                    n5 = n4 += 2;
-                    continue block5;
-                }
-            }
-            n5 = ++n4;
-        }
-        if (stringBuffer2.length() > 0) {
-            StringBuffer stringBuffer4 = stringBuffer2;
-            for (n2 = 0; stringBuffer4.length() > n2 && stringBuffer2.charAt(n2) == ' '; n2 += 2) {
-                StringBuffer stringBuffer5 = stringBuffer2;
-                stringBuffer4 = stringBuffer5;
-                int n7 = n2;
-                stringBuffer5.insert(n7, "\\");
-            }
-        }
-        int n8 = n = stringBuffer2.length() - 1;
-        while (n8 >= n2 && stringBuffer2.charAt(n) == ' ') {
-            stringBuffer2.insert(n--, '\\');
-            n8 = n;
-        }
-        return stringBuffer2.toString();
-    }
+   public static String spr_u2593__u2500_/* $VF was: spr▓─ */(sprco sprco) {
+      StringBuffer stringbuffer = new StringBuffer();
+      StringBuffer stringbuffer1;
+      if (sprco instanceof sprml && !(sprco instanceof sprian)) {
+         String s;
+         if ((s = ((sprml)sprco).spr_u2327_/* $VF was: spr⌧ */()).length() > 0 && s.charAt(0) == '#') {
+            stringbuffer.append('\\');
+         }
 
-    public static void cfr_renamed_11174(StringBuffer arg0, sprmem arg1, Hashtable arg2) {
-        StringBuffer stringBuffer;
-        String string = (String)arg2.get(arg1.cfr_renamed_324());
-        if (string != null) {
-            StringBuffer stringBuffer2 = arg0;
-            stringBuffer = stringBuffer2;
-            stringBuffer2.append(string);
-        } else {
-            StringBuffer stringBuffer3 = arg0;
-            stringBuffer = stringBuffer3;
-            stringBuffer3.append(arg1.cfr_renamed_324().cfr_renamed_19());
-        }
-        stringBuffer.append('=');
-        arg0.append(sprtdm.cfr_renamed_11177(arg1.cfr_renamed_97()));
-    }
+         stringbuffer1 = stringbuffer;
+         stringbuffer.append(s);
+      } else {
+         try {
+            stringbuffer.append('#');
+            stringbuffer.append(sprfqe.spr_u252A__u201D_/* $VF was: spr┪” */(sprco.spr_u201C_/* $VF was: spr“ */().spr_u2339__u201C_/* $VF was: spr⌹“ */("DER")));
+         } catch (IOException ioexception) {
+            throw new IllegalArgumentException(
+               sprrle.spr_u2156__u201C_/* $VF was: spr⅖“ */(
+                  "8\u0013\u001f\u0002\u0005G\u0001\u0006\u001b\u0012\u0012G\u001f\u0006\u0004G\u0019\bW\u0002\u0019\u0004\u0018\u0003\u0012\u0003W\u0001\u0018\u0015\u001a"
+               )
+            );
+         }
+
+         stringbuffer1 = stringbuffer;
+      }
+
+      int k = stringbuffer1.length();
+      int i = 0;
+      if (stringbuffer.length() >= 2 && stringbuffer.charAt(0) == '\\' && stringbuffer.charAt(1) == '#') {
+         i += 2;
+      }
+
+      int l = i;
+
+      while (l != k) {
+         switch (stringbuffer.charAt(i)) {
+            case '"':
+            case '+':
+            case ',':
+            case ';':
+            case '<':
+            case '=':
+            case '>':
+            case '\\':
+
+               int j1 = i;
+               i += 2;
+               stringbuffer.insert(j1, "\\");
+               k++;
+               l = i;
+               break;
+            default:
+               l = ++i;
+         }
+      }
+
+      byte b0 = 0;
+      if (stringbuffer.length() > 0) {
+         stringbuffer1 = stringbuffer;
+
+         while (stringbuffer1.length() > b0 && stringbuffer.charAt(b0) == ' ') {
+            stringbuffer1 = stringbuffer;
+            byte b1 = b0;
+            b0 += 2;
+            stringbuffer.insert(b1, "\\");
+         }
+      }
+
+      int j;
+      for (int i1 = j = stringbuffer.length() - 1; i1 >= b0 && stringbuffer.charAt(j) == ' '; i1 = j) {
+         stringbuffer.insert(j--, '\\');
+      }
+
+      return stringbuffer.toString();
+   }
+
+   public static void spr_u2031__u2501_/* $VF was: spr‱━ */(StringBuffer stringbuffer, sprmem sprmem, Hashtable hashtable) {
+      String s;
+      StringBuffer stringbuffer1;
+      if ((s = (String)hashtable.get(sprmem.spr_u2583_/* $VF was: spr▃ */())) != null) {
+         stringbuffer1 = stringbuffer;
+         stringbuffer.append(s);
+      } else {
+         stringbuffer1 = stringbuffer;
+         stringbuffer.append(sprmem.spr_u2583_/* $VF was: spr▃ */().spr_u2539__u2018_/* $VF was: spr┹‘ */());
+      }
+
+      stringbuffer1.append('=');
+      stringbuffer.append(spr_u2593__u2500_/* $VF was: spr▓─ */(sprmem.spr_u2540_/* $VF was: spr╀ */()));
+   }
+
+   private static String spr_u2328__u2030_(String arg0) {
+      if (arg0.length() != 0 && (arg0.indexOf(92) >= 0 || arg0.indexOf(34) >= 0)) {
+         char[] var1 = arg0.toCharArray();
+         boolean var2 = false;
+         boolean var3 = false;
+         StringBuffer var4 = new StringBuffer(arg0.length());
+         byte var5 = 0;
+         if (var1[0] == '\\' && var1[1] == '#') {
+            var5 = 2;
+            var4.append(sprjuaa.spr_u2156__u201C_("/a"));
+         }
+
+         boolean var6 = false;
+         int var7 = 0;
+         char var8 = 0;
+
+         int var9;
+         for(int var10000 = var9 = var5; var10000 != var1.length; var10000 = var9) {
+            char var10;
+            if ((var10 = var1[var9]) != ' ') {
+               var6 = true;
+            }
+
+            if (var10 == '"') {
+               if (!var2) {
+                  var3 = !var3;
+               } else {
+                  var4.append(var10);
+               }
+
+               var2 = false;
+            } else if (var10 == '\\' && !var2 && !var3) {
+               var2 = true;
+               var7 = var4.length();
+            } else if (var10 != ' ' || var2 || var6) {
+               if (var2 && spr_u2512__u21C7_(var10)) {
+                  if (var8 != 0) {
+                     var4.append((char)(spr_u2533__u21C7_(var8) * 16 + spr_u2533__u21C7_(var10)));
+                     var2 = false;
+                     var8 = 0;
+                  } else {
+                     var8 = var10;
+                  }
+               } else {
+                  var4.append(var10);
+                  var2 = false;
+               }
+            }
+
+            ++var9;
+         }
+
+         if (var4.length() > 0) {
+            StringBuffer var11 = var4;
+
+            while(var11.charAt(var4.length() - 1) == ' ' && var7 != var4.length() - 1) {
+               var11 = var4;
+               var4.setLength(var4.length() - 1);
+            }
+         }
+
+         return var4.toString();
+      } else {
+         return arg0.trim();
+      }
+   }
+
+   private static int spr_u2533__u21C7_(char arg0) {
+      if (48 <= arg0 && arg0 <= 57) {
+         return arg0 - 48;
+      } else {
+         return 97 <= arg0 && arg0 <= 102 ? arg0 - 97 + 10 : arg0 - 65 + 10;
+      }
+   }
+
+   private static boolean spr_u2512__u21C7_(char arg0) {
+      if (48 > arg0) {
+         if (97 > arg0) {
+            if (65 > arg0) {
+               return ((0 & 1) != 0);
+            } else {
+               if (arg0 > 70) {
+                  return ((0 & 1) != 0);
+               } else {
+                  return ((1 & 1) != 0);
+               }
+            }
+         } else {
+            if (arg0 <= 102) {
+               return ((1 & 1) != 0);
+            } else {
+               if (65 > arg0) {
+                  return ((0 & 1) != 0);
+               } else {
+                  if (arg0 > 70) {
+                     return ((0 & 1) != 0);
+                  } else {
+                     return ((1 & 1) != 0);
+                  }
+               }
+            }
+         }
+      } else {
+         if (arg0 <= 57) {
+            return ((1 & 1) != 0);
+         } else {
+            if (97 > arg0) {
+               if (65 > arg0) {
+                  return ((0 & 1) != 0);
+               } else {
+                  if (arg0 > 70) {
+                     return ((0 & 1) != 0);
+                  } else {
+                     return ((1 & 1) != 0);
+                  }
+               }
+            } else {
+               if (arg0 <= 102) {
+                  return ((1 & 1) != 0);
+               } else {
+                  if (65 > arg0) {
+                     return ((0 & 1) != 0);
+                  } else {
+                     if (arg0 > 70) {
+                        return ((0 & 1) != 0);
+                     } else {
+                        return ((1 & 1) != 0);
+                     }
+                  }
+               }
+            }
+         }
+      }
+   }
+
+   private static boolean spr_u2449__u2501_(com.spire.presentation.packages.sprmem arg0, com.spire.presentation.packages.sprmem arg1) {
+      if (((java.lang.Object)(arg0)) != ((java.lang.Object)(arg1))) {
+         if (((java.lang.Object)(null)) == ((java.lang.Object)(arg0))) {
+            return ((0 & 1) != 0);
+         } else {
+            if (((java.lang.Object)(null)) != ((java.lang.Object)(arg1))) {
+               com.spire.presentation.packages.sprlem recoveredValue0 = ((com.spire.presentation.packages.sprmem)(arg0)).spr_u2583_();
+               com.spire.presentation.packages.sprlem recoveredValue1 = recoveredValue0;
+               com.spire.presentation.packages.sprlem recoveredValue2 = ((com.spire.presentation.packages.sprmem)(arg1)).spr_u2583_();
+               com.spire.presentation.packages.sprlem recoveredValue3 = recoveredValue2;
+               boolean recoveredValue4 = ((com.spire.presentation.packages.sprlem)(recoveredValue1)).spr_u2327__u222E_((com.spire.presentation.packages.sprxgf)(recoveredValue3));
+               if ((recoveredValue4 ? 1 : 0) != 0) {
+                  com.spire.presentation.packages.sprco recoveredValue5 = ((com.spire.presentation.packages.sprmem)(arg0)).spr_u2540_();
+                  java.lang.String recoveredValue6 = com.spire.presentation.packages.sprtdm.spr_u2520__u2501_((com.spire.presentation.packages.sprco)(recoveredValue5));
+                  java.lang.String recoveredValue7 = recoveredValue6;
+                  com.spire.presentation.packages.sprco recoveredValue8 = ((com.spire.presentation.packages.sprmem)(arg1)).spr_u2540_();
+                  java.lang.String recoveredValue9 = com.spire.presentation.packages.sprtdm.spr_u2520__u2501_((com.spire.presentation.packages.sprco)(recoveredValue8));
+                  java.lang.String recoveredValue10 = recoveredValue9;
+                  boolean recoveredValue11 = ((java.lang.String)(recoveredValue7)).equals((java.lang.Object)(recoveredValue10));
+                  if ((recoveredValue11 ? 1 : 0) != 0) {
+                     return ((1 & 1) != 0);
+                  } else {
+                     return ((0 & 1) != 0);
+                  }
+               } else {
+                  return ((0 & 1) != 0);
+               }
+            } else {
+               return ((0 & 1) != 0);
+            }
+         }
+      } else {
+         return ((1 & 1) != 0);
+      }
+   }
+
+   private static java.lang.String[] spr_u2447__u21C7_(java.util.Vector arg0) {
+      int recoveredValue0 = ((java.util.Vector)(arg0)).size();
+      java.lang.String[] recoveredValue1 = new java.lang.String[recoveredValue0];
+      java.lang.String[] recoveredValue2 = recoveredValue1;
+      int recoveredValue3 = 0;
+      int recoveredValue4 = (int)(recoveredValue3);
+      int recoveredValue5 = (int)(0);
+      looprecoveredValue6: while (true) {
+         int recoveredValue7 = recoveredValue2.length;
+         if (recoveredValue5 == recoveredValue7) {
+            return (java.lang.String[])(recoveredValue2);
+         } else {
+            java.lang.Object recoveredValue8 = ((java.util.Vector)(arg0)).elementAt((int)(recoveredValue4));
+            java.lang.String recoveredValue9 = (java.lang.String)(recoveredValue8);
+            int recoveredValue10 = recoveredValue4 + (1);
+            ((java.lang.Object[])(recoveredValue2))[recoveredValue4] = recoveredValue9;
+            int recoveredValue11 = (int)(recoveredValue10);
+            int recoveredValue12 = (int)(recoveredValue10);
+            recoveredValue4 = recoveredValue11;
+            recoveredValue5 = recoveredValue12;
+            continue looprecoveredValue6;
+         }
+      }
+   }
+
+   private static com.spire.presentation.packages.sprlem[] spr_u251B__u21C7_(java.util.Vector arg0) {
+      int recoveredValue0 = ((java.util.Vector)(arg0)).size();
+      com.spire.presentation.packages.sprlem[] recoveredValue1 = new com.spire.presentation.packages.sprlem[recoveredValue0];
+      com.spire.presentation.packages.sprlem[] recoveredValue2 = recoveredValue1;
+      int recoveredValue3 = 0;
+      int recoveredValue4 = (int)(recoveredValue3);
+      int recoveredValue5 = (int)(0);
+      looprecoveredValue6: while (true) {
+         int recoveredValue7 = recoveredValue2.length;
+         if (recoveredValue5 == recoveredValue7) {
+            return (com.spire.presentation.packages.sprlem[])(recoveredValue2);
+         } else {
+            java.lang.Object recoveredValue8 = ((java.util.Vector)(arg0)).elementAt((int)(recoveredValue4));
+            com.spire.presentation.packages.sprlem recoveredValue9 = (com.spire.presentation.packages.sprlem)(recoveredValue8);
+            int recoveredValue10 = recoveredValue4 + (1);
+            ((java.lang.Object[])(recoveredValue2))[recoveredValue4] = recoveredValue9;
+            int recoveredValue11 = (int)(recoveredValue10);
+            int recoveredValue12 = (int)(recoveredValue10);
+            recoveredValue4 = recoveredValue11;
+            recoveredValue5 = recoveredValue12;
+            continue looprecoveredValue6;
+         }
+      }
+   }
+
+   private static com.spire.presentation.packages.sprxgf spr_u2446__u2031_(java.lang.String arg0) {
+      try {
+         int recoveredValue0 = ((java.lang.String)(arg0)).length();
+         int recoveredValue1 = (recoveredValue0 - 1);
+         byte[] recoveredValue2 = com.spire.presentation.packages.sprfqe.spr_u2242__u222D_((java.lang.String)(arg0), (int)(1), (int)(recoveredValue1));
+         com.spire.presentation.packages.sprxgf recoveredValue3 = com.spire.presentation.packages.sprxgf.spr_u25D1__u2019_((byte[])(recoveredValue2));
+         return (com.spire.presentation.packages.sprxgf)(recoveredValue3);
+      } catch (java.io.IOException recoveredValue4) {
+         java.lang.IllegalStateException recoveredValue13 = new java.lang.IllegalStateException((java.lang.String)((((java.lang.StringBuilder)((((java.lang.StringBuilder)((((java.lang.StringBuilder)((new java.lang.StringBuilder()))).insert((int)(0), (java.lang.String)((com.spire.presentation.packages.sprjuaa.spr_u2156__u201C_((java.lang.String)(("\u0006,\u0018,\u001c5\u001db\u0016,\u0010-\u0017+\u001d%S+\u001db\u001d#\u001e'Ib"))))))))).append((java.lang.Object)(recoveredValue4))))).toString())));
+         throw recoveredValue13;
+      }
+   }
 }
-

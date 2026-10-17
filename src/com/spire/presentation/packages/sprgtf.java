@@ -1,19 +1,5 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprcii;
-import com.spire.presentation.packages.sprgrf;
-import com.spire.presentation.packages.spriai;
-import com.spire.presentation.packages.sprkdk;
-import com.spire.presentation.packages.sprki;
-import com.spire.presentation.packages.sprlcg;
-import com.spire.presentation.packages.sprlyy;
-import com.spire.presentation.packages.sprmxf;
-import com.spire.presentation.packages.sproze;
-import com.spire.presentation.packages.sprukf;
-import com.spire.presentation.packages.sprzyaa;
 import java.security.InvalidAlgorithmParameterException;
 import java.security.SecureRandom;
 import java.security.spec.AlgorithmParameterSpec;
@@ -22,71 +8,58 @@ import javax.crypto.SecretKey;
 import javax.crypto.spec.SecretKeySpec;
 import javax.security.auth.DestroyFailedException;
 
-public class sprgtf
-extends KeyGeneratorSpi {
-    private spriai cfr_renamed_2;
-    private SecureRandom cfr_renamed_3;
-    private sprcii cfr_renamed_4;
+public class sprgtf extends KeyGeneratorSpi {
+   private spriai spr_u203C_;
+   private SecureRandom spr_u201D_;
+   private sprcii spr_u2031_;
 
-    /*
-     * WARNING - void declaration
-     */
-    @Override
-    public void engineInit(AlgorithmParameterSpec algorithmParameterSpec, SecureRandom secureRandom) throws InvalidAlgorithmParameterException {
-        void arg0;
-        void arg1;
-        this.cfr_renamed_3 = arg1;
-        if (algorithmParameterSpec instanceof sprcii) {
-            this.cfr_renamed_4 = (sprcii)arg0;
-            this.cfr_renamed_2 = null;
-            return;
-        }
-        if (arg0 instanceof spriai) {
-            sprgtf sprgtf2 = this;
-            sprgtf2.cfr_renamed_4 = null;
-            sprgtf2.cfr_renamed_2 = (spriai)arg0;
-            return;
-        }
-        throw new InvalidAlgorithmParameterException(sprzyaa.cfr_renamed_9("\u000fF\u0011F\u0015_\u0014\b\tX\u001fK"));
-    }
+   @Override
+   public void engineInit(AlgorithmParameterSpec algorithmparameterspec, SecureRandom securerandom) throws InvalidAlgorithmParameterException {
+      this.spr_u201D_ = securerandom;
+      if (algorithmparameterspec instanceof sprcii) {
+         this.spr_u2031_ = (sprcii)algorithmparameterspec;
+         this.spr_u203C_ = null;
+      } else if (algorithmparameterspec instanceof spriai) {
+         this.spr_u2031_ = null;
+         this.spr_u203C_ = (spriai)algorithmparameterspec;
+      } else {
+         throw new InvalidAlgorithmParameterException(sprzyaa.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u000fF\u0011F\u0015_\u0014\b\tX\u001fK"));
+      }
+   }
 
-    @Override
-    public void engineInit(SecureRandom arg0) {
-        throw new UnsupportedOperationException(sprlyy.cfr_renamed_9("F9l;h=`&gig&}iz<y9f;},m"));
-    }
+   @Override
+   public void engineInit(SecureRandom securerandom) {
+      throw new UnsupportedOperationException(sprlyy.spr_u2156__u201C_/* $VF was: spr⅖“ */("F9l;h=`&gig&}iz<y9f;},m"));
+   }
 
-    @Override
-    public void engineInit(int arg0, SecureRandom arg1) {
-        throw new UnsupportedOperationException(sprzyaa.cfr_renamed_9("g\nM\bI\u000eA\u0015FZF\u0015\\Z[\u000fX\nG\b\\\u001fL"));
-    }
+   @Override
+   public void engineInit(int i, SecureRandom securerandom) {
+      throw new UnsupportedOperationException(sprzyaa.spr_u2156__u201C_/* $VF was: spr⅖“ */("g\nM\bI\u000eA\u0015FZF\u0015\\Z[\u000fX\nG\b\\\u001fL"));
+   }
 
-    /*
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    @Override
-    public SecretKey engineGenerateKey() {
-        if (this.cfr_renamed_4 == null) {
-            sprukf sprukf2 = (sprukf)this.cfr_renamed_2.cfr_renamed_1369();
-            sprlcg sprlcg2 = new sprlcg(sprukf2.cfr_renamed_5650());
-            byte[] byArray = this.cfr_renamed_2.cfr_renamed_5684();
-            byte[] byArray2 = sprlcg2.cfr_renamed_5685(byArray);
-            sprkdk sprkdk2 = new sprkdk(new SecretKeySpec(byArray2, this.cfr_renamed_2.cfr_renamed_5666()), byArray);
-            sproze.cfr_renamed_3408(byArray2);
-            return sprkdk2;
-        }
-        sprgrf sprgrf2 = (sprgrf)this.cfr_renamed_4.cfr_renamed_1157();
-        sprmxf sprmxf2 = new sprmxf(this.cfr_renamed_3);
-        sprki sprki2 = sprmxf2.cfr_renamed_5686(sprgrf2.cfr_renamed_5650());
-        sprkdk sprkdk3 = new sprkdk(new SecretKeySpec(sprki2.cfr_renamed_3880(), this.cfr_renamed_4.cfr_renamed_5666()), sprki2.cfr_renamed_5684());
-        try {
-            sprki2.destroy();
-            return sprkdk3;
-        }
-        catch (DestroyFailedException destroyFailedException) {
-            throw new IllegalStateException(sprlyy.cfr_renamed_9("\"l0)*e,h'|9)/h e,m"));
-        }
-    }
+   @Override
+   public SecretKey engineGenerateKey() {
+      if (this.spr_u2031_ != null) {
+         sprgrf sprgrf = (sprgrf)this.spr_u2031_.spr_u2157_/* $VF was: spr⅗ */();
+         sprki sprki = new sprmxf(this.spr_u201D_).spr_u2247__u00AC_/* $VF was: spr≇¬ */(sprgrf.spr_u322D__u20DF__u222E_/* $VF was: spr㈭⃟∮ */());
+         sprkdk sprkdkx = new sprkdk(
+            new SecretKeySpec(sprki.spr_u2519__u2013_/* $VF was: spr┙– */(), this.spr_u2031_.spr_u2593__u233C_/* $VF was: spr▓⌼ */()), sprki.spr_u2525__u2013_/* $VF was: spr┥– */()
+         );
+
+         try {
+            sprki.destroy();
+            return sprkdkx;
+         } catch (DestroyFailedException destroyfailedexception) {
+            throw new IllegalStateException(sprlyy.spr_u2156__u201C_/* $VF was: spr⅖“ */("\"l0)*e,h'|9)/h e,m"));
+         }
+      } else {
+         sprukf sprukf = (sprukf)this.spr_u203C_.spr_u25D1__u2042_/* $VF was: spr◑⁂ */();
+         sprlcg sprlcg = new sprlcg(sprukf.spr_u322D__u20DF__u222E_/* $VF was: spr㈭⃟∮ */());
+         byte[] abyte = this.spr_u203C_.spr_u2525__u2013_/* $VF was: spr┥– */();
+         byte[] abyte1 = sprlcg.spr_u00AC__u00AC_/* $VF was: spr¬¬ */(abyte);
+         sprkdk sprkdk = new sprkdk(new SecretKeySpec(abyte1, this.spr_u203C_.spr_u2593__u233C_/* $VF was: spr▓⌼ */()), abyte);
+         sproze.spr_u2579__uFE3C_/* $VF was: spr╹︼ */(abyte1);
+         return sprkdk;
+      }
+   }
 }
-

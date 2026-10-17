@@ -1,200 +1,176 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprasm;
-import com.spire.presentation.packages.sprbom;
-import com.spire.presentation.packages.sprco;
-import com.spire.presentation.packages.sprgmm;
-import com.spire.presentation.packages.sprgqm;
-import com.spire.presentation.packages.sprgsm;
-import com.spire.presentation.packages.sprgvm;
-import com.spire.presentation.packages.sprhom;
-import com.spire.presentation.packages.sprism;
-import com.spire.presentation.packages.sprkvm;
-import com.spire.presentation.packages.sprlm;
-import com.spire.presentation.packages.sprlnm;
-import com.spire.presentation.packages.sprmzh;
-import com.spire.presentation.packages.sprnvm;
-import com.spire.presentation.packages.sproxc;
-import com.spire.presentation.packages.sprqqe;
-import com.spire.presentation.packages.sprrmm;
-import com.spire.presentation.packages.sprrpm;
-import com.spire.presentation.packages.sprrtm;
-import com.spire.presentation.packages.sprspm;
-import com.spire.presentation.packages.sprvnm;
-import com.spire.presentation.packages.sprvsq;
-import com.spire.presentation.packages.sprwlm;
-import com.spire.presentation.packages.sprxgf;
-import com.spire.presentation.packages.sprxpm;
-import com.spire.presentation.packages.sprxrm;
-import com.spire.presentation.packages.sprycn;
-import com.spire.presentation.packages.sprzum;
+public class sprdvm extends sprqqe implements sprlm {
+   public static final int spr_u222E_ = 24;
+   public static final int spr_u232C_ = 9;
+   public static final int spr_u224B_ = 4;
+   public static final int spr_uFE34_ = 0;
+   public static final int spr_u2042_ = 22;
+   public static final int spr_u2030_ = 25;
+   public static final int spr_uFE3C_ = 11;
+   public static final int spr_u2023_ = 14;
+   public static final int spr_u2013_ = 16;
+   public static final int spr_uFEFF__u2014_ = 21;
+   public static final int spr_u00AC_ = 2;
+   public static final int spr_uFE3B_ = 8;
+   public static final int spr_u203B_ = 15;
+   public static final int spr_u00A7_ = 6;
+   private final int spr_u2046_;
+   public static final int spr_u2122_ = 1;
+   public static final int spr_u2021_ = 13;
+   public static final int spr_u2022_ = 3;
+   public static final int spr_u00AE_ = 10;
+   public static final int spr_u00A9_ = 19;
+   public static final int spr_u2019_ = 26;
+   public static final int spr_u00B6_ = 12;
+   public static final int spr_u201C_ = 7;
+   public static final int spr_u2018_ = 20;
+   public static final int spr_u2020_ = 5;
+   private final sprco spr_u2026_;
+   public static final int spr_u203C_ = 18;
+   public static final int spr_u201D_ = 17;
+   public static final int spr_u2031_ = 23;
 
-public class sprdvm
-extends sprqqe
-implements sprlm {
-    public static final int cfr_renamed_953 = 24;
-    public static final int cfr_renamed_133 = 9;
-    public static final int cfr_renamed_185 = 4;
-    public static final int spr\ufe34 = 0;
-    public static final int cfr_renamed_82 = 22;
-    public static final int cfr_renamed_126 = 25;
-    public static final int cfr_renamed_88 = 11;
-    public static final int cfr_renamed_31 = 14;
-    public static final int cfr_renamed_272 = 16;
-    public static final int cfr_renamed_145 = 21;
-    public static final int cfr_renamed_114 = 2;
-    public static final int cfr_renamed_96 = 8;
-    public static final int cfr_renamed_105 = 15;
-    public static final int cfr_renamed_137 = 6;
-    private final int cfr_renamed_79;
-    public static final int cfr_renamed_107 = 1;
-    public static final int cfr_renamed_132 = 13;
-    public static final int cfr_renamed_102 = 3;
-    public static final int cfr_renamed_93 = 10;
-    public static final int cfr_renamed_86 = 19;
-    public static final int cfr_renamed_152 = 26;
-    public static final int cfr_renamed_112 = 12;
-    public static final int cfr_renamed_119 = 7;
-    public static final int cfr_renamed_91 = 20;
-    public static final int cfr_renamed_0 = 5;
-    private final sprco cfr_renamed_1;
-    public static final int cfr_renamed_2 = 18;
-    public static final int cfr_renamed_3 = 17;
-    public static final int cfr_renamed_4 = 23;
+   public static com.spire.presentation.packages.sprdvm spr_u2531__u201C_(java.lang.Object arg0) {
+      if (arg0 == null) {
+         com.spire.presentation.packages.sprdvm recoveredValue0 = (com.spire.presentation.packages.sprdvm)((java.lang.Object)(arg0));
+         return (com.spire.presentation.packages.sprdvm)(recoveredValue0);
+      } else {
+         boolean recoveredValue1 = ((java.lang.Object)(arg0) instanceof com.spire.presentation.packages.sprdvm);
+         if (!((recoveredValue1 ? 1 : 0) == 0)) {
+            com.spire.presentation.packages.sprdvm recoveredValue2 = (com.spire.presentation.packages.sprdvm)((java.lang.Object)(arg0));
+            return (com.spire.presentation.packages.sprdvm)(recoveredValue2);
+         }
+         boolean recoveredValue3 = ((java.lang.Object)(arg0) instanceof com.spire.presentation.packages.sprnvm);
+         if (!((recoveredValue3 ? 1 : 0) == 0)) {
+            com.spire.presentation.packages.sprdvm recoveredValue6 = new com.spire.presentation.packages.sprdvm((com.spire.presentation.packages.sprnvm)(((com.spire.presentation.packages.sprnvm)((java.lang.Object)(arg0)))));
+            return (com.spire.presentation.packages.sprdvm)(recoveredValue6);
+         }
+         java.lang.IllegalArgumentException recoveredValue17 = new java.lang.IllegalArgumentException((java.lang.String)((((java.lang.StringBuilder)((((java.lang.StringBuilder)((((java.lang.StringBuilder)((new java.lang.StringBuilder()))).insert((int)(0), (java.lang.String)((com.spire.presentation.packages.sprvsq.spr_u2156__u201C_((java.lang.String)(("*M\u0015B\u000fJ\u0007\u0003\fA\tF\u0000WY\u0003"))))))))).append((java.lang.String)((((java.lang.Class)((((java.lang.Object)(arg0)).getClass()))).getName())))))).toString())));
+         throw recoveredValue17;
+      }
+   }
 
-    public static sprdvm cfr_renamed_23(Object arg0) {
-        if (arg0 == null || arg0 instanceof sprdvm) {
-            return (sprdvm)arg0;
-        }
-        if (arg0 instanceof sprnvm) {
-            return new sprdvm((sprnvm)arg0);
-        }
-        throw new IllegalArgumentException(new StringBuilder().insert(0, sprvsq.cfr_renamed_9("*M\u0015B\u000fJ\u0007\u0003\fA\tF\u0000WY\u0003")).append(arg0.getClass().getName()).toString());
-    }
+   public sprco spr_uFE34__uFEFF__u2014_/* $VF was: spr︴﻿— */() {
+      return this.spr_u2026_;
+   }
 
-    public sprco cfr_renamed_480() {
-        return this.cfr_renamed_1;
-    }
+   @Override
+   public sprxgf spr_u201C_/* $VF was: spr“ */() {
+      return new sprycn(true, this.spr_u2046_, this.spr_u2026_);
+   }
 
-    @Override
-    public sprxgf cfr_renamed_119() {
-        sprdvm sprdvm2 = this;
-        return new sprycn(true, sprdvm2.cfr_renamed_79, sprdvm2.cfr_renamed_1);
-    }
+   
 
-    /*
-     * Enabled aggressive block sorting
-     */
-    private static /* synthetic */ sprco cfr_renamed_11354(int arg0, sprco arg1) {
+   public int spr_u2583_/* $VF was: spr▃ */() {
+      return this.spr_u2046_;
+   }
+
+
+    private static  sprco spr_u215D__u2500_(int arg0, sprco arg1) {
         switch (arg0) {
             case 0: {
-                return sprkvm.cfr_renamed_23(arg1);
+                return sprkvm.spr_u2531__u201C_(arg1);
             }
             case 1: {
-                return sprgmm.cfr_renamed_23(arg1);
+                return sprgmm.spr_u2531__u201C_(arg1);
             }
             case 2: {
-                return sprkvm.cfr_renamed_23(arg1);
+                return sprkvm.spr_u2531__u201C_(arg1);
             }
             case 3: {
-                return sprgmm.cfr_renamed_23(arg1);
+                return sprgmm.spr_u2531__u201C_(arg1);
             }
             case 4: {
-                return sprmzh.cfr_renamed_23(arg1);
+                return sprmzh.spr_u2531__u201C_(arg1);
             }
             case 5: {
-                return sprgqm.cfr_renamed_23(arg1);
+                return sprgqm.spr_u2531__u201C_(arg1);
             }
             case 6: {
-                return sprrtm.cfr_renamed_23(arg1);
+                return sprrtm.spr_u2531__u201C_(arg1);
             }
             case 7: {
-                return sprkvm.cfr_renamed_23(arg1);
+                return sprkvm.spr_u2531__u201C_(arg1);
             }
             case 8: {
-                return sprgmm.cfr_renamed_23(arg1);
+                return sprgmm.spr_u2531__u201C_(arg1);
             }
             case 9: {
-                return sprkvm.cfr_renamed_23(arg1);
+                return sprkvm.spr_u2531__u201C_(arg1);
             }
             case 10: {
-                return sprgsm.cfr_renamed_23(arg1);
+                return sprgsm.spr_u2531__u201C_(arg1);
             }
             case 11: {
-                return sprbom.cfr_renamed_23(arg1);
+                return sprbom.spr_u2531__u201C_(arg1);
             }
             case 12: {
-                return sprlnm.cfr_renamed_23(arg1);
+                return sprlnm.spr_u2531__u201C_(arg1);
             }
             case 13: {
-                return sprkvm.cfr_renamed_23(arg1);
+                return sprkvm.spr_u2531__u201C_(arg1);
             }
             case 14: {
-                return sprgmm.cfr_renamed_23(arg1);
+                return sprgmm.spr_u2531__u201C_(arg1);
             }
             case 15: {
-                return sprvnm.cfr_renamed_23(arg1);
+                return sprvnm.spr_u2531__u201C_(arg1);
             }
             case 16: {
-                return sprxpm.cfr_renamed_23(arg1);
+                return sprxpm.spr_u2531__u201C_(arg1);
             }
             case 17: {
-                return sprism.cfr_renamed_23(arg1);
+                return sprism.spr_u2531__u201C_(arg1);
             }
             case 18: {
-                return sprrpm.cfr_renamed_23(arg1);
+                return sprrpm.spr_u2531__u201C_(arg1);
             }
             case 19: {
-                return sprasm.cfr_renamed_23(arg1);
+                return sprasm.spr_u2531__u201C_(arg1);
             }
             case 20: {
-                return sprxrm.cfr_renamed_23(arg1);
+                return sprxrm.spr_u2531__u201C_(arg1);
             }
             case 21: {
-                return sprrmm.cfr_renamed_23(arg1);
+                return sprrmm.spr_u2531__u201C_(arg1);
             }
             case 22: {
-                return sprwlm.cfr_renamed_23(arg1);
+                return sprwlm.spr_u2531__u201C_(arg1);
             }
             case 23: {
-                return sprzum.cfr_renamed_23(arg1);
+                return sprzum.spr_u2531__u201C_(arg1);
             }
             case 24: {
-                return sprgvm.cfr_renamed_23(arg1);
+                return sprgvm.spr_u2531__u201C_(arg1);
             }
             case 25: {
-                return sprspm.cfr_renamed_23(arg1);
+                return sprspm.spr_u2531__u201C_(arg1);
             }
             case 26: {
-                return sprhom.cfr_renamed_23(arg1);
+                return sprhom.spr_u2531__u201C_(arg1);
             }
         }
-        throw new IllegalArgumentException(new StringBuilder().insert(0, sproxc.cfr_renamed_9("]\u0019C\u0019G\u0000FW\\\u0016OWF\u0002E\u0015M\u0005\u0012W")).append(arg0).toString());
+        throw new IllegalArgumentException(new StringBuilder().insert(0, sproxc.spr_u2156__u201C_("]\u0019C\u0019G\u0000FW\\\u0016OWF\u0002E\u0015M\u0005\u0012W")).append(arg0).toString());
     }
 
-    private /* synthetic */ sprdvm(sprnvm arg0) {
-        sprdvm sprdvm2 = this;
-        sprdvm sprdvm3 = this;
-        sprdvm2.cfr_renamed_79 = arg0.cfr_renamed_312();
-        sprdvm2.cfr_renamed_1 = sprdvm.cfr_renamed_11354(sprdvm3.cfr_renamed_79, arg0.cfr_renamed_8225());
-    }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprdvm(int n, sprco sprco2) {
-        void arg1;
-        void arg0;
-        sprdvm sprdvm2 = this;
-        sprdvm2.cfr_renamed_79 = arg0;
-        sprdvm2.cfr_renamed_1 = sprdvm.cfr_renamed_11354(n, (sprco)arg1);
-    }
+   private sprdvm(com.spire.presentation.packages.sprnvm arg0) {
+      super();
+      int recoveredValue0 = ((com.spire.presentation.packages.sprnvm)(arg0)).spr_u2502__uFEFF__u2014_();
+      this.spr_u2046_ = recoveredValue0;
+      int recoveredValue1 = ((com.spire.presentation.packages.sprdvm)(this)).spr_u2046_;
+      com.spire.presentation.packages.sprqqe recoveredValue2 = ((com.spire.presentation.packages.sprnvm)(arg0)).spr_u2525__u2502_();
+      com.spire.presentation.packages.sprco recoveredValue3 = com.spire.presentation.packages.sprdvm.spr_u215D__u2500_((int)(recoveredValue1), (com.spire.presentation.packages.sprco)(recoveredValue2));
+      this.spr_u2026_ = recoveredValue3;
+      return;
+   }
 
-    public int cfr_renamed_324() {
-        return this.cfr_renamed_79;
-    }
+   public sprdvm(int arg0, com.spire.presentation.packages.sprco arg1) {
+      super();
+      this.spr_u2046_ = arg0;
+      com.spire.presentation.packages.sprco recoveredValue0 = com.spire.presentation.packages.sprdvm.spr_u215D__u2500_((int)(arg0), (com.spire.presentation.packages.sprco)(arg1));
+      this.spr_u2026_ = recoveredValue0;
+      return;
+   }
 }
-

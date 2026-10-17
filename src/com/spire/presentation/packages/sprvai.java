@@ -1,68 +1,59 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprcpm;
-import com.spire.presentation.packages.sprddm;
-import com.spire.presentation.packages.sprdim;
-import com.spire.presentation.packages.sprfvg;
-import com.spire.presentation.packages.sprlem;
-import com.spire.presentation.packages.sproug;
-import com.spire.presentation.packages.sprpen;
-import com.spire.presentation.packages.sprqpb;
-import com.spire.presentation.packages.spruom;
-import com.spire.presentation.packages.sprxgf;
-import com.spire.presentation.packages.sprysm;
 import java.io.IOException;
-import javax.crypto.Mac;
-import javax.crypto.SecretKey;
-import javax.crypto.SecretKeyFactory;
-import javax.crypto.spec.PBEKeySpec;
-import javax.crypto.spec.PBEParameterSpec;
 
 public class sprvai {
-    private static /* synthetic */ byte[] cfr_renamed_9175(sprlem arg0, byte[] arg1, int arg2, char[] arg3, byte[] arg4, String arg5) throws Exception {
-        Mac mac;
-        sprlem sprlem2 = arg0;
-        SecretKeyFactory secretKeyFactory = SecretKeyFactory.getInstance(sprlem2.cfr_renamed_19(), arg5);
-        PBEParameterSpec pBEParameterSpec = new PBEParameterSpec(arg1, arg2);
-        PBEKeySpec pBEKeySpec = new PBEKeySpec(arg3);
-        SecretKey secretKey = secretKeyFactory.generateSecret(pBEKeySpec);
-        Mac mac2 = mac = Mac.getInstance(sprlem2.cfr_renamed_19(), arg5);
-        mac2.init(secretKey, pBEParameterSpec);
-        mac2.update(arg4);
-        return mac2.doFinal();
-    }
+   public static byte[] spr_u253C__u233E_/* $VF was: spr┼⌾ */(byte[] abyte, char[] achar, String s) throws IOException {
+      sprysm sprysm = com.spire.presentation.packages.sprysm.spr_u2531__u201C_/* $VF was: spr┱“ */(abyte);
+      spruom spruom;
+      byte[] abyte1 = sprxgf.spr_u25D1__u2019_/* $VF was: spr◑’ */(
+            sproug.spr_u2531__u201C_/* $VF was: spr┱“ */((spruom = sprysm.spr_u250B__u21C7_/* $VF was: spr┋⇇ */()).spr_uFE34__uFEFF__u2014_/* $VF was: spr︴﻿— */()).spr_u222D__u21C6_/* $VF was: spr∭⇆ */()
+         )
+         .spr_u2339__u201C_/* $VF was: spr⌹“ */("DER");
+      spruom = new spruom(spruom.spr_u322C__u20DD__uFEFF__u2014_/* $VF was: spr㈬⃝﻿— */(), new sprfvg(abyte1));
+      sprcpm sprcpm = sprysm.spr_u25A0__u21C7_/* $VF was: spr■⇇ */();
 
-    /*
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    public static byte[] cfr_renamed_9176(byte[] arg0, char[] arg1, String arg2) throws IOException {
-        sprysm sprysm2 = sprysm.cfr_renamed_23(arg0);
-        spruom spruom2 = sprysm2.cfr_renamed_1475();
-        byte[] byArray = sprxgf.cfr_renamed_184(sproug.cfr_renamed_23(spruom2.cfr_renamed_480()).cfr_renamed_186()).cfr_renamed_104("DER");
-        spruom2 = new spruom(spruom2.cfr_renamed_696(), new sprfvg(byArray));
-        sprcpm sprcpm2 = sprysm2.cfr_renamed_1470();
-        try {
-            int n = sprcpm2.cfr_renamed_1478().intValue();
-            byte[] byArray2 = sproug.cfr_renamed_23(spruom2.cfr_renamed_480()).cfr_renamed_186();
-            byte[] byArray3 = sprvai.cfr_renamed_9175(sprcpm2.cfr_renamed_1472().cfr_renamed_1473().cfr_renamed_593(), sprcpm2.cfr_renamed_1477(), n, arg1, byArray2, arg2);
-            sprddm sprddm2 = new sprddm(sprcpm2.cfr_renamed_1472().cfr_renamed_1473().cfr_renamed_593(), sprpen.cfr_renamed_4);
-            sprdim sprdim2 = new sprdim(sprddm2, byArray3);
-            sprcpm2 = new sprcpm(sprdim2, sprcpm2.cfr_renamed_1477(), n);
-        }
-        catch (Exception exception) {
-            throw new IOException(new StringBuilder().insert(0, sprqpb.cfr_renamed_9("y\u0000n\u001dnR\u007f\u001dr\u0001h\u0000i\u0011h\u001br\u0015<?]1&R")).append(exception.toString()).toString());
-        }
-        sprysm2 = new sprysm(spruom2, sprcpm2);
-        return sprysm2.cfr_renamed_104("DER");
-    }
+      try {
+         int i = sprcpm.spr_u25A7__u2030_/* $VF was: spr▧‰ */().intValue();
+         byte[] abyte2 = sproug.spr_u2531__u201C_/* $VF was: spr┱“ */(spruom.spr_uFE34__uFEFF__u2014_/* $VF was: spr︴﻿— */()).spr_u222D__u21C6_/* $VF was: spr∭⇆ */();
+         byte[] abyte3 = spr_u2527__u233E_/* $VF was: spr┧⌾ */(
+            sprcpm.spr_u2444_/* $VF was: spr⑄ */().spr_u203B__u21AE_/* $VF was: spr※↮ */().spr_u250F_/* $VF was: spr┏ */(), sprcpm.spr_u2501__u2031_/* $VF was: spr━‱ */(), i, achar, abyte2, s
+         );
+         sprddm sprddm = new sprddm(sprcpm.spr_u2444_/* $VF was: spr⑄ */().spr_u203B__u21AE_/* $VF was: spr※↮ */().spr_u250F_/* $VF was: spr┏ */(), sprpen.spr_u2031_);
+         sprdim sprdim = new sprdim(sprddm, abyte3);
+         sprcpm = new sprcpm(sprdim, sprcpm.spr_u2501__u2031_/* $VF was: spr━‱ */(), i);
+      } catch (Exception exception) {
+         throw new IOException(
+            new StringBuilder()
+               .insert(0, sprqpb.spr_u2156__u201C_/* $VF was: spr⅖“ */("y\u0000n\u001dnR\u007f\u001dr\u0001h\u0000i\u0011h\u001br\u0015<?]1&R"))
+               .append(exception.toString())
+               .toString()
+         );
+      }
 
-    public static byte[] cfr_renamed_9177(byte[] arg0) throws IOException {
-        return sprysm.cfr_renamed_23(arg0).cfr_renamed_104("DER");
-    }
+      return new sprysm(spruom, sprcpm).spr_u2339__u201C_/* $VF was: spr⌹“ */("DER");
+   }
+
+   public static byte[] spr_u2554__u233C_/* $VF was: spr╔⌼ */(byte[] abyte) throws IOException {
+      return sprysm.spr_u2531__u201C_/* $VF was: spr┱“ */(abyte).spr_u2339__u201C_/* $VF was: spr⌹“ */("DER");
+   }
+
+   private static byte[] spr_u2527__u233E_(com.spire.presentation.packages.sprlem arg0, byte[] arg1, int arg2, char[] arg3, byte[] arg4, java.lang.String arg5) throws java.lang.Exception {
+      java.lang.String recoveredValue0 = ((com.spire.presentation.packages.sprlem)(arg0)).spr_u2539__u2018_();
+      javax.crypto.SecretKeyFactory recoveredValue1 = javax.crypto.SecretKeyFactory.getInstance((java.lang.String)(recoveredValue0), (java.lang.String)(arg5));
+      javax.crypto.SecretKeyFactory recoveredValue2 = recoveredValue1;
+      javax.crypto.spec.PBEParameterSpec recoveredValue4 = new javax.crypto.spec.PBEParameterSpec((byte[])(arg1), (int)(arg2));
+      javax.crypto.spec.PBEParameterSpec recoveredValue5 = recoveredValue4;
+      javax.crypto.spec.PBEKeySpec recoveredValue7 = new javax.crypto.spec.PBEKeySpec((char[])(arg3));
+      javax.crypto.spec.PBEKeySpec recoveredValue8 = recoveredValue7;
+      javax.crypto.SecretKey recoveredValue9 = ((javax.crypto.SecretKeyFactory)(recoveredValue2)).generateSecret((java.security.spec.KeySpec)(recoveredValue8));
+      javax.crypto.SecretKey recoveredValue10 = recoveredValue9;
+      java.lang.String recoveredValue11 = ((com.spire.presentation.packages.sprlem)(arg0)).spr_u2539__u2018_();
+      javax.crypto.Mac recoveredValue12 = javax.crypto.Mac.getInstance((java.lang.String)(recoveredValue11), (java.lang.String)(arg5));
+      javax.crypto.Mac recoveredValue13 = recoveredValue12;
+      ((javax.crypto.Mac)(recoveredValue13)).init((java.security.Key)(recoveredValue10), (java.security.spec.AlgorithmParameterSpec)(recoveredValue5));
+      ((javax.crypto.Mac)(recoveredValue13)).update((byte[])(arg4));
+      byte[] recoveredValue14 = ((javax.crypto.Mac)(recoveredValue13)).doFinal();
+      return (byte[])(recoveredValue14);
+   }
 }
-

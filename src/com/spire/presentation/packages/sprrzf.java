@@ -1,54 +1,44 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprgbg;
-import com.spire.presentation.packages.sprsxf;
-import com.spire.presentation.packages.sprvhf;
-import com.spire.presentation.packages.sprxkr;
-import com.spire.presentation.packages.spryur;
 import java.io.DataInputStream;
 import java.io.IOException;
 import java.util.zip.GZIPInputStream;
 
-public class sprrzf
-extends sprgbg {
-    /*
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    public sprrzf() {
-        try {
-            DataInputStream dataInputStream = new DataInputStream(new GZIPInputStream(sprgbg.class.getResourceAsStream(sprxkr.cfr_renamed_9("`%{'o\u00069dn#bd|8c:i8x#i9"))));
-            sprrzf sprrzf2 = this;
-            DataInputStream dataInputStream2 = dataInputStream;
-            sprrzf sprrzf3 = this;
-            DataInputStream dataInputStream3 = dataInputStream;
-            sprrzf sprrzf4 = this;
-            sprrzf4.cfr_renamed_79 = sprrzf.cfr_renamed_6322(dataInputStream);
-            sprrzf4.cfr_renamed_0 = sprrzf.cfr_renamed_6322(dataInputStream);
-            this.cfr_renamed_86 = sprrzf.cfr_renamed_6322(dataInputStream3);
-            sprrzf3.cfr_renamed_2 = sprrzf.cfr_renamed_6322(dataInputStream3);
-            sprrzf3.cfr_renamed_4 = sprrzf.cfr_renamed_6322(dataInputStream);
-            this.cfr_renamed_137 = sprrzf.cfr_renamed_6322(dataInputStream2);
-            sprrzf2.cfr_renamed_1 = sprrzf.cfr_renamed_6322(dataInputStream2);
-            sprrzf2.cfr_renamed_132 = sprrzf.cfr_renamed_6322(dataInputStream);
-        }
-        catch (IOException iOException) {
-            throw sprvhf.cfr_renamed_5211(new StringBuilder().insert(0, spryur.cfr_renamed_9("\u00022\u0016>\u001b9W(\u0018|\u001b3\u00168W\f\u001e?\u00195\u0014|\u0007.\u0018,\u0012.\u00035\u0012/M|")).append(iOException.getMessage()).toString(), iOException);
-        }
-        this.cfr_renamed_102 = new sprsxf(38, 256, 8, this.cfr_renamed_79);
-        sprrzf sprrzf5 = this;
-        sprrzf sprrzf6 = this;
-        sprrzf5.cfr_renamed_93 = new sprsxf(39, 256, 8, this.cfr_renamed_86);
-        sprrzf6.cfr_renamed_107 = new sprsxf(38, 1, 8, this.cfr_renamed_0);
-        sprrzf5.cfr_renamed_112 = new sprsxf(4, 255, 8, this.cfr_renamed_2);
-        sprrzf5.cfr_renamed_91 = new sprsxf(4, 255, 8, this.cfr_renamed_1);
-        sprrzf5.cfr_renamed_152 = new sprsxf(5, 255, 8, this.cfr_renamed_4);
-        sprrzf5.cfr_renamed_119 = new sprsxf(1, 255, 8, this.cfr_renamed_137);
-        sprrzf5.cfr_renamed_3 = new sprsxf(4, 1, 8, this.cfr_renamed_132);
-    }
-}
+public class sprrzf extends sprgbg {
+   public sprrzf() {
+      try {
+         DataInputStream datainputstream;
+         DataInputStream datainputstream1 = datainputstream = new DataInputStream(
+            new GZIPInputStream(sprgbg.class.getResourceAsStream(sprxkr.spr_u2156__u201C_/* $VF was: spr⅖“ */("`%{'o\u00069dn#bd|8c:i8x#i9")))
+         );
+         this.spr_u2046_ = spr_u2023__u224B_/* $VF was: spr‣≋ */(datainputstream);
+         this.spr_u2020_ = spr_u2023__u224B_/* $VF was: spr‣≋ */(datainputstream);
+         this.spr_u00A9_ = spr_u2023__u224B_/* $VF was: spr‣≋ */(datainputstream);
+         this.spr_u203C_ = spr_u2023__u224B_/* $VF was: spr‣≋ */(datainputstream);
+         this.spr_u2031_ = spr_u2023__u224B_/* $VF was: spr‣≋ */(datainputstream);
+         this.spr_u00A7_ = spr_u2023__u224B_/* $VF was: spr‣≋ */(datainputstream);
+         this.spr_u2026_ = spr_u2023__u224B_/* $VF was: spr‣≋ */(datainputstream);
+         this.spr_u2021_ = spr_u2023__u224B_/* $VF was: spr‣≋ */(datainputstream1);
+      } catch (IOException ioexception) {
+         throw sprvhf.spr_u2530__u222C_/* $VF was: spr┰∬ */(
+            new StringBuilder()
+               .insert(
+                  0,
+                  spryur.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u00022\u0016>\u001b9W(\u0018|\u001b3\u00168W\f\u001e?\u00195\u0014|\u0007.\u0018,\u0012.\u00035\u0012/M|")
+               )
+               .append(ioexception.getMessage())
+               .toString(),
+            ioexception
+         );
+      }
 
+      this.spr_u2022_ = new sprsxf(38, 256, 8, this.spr_u2046_);
+      this.spr_u00AE_ = new sprsxf(39, 256, 8, this.spr_u00A9_);
+      this.spr_u2122_ = new sprsxf(38, 1, 8, this.spr_u2020_);
+      this.spr_u00B6_ = new sprsxf(4, 255, 8, this.spr_u203C_);
+      this.spr_u2018_ = new sprsxf(4, 255, 8, this.spr_u2026_);
+      this.spr_u2019_ = new sprsxf(5, 255, 8, this.spr_u2031_);
+      this.spr_u201C_ = new sprsxf(1, 255, 8, this.spr_u00A7_);
+      this.spr_u201D_ = new sprsxf(4, 1, 8, this.spr_u2021_);
+   }
+}

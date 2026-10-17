@@ -1,31 +1,25 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprbnq;
-import com.spire.presentation.packages.sprcbaa;
-import com.spire.presentation.packages.sprcn;
 import java.util.HashMap;
 import java.util.Map;
 
 public class sprszj {
-    private static final String cfr_renamed_2 = "com.spire.presentation.packages.sprszj";
-    private static final Map<String, String> cfr_renamed_3 = new HashMap<String, String>();
-    private static sprcn cfr_renamed_4;
+   private static final String spr_u203C_ = "com.spire.presentation.packages.sprszj";
+   private static final Map<String, String> spr_u201D_ = new HashMap<>();
+   private static sprcn spr_u2031_;
 
-    public static /* synthetic */ sprcn cfr_renamed_2413() {
-        return cfr_renamed_4;
-    }
+   static {
+      spr_u201D_.put(sprcbaa.spr_u2156__u201C_/* $VF was: spr⅖“ */("Q{r~m|vkfEgwAbc}qkq"), "com.spire.presentation.packages.sprbtj");
+      spr_u201D_.put(sprbnq.spr_u2156__u201C_/* $VF was: spr⅖“ */("OvlssqhfxHyzZlnn}wo"), sprcbaa.spr_u2156__u201C_/* $VF was: spr⅖“ */("Z 7>;"));
+   }
 
-    public static /* synthetic */ sprcn cfr_renamed_9412(sprcn arg0) {
-        cfr_renamed_4 = arg0;
-        return cfr_renamed_4;
-    }
+   
+       public static /* synthetic */ sprcn spr_u2584__u2022_() {
+           return spr_u2031_;
+       }
 
-    static {
-        cfr_renamed_3.put(sprcbaa.cfr_renamed_9("Q{r~m|vkfEgwAbc}qkq"), "com.spire.presentation.packages.sprbtj");
-        cfr_renamed_3.put(sprbnq.cfr_renamed_9("OvlssqhfxHyzZlnn}wo"), sprcbaa.cfr_renamed_9("Z 7>;"));
-    }
+   public static com.spire.presentation.packages.sprcn spr_u2121__u2440_(com.spire.presentation.packages.sprcn arg0) {
+      com.spire.presentation.packages.sprszj.spr_u2031_ = arg0;
+      return (com.spire.presentation.packages.sprcn)(arg0);
+   }
 }
-

@@ -1,43 +1,30 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprkne;
-import com.spire.presentation.packages.sprrhb;
-import com.spire.presentation.packages.sprwsd;
 import java.security.Provider;
 import java.security.SecureRandom;
 import javax.crypto.SecretKey;
 
-public class sprrvd
-extends sprwsd {
-    public sprrvd cfr_renamed_1499(String arg0) {
-        ((sprrhb)this.cfr_renamed_3).cfr_renamed_1499(arg0);
-        return this;
-    }
+public class sprrvd extends sprwsd {
+   public sprrvd spr_u253B__u2042_/* $VF was: spr┻⁂ */(String s) {
+      ((sprrhb)this.spr_u201D_).spr_u253B__u2042_/* $VF was: spr┻⁂ */(s);
+      return this;
+   }
 
-    public sprrvd(sprkne arg0, SecretKey arg1) {
-        super(arg0, new sprrhb(arg1));
-    }
+   public sprrvd(sprkne sprkne, SecretKey secretkey) {
+      super(sprkne, new sprrhb(secretkey));
+   }
 
-    public sprrvd cfr_renamed_1498(Provider arg0) {
-        ((sprrhb)this.cfr_renamed_3).cfr_renamed_1498(arg0);
-        return this;
-    }
+   public sprrvd spr_u3180__u2042_/* $VF was: sprㆀ⁂ */(Provider provider) {
+      ((sprrhb)this.spr_u201D_).spr_u3180__u2042_/* $VF was: sprㆀ⁂ */(provider);
+      return this;
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprrvd(byte[] byArray, SecretKey secretKey) {
-        this(new sprkne((byte[])arg0, null, null), (SecretKey)arg1);
-        void arg1;
-        void arg0;
-    }
+   public sprrvd(byte[] abyte, SecretKey secretkey) {
+      this(new sprkne(abyte, null, null), secretkey);
+   }
 
-    public sprrvd cfr_renamed_1555(SecureRandom arg0) {
-        ((sprrhb)this.cfr_renamed_3).cfr_renamed_1555(arg0);
-        return this;
-    }
+   public sprrvd spr_u2159__u2042_/* $VF was: spr⅙⁂ */(SecureRandom securerandom) {
+      ((sprrhb)this.spr_u201D_).spr_u2159__u2042_/* $VF was: spr⅙⁂ */(securerandom);
+      return this;
+   }
 }
-

@@ -1,43 +1,29 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprgye;
-import com.spire.presentation.packages.sprii;
-import com.spire.presentation.packages.sprnxf;
-import com.spire.presentation.packages.sprqag;
-import com.spire.presentation.packages.sprsil;
-import com.spire.presentation.packages.sprtvf;
-import com.spire.presentation.packages.sprwvf;
-import com.spire.presentation.packages.sprybg;
 import java.security.SecureRandom;
 
-public class sprcdg
-implements sprii {
-    private sprnxf cfr_renamed_3;
-    private SecureRandom cfr_renamed_4;
+public class sprcdg implements sprii {
+   private sprnxf spr_u201D_;
+   private SecureRandom spr_u2031_;
 
-    /*
-     * WARNING - void declaration
-     */
-    @Override
-    public void cfr_renamed_5536(sprgye sprgye2) {
-        void arg0;
-        sprcdg sprcdg2 = this;
-        sprcdg2.cfr_renamed_4 = arg0.cfr_renamed_1295();
-        sprcdg2.cfr_renamed_3 = ((sprwvf)sprgye2).cfr_renamed_284();
-    }
+   @Override
+   public void spr_u253A_/* $VF was: spr┺ */(sprgye sprgye) {
+      this.spr_u2031_ = sprgye.spr_u257D__u2046_/* $VF was: spr╽⁆ */();
+      this.spr_u201D_ = ((sprwvf)sprgye).spr_u25D1_/* $VF was: spr◑ */();
+   }
 
-    @Override
-    public sprsil cfr_renamed_1223() {
-        sprqag sprqag2 = this.cfr_renamed_3.cfr_renamed_143();
-        byte[] byArray = new byte[sprqag2.cfr_renamed_6254()];
-        byte[] byArray2 = new byte[sprqag2.cfr_renamed_6094()];
-        sprqag2.cfr_renamed_6255(byArray2, byArray, this.cfr_renamed_4);
-        sprtvf sprtvf2 = new sprtvf(this.cfr_renamed_3, byArray2);
-        sprybg sprybg2 = new sprybg(this.cfr_renamed_3, byArray);
-        return new sprsil(sprtvf2, sprybg2);
-    }
+   @Override
+   public sprsil spr_u2503_/* $VF was: spr┃ */() {
+      sprqag sprqag = this.spr_u201D_.spr_u2541__u201C_/* $VF was: spr╁“ */();
+      byte[] abyte3 = new byte[sprqag.spr_u2243__u2243_/* $VF was: spr≃≃ */()];
+      boolean flag1 = true;
+      byte[] abyte = abyte3;
+      byte[] abyte2 = new byte[sprqag.spr_u2508__u2242_/* $VF was: spr┈≂ */()];
+      boolean flag = true;
+      byte[] abyte1 = abyte2;
+      sprqag.spr_u2513__u224B_/* $VF was: spr┓≋ */(abyte2, abyte, this.spr_u2031_);
+      sprtvf sprtvf = new sprtvf(this.spr_u201D_, abyte1);
+      sprybg sprybg = new sprybg(this.spr_u201D_, abyte);
+      return new sprsil(sprtvf, sprybg);
+   }
 }
-

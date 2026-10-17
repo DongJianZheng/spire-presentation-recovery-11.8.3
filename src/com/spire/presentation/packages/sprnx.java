@@ -1,37 +1,33 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
 public interface sprnx {
-    public static final int cfr_renamed_953 = 20;
-    public static final int cfr_renamed_133 = 9;
-    public static final int cfr_renamed_185 = 28;
-    public static final int spr\ufe34 = 27;
-    public static final int cfr_renamed_82 = 11;
-    public static final int cfr_renamed_126 = 10;
-    public static final int cfr_renamed_88 = 12;
-    public static final int cfr_renamed_31 = 32;
-    public static final int cfr_renamed_272 = 7;
-    public static final int cfr_renamed_145 = 22;
-    public static final int cfr_renamed_114 = 21;
-    public static final int cfr_renamed_96 = 5;
-    public static final int cfr_renamed_105 = 24;
-    public static final int cfr_renamed_137 = 35;
-    public static final int cfr_renamed_79 = 2;
-    public static final int cfr_renamed_107 = 3;
-    public static final int cfr_renamed_132 = 26;
-    public static final int cfr_renamed_102 = 30;
-    public static final int cfr_renamed_93 = 31;
-    public static final int cfr_renamed_86 = 6;
-    public static final int cfr_renamed_152 = 4;
-    public static final int cfr_renamed_112 = 37;
-    public static final int cfr_renamed_119 = 38;
-    public static final int cfr_renamed_91 = 23;
-    public static final int cfr_renamed_0 = 33;
-    public static final int cfr_renamed_1 = 39;
-    public static final int cfr_renamed_2 = 29;
-    public static final int cfr_renamed_3 = 16;
-    public static final int cfr_renamed_4 = 25;
+   int spr_u222E_ = 20;
+   int spr_u232C_ = 9;
+   int spr_u224B_ = 28;
+   int spr_uFE34_ = 27;
+   int spr_u2042_ = 11;
+   int spr_u2030_ = 10;
+   int spr_uFE3C_ = 12;
+   int spr_u2023_ = 32;
+   int spr_u2013_ = 7;
+   int spr_uFEFF__u2014_ = 22;
+   int spr_u00AC_ = 21;
+   int spr_uFE3B_ = 5;
+   int spr_u203B_ = 24;
+   int spr_u00A7_ = 35;
+   int spr_u2046_ = 2;
+   int spr_u2122_ = 3;
+   int spr_u2021_ = 26;
+   int spr_u2022_ = 30;
+   int spr_u00AE_ = 31;
+   int spr_u00A9_ = 6;
+   int spr_u2019_ = 4;
+   int spr_u00B6_ = 37;
+   int spr_u201C_ = 38;
+   int spr_u2018_ = 23;
+   int spr_u2020_ = 33;
+   int spr_u2026_ = 39;
+   int spr_u203C_ = 29;
+   int spr_u201D_ = 16;
+   int spr_u2031_ = 25;
 }
-

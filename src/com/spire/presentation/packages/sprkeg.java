@@ -1,60 +1,39 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sproze;
-import com.spire.presentation.packages.sprrcg;
-import com.spire.presentation.packages.sprwuf;
+public class sprkeg extends sprrcg {
+   public final byte[] spr_u201D_;
+   public final byte[] spr_u2031_;
 
-public class sprkeg
-extends sprrcg {
-    public final byte[] cfr_renamed_3;
-    public final byte[] cfr_renamed_4;
+   public sprkeg(sprwuf sprwuf, byte[] abyte) {
+      super(false, sprwuf);
+      this.spr_u2031_ = sproze.spr_u25A7__u201D_/* $VF was: spr▧” */(abyte, 0, abyte.length - 32);
+      this.spr_u201D_ = sproze.spr_u25A7__u201D_/* $VF was: spr▧” */(abyte, abyte.length - 32, abyte.length);
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprkeg(sprwuf sprwuf2, byte[] byArray) {
-        super(false, (sprwuf)arg0);
-        void arg1;
-        void arg0;
-        this.cfr_renamed_4 = sproze.cfr_renamed_533(byArray, 0, ((void)arg1).length - 32);
-        void v0 = arg1;
-        this.cfr_renamed_3 = sproze.cfr_renamed_533((byte[])v0, ((void)v0).length - 32, ((void)arg1).length);
-    }
+   public byte[] spr_u215F__u224B_/* $VF was: spr⅟≋ */() {
+      return sproze.spr_u2592__u201D_/* $VF was: spr▒” */(this.spr_u201D_);
+   }
 
-    public byte[] cfr_renamed_5955() {
-        return sproze.cfr_renamed_158(this.cfr_renamed_3);
-    }
+   public byte[] spr_u2018_/* $VF was: spr‘ */() {
+      return spr_u2582__u2328_/* $VF was: spr▂⌨ */(this.spr_u2031_, this.spr_u201D_);
+   }
 
-    public byte[] cfr_renamed_91() {
-        sprkeg sprkeg2 = this;
-        return sprkeg.cfr_renamed_7015(sprkeg2.cfr_renamed_4, sprkeg2.cfr_renamed_3);
-    }
+   public byte[] spr_u2449__u2046_/* $VF was: spr⑉⁆ */() {
+      return sproze.spr_u2592__u201D_/* $VF was: spr▒” */(this.spr_u2031_);
+   }
 
-    public byte[] cfr_renamed_1144() {
-        return sproze.cfr_renamed_158(this.cfr_renamed_4);
-    }
+   /** @deprecated */
+   public byte[] spr_u2157_/* $VF was: spr⅗ */() {
+      return this.spr_u2018_/* $VF was: spr‘ */();
+   }
 
-    public byte[] cfr_renamed_1157() {
-        return this.cfr_renamed_91();
-    }
+   public static byte[] spr_u2582__u2328_/* $VF was: spr▂⌨ */(byte[] abyte, byte[] abyte1) {
+      return sproze.spr_u2339__u2021_/* $VF was: spr⌹‡ */(abyte, abyte1);
+   }
 
-    public static byte[] cfr_renamed_7015(byte[] arg0, byte[] arg1) {
-        return sproze.cfr_renamed_543(arg0, arg1);
-    }
-
-    /*
-     * WARNING - void declaration
-     */
-    public sprkeg(sprwuf sprwuf2, byte[] byArray, byte[] byArray2) {
-        void arg1;
-        void arg0;
-        sprkeg sprkeg2 = this;
-        super(false, (sprwuf)arg0);
-        sprkeg2.cfr_renamed_4 = sproze.cfr_renamed_158((byte[])arg1);
-        sprkeg2.cfr_renamed_3 = sproze.cfr_renamed_158(byArray2);
-    }
+   public sprkeg(sprwuf sprwuf, byte[] abyte, byte[] abyte1) {
+      super(false, sprwuf);
+      this.spr_u2031_ = sproze.spr_u2592__u201D_/* $VF was: spr▒” */(abyte);
+      this.spr_u201D_ = sproze.spr_u2592__u201D_/* $VF was: spr▒” */(abyte1);
+   }
 }
-

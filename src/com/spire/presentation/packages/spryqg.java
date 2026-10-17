@@ -1,143 +1,139 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprdfj;
-import com.spire.presentation.packages.sprghm;
-import com.spire.presentation.packages.sprjcf;
-import com.spire.presentation.packages.sprmim;
-import com.spire.presentation.packages.sprpdp;
-import com.spire.presentation.packages.sprtqg;
-import com.spire.presentation.packages.sprvbh;
-import com.spire.presentation.packages.spryvg;
-import com.spire.presentation.packages.sprzcm;
 import java.io.IOException;
 import java.math.BigInteger;
 
-public abstract class spryqg
-extends spryvg {
-    public static final String cfr_renamed_0 = "com.spire.psmodel.security.openpgp.session_key_obfuscation";
-    public boolean cfr_renamed_1;
-    public boolean cfr_renamed_2;
-    public static final long cfr_renamed_3 = 0L;
-    private sprvbh cfr_renamed_4;
+public abstract class spryqg extends spryvg {
+   public static final String spr_u2020_ = "com.spire.psmodel.security.openpgp.session_key_obfuscation";
+   public boolean spr_u2026_;
+   public boolean spr_u203C_;
+   public static final long spr_u201D_ = 0L;
+   private sprvbh spr_u2031_;
 
-    /*
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    private /* synthetic */ byte[] cfr_renamed_7881(byte[] arg0) throws sprtqg {
-        try {
-            return new sprghm(new BigInteger(1, arg0)).cfr_renamed_91();
-        }
-        catch (IOException iOException) {
-            throw new sprtqg(new StringBuilder().insert(0, sprdfj.cfr_renamed_9("S=l2v:~sW\u0003Ss\u007f=y<~:t4 s")).append(iOException.getMessage()).toString(), iOException);
-        }
-    }
+   @Override
+   public sprzcm spr_u2523__u232B_/* $VF was: spr┣⌫ */(int i, int j, byte[] abyte) throws sprtqg {
+      return null;
+   }
 
-    @Override
-    public sprzcm cfr_renamed_7850(int arg0, int arg1, byte[] arg2) throws sprtqg {
-        return null;
-    }
+   public spryqg(sprvbh sprvbh) {
+      switch (sprvbh.spr_u250F_/* $VF was: spr┏ */()) {
+         case 1:
+         case 2:
+         case 16:
+         case 18:
+         case 20:
+            this.spr_u2031_ = sprvbh;
+            this.spr_u203C_ = spr_u2516__u2326_/* $VF was: spr┖⌦ */();
+            return;
+         case 3:
+            throw new IllegalArgumentException(sprpdp.spr_u2156__u201C_/* $VF was: spr⅖“ */("\fg!!;&:u*&.hoT\u001cG\u0010U\u0006A\u0001&$c6&)i=&*h,t6v;o ha"));
+         case 4:
+         case 5:
+         case 6:
+         case 7:
+         case 8:
+         case 9:
+         case 10:
+         case 11:
+         case 12:
+         case 13:
+         case 14:
+         case 15:
+         default:
+            throw new IllegalArgumentException(
+               new StringBuilder()
+                  .insert(0, sprdfj.spr_u2156__u201C_/* $VF was: spr⅖“ */("o=q=u$ts{ c>w6n!s0:2v4u!s'r> s"))
+                  .append(sprvbh.spr_u250F_/* $VF was: spr┏ */())
+                  .toString()
+            );
+         case 17:
+            throw new IllegalArgumentException(sprdfj.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u0010{==':&i6:\u0017I\u0012:5u!:6t0h*j's<t}"));
+         case 19:
+            throw new IllegalArgumentException(sprpdp.spr_u2156__u201C_/* $VF was: spr⅖“ */("\fg!!;&:u*&\nE\u000bU\u000e&)i=&*h,t6v;o ha"));
+      }
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public spryqg(sprvbh sprvbh2) {
-        void arg0;
-        switch (sprvbh2.cfr_renamed_593()) {
-            case 1: 
-            case 2: {
-                break;
-            }
-            case 3: {
-                throw new IllegalArgumentException(sprpdp.cfr_renamed_9("\fg!!;&:u*&.hoT\u001cG\u0010U\u0006A\u0001&$c6&)i=&*h,t6v;o ha"));
-            }
-            case 16: 
-            case 20: {
-                break;
-            }
-            case 18: {
-                break;
-            }
-            case 17: {
-                throw new IllegalArgumentException(sprdfj.cfr_renamed_9("\u0010{==':&i6:\u0017I\u0012:5u!:6t0h*j's<t}"));
-            }
-            case 19: {
-                throw new IllegalArgumentException(sprpdp.cfr_renamed_9("\fg!!;&:u*&\nE\u000bU\u000e&)i=&*h,t6v;o ha"));
-            }
-            default: {
-                throw new IllegalArgumentException(new StringBuilder().insert(0, sprdfj.cfr_renamed_9("o=q=u$ts{ c>w6n!s0:2v4u!s'r> s")).append(arg0.cfr_renamed_593()).toString());
-            }
-        }
-        spryqg spryqg2 = this;
-        spryqg2.cfr_renamed_4 = arg0;
-        spryqg2.cfr_renamed_2 = spryqg.cfr_renamed_7882();
-    }
+   public byte[][] spr_u246B__u2326_/* $VF was: spr⑫⌦ */(byte[] abyte) throws sprtqg {
+      switch (this.spr_u2031_.spr_u250F_/* $VF was: spr┏ */()) {
+         case 1:
+         case 2:
 
-    /*
-     * Enabled aggressive block sorting
-     */
-    public byte[][] cfr_renamed_7883(byte[] arg0) throws sprtqg {
-        switch (this.cfr_renamed_4.cfr_renamed_593()) {
-            case 1: 
-            case 2: {
-                byte[][] byArrayArray = new byte[1][];
-                byte[][] byArrayArray2 = byArrayArray;
-                byArrayArray[0] = this.cfr_renamed_7881(arg0);
-                return byArrayArray;
-            }
-            case 16: 
-            case 20: {
-                byte[][] byArrayArray;
-                byte[] byArray = new byte[arg0.length / 2];
-                byte[] byArray2 = new byte[arg0.length / 2];
-                System.arraycopy(arg0, 0, byArray, 0, byArray.length);
-                System.arraycopy(arg0, byArray.length, byArray2, 0, byArray2.length);
-                byte[][] byArrayArray3 = byArrayArray = new byte[2][];
-                byArrayArray3[0] = this.cfr_renamed_7881(byArray);
-                byArrayArray[1] = this.cfr_renamed_7881(byArray2);
-                return byArrayArray3;
-            }
-            case 18: {
-                byte[][] byArrayArray = new byte[1][];
-                byte[][] byArrayArray4 = byArrayArray;
-                byArrayArray[0] = arg0;
-                return byArrayArray;
-            }
-        }
-        throw new sprtqg(new StringBuilder().insert(0, sprpdp.cfr_renamed_9("s!m!i8hog<\u007f\"k*r=o,&.j(i=o;n\"<o")).append(this.cfr_renamed_4.cfr_renamed_593()).toString());
-    }
+            byte[][] abyte6 = new byte[1][];
+            boolean flag1 = true;
+            abyte6[0] = this.spr_u2526__u2326_/* $VF was: spr┦⌦ */(abyte);
+            return abyte6;
+         case 16:
+         case 20:
+            byte[] abyte4 = new byte[abyte.length / 2];
+            boolean flag = true;
+            byte[] abyte2 = abyte4;
+            abyte4 = new byte[abyte.length / 2];
+            flag = true;
+            byte[] abyte3 = abyte4;
+            System.arraycopy(abyte, 0, abyte2, 0, abyte2.length);
+            System.arraycopy(abyte, abyte2.length, abyte3, 0, abyte3.length);
+            byte[][] abyte5 = new byte[2][];
+            flag = true;
+            byte[][] abyte1 = abyte5;
+            abyte1[0] = this.spr_u2526__u2326_/* $VF was: spr┦⌦ */(abyte2);
+            abyte1[1] = this.spr_u2526__u2326_/* $VF was: spr┦⌦ */(abyte3);
+            return abyte1;
+         case 18:
+            byte[][] abyte7 = new byte[1][];
+            boolean flag2 = true;
+            abyte7[0] = abyte;
+            return abyte7;
+         default:
+            throw new sprtqg(
+               new StringBuilder()
+                  .insert(0, sprpdp.spr_u2156__u201C_/* $VF was: spr⅖“ */("s!m!i8hog<\u007f\"k*r=o,&.j(i=o;n\"<o"))
+                  .append(this.spr_u2031_.spr_u250F_/* $VF was: spr┏ */())
+                  .toString()
+            );
+      }
+   }
 
-    public abstract byte[] cfr_renamed_7884(sprvbh var1, byte[] var2) throws sprtqg;
+   public abstract byte[] spr_u2121__u2326_/* $VF was: spr℡⌦ */(sprvbh sprvbh, byte[] abyte) throws sprtqg;
 
-    public spryqg cfr_renamed_7885(boolean arg0) {
-        this.cfr_renamed_1 = arg0;
-        return this;
-    }
+   public spryqg spr_u06E9__u232B_/* $VF was: spr۩⌫ */(boolean i) {
+      this.spr_u2026_ = (boolean)i;
+      return this;
+   }
 
-    @Override
-    public sprzcm cfr_renamed_7852(int arg0, byte[] arg1) throws sprtqg {
-        long l;
-        long l2;
-        spryqg spryqg2 = this;
-        return sprmim.cfr_renamed_7886(this.cfr_renamed_1 ? (l2 = 0L) : (l = this.cfr_renamed_4.cfr_renamed_7541()), this.cfr_renamed_4.cfr_renamed_593(), spryqg2.cfr_renamed_7883(spryqg2.cfr_renamed_7884(spryqg2.cfr_renamed_4, arg1)));
-    }
+   @Override
+   public sprzcm spr_u2013__u232B_/* $VF was: spr–⌫ */(int i, byte[] abyte) throws sprtqg {
+      long j;
+      return sprmim.spr_u21A1__u2476_/* $VF was: spr↡⑶ */(
+         this.spr_u2026_ ? (j = 0L) : this.spr_u2031_.spr_u2595__u2013_/* $VF was: spr▕– */(),
+         this.spr_u2031_.spr_u250F_/* $VF was: spr┏ */(),
+         this.spr_u246B__u2326_/* $VF was: spr⑫⌦ */(this.spr_u2121__u2326_/* $VF was: spr℡⌦ */(this.spr_u2031_, abyte))
+      );
+   }
 
-    @Override
-    public sprzcm cfr_renamed_7854(int arg0, int arg1, byte[] arg2) throws sprtqg {
-        return null;
-    }
+   @Override
+   public sprzcm spr_u00A7__u232B_/* $VF was: spr§⌫ */(int i, int j, byte[] abyte) throws sprtqg {
+      return null;
+   }
 
-    private static /* synthetic */ boolean cfr_renamed_7882() {
-        return !sprjcf.cfr_renamed_5155(cfr_renamed_0, false);
-    }
+   public spryqg spr_u2247__u232B_/* $VF was: spr≇⌫ */(boolean i) {
+      this.spr_u203C_ = (boolean)i;
+      return this;
+   }
 
-    public spryqg cfr_renamed_7887(boolean arg0) {
-        this.cfr_renamed_2 = arg0;
-        return this;
-    }
+   private byte[] spr_u2526__u2326_(byte[] arg0) throws sprtqg {
+      try {
+         return (new sprghm(new BigInteger(1, arg0))).spr_u2018_();
+      } catch (IOException var3) {
+         throw new sprtqg((new StringBuilder()).insert(0, sprdfj.spr_u2156__u201C_("S=l2v:~sW\u0003Ss\u007f=y<~:t4 s")).append(var3.getMessage()).toString(), var3);
+      }
+   }
+
+   private static boolean spr_u2516__u2326_() {
+      java.lang.String recoveredValue0 = "com.spire.psmodel.security.openpgp.session_key_obfuscation";
+      boolean recoveredValue1 = com.spire.presentation.packages.sprjcf.spr_u2102__u222C_((java.lang.String)(recoveredValue0), (boolean)(((0 & 1) != 0)));
+      if (!((recoveredValue1 ? 1 : 0) != 0)) {
+         return ((1 & 1) != 0);
+      }
+      return ((0 & 1) != 0);
+   }
 }
-

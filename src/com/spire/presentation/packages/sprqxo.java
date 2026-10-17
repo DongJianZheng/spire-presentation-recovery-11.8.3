@@ -1,30 +1,16 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprfzo;
-import com.spire.presentation.packages.sprhhp;
-import com.spire.presentation.packages.sprnpo;
-import com.spire.presentation.packages.sprtea;
-
 @sprtea
-public class sprqxo
-extends sprnpo {
-    private sprhhp cfr_renamed_4;
+public class sprqxo extends sprnpo {
+   private sprhhp spr_u2031_;
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprqxo(String string, sprhhp sprhhp2) {
-        super((String)arg0);
-        void arg0;
-        this.cfr_renamed_4 = sprhhp2;
-    }
+   public sprqxo(String s, sprhhp sprhhp) {
+      super(s);
+      this.spr_u2031_ = sprhhp;
+   }
 
-    @Override
-    public sprfzo cfr_renamed_17067(int arg0) {
-        return this.cfr_renamed_4.cfr_renamed_13261();
-    }
+   @Override
+   public sprfzo spr_u2440__u2519_/* $VF was: spr⑀┙ */(int i) {
+      return this.spr_u2031_.spr_u251E__u2510_/* $VF was: spr┞┐ */();
+   }
 }
-

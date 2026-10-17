@@ -1,129 +1,129 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprhgf;
-import com.spire.presentation.packages.sprhm;
-import com.spire.presentation.packages.sproze;
-import com.spire.presentation.packages.sprsgf;
-import com.spire.presentation.packages.sprsxe;
 import java.io.ByteArrayInputStream;
 import java.io.IOException;
 import java.io.InputStream;
 import java.security.SecureRandom;
 
-public class spreye
-implements sprhm {
-    private sprsxe cfr_renamed_2;
-    private sprsxe cfr_renamed_3;
-    private sprsxe cfr_renamed_4;
+public class spreye implements sprhm {
+   private sprsxe spr_u203C_;
+   private sprsxe spr_u201D_;
+   private sprsxe spr_u2031_;
 
-    public static spreye cfr_renamed_731(InputStream arg0, int arg1, int arg2, int arg3, int arg4, int arg5) throws IOException {
-        InputStream inputStream = arg0;
-        int n = arg2;
-        sprsxe sprsxe2 = sprsxe.cfr_renamed_727(inputStream, arg1, n, n);
-        int n2 = arg3;
-        sprsxe sprsxe3 = sprsxe.cfr_renamed_727(inputStream, arg1, n2, n2);
-        sprsxe sprsxe4 = sprsxe.cfr_renamed_727(inputStream, arg1, arg4, arg5);
-        return new spreye(sprsxe2, sprsxe3, sprsxe4);
-    }
+   public static spreye spr_u257B__u2020_/* $VF was: spr╻† */(InputStream inputstream, int i, int j, int k, int l, int i1) throws IOException {
+      sprsxe sprsxexx = sprsxe.spr_u2581__u2021_/* $VF was: spr▁‡ */(inputstream, i, j, j);
+      sprsxe sprsxex = sprsxe.spr_u2581__u2021_/* $VF was: spr▁‡ */(inputstream, i, k, k);
+      sprsxe sprsxexx__local16_14 = sprsxe.spr_u2581__u2021_/* $VF was: spr▁‡ */(inputstream, i, l, i1);
+      return new spreye(sprsxexx__local16_14, sprsxex, sprsxexx__local16_14);
+   }
 
-    public static spreye cfr_renamed_732(byte[] arg0, int arg1, int arg2, int arg3, int arg4, int arg5) throws IOException {
-        return spreye.cfr_renamed_731(new ByteArrayInputStream(arg0), arg1, arg2, arg3, arg4, arg5);
-    }
+   public static spreye spr_u2592__u2020_/* $VF was: spr▒† */(byte[] abyte, int i, int j, int k, int l, int i1) throws IOException {
+      return spr_u257B__u2020_/* $VF was: spr╻† */(new ByteArrayInputStream(abyte), i, j, k, l, i1);
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public spreye(sprsxe sprsxe2, sprsxe sprsxe3, sprsxe sprsxe4) {
-        void arg1;
-        void arg0;
-        spreye spreye2 = this;
-        this.cfr_renamed_4 = arg0;
-        spreye2.cfr_renamed_3 = arg1;
-        spreye2.cfr_renamed_2 = sprsxe4;
-    }
+      public spreye(com.spire.presentation.packages.sprsxe arg0, com.spire.presentation.packages.sprsxe arg1, com.spire.presentation.packages.sprsxe arg2) {
+      super();
+      this.spr_u2031_ = arg0;
+      this.spr_u201D_ = arg1;
+      this.spr_u203C_ = arg2;
+      return;
+   }
 
-    @Override
-    public sprhgf cfr_renamed_131() {
-        spreye spreye2 = this;
-        sprhgf sprhgf2 = spreye2.cfr_renamed_4.cfr_renamed_5442(spreye2.cfr_renamed_3.cfr_renamed_131());
-        sprhgf2.cfr_renamed_5444(this.cfr_renamed_2.cfr_renamed_131());
-        return sprhgf2;
-    }
 
-    @Override
-    public sprsgf cfr_renamed_5443(sprsgf arg0) {
-        spreye spreye2 = this;
-        sprsgf sprsgf2 = spreye2.cfr_renamed_4.cfr_renamed_5443(arg0);
-        sprsgf2 = spreye2.cfr_renamed_3.cfr_renamed_5443(sprsgf2);
-        sprsgf2.cfr_renamed_5445(this.cfr_renamed_2.cfr_renamed_5443(arg0));
-        return sprsgf2;
-    }
+   @Override
+   public sprhgf spr_u2247_/* $VF was: spr≇ */() {
+      sprhgf sprhgf = this.spr_u2031_.spr_u215C_/* $VF was: spr⅜ */(this.spr_u201D_.spr_u2247_/* $VF was: spr≇ */());
+      sprhgf.spr_u322D__u20DF__u222D_/* $VF was: spr㈭⃟∭ */(this.spr_u203C_.spr_u2247_/* $VF was: spr≇ */());
+      return sprhgf;
+   }
 
-    @Override
-    public sprhgf cfr_renamed_3238(sprhgf arg0, int arg1) {
-        sprhgf sprhgf2 = this.cfr_renamed_5442(arg0);
-        sprhgf2.cfr_renamed_729(arg1);
-        return sprhgf2;
-    }
+   @Override
+   public sprsgf spr_u2541_/* $VF was: spr╁ */(sprsgf sprsgf) {
+      sprsgf sprsgfx = this.spr_u2031_.spr_u2541_/* $VF was: spr╁ */(sprsgf);
+      sprsgf sprsgfxx = this.spr_u201D_.spr_u2541_/* $VF was: spr╁ */(sprsgfx);
+      sprsgfxx.spr_u2555__u222D_/* $VF was: spr╕∭ */(this.spr_u203C_.spr_u2541_/* $VF was: spr╁ */(sprsgf));
+      return sprsgfxx;
+   }
 
-    public int hashCode() {
-        int n = 1;
-        n = 31 * n + (this.cfr_renamed_4 == null ? 0 : this.cfr_renamed_4.hashCode());
-        n = 31 * n + (this.cfr_renamed_3 == null ? 0 : this.cfr_renamed_3.hashCode());
-        n = 31 * n + (this.cfr_renamed_2 == null ? 0 : this.cfr_renamed_2.hashCode());
-        return n;
-    }
+   @Override
+   public sprhgf spr_u222E__uFEFF__u2014_/* $VF was: spr∮﻿— */(sprhgf sprhgf, int i) {
+      sprhgf sprhgfx = this.spr_u215C_/* $VF was: spr⅜ */(sprhgf);
+      sprhgfx.spr_u2507__u2020_/* $VF was: spr┇† */(i);
+      return sprhgfx;
+   }
 
-    @Override
-    public sprhgf cfr_renamed_5442(sprhgf arg0) {
-        spreye spreye2 = this;
-        sprhgf sprhgf2 = spreye2.cfr_renamed_4.cfr_renamed_5442(arg0);
-        sprhgf2 = spreye2.cfr_renamed_3.cfr_renamed_5442(sprhgf2);
-        sprhgf2.cfr_renamed_5444(this.cfr_renamed_2.cfr_renamed_5442(arg0));
-        return sprhgf2;
-    }
+   @Override
+   public int hashCode() {
+      int i = 1;
+      i = 31 * i + (this.spr_u2031_ == null ? 0 : this.spr_u2031_.hashCode());
+      i = 31 * i + (this.spr_u201D_ == null ? 0 : this.spr_u201D_.hashCode());
+      return 31 * i + (this.spr_u203C_ == null ? 0 : this.spr_u203C_.hashCode());
+   }
 
-    public boolean equals(Object arg0) {
-        if (this == arg0) {
-            return true;
-        }
-        if (arg0 == null) {
+   @Override
+   public sprhgf spr_u215C_/* $VF was: spr⅜ */(sprhgf sprhgf) {
+      sprhgf sprhgfx = this.spr_u2031_.spr_u215C_/* $VF was: spr⅜ */(sprhgf);
+      sprhgf sprhgfxx = this.spr_u201D_.spr_u215C_/* $VF was: spr⅜ */(sprhgfx);
+      sprhgfxx.spr_u322D__u20DF__u222D_/* $VF was: spr㈭⃟∭ */(this.spr_u203C_.spr_u215C_/* $VF was: spr⅜ */(sprhgf));
+      return sprhgfxx;
+   }
+
+   @Override
+   public boolean equals(Object object) {
+      if (this == object) {
+         return true;
+      }
+
+      if (object == null) {
+         return false;
+      }
+
+      if (this.getClass() != object.getClass()) {
+         return false;
+      }
+
+      spreye spreye = (spreye)object;
+      if (this.spr_u2031_ == null) {
+         if (spreye.spr_u2031_ != null) {
             return false;
-        }
-        if (this.getClass() != arg0.getClass()) {
-            return false;
-        }
-        spreye spreye2 = (spreye)arg0;
-        if (this.cfr_renamed_4 == null ? spreye2.cfr_renamed_4 != null : !this.cfr_renamed_4.equals(spreye2.cfr_renamed_4)) {
-            return false;
-        }
-        if (this.cfr_renamed_3 == null ? spreye2.cfr_renamed_3 != null : !this.cfr_renamed_3.equals(spreye2.cfr_renamed_3)) {
-            return false;
-        }
-        return !(this.cfr_renamed_2 == null ? spreye2.cfr_renamed_2 != null : !this.cfr_renamed_2.equals(spreye2.cfr_renamed_2));
-    }
+         }
+      } else if (!this.spr_u2031_.equals(spreye.spr_u2031_)) {
+         return false;
+      }
 
-    public static spreye cfr_renamed_734(int arg0, int arg1, int arg2, int arg3, int arg4, SecureRandom arg5) {
-        int n = arg1;
-        sprsxe sprsxe2 = sprsxe.cfr_renamed_708(arg0, n, n, arg5);
-        int n2 = arg2;
-        sprsxe sprsxe3 = sprsxe.cfr_renamed_708(arg0, n2, n2, arg5);
-        sprsxe sprsxe4 = sprsxe.cfr_renamed_708(arg0, arg3, arg4, arg5);
-        return new spreye(sprsxe2, sprsxe3, sprsxe4);
-    }
+      if (this.spr_u201D_ == null) {
+         if (spreye.spr_u201D_ != null) {
+            return false;
+         }
+      } else if (!this.spr_u201D_.equals(spreye.spr_u201D_)) {
+         return false;
+      }
 
-    public byte[] cfr_renamed_726() {
-        spreye spreye2 = this;
-        byte[] byArray = spreye2.cfr_renamed_4.cfr_renamed_726();
-        byte[] byArray2 = spreye2.cfr_renamed_3.cfr_renamed_726();
-        byte[] byArray3 = spreye2.cfr_renamed_2.cfr_renamed_726();
-        byte[] byArray4 = sproze.cfr_renamed_523(byArray, byArray.length + byArray2.length + byArray3.length);
-        System.arraycopy(byArray2, 0, byArray4, byArray.length, byArray2.length);
-        System.arraycopy(byArray3, 0, byArray4, byArray.length + byArray2.length, byArray3.length);
-        return byArray4;
-    }
+      if (this.spr_u203C_ == null) {
+         if (spreye.spr_u203C_ != null) {
+            return false;
+         }
+      } else if (!this.spr_u203C_.equals(spreye.spr_u203C_)) {
+         return false;
+      }
+
+      return true;
+   }
+
+   public static spreye spr_u2543__u2020_/* $VF was: spr╃† */(int i, int j, int k, int l, int i1, SecureRandom securerandom) {
+      sprsxe sprsxexx = sprsxe.spr_u2440__u2020_/* $VF was: spr⑀† */(i, j, j, securerandom);
+      sprsxe sprsxex = sprsxe.spr_u2440__u2020_/* $VF was: spr⑀† */(i, k, k, securerandom);
+      sprsxe sprsxexx__local113_14 = sprsxe.spr_u2440__u2020_/* $VF was: spr⑀† */(i, l, i1, securerandom);
+      return new spreye(sprsxexx__local113_14, sprsxex, sprsxexx__local113_14);
+   }
+
+   public byte[] spr_u25A9__u2021_/* $VF was: spr▩‡ */() {
+      byte[] abyte = this.spr_u2031_.spr_u25A9__u2021_/* $VF was: spr▩‡ */();
+      byte[] abyte1 = this.spr_u201D_.spr_u25A9__u2021_/* $VF was: spr▩‡ */();
+      byte[] abyte2 = this.spr_u203C_.spr_u25A9__u2021_/* $VF was: spr▩‡ */();
+      byte[] abyte3 = sproze.spr_u2023__u201D_/* $VF was: spr‣” */(abyte, abyte.length + abyte1.length + abyte2.length);
+      System.arraycopy(abyte1, 0, abyte3, abyte.length, abyte1.length);
+      System.arraycopy(abyte2, 0, abyte3, abyte.length + abyte1.length, abyte2.length);
+      return abyte3;
+   }
 }
-

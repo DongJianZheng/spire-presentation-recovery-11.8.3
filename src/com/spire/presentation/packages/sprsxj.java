@@ -1,40 +1,27 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprgn;
-import com.spire.presentation.packages.sproak;
-import com.spire.presentation.packages.sproze;
 import javax.crypto.interfaces.PBEKey;
 
-public class sprsxj
-extends sproak
-implements PBEKey {
-    private final int cfr_renamed_3;
-    private final byte[] cfr_renamed_4;
+public class sprsxj extends sproak implements PBEKey {
+   private final int spr_u201D_;
+   private final byte[] spr_u2031_;
 
-    @Override
-    public byte[] getSalt() {
-        return this.cfr_renamed_4;
-    }
+   @Override
+   public byte[] getSalt() {
+      return this.spr_u2031_;
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprsxj(char[] cArray, sprgn sprgn2, byte[] byArray, int n) {
-        void arg2;
-        void arg1;
-        void arg0;
-        sprsxj sprsxj2 = this;
-        super((char[])arg0, (sprgn)arg1);
-        sprsxj2.cfr_renamed_4 = sproze.cfr_renamed_158((byte[])arg2);
-        sprsxj2.cfr_renamed_3 = n;
-    }
+   public sprsxj(char[] achar, sprgn sprgn, byte[] abyte, int i) {
+      super(achar, sprgn);
+      this.spr_u2031_ = sproze.spr_u2592__u201D_/* $VF was: spr▒” */(abyte);
+      this.spr_u201D_ = i;
+   }
 
-    @Override
-    public int getIterationCount() {
-        return this.cfr_renamed_3;
-    }
+   @Override
+   public int getIterationCount() {
+      return this.spr_u201D_;
+   }
+
+   @Override
+   public char[] getPassword() { return this.spr_u2522_(); }
 }
-

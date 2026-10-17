@@ -1,159 +1,177 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprdcka;
-import com.spire.presentation.packages.sprdmo;
-import com.spire.presentation.packages.sprdvh;
-import com.spire.presentation.packages.sprfdl;
-import com.spire.presentation.packages.sprgye;
-import com.spire.presentation.packages.sprhdf;
-import com.spire.presentation.packages.sprii;
-import com.spire.presentation.packages.spriil;
-import com.spire.presentation.packages.sprkhk;
-import com.spire.presentation.packages.sprkik;
-import com.spire.presentation.packages.sprrkl;
-import com.spire.presentation.packages.sprsil;
-import com.spire.presentation.packages.sprwoh;
-import com.spire.presentation.packages.sprybl;
-import com.spire.presentation.packages.sprzlk;
 import java.math.BigInteger;
 
-public class sprlwk
-implements sprii {
-    private static final BigInteger cfr_renamed_3 = BigInteger.valueOf(1L);
-    private sprzlk cfr_renamed_4;
+public class sprlwk implements sprii {
+   private static final BigInteger spr_u201D_ = BigInteger.valueOf(1L);
+   private sprzlk spr_u2031_;
 
-    @Override
-    public void cfr_renamed_5536(sprgye arg0) {
-        this.cfr_renamed_4 = (sprzlk)arg0;
-        sprybl.cfr_renamed_9170(new sprfdl(sprdcka.cfr_renamed_9("\u001bu\bm,_\u000eC'"), sprrkl.cfr_renamed_10167(arg0.cfr_renamed_3483()), null, spriil.cfr_renamed_91));
-    }
+   @Override
+   public void spr_u253A_/* $VF was: spr┺ */(sprgye sprgye) {
+      this.spr_u2031_ = (sprzlk)sprgye;
+      sprybl.spr_u322C__u20DD__u246B_/* $VF was: spr㈬⃝⑫ */(
+         new sprfdl(
+            sprdcka.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u001bu\bm,_\u000eC'"), sprrkl.spr_u2584__u246B_/* $VF was: spr▄⑫ */(sprgye.spr_u251B__u2046_/* $VF was: spr┛⁆ */()), null, spriil.spr_u2018_
+         )
+      );
+   }
 
-    private static /* synthetic */ int cfr_renamed_7259(int arg0, int arg1) {
-        if (arg0 >= 1536) {
-            if (arg1 <= 100) {
-                return 3;
-            }
-            if (arg1 <= 128) {
-                return 4;
-            }
-            return 4 + (arg1 - 128 + 1) / 2;
-        }
-        if (arg0 >= 1024) {
-            if (arg1 <= 100) {
-                return 4;
-            }
-            if (arg1 <= 112) {
-                return 5;
-            }
-            return 5 + (arg1 - 112 + 1) / 2;
-        }
-        if (arg0 >= 512) {
-            if (arg1 <= 80) {
-                return 5;
-            }
-            if (arg1 <= 100) {
-                return 7;
-            }
-            return 7 + (arg1 - 100 + 1) / 2;
-        }
-        if (arg1 <= 80) {
-            return 40;
-        }
-        return 40 + (arg1 - 80 + 1) / 2;
-    }
+   public boolean spr_u25A1__u2446_/* $VF was: spr□⑆ */(BigInteger biginteger) {
+      int i = spr_u2013__u2327_/* $VF was: spr–⌧ */(biginteger.bitLength(), this.spr_u2031_.spr_u2328__uFE3B_/* $VF was: spr⌨︻ */());
+      return !sprwoh.spr_u252F__u233B_/* $VF was: spr┯⌻ */(biginteger) && sprwoh.spr_u2517__u233B_/* $VF was: spr┗⌻ */(biginteger, this.spr_u2031_.spr_u257D__u2046_/* $VF was: spr╽⁆ */(), i);
+   }
 
-    public boolean cfr_renamed_10168(BigInteger arg0) {
-        BigInteger bigInteger = arg0;
-        int n = sprlwk.cfr_renamed_7259(bigInteger.bitLength(), this.cfr_renamed_4.cfr_renamed_3341());
-        return !sprwoh.cfr_renamed_7262(bigInteger) && sprwoh.cfr_renamed_7263(arg0, this.cfr_renamed_4.cfr_renamed_1295(), n);
-    }
+   @Override
+   public sprsil spr_u2503_/* $VF was: spr┃ */() {
+      sprsil sprsil = null;
+      boolean flag = false;
+      int i;
+      int j = ((i = this.spr_u2031_.spr_u251B__u2046_/* $VF was: spr┛⁆ */()) + 1) / 2;
+      int k = i - j;
+      int l;
+      if ((l = i / 2 - 100) < i / 3) {
+         l = i / 3;
+      }
 
-    @Override
-    public sprsil cfr_renamed_1223() {
-        sprsil sprsil2 = null;
-        boolean bl = false;
-        int n = this.cfr_renamed_4.cfr_renamed_3483();
-        int n2 = (n + 1) / 2;
-        int n3 = n - n2;
-        int n4 = n / 2 - 100;
-        if (n4 < n / 3) {
-            n4 = n / 3;
-        }
-        int n5 = n >> 2;
-        BigInteger bigInteger = BigInteger.valueOf(2L).pow(n / 2);
-        BigInteger bigInteger2 = cfr_renamed_3.shiftLeft(n - 1);
-        BigInteger bigInteger3 = cfr_renamed_3.shiftLeft(n4);
-        boolean bl2 = bl;
-        while (!bl2) {
-            BigInteger bigInteger4;
-            BigInteger bigInteger5;
-            BigInteger bigInteger6;
-            sprlwk sprlwk2 = this;
-            BigInteger bigInteger7 = sprlwk2.cfr_renamed_4.cfr_renamed_2296();
-            BigInteger bigInteger8 = sprlwk2.cfr_renamed_10169(n2, bigInteger7, bigInteger2);
-            block1: while (true) {
-                sprlwk sprlwk3 = this;
-                while (true) {
-                    if ((bigInteger6 = (bigInteger5 = sprlwk3.cfr_renamed_10169(n3, bigInteger7, bigInteger2)).subtract(bigInteger8).abs()).bitLength() < n4) continue block1;
-                    if (bigInteger6.compareTo(bigInteger3) <= 0) {
-                        sprlwk3 = this;
-                        continue;
-                    }
-                    bigInteger4 = bigInteger8.multiply(bigInteger5);
-                    if (bigInteger4.bitLength() != n) {
-                        bigInteger8 = bigInteger8.max(bigInteger5);
-                        sprlwk3 = this;
-                        continue;
-                    }
-                    if (sprdvh.cfr_renamed_1794(bigInteger4) >= n5) break block1;
-                    sprlwk sprlwk4 = this;
-                    sprlwk3 = sprlwk4;
-                    bigInteger8 = sprlwk4.cfr_renamed_10169(n2, bigInteger7, bigInteger2);
-                }
-                break;
-            }
-            if (bigInteger8.compareTo(bigInteger5) < 0) {
-                BigInteger bigInteger9 = bigInteger8;
-                bigInteger8 = bigInteger5;
-                bigInteger5 = bigInteger9;
-            }
-            BigInteger bigInteger10 = bigInteger8.subtract(cfr_renamed_3);
-            BigInteger bigInteger11 = bigInteger5.subtract(cfr_renamed_3);
-            BigInteger bigInteger12 = bigInteger10;
-            BigInteger bigInteger13 = bigInteger12.divide(bigInteger12.gcd(bigInteger11)).multiply(bigInteger11);
-            BigInteger bigInteger14 = bigInteger7.modInverse(bigInteger13);
-            if (bigInteger14.compareTo(bigInteger) <= 0) {
-                bl2 = bl;
-                continue;
-            }
-            bl = true;
-            BigInteger bigInteger15 = bigInteger14;
-            bigInteger6 = bigInteger15.remainder(bigInteger10);
-            BigInteger bigInteger16 = bigInteger15.remainder(bigInteger11);
-            BigInteger bigInteger17 = sprhdf.cfr_renamed_5234(bigInteger8, bigInteger5);
-            sprsil2 = new sprsil(new sprkik(false, bigInteger4, bigInteger7, true), new sprkhk(bigInteger4, bigInteger7, bigInteger14, bigInteger8, bigInteger5, bigInteger6, bigInteger16, bigInteger17, true));
-            bl2 = bl;
-        }
-        return sprsil2;
-    }
+      int i1 = i >> 2;
+      BigInteger biginteger = BigInteger.valueOf(2L).pow(i / 2);
+      BigInteger biginteger1 = spr_u201D_.shiftLeft(i - 1);
+      BigInteger biginteger2 = spr_u201D_.shiftLeft(l);
+      boolean flag1 = flag;
 
-    public BigInteger cfr_renamed_10169(int arg0, BigInteger arg1, BigInteger arg2) {
-        int n;
-        int n2 = n = 0;
-        while (n2 != 5 * arg0) {
-            BigInteger bigInteger = sprhdf.cfr_renamed_5236(arg0, 1, this.cfr_renamed_4.cfr_renamed_1295());
-            if (!bigInteger.mod(arg1).equals(cfr_renamed_3)) {
-                BigInteger bigInteger2 = bigInteger;
-                if (bigInteger2.multiply(bigInteger2).compareTo(arg2) >= 0 && this.cfr_renamed_10168(bigInteger) && arg1.gcd(bigInteger.subtract(cfr_renamed_3)).equals(cfr_renamed_3)) {
-                    return bigInteger;
-                }
+      label45:
+      while (!flag1) {
+         BigInteger biginteger7 = this.spr_u2031_.spr_u2157__uFE34_/* $VF was: spr⅗︴ */();
+         BigInteger biginteger3 = this.spr_u215A__u2447_/* $VF was: spr⅚⑇ */(j, biginteger7, biginteger1);
+
+         while (true) {
+            sprlwk sprlwk = this;
+
+            BigInteger biginteger4;
+            BigInteger biginteger11;
+            while ((biginteger11 = (biginteger4 = sprlwk.spr_u215A__u2447_/* $VF was: spr⅚⑇ */(k, biginteger7, biginteger1)).subtract(biginteger3).abs()).bitLength() >= l) {
+               if (biginteger11.compareTo(biginteger2) <= 0) {
+                  sprlwk = this;
+               } else {
+                  BigInteger biginteger5;
+                  if ((biginteger5 = biginteger3.multiply(biginteger4)).bitLength() != i) {
+                     biginteger3 = biginteger3.max(biginteger4);
+                     sprlwk = this;
+                  } else {
+                     if (sprdvh.spr_u2592__u203B_/* $VF was: spr▒※ */(biginteger5) >= i1) {
+                        if (biginteger3.compareTo(biginteger4) < 0) {
+                           BigInteger biginteger14 = biginteger3;
+                           biginteger3 = biginteger4;
+                           biginteger4 = biginteger14;
+                        }
+
+                        BigInteger biginteger8 = biginteger3.subtract(spr_u201D_);
+                        BigInteger biginteger9 = biginteger4.subtract(spr_u201D_);
+                        BigInteger biginteger10 = biginteger8.divide(biginteger8.gcd(biginteger9)).multiply(biginteger9);
+                        BigInteger biginteger6;
+                        if ((biginteger6 = biginteger7.modInverse(biginteger10)).compareTo(biginteger) <= 0) {
+                           flag1 = flag;
+                        } else {
+                           flag = true;
+                           biginteger11 = biginteger6.remainder(biginteger8);
+                           BigInteger biginteger12 = biginteger6.remainder(biginteger9);
+                           BigInteger biginteger13 = sprhdf.spr_u2502__u222C_/* $VF was: spr│∬ */(biginteger3, biginteger4);
+                           sprsil = new sprsil(
+                              new sprkik(false, biginteger5, biginteger7, true),
+                              new sprkhk(biginteger5, biginteger7, biginteger6, biginteger3, biginteger4, biginteger11, biginteger12, biginteger13, true)
+                           );
+                           flag1 = flag;
+                        }
+                        continue label45;
+                     }
+
+                     sprlwk = this;
+                     biginteger3 = this.spr_u215A__u2447_/* $VF was: spr⅚⑇ */(j, biginteger7, biginteger1);
+                  }
+               }
             }
-            n2 = ++n;
-        }
-        throw new IllegalStateException(sprdmo.cfr_renamed_9("H\u0019\\\u0015Q\u0012\u001d\u0003RWZ\u0012S\u0012O\u0016I\u0012\u001d\u0007O\u001eP\u0012\u001d\u0019H\u001a_\u0012OW[\u0018OWo$|WV\u0012D"));
-    }
+         }
+      }
+
+      return sprsil;
+   }
+
+   public BigInteger spr_u215A__u2447_/* $VF was: spr⅚⑇ */(int i, BigInteger biginteger, BigInteger biginteger1) {
+      int j;
+      for (int k = j = 0; k != 5 * i; k = ++j) {
+         BigInteger biginteger2;
+         if (!(biginteger2 = sprhdf.spr_u2158__u222C_/* $VF was: spr⅘∬ */(i, 1, this.spr_u2031_.spr_u257D__u2046_/* $VF was: spr╽⁆ */())).mod(biginteger).equals(spr_u201D_)
+            && biginteger2.multiply(biginteger2).compareTo(biginteger1) >= 0
+            && this.spr_u25A1__u2446_/* $VF was: spr□⑆ */(biginteger2)
+            && biginteger.gcd(biginteger2.subtract(spr_u201D_)).equals(spr_u201D_)) {
+            return biginteger2;
+         }
+      }
+
+      throw new IllegalStateException(
+         sprdmo.spr_u2156__u201C_/* $VF was: spr⅖“ */(
+            "H\u0019\\\u0015Q\u0012\u001d\u0003RWZ\u0012S\u0012O\u0016I\u0012\u001d\u0007O\u001eP\u0012\u001d\u0019H\u001a_\u0012OW[\u0018OWo$|WV\u0012D"
+         )
+      );
+   }
+
+   private static int spr_u2013__u2327_(int arg0, int arg1) {
+      if (arg0 < 1536) {
+         if (arg0 < 1024) {
+            if (arg0 < 512) {
+               if (arg1 > 80) {
+                  int recoveredValue0 = (arg1 - 80);
+                  int recoveredValue1 = (recoveredValue0 + 1);
+                  int recoveredValue2 = (recoveredValue1 / 2);
+                  int recoveredValue3 = (40 + recoveredValue2);
+                  return (int)(recoveredValue3);
+               } else {
+                  return (int)(40);
+               }
+            } else {
+               if (arg1 > 80) {
+                  if (arg1 > 100) {
+                     int recoveredValue4 = (arg1 - 100);
+                     int recoveredValue5 = (recoveredValue4 + 1);
+                     int recoveredValue6 = (recoveredValue5 / 2);
+                     int recoveredValue7 = (7 + recoveredValue6);
+                     return (int)(recoveredValue7);
+                  } else {
+                     return (int)(7);
+                  }
+               } else {
+                  return (int)(5);
+               }
+            }
+         } else {
+            if (arg1 > 100) {
+               if (arg1 > 112) {
+                  int recoveredValue8 = (arg1 - 112);
+                  int recoveredValue9 = (recoveredValue8 + 1);
+                  int recoveredValue10 = (recoveredValue9 / 2);
+                  int recoveredValue11 = (5 + recoveredValue10);
+                  return (int)(recoveredValue11);
+               } else {
+                  return (int)(5);
+               }
+            } else {
+               return (int)(4);
+            }
+         }
+      } else {
+         if (arg1 > 100) {
+            if (arg1 > 128) {
+               int recoveredValue12 = (arg1 - 128);
+               int recoveredValue13 = (recoveredValue12 + 1);
+               int recoveredValue14 = (recoveredValue13 / 2);
+               int recoveredValue15 = (4 + recoveredValue14);
+               return (int)(recoveredValue15);
+            } else {
+               return (int)(4);
+            }
+         } else {
+            return (int)(3);
+         }
+      }
+   }
 }
-

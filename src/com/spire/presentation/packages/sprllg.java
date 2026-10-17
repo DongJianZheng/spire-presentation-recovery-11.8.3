@@ -1,32 +1,18 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprbbl;
-import com.spire.presentation.packages.sprddm;
-import com.spire.presentation.packages.sprgkl;
-import com.spire.presentation.packages.sprlem;
-import com.spire.presentation.packages.sprmhg;
-import com.spire.presentation.packages.sprqgk;
-import com.spire.presentation.packages.sprvhm;
-import com.spire.presentation.packages.sprwn;
-import com.spire.presentation.packages.spryye;
 import java.io.IOException;
 
-public class sprllg
-extends sprmhg {
-    public sprllg(sprddm arg0, sprvhm arg1) throws IOException {
-        super(arg0, sprqgk.cfr_renamed_5660(arg1));
-    }
+public class sprllg extends sprmhg {
+   public sprllg(sprddm sprddm, sprvhm sprvhm) throws IOException {
+      super(sprddm, sprqgk.spr_u2536__u222F_/* $VF was: spr┶∯ */(sprvhm));
+   }
 
-    public sprllg(sprddm arg0, spryye arg1) {
-        super(arg0, arg1);
-    }
+   public sprllg(sprddm sprddm, spryye spryye) {
+      super(sprddm, spryye);
+   }
 
-    @Override
-    public sprwn cfr_renamed_7485(sprlem arg0) {
-        return new sprgkl(new sprbbl());
-    }
+   @Override
+   public sprwn spr_u253F__u2326_/* $VF was: spr┿⌦ */(sprlem sprlem) {
+      return new sprgkl(new sprbbl());
+   }
 }
-

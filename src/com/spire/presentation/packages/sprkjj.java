@@ -1,49 +1,36 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprbgk;
-import com.spire.presentation.packages.sprdbk;
-import com.spire.presentation.packages.spreqj;
-import com.spire.presentation.packages.sprgf;
-import com.spire.presentation.packages.sprjp;
-import com.spire.presentation.packages.sprys;
-import com.spire.presentation.packages.spryye;
 import java.security.AlgorithmParameters;
 import java.security.InvalidKeyException;
 import java.security.PrivateKey;
 import java.security.PublicKey;
 
-public class sprkjj
-extends spreqj {
-    @Override
-    public void engineInitVerify(PublicKey arg0) throws InvalidKeyException {
-        spryye spryye2 = sprdbk.cfr_renamed_1216(arg0);
-        sprkjj sprkjj2 = this;
-        sprkjj2.cfr_renamed_4.cfr_renamed_41();
-        sprkjj2.cfr_renamed_3.cfr_renamed_5535(false, spryye2);
-    }
+public class sprkjj extends spreqj {
+   @Override
+   public void engineInitVerify(PublicKey publickey) throws InvalidKeyException {
+      spryye spryye = sprdbk.spr_u215A__u2046_/* $VF was: spr⅚⁆ */(publickey);
+      this.spr_u2031_.spr_u2504_/* $VF was: spr┄ */();
+      this.spr_u201D_.spr_u25A8__uFEFF__u2014_/* $VF was: spr▨﻿— */(false, spryye);
+   }
 
-    @Override
-    public AlgorithmParameters engineGetParameters() {
-        return null;
-    }
+   @Override
+   public AlgorithmParameters engineGetParameters() {
+      return null;
+   }
 
-    @Override
-    public void engineInitSign(PrivateKey arg0) throws InvalidKeyException {
-        spryye spryye2 = sprdbk.cfr_renamed_1220(arg0);
-        sprkjj sprkjj2 = this;
-        sprkjj2.cfr_renamed_4.cfr_renamed_41();
-        if (sprkjj2.appRandom != null) {
-            this.cfr_renamed_3.cfr_renamed_5535(true, new sprbgk(spryye2, this.appRandom));
-            return;
-        }
-        this.cfr_renamed_3.cfr_renamed_5535(true, spryye2);
-    }
+   @Override
+   public void engineInitSign(PrivateKey privatekey) throws InvalidKeyException {
+      spryye spryye = sprdbk.spr_u222B__u2046_/* $VF was: spr∫⁆ */(privatekey);
+      this.spr_u2031_.spr_u2504_/* $VF was: spr┄ */();
+      if (this.appRandom != null) {
+         boolean flag = true;
+         this.spr_u201D_.spr_u25A8__uFEFF__u2014_/* $VF was: spr▨﻿— */(true, new sprbgk(spryye, this.appRandom));
+      } else {
+         this.spr_u201D_.spr_u25A8__uFEFF__u2014_/* $VF was: spr▨﻿— */(true, spryye);
+      }
+   }
 
-    public sprkjj(sprgf arg0, sprjp arg1, sprys arg2) {
-        super(arg0, arg1, arg2);
-    }
+   public sprkjj(sprgf sprgf, sprjp sprjp, sprys sprys) {
+      super(sprgf, sprjp, sprys);
+   }
 }
-

@@ -1,7 +1,5 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
+
 
 import com.spire.presentation.packages.spraed;
 import com.spire.presentation.packages.sprcld;
@@ -15,82 +13,107 @@ import com.spire.presentation.packages.spryzc;
 import java.math.BigInteger;
 import java.security.SecureRandom;
 
-public class sprvtc
-implements spruj {
-    private final sprvf cfr_renamed_2;
-    private SecureRandom cfr_renamed_3;
-    private sprmed cfr_renamed_4;
+public class sprvtc implements spruj {
+   private final sprvf spr_u203C_;
+   private SecureRandom spr_u201D_;
+   private sprmed spr_u2031_;
 
-    public SecureRandom cfr_renamed_3286(boolean arg0, SecureRandom arg1) {
-        if (!arg0) {
-            return null;
-        }
-        if (arg1 != null) {
-            return arg1;
-        }
-        return new SecureRandom();
-    }
+   public SecureRandom spr_u2539__uFE34_/* $VF was: spr┹︴ */(boolean i, SecureRandom securerandom) {
+      if (!i) {
+         return null;
+      } else {
+         return securerandom != null ? securerandom : new SecureRandom();
+      }
+   }
 
-    @Override
-    public BigInteger[] cfr_renamed_125(byte[] arg0) {
-        BigInteger[] bigIntegerArray;
-        sprvtc sprvtc2;
-        sprvtc sprvtc3 = this;
-        sprcld sprcld2 = sprvtc3.cfr_renamed_4.cfr_renamed_284();
-        BigInteger bigInteger = sprvtc3.cfr_renamed_3285(sprcld2.cfr_renamed_1604(), arg0);
-        if (sprvtc3.cfr_renamed_2.cfr_renamed_3209()) {
-            this.cfr_renamed_2.cfr_renamed_2420(sprcld2.cfr_renamed_1604(), ((sprlnd)this.cfr_renamed_4).cfr_renamed_1980(), arg0);
-            sprvtc2 = this;
-        } else {
-            sprvtc sprvtc4 = this;
-            sprvtc2 = sprvtc4;
-            sprvtc4.cfr_renamed_2.cfr_renamed_3214(sprcld2.cfr_renamed_1604(), this.cfr_renamed_3);
-        }
-        BigInteger bigInteger2 = sprvtc2.cfr_renamed_2.cfr_renamed_3208();
-        BigInteger bigInteger3 = sprcld2.cfr_renamed_1145().modPow(bigInteger2, sprcld2.cfr_renamed_1155()).mod(sprcld2.cfr_renamed_1604());
-        bigInteger2 = bigInteger2.modInverse(sprcld2.cfr_renamed_1604()).multiply(bigInteger.add(((sprlnd)this.cfr_renamed_4).cfr_renamed_1980().multiply(bigInteger3)));
-        BigInteger bigInteger4 = bigInteger2.mod(sprcld2.cfr_renamed_1604());
-        BigInteger[] bigIntegerArray2 = bigIntegerArray = new BigInteger[2];
-        bigIntegerArray2[0] = bigInteger3;
-        bigIntegerArray[1] = bigInteger4;
-        return bigIntegerArray2;
-    }
+   @Override
+   public BigInteger[] spr_u2476_/* $VF was: spr⑶ */(byte[] abyte) {
+      sprcld sprcld;
+      BigInteger biginteger = this.spr_u2541__uFE3B_/* $VF was: spr╁︻ */((sprcld = this.spr_u2031_.spr_u25D1_/* $VF was: spr◑ */()).spr_u322C__u20DD_/* $VF was: spr㈬⃝ */(), abyte);
+      sprvtc sprvtc;
+      if (this.spr_u203C_.spr_u2446__uFEFF__u2014_/* $VF was: spr⑆﻿— */()) {
+         this.spr_u203C_.spr_u2532__uFEFF__u2014_/* $VF was: spr┲﻿— */(sprcld.spr_u322C__u20DD_/* $VF was: spr㈬⃝ */(), ((sprlnd)this.spr_u2031_).spr_u2546__uFEFF__u2014_/* $VF was: spr╆﻿— */(), abyte);
+         sprvtc = this;
+      } else {
+         sprvtc = this;
+         this.spr_u203C_.spr_u2556__uFEFF__u2014_/* $VF was: spr╖﻿— */(sprcld.spr_u322C__u20DD_/* $VF was: spr㈬⃝ */(), this.spr_u201D_);
+      }
 
-    public sprvtc(sprvf sprvf2) {
-        this.cfr_renamed_2 = sprvf2;
-    }
+      BigInteger biginteger1 = sprvtc.spr_u203C_.spr_u2556_/* $VF was: spr╖ */();
+      BigInteger biginteger2 = sprcld.spr_u2584__u2020_/* $VF was: spr▄† */()
+         .modPow(biginteger1, sprcld.spr_u2523__u2046_/* $VF was: spr┣⁆ */())
+         .mod(sprcld.spr_u322C__u20DD_/* $VF was: spr㈬⃝ */());
+      BigInteger biginteger3 = biginteger1.modInverse(sprcld.spr_u322C__u20DD_/* $VF was: spr㈬⃝ */())
+         .multiply(biginteger.add(((sprlnd)this.spr_u2031_).spr_u2546__uFEFF__u2014_/* $VF was: spr╆﻿— */().multiply(biginteger2)))
+         .mod(sprcld.spr_u322C__u20DD_/* $VF was: spr㈬⃝ */());
+      BigInteger[] abiginteger1 = new BigInteger[2];
+      boolean flag = true;
+      BigInteger[] abiginteger = abiginteger1;
+      abiginteger[0] = biginteger2;
+      abiginteger[1] = biginteger3;
+      return abiginteger;
+   }
 
-    @Override
-    public void cfr_renamed_1217(boolean arg0, sprt arg1) {
-        SecureRandom secureRandom;
-        boolean bl;
-        sprvtc sprvtc2;
-        SecureRandom secureRandom2 = null;
-        if (arg0) {
-            if (arg1 instanceof spraed) {
-                spraed spraed2 = (spraed)arg1;
-                this.cfr_renamed_4 = (sprlnd)spraed2.cfr_renamed_284();
-                secureRandom2 = spraed2.cfr_renamed_1295();
-                sprvtc2 = this;
-            } else {
-                this.cfr_renamed_4 = (sprlnd)arg1;
-                sprvtc2 = this;
-            }
-        } else {
-            this.cfr_renamed_4 = (spruld)arg1;
-            sprvtc2 = this;
-        }
-        if (arg0 && !this.cfr_renamed_2.cfr_renamed_3209()) {
-            bl = true;
-            secureRandom = secureRandom2;
-        } else {
-            bl = false;
-            secureRandom = secureRandom2;
-        }
-        sprvtc2.cfr_renamed_3 = this.cfr_renamed_3286(bl, secureRandom);
-    }
+   public sprvtc(sprvf sprvf) {
+      this.spr_u203C_ = sprvf;
+   }
 
-    private /* synthetic */ BigInteger cfr_renamed_3285(BigInteger arg0, byte[] arg1) {
+   @Override
+   public void spr_u2510_/* $VF was: spr┐ */(boolean i, sprt sprt) {
+      SecureRandom securerandom = null;
+      sprvtc sprvtc;
+      if (i) {
+         if (sprt instanceof spraed) {
+            spraed spraed = (spraed)sprt;
+            this.spr_u2031_ = (sprlnd)spraed.spr_u25D1_/* $VF was: spr◑ */();
+            securerandom = spraed.spr_u257D__u2046_/* $VF was: spr╽⁆ */();
+            sprvtc = this;
+         } else {
+            this.spr_u2031_ = (sprlnd)sprt;
+            sprvtc = this;
+         }
+      } else {
+         this.spr_u2031_ = (spruld)sprt;
+         sprvtc = this;
+      }
+
+      boolean flag;
+      SecureRandom securerandom1;
+      if (i && !this.spr_u203C_.spr_u2446__uFEFF__u2014_/* $VF was: spr⑆﻿— */()) {
+         flag = true;
+         securerandom1 = securerandom;
+      } else {
+         flag = false;
+         securerandom1 = securerandom;
+      }
+
+      sprvtc.spr_u201D_ = this.spr_u2539__uFE34_/* $VF was: spr┹︴ */(flag, securerandom1);
+   }
+
+   public sprvtc() {
+      this.spr_u203C_ = new spryzc();
+   }
+
+   @Override
+   public boolean spr_u252E_/* $VF was: spr┮ */(byte[] abyte, BigInteger biginteger, BigInteger biginteger1) {
+      sprcld sprcld;
+      BigInteger biginteger2 = this.spr_u2541__uFE3B_/* $VF was: spr╁︻ */((sprcld = this.spr_u2031_.spr_u25D1_/* $VF was: spr◑ */()).spr_u322C__u20DD_/* $VF was: spr㈬⃝ */(), abyte);
+      BigInteger biginteger3;
+      if ((biginteger3 = BigInteger.valueOf(0L)).compareTo(biginteger) >= 0 || sprcld.spr_u322C__u20DD_/* $VF was: spr㈬⃝ */().compareTo(biginteger) <= 0) {
+         return false;
+      } else if (biginteger3.compareTo(biginteger1) < 0 && sprcld.spr_u322C__u20DD_/* $VF was: spr㈬⃝ */().compareTo(biginteger1) > 0) {
+         BigInteger biginteger4 = biginteger1.modInverse(sprcld.spr_u322C__u20DD_/* $VF was: spr㈬⃝ */());
+         BigInteger biginteger5 = biginteger2.multiply(biginteger4).mod(sprcld.spr_u322C__u20DD_/* $VF was: spr㈬⃝ */());
+         BigInteger biginteger6 = biginteger.multiply(biginteger4).mod(sprcld.spr_u322C__u20DD_/* $VF was: spr㈬⃝ */());
+         biginteger5 = sprcld.spr_u2584__u2020_/* $VF was: spr▄† */().modPow(biginteger5, sprcld.spr_u2523__u2046_/* $VF was: spr┣⁆ */());
+         biginteger6 = ((spruld)this.spr_u2031_).spr_u3181_().modPow(biginteger6, sprcld.spr_u2523__u2046_/* $VF was: spr┣⁆ */());
+         return biginteger5.multiply(biginteger6).mod(sprcld.spr_u2523__u2046_/* $VF was: spr┣⁆ */()).mod(sprcld.spr_u322C__u20DD_/* $VF was: spr㈬⃝ */()).equals(biginteger);
+      } else {
+         return false;
+      }
+   }
+
+   private /* synthetic */ BigInteger spr_u2541__uFE3B_(BigInteger arg0, byte[] arg1) {
         if (arg0.bitLength() >= arg1.length * 8) {
             return new BigInteger(1, arg1);
         }
@@ -98,30 +121,4 @@ implements spruj {
         System.arraycopy(arg1, 0, byArray, 0, byArray.length);
         return new BigInteger(1, byArray);
     }
-
-    public sprvtc() {
-        sprvtc sprvtc2 = this;
-        sprvtc2.cfr_renamed_2 = new spryzc();
-    }
-
-    @Override
-    public boolean cfr_renamed_2474(byte[] arg0, BigInteger arg1, BigInteger arg2) {
-        sprvtc sprvtc2 = this;
-        sprcld sprcld2 = sprvtc2.cfr_renamed_4.cfr_renamed_284();
-        BigInteger bigInteger = sprvtc2.cfr_renamed_3285(sprcld2.cfr_renamed_1604(), arg0);
-        BigInteger bigInteger2 = BigInteger.valueOf(0L);
-        if (bigInteger2.compareTo(arg1) >= 0 || sprcld2.cfr_renamed_1604().compareTo(arg1) <= 0) {
-            return false;
-        }
-        if (bigInteger2.compareTo(arg2) >= 0 || sprcld2.cfr_renamed_1604().compareTo(arg2) <= 0) {
-            return false;
-        }
-        BigInteger bigInteger3 = arg2.modInverse(sprcld2.cfr_renamed_1604());
-        BigInteger bigInteger4 = bigInteger.multiply(bigInteger3).mod(sprcld2.cfr_renamed_1604());
-        BigInteger bigInteger5 = arg1.multiply(bigInteger3).mod(sprcld2.cfr_renamed_1604());
-        bigInteger4 = sprcld2.cfr_renamed_1145().modPow(bigInteger4, sprcld2.cfr_renamed_1155());
-        bigInteger5 = ((spruld)this.cfr_renamed_4).spr\u3181().modPow(bigInteger5, sprcld2.cfr_renamed_1155());
-        return bigInteger4.multiply(bigInteger5).mod(sprcld2.cfr_renamed_1155()).mod(sprcld2.cfr_renamed_1604()).equals(arg1);
-    }
 }
-

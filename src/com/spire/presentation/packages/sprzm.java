@@ -1,6 +1,3 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
 import java.nio.ByteBuffer;
@@ -11,35 +8,35 @@ import java.security.SecureRandom;
 import java.security.SignatureException;
 import java.security.cert.Certificate;
 
+/** @deprecated */
 public interface sprzm {
-    public String getAlgorithm();
+   String getAlgorithm();
 
-    public byte[] sign() throws SignatureException;
+   byte[] sign() throws SignatureException;
 
-    public int sign(byte[] var1, int var2, int var3) throws SignatureException;
+   int sign(byte[] abyte, int i, int j) throws SignatureException;
 
-    public boolean verify(byte[] var1, int var2, int var3) throws SignatureException;
+   boolean verify(byte[] abyte, int i, int j) throws SignatureException;
 
-    public boolean cfr_renamed_2427();
+   boolean spr_u2526__uFEFF__u2014_/* $VF was: spr┦﻿— */();
 
-    public void update(byte[] var1) throws SignatureException;
+   void update(byte[] abyte) throws SignatureException;
 
-    public void initSign(PrivateKey var1, SecureRandom var2) throws InvalidKeyException;
+   void initSign(PrivateKey privatekey, SecureRandom securerandom) throws InvalidKeyException;
 
-    public boolean verify(byte[] var1) throws SignatureException;
+   boolean verify(byte[] abyte) throws SignatureException;
 
-    public void initVerify(Certificate var1) throws InvalidKeyException;
+   void initVerify(Certificate certificate) throws InvalidKeyException;
 
-    public void update(ByteBuffer var1) throws SignatureException;
+   void update(ByteBuffer bytebuffer) throws SignatureException;
 
-    public void update(byte[] var1, int var2, int var3) throws SignatureException;
+   void update(byte[] abyte, int i, int j) throws SignatureException;
 
-    public void update(byte var1) throws SignatureException;
+   void update(byte b0) throws SignatureException;
 
-    public void initVerify(PublicKey var1) throws InvalidKeyException;
+   void initVerify(PublicKey publickey) throws InvalidKeyException;
 
-    public PrivateKey cfr_renamed_5643();
+   PrivateKey spr_uFE3B__uFEFF__u2014_/* $VF was: spr︻﻿— */();
 
-    public void initSign(PrivateKey var1) throws InvalidKeyException;
+   void initSign(PrivateKey privatekey) throws InvalidKeyException;
 }
-

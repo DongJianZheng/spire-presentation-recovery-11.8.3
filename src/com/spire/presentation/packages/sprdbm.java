@@ -1,55 +1,42 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprde;
-import com.spire.presentation.packages.sprjah;
-import com.spire.presentation.packages.sprkoe;
-import com.spire.presentation.packages.sprmam;
-import com.spire.presentation.packages.sproze;
-import com.spire.presentation.packages.sprzcm;
 import java.io.IOException;
 
-public class sprdbm
-extends sprzcm
-implements sprde {
-    private byte[] cfr_renamed_4;
+public class sprdbm extends sprzcm implements sprde {
+   private byte[] spr_u2031_;
 
-    @Override
-    public void cfr_renamed_11038(sprjah arg0) throws IOException {
-        arg0.cfr_renamed_11039(13, this.cfr_renamed_4);
-    }
+   @Override
+   public void spr_u2504__u2013_/* $VF was: spr┄– */(sprjah sprjah) throws IOException {
+      sprjah.spr_u2515__u232C_/* $VF was: spr┕⌬ */(13, this.spr_u2031_);
+   }
 
-    public boolean equals(Object arg0) {
-        if (arg0 instanceof sprdbm) {
-            return sproze.cfr_renamed_92(this.cfr_renamed_4, ((sprdbm)arg0).cfr_renamed_4);
-        }
-        return false;
-    }
+   @Override
+   public boolean equals(Object object) {
+      return object instanceof sprdbm ? sproze.spr_u2520__u201D_/* $VF was: spr┠” */(this.spr_u2031_, ((sprdbm)object).spr_u2031_) : false;
+   }
 
-    public String cfr_renamed_6005() {
-        return sprkoe.cfr_renamed_427(this.cfr_renamed_4);
-    }
+   public String spr_u2544__u00B6_/* $VF was: spr╄¶ */() {
+      return sprkoe.spr_u2102__u201D_/* $VF was: sprℂ” */(this.spr_u2031_);
+   }
 
-    public sprdbm(String string) {
-        this.cfr_renamed_4 = sprkoe.cfr_renamed_431(string);
-    }
+   public sprdbm(String s) {
+      this.spr_u2031_ = sprkoe.spr_u2026__u2021_/* $VF was: spr…‡ */(s);
+   }
 
-    public int hashCode() {
-        return sproze.cfr_renamed_95(this.cfr_renamed_4);
-    }
+   @Override
+   public int hashCode() {
+      return sproze.spr_u06E9__u2021_/* $VF was: spr۩‡ */(this.spr_u2031_);
+   }
 
-    public sprdbm(sprmam sprmam2) throws IOException {
-        this.cfr_renamed_4 = sprmam2.cfr_renamed_145();
-    }
+   public sprdbm(sprmam sprmam) throws IOException {
+      this.spr_u2031_ = sprmam.spr_uFEFF__u2014_/* $VF was: spr﻿— */();
+   }
 
-    public sprdbm(byte[] byArray) {
-        this.cfr_renamed_4 = sproze.cfr_renamed_158(byArray);
-    }
+   public sprdbm(byte[] abyte) {
+      this.spr_u2031_ = sproze.spr_u2592__u201D_/* $VF was: spr▒” */(abyte);
+   }
 
-    public byte[] cfr_renamed_7804() {
-        return sproze.cfr_renamed_158(this.cfr_renamed_4);
-    }
+   public byte[] spr_u2532__u2476_/* $VF was: spr┲⑶ */() {
+      return sproze.spr_u2592__u201D_/* $VF was: spr▒” */(this.spr_u2031_);
+   }
 }
-

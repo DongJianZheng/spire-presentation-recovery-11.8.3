@@ -1,66 +1,43 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprjah;
-import com.spire.presentation.packages.sprklk;
-import com.spire.presentation.packages.sprmam;
-import com.spire.presentation.packages.sprwiea;
 import java.io.IOException;
 import java.math.BigInteger;
 
-public class sprghm
-extends sprklk {
-    public BigInteger cfr_renamed_4;
+public class sprghm extends sprklk {
+   public BigInteger spr_u2031_ = null;
 
-    /*
-     * WARNING - void declaration
-     */
-    @Override
-    public void cfr_renamed_11038(sprjah sprjah2) throws IOException {
-        void arg0;
-        int n;
-        sprghm sprghm2 = this;
-        int n2 = n = sprghm2.cfr_renamed_4.bitLength();
-        arg0.write(n2 >> 8);
-        sprjah2.write(n2);
-        byte[] byArray = sprghm2.cfr_renamed_4.toByteArray();
-        if (byArray[0] == 0) {
-            arg0.write(byArray, 1, byArray.length - 1);
-            return;
-        }
-        arg0.write(byArray, 0, byArray.length);
-    }
+   @Override
+   public void spr_u2504__u2013_/* $VF was: spr┄– */(sprjah sprjah) throws IOException {
+      int i = this.spr_u2031_.bitLength();
+      sprjah.write(i >> 8);
+      sprjah.write(i);
+      byte[] abyte;
+      if ((abyte = this.spr_u2031_.toByteArray())[0] == 0) {
+         sprjah.write(abyte, 1, abyte.length - 1);
+      } else {
+         sprjah.write(abyte, 0, abyte.length);
+      }
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprghm(BigInteger bigInteger) {
-        void arg0;
-        this.cfr_renamed_4 = null;
-        if (bigInteger == null || arg0.signum() < 0) {
-            throw new IllegalArgumentException(sprwiea.cfr_renamed_9("\r/\u0017;\u001en\u0016;\b:[ \u0014:[,\u001en\u0015;\u0017\"Wn\u0014<[ \u001e)\u001a:\u00128\u001e"));
-        }
-        this.cfr_renamed_4 = arg0;
-    }
+   public sprghm(BigInteger biginteger) {
+      if (biginteger != null && biginteger.signum() >= 0) {
+         this.spr_u2031_ = biginteger;
+      } else {
+         throw new IllegalArgumentException(
+            sprwiea.spr_u2156__u201C_/* $VF was: spr⅖“ */("\r/\u0017;\u001en\u0016;\b:[ \u0014:[,\u001en\u0015;\u0017\"Wn\u0014<[ \u001e)\u001a:\u00128\u001e")
+         );
+      }
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprghm(sprmam sprmam2) throws IOException {
-        void arg0;
-        sprmam sprmam3 = sprmam2;
-        sprghm sprghm2 = this;
-        sprghm2.cfr_renamed_4 = null;
-        byte[] byArray = new byte[((sprmam3.read() << 8 | arg0.read()) + 7) / 8];
-        sprmam3.cfr_renamed_4932(byArray);
-        sprghm sprghm3 = this;
-        sprghm2.cfr_renamed_4 = new BigInteger(1, byArray);
-    }
+   public sprghm(sprmam sprmam) throws IOException {
+      byte[] abyte1 = new byte[((sprmam.read() << 8 | sprmam.read()) + 7) / 8];
+      boolean flag = true;
+      byte[] abyte = abyte1;
+      sprmam.spr_u21A0__u00A9_/* $VF was: spr↠© */(abyte1);
+      this.spr_u2031_ = new BigInteger(1, abyte);
+   }
 
-    public BigInteger cfr_renamed_97() {
-        return this.cfr_renamed_4;
-    }
+   public BigInteger spr_u2540_/* $VF was: spr╀ */() {
+      return this.spr_u2031_;
+   }
 }
-

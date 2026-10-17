@@ -1,49 +1,52 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
 import java.math.BigInteger;
 
 public class sprefd {
-    private final String cfr_renamed_3;
-    private final BigInteger cfr_renamed_4;
+   private final String spr_u201D_;
+   private final BigInteger spr_u2031_;
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprefd(String string, BigInteger bigInteger) {
-        void arg0;
-        sprefd sprefd2 = this;
-        sprefd2.cfr_renamed_3 = arg0;
-        sprefd2.cfr_renamed_4 = bigInteger;
-    }
+   public sprefd(String s, BigInteger biginteger) {
+      this.spr_u201D_ = s;
+      this.spr_u2031_ = biginteger;
+   }
 
-    public BigInteger cfr_renamed_3931() {
-        return this.cfr_renamed_4;
-    }
+   public BigInteger spr_u2339__u06E9_/* $VF was: spr⌹۩ */() {
+      return this.spr_u2031_;
+   }
 
-    public String cfr_renamed_3932() {
-        return this.cfr_renamed_3;
-    }
+   public String spr_u2042__u21A1_/* $VF was: spr⁂↡ */() {
+      return this.spr_u201D_;
+   }
 
-    public static String cfr_renamed_9(String s) {
-        int n = s.length();
-        int n2 = n - 1;
-        char[] cArray = new char[n];
-        int n3 = 4 << 3 ^ (3 ^ 5);
-        int cfr_ignored_0 = 4 << 4 ^ 5;
-        int n4 = n2;
-        int n5 = 1 << 3 ^ 2;
-        while (n4 >= 0) {
-            int n6 = n2--;
-            cArray[n6] = (char)(s.charAt(n6) ^ n5);
-            if (n2 < 0) break;
-            int n7 = n2--;
-            cArray[n7] = (char)(s.charAt(n7) ^ n3);
-            n4 = n2;
-        }
-        return new String(cArray);
-    }
+   public static String spr_u2156__u201C_/* $VF was: spr⅖“ */(String s) {
+      int k1 = 1 << 3 ^ 2;
+      int l1 = 4 << 4 ^ 5;
+      int i2 = 4 << 3 ^ 3 ^ 5;
+      int j2 = s.length();
+      char[] achar1 = new char[j2];
+      boolean flag = true;
+      int j;
+      int i1 = j = j2 - 1;
+      char[] achar = achar1;
+      int k = i2;
+      int l = i1;
+      int i = k1;
+
+      while (l >= 0) {
+         l1 = j;
+         int j1 = s.charAt(j);
+         j--;
+         achar[l1] = (char)(j1 ^ i);
+         if (j < 0) {
+            break;
+         }
+
+         j1 = j--;
+         achar[j1] = (char)(s.charAt(j1) ^ k);
+         l = j;
+      }
+
+      return new String(achar);
+   }
 }
-

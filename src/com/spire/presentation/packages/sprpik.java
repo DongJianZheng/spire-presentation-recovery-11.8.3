@@ -1,286 +1,221 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprjah;
-import com.spire.presentation.packages.sprklk;
-import com.spire.presentation.packages.sprmjm;
-import com.spire.presentation.packages.sprmuda;
-import com.spire.presentation.packages.sprnfo;
-import com.spire.presentation.packages.sprwhm;
-import com.spire.presentation.packages.sprxdm;
 import java.io.DataInputStream;
 import java.io.IOException;
 import java.io.InputStream;
 
-public class sprpik
-extends sprklk {
-    public int cfr_renamed_137;
-    public static final int cfr_renamed_79 = 101;
-    public int cfr_renamed_107;
-    public int cfr_renamed_132;
-    public int cfr_renamed_102;
-    public int cfr_renamed_93;
-    public static final int cfr_renamed_86 = 3;
-    public static final int cfr_renamed_152 = 4;
-    public static final int cfr_renamed_112 = 1;
-    public static final int cfr_renamed_119 = 2;
-    public int cfr_renamed_91;
-    private static final int cfr_renamed_0 = 6;
-    public int cfr_renamed_1;
-    public static final int cfr_renamed_2 = 1;
-    public static final int cfr_renamed_3 = 0;
-    public byte[] cfr_renamed_4;
+public class sprpik extends sprklk {
+   public int spr_u00A7_;
+   public static final int spr_u2046_ = 101;
+   public int spr_u2122_;
+   public int spr_u2021_;
+   public int spr_u2022_;
+   public int spr_u00AE_;
+   public static final int spr_u00A9_ = 3;
+   public static final int spr_u2019_ = 4;
+   public static final int spr_u00B6_ = 1;
+   public static final int spr_u201C_ = 2;
+   public int spr_u2018_;
+   private static final int spr_u2020_ = 6;
+   public int spr_u2026_ = -1;
+   public static final int spr_u203C_ = 1;
+   public static final int spr_u201D_ = 0;
+   public byte[] spr_u2031_;
 
-    public int cfr_renamed_324() {
-        return this.cfr_renamed_137;
-    }
+   public int spr_u2583_/* $VF was: spr▃ */() {
+      return this.spr_u00A7_;
+   }
 
-    public byte[] cfr_renamed_1205() {
-        return this.cfr_renamed_4;
-    }
+   public byte[] spr_u252A_/* $VF was: spr┪ */() {
+      return this.spr_u2031_;
+   }
 
-    public int cfr_renamed_9486() {
-        return this.cfr_renamed_132;
-    }
+   public int spr_u2122__u2440_/* $VF was: spr™⑀ */() {
+      return this.spr_u2021_;
+   }
 
-    public int cfr_renamed_7892() {
-        return this.cfr_renamed_102;
-    }
+   public int spr_u21C7__u2444_/* $VF was: spr⇇⑄ */() {
+      return this.spr_u2022_;
+   }
 
-    private /* synthetic */ void cfr_renamed_11071(sprjah arg0, int arg1, String arg2) throws IOException {
-        if (arg1 >= 256) {
-            throw new IllegalStateException(new StringBuilder().insert(0, arg2).append(sprnfo.cfr_renamed_9("9fv|9mwkvlxjum")).toString());
-        }
-        arg0.write(arg1);
-    }
+   public static sprpik spr_u2514__u2440_/* $VF was: spr└⑀ */(sprxdm sprxdm) {
+      return new sprpik(sprxdm);
+   }
 
-    public static sprpik cfr_renamed_11072(sprxdm arg0) {
-        return new sprpik(arg0);
-    }
+   public static sprpik spr_u203B__u2444_/* $VF was: spr※⑄ */(int i, byte[] abyte, int j) {
+      return new sprpik(i, abyte, j);
+   }
 
-    public static sprpik cfr_renamed_11073(int arg0, byte[] arg1, int arg2) {
-        return new sprpik(arg0, arg1, arg2);
-    }
+   public static sprpik spr_u246B__u2444_/* $VF was: spr⑫⑄ */(sprmjm sprmjm) {
+      return new sprpik(sprmjm);
+   }
 
-    public static sprpik cfr_renamed_11074(sprmjm arg0) {
-        return new sprpik(arg0);
-    }
+   public static sprpik spr_u253A__u2440_/* $VF was: spr┺⑀ */(int i, byte[] abyte) {
+      return new sprpik(i, abyte);
+   }
 
-    public static sprpik cfr_renamed_11075(int arg0, byte[] arg1) {
-        return new sprpik(arg0, arg1);
-    }
+   public int spr_u2541__u2013_/* $VF was: spr╁– */() {
+      return this.spr_u2018_;
+   }
 
-    public int cfr_renamed_579() {
-        return this.cfr_renamed_91;
-    }
+   public static sprpik spr_u2511__u2440_/* $VF was: spr┑⑀ */(int i) {
+      return new sprpik(i);
+   }
 
-    public static sprpik cfr_renamed_11076(int arg0) {
-        return new sprpik(arg0);
-    }
+   public sprpik(int i, byte[] abyte, int j) {
+      this.spr_u2022_ = -1;
+      this.spr_u2021_ = -1;
+      this.spr_u00A7_ = 3;
+      this.spr_u2018_ = i;
+      this.spr_u2031_ = abyte;
+      if (j >= 256 && j <= 65536) {
+         throw new IllegalArgumentException(sprmuda.spr_u2156__u201C_/* $VF was: spr⅖“ */("N\u001fQ\u0010K\u0018CQN\u0005d\u001eR\u001fS"));
+      }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprpik(int n, byte[] byArray, int n2) {
-        void arg2;
-        void arg1;
-        void arg0;
-        sprpik sprpik2 = this;
-        sprpik sprpik3 = this;
-        sprpik sprpik4 = this;
-        sprpik4.cfr_renamed_1 = -1;
-        sprpik4.cfr_renamed_102 = -1;
-        sprpik3.cfr_renamed_132 = -1;
-        sprpik3.cfr_renamed_137 = 3;
-        sprpik2.cfr_renamed_91 = arg0;
-        sprpik2.cfr_renamed_4 = arg1;
-        if (n2 >= 256 && arg2 <= 65536) {
-            throw new IllegalArgumentException(sprmuda.cfr_renamed_9("N\u001fQ\u0010K\u0018CQN\u0005d\u001eR\u001fS"));
-        }
-        this.cfr_renamed_1 = arg2;
-    }
+      this.spr_u2026_ = j;
+   }
 
-    @Override
-    public void cfr_renamed_11038(sprjah arg0) throws IOException {
-        switch (this.cfr_renamed_137) {
-            case 0: {
-                sprjah sprjah2 = arg0;
-                while (false) {
-                }
-                sprpik sprpik2 = this;
-                sprjah2.write(sprpik2.cfr_renamed_137);
-                sprjah2.write(sprpik2.cfr_renamed_91);
-                return;
-            }
-            case 1: {
-                sprjah sprjah3 = arg0;
-                sprpik sprpik3 = this;
-                arg0.write(this.cfr_renamed_137);
-                sprjah3.write(sprpik3.cfr_renamed_91);
-                sprjah3.write(sprpik3.cfr_renamed_4);
-                return;
-            }
-            case 3: {
-                sprjah sprjah4 = arg0;
-                sprpik sprpik4 = this;
-                arg0.write(this.cfr_renamed_137);
-                sprjah4.write(sprpik4.cfr_renamed_91);
-                sprjah4.write(sprpik4.cfr_renamed_4);
-                sprpik sprpik5 = this;
-                sprpik5.cfr_renamed_11071(arg0, sprpik5.cfr_renamed_1, sprnfo.cfr_renamed_9("Ammkimavf9kv}w|"));
-                return;
-            }
-            case 4: {
-                sprjah sprjah5 = arg0;
-                sprpik sprpik6 = this;
-                sprjah5.write(sprpik6.cfr_renamed_137);
-                sprjah5.write(sprpik6.cfr_renamed_4);
-                sprpik sprpik7 = this;
-                sprpik sprpik8 = this;
-                sprjah sprjah6 = arg0;
-                sprpik8.cfr_renamed_11071(sprjah6, this.cfr_renamed_102, sprmuda.cfr_renamed_9("!F\u0002T\u0014T"));
-                sprpik7.cfr_renamed_11071(sprjah6, sprpik8.cfr_renamed_93, sprnfo.cfr_renamed_9("Xxzxdumuaje"));
-                sprpik7.cfr_renamed_11071(arg0, sprpik7.cfr_renamed_107, sprmuda.cfr_renamed_9("<B\u001cH\u0003^QT\u0018]\u0014\u0007\u0014_\u0001H\u001fB\u001fS"));
-                return;
-            }
-            case 101: {
-                sprjah sprjah7 = arg0;
-                sprjah sprjah8 = arg0;
-                sprpik sprpik9 = this;
-                arg0.write(sprpik9.cfr_renamed_137);
-                sprjah8.write(sprpik9.cfr_renamed_91);
-                sprjah8.write(71);
-                sprjah7.write(78);
-                sprjah7.write(85);
-                arg0.write(this.cfr_renamed_132);
-                return;
-            }
-        }
-        throw new IllegalStateException(new StringBuilder().insert(0, sprnfo.cfr_renamed_9("]wcwgnf9[+C9|`x|(")).append(this.cfr_renamed_137).toString());
-    }
+   @Override
+   public void spr_u2504__u2013_/* $VF was: spr┄– */(sprjah sprjah) throws IOException {
+      switch (this.spr_u00A7_) {
+         case 0:
 
-    public sprpik(int n) {
-        sprpik sprpik2 = this;
-        sprpik sprpik3 = this;
-        this.cfr_renamed_1 = -1;
-        sprpik3.cfr_renamed_102 = -1;
-        sprpik3.cfr_renamed_132 = -1;
-        sprpik2.cfr_renamed_137 = 0;
-        sprpik2.cfr_renamed_91 = n;
-    }
+            sprjah.write(this.spr_u00A7_);
+            sprjah.write(this.spr_u2018_);
+            return;
+         case 1:
+            sprjah.write(this.spr_u00A7_);
+            sprjah.write(this.spr_u2018_);
+            sprjah.write(this.spr_u2031_);
+            return;
+         case 3:
+            sprjah.write(this.spr_u00A7_);
+            sprjah.write(this.spr_u2018_);
+            sprjah.write(this.spr_u2031_);
+            this.spr_u2507__u2440_/* $VF was: spr┇⑀ */(sprjah, this.spr_u2026_, sprnfo.spr_u2156__u201C_/* $VF was: spr⅖“ */("Ammkimavf9kv}w|"));
+            return;
+         case 4:
+            sprjah.write(this.spr_u00A7_);
+            sprjah.write(this.spr_u2031_);
+            this.spr_u2507__u2440_/* $VF was: spr┇⑀ */(sprjah, this.spr_u2022_, sprmuda.spr_u2156__u201C_/* $VF was: spr⅖“ */("!F\u0002T\u0014T"));
+            this.spr_u2507__u2440_/* $VF was: spr┇⑀ */(sprjah, this.spr_u00AE_, sprnfo.spr_u2156__u201C_/* $VF was: spr⅖“ */("Xxzxdumuaje"));
+            this.spr_u2507__u2440_/* $VF was: spr┇⑀ */(
+               sprjah, this.spr_u2122_, sprmuda.spr_u2156__u201C_/* $VF was: spr⅖“ */("<B\u001cH\u0003^QT\u0018]\u0014\u0007\u0014_\u0001H\u001fB\u001fS")
+            );
+            return;
+         case 101:
+            sprjah.write(this.spr_u00A7_);
+            sprjah.write(this.spr_u2018_);
+            sprjah.write(71);
+            sprjah.write(78);
+            sprjah.write(85);
+            sprjah.write(this.spr_u2021_);
+            return;
+         default:
+            throw new IllegalStateException(new StringBuilder().insert(0, sprnfo.spr_u2156__u201C_/* $VF was: spr⅖“ */("]wcwgnf9[+C9|`x|(")).append(this.spr_u00A7_).toString());
+      }
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprpik(sprmjm sprmjm2) {
-        void arg0;
-        sprpik sprpik2 = this;
-        void v1 = arg0;
-        sprpik sprpik3 = this;
-        sprpik sprpik4 = this;
-        this.cfr_renamed_1 = -1;
-        sprpik4.cfr_renamed_102 = -1;
-        sprpik4.cfr_renamed_132 = -1;
-        sprpik3.cfr_renamed_137 = 4;
-        sprpik3.cfr_renamed_4 = arg0.cfr_renamed_1477();
-        this.cfr_renamed_102 = v1.cfr_renamed_7892();
-        sprpik2.cfr_renamed_93 = v1.cfr_renamed_7894();
-        sprpik2.cfr_renamed_107 = sprmjm2.cfr_renamed_11077();
-    }
+   public sprpik(int i) {
+      this.spr_u2022_ = -1;
+      this.spr_u2021_ = -1;
+      this.spr_u00A7_ = 0;
+      this.spr_u2018_ = i;
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprpik(int n, byte[] byArray) {
-        void arg0;
-        sprpik sprpik2 = this;
-        sprpik sprpik3 = this;
-        sprpik sprpik4 = this;
-        sprpik4.cfr_renamed_1 = -1;
-        sprpik4.cfr_renamed_102 = -1;
-        sprpik3.cfr_renamed_132 = -1;
-        sprpik3.cfr_renamed_137 = 1;
-        sprpik2.cfr_renamed_91 = arg0;
-        sprpik2.cfr_renamed_4 = byArray;
-    }
+   public sprpik(sprmjm sprmjm) {
+      this.spr_u2022_ = -1;
+      this.spr_u2021_ = -1;
+      this.spr_u00A7_ = 4;
+      this.spr_u2031_ = sprmjm.spr_u2501__u2031_/* $VF was: spr━‱ */();
+      this.spr_u2022_ = sprmjm.spr_u21C7__u2444_/* $VF was: spr⇇⑄ */();
+      this.spr_u00AE_ = sprmjm.spr_u222F__u2440_/* $VF was: spr∯⑀ */();
+      this.spr_u2122_ = sprmjm.spr_u222E__u2476_/* $VF was: spr∮⑶ */();
+   }
 
-    /*
-     * Enabled aggressive block sorting
-     */
-    public sprpik(InputStream arg0) throws IOException {
-        sprpik sprpik2 = this;
-        this.cfr_renamed_1 = -1;
-        sprpik2.cfr_renamed_102 = -1;
-        this.cfr_renamed_132 = -1;
-        DataInputStream dataInputStream = new DataInputStream(arg0);
-        sprpik2.cfr_renamed_137 = dataInputStream.read();
-        switch (this.cfr_renamed_137) {
-            case 0: {
-                this.cfr_renamed_91 = dataInputStream.read();
-                return;
-            }
-            case 1: {
-                this.cfr_renamed_91 = dataInputStream.read();
-                this.cfr_renamed_4 = new byte[8];
-                dataInputStream.readFully(this.cfr_renamed_4, 0, this.cfr_renamed_4.length);
-                return;
-            }
-            case 3: {
-                this.cfr_renamed_91 = dataInputStream.read();
-                this.cfr_renamed_4 = new byte[8];
-                dataInputStream.readFully(this.cfr_renamed_4, 0, this.cfr_renamed_4.length);
-                this.cfr_renamed_1 = dataInputStream.read();
-                return;
-            }
-            case 4: {
-                sprpik sprpik3 = this;
-                DataInputStream dataInputStream2 = dataInputStream;
-                DataInputStream dataInputStream3 = dataInputStream;
-                sprpik sprpik4 = this;
-                sprpik4.cfr_renamed_4 = new byte[16];
-                dataInputStream3.readFully(this.cfr_renamed_4);
-                sprpik4.cfr_renamed_102 = dataInputStream3.read();
-                sprpik3.cfr_renamed_93 = dataInputStream2.read();
-                sprpik3.cfr_renamed_107 = dataInputStream2.read();
-                return;
-            }
-            case 101: {
-                this.cfr_renamed_91 = dataInputStream.read();
-                dataInputStream.read();
-                dataInputStream.read();
-                dataInputStream.read();
-                this.cfr_renamed_132 = dataInputStream.read();
-                return;
-            }
-        }
-        throw new sprwhm(new StringBuilder().insert(0, sprmuda.cfr_renamed_9("8I\u0007F\u001dN\u0015\u0007\"\u0015:\u0007\u0005^\u0001BK\u0007")).append(this.cfr_renamed_137).toString());
-    }
+   public sprpik(int i, byte[] abyte) {
+      this.spr_u2022_ = -1;
+      this.spr_u2021_ = -1;
+      this.spr_u00A7_ = 1;
+      this.spr_u2018_ = i;
+      this.spr_u2031_ = abyte;
+   }
 
-    public sprpik(sprxdm sprxdm2) {
-        sprpik sprpik2 = this;
-        sprpik sprpik3 = this;
-        this.cfr_renamed_1 = -1;
-        sprpik3.cfr_renamed_102 = -1;
-        sprpik3.cfr_renamed_132 = -1;
-        sprpik2.cfr_renamed_137 = 101;
-        sprpik2.cfr_renamed_132 = sprxdm2.cfr_renamed_9486();
-    }
+   public sprpik(InputStream inputstream) throws IOException {
+      this.spr_u2022_ = -1;
+      this.spr_u2021_ = -1;
+      DataInputStream datainputstream;
+      this.spr_u00A7_ = (datainputstream = new DataInputStream(inputstream)).read();
+      switch (this.spr_u00A7_) {
+         case 0:
 
-    public int cfr_renamed_7896() {
-        return this.cfr_renamed_107;
-    }
+            this.spr_u2018_ = datainputstream.read();
+            return;
+         case 1:
+            this.spr_u2018_ = datainputstream.read();
+            byte[] abyte = new byte[8];
+            boolean flag = true;
+            this.spr_u2031_ = abyte;
+            datainputstream.readFully(this.spr_u2031_, 0, this.spr_u2031_.length);
+            return;
+         case 3:
+            this.spr_u2018_ = datainputstream.read();
+            byte[] abyte1 = new byte[8];
+            boolean flag1 = true;
+            this.spr_u2031_ = abyte1;
+            datainputstream.readFully(this.spr_u2031_, 0, this.spr_u2031_.length);
+            this.spr_u2026_ = datainputstream.read();
+            return;
+         case 4:
+            byte[] abyte2 = new byte[16];
+            boolean flag2 = true;
+            this.spr_u2031_ = abyte2;
+            datainputstream.readFully(this.spr_u2031_);
+            this.spr_u2022_ = datainputstream.read();
+            this.spr_u00AE_ = datainputstream.read();
+            this.spr_u2122_ = datainputstream.read();
+            return;
+         case 101:
+            this.spr_u2018_ = datainputstream.read();
+            datainputstream.read();
+            datainputstream.read();
+            datainputstream.read();
+            this.spr_u2021_ = datainputstream.read();
+            return;
+         default:
+            throw new sprwhm(
+               new StringBuilder()
+                  .insert(0, sprmuda.spr_u2156__u201C_/* $VF was: spr⅖“ */("8I\u0007F\u001dN\u0015\u0007\"\u0015:\u0007\u0005^\u0001BK\u0007"))
+                  .append(this.spr_u00A7_)
+                  .toString()
+            );
+      }
+   }
 
-    public long cfr_renamed_1478() {
-        if (this.cfr_renamed_1 >= 256) {
-            return this.cfr_renamed_1;
-        }
-        return 16 + (this.cfr_renamed_1 & 0xF) << (this.cfr_renamed_1 >> 4) + 6;
-    }
+   public sprpik(sprxdm sprxdm) {
+      this.spr_u2022_ = -1;
+      this.spr_u2021_ = -1;
+      this.spr_u00A7_ = 101;
+      this.spr_u2021_ = sprxdm.spr_u2122__u2440_/* $VF was: spr™⑀ */();
+   }
 
-    public int cfr_renamed_7894() {
-        return this.cfr_renamed_93;
-    }
+   public int spr_u2018__u2444_/* $VF was: spr‘⑄ */() {
+      return this.spr_u2122_;
+   }
+
+   public long spr_u25A7__u2030_/* $VF was: spr▧‰ */() {
+      return this.spr_u2026_ >= 256 ? this.spr_u2026_ : 16 + (this.spr_u2026_ & 15) << (this.spr_u2026_ >> 4) + 6;
+   }
+
+   public int spr_u222F__u2440_/* $VF was: spr∯⑀ */() {
+      return this.spr_u00AE_;
+   }
+
+   private void spr_u2507__u2440_(sprjah arg0, int arg1, String arg2) throws IOException {
+      if (arg1 >= 256) {
+         throw new IllegalStateException((new StringBuilder()).insert(0, arg2).append(sprnfo.spr_u2156__u201C_("9fv|9mwkvlxjum")).toString());
+      } else {
+         arg0.write(arg1);
+      }
+   }
 }
-

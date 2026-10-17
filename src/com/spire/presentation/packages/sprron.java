@@ -1,134 +1,110 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprbym;
-import com.spire.presentation.packages.sprcno;
-import com.spire.presentation.packages.spriy;
-import com.spire.presentation.packages.sprnin;
-import com.spire.presentation.packages.sprps;
-import com.spire.presentation.packages.sprtea;
-import com.spire.presentation.packages.spruo;
-import com.spire.presentation.packages.spryv;
-
 @sprtea
-public abstract class sprron
-extends sprnin
-implements sprps,
-spryv {
-    private sprcno cfr_renamed_86;
-    private spriy cfr_renamed_152;
-    private String cfr_renamed_112;
-    private String cfr_renamed_119;
-    private boolean cfr_renamed_91;
-    private spruo cfr_renamed_0;
-    private boolean cfr_renamed_1;
-    private int cfr_renamed_2;
-    private String cfr_renamed_3;
-    private boolean cfr_renamed_4;
+public abstract class sprron extends sprnin implements sprps, spryv {
+   private sprcno spr_u00A9_;
+   private spriy spr_u2019_;
+   private String spr_u00B6_;
+   private String spr_u201C_;
+   private boolean spr_u2018_ = true;
+   private spruo spr_u2020_;
+   private boolean spr_u2026_;
+   private int spr_u203C_ = 95;
+   private String spr_u201D_;
+   private boolean spr_u2031_ = true;
 
-    @Override
-    public String cfr_renamed_13397() {
-        return this.cfr_renamed_3;
-    }
+   @Override
+   public String spr_u2543__u00AC_/* $VF was: spr╃¬ */() {
+      return this.spr_u201D_;
+   }
 
-    public void cfr_renamed_13211(String arg0) {
-        this.cfr_renamed_112 = arg0;
-    }
+   public void spr_u2525__u2508_/* $VF was: spr┥┈ */(String s) {
+      this.spr_u00B6_ = s;
+   }
 
-    public boolean cfr_renamed_12457() {
-        return this.cfr_renamed_1;
-    }
+   public boolean spr_u215C__u2507_/* $VF was: spr⅜┇ */() {
+      return this.spr_u2026_;
+   }
 
-    public void cfr_renamed_13398(boolean arg0) {
-        this.cfr_renamed_91 = arg0;
-    }
+   public void spr_u222E__u2508_/* $VF was: spr∮┈ */(boolean i) {
+      this.spr_u2018_ = (boolean)i;
+   }
 
-    @Override
-    public void cfr_renamed_13399(String arg0) {
-        this.cfr_renamed_3 = arg0;
-    }
+   @Override
+   public void spr_u2511__u00AC_/* $VF was: spr┑¬ */(String s) {
+      this.spr_u201D_ = s;
+   }
 
-    public void cfr_renamed_13191(sprcno arg0) {
-        this.cfr_renamed_86 = arg0;
-    }
+   public void spr_u203B__u2508_/* $VF was: spr※┈ */(sprcno sprcno) {
+      this.spr_u00A9_ = sprcno;
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprron(spriy spriy2) {
-        void arg0;
-        sprron sprron2 = this;
-        sprron sprron3 = this;
-        this.cfr_renamed_91 = true;
-        sprron3.cfr_renamed_2 = 95;
-        sprron3.cfr_renamed_4 = true;
-        sprron2.cfr_renamed_0 = sprbym.cfr_renamed_4;
-        sprron2.cfr_renamed_152 = spriy2;
-        sprron sprron4 = this;
-        sprron2.cfr_renamed_86 = new sprcno((spriy)arg0);
-    }
+   public sprron(spriy spriy) {
+      this.spr_u2020_ = sprbym.spr_u2031_;
+      this.spr_u2019_ = spriy;
+      this.spr_u00A9_ = new sprcno(spriy);
+   }
 
-    public spriy cfr_renamed_13400() {
-        return this.cfr_renamed_152;
-    }
+   public spriy spr_u244A__u00A9_/* $VF was: spr⑊© */() {
+      return this.spr_u2019_;
+   }
 
-    public boolean cfr_renamed_13401() {
-        return this.cfr_renamed_91;
-    }
+   public boolean spr_u2511__u2508_/* $VF was: spr┑┈ */() {
+      return this.spr_u2018_;
+   }
 
-    public void cfr_renamed_12414(boolean arg0) {
-        this.cfr_renamed_1 = arg0;
-    }
+   public void spr_u2512__u2508_/* $VF was: spr┒┈ */(boolean i) {
+      this.spr_u2026_ = (boolean)i;
+   }
 
-    public sprcno cfr_renamed_13104() {
-        return this.cfr_renamed_86;
-    }
+   public sprcno spr_u2588__u2507_/* $VF was: spr█┇ */() {
+      return this.spr_u00A9_;
+   }
 
-    public void cfr_renamed_13402(spruo arg0) {
-        this.cfr_renamed_0 = arg0;
-    }
+   public void spr_u2530__u2508_/* $VF was: spr┰┈ */(spruo spruo) {
+      this.spr_u2020_ = spruo;
+   }
 
-    public String cfr_renamed_13212() {
-        return this.cfr_renamed_112;
-    }
+   public String spr_u2542__u2507_/* $VF was: spr╂┇ */() {
+      return this.spr_u00B6_;
+   }
 
-    public void cfr_renamed_13403(boolean arg0) {
-        this.cfr_renamed_4 = arg0;
-    }
+   public void spr_u2328__u2508_/* $VF was: spr⌨┈ */(boolean i) {
+      this.spr_u2031_ = (boolean)i;
+   }
 
-    @Override
-    public spruo cfr_renamed_12480() {
-        if (this.cfr_renamed_0 == null) {
-            this.cfr_renamed_0 = sprbym.cfr_renamed_4;
-        }
-        return this.cfr_renamed_0;
-    }
+   @Override
+   public spruo spr_u2520__u00AC_/* $VF was: spr┠¬ */() {
+      if (this.spr_u2020_ == null) {
+         this.spr_u2020_ = sprbym.spr_u2031_;
+      }
 
-    public int cfr_renamed_13404() {
-        return this.cfr_renamed_2;
-    }
+      return this.spr_u2020_;
+   }
 
-    public boolean cfr_renamed_13405() {
-        return this.cfr_renamed_4;
-    }
+   public int spr_u2022__u2508_/* $VF was: spr•┈ */() {
+      return this.spr_u203C_;
+   }
 
-    @Override
-    public String cfr_renamed_13406() {
-        return this.cfr_renamed_119;
-    }
+   public boolean spr_u2154__u2507_/* $VF was: spr⅔┇ */() {
+      return this.spr_u2031_;
+   }
 
-    @Override
-    public void cfr_renamed_13407(String arg0) {
-        this.cfr_renamed_119 = arg0;
-    }
+   @Override
+   public String spr_u2522__u00A9_/* $VF was: spr┢© */() {
+      return this.spr_u201C_;
+   }
 
-    public void cfr_renamed_13408(int arg0) {
-        if (arg0 < 0 || arg0 > 100) {
-            throw new IllegalArgumentException("value");
-        }
-        this.cfr_renamed_2 = arg0;
-    }
+   @Override
+   public void spr_u250E__u00AC_/* $VF was: spr┎¬ */(String s) {
+      this.spr_u201C_ = s;
+   }
+
+   public void spr_u3004__u2507_/* $VF was: spr〄┇ */(int i) {
+      if (i >= 0 && i <= 100) {
+         this.spr_u203C_ = i;
+      } else {
+         throw new IllegalArgumentException("value");
+      }
+   }
 }
-

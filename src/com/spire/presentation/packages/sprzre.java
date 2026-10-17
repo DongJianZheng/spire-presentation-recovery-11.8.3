@@ -1,82 +1,108 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprbsa;
-import com.spire.presentation.packages.sprgqe;
-import com.spire.presentation.packages.sprhna;
-import com.spire.presentation.packages.sprlhk;
 import java.io.EOFException;
 import java.io.IOException;
 import java.io.InputStream;
 
-public class sprzre
-extends sprgqe {
-    private int cfr_renamed_2;
-    private static final byte[] cfr_renamed_3 = new byte[0];
-    private final int cfr_renamed_4;
+public class sprzre extends sprgqe {
+   private int spr_u203C_;
+   private static final byte[] spr_u201D_;
+   private final int spr_u2031_;
 
-    @Override
-    public int cfr_renamed_4583() {
-        return this.cfr_renamed_2;
-    }
+   @Override
+   public int spr_u257A__u21C6_/* $VF was: spr╺⇆ */() {
+      return this.spr_u203C_;
+   }
 
-    @Override
-    public int read(byte[] arg0, int arg1, int arg2) throws IOException {
-        if (this.cfr_renamed_2 == 0) {
-            return -1;
-        }
-        int n = Math.min(arg2, this.cfr_renamed_2);
-        int n2 = this.cfr_renamed_4.read(arg0, arg1, n);
-        if (n2 < 0) {
-            throw new EOFException(new StringBuilder().insert(0, sprlhk.cfr_renamed_9("IeK\u0000aEcGyH-")).append(this.cfr_renamed_4).append(sprhna.cfr_renamed_9("X|\u001ay\u001dp\f3\fa\r}\u001br\fv\u001c3\u001ajX")).append(this.cfr_renamed_2).toString());
-        }
-        if ((this.cfr_renamed_2 -= n2) == 0) {
-            this.cfr_renamed_4609(true);
-        }
-        return n2;
-    }
+   @Override
+   public int read(byte[] abyte, int i, int j) throws IOException {
+      if (this.spr_u203C_ == 0) {
+         return -1;
+      }
 
-    public byte[] cfr_renamed_954() throws IOException {
-        if (this.cfr_renamed_2 == 0) {
-            return cfr_renamed_3;
-        }
-        sprzre sprzre2 = this;
-        byte[] byArray = new byte[sprzre2.cfr_renamed_2];
-        if ((sprzre2.cfr_renamed_2 -= sprbsa.cfr_renamed_476((InputStream)this.cfr_renamed_4, byArray)) != 0) {
-            throw new EOFException(new StringBuilder().insert(0, sprlhk.cfr_renamed_9("IeK\u0000aEcGyH-")).append(this.cfr_renamed_4).append(sprhna.cfr_renamed_9("X|\u001ay\u001dp\f3\fa\r}\u001br\fv\u001c3\u001ajX")).append(this.cfr_renamed_2).toString());
-        }
-        this.cfr_renamed_4609(true);
-        return byArray;
-    }
+      int k = Math.min(j, this.spr_u203C_);
+      int l;
+      if ((l = super.spr_u2031_.read(abyte, i, k)) < 0) {
+         throw new EOFException(
+            new StringBuilder()
+               .insert(0, sprlhk.spr_u2156__u201C_/* $VF was: spr⅖“ */("IeK\u0000aEcGyH-"))
+               .append(this.spr_u2031_)
+               .append(sprhna.spr_u2156__u201C_/* $VF was: spr⅖“ */("X|\u001ay\u001dp\f3\fa\r}\u001br\fv\u001c3\u001ajX"))
+               .append(this.spr_u203C_)
+               .toString()
+         );
+      }
 
-    public sprzre(InputStream arg0, int arg1) {
-        int n = arg1;
-        super(arg0, n);
-        if (n < 0) {
-            throw new IllegalArgumentException(sprlhk.cfr_renamed_9("NhGlTdVh\u0000aEcGyH~\u0000cOy\u0000lLaOzEi"));
-        }
-        sprzre sprzre2 = this;
-        sprzre2.cfr_renamed_2 = sprzre2.cfr_renamed_4 = arg1;
-        if (arg1 == 0) {
-            this.cfr_renamed_4609(true);
-        }
-    }
+      if ((this.spr_u203C_ -= l) == 0) {
+         this.spr_u2582__u21C6_/* $VF was: spr▂⇆ */(true);
+      }
 
-    @Override
-    public int read() throws IOException {
-        if (this.cfr_renamed_2 == 0) {
-            return -1;
-        }
-        int n = this.cfr_renamed_4.read();
-        if (n < 0) {
-            throw new EOFException(new StringBuilder().insert(0, sprhna.cfr_renamed_9("<V>3\u0014v\u0016t\f{X")).append(this.cfr_renamed_4).append(sprlhk.cfr_renamed_9("-OoJhCy\u0000yRxNnAyEi\u0000oY-")).append(this.cfr_renamed_2).toString());
-        }
-        if (--this.cfr_renamed_2 == 0) {
-            this.cfr_renamed_4609(true);
-        }
-        return n;
-    }
+      return l;
+   }
+
+   public byte[] spr_u21C7_/* $VF was: spr⇇ */() throws IOException {
+      if (this.spr_u203C_ == 0) {
+         return spr_u201D_;
+      }
+
+      byte[] abyte1 = new byte[this.spr_u203C_];
+      boolean flag = true;
+      byte[] abyte = abyte1;
+      if ((this.spr_u203C_ = this.spr_u203C_ - sprbsa.spr_u222F__u201D_/* $VF was: spr∯” */(super.spr_u2031_, abyte)) != 0) {
+         throw new EOFException(
+            new StringBuilder()
+               .insert(0, sprlhk.spr_u2156__u201C_/* $VF was: spr⅖“ */("IeK\u0000aEcGyH-"))
+               .append(this.spr_u2031_)
+               .append(sprhna.spr_u2156__u201C_/* $VF was: spr⅖“ */("X|\u001ay\u001dp\f3\fa\r}\u001br\fv\u001c3\u001ajX"))
+               .append(this.spr_u203C_)
+               .toString()
+         );
+      }
+
+      this.spr_u2582__u21C6_/* $VF was: spr▂⇆ */(true);
+      return abyte;
+   }
+
+   public sprzre(InputStream inputstream, int i) {
+      super(inputstream, i);
+      if (i < 0) {
+         throw new IllegalArgumentException(sprlhk.spr_u2156__u201C_/* $VF was: spr⅖“ */("NhGlTdVh\u0000aEcGyH~\u0000cOy\u0000lLaOzEi"));
+      }
+
+      this.spr_u203C_ = this.spr_u2031_ = i;
+      if (i == 0) {
+         this.spr_u2582__u21C6_/* $VF was: spr▂⇆ */(true);
+      }
+   }
+
+   @Override
+   public int read() throws IOException {
+      if (this.spr_u203C_ == 0) {
+         return -1;
+      }
+
+      int i;
+      if ((i = super.spr_u2031_.read()) < 0) {
+         throw new EOFException(
+            new StringBuilder()
+               .insert(0, sprhna.spr_u2156__u201C_/* $VF was: spr⅖“ */("<V>3\u0014v\u0016t\f{X"))
+               .append(this.spr_u2031_)
+               .append(sprlhk.spr_u2156__u201C_/* $VF was: spr⅖“ */("-OoJhCy\u0000yRxNnAyEi\u0000oY-"))
+               .append(this.spr_u203C_)
+               .toString()
+         );
+      }
+
+      if (--this.spr_u203C_ == 0) {
+         this.spr_u2582__u21C6_/* $VF was: spr▂⇆ */(true);
+      }
+
+      return i;
+   }
+
+   static {
+      byte[] abyte = new byte[0];
+      boolean flag = true;
+      spr_u201D_ = abyte;
+   }
 }
-

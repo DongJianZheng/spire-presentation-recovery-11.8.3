@@ -1,45 +1,36 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprlc;
 import java.security.MessageDigest;
 
-public class sprkac
-extends MessageDigest {
-    public sprlc cfr_renamed_4;
+public class sprkac extends MessageDigest {
+   public sprlc spr_u2031_;
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprkac(sprlc sprlc2) {
-        super(arg0.cfr_renamed_1315());
-        void arg0;
-        this.cfr_renamed_4 = sprlc2;
-    }
+   public sprkac(sprlc sprlc) {
+      super(sprlc.spr_u2589_/* $VF was: spr▉ */());
+      this.spr_u2031_ = sprlc;
+   }
 
-    @Override
-    public void engineReset() {
-        this.cfr_renamed_4.cfr_renamed_41();
-    }
+   @Override
+   public void engineReset() {
+      this.spr_u2031_.spr_u2504_/* $VF was: spr┄ */();
+   }
 
-    @Override
-    public void engineUpdate(byte arg0) {
-        this.cfr_renamed_4.cfr_renamed_1221(arg0);
-    }
+   @Override
+   public void engineUpdate(byte i) {
+      this.spr_u2031_.spr_u244A_/* $VF was: spr⑊ */((byte)i);
+   }
 
-    @Override
-    public void engineUpdate(byte[] arg0, int arg1, int arg2) {
-        this.cfr_renamed_4.cfr_renamed_1197(arg0, arg1, arg2);
-    }
+   @Override
+   public void engineUpdate(byte[] abyte, int i, int j) {
+      this.spr_u2031_.spr_u2449_/* $VF was: spr⑉ */(abyte, i, j);
+   }
 
-    @Override
-    public byte[] engineDigest() {
-        sprkac sprkac2 = this;
-        byte[] byArray = new byte[sprkac2.cfr_renamed_4.cfr_renamed_1218()];
-        sprkac2.cfr_renamed_4.cfr_renamed_1219(byArray, 0);
-        return byArray;
-    }
+   @Override
+   public byte[] engineDigest() {
+      byte[] abyte1 = new byte[this.spr_u2031_.spr_u2522__uFEFF__u2014_/* $VF was: spr┢﻿— */()];
+      boolean flag = true;
+      byte[] abyte = abyte1;
+      this.spr_u2031_.spr_u257E_/* $VF was: spr╾ */(abyte, 0);
+      return abyte;
+   }
 }
-

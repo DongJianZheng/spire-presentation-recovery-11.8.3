@@ -1,33 +1,21 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprcap;
-import com.spire.presentation.packages.sprcop;
-import com.spire.presentation.packages.sprgu;
-import com.spire.presentation.packages.sprtea;
-
 @sprtea
-public class sprmyo
-implements sprgu {
-    private double cfr_renamed_4;
+public class sprmyo implements sprgu {
+   private double spr_u2031_;
 
-    public sprmyo(double d) {
-        this.cfr_renamed_4 = d;
-    }
+   public sprmyo(double d0) {
+      this.spr_u2031_ = d0;
+   }
 
-    @Override
-    public double cfr_renamed_16535(sprcap arg0) {
-        return this.cfr_renamed_4;
-    }
+   @Override
+   public double spr_u2530__u00A9_/* $VF was: spr┰© */(sprcap sprcap) {
+      return this.spr_u2031_;
+   }
 
-    @Override
-    public double cfr_renamed_16531(sprcap arg0) {
-        sprcap sprcap2 = arg0;
-        String string = sprcap2.toString();
-        double d = sprcap2.cfr_renamed_13257().cfr_renamed_16534(string);
-        return d += this.cfr_renamed_4 * (double)sprcop.cfr_renamed_16374(string);
-    }
+   @Override
+   public double spr_u252A__u00AC_/* $VF was: spr┪¬ */(sprcap sprcap) {
+      String s = sprcap.toString();
+      return sprcap.spr_u250B__u00AC_/* $VF was: spr┋¬ */().spr_u2326__u2520_/* $VF was: spr⌦┠ */(s) + this.spr_u2031_ * sprcop.spr_u21C6__u2523_/* $VF was: spr⇆┣ */(s);
+   }
 }
-

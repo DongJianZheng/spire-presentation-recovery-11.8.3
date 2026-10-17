@@ -1,44 +1,23 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprbte;
-import com.spire.presentation.packages.sprch;
-import com.spire.presentation.packages.sprgi;
-import com.spire.presentation.packages.sprije;
-import com.spire.presentation.packages.sprixd;
-import com.spire.presentation.packages.sprlh;
-import com.spire.presentation.packages.sprlqd;
-import com.spire.presentation.packages.sprnf;
-import com.spire.presentation.packages.sprrte;
-import com.spire.presentation.packages.sprurd;
-import com.spire.presentation.packages.sprvre;
-import com.spire.presentation.packages.sprxue;
-import com.spire.presentation.packages.sprzud;
+public class spryud extends sprurd {
+   private sprbte spr_u2031_;
 
-public class spryud
-extends sprurd {
-    private sprbte cfr_renamed_4;
+   @Override
+   public sprixd spr_u2518__u21A0_/* $VF was: spr┘↠ */(sprlh sprlh) throws sprlqd {
+      return ((sprnf)sprlh).spr_u2584_/* $VF was: spr▄ */(this.spr_u201D_, this.spr_u2026_, this.spr_u2031_.spr_u3180__u21C6_/* $VF was: sprㆀ⇆ */().spr_u222D__u21C6_/* $VF was: spr∭⇆ */());
+   }
 
-    @Override
-    public sprixd cfr_renamed_3999(sprlh arg0) throws sprlqd {
-        spryud spryud2 = this;
-        return ((sprnf)arg0).cfr_renamed_3244(spryud2.cfr_renamed_3, spryud2.cfr_renamed_1, this.cfr_renamed_4.cfr_renamed_4010().cfr_renamed_186());
-    }
-
-    public spryud(sprbte arg0, sprije arg1, sprch arg2, sprgi arg3) {
-        super(arg0.cfr_renamed_4000(), arg1, arg2, arg3);
-        this.cfr_renamed_4 = arg0;
-        sprrte sprrte2 = this.cfr_renamed_4.cfr_renamed_4020();
-        if (sprrte2.cfr_renamed_3972()) {
-            sprxue sprxue2 = sprxue.cfr_renamed_23(sprrte2.cfr_renamed_19());
-            spryud spryud2 = this;
-            spryud2.cfr_renamed_0 = new sprzud(sprxue2.cfr_renamed_186());
-            return;
-        }
-        sprvre sprvre2 = sprvre.cfr_renamed_23(sprrte2.cfr_renamed_19());
-        this.cfr_renamed_0 = new sprzud(sprvre2.cfr_renamed_313(), sprvre2.cfr_renamed_114().cfr_renamed_97());
-    }
+   public spryud(sprbte sprbte, sprije sprije, sprch sprch, sprgi sprgi) {
+      super(sprbte.spr_u2586__u21A0_/* $VF was: spr▆↠ */(), sprije, sprch, sprgi);
+      this.spr_u2031_ = sprbte;
+      sprrte sprrte;
+      if ((sprrte = sprbte.spr_u2553__u21C6_/* $VF was: spr╓⇆ */()).spr_u322B__u20E1__u222B_/* $VF was: spr㈫⃡∫ */()) {
+         sprxue sprxue = com.spire.presentation.packages.sprxue.spr_u2531__u201C_/* $VF was: spr┱“ */(sprrte.spr_u2539__u2018_/* $VF was: spr┹‘ */());
+         this.spr_u2020_ = new sprzud(sprxue.spr_u222D__u21C6_/* $VF was: spr∭⇆ */());
+      } else {
+         sprvre sprvre = com.spire.presentation.packages.sprvre.spr_u2531__u201C_/* $VF was: spr┱“ */(sprrte.spr_u2539__u2018_/* $VF was: spr┹‘ */());
+         this.spr_u2020_ = new sprzud(sprvre.spr_u232D__uFEFF__u2014_/* $VF was: spr⌭﻿— */(), sprvre.spr_u00AC_/* $VF was: spr¬ */().spr_u2540_/* $VF was: spr╀ */());
+      }
+   }
 }
-

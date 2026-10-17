@@ -1,49 +1,36 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.spriy;
-import com.spire.presentation.packages.sprron;
-import com.spire.presentation.packages.sprtea;
-
 @sprtea
-public class spronn
-extends sprron {
-    private boolean cfr_renamed_2;
-    private int cfr_renamed_3 = 1;
-    private boolean cfr_renamed_4;
+public class spronn extends sprron {
+   private boolean spr_u203C_;
+   private int spr_u201D_ = 1;
+   private boolean spr_u2031_;
 
-    public int cfr_renamed_13455() {
-        return this.cfr_renamed_3;
-    }
+   public int spr_u2594__u2507_/* $VF was: spr▔┇ */() {
+      return this.spr_u201D_;
+   }
 
-    public void cfr_renamed_13472(boolean arg0) {
-        this.cfr_renamed_4 = arg0;
-    }
+   public void spr_u25A9__u2507_/* $VF was: spr▩┇ */(boolean i) {
+      this.spr_u2031_ = (boolean)i;
+   }
 
-    public void cfr_renamed_13473(boolean arg0) {
-        this.cfr_renamed_2 = arg0;
-    }
+   public void spr_u2159__u2507_/* $VF was: spr⅙┇ */(boolean i) {
+      this.spr_u203C_ = (boolean)i;
+   }
 
-    public void cfr_renamed_13474(int arg0) {
-        this.cfr_renamed_3 = arg0;
-    }
+   public void spr_u2590__u2507_/* $VF was: spr▐┇ */(int i) {
+      this.spr_u201D_ = i;
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public spronn(spriy spriy2) {
-        super((spriy)arg0);
-        void arg0;
-    }
+   public spronn(spriy spriy) {
+      super(spriy);
+   }
 
-    public boolean cfr_renamed_13475() {
-        return this.cfr_renamed_2;
-    }
+   public boolean spr_u2551__u2507_/* $VF was: spr║┇ */() {
+      return this.spr_u203C_;
+   }
 
-    public boolean cfr_renamed_13476() {
-        return this.cfr_renamed_4;
-    }
+   public boolean spr_u253D__u2508_/* $VF was: spr┽┈ */() {
+      return this.spr_u2031_;
+   }
 }
-

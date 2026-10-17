@@ -1,51 +1,43 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprjxd;
-import com.spire.presentation.packages.sprxyd;
-import com.spire.presentation.packages.sprzra;
+public class sprhtd extends sprjxd {
+   private byte[] spr_u2031_;
 
-public class sprhtd
-extends sprjxd {
-    private byte[] cfr_renamed_4;
+   @Override
+   public int hashCode() {
+      return sprzra.spr_u06E9__u2021_/* $VF was: spr۩‡ */(this.spr_u2031_);
+   }
 
-    public int hashCode() {
-        return sprzra.cfr_renamed_95(this.cfr_renamed_4);
-    }
+   @Override
+   public boolean spr_u2021_/* $VF was: spr‡ */(Object object) {
+      if (object instanceof byte[]) {
+         return sprzra.spr_u2520__u201D_/* $VF was: spr┠” */(this.spr_u2031_, (byte[])object);
+      } else {
+         return object instanceof sprxyd ? ((sprxyd)object).spr_u258F__u21A0_/* $VF was: spr▏↠ */().equals(this) : false;
+      }
+   }
 
-    @Override
-    public boolean cfr_renamed_132(Object arg0) {
-        if (arg0 instanceof byte[]) {
-            return sprzra.cfr_renamed_92(this.cfr_renamed_4, (byte[])arg0);
-        }
-        if (arg0 instanceof sprxyd) {
-            return ((sprxyd)arg0).cfr_renamed_3995().equals(this);
-        }
-        return false;
-    }
+   public sprhtd(byte[] abyte) {
+      super(1);
+      this.spr_u2031_ = abyte;
+   }
 
-    public sprhtd(byte[] byArray) {
-        super(1);
-        this.cfr_renamed_4 = byArray;
-    }
+   @Override
+   public Object clone() {
+      return new sprhtd(this.spr_u2031_);
+   }
 
-    @Override
-    public Object clone() {
-        return new sprhtd(this.cfr_renamed_4);
-    }
+   @Override
+   public boolean equals(Object object) {
+      if (!(object instanceof sprhtd)) {
+         return false;
+      }
 
-    public boolean equals(Object arg0) {
-        if (!(arg0 instanceof sprhtd)) {
-            return false;
-        }
-        sprhtd sprhtd2 = (sprhtd)arg0;
-        return sprzra.cfr_renamed_92(this.cfr_renamed_4, sprhtd2.cfr_renamed_4);
-    }
+      sprhtd sprhtd = (sprhtd)object;
+      return sprzra.spr_u2520__u201D_/* $VF was: spr┠” */(this.spr_u2031_, sprhtd.spr_u2031_);
+   }
 
-    public byte[] cfr_renamed_327() {
-        return sprzra.cfr_renamed_158(this.cfr_renamed_4);
-    }
+   public byte[] spr_u2589__u201C_/* $VF was: spr▉“ */() {
+      return sprzra.spr_u2592__u201D_/* $VF was: spr▒” */(this.spr_u2031_);
+   }
 }
-

@@ -1,7 +1,5 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
+
 
 import com.spire.presentation.packages.sprnbm;
 import com.spire.presentation.packages.sprtw;
@@ -10,77 +8,87 @@ import java.security.cert.X509Certificate;
 import javax.security.auth.x500.X500Principal;
 
 public class sprlrl {
-    private static /* synthetic */ byte[] cfr_renamed_10931(X500Principal arg0) {
-        return sprlrl.cfr_renamed_9124(arg0).getEncoded();
+   public static sprnbm spr_u250F__u233E_/* $VF was: spr┏⌾ */(spruu spruu, X500Principal x500principal) {
+      return sprnbm.spr_u2531__u2500_/* $VF was: spr┱─ */(spruu, spr_uFEFF__u2014__u233E_/* $VF was: spr﻿—⌾ */(x500principal));
+   }
+
+   public static sprnbm spr_u257E__u2476_/* $VF was: spr╾⑶ */(spruu spruu, X509Certificate x509certificate) {
+      return x509certificate instanceof sprtw
+         ? sprnbm.spr_u2531__u2500_/* $VF was: spr┱─ */(spruu, spr_u25A7__u233E_/* $VF was: spr▧⌾ */(((sprtw)x509certificate).spr_u203B__u00AC_/* $VF was: spr※¬ */()))
+         : spr_u250F__u233E_/* $VF was: spr┏⌾ */(spruu, x509certificate.getIssuerX500Principal());
+   }
+
+   public static sprnbm spr_u224B__u2326_/* $VF was: spr≋⌦ */(X500Principal x500principal) {
+      return sprnbm.spr_u2531__u201C_/* $VF was: spr┱“ */(spr_uFEFF__u2014__u233E_/* $VF was: spr﻿—⌾ */(x500principal));
+   }
+
+   public static sprnbm spr_u2030__u21C7_/* $VF was: spr‰⇇ */(X509Certificate x509certificate) {
+      return x509certificate instanceof sprtw
+         ? spr_u25A7__u233E_/* $VF was: spr▧⌾ */(((sprtw)x509certificate).spr_u203B__u00AC_/* $VF was: spr※¬ */())
+         : spr_u224B__u2326_/* $VF was: spr≋⌦ */(x509certificate.getIssuerX500Principal());
+   }
+
+   public static sprnbm spr_u222F__u2500_/* $VF was: spr∯─ */(spruu spruu, X509Certificate x509certificate) {
+      return x509certificate instanceof sprtw
+         ? sprnbm.spr_u2531__u2500_/* $VF was: spr┱─ */(spruu, spr_u25A7__u233E_/* $VF was: spr▧⌾ */(((sprtw)x509certificate).spr_u232C__u2013_/* $VF was: spr⌬– */()))
+         : spr_u250F__u233E_/* $VF was: spr┏⌾ */(spruu, x509certificate.getSubjectX500Principal());
+   }
+
+   public static String spr_u2156__u201C_/* $VF was: spr⅖“ */(String s) {
+      int k1 = (2 ^ 5) << 4 ^ 3 << 2 ^ 1;
+      int l1 = 4 << 3 ^ 1;
+      int i2 = s.length();
+      char[] achar1 = new char[i2];
+      boolean flag = true;
+      int j;
+      int l = j = i2 - 1;
+      char[] achar = achar1;
+      int k = l1;
+      byte b0 = 5;
+      int j1 = l;
+      int i = k1;
+
+      while (j1 >= 0) {
+         k1 = j;
+         int i1 = s.charAt(j);
+         j--;
+         achar[k1] = (char)(i1 ^ i);
+         if (j < 0) {
+            break;
+         }
+
+         i1 = j--;
+         achar[i1] = (char)(s.charAt(i1) ^ k);
+         j1 = j;
+      }
+
+      return new String(achar);
+   }
+
+   public static sprnbm spr_u2516__u21AE_/* $VF was: spr┖↮ */(X509Certificate x509certificate) {
+      return x509certificate instanceof sprtw
+         ? spr_u25A7__u233E_/* $VF was: spr▧⌾ */(((sprtw)x509certificate).spr_u232C__u2013_/* $VF was: spr⌬– */())
+         : spr_u224B__u2326_/* $VF was: spr≋⌦ */(x509certificate.getSubjectX500Principal());
+   }
+
+   private static sprnbm spr_u25A7__u233E_(sprnbm arg0) {
+      if (null == arg0) {
+         throw new IllegalStateException();
+      } else {
+         return arg0;
+      }
+   }
+
+   private static /* synthetic */ byte[] spr_uFEFF__u2014__u233E_(X500Principal arg0) {
+        return sprlrl.spr_u2022__u233E_(arg0).getEncoded();
     }
 
-    public static sprnbm cfr_renamed_9123(spruu arg0, X500Principal arg1) {
-        return sprnbm.cfr_renamed_9063(arg0, sprlrl.cfr_renamed_10931(arg1));
-    }
-
-    private static /* synthetic */ X500Principal cfr_renamed_9124(X500Principal arg0) {
-        if (null == arg0) {
-            throw new IllegalStateException();
-        }
-        return arg0;
-    }
-
-    public static sprnbm cfr_renamed_10932(spruu arg0, X509Certificate arg1) {
-        if (arg1 instanceof sprtw) {
-            return sprnbm.cfr_renamed_9063(arg0, sprlrl.cfr_renamed_9117(((sprtw)((Object)arg1)).cfr_renamed_9118()));
-        }
-        return sprlrl.cfr_renamed_9123(arg0, arg1.getIssuerX500Principal());
-    }
-
-    public static sprnbm cfr_renamed_7314(X500Principal arg0) {
-        return sprnbm.cfr_renamed_23(sprlrl.cfr_renamed_10931(arg0));
-    }
-
-    public static sprnbm cfr_renamed_4320(X509Certificate arg0) {
-        if (arg0 instanceof sprtw) {
-            return sprlrl.cfr_renamed_9117(((sprtw)((Object)arg0)).cfr_renamed_9118());
-        }
-        return sprlrl.cfr_renamed_7314(arg0.getIssuerX500Principal());
-    }
-
-    public static sprnbm cfr_renamed_10933(spruu arg0, X509Certificate arg1) {
-        if (arg1 instanceof sprtw) {
-            return sprnbm.cfr_renamed_9063(arg0, sprlrl.cfr_renamed_9117(((sprtw)((Object)arg1)).cfr_renamed_9122()));
-        }
-        return sprlrl.cfr_renamed_9123(arg0, arg1.getSubjectX500Principal());
-    }
-
-    public static String cfr_renamed_9(String string) {
-        String s;
-        int n = s.length();
-        int n2 = n - 1;
-        char[] cArray = new char[n];
-        int n3 = 4 << 3 ^ 1;
-        int n4 = n2;
-        int n5 = (2 ^ 5) << 4 ^ (3 << 2 ^ 1);
-        while (n4 >= 0) {
-            int n6 = n2--;
-            cArray[n6] = (char)(s.charAt(n6) ^ n5);
-            if (n2 < 0) break;
-            int n7 = n2--;
-            cArray[n7] = (char)(s.charAt(n7) ^ n3);
-            n4 = n2;
-        }
-        return new String(cArray);
-    }
-
-    private static /* synthetic */ sprnbm cfr_renamed_9117(sprnbm arg0) {
-        if (null == arg0) {
-            throw new IllegalStateException();
-        }
-        return arg0;
-    }
-
-    public static sprnbm cfr_renamed_4322(X509Certificate arg0) {
-        if (arg0 instanceof sprtw) {
-            return sprlrl.cfr_renamed_9117(((sprtw)((Object)arg0)).cfr_renamed_9122());
-        }
-        return sprlrl.cfr_renamed_7314(arg0.getSubjectX500Principal());
-    }
+   private static javax.security.auth.x500.X500Principal spr_u2022__u233E_(javax.security.auth.x500.X500Principal arg0) {
+      if (((java.lang.Object)(null)) != ((java.lang.Object)(arg0))) {
+         return (javax.security.auth.x500.X500Principal)(arg0);
+      } else {
+         java.lang.IllegalStateException recoveredValue1 = new java.lang.IllegalStateException();
+         throw recoveredValue1;
+      }
+   }
 }
-

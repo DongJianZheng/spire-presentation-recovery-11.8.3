@@ -1,52 +1,48 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprco;
-import com.spire.presentation.packages.sprhfn;
-import com.spire.presentation.packages.sprxgf;
 import java.io.IOException;
 import java.io.OutputStream;
 
-public class sprubn
-extends sprhfn {
-    @Override
-    public sprubn cfr_renamed_4790() {
-        return this;
-    }
+public class sprubn extends sprhfn {
+   @Override
+   public sprubn spr_u2582__u222B_/* $VF was: spr▂∫ */() {
+      return this;
+   }
 
-    @Override
-    public void cfr_renamed_11286(sprxgf arg0, boolean arg1) throws IOException {
-        arg0.cfr_renamed_4615().cfr_renamed_11218(this, arg1);
-    }
+   @Override
+   public void spr_u3180__u2501_/* $VF was: sprㆀ━ */(sprxgf sprxgf, boolean i) throws IOException {
+      sprxgf.spr_u253C__u201D_/* $VF was: spr┼” */().spr_u25A2__u222D_/* $VF was: spr▢∭ */(this, (boolean)i);
+   }
 
-    @Override
-    public void cfr_renamed_11292(sprxgf[] arg0) throws IOException {
-        int n;
-        int n2 = arg0.length;
-        int n3 = n = 0;
-        while (n3 < n2) {
-            sprxgf sprxgf2 = arg0[n].cfr_renamed_4615();
-            sprxgf2.cfr_renamed_11218(this, true);
-            n3 = ++n;
-        }
-    }
+   @Override
+   public void spr_u2503__u2502_/* $VF was: spr┃│ */(sprxgf[] asprxgf) throws IOException {
+      int i = asprxgf.length;
 
-    @Override
-    public void cfr_renamed_11293(sprco[] arg0) throws IOException {
-        int n = 0;
-        int n2 = arg0.length;
-        int n3 = n;
-        while (n3 < n2) {
-            sprxgf sprxgf2 = arg0[n].cfr_renamed_119().cfr_renamed_4615();
-            sprxgf2.cfr_renamed_11218(this, true);
-            n3 = ++n;
-        }
-    }
+      int j;
+      for (int k = j = 0; k < i; k = j) {
+         sprxgf sprxgf = asprxgf[j].spr_u253C__u201D_/* $VF was: spr┼” */();
+         j++;
+         sprxgf.spr_u25A2__u222D_/* $VF was: spr▢∭ */(this, true);
+      }
+   }
 
-    public sprubn(OutputStream arg0) {
-        super(arg0);
-    }
+   @Override
+   public void spr_u2543__u2502_/* $VF was: spr╃│ */(sprco[] asprco) throws IOException {
+      int i = 0;
+      int j = asprco.length;
+
+      for (int k = i; k < j; k = i) {
+         sprxgf sprxgf = asprco[i].spr_u201C_/* $VF was: spr“ */().spr_u253C__u201D_/* $VF was: spr┼” */();
+         i++;
+         sprxgf.spr_u25A2__u222D_/* $VF was: spr▢∭ */(this, true);
+      }
+   }
+
+   
+
+
+   public sprubn(java.io.OutputStream arg0) {
+      super((java.io.OutputStream)(arg0));
+      return;
+   }
 }
-

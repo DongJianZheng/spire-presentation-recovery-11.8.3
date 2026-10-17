@@ -1,75 +1,52 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprovja;
-import com.spire.presentation.packages.sprpro;
-import com.spire.presentation.packages.sprqep;
-import com.spire.presentation.packages.sprtea;
-import com.spire.presentation.packages.sprwvn;
-import com.spire.presentation.packages.sprxgp;
-import com.spire.presentation.packages.sprznp;
 import java.util.Iterator;
 
 @sprtea
-public class sprklp
-extends sprqep {
-    private String cfr_renamed_3;
-    private boolean cfr_renamed_4;
+public class sprklp extends sprqep {
+   private String spr_u201D_;
+   private boolean spr_u2031_;
 
-    @Override
-    @sprtea
-    public sprwvn cfr_renamed_14371() {
-        block4: {
-            if (sprznp.cfr_renamed_12328(this.cfr_renamed_3)) break block4;
+   @sprtea
+   @Override
+   public sprwvn spr_u2022__u250D_/* $VF was: spr•┍ */() {
+      try {
+         if (!sprznp.spr_u2589__u252A_/* $VF was: spr▉┪ */(this.spr_u201D_)) {
             return new sprwvn();
-        }
-        try {
-            Iterator iterator;
-            sprwvn sprwvn2 = new sprwvn();
-            sprklp sprklp2 = this;
-            Iterator iterator2 = iterator = sprpro.cfr_renamed_17427(sprklp2.cfr_renamed_3, sprklp2.cfr_renamed_4).iterator();
-            while (iterator2.hasNext()) {
-                String string = (String)iterator.next();
-                iterator2 = iterator;
-                sprovja.cfr_renamed_11658(sprwvn2, new sprxgp(string));
-            }
-            return sprwvn2;
-        }
-        catch (Exception exception) {
-            return new sprwvn();
-        }
-    }
+         }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprklp(String string, boolean bl) {
-        void arg0;
-        sprklp sprklp2 = this;
-        sprklp2.cfr_renamed_3 = arg0;
-        sprklp2.cfr_renamed_4 = bl;
-    }
+         sprwvn sprwvn = new sprwvn();
+         Iterator iterator;
+         Iterator iterator1 = iterator = sprpro.spr_u2444__u251A_/* $VF was: spr⑄┚ */(this.spr_u201D_, this.spr_u2031_).iterator();
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprklp(String string, boolean bl, int n) {
-        void arg0;
-        void arg2;
-        sprklp sprklp2 = this;
-        super((int)arg2);
-        sprklp2.cfr_renamed_3 = arg0;
-        sprklp2.cfr_renamed_4 = bl;
-    }
+         while (iterator1.hasNext()) {
+            String s = (String)iterator.next();
+            iterator1 = iterator;
+            sprovja.spr_u2122__u2446__uFEFF__u2014_/* $VF was: spr™⑆﻿— */(sprwvn, new sprxgp(s));
+         }
 
-    public String cfr_renamed_19054() {
-        return this.cfr_renamed_3;
-    }
+         return sprwvn;
+      } catch (Exception exception) {
+         return new sprwvn();
+      }
+   }
 
-    public boolean cfr_renamed_19055() {
-        return this.cfr_renamed_4;
-    }
+   public sprklp(String s, boolean i) {
+      this.spr_u201D_ = s;
+      this.spr_u2031_ = (boolean)i;
+   }
+
+   public sprklp(String s, boolean i, int j) {
+      super(j);
+      this.spr_u201D_ = s;
+      this.spr_u2031_ = (boolean)i;
+   }
+
+   public String spr_u25A2__u251F_/* $VF was: spr▢┟ */() {
+      return this.spr_u201D_;
+   }
+
+   public boolean spr_u2528__u251F_/* $VF was: spr┨┟ */() {
+      return this.spr_u2031_;
+   }
 }
-

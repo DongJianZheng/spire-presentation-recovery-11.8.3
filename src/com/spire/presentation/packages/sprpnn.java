@@ -1,109 +1,100 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
-
-import com.spire.presentation.packages.sprnas;
-import com.spire.presentation.packages.sprtea;
-import com.spire.presentation.packages.sprxmf;
 
 @sprtea
 public final class sprpnn {
-    public static final int cfr_renamed_0 = 4;
-    @sprtea
-    public static final int cfr_renamed_1 = 2;
-    @sprtea
-    public static final int cfr_renamed_2 = 1;
-    @sprtea
-    public static final int cfr_renamed_3 = 0;
-    @sprtea
-    public static final int cfr_renamed_4 = 0;
+   public static final int spr_u2020_ = 4;
+   @sprtea
+   public static final int spr_u2026_ = 2;
+   @sprtea
+   public static final int spr_u203C_ = 1;
+   @sprtea
+   public static final int spr_u201D_ = 0;
+   @sprtea
+   public static final int spr_u2031_ = 0;
 
-    @sprtea
-    public static int[] cfr_renamed_205() {
-        int[] nArray = new int[4];
-        nArray[0] = 0;
-        nArray[1] = 1;
-        nArray[2] = 2;
-        nArray[3] = 0;
-        return nArray;
-    }
+   @sprtea
+   public static int[] spr_u2551__u00AC_/* $VF was: spr║¬ */() {
+      int[] aint = new int[4];
+      boolean flag = true;
+      aint[0] = 0;
+      aint[1] = 1;
+      aint[2] = 2;
+      aint[3] = 0;
+      return aint;
+   }
 
-    /*
-     * Enabled aggressive block sorting
-     */
-    @sprtea
-    public static String cfr_renamed_957(int arg0) {
-        switch (arg0) {
-            case 0: {
-                return sprnas.cfr_renamed_9("~J]JGJ]@tWRU[@^@@\u0005O\u0005w@UDFIG");
-            }
-            case 1: {
-                return sprxmf.cfr_renamed_9("@zczyzcpN}lglvyp\u007ff");
-            }
-            case 2: {
-                return "Characters";
-            }
-        }
-        return sprnas.cfr_renamed_9("fKXK\\R]\u0005pIFVG@AiVSVI\u0013SRIF@\u001d");
-    }
+   @sprtea
+   public static String spr_u2243_/* $VF was: spr≃ */(int i) {
+      switch (i) {
+         case 0:
 
-    @sprtea
-    public static int cfr_renamed_5644(String arg0) {
-        if (sprxmf.cfr_renamed_9("Xb{bab{hR\u007ft}}hxhf").equals(arg0)) {
-            return 0;
-        }
-        if (sprnas.cfr_renamed_9("h\\K\\Q\\KVf[DADPQVW@").equals(arg0)) {
-            return 1;
-        }
-        if ("Characters".equals(arg0)) {
-            return 2;
-        }
-        if ("Default".equals(arg0)) {
-            return 0;
-        }
-        throw new IllegalArgumentException(sprxmf.cfr_renamed_9("X{f{bbc5Nyxfyp\u007fYhchy-{lxh;"));
-    }
+            return sprnas.spr_u2156__u201C_/* $VF was: spr⅖“ */("~J]JGJ]@tWRU[@^@@\u0005O\u0005w@UDFIG");
+         case 1:
+            return sprxmf.spr_u2156__u201C_/* $VF was: spr⅖“ */("@zczyzcpN}lglvyp\u007ff");
+         case 2:
+            return "Characters";
+         default:
+            return sprnas.spr_u2156__u201C_/* $VF was: spr⅖“ */("fKXK\\R]\u0005pIFVG@AiVSVI\u0013SRIF@\u001d");
+      }
+   }
 
-    public static String cfr_renamed_9(String s) {
-        int n = s.length();
-        int n2 = n - 1;
-        char[] cArray = new char[n];
-        int n3 = 5;
-        int cfr_ignored_0 = 4 << 4 ^ (3 << 2 ^ 3);
-        int n4 = n2;
-        int n5 = 2 << 3 ^ 5;
-        while (n4 >= 0) {
-            int n6 = n2--;
-            cArray[n6] = (char)(s.charAt(n6) ^ n5);
-            if (n2 < 0) break;
-            int n7 = n2--;
-            cArray[n7] = (char)(s.charAt(n7) ^ n3);
-            n4 = n2;
-        }
-        return new String(cArray);
-    }
+   @sprtea
+   public static int spr_u322B__u20E1__u222F_/* $VF was: spr㈫⃡∯ */(String s) {
+      if (sprxmf.spr_u2156__u201C_/* $VF was: spr⅖“ */("Xb{bab{hR\u007ft}}hxhf").equals(s)) {
+         return 0;
+      } else if (sprnas.spr_u2156__u201C_/* $VF was: spr⅖“ */("h\\K\\Q\\KVf[DADPQVW@").equals(s)) {
+         return 1;
+      } else if ("Characters".equals(s)) {
+         return 2;
+      } else if ("Default".equals(s)) {
+         return 0;
+      } else {
+         throw new IllegalArgumentException(sprxmf.spr_u2156__u201C_/* $VF was: spr⅖“ */("X{f{bbc5Nyxfyp\u007fYhchy-{lxh;"));
+      }
+   }
 
-    /*
-     * Enabled aggressive block sorting
-     */
-    @sprtea
-    public static String cfr_renamed_5544(int arg0) {
-        switch (arg0) {
-            case 0: {
-                return sprnas.cfr_renamed_9("~J]JGJ]@tWRU[@^@@\u0005O\u0005w@UDFIG");
-            }
-            case 1: {
-                return sprxmf.cfr_renamed_9("@zczyzcpN}lglvyp\u007ff");
-            }
-            case 2: {
-                return "Characters";
-            }
-        }
-        return sprnas.cfr_renamed_9("fKXK\\R]\u0005pIFVG@AiVSVI\u0013SRIF@\u001d");
-    }
+   public static String spr_u2156__u201C_/* $VF was: spr⅖“ */(String s) {
+      int i1 = 2 << 3 ^ 5;
+      int j1 = 4 << 4 ^ 3 << 2 ^ 3;
+      int l1 = s.length();
+      char[] achar1 = new char[l1];
+      boolean flag = true;
+      int j;
+      int k1 = j = l1 - 1;
+      char[] achar = achar1;
+      byte b0 = 5;
+      int k = k1;
+      int i = i1;
 
-    private /* synthetic */ sprpnn() {
-    }
+      while (k >= 0) {
+         j1 = j;
+         int l = s.charAt(j);
+         j--;
+         achar[j1] = (char)(l ^ i);
+         if (j < 0) {
+            break;
+         }
+
+         l = j--;
+         achar[l] = (char)(s.charAt(l) ^ b0);
+         k = j;
+      }
+
+      return new String(achar);
+   }
+
+   @sprtea
+   public static String spr_u253E__u2019_/* $VF was: spr┾’ */(int i) {
+      switch (i) {
+         case 0:
+
+            return sprnas.spr_u2156__u201C_/* $VF was: spr⅖“ */("~J]JGJ]@tWRU[@^@@\u0005O\u0005w@UDFIG");
+         case 1:
+            return sprxmf.spr_u2156__u201C_/* $VF was: spr⅖“ */("@zczyzcpN}lglvyp\u007ff");
+         case 2:
+            return "Characters";
+         default:
+            return sprnas.spr_u2156__u201C_/* $VF was: spr⅖“ */("fKXK\\R]\u0005pIFVG@AiVSVI\u0013SRIF@\u001d");
+      }
+   }
 }
-

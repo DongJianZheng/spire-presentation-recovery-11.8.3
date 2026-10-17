@@ -1,11 +1,5 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.spraua;
-import com.spire.presentation.packages.sprawa;
-import com.spire.presentation.packages.sprrva;
 import java.io.IOException;
 import java.math.BigInteger;
 import java.security.InvalidKeyException;
@@ -19,34 +13,33 @@ import java.security.cert.CertificateNotYetValidException;
 import java.security.cert.X509Extension;
 import java.util.Date;
 
-public interface sprz
-extends X509Extension {
-    public BigInteger cfr_renamed_114();
+/** @deprecated */
+public interface sprz extends X509Extension {
+   BigInteger spr_u00AC_/* $VF was: spr¬ */();
 
-    public void cfr_renamed_107() throws CertificateExpiredException, CertificateNotYetValidException;
+   void spr_u2122_/* $VF was: spr™ */() throws CertificateExpiredException, CertificateNotYetValidException;
 
-    public void cfr_renamed_96(Date var1) throws CertificateExpiredException, CertificateNotYetValidException;
+   void spr_uFE3B_/* $VF was: spr︻ */(Date date) throws CertificateExpiredException, CertificateNotYetValidException;
 
-    public Date cfr_renamed_0();
+   Date spr_u2020_/* $VF was: spr† */();
 
-    public byte[] cfr_renamed_79();
+   byte[] spr_u2046_/* $VF was: spr⁆ */();
 
-    public void cfr_renamed_88(PublicKey var1, String var2) throws CertificateException, NoSuchAlgorithmException, InvalidKeyException, NoSuchProviderException, SignatureException;
+   void spr_uFE3C_/* $VF was: spr︼ */(PublicKey publickey, String s) throws CertificateException, NoSuchAlgorithmException, InvalidKeyException, NoSuchProviderException, SignatureException;
 
-    public Date cfr_renamed_86();
+   Date spr_u00A9_/* $VF was: spr© */();
 
-    public sprrva cfr_renamed_93();
+   sprrva spr_u00AE_/* $VF was: spr® */();
 
-    public boolean[] cfr_renamed_105();
+   boolean[] spr_u203B_/* $VF was: spr※ */();
 
-    public spraua cfr_renamed_102();
+   spraua spr_u2022_/* $VF was: spr• */();
 
-    public sprawa[] cfr_renamed_82();
+   sprawa[] spr_u2042_/* $VF was: spr⁂ */();
 
-    public byte[] cfr_renamed_91() throws IOException;
+   byte[] spr_u2018_/* $VF was: spr‘ */() throws IOException;
 
-    public int cfr_renamed_3();
+   int spr_u201D_/* $VF was: spr” */();
 
-    public sprawa[] cfr_renamed_112(String var1);
+   sprawa[] spr_u00B6_/* $VF was: spr¶ */(String s);
 }
-

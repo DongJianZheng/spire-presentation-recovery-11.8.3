@@ -1,33 +1,23 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
-
-import com.spire.presentation.packages.sprtea;
-import com.spire.presentation.packages.sprtyo;
 
 @sprtea
 public final class sprnqn {
-    private static sprtyo cfr_renamed_4;
+   private static sprtyo spr_u2031_ = new sprtyo();
 
-    @sprtea
-    public static int cfr_renamed_12965(int arg0, String arg1) {
-        return 0;
-    }
+   @sprtea
+   public static int spr_u2550__u2508_/* $VF was: spr═┈ */(int i, String s) {
+      return 0;
+   }
 
-    static {
-        sprtyo<Integer, Integer> sprtyo2;
-        cfr_renamed_4 = new sprtyo();
-        sprtyo<Integer, Integer> sprtyo3 = sprtyo2 = new sprtyo<Integer, Integer>();
-        sprtyo<Integer, Integer> sprtyo4 = sprtyo2;
-        sprtyo4.cfr_renamed_12160(61607, 9642);
-        sprtyo4.cfr_renamed_12160(61558, 10070);
-        sprtyo3.cfr_renamed_12160(61656, 10146);
-        sprtyo3.cfr_renamed_12160(61692, 10003);
-        sprtyo<Integer, Integer> sprtyo5 = new sprtyo<Integer, Integer>();
-        sprtyo5.cfr_renamed_12160(61623, 8226);
-        cfr_renamed_4.cfr_renamed_12160("Wingdings", sprtyo2);
-        cfr_renamed_4.cfr_renamed_12160("Symbol", sprtyo5);
-    }
+   static {
+      sprtyo sprtyo = new sprtyo();
+      sprtyo.spr_u2545__u00AC_/* $VF was: spr╅¬ */(61607, 9642);
+      sprtyo.spr_u2545__u00AC_/* $VF was: spr╅¬ */(61558, 10070);
+      sprtyo.spr_u2545__u00AC_/* $VF was: spr╅¬ */(61656, 10146);
+      sprtyo.spr_u2545__u00AC_/* $VF was: spr╅¬ */(61692, 10003);
+      sprtyo sprtyox;
+      (sprtyox = new sprtyo()).spr_u2545__u00AC_/* $VF was: spr╅¬ */(61623, 8226);
+      spr_u2031_.spr_u2545__u00AC_/* $VF was: spr╅¬ */("Wingdings", sprtyo);
+      spr_u2031_.spr_u2545__u00AC_/* $VF was: spr╅¬ */("Symbol", sprtyox);
+   }
 }
-

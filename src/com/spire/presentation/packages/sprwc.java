@@ -1,14 +1,9 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprlpb;
 import javax.crypto.spec.DHParameterSpec;
 
 public interface sprwc {
-    public sprlpb cfr_renamed_2312();
+   sprlpb spr_u2515__uFEFF__u2014_/* $VF was: spr┕﻿— */();
 
-    public DHParameterSpec cfr_renamed_1454(int var1);
+   DHParameterSpec spr_u222F__uFEFF__u2014_/* $VF was: spr∯﻿— */(int i);
 }
-

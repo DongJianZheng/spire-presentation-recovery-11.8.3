@@ -1,46 +1,31 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
 import com.spire.presentation.AppException;
-import com.spire.presentation.packages.sprbjo;
-import com.spire.presentation.packages.spryld;
-import com.spire.presentation.packages.sprzra;
 import java.math.BigInteger;
 
 public class sprbed {
-    private final BigInteger cfr_renamed_2;
-    private final BigInteger[] cfr_renamed_3;
-    private final String cfr_renamed_4;
+   private final BigInteger spr_u203C_;
+   private final BigInteger[] spr_u201D_;
+   private final String spr_u2031_;
 
-    public String cfr_renamed_3932() {
-        return this.cfr_renamed_4;
-    }
+   public String spr_u2042__u21A1_/* $VF was: spr⁂↡ */() {
+      return this.spr_u2031_;
+   }
 
-    public BigInteger cfr_renamed_1778() {
-        return this.cfr_renamed_2;
-    }
+   public BigInteger spr_u2026__u00A9_/* $VF was: spr…© */() {
+      return this.spr_u203C_;
+   }
 
-    public BigInteger[] cfr_renamed_3933() {
-        sprbed sprbed2 = this;
-        return sprzra.cfr_renamed_550(sprbed2.cfr_renamed_3, sprbed2.cfr_renamed_3.length);
-    }
+   public BigInteger[] spr_u252E__u06E9_/* $VF was: spr┮۩ */() {
+      return sprzra.spr_u222E__u2021_/* $VF was: spr∮‡ */(this.spr_u201D_, this.spr_u201D_.length);
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprbed(String string, BigInteger bigInteger, BigInteger[] bigIntegerArray) {
-        void arg2;
-        void arg1;
-        void arg0;
-        sprbed sprbed2 = this;
-        spryld.cfr_renamed_3930(arg0, AppException.cfr_renamed_9("0D2Q)F)U!K4l$"));
-        spryld.cfr_renamed_3930(arg1, "a");
-        spryld.cfr_renamed_3930(arg2, sprbjo.cfr_renamed_9("T|PeSw[uZBM}Pty}MJ\ra"));
-        this.cfr_renamed_4 = arg0;
-        sprbed2.cfr_renamed_2 = arg1;
-        sprbed2.cfr_renamed_3 = sprzra.cfr_renamed_550(bigIntegerArray, bigIntegerArray.length);
-    }
+   public sprbed(String s, BigInteger biginteger, BigInteger[] abiginteger) {
+      spryld.spr_u250C__u06E9_/* $VF was: spr┌۩ */(s, AppException.spr_u2156__u201C_/* $VF was: spr⅖“ */("0D2Q)F)U!K4l$"));
+      spryld.spr_u250C__u06E9_/* $VF was: spr┌۩ */(biginteger, "a");
+      spryld.spr_u250C__u06E9_/* $VF was: spr┌۩ */(abiginteger, sprbjo.spr_u2156__u201C_/* $VF was: spr⅖“ */("T|PeSw[uZBM}Pty}MJ\ra"));
+      this.spr_u2031_ = s;
+      this.spr_u203C_ = biginteger;
+      this.spr_u201D_ = sprzra.spr_u222E__u2021_/* $VF was: spr∮‡ */(abiginteger, abiginteger.length);
+   }
 }
-

@@ -1,101 +1,62 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprgcg;
-import com.spire.presentation.packages.sprlem;
-import com.spire.presentation.packages.sprwr;
 import java.util.Map;
 
 public class sprgzf {
-    private final sprlem cfr_renamed_82;
-    public static final sprgzf cfr_renamed_126;
-    public static final sprgzf cfr_renamed_88;
-    public static final sprgzf cfr_renamed_31;
-    public static final sprgzf cfr_renamed_272;
-    private final int cfr_renamed_145;
-    public static final sprgzf cfr_renamed_114;
-    public static final sprgzf cfr_renamed_96;
-    public static final sprgzf cfr_renamed_105;
-    public static final sprgzf cfr_renamed_137;
-    public static final sprgzf cfr_renamed_79;
-    public static final sprgzf cfr_renamed_107;
-    public static final sprgzf cfr_renamed_132;
-    public static final sprgzf cfr_renamed_102;
-    public static final sprgzf cfr_renamed_93;
-    public static final sprgzf cfr_renamed_86;
-    public static final sprgzf cfr_renamed_152;
-    public static final sprgzf cfr_renamed_112;
-    private final int cfr_renamed_119;
-    public static final sprgzf cfr_renamed_91;
-    public static final sprgzf cfr_renamed_0;
-    private final int cfr_renamed_1;
-    public static final sprgzf cfr_renamed_2;
-    public static final sprgzf cfr_renamed_3;
-    private static Map<Object, sprgzf> cfr_renamed_4;
+   private final sprlem spr_u2042_;
+   public static final sprgzf spr_u2030_ = new sprgzf(6, 32, 10, sprwr.spr_u233B_);
+   public static final sprgzf spr_uFE3C_ = new sprgzf(20, 24, 5, sprwr.spr_u203C_);
+   public static final sprgzf spr_u2023_ = new sprgzf(15, 32, 5, sprwr.spr_u203C_);
+   public static final sprgzf spr_u2013_ = new sprgzf(7, 32, 15, sprwr.spr_u233B_);
+   private final int spr_uFEFF__u2014_;
+   public static final sprgzf spr_u00AC_ = new sprgzf(21, 24, 10, sprwr.spr_u203C_);
+   public static final sprgzf spr_uFE3B_ = new sprgzf(17, 32, 15, sprwr.spr_u203C_);
+   public static final sprgzf spr_u203B_ = new sprgzf(18, 32, 20, sprwr.spr_u203C_);
+   public static final sprgzf spr_u00A7_ = new sprgzf(9, 32, 25, sprwr.spr_u233B_);
+   public static final sprgzf spr_u2046_ = new sprgzf(14, 24, 25, sprwr.spr_u233B_);
+   public static final sprgzf spr_u2122_ = new sprgzf(13, 24, 20, sprwr.spr_u233B_);
+   public static final sprgzf spr_u2021_ = new sprgzf(12, 24, 15, sprwr.spr_u233B_);
+   public static final sprgzf spr_u2022_ = new sprgzf(24, 24, 25, sprwr.spr_u203C_);
+   public static final sprgzf spr_u00AE_ = new sprgzf(22, 24, 15, sprwr.spr_u203C_);
+   public static final sprgzf spr_u00A9_ = new sprgzf(10, 24, 5, sprwr.spr_u233B_);
+   public static final sprgzf spr_u2019_ = new sprgzf(23, 24, 20, sprwr.spr_u203C_);
+   public static final sprgzf spr_u00B6_ = new sprgzf(16, 32, 10, sprwr.spr_u203C_);
+   private final int spr_u201C_;
+   public static final sprgzf spr_u2018_ = new sprgzf(19, 32, 25, sprwr.spr_u203C_);
+   public static final sprgzf spr_u2020_ = new sprgzf(11, 24, 10, sprwr.spr_u233B_);
+   private final int spr_u2026_;
+   public static final sprgzf spr_u203C_ = new sprgzf(8, 32, 20, sprwr.spr_u233B_);
+   public static final sprgzf spr_u201D_ = new sprgzf(5, 32, 5, sprwr.spr_u233B_);
+   private static Map<Object, sprgzf> spr_u2031_ = new sprgcg();
 
-    static {
-        cfr_renamed_3 = new sprgzf(5, 32, 5, sprwr.cfr_renamed_1226);
-        cfr_renamed_126 = new sprgzf(6, 32, 10, sprwr.cfr_renamed_1226);
-        cfr_renamed_272 = new sprgzf(7, 32, 15, sprwr.cfr_renamed_1226);
-        cfr_renamed_2 = new sprgzf(8, 32, 20, sprwr.cfr_renamed_1226);
-        cfr_renamed_137 = new sprgzf(9, 32, 25, sprwr.cfr_renamed_1226);
-        cfr_renamed_86 = new sprgzf(10, 24, 5, sprwr.cfr_renamed_1226);
-        cfr_renamed_0 = new sprgzf(11, 24, 10, sprwr.cfr_renamed_1226);
-        cfr_renamed_132 = new sprgzf(12, 24, 15, sprwr.cfr_renamed_1226);
-        cfr_renamed_107 = new sprgzf(13, 24, 20, sprwr.cfr_renamed_1226);
-        cfr_renamed_79 = new sprgzf(14, 24, 25, sprwr.cfr_renamed_1226);
-        cfr_renamed_31 = new sprgzf(15, 32, 5, sprwr.cfr_renamed_2);
-        cfr_renamed_112 = new sprgzf(16, 32, 10, sprwr.cfr_renamed_2);
-        cfr_renamed_96 = new sprgzf(17, 32, 15, sprwr.cfr_renamed_2);
-        cfr_renamed_105 = new sprgzf(18, 32, 20, sprwr.cfr_renamed_2);
-        cfr_renamed_91 = new sprgzf(19, 32, 25, sprwr.cfr_renamed_2);
-        cfr_renamed_88 = new sprgzf(20, 24, 5, sprwr.cfr_renamed_2);
-        cfr_renamed_114 = new sprgzf(21, 24, 10, sprwr.cfr_renamed_2);
-        cfr_renamed_93 = new sprgzf(22, 24, 15, sprwr.cfr_renamed_2);
-        cfr_renamed_152 = new sprgzf(23, 24, 20, sprwr.cfr_renamed_2);
-        cfr_renamed_102 = new sprgzf(24, 24, 25, sprwr.cfr_renamed_2);
-        cfr_renamed_4 = new sprgcg();
-    }
+   public int spr_u2507__u2046_/* $VF was: spr┇⁆ */() {
+      return this.spr_u201C_;
+   }
 
-    public int cfr_renamed_1153() {
-        return this.cfr_renamed_119;
-    }
+   public static sprgzf spr_u2578__u2243_/* $VF was: spr╸≃ */(int i) {
+      return spr_u2031_.get(i);
+   }
 
-    public static sprgzf cfr_renamed_6470(int arg0) {
-        return cfr_renamed_4.get(arg0);
-    }
+   public int spr_u2583_/* $VF was: spr▃ */() {
+      return this.spr_uFEFF__u2014_;
+   }
 
-    public static /* synthetic */ int cfr_renamed_6491(sprgzf arg0) {
-        return arg0.cfr_renamed_145;
-    }
+   public int spr_u21AE__u2042_/* $VF was: spr↮⁂ */() {
+      return this.spr_u2026_;
+   }
 
-    public int cfr_renamed_324() {
-        return this.cfr_renamed_145;
-    }
+   public sprgzf(int i, int j, int k, sprlem sprlem) {
+      this.spr_uFEFF__u2014_ = i;
+      this.spr_u2026_ = j;
+      this.spr_u201C_ = k;
+      this.spr_u2042_ = sprlem;
+   }
 
-    public int cfr_renamed_1186() {
-        return this.cfr_renamed_1;
-    }
+   public sprlem spr_u2543__u224B_/* $VF was: spr╃≋ */() {
+      return this.spr_u2042_;
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprgzf(int n, int n2, int n3, sprlem sprlem2) {
-        void arg2;
-        void arg1;
-        void arg0;
-        sprgzf sprgzf2 = this;
-        sprgzf sprgzf3 = this;
-        sprgzf3.cfr_renamed_145 = arg0;
-        sprgzf3.cfr_renamed_1 = arg1;
-        sprgzf2.cfr_renamed_119 = arg2;
-        sprgzf2.cfr_renamed_82 = sprlem2;
-    }
-
-    public sprlem cfr_renamed_6492() {
-        return this.cfr_renamed_82;
-    }
+   public static int spr_u252B__u224B_(sprgzf arg0) {
+      return arg0.spr_uFEFF__u2014_;
+   }
 }
-

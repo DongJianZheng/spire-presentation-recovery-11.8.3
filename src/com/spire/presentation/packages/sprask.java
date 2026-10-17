@@ -1,50 +1,40 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprcno;
-import com.spire.presentation.packages.sprdvh;
-import com.spire.presentation.packages.sprfdl;
-import com.spire.presentation.packages.sprgye;
-import com.spire.presentation.packages.sprhdf;
-import com.spire.presentation.packages.sprhxk;
-import com.spire.presentation.packages.sprii;
-import com.spire.presentation.packages.spriil;
-import com.spire.presentation.packages.spriyk;
-import com.spire.presentation.packages.sprmtk;
-import com.spire.presentation.packages.sprrkl;
-import com.spire.presentation.packages.sprsil;
-import com.spire.presentation.packages.sprybl;
-import com.spire.presentation.packages.sprzrk;
 import java.math.BigInteger;
 import java.security.SecureRandom;
 
-public class sprask
-implements sprii {
-    private sprhxk cfr_renamed_4;
+public class sprask implements sprii {
+   private sprhxk spr_u2031_;
 
-    @Override
-    public void cfr_renamed_5536(sprgye arg0) {
-        this.cfr_renamed_4 = (sprhxk)arg0;
-        sprybl.cfr_renamed_9170(new sprfdl(sprcno.cfr_renamed_9("\u0012q\u0006jf\nd\u000e\u001e[,y0P"), sprrkl.cfr_renamed_9919(this.cfr_renamed_4.cfr_renamed_284().cfr_renamed_1155()), this.cfr_renamed_4.cfr_renamed_284(), spriil.cfr_renamed_91));
-    }
+   @Override
+   public void spr_u253A_/* $VF was: spr┺ */(sprgye sprgye) {
+      this.spr_u2031_ = (sprhxk)sprgye;
+      sprybl.spr_u322C__u20DD__u246B_/* $VF was: spr㈬⃝⑫ */(
+         new sprfdl(
+            sprcno.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u0012q\u0006jf\nd\u000e\u001e[,y0P"),
+            sprrkl.spr_u2446__u246B_/* $VF was: spr⑆⑫ */(this.spr_u2031_.spr_u25D1_/* $VF was: spr◑ */().spr_u2523__u2046_/* $VF was: spr┣⁆ */()),
+            this.spr_u2031_.spr_u25D1_/* $VF was: spr◑ */(),
+            spriil.spr_u2018_
+         )
+      );
+   }
 
-    @Override
-    public sprsil cfr_renamed_1223() {
-        BigInteger bigInteger;
-        sprask sprask2 = this;
-        spriyk spriyk2 = sprask2.cfr_renamed_4.cfr_renamed_284();
-        SecureRandom secureRandom = sprask2.cfr_renamed_4.cfr_renamed_1295();
-        spriyk spriyk3 = spriyk2;
-        BigInteger bigInteger2 = spriyk3.cfr_renamed_1604();
-        BigInteger bigInteger3 = spriyk3.cfr_renamed_1155();
-        BigInteger bigInteger4 = spriyk3.cfr_renamed_1778();
-        int n = 64;
-        while ((bigInteger = sprhdf.cfr_renamed_5230(256, secureRandom)).signum() < 1 || bigInteger.compareTo(bigInteger2) >= 0 || sprdvh.cfr_renamed_1794(bigInteger) < n) {
-        }
-        BigInteger bigInteger5 = bigInteger4.modPow(bigInteger, bigInteger3);
-        return new sprsil(new sprmtk(bigInteger5, spriyk2), new sprzrk(bigInteger, spriyk2));
-    }
+   @Override
+   public sprsil spr_u2503_/* $VF was: spr┃ */() {
+      spriyk spriyk = this.spr_u2031_.spr_u25D1_/* $VF was: spr◑ */();
+      SecureRandom securerandom = this.spr_u2031_.spr_u257D__u2046_/* $VF was: spr╽⁆ */();
+      BigInteger biginteger1 = spriyk.spr_u322C__u20DD_/* $VF was: spr㈬⃝ */();
+      BigInteger biginteger = spriyk.spr_u2523__u2046_/* $VF was: spr┣⁆ */();
+      BigInteger biginteger2 = spriyk.spr_u2026__u00A9_/* $VF was: spr…© */();
+      byte b0 = 64;
+
+      BigInteger biginteger3;
+      do {
+         while ((biginteger3 = sprhdf.spr_u203B__u222D_/* $VF was: spr※∭ */(256, securerandom)).signum() < 1) {
+         }
+      } while (biginteger3.compareTo(biginteger1) >= 0 || sprdvh.spr_u2592__u203B_/* $VF was: spr▒※ */(biginteger3) < b0);
+
+      BigInteger biginteger4 = biginteger2.modPow(biginteger3, biginteger);
+      return new sprsil(new sprmtk(biginteger4, spriyk), new sprzrk(biginteger3, spriyk));
+   }
 }
-

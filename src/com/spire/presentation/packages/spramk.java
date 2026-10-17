@@ -1,44 +1,51 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprbpk;
-import com.spire.presentation.packages.sprcen;
 import java.io.IOException;
 
 public class spramk {
-    private final sprcen cfr_renamed_4;
+   private final sprcen spr_u2031_;
 
-    private /* synthetic */ spramk(sprcen sprcen2) {
-        this.cfr_renamed_4 = sprcen2;
-    }
+   public static String spr_u2156__u201C_/* $VF was: spr⅖“ */(String s) {
+      int j1 = (3 ^ 5) << 4 ^ 3;
+      int k1 = 5 << 3 ^ 5;
+      int l1 = 5 << 3 ^ 1;
+      int i2 = s.length();
+      char[] achar1 = new char[i2];
+      boolean flag = true;
+      int j;
+      int l = j = i2 - 1;
+      char[] achar = achar1;
+      int k = l1;
+      j1 = l;
+      int i = k1;
 
-    public static String cfr_renamed_9(String s) {
-        int n = s.length();
-        int n2 = n - 1;
-        char[] cArray = new char[n];
-        int n3 = 5 << 3 ^ 1;
-        int cfr_ignored_0 = (3 ^ 5) << 4 ^ 3;
-        int n4 = n2;
-        int n5 = 5 << 3 ^ 5;
-        while (n4 >= 0) {
-            int n6 = n2--;
-            cArray[n6] = (char)(s.charAt(n6) ^ n5);
-            if (n2 < 0) break;
-            int n7 = n2--;
-            cArray[n7] = (char)(s.charAt(n7) ^ n3);
-            n4 = n2;
-        }
-        return new String(cArray);
-    }
+      while (j1 >= 0) {
+         k1 = j;
+         int i1 = s.charAt(j);
+         j--;
+         achar[k1] = (char)(i1 ^ i);
+         if (j < 0) {
+            break;
+         }
 
-    public /* synthetic */ spramk(sprcen arg0, sprbpk arg1) {
-        this(arg0);
-    }
+         i1 = j--;
+         achar[i1] = (char)(s.charAt(i1) ^ k);
+         j1 = j;
+      }
 
-    public byte[] cfr_renamed_91() throws IOException {
-        return this.cfr_renamed_4.cfr_renamed_91();
-    }
+      return new String(achar);
+   }
+
+   public byte[] spr_u2018_/* $VF was: spr‘ */() throws IOException {
+      return this.spr_u2031_.spr_u2018_/* $VF was: spr‘ */();
+   }
+
+   private spramk(com.spire.presentation.packages.sprcen arg0) {
+      super();
+      this.spr_u2031_ = arg0;
+   }
+
+   public spramk(com.spire.presentation.packages.sprcen arg0, com.spire.presentation.packages.sprbpk arg1) {
+      this((com.spire.presentation.packages.sprcen)(arg0));
+   }
 }
-

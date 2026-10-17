@@ -1,170 +1,138 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprekh;
-import com.spire.presentation.packages.sprpxe;
-import com.spire.presentation.packages.sprvih;
 import java.math.BigInteger;
 
 public abstract class sprweh {
-    public static boolean cfr_renamed_8541(long[] arg0) {
-        int n;
-        if (arg0[0] != 1L) {
+   public static boolean spr_u25D0__u233A_/* $VF was: spr◐⌺ */(long[] along) {
+      if (along[0] != 1L) {
+         return false;
+      }
+
+      int i;
+      for (int j = i = 1; j < 7; j = ++i) {
+         if (along[i] != 0L) {
             return false;
-        }
-        int n2 = n = 1;
-        while (n2 < 7) {
-            if (arg0[n] != 0L) {
-                return false;
-            }
-            n2 = ++n;
-        }
-        return true;
-    }
+         }
+      }
 
-    /*
-     * WARNING - void declaration
-     */
-    public static void cfr_renamed_1636(int[] nArray, int[] nArray2, int[] nArray3) {
-        void arg2;
-        void arg1;
-        int[] arg0;
-        sprekh.cfr_renamed_1636(arg0, (int[])arg1, (int[])arg2);
-        sprekh.cfr_renamed_1637(arg0, 7, (int[])arg1, 7, (int[])arg2, 14);
-        int n = sprekh.cfr_renamed_1629(nArray3, 7, (int[])arg2, 14);
-        void v0 = arg2;
-        int n2 = n + sprekh.cfr_renamed_1630((int[])v0, 0, (int[])v0, 7, 0);
-        void v1 = arg2;
-        n += sprekh.cfr_renamed_1630((int[])v1, 21, (int[])v1, 14, n2);
-        int[] nArray4 = sprekh.cfr_renamed_1631();
-        int[] nArray5 = sprekh.cfr_renamed_1631();
-        void v2 = arg1;
-        boolean bl = sprekh.cfr_renamed_1632(arg0, 7, arg0, 0, nArray4, 0) != sprekh.cfr_renamed_1632((int[])v2, 7, (int[])v2, 0, nArray5, 0);
-        int[] nArray6 = sprekh.cfr_renamed_1633();
-        sprekh.cfr_renamed_1636(nArray4, nArray5, nArray6);
-        sprvih.cfr_renamed_1634(28, n += bl ? sprvih.cfr_renamed_1638(14, nArray6, 0, (int[])arg2, 7) : sprvih.cfr_renamed_1635(14, nArray6, 0, (int[])arg2, 7), (int[])arg2, 21);
-    }
+      return true;
+   }
 
-    public static long[] cfr_renamed_8534() {
-        return new long[7];
-    }
+   public static void spr_u215E__u2042_/* $VF was: spr⅞⁂ */(int[] aint, int[] aint1, int[] aint2) {
+      sprekh.spr_u215E__u2042_/* $VF was: spr⅞⁂ */(aint, aint1, aint2);
+      sprekh.spr_u25A6__u2042_/* $VF was: spr▦⁂ */(aint, 7, aint1, 7, aint2, 14);
+      int i;
+      int j = (i = sprekh.spr_u2510__u2042_/* $VF was: spr┐⁂ */(aint2, 7, aint2, 14)) + sprekh.spr_u2102__u2042_/* $VF was: sprℂ⁂ */(aint2, 0, aint2, 7, 0);
+      i += sprekh.spr_u2102__u2042_/* $VF was: sprℂ⁂ */(aint2, 21, aint2, 14, j);
+      int[] aint3 = sprekh.spr_u2447__u203B_/* $VF was: spr⑇※ */();
+      int[] aint4 = sprekh.spr_u2447__u203B_/* $VF was: spr⑇※ */();
+      boolean flag = sprekh.spr_u2546__u2042_/* $VF was: spr╆⁂ */(aint, 7, aint, 0, aint3, 0) != sprekh.spr_u2546__u2042_/* $VF was: spr╆⁂ */(aint1, 7, aint1, 0, aint4, 0);
+      int[] aint5 = sprekh.spr_u00B6__u203B_/* $VF was: spr¶※ */();
+      sprekh.spr_u215E__u2042_/* $VF was: spr⅞⁂ */(aint3, aint4, aint5);
+      i += flag ? sprvih.spr_u2529__u203B_/* $VF was: spr┩※ */(14, aint5, 0, aint2, 7) : sprvih.spr_u2543__u203C_/* $VF was: spr╃‼ */(14, aint5, 0, aint2, 7);
+      sprvih.spr_u2587__u203C_/* $VF was: spr▇‼ */(28, i, aint2, 21);
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public static void cfr_renamed_1627(int[] nArray, int[] nArray2) {
-        void arg1;
-        int[] arg0;
-        sprekh.cfr_renamed_1627(arg0, (int[])arg1);
-        sprekh.cfr_renamed_1628(arg0, 7, (int[])arg1, 14);
-        int n = sprekh.cfr_renamed_1629(nArray2, 7, (int[])arg1, 14);
-        void v0 = arg1;
-        int n2 = n + sprekh.cfr_renamed_1630((int[])v0, 0, (int[])v0, 7, 0);
-        void v1 = arg1;
-        n += sprekh.cfr_renamed_1630((int[])v1, 21, (int[])v1, 14, n2);
-        int[] nArray3 = sprekh.cfr_renamed_1631();
-        sprekh.cfr_renamed_1632(arg0, 7, arg0, 0, nArray3, 0);
-        int[] nArray4 = sprekh.cfr_renamed_1633();
-        sprekh.cfr_renamed_1627(nArray3, nArray4);
-        sprvih.cfr_renamed_1634(28, n += sprvih.cfr_renamed_1635(14, nArray4, 0, (int[])arg1, 7), (int[])arg1, 21);
-    }
+   public static long[] spr_u2328__u233A_/* $VF was: spr⌨⌺ */() {
+      long[] along = new long[7];
+      boolean flag = true;
+      return along;
+   }
 
-    public static boolean cfr_renamed_8535(long[] arg0, long[] arg1) {
-        int n;
-        int n2 = n = 6;
-        while (n2 >= 0) {
-            if (arg0[n] != arg1[n]) {
-                return false;
-            }
-            n2 = --n;
-        }
-        return true;
-    }
+   public static void spr_u2327__u203B_/* $VF was: spr⌧※ */(int[] aint, int[] aint1) {
+      sprekh.spr_u2327__u203B_/* $VF was: spr⌧※ */(aint, aint1);
+      sprekh.spr_u2521__u2042_/* $VF was: spr┡⁂ */(aint, 7, aint1, 14);
+      int i;
+      int j = (i = sprekh.spr_u2510__u2042_/* $VF was: spr┐⁂ */(aint1, 7, aint1, 14)) + sprekh.spr_u2102__u2042_/* $VF was: sprℂ⁂ */(aint1, 0, aint1, 7, 0);
+      i += sprekh.spr_u2102__u2042_/* $VF was: sprℂ⁂ */(aint1, 21, aint1, 14, j);
+      int[] aint2 = sprekh.spr_u2447__u203B_/* $VF was: spr⑇※ */();
+      sprekh.spr_u2546__u2042_/* $VF was: spr╆⁂ */(aint, 7, aint, 0, aint2, 0);
+      int[] aint3 = sprekh.spr_u00B6__u203B_/* $VF was: spr¶※ */();
+      sprekh.spr_u2327__u203B_/* $VF was: spr⌧※ */(aint2, aint3);
+      i += sprvih.spr_u2543__u203C_/* $VF was: spr╃‼ */(14, aint3, 0, aint1, 7);
+      sprvih.spr_u2587__u203C_/* $VF was: spr▇‼ */(28, i, aint1, 21);
+   }
 
-    public static long[] cfr_renamed_8536() {
-        return new long[14];
-    }
+   public static boolean spr_u2242__u233B_/* $VF was: spr≂⌻ */(long[] along, long[] along1) {
+      int i;
+      for (int j = i = 6; j >= 0; j = --i) {
+         if (along[i] != along1[i]) {
+            return false;
+         }
+      }
 
-    /*
-     * WARNING - void declaration
-     */
-    public static void cfr_renamed_8537(long[] lArray, int n, long[] lArray2, int n2) {
-        void arg1;
-        long[] arg0;
-        void arg3;
-        void arg2;
-        void v0 = arg2;
-        void v1 = arg3;
-        void v2 = arg2;
-        void v3 = arg3;
-        arg2[arg3 + false] = arg0[arg1 + false];
-        arg2[v3 + true] = arg0[arg1 + true];
-        v2[v3 + 2] = arg0[arg1 + 2];
-        v2[arg3 + 3] = arg0[arg1 + 3];
-        arg2[v1 + 4] = arg0[arg1 + 4];
-        v0[v1 + 5] = arg0[arg1 + 5];
-        v0[n2 + 6] = arg0[arg1 + 6];
-    }
+      return true;
+   }
 
-    public static long[] cfr_renamed_8539(BigInteger arg0) {
-        int n;
-        if (arg0.signum() < 0 || arg0.bitLength() > 448) {
-            throw new IllegalArgumentException();
-        }
-        long[] lArray = sprweh.cfr_renamed_8534();
-        int n2 = n = 0;
-        while (n2 < 7) {
-            lArray[n++] = arg0.longValue();
-            arg0 = arg0.shiftRight(64);
-            n2 = n;
-        }
-        return lArray;
-    }
+   public static long[] spr_u250C__u233A_/* $VF was: spr┌⌺ */() {
+      long[] along = new long[14];
+      boolean flag = true;
+      return along;
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public static void cfr_renamed_8538(long[] lArray, long[] lArray2) {
-        long[] arg0;
-        void arg1;
-        void v0 = arg1;
-        void v1 = arg1;
-        void v2 = arg1;
-        arg1[0] = arg0[0];
-        v2[1] = arg0[1];
-        v2[2] = arg0[2];
-        v1[3] = arg0[3];
-        v1[4] = arg0[4];
-        v0[5] = arg0[5];
-        v0[6] = arg0[6];
-    }
+   public static void spr_u2019__u233A_/* $VF was: spr’⌺ */(long[] along, int i, long[] along1, int j) {
+      along1[j + 0] = along[i + 0];
+      along1[j + 1] = along[i + 1];
+      along1[j + 2] = along[i + 2];
+      along1[j + 3] = along[i + 3];
+      along1[j + 4] = along[i + 4];
+      along1[j + 5] = along[i + 5];
+      along1[j + 6] = along[i + 6];
+   }
 
-    public static boolean cfr_renamed_8540(long[] arg0) {
-        int n;
-        int n2 = n = 0;
-        while (n2 < 7) {
-            if (arg0[n] != 0L) {
-                return false;
-            }
-            n2 = ++n;
-        }
-        return true;
-    }
+   public static long[] spr_uFE3C__u233A_/* $VF was: spr︼⌺ */(BigInteger biginteger) {
+      if (biginteger.signum() >= 0 && biginteger.bitLength() <= 448) {
+         long[] along = spr_u2328__u233A_/* $VF was: spr⌨⌺ */();
 
-    public static BigInteger cfr_renamed_8542(long[] arg0) {
-        int n;
-        byte[] byArray = new byte[56];
-        int n2 = n = 0;
-        while (n2 < 7) {
-            long l = arg0[n];
-            if (l != 0L) {
-                sprpxe.cfr_renamed_450(l, byArray, 6 - n << 3);
-            }
-            n2 = ++n;
-        }
-        return new BigInteger(1, byArray);
-    }
+         int i;
+         for (int j = i = 0; j < 7; j = i) {
+            int k = i;
+            long l = biginteger.longValue();
+            i++;
+            along[k] = l;
+            biginteger = biginteger.shiftRight(64);
+         }
+
+         return along;
+      } else {
+         throw new IllegalArgumentException();
+      }
+   }
+
+   public static void spr_u251E__u233A_/* $VF was: spr┞⌺ */(long[] along, long[] along1) {
+      along1[0] = along[0];
+      along1[1] = along[1];
+      along1[2] = along[2];
+      along1[3] = along[3];
+      along1[4] = along[4];
+      along1[5] = along[5];
+      along1[6] = along[6];
+   }
+
+   public static boolean spr_u2580__u233A_/* $VF was: spr▀⌺ */(long[] along) {
+      int i;
+      for (int j = i = 0; j < 7; j = ++i) {
+         if (along[i] != 0L) {
+            return false;
+         }
+      }
+
+      return true;
+   }
+
+   public static BigInteger spr_u233B__u233A_/* $VF was: spr⌻⌺ */(long[] along) {
+      byte[] abyte1 = new byte[56];
+      boolean flag = true;
+      byte[] abyte = abyte1;
+
+      int i;
+      for (int k = i = 0; k < 7; k = ++i) {
+         long j;
+         if ((j = along[i]) != 0L) {
+            sprpxe.spr_u232B__u201D_/* $VF was: spr⌫” */(j, abyte, 6 - i << 3);
+         }
+      }
+
+      return new BigInteger(1, abyte);
+   }
 }
-

@@ -1,56 +1,49 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprhwf;
-import com.spire.presentation.packages.sprki;
-import com.spire.presentation.packages.sprkjf;
-import com.spire.presentation.packages.sproze;
-import com.spire.presentation.packages.sprqvf;
-import com.spire.presentation.packages.sprsdg;
-import com.spire.presentation.packages.sprtff;
-import com.spire.presentation.packages.sprveg;
-import com.spire.presentation.packages.sprxk;
-import com.spire.presentation.packages.sprxye;
-import com.spire.presentation.packages.spryye;
-import com.spire.presentation.packages.sprzfl;
 import java.security.SecureRandom;
 
-public class sprmxf
-implements sprxk {
-    private final SecureRandom cfr_renamed_4;
+public class sprmxf implements sprxk {
+   private final SecureRandom spr_u2031_;
 
-    public sprmxf(SecureRandom secureRandom) {
-        this.cfr_renamed_4 = secureRandom;
-    }
+   public sprmxf(SecureRandom securerandom) {
+      this.spr_u2031_ = securerandom;
+   }
 
-    @Override
-    public sprki cfr_renamed_5686(spryye arg0) {
-        sprtff sprtff2 = ((sprsdg)arg0).cfr_renamed_284().cfr_renamed_3;
-        sprveg sprveg2 = new sprveg(sprtff2);
-        sprhwf sprhwf2 = new sprhwf(sprtff2);
-        sprtff sprtff3 = sprtff2;
-        byte[] byArray = new byte[sprtff3.cfr_renamed_5428()];
-        byte[] byArray2 = new byte[sprtff3.cfr_renamed_5435()];
-        this.cfr_renamed_4.nextBytes(byArray2);
-        sprqvf sprqvf2 = sprveg2.cfr_renamed_6392(byArray2);
-        sprxye sprxye2 = sprqvf2.cfr_renamed_6388();
-        sprxye sprxye3 = sprqvf2.cfr_renamed_6386();
-        byte[] byArray3 = sprxye2.cfr_renamed_5418(sprtff2.cfr_renamed_5428());
-        System.arraycopy(byArray3, 0, byArray, 0, byArray3.length);
-        byte[] byArray4 = sprxye3.cfr_renamed_5418(byArray.length - sprtff2.cfr_renamed_5429());
-        System.arraycopy(byArray4, 0, byArray, sprtff2.cfr_renamed_5429(), byArray4.length);
-        sprzfl sprzfl2 = new sprzfl(256);
-        sprzfl2.cfr_renamed_1197(byArray, 0, byArray.length);
-        sprzfl sprzfl3 = sprzfl2;
-        byte[] byArray5 = new byte[sprzfl3.cfr_renamed_1218()];
-        sprzfl3.cfr_renamed_1219(byArray5, 0);
-        sprxye2.cfr_renamed_5411();
-        byte[] byArray6 = sprhwf2.cfr_renamed_6398(sprxye2, sprxye3, ((sprsdg)arg0).cfr_renamed_4);
-        byte[] byArray7 = sproze.cfr_renamed_533(byArray5, 0, sprtff2.cfr_renamed_5437());
-        sproze.cfr_renamed_3408(byArray5);
-        return new sprkjf(byArray7, byArray6);
-    }
+   @Override
+   public sprki spr_u2247__u00AC_/* $VF was: spr≇¬ */(spryye spryye) {
+      sprtff sprtff = ((sprsdg)spryye).spr_u25D1_/* $VF was: spr◑ */().spr_u201D_;
+      sprveg sprveg = new sprveg(sprtff);
+      sprhwf sprhwf = new sprhwf(sprtff);
+      byte[] abyte8 = new byte[sprtff.spr_u215E__u222D_/* $VF was: spr⅞∭ */()];
+      boolean flag1 = true;
+      byte[] abyte = abyte8;
+      byte[] abyte7 = new byte[sprtff.spr_u222B__u222E_/* $VF was: spr∫∮ */()];
+      boolean flag = true;
+      byte[] abyte1 = abyte7;
+      this.spr_u2031_.nextBytes(abyte1);
+      sprqvf sprqvf = sprveg.spr_u257E__u2243_/* $VF was: spr╾≃ */(abyte1);
+      sprxye sprxyex = sprqvf.spr_u25A6__u2243_/* $VF was: spr▦≃ */();
+      sprxye sprxyex__local26_14 = sprqvf.spr_u2159__u224B_/* $VF was: spr⅙≋ */();
+      byte[] abyte2;
+      System.arraycopy(abyte2 = sprxyex__local26_14.spr_u2504__u222E_/* $VF was: spr┄∮ */(sprtff.spr_u215E__u222D_/* $VF was: spr⅞∭ */()), 0, abyte, 0, abyte2.length);
+      byte[] abyte3;
+      System.arraycopy(
+         abyte3 = sprxyex__local26_14.spr_u2504__u222E_/* $VF was: spr┄∮ */(abyte.length - sprtff.spr_u2536__u222E_/* $VF was: spr┶∮ */()),
+         0,
+         abyte,
+         sprtff.spr_u2536__u222E_/* $VF was: spr┶∮ */(),
+         abyte3.length
+      );
+      sprzfl sprzfl;
+      (sprzfl = new sprzfl(256)).spr_u2449_/* $VF was: spr⑉ */(abyte, 0, abyte.length);
+      abyte8 = new byte[sprzfl.spr_u2522__uFEFF__u2014_/* $VF was: spr┢﻿— */()];
+      flag1 = true;
+      byte[] abyte4 = abyte8;
+      sprzfl.spr_u257E_/* $VF was: spr╾ */(abyte8, 0);
+      sprxyex__local26_14.spr_u222F__u222E_/* $VF was: spr∯∮ */();
+      byte[] abyte5 = sprhwf.spr_u3028__u224B_/* $VF was: spr〨≋ */(sprxyex__local26_14, sprxyex__local26_14, ((sprsdg)spryye).spr_u2031_);
+      byte[] abyte6 = sproze.spr_u25A7__u201D_/* $VF was: spr▧” */(abyte4, 0, sprtff.spr_u215A__u222D_/* $VF was: spr⅚∭ */());
+      sproze.spr_u2579__uFE3C_/* $VF was: spr╹︼ */(abyte4);
+      return new sprkjf(abyte6, abyte5);
+   }
 }
-

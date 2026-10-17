@@ -1,13 +1,12 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
+
 
 import com.spire.presentation.packages.sprclj;
 import com.spire.presentation.packages.sprcom;
 import com.spire.presentation.packages.sprdt;
 import com.spire.presentation.packages.sprekj;
 import com.spire.presentation.packages.sprguh;
+import com.spire.presentation.packages.sprgxh;
 import com.spire.presentation.packages.sprlem;
 import com.spire.presentation.packages.sprlmj;
 import com.spire.presentation.packages.sprnlj;
@@ -17,6 +16,10 @@ import com.spire.presentation.packages.sprqwl;
 import com.spire.presentation.packages.sprrxh;
 import com.spire.presentation.packages.sprsci;
 import com.spire.presentation.packages.sprvhm;
+import com.spire.presentation.packages.sprxgf;
+import java.security.spec.ECParameterSpec;
+import java.security.spec.ECPoint;
+import java.security.spec.EllipticCurve;
 import java.io.IOException;
 import java.security.InvalidKeyException;
 import java.security.Key;
@@ -29,92 +32,112 @@ import java.security.spec.ECPublicKeySpec;
 import java.security.spec.InvalidKeySpecException;
 import java.security.spec.KeySpec;
 
-public class spreij
-extends sprclj {
-    @Override
-    public PublicKey cfr_renamed_3215(sprvhm arg0) throws IOException {
-        sprlem sprlem2 = arg0.cfr_renamed_593().cfr_renamed_593();
-        if (this.cfr_renamed_9435(sprlem2)) {
-            return new sprekj(arg0);
-        }
-        throw new IOException(new StringBuilder().insert(0, sprqtha.cfr_renamed_9("5k3h&n o9'=c1i n2n1ut")).append(sprlem2).append(sprqwl.cfr_renamed_9("@z\u000e3\u000bv\u00193\u000e|\u00143\u0012v\u0003|\u0007}\t`\u0005w")).toString());
-    }
+public class spreij extends sprclj {
+   @Override
+   public PublicKey spr_u203C__uFEFF__u2014_/* $VF was: spr‼﻿— */(sprvhm sprvhm) throws IOException {
+      sprlem sprlem = sprvhm.spr_u250F_/* $VF was: spr┏ */().spr_u250F_/* $VF was: spr┏ */();
+      if (this.spr_u2510__u2440_/* $VF was: spr┐⑀ */(sprlem)) {
+         return new sprekj(sprvhm);
+      } else {
+         throw new IOException(
+            new StringBuilder()
+               .insert(0, sprqtha.spr_u2156__u201C_/* $VF was: spr⅖“ */("5k3h&n o9'=c1i n2n1ut"))
+               .append(sprlem)
+               .append(sprqwl.spr_u2156__u201C_/* $VF was: spr⅖“ */("@z\u000e3\u000bv\u00193\u000e|\u00143\u0012v\u0003|\u0007}\t`\u0005w"))
+               .toString()
+         );
+      }
+   }
 
-    @Override
-    public KeySpec engineGetKeySpec(Key arg0, Class arg1) throws InvalidKeySpecException {
-        if (arg1.isAssignableFrom(ECPublicKeySpec.class) && arg0 instanceof ECPublicKey) {
-            ECPublicKey eCPublicKey = (ECPublicKey)arg0;
-            if (eCPublicKey.getParams() != null) {
-                return new ECPublicKeySpec(eCPublicKey.getW(), eCPublicKey.getParams());
-            }
-            sprrxh sprrxh2 = sprsci.cfr_renamed_105.cfr_renamed_2312();
-            return new ECPublicKeySpec(eCPublicKey.getW(), sprnlj.cfr_renamed_9153(sprnlj.cfr_renamed_9052(sprrxh2.cfr_renamed_1769(), sprrxh2.cfr_renamed_2113()), sprrxh2));
-        }
-        if (arg1.isAssignableFrom(ECPrivateKeySpec.class) && arg0 instanceof ECPrivateKey) {
-            ECPrivateKey eCPrivateKey = (ECPrivateKey)arg0;
-            if (eCPrivateKey.getParams() != null) {
-                return new ECPrivateKeySpec(eCPrivateKey.getS(), eCPrivateKey.getParams());
-            }
-            sprrxh sprrxh3 = sprsci.cfr_renamed_105.cfr_renamed_2312();
-            return new ECPrivateKeySpec(eCPrivateKey.getS(), sprnlj.cfr_renamed_9153(sprnlj.cfr_renamed_9052(sprrxh3.cfr_renamed_1769(), sprrxh3.cfr_renamed_2113()), sprrxh3));
-        }
-        if (arg1.isAssignableFrom(sprnsh.class) && arg0 instanceof ECPublicKey) {
-            ECPublicKey eCPublicKey = (ECPublicKey)arg0;
-            if (eCPublicKey.getParams() != null) {
-                return new sprnsh(sprnlj.cfr_renamed_9155(eCPublicKey.getParams(), eCPublicKey.getW()), sprnlj.cfr_renamed_9150(eCPublicKey.getParams()));
-            }
-            sprrxh sprrxh4 = sprsci.cfr_renamed_105.cfr_renamed_2312();
-            return new sprnsh(sprnlj.cfr_renamed_9155(eCPublicKey.getParams(), eCPublicKey.getW()), sprrxh4);
-        }
-        if (arg1.isAssignableFrom(sprguh.class) && arg0 instanceof ECPrivateKey) {
-            ECPrivateKey eCPrivateKey = (ECPrivateKey)arg0;
-            if (eCPrivateKey.getParams() != null) {
-                return new sprguh(eCPrivateKey.getS(), sprnlj.cfr_renamed_9150(eCPrivateKey.getParams()));
-            }
-            sprrxh sprrxh5 = sprsci.cfr_renamed_105.cfr_renamed_2312();
-            return new sprguh(eCPrivateKey.getS(), sprrxh5);
-        }
-        return super.engineGetKeySpec(arg0, arg1);
-    }
+   @Override
+   public KeySpec engineGetKeySpec(Key key, Class oclass) throws InvalidKeySpecException {
+      if (oclass.isAssignableFrom(ECPublicKeySpec.class) && key instanceof ECPublicKey) {
+         ECPublicKey ecpublickey1;
+         if ((ecpublickey1 = (ECPublicKey)key).getParams() != null) {
+            return new ECPublicKeySpec(ecpublickey1.getW(), ecpublickey1.getParams());
+         }
 
-    @Override
-    public PublicKey engineGeneratePublic(KeySpec arg0) throws InvalidKeySpecException {
-        if (arg0 instanceof sprnsh) {
-            return new sprekj((sprnsh)arg0, sprsci.cfr_renamed_105);
-        }
-        if (arg0 instanceof ECPublicKeySpec) {
-            return new sprekj((ECPublicKeySpec)arg0);
-        }
-        return super.engineGeneratePublic(arg0);
-    }
+         sprrxh sprrxh = sprsci.spr_u203B_.spr_u2515__uFEFF__u2014_/* $VF was: spr┕﻿— */();
+         return new ECPublicKeySpec(
+            ecpublickey1.getW(),
+            sprnlj.spr_u2506__u233E_/* $VF was: spr┆⌾ */(sprnlj.spr_u2588__u233B_/* $VF was: spr█⌻ */(sprrxh.spr_u00AC__u203C_/* $VF was: spr¬‼ */(), sprrxh.spr_u222E__u2031_/* $VF was: spr∮‱ */()), sprrxh)
+         );
+      } else if (oclass.isAssignableFrom(ECPrivateKeySpec.class) && key instanceof ECPrivateKey) {
+         ECPrivateKey ecprivatekey1;
+         if ((ecprivatekey1 = (ECPrivateKey)key).getParams() != null) {
+            return new ECPrivateKeySpec(ecprivatekey1.getS(), ecprivatekey1.getParams());
+         }
 
-    @Override
-    public PrivateKey cfr_renamed_5653(sprcom arg0) throws IOException {
-        sprlem sprlem2 = arg0.cfr_renamed_1254().cfr_renamed_593();
-        if (this.cfr_renamed_9435(sprlem2)) {
-            return new sprlmj(arg0);
-        }
-        throw new IOException(new StringBuilder().insert(0, sprqtha.cfr_renamed_9("5k3h&n o9'=c1i n2n1ut")).append(sprlem2).append(sprqwl.cfr_renamed_9("@z\u000e3\u000bv\u00193\u000e|\u00143\u0012v\u0003|\u0007}\t`\u0005w")).toString());
-    }
+         sprrxh sprrxhx = sprsci.spr_u203B_.spr_u2515__uFEFF__u2014_/* $VF was: spr┕﻿— */();
+         return new ECPrivateKeySpec(
+            ecprivatekey1.getS(),
+            sprnlj.spr_u2506__u233E_/* $VF was: spr┆⌾ */(
+               sprnlj.spr_u2588__u233B_/* $VF was: spr█⌻ */(sprrxhx.spr_u00AC__u203C_/* $VF was: spr¬‼ */(), sprrxhx.spr_u222E__u2031_/* $VF was: spr∮‱ */()), sprrxhx
+            )
+         );
+      } else if (oclass.isAssignableFrom(sprnsh.class) && key instanceof ECPublicKey) {
+         ECPublicKey ecpublickey;
+         if ((ecpublickey = (ECPublicKey)key).getParams() != null) {
+            return new sprnsh(
+               sprnlj.spr_u322D__u20DF__u233E_/* $VF was: spr㈭⃟⌾ */(ecpublickey.getParams(), ecpublickey.getW()), sprnlj.spr_u2580__u233C_/* $VF was: spr▀⌼ */(ecpublickey.getParams())
+            );
+         }
 
-    private /* synthetic */ boolean cfr_renamed_9435(sprlem arg0) {
-        return arg0.cfr_renamed_5078(sprdt.cfr_renamed_96) || arg0.cfr_renamed_5078(sprdt.cfr_renamed_91) || arg0.cfr_renamed_5078(sprdt.cfr_renamed_79) || arg0.cfr_renamed_5078(sprdt.cfr_renamed_93);
-    }
+         sprrxh sprrxhxx = sprsci.spr_u203B_.spr_u2515__uFEFF__u2014_/* $VF was: spr┕﻿— */();
+         return new sprnsh(sprnlj.spr_u322D__u20DF__u233E_/* $VF was: spr㈭⃟⌾ */(ecpublickey.getParams(), ecpublickey.getW()), sprrxhxx);
+      } else if (oclass.isAssignableFrom(sprguh.class) && key instanceof ECPrivateKey) {
+         ECPrivateKey ecprivatekey;
+         if ((ecprivatekey = (ECPrivateKey)key).getParams() != null) {
+            return new sprguh(ecprivatekey.getS(), sprnlj.spr_u2580__u233C_/* $VF was: spr▀⌼ */(ecprivatekey.getParams()));
+         }
 
-    @Override
-    public Key engineTranslateKey(Key arg0) throws InvalidKeyException {
-        throw new InvalidKeyException(sprqtha.cfr_renamed_9("l1~ts-w1'!i?i;p:"));
-    }
+         sprrxh sprrxhxxx = sprsci.spr_u203B_.spr_u2515__uFEFF__u2014_/* $VF was: spr┕﻿— */();
+         return new sprguh(ecprivatekey.getS(), sprrxhxxx);
+      } else {
+         return super.engineGetKeySpec(key, oclass);
+      }
+   }
 
-    @Override
-    public PrivateKey engineGeneratePrivate(KeySpec arg0) throws InvalidKeySpecException {
-        if (arg0 instanceof sprguh) {
-            return new sprlmj((sprguh)arg0);
-        }
-        if (arg0 instanceof ECPrivateKeySpec) {
-            return new sprlmj((ECPrivateKeySpec)arg0);
-        }
-        return super.engineGeneratePrivate(arg0);
+   @Override
+   public PublicKey engineGeneratePublic(KeySpec keyspec) throws InvalidKeySpecException {
+      if (keyspec instanceof sprnsh) {
+         return new sprekj((sprnsh)keyspec, sprsci.spr_u203B_);
+      } else {
+         return keyspec instanceof ECPublicKeySpec ? new sprekj((ECPublicKeySpec)keyspec) : super.engineGeneratePublic(keyspec);
+      }
+   }
+
+   @Override
+   public PrivateKey spr_u2327__uFEFF__u2014_/* $VF was: spr⌧﻿— */(sprcom sprcom) throws IOException {
+      sprlem sprlem = sprcom.spr_u25D1__u21C7_/* $VF was: spr◑⇇ */().spr_u250F_/* $VF was: spr┏ */();
+      if (this.spr_u2510__u2440_/* $VF was: spr┐⑀ */(sprlem)) {
+         return new sprlmj(sprcom);
+      } else {
+         throw new IOException(
+            new StringBuilder()
+               .insert(0, sprqtha.spr_u2156__u201C_/* $VF was: spr⅖“ */("5k3h&n o9'=c1i n2n1ut"))
+               .append(sprlem)
+               .append(sprqwl.spr_u2156__u201C_/* $VF was: spr⅖“ */("@z\u000e3\u000bv\u00193\u000e|\u00143\u0012v\u0003|\u0007}\t`\u0005w"))
+               .toString()
+         );
+      }
+   }
+
+   @Override
+   public Key engineTranslateKey(Key key) throws InvalidKeyException {
+      throw new InvalidKeyException(sprqtha.spr_u2156__u201C_/* $VF was: spr⅖“ */("l1~ts-w1'!i?i;p:"));
+   }
+
+   @Override
+   public PrivateKey engineGeneratePrivate(KeySpec keyspec) throws InvalidKeySpecException {
+      if (keyspec instanceof sprguh) {
+         return new sprlmj((sprguh)keyspec);
+      } else {
+         return keyspec instanceof ECPrivateKeySpec ? new sprlmj((ECPrivateKeySpec)keyspec) : super.engineGeneratePrivate(keyspec);
+      }
+   }
+
+   private /* synthetic */ boolean spr_u2510__u2440_(sprlem arg0) {
+        return arg0.spr_u2327__u222E_((sprxgf)sprdt.spr_uFE3B_) || arg0.spr_u2327__u222E_((sprxgf)sprdt.spr_u2018_) || arg0.spr_u2327__u222E_((sprxgf)sprdt.spr_u2046_) || arg0.spr_u2327__u222E_((sprxgf)sprdt.spr_u00AE_);
     }
 }
-

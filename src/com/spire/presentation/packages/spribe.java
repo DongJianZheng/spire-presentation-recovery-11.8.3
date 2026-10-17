@@ -1,77 +1,67 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
 public class spribe {
-    private char cfr_renamed_1;
-    private int cfr_renamed_2;
-    private StringBuffer cfr_renamed_3;
-    private String cfr_renamed_4;
+   private char spr_u2026_;
+   private int spr_u203C_;
+   private StringBuffer spr_u201D_ = new StringBuffer();
+   private String spr_u2031_;
 
-    public spribe(String arg0) {
-        this(arg0, ',');
-    }
+   public spribe(String s) {
+      this(s, ',');
+   }
 
-    public String cfr_renamed_4445() {
-        int n;
-        block10: {
-            spribe spribe2;
-            spribe spribe3 = this;
-            if (spribe3.cfr_renamed_2 == spribe3.cfr_renamed_4.length()) {
-                return null;
+   public String spr_u3028__u21AE_/* $VF was: spr〨↮ */() {
+      if (this.spr_u203C_ == this.spr_u2031_.length()) {
+         return null;
+      }
+
+      int i = this.spr_u203C_ + 1;
+      boolean flag = false;
+      boolean flag1 = false;
+      this.spr_u201D_.setLength(0);
+      int j = i;
+
+      while (true) {
+         if (j == this.spr_u2031_.length()) {
+            break;
+         }
+
+         char c0;
+         if ((c0 = this.spr_u2031_.charAt(i)) == '"') {
+            if (!flag1) {
+               flag = !flag;
             }
-            spribe spribe4 = this;
-            n = spribe4.cfr_renamed_2 + 1;
-            boolean bl = false;
-            boolean bl2 = false;
-            spribe4.cfr_renamed_3.setLength(0);
-            int n2 = n;
-            while (n2 != this.cfr_renamed_4.length()) {
-                char c = this.cfr_renamed_4.charAt(n);
-                if (c == '\"') {
-                    if (!bl2) {
-                        bl = !bl;
-                    }
-                    this.cfr_renamed_3.append(c);
-                    bl2 = false;
-                } else if (bl2 || bl) {
-                    this.cfr_renamed_3.append(c);
-                    bl2 = false;
-                } else if (c == '\\') {
-                    this.cfr_renamed_3.append(c);
-                    bl2 = true;
-                } else {
-                    if (c == this.cfr_renamed_1) {
-                        spribe2 = this;
-                        break block10;
-                    }
-                    this.cfr_renamed_3.append(c);
-                }
-                n2 = ++n;
+
+            this.spr_u201D_.append(c0);
+            flag1 = false;
+         } else if (flag1 || flag) {
+            this.spr_u201D_.append(c0);
+            flag1 = false;
+         } else if (c0 == '\\') {
+            this.spr_u201D_.append(c0);
+            flag1 = true;
+         } else {
+            if (c0 == this.spr_u2026_) {
+               break;
             }
-            spribe2 = this;
-        }
-        spribe2.cfr_renamed_2 = n;
-        return this.cfr_renamed_3.toString();
-    }
 
-    public boolean cfr_renamed_4444() {
-        spribe spribe2 = this;
-        return spribe2.cfr_renamed_2 != spribe2.cfr_renamed_4.length();
-    }
+            this.spr_u201D_.append(c0);
+         }
 
-    /*
-     * WARNING - void declaration
-     */
-    public spribe(String string, char c) {
-        void arg0;
-        spribe spribe2 = this;
-        spribe spribe3 = this;
-        this.cfr_renamed_3 = new StringBuffer();
-        this.cfr_renamed_4 = arg0;
-        spribe2.cfr_renamed_2 = -1;
-        spribe2.cfr_renamed_1 = c;
-    }
+         j = ++i;
+      }
+
+      this.spr_u203C_ = i;
+      return this.spr_u201D_.toString();
+   }
+
+   public boolean spr_u2031__u21AE_/* $VF was: spr‱↮ */() {
+      return this.spr_u203C_ != this.spr_u2031_.length();
+   }
+
+   public spribe(String s, char i) {
+      this.spr_u2031_ = s;
+      this.spr_u203C_ = -1;
+      this.spr_u2026_ = (char)i;
+   }
 }
-

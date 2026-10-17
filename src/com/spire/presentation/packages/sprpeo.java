@@ -1,106 +1,96 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprgeja;
-import com.spire.presentation.packages.sprhio;
-import com.spire.presentation.packages.sprisp;
-import com.spire.presentation.packages.sprkko;
-import com.spire.presentation.packages.sprrt;
-import com.spire.presentation.packages.sprtea;
-
 @sprtea
-public class sprpeo
-implements sprrt {
-    private sprisp cfr_renamed_2;
-    private int cfr_renamed_3;
-    private sprgeja cfr_renamed_4 = sprgeja.cfr_renamed_4;
+public class sprpeo implements sprrt {
+   private sprisp spr_u203C_;
+   private int spr_u201D_;
+   private sprgeja spr_u2031_;
 
-    @Override
-    public int cfr_renamed_324() {
-        return 4;
-    }
+   @Override
+   public int spr_u2583_/* $VF was: spr▃ */() {
+      return 4;
+   }
 
-    @sprtea
-    public void cfr_renamed_16242(sprhio arg0) {
-        arg0.cfr_renamed_12261();
-        arg0.cfr_renamed_12261();
-        sprhio sprhio2 = arg0;
-        int n = sprhio2.cfr_renamed_12261();
-        sprhio2.cfr_renamed_12261();
-        this.cfr_renamed_4 = arg0.cfr_renamed_16068();
-        this.cfr_renamed_2.cfr_renamed_722();
-        int n2 = 0;
-        int n3 = n2;
-        while (n3 < n) {
-            this.cfr_renamed_2.cfr_renamed_13786(arg0.cfr_renamed_16068());
-            n3 = ++n2;
-        }
-    }
+   @sprtea
+   public void spr_u2531__u2513_/* $VF was: spr┱┓ */(sprhio sprhio) {
+      sprhio.spr_u232C__u2503_/* $VF was: spr⌬┃ */();
+      sprhio.spr_u232C__u2503_/* $VF was: spr⌬┃ */();
+      int i = sprhio.spr_u232C__u2503_/* $VF was: spr⌬┃ */();
+      sprhio.spr_u232C__u2503_/* $VF was: spr⌬┃ */();
+      this.spr_u2031_ = sprhio.spr_u257F__u2514_/* $VF was: spr╿└ */();
+      this.spr_u203C_.spr_u222D_/* $VF was: spr∭ */();
+      int j = 0;
 
-    @sprtea
-    public void cfr_renamed_16243(sprgeja arg0) {
-        this.cfr_renamed_4 = arg0;
-    }
+      for (int k = j; k < i; k = j) {
+         j++;
+         this.spr_u203C_.spr_u253F__u2521_/* $VF was: spr┿┡ */(sprhio.spr_u257F__u2514_/* $VF was: spr╿└ */());
+      }
+   }
 
-    @sprtea
-    public sprisp cfr_renamed_16223() {
-        return this.cfr_renamed_2;
-    }
+   @sprtea
+   public void spr_u322F__u20E0__u2513_/* $VF was: spr㈯⃠┓ */(sprgeja sprgeja) {
+      this.spr_u2031_ = sprgeja;
+   }
 
-    public sprpeo() {
-        sprpeo sprpeo2 = this;
-        sprpeo2.cfr_renamed_2 = new sprisp();
-    }
+   @sprtea
+   public sprisp spr_u2530__u2513_/* $VF was: spr┰┓ */() {
+      return this.spr_u203C_;
+   }
 
-    @sprtea
-    public sprgeja cfr_renamed_8505() {
-        return this.cfr_renamed_4;
-    }
+   public sprpeo() {
+      this.spr_u2031_ = sprgeja.spr_u2031_;
+      this.spr_u203C_ = new sprisp();
+   }
 
-    @Override
-    public void cfr_renamed_16244(int arg0) {
-        this.cfr_renamed_3 = arg0;
-    }
+   @sprtea
+   public sprgeja spr_u2122__u2013_/* $VF was: spr™– */() {
+      return this.spr_u2031_;
+   }
 
-    @Override
-    public int cfr_renamed_12977() {
-        return this.cfr_renamed_3;
-    }
+   @Override
+   public void spr_u2555__u00A9_/* $VF was: spr╕© */(int i) {
+      this.spr_u201D_ = i;
+   }
 
-    @sprtea
-    public void cfr_renamed_16200(sprkko arg0) {
-        try {
-            arg0.cfr_renamed_12254();
-            arg0.cfr_renamed_12254();
-            arg0.cfr_renamed_12261();
-            arg0.cfr_renamed_12254();
-            sprkko sprkko2 = arg0;
-            int n = sprkko2.cfr_renamed_12254();
-            sprkko2.cfr_renamed_12254();
-            this.cfr_renamed_4 = arg0.cfr_renamed_16079();
-            this.cfr_renamed_2.cfr_renamed_722();
-            for (int i = 0; i < n; ++i) {
-                int n2;
-                sprkko sprkko3 = arg0;
-                int n3 = sprkko3.cfr_renamed_13218() & 0xFFFF;
-                int n4 = sprkko3.cfr_renamed_13218() & 0xFFFF;
-                int n5 = sprkko3.cfr_renamed_13218() & 0xFFFF;
-                int n6 = n2 = 0;
-                while (n6 < n3 / 2) {
-                    sprkko sprkko4 = arg0;
-                    int n7 = sprkko4.cfr_renamed_13218() & 0xFFFF;
-                    int n8 = sprkko4.cfr_renamed_13218() & 0xFFFF;
-                    this.cfr_renamed_2.cfr_renamed_13786(new sprgeja(n7, n4, n8 - n7, n5 - n4));
-                    n6 = ++n2;
-                }
-                arg0.cfr_renamed_13218();
+   @Override
+   public int spr_u2157__u00AC_/* $VF was: spr⅗¬ */() {
+      return this.spr_u201D_;
+   }
+
+   @sprtea
+   public void spr_u2554__u2513_/* $VF was: spr╔┓ */(sprkko sprkko) {
+      try {
+         sprkko.spr_u2592__u2503_/* $VF was: spr▒┃ */();
+         sprkko.spr_u2592__u2503_/* $VF was: spr▒┃ */();
+         sprkko.spr_u232C__u2503_/* $VF was: spr⌬┃ */();
+         sprkko.spr_u2592__u2503_/* $VF was: spr▒┃ */();
+         short short1 = sprkko.spr_u2592__u2503_/* $VF was: spr▒┃ */();
+         sprkko.spr_u2592__u2503_/* $VF was: spr▒┃ */();
+         this.spr_u2031_ = sprkko.spr_u2516__u2518_/* $VF was: spr┖┘ */();
+         this.spr_u203C_.spr_u222D_/* $VF was: spr∭ */();
+         int i = 0;
+
+         while (i < short1) {
+            int j = sprkko.spr_u201C__u2514_/* $VF was: spr“└ */() & 65535;
+            int k = sprkko.spr_u201C__u2514_/* $VF was: spr“└ */() & 65535;
+            int l = sprkko.spr_u201C__u2514_/* $VF was: spr“└ */() & 65535;
+
+            int i1;
+            for (int l1 = i1 = 0; l1 < j / 2; l1 = i1) {
+               int j1 = sprkko.spr_u201C__u2514_/* $VF was: spr“└ */() & 65535;
+               int k1 = sprkko.spr_u201C__u2514_/* $VF was: spr“└ */() & 65535;
+               float f = j1;
+               float f1 = k;
+               float f2 = k1 - j1;
+               int i2 = l - k;
+               i1++;
+               this.spr_u203C_.spr_u253F__u2521_/* $VF was: spr┿┡ */(new sprgeja(f, f1, f2, i2));
             }
-        }
-        catch (Exception exception) {
-            // empty catch block
-        }
-    }
-}
 
+            i++;
+            sprkko.spr_u201C__u2514_/* $VF was: spr“└ */();
+         }
+      } catch (Exception exception) {
+      }
+   }
+}

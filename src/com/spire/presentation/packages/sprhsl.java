@@ -1,106 +1,91 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
+
 
 import com.spire.presentation.packages.sprhd;
 import com.spire.presentation.packages.sprnbm;
 import com.spire.presentation.packages.sproze;
 import java.math.BigInteger;
 
-public class sprhsl
-implements sprhd {
-    private byte[] cfr_renamed_2;
-    private sprnbm cfr_renamed_3;
-    private BigInteger cfr_renamed_4;
+public class sprhsl implements sprhd {
+   private byte[] spr_u203C_;
+   private sprnbm spr_u201D_;
+   private BigInteger spr_u2031_;
 
-    public boolean equals(Object arg0) {
-        if (!(arg0 instanceof sprhsl)) {
-            return false;
-        }
-        sprhsl sprhsl2 = (sprhsl)arg0;
-        if (sproze.cfr_renamed_92(this.cfr_renamed_2, sprhsl2.cfr_renamed_2)) {
-            sprhsl sprhsl3 = this;
-            if (sprhsl3.cfr_renamed_4019(sprhsl3.cfr_renamed_4, sprhsl2.cfr_renamed_4)) {
-                sprhsl sprhsl4 = this;
-                if (sprhsl4.cfr_renamed_4019(sprhsl4.cfr_renamed_3, sprhsl2.cfr_renamed_3)) {
-                    return true;
-                }
-            }
-        }
-        return false;
-    }
+   @Override
+   public boolean equals(Object object) {
+      if (!(object instanceof sprhsl)) {
+         return false;
+      }
 
-    private /* synthetic */ void cfr_renamed_4018(byte[] arg0) {
-        this.cfr_renamed_2 = arg0;
-    }
+      sprhsl sprhsl = (sprhsl)object;
+      return sproze.spr_u2520__u201D_/* $VF was: spr┠” */(this.spr_u203C_, sprhsl.spr_u203C_)
+         && this.spr_u2579__u21A0_/* $VF was: spr╹↠ */(this.spr_u2031_, sprhsl.spr_u2031_)
+         && this.spr_u2579__u21A0_/* $VF was: spr╹↠ */(this.spr_u201D_, sprhsl.spr_u201D_);
+   }
 
-    public sprhsl(byte[] byArray) {
-        sprhsl sprhsl2 = this;
-        sprhsl2.cfr_renamed_4018(byArray);
-    }
+   public sprhsl(byte[] abyte) {
+      this.spr_u25D1__u21A1_/* $VF was: spr◑↡ */(abyte);
+   }
 
-    @Override
-    public Object clone() {
-        sprhsl sprhsl2 = this;
-        return new sprhsl(sprhsl2.cfr_renamed_3, sprhsl2.cfr_renamed_4, this.cfr_renamed_2);
-    }
+   @Override
+   public Object clone() {
+      return new sprhsl(this.spr_u201D_, this.spr_u2031_, this.spr_u203C_);
+   }
 
-    public int hashCode() {
-        sprhsl sprhsl2 = this;
-        int n = sproze.cfr_renamed_95(sprhsl2.cfr_renamed_2);
-        if (sprhsl2.cfr_renamed_4 != null) {
-            n ^= this.cfr_renamed_4.hashCode();
-        }
-        if (this.cfr_renamed_3 != null) {
-            n ^= this.cfr_renamed_3.hashCode();
-        }
-        return n;
-    }
+   @Override
+   public int hashCode() {
+      int i = sproze.spr_u06E9__u2021_/* $VF was: spr۩‡ */(this.spr_u203C_);
+      if (this.spr_u2031_ != null) {
+         i ^= this.spr_u2031_.hashCode();
+      }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprhsl(sprnbm sprnbm2, BigInteger bigInteger, byte[] byArray) {
-        void arg1;
-        void arg0;
-        sprhsl sprhsl2 = this;
-        sprhsl2.cfr_renamed_10678((sprnbm)arg0, (BigInteger)arg1);
-        sprhsl2.cfr_renamed_4018(byArray);
-    }
+      if (this.spr_u201D_ != null) {
+         i ^= this.spr_u201D_.hashCode();
+      }
 
-    public sprnbm cfr_renamed_102() {
-        return this.cfr_renamed_3;
-    }
+      return i;
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprhsl(sprnbm sprnbm2, BigInteger bigInteger) {
-        void arg1;
-        sprhsl sprhsl2 = this;
-        sprhsl2.cfr_renamed_10678(sprnbm2, (BigInteger)arg1);
-    }
+   public sprhsl(sprnbm sprnbm, BigInteger biginteger, byte[] abyte) {
+      this.spr_u251C__u246B_/* $VF was: spr├⑫ */(sprnbm, biginteger);
+      this.spr_u25D1__u21A1_/* $VF was: spr◑↡ */(abyte);
+   }
 
-    public boolean cfr_renamed_132(Object arg0) {
-        return false;
-    }
+   public sprnbm spr_u2022_/* $VF was: spr• */() {
+      return this.spr_u201D_;
+   }
 
-    private /* synthetic */ boolean cfr_renamed_4019(Object arg0, Object arg1) {
-        if (arg0 != null) {
-            return arg0.equals(arg1);
-        }
-        return arg1 == null;
-    }
+   public sprhsl(sprnbm sprnbm, BigInteger biginteger) {
+      this.spr_u251C__u246B_/* $VF was: spr├⑫ */(sprnbm, biginteger);
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    private /* synthetic */ void cfr_renamed_10678(sprnbm sprnbm2, BigInteger bigInteger) {
-        void arg0;
-        sprhsl sprhsl2 = this;
-        sprhsl2.cfr_renamed_3 = arg0;
-        sprhsl2.cfr_renamed_4 = bigInteger;
-    }
+   @Override
+   public boolean spr_u2021_/* $VF was: spr‡ */(Object object) {
+      return false;
+   }
+
+
+   private void spr_u25D1__u21A1_(byte[] arg0) {
+      this.spr_u203C_ = arg0;
+      return;
+   }
+
+   private void spr_u251C__u246B_(com.spire.presentation.packages.sprnbm arg0, java.math.BigInteger arg1) {
+      this.spr_u201D_ = arg0;
+      this.spr_u2031_ = arg1;
+      return;
+   }
+
+   private boolean spr_u2579__u21A0_(java.lang.Object arg0, java.lang.Object arg1) {
+      if (arg0 == null) {
+         if (arg1 != null) {
+            return ((0 & 1) != 0);
+         } else {
+            return ((1 & 1) != 0);
+         }
+      } else {
+         boolean recoveredValue0 = ((java.lang.Object)(arg0)).equals((java.lang.Object)(arg1));
+         return recoveredValue0;
+      }
+   }
 }
-

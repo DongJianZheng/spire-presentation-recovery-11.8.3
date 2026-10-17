@@ -1,56 +1,47 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprdvh;
-import com.spire.presentation.packages.sprhdf;
-import com.spire.presentation.packages.sprwsk;
 import java.math.BigInteger;
 import java.security.SecureRandom;
 
 public class sprkzk {
-    private static final BigInteger cfr_renamed_2;
-    private static final BigInteger cfr_renamed_3;
-    public static final sprkzk cfr_renamed_4;
+   private static final BigInteger spr_u203C_ = BigInteger.valueOf(1L);
+   private static final BigInteger spr_u201D_ = BigInteger.valueOf(2L);
+   public static final sprkzk spr_u2031_ = new sprkzk();
 
-    private /* synthetic */ sprkzk() {
-    }
+   public BigInteger spr_u224B__u2447_/* $VF was: spr≋⑇ */(sprwsk sprwsk, SecureRandom securerandom) {
+      int i;
+      if ((i = sprwsk.spr_u2535__uFE3C_/* $VF was: spr┵︼ */()) != 0) {
+         int l = i >>> 2;
 
-    static {
-        cfr_renamed_4 = new sprkzk();
-        cfr_renamed_2 = BigInteger.valueOf(1L);
-        cfr_renamed_3 = BigInteger.valueOf(2L);
-    }
+         BigInteger biginteger4;
+         while (sprdvh.spr_u2592__u203B_/* $VF was: spr▒※ */(biginteger4 = sprhdf.spr_u203B__u222D_/* $VF was: spr※∭ */(i, securerandom).setBit(i - 1)) < l) {
+         }
 
-    public BigInteger cfr_renamed_10181(sprwsk arg0, SecureRandom arg1) {
-        BigInteger bigInteger;
-        BigInteger bigInteger2;
-        int n = arg0.cfr_renamed_2331();
-        if (n != 0) {
-            BigInteger bigInteger3;
-            int n2 = n >>> 2;
-            while (sprdvh.cfr_renamed_1794(bigInteger3 = sprhdf.cfr_renamed_5230(n, arg1).setBit(n - 1)) < n2) {
-            }
-            return bigInteger3;
-        }
-        BigInteger bigInteger4 = cfr_renamed_3;
-        int n3 = arg0.cfr_renamed_1186();
-        if (n3 != 0) {
-            bigInteger4 = cfr_renamed_2.shiftLeft(n3 - 1);
-        }
-        if ((bigInteger2 = arg0.cfr_renamed_1604()) == null) {
-            bigInteger2 = arg0.cfr_renamed_1155();
-        }
-        BigInteger bigInteger5 = bigInteger2.subtract(cfr_renamed_3);
-        int n4 = bigInteger5.bitLength() >>> 2;
-        while (sprdvh.cfr_renamed_1794(bigInteger = sprhdf.cfr_renamed_513(bigInteger4, bigInteger5, arg1)) < n4) {
-        }
-        return bigInteger;
-    }
+         return biginteger4;
+      } else {
+         BigInteger biginteger = spr_u201D_;
+         int j;
+         if ((j = sprwsk.spr_u21AE__u2042_/* $VF was: spr↮⁂ */()) != 0) {
+            biginteger = spr_u203C_.shiftLeft(j - 1);
+         }
 
-    public BigInteger cfr_renamed_10182(sprwsk arg0, BigInteger arg1) {
-        return arg0.cfr_renamed_1145().modPow(arg1, arg0.cfr_renamed_1155());
-    }
+         BigInteger biginteger1;
+         if ((biginteger1 = sprwsk.spr_u322C__u20DD_/* $VF was: spr㈬⃝ */()) == null) {
+            biginteger1 = sprwsk.spr_u2523__u2046_/* $VF was: spr┣⁆ */();
+         }
+
+         BigInteger biginteger2;
+         int k = (biginteger2 = biginteger1.subtract(spr_u201D_)).bitLength() >>> 2;
+
+         BigInteger biginteger3;
+         while (sprdvh.spr_u2592__u203B_/* $VF was: spr▒※ */(biginteger3 = sprhdf.spr_u2109__u201D_/* $VF was: spr℉” */(biginteger, biginteger2, securerandom)) < k) {
+         }
+
+         return biginteger3;
+      }
+   }
+
+   public BigInteger spr_u2536__u2447_/* $VF was: spr┶⑇ */(sprwsk sprwsk, BigInteger biginteger) {
+      return sprwsk.spr_u2584__u2020_/* $VF was: spr▄† */().modPow(biginteger, sprwsk.spr_u2523__u2046_/* $VF was: spr┣⁆ */());
+   }
 }
-

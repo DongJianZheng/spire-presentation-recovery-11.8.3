@@ -1,68 +1,50 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.spra;
-import com.spire.presentation.packages.sprbne;
-import com.spire.presentation.packages.sprhse;
-import com.spire.presentation.packages.sprkj;
-import com.spire.presentation.packages.sprkra;
-import com.spire.presentation.packages.sprope;
-import com.spire.presentation.packages.sprvva;
-import com.spire.presentation.packages.spryee;
-import com.spire.presentation.packages.spryie;
-import com.spire.presentation.packages.spryte;
+public class sproee extends sprkra implements sprkj {
+   public spra spr_u201D_;
+   public sprvva spr_u2031_;
 
-public class sproee
-extends sprkra
-implements sprkj {
-    public spra cfr_renamed_3;
-    public sprvva cfr_renamed_4;
+   public static sproee spr_u2516__u201C_/* $VF was: spr┖“ */(spryte spryte, boolean i) {
+      return spr_u2531__u201C_/* $VF was: spr┱“ */(spryte.spr_u2514__u2022_/* $VF was: spr└• */());
+   }
 
-    public static sproee cfr_renamed_341(spryte arg0, boolean arg1) {
-        return sproee.cfr_renamed_23(arg0.cfr_renamed_2456());
-    }
+   public sproee(spryee spryee) {
+      this.spr_u201D_ = spryee;
+      this.spr_u2031_ = this.spr_u201D_.spr_u201C_/* $VF was: spr“ */();
+   }
 
-    public sproee(spryee arg0) {
-        sproee sproee2 = this;
-        sproee sproee3 = this;
-        sproee2.cfr_renamed_3 = arg0;
-        sproee2.cfr_renamed_4 = sproee3.cfr_renamed_3.cfr_renamed_119();
-    }
+   public spra spr_u2022_/* $VF was: spr• */() {
+      return this.spr_u201D_;
+   }
 
-    public spra cfr_renamed_102() {
-        return this.cfr_renamed_3;
-    }
+   public static sproee spr_u2531__u201C_/* $VF was: spr┱“ */(Object object) {
+      if (object == null || object instanceof sproee) {
+         return (sproee)object;
+      } else if (object instanceof spryie) {
+         return new sproee(spryie.spr_u2531__u201C_/* $VF was: spr┱“ */(object));
+      } else if (object instanceof spryee) {
+         return new sproee((spryee)object);
+      } else if (object instanceof spryte) {
+         return new sproee(spryie.spr_u2516__u201C_/* $VF was: spr┖“ */((spryte)object, false));
+      } else if (object instanceof sprbne) {
+         return new sproee(spryee.spr_u2531__u201C_/* $VF was: spr┱“ */(object));
+      } else {
+         throw new IllegalArgumentException(
+            new StringBuilder()
+               .insert(0, sprope.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u0000.\u001e.\u001a7\u001b`\u001a\"\u001f%\u00164U)\u001b`\u0013!\u00164\u001a2\fzU"))
+               .append(object.getClass().getName())
+               .toString()
+         );
+      }
+   }
 
-    public static sproee cfr_renamed_23(Object arg0) {
-        if (arg0 == null || arg0 instanceof sproee) {
-            return (sproee)arg0;
-        }
-        if (arg0 instanceof spryie) {
-            return new sproee(spryie.cfr_renamed_23(arg0));
-        }
-        if (arg0 instanceof spryee) {
-            return new sproee((spryee)arg0);
-        }
-        if (arg0 instanceof spryte) {
-            return new sproee(spryie.cfr_renamed_341((spryte)arg0, false));
-        }
-        if (arg0 instanceof sprbne) {
-            return new sproee(spryee.cfr_renamed_23(arg0));
-        }
-        throw new IllegalArgumentException(new StringBuilder().insert(0, sprope.cfr_renamed_9("\u0000.\u001e.\u001a7\u001b`\u001a\"\u001f%\u00164U)\u001b`\u0013!\u00164\u001a2\fzU")).append(arg0.getClass().getName()).toString());
-    }
+   public sproee(spryie spryie) {
+      this.spr_u201D_ = spryie;
+      this.spr_u2031_ = new sprhse(false, 0, this.spr_u201D_);
+   }
 
-    public sproee(spryie spryie2) {
-        this.cfr_renamed_3 = spryie2;
-        sproee sproee2 = this;
-        this.cfr_renamed_4 = new sprhse(0 != 0, 0, this.cfr_renamed_3);
-    }
-
-    @Override
-    public sprvva cfr_renamed_119() {
-        return this.cfr_renamed_4;
-    }
+   @Override
+   public sprvva spr_u201C_/* $VF was: spr“ */() {
+      return this.spr_u2031_;
+   }
 }
-

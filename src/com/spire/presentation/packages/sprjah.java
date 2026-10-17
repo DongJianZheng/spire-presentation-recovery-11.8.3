@@ -1,7 +1,5 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
+
 
 import com.spire.presentation.packages.sprklk;
 import com.spire.presentation.packages.sproze;
@@ -12,285 +10,353 @@ import com.spire.presentation.packages.sprzcm;
 import java.io.IOException;
 import java.io.OutputStream;
 
-public class sprjah
-extends OutputStream
-implements sprxm,
-sprpf {
-    private static final int cfr_renamed_86 = 16;
-    public OutputStream cfr_renamed_152;
-    private boolean cfr_renamed_112;
-    private int cfr_renamed_119;
-    private int cfr_renamed_91;
-    private int cfr_renamed_0;
-    private byte[] cfr_renamed_4;
+public class sprjah extends OutputStream implements sprxm, sprpf {
+   private static final int spr_u00A9_ = 16;
+   public OutputStream spr_u2019_;
+   private boolean spr_u00B6_;
+   private int spr_u201C_;
+   private int spr_u2018_;
+   private int spr_u2020_;
+   private byte[] spr_u2031_;
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprjah(OutputStream outputStream, boolean bl) {
-        void arg0;
-        sprjah sprjah2 = this;
-        sprjah2.cfr_renamed_152 = arg0;
-        sprjah2.cfr_renamed_112 = !bl;
-    }
+   public sprjah(OutputStream outputstream, boolean i) {
+      this.spr_u2019_ = outputstream;
+      this.spr_u00B6_ = !i;
+   }
 
-    public static sprjah cfr_renamed_7679(OutputStream arg0) {
-        if (arg0 instanceof sprjah) {
-            return (sprjah)arg0;
-        }
-        return new sprjah(arg0);
-    }
+   public static sprjah spr_u252B__u232C_/* $VF was: spr┫⌬ */(OutputStream outputstream) {
+      return outputstream instanceof sprjah ? (sprjah)outputstream : new sprjah(outputstream);
+   }
 
-    private /* synthetic */ void cfr_renamed_11088(int arg0, boolean arg1, boolean arg2, long arg3) throws IOException {
-        int n = 128;
-        if (this.cfr_renamed_4 != null) {
-            this.cfr_renamed_11089(true);
-            this.cfr_renamed_4 = null;
-        }
-        if (arg0 <= 15 && arg1) {
-            n |= arg0 << 2;
-            if (arg2) {
-                this.write(n | 3);
-                return;
-            }
-            if (arg3 <= 255L) {
-                sprjah sprjah2 = this;
-                sprjah2.write(n);
-                sprjah2.write((byte)arg3);
-                return;
-            }
-            sprjah sprjah3 = this;
-            if (arg3 <= 65535L) {
-                sprjah3.write(n | 1);
-                sprjah sprjah4 = this;
-                sprjah4.write((byte)(arg3 >> 8));
-                sprjah4.write((byte)arg3);
-                return;
-            }
-            sprjah3.write(n | 2);
-            sprjah sprjah5 = this;
-            long l = arg3;
-            this.write((byte)(arg3 >> 24));
-            this.write((byte)(l >> 16));
-            sprjah5.write((byte)(l >> 8));
-            sprjah5.write((byte)arg3);
-            return;
-        }
-        this.write(n |= 0x40 | arg0);
-        if (arg2) {
-            this.cfr_renamed_0 = 0;
-            return;
-        }
-        this.cfr_renamed_11090(arg3);
-    }
+   @Override
+   public void flush() throws IOException {
+      this.spr_u2019_.flush();
+   }
 
-    @Override
-    public void flush() throws IOException {
-        this.cfr_renamed_152.flush();
-    }
+   public sprjah(OutputStream outputstream, int i) throws IOException {
+      this.spr_u2019_ = outputstream;
+      this.spr_u2543__u232B_/* $VF was: spr╃⌫ */(i, true, true, 0L);
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprjah(OutputStream outputStream, int n) throws IOException {
-        void arg0;
-        this.cfr_renamed_152 = arg0;
-        this.cfr_renamed_11088(n, true, true, 0L);
-    }
+   public void spr_u2154__u232B_/* $VF was: spr⅔⌫ */(sprklk sprklk) throws IOException {
+      sprklk.spr_u2504__u2013_/* $VF was: spr┄– */(this);
+   }
 
-    public void cfr_renamed_7759(sprklk arg0) throws IOException {
-        arg0.cfr_renamed_11038(this);
-    }
+   public sprjah(OutputStream outputstream) {
+      this(outputstream, false);
+   }
 
-    public sprjah(OutputStream arg0) {
-        this(arg0, false);
-    }
+   public sprjah(OutputStream outputstream, int i, long j, boolean k) throws IOException {
+      this.spr_u2019_ = outputstream;
+      if (j > 4294967295L) {
+         this.spr_u2543__u232B_/* $VF was: spr╃⌫ */(i, false, true, 0L);
+         this.spr_u2018_ = 65536;
+         byte[] abyte = new byte[this.spr_u2018_];
+         boolean flag = true;
+         this.spr_u2031_ = abyte;
+         this.spr_u201C_ = 16;
+         this.spr_u2020_ = 0;
+      } else {
+         this.spr_u2543__u232B_/* $VF was: spr╃⌫ */(i, (boolean)k, false, j);
+      }
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprjah(OutputStream outputStream, int n, long l, boolean bl) throws IOException {
-        void arg2;
-        void arg3;
-        void arg1;
-        void arg0;
-        this.cfr_renamed_152 = arg0;
-        if (l > 0xFFFFFFFFL) {
-            sprjah sprjah2 = this;
-            sprjah sprjah3 = this;
-            sprjah sprjah4 = this;
-            sprjah4.cfr_renamed_11088((int)arg1, false, true, 0L);
-            sprjah3.cfr_renamed_91 = 65536;
-            sprjah3.cfr_renamed_4 = new byte[sprjah4.cfr_renamed_91];
-            sprjah2.cfr_renamed_119 = 16;
-            sprjah2.cfr_renamed_0 = 0;
-            return;
-        }
-        this.cfr_renamed_11088((int)arg1, (boolean)arg3, false, (long)arg2);
-    }
+   public sprjah(OutputStream outputstream, int i, long j) throws IOException {
+      this.spr_u2019_ = outputstream;
+      this.spr_u2543__u232B_/* $VF was: spr╃⌫ */(i, false, false, j);
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprjah(OutputStream outputStream, int n, long l) throws IOException {
-        void arg2;
-        void arg0;
-        this.cfr_renamed_152 = arg0;
-        this.cfr_renamed_11088(n, false, false, (long)arg2);
-    }
+   public void spr_u2547__uFE34_/* $VF was: spr╇︴ */() throws IOException {
+      if (this.spr_u2031_ != null) {
+         this.spr_u258E__u232C_/* $VF was: spr▎⌬ */(true);
+         sproze.spr_u21C7__u2021_/* $VF was: spr⇇‡ */(this.spr_u2031_, (byte)0);
+         this.spr_u2031_ = null;
+      }
+   }
 
-    private /* synthetic */ void cfr_renamed_11091(byte arg0) throws IOException {
-        sprjah sprjah2 = this;
-        if (sprjah2.cfr_renamed_0 == sprjah2.cfr_renamed_91) {
-            this.cfr_renamed_11089(false);
-        }
-        this.cfr_renamed_4[this.cfr_renamed_0++] = arg0;
-    }
+   public void spr_u253B__u232C_/* $VF was: spr┻⌬ */(int i, byte[] abyte, boolean j) throws IOException {
+      this.spr_u2543__u232B_/* $VF was: spr╃⌫ */(i, (boolean)j, false, abyte.length);
+      this.write(abyte);
+   }
 
-    public void cfr_renamed_3120() throws IOException {
-        if (this.cfr_renamed_4 != null) {
-            sprjah sprjah2 = this;
-            sprjah2.cfr_renamed_11089(true);
-            sproze.cfr_renamed_492(sprjah2.cfr_renamed_4, (byte)0);
-            sprjah2.cfr_renamed_4 = null;
-        }
-    }
+   public void spr_u2515__u232C_/* $VF was: spr┕⌬ */(int i, byte[] abyte) throws IOException {
+      this.spr_u2543__u232B_/* $VF was: spr╃⌫ */(i, this.spr_u00B6_, false, abyte.length);
+      this.write(abyte);
+   }
 
-    public void cfr_renamed_11082(int arg0, byte[] arg1, boolean arg2) throws IOException {
-        this.cfr_renamed_11088(arg0, arg2, false, arg1.length);
-        this.write(arg1);
-    }
+   @Override
+   public void close() throws IOException {
+      this.spr_u2547__uFE34_/* $VF was: spr╇︴ */();
+      this.spr_u2019_.flush();
+      this.spr_u2019_.close();
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public void cfr_renamed_11039(int n, byte[] byArray) throws IOException {
-        void arg1;
-        sprjah sprjah2 = this;
-        sprjah2.cfr_renamed_11088(n, sprjah2.cfr_renamed_112, false, ((void)arg1).length);
-        this.write((byte[])arg1);
-    }
+   @Override
+   public void write(byte[] arg0, int arg1, int arg2) throws java.io.IOException {
+      byte[] recoveredValue0 = this.spr_u2031_;
+      if (recoveredValue0 == null) {
+         java.io.OutputStream recoveredValue1 = this.spr_u2019_;
+         ((java.io.OutputStream)(recoveredValue1)).write((byte[])(arg0), (int)(arg1), (int)(arg2));
+         return;
+      } else {
+         this.spr_u2551__u232B_((byte[])(arg0), (int)(arg1), (int)(arg2));
+         return;
+      }
+   }
 
-    @Override
-    public void close() throws IOException {
-        sprjah sprjah2 = this;
-        sprjah2.cfr_renamed_3120();
-        sprjah2.cfr_renamed_152.flush();
-        sprjah2.cfr_renamed_152.close();
-    }
+   @Override
+   public void write(int i) throws IOException {
+      if (this.spr_u2031_ != null) {
+         this.spr_u2550__u232C_/* $VF was: spr═⌬ */((byte)i);
+      } else {
+         this.spr_u2019_.write(i);
+      }
+   }
 
-    @Override
-    public void write(byte[] arg0, int arg1, int arg2) throws IOException {
-        if (this.cfr_renamed_4 != null) {
-            this.cfr_renamed_11092(arg0, arg1, arg2);
-            return;
-        }
-        this.cfr_renamed_152.write(arg0, arg1, arg2);
-    }
+   public sprjah(OutputStream outputstream, int i, byte[] abyte) throws IOException {
+      this.spr_u2019_ = outputstream;
+      this.spr_u2543__u232B_/* $VF was: spr╃⌫ */(i, false, true, 0L);
+      this.spr_u2031_ = abyte;
+      int j;
+      int k = j = this.spr_u2031_.length;
 
-    private /* synthetic */ void cfr_renamed_11092(byte[] arg0, int arg1, int arg2) throws IOException {
-        sprjah sprjah2 = this;
-        if (sprjah2.cfr_renamed_0 == sprjah2.cfr_renamed_91) {
-            this.cfr_renamed_11089(false);
-        }
-        sprjah sprjah3 = this;
-        if (arg2 <= sprjah3.cfr_renamed_91 - sprjah3.cfr_renamed_0) {
-            sprjah sprjah4 = this;
-            System.arraycopy(arg0, arg1, sprjah4.cfr_renamed_4, this.cfr_renamed_0, arg2);
-            sprjah4.cfr_renamed_0 += arg2;
-            return;
-        }
-        sprjah sprjah5 = this;
-        sprjah sprjah6 = this;
-        System.arraycopy(arg0, arg1, sprjah5.cfr_renamed_4, sprjah5.cfr_renamed_0, sprjah6.cfr_renamed_91 - sprjah6.cfr_renamed_0);
-        sprjah sprjah7 = this;
-        arg1 += sprjah7.cfr_renamed_91 - sprjah7.cfr_renamed_0;
-        sprjah sprjah8 = this;
-        int n = arg2 = arg2 - (sprjah8.cfr_renamed_91 - sprjah8.cfr_renamed_0);
-        this.cfr_renamed_11089(false);
-        while (n > this.cfr_renamed_91) {
-            int n2 = arg1;
-            System.arraycopy(arg0, n2, this.cfr_renamed_4, 0, this.cfr_renamed_91);
-            arg1 = n2 + this.cfr_renamed_91;
-            sprjah sprjah9 = this;
-            sprjah9.cfr_renamed_11089(false);
-            n = arg2 -= sprjah9.cfr_renamed_91;
-        }
-        System.arraycopy(arg0, arg1, this.cfr_renamed_4, 0, arg2);
-        this.cfr_renamed_0 += arg2;
-    }
+      for (this.spr_u201C_ = 0; k != 1; this.spr_u201C_++) {
+         k = j >>>= 1;
+      }
 
-    private /* synthetic */ void cfr_renamed_11089(boolean arg0) throws IOException {
-        sprjah sprjah2;
-        if (arg0) {
-            sprjah sprjah3 = this;
-            sprjah2 = sprjah3;
-            sprjah3.cfr_renamed_11090(sprjah3.cfr_renamed_0);
-            sprjah3.cfr_renamed_152.write(this.cfr_renamed_4, 0, this.cfr_renamed_0);
-        } else {
-            sprjah sprjah4 = this;
-            sprjah2 = sprjah4;
-            sprjah sprjah5 = this;
-            sprjah4.cfr_renamed_152.write(0xE0 | sprjah5.cfr_renamed_119);
-            sprjah5.cfr_renamed_152.write(this.cfr_renamed_4, 0, this.cfr_renamed_91);
-        }
-        sprjah2.cfr_renamed_0 = 0;
-    }
+      if (this.spr_u201C_ > 30) {
+         throw new IOException(sprrica.spr_u2156__u201C_/* $VF was: spr⅖“ */("`(D;G/\u0002>C3L2V}@8\u0002:P8C)G/\u0002)J<L}\u0010\u0003\u0011m\u00024L}N8L:V5\f"));
+      }
 
-    @Override
-    public void write(int arg0) throws IOException {
-        if (this.cfr_renamed_4 != null) {
-            this.cfr_renamed_11091((byte)arg0);
-            return;
-        }
-        this.cfr_renamed_152.write(arg0);
-    }
+      this.spr_u2018_ = 1 << this.spr_u201C_;
+      this.spr_u2020_ = 0;
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprjah(OutputStream outputStream, int n, byte[] byArray) throws IOException {
-        int n2;
-        void arg1;
-        void arg0;
-        sprjah sprjah2 = this;
-        this.cfr_renamed_152 = arg0;
-        sprjah2.cfr_renamed_11088((int)arg1, false, true, 0L);
-        sprjah2.cfr_renamed_4 = byArray;
-        int n3 = n2 = sprjah2.cfr_renamed_4.length;
-        this.cfr_renamed_119 = 0;
-        while (n3 != 1) {
-            n3 = n2 >>> 1;
-            ++this.cfr_renamed_119;
-        }
-        if (this.cfr_renamed_119 > 30) {
-            throw new IOException(sprrica.cfr_renamed_9("`(D;G/\u0002>C3L2V}@8\u0002:P8C)G/\u0002)J<L}\u0010\u0003\u0011m\u00024L}N8L:V5\f"));
-        }
-        this.cfr_renamed_91 = 1 << this.cfr_renamed_119;
-        this.cfr_renamed_0 = 0;
-    }
+   public void spr_u2595__u232B_/* $VF was: spr▕⌫ */(sprzcm sprzcm) throws IOException {
+      sprzcm.spr_u2504__u2013_/* $VF was: spr┄– */(this);
+   }
 
-    public void cfr_renamed_7680(sprzcm arg0) throws IOException {
-        arg0.cfr_renamed_11038(this);
-    }
+   private void spr_u2543__u232B_(int arg0, boolean arg1, boolean arg2, long arg3) throws IOException {
+      int var6 = 128;
+      if (this.spr_u2031_ != null) {
+         this.spr_u258E__u232C_(true);
+         this.spr_u2031_ = null;
+      }
 
-    private /* synthetic */ void cfr_renamed_11090(long arg0) throws IOException {
+      if (arg0 <= 15 && arg1) {
+         var6 |= arg0 << 2;
+         if (arg2) {
+            this.write(var6 | 3);
+         } else if (arg3 <= 255L) {
+            this.write(var6);
+            this.write((byte)((int)arg3));
+         } else if (arg3 <= 65535L) {
+            this.write(var6 | 1);
+            this.write((byte)((int)(arg3 >> 8)));
+            this.write((byte)((int)arg3));
+         } else {
+            this.write(var6 | 2);
+            this.write((byte)((int)(arg3 >> 24)));
+            this.write((byte)((int)(arg3 >> 16)));
+            this.write((byte)((int)(arg3 >> 8)));
+            this.write((byte)((int)arg3));
+         }
+      } else {
+         var6 |= 64 | arg0;
+         this.write(var6);
+         if (arg2) {
+            this.spr_u2020_ = 0;
+         } else {
+            this.spr_u2506__u232C_(arg3);
+         }
+      }
+   }
+
+   private void spr_u258E__u232C_(boolean arg0) throws IOException {
+      sprjah var10000;
+      if (arg0) {
+         var10000 = this;
+         this.spr_u2506__u232C_((long)this.spr_u2020_);
+         this.spr_u2019_.write(this.spr_u2031_, 0, this.spr_u2020_);
+      } else {
+         var10000 = this;
+         this.spr_u2019_.write(224 | this.spr_u201C_);
+         this.spr_u2019_.write(this.spr_u2031_, 0, this.spr_u2018_);
+      }
+
+      var10000.spr_u2020_ = 0;
+   }
+
+   private /* synthetic */ void spr_u2506__u232C_(long arg0) throws IOException {
         if (arg0 < 192L) {
-            this.cfr_renamed_152.write((byte)arg0);
+            this.spr_u2019_.write((byte)arg0);
             return;
         }
         if (arg0 <= 8383L) {
             sprjah sprjah2 = this;
-            sprjah2.cfr_renamed_152.write((byte)(((arg0 -= 192L) >> 8 & 0xFFL) + 192L));
-            sprjah2.cfr_renamed_152.write((byte)arg0);
+            sprjah2.spr_u2019_.write((byte)(((arg0 -= 192L) >> 8 & 0xFFL) + 192L));
+            sprjah2.spr_u2019_.write((byte)arg0);
             return;
         }
         sprjah sprjah3 = this;
-        sprjah3.cfr_renamed_152.write(255);
-        sprjah3.cfr_renamed_152.write((byte)(arg0 >> 24));
-        sprjah3.cfr_renamed_152.write((byte)(arg0 >> 16));
-        sprjah3.cfr_renamed_152.write((byte)(arg0 >> 8));
-        sprjah3.cfr_renamed_152.write((byte)arg0);
+        sprjah3.spr_u2019_.write(255);
+        sprjah3.spr_u2019_.write((byte)(arg0 >> 24));
+        sprjah3.spr_u2019_.write((byte)(arg0 >> 16));
+        sprjah3.spr_u2019_.write((byte)(arg0 >> 8));
+        sprjah3.spr_u2019_.write((byte)arg0);
     }
-}
 
+   private void spr_u2550__u232C_(byte arg0) throws java.io.IOException {
+      int recoveredValue0 = this.spr_u2020_;
+      int recoveredValue1 = this.spr_u2018_;
+      if (recoveredValue0 != recoveredValue1) {
+         byte[] recoveredValue2 = this.spr_u2031_;
+         int recoveredValue3 = this.spr_u2020_;
+         int recoveredValue4 = (recoveredValue3 + 1);
+         this.spr_u2020_ = recoveredValue4;
+         recoveredValue2[recoveredValue3] = arg0;
+         return;
+      } else {
+         this.spr_u258E__u232C_((boolean)(((0 & 1) != 0)));
+         byte[] recoveredValue5 = this.spr_u2031_;
+         int recoveredValue6 = this.spr_u2020_;
+         int recoveredValue7 = (recoveredValue6 + 1);
+         this.spr_u2020_ = recoveredValue7;
+         recoveredValue5[recoveredValue6] = arg0;
+         return;
+      }
+   }
+
+   private void spr_u2551__u232B_(byte[] arg0, int arg1, int arg2) throws java.io.IOException {
+      int recoveredValue0 = ((com.spire.presentation.packages.sprjah)(this)).spr_u2020_;
+      int recoveredValue1 = ((com.spire.presentation.packages.sprjah)(this)).spr_u2018_;
+      if (recoveredValue0 != recoveredValue1) {
+         int recoveredValue2 = ((com.spire.presentation.packages.sprjah)(this)).spr_u2018_;
+         int recoveredValue3 = ((com.spire.presentation.packages.sprjah)(this)).spr_u2020_;
+         int recoveredValue4 = (recoveredValue2 - recoveredValue3);
+         if (arg2 > recoveredValue4) {
+            byte[] recoveredValue5 = ((com.spire.presentation.packages.sprjah)(this)).spr_u2031_;
+            int recoveredValue6 = ((com.spire.presentation.packages.sprjah)(this)).spr_u2020_;
+            int recoveredValue7 = ((com.spire.presentation.packages.sprjah)(this)).spr_u2018_;
+            int recoveredValue8 = ((com.spire.presentation.packages.sprjah)(this)).spr_u2020_;
+            int recoveredValue9 = (recoveredValue7 - recoveredValue8);
+            java.lang.System.arraycopy((java.lang.Object)(arg0), (int)(arg1), (java.lang.Object)(recoveredValue5), (int)(recoveredValue6), (int)(recoveredValue9));
+            int recoveredValue10 = ((com.spire.presentation.packages.sprjah)(this)).spr_u2018_;
+            int recoveredValue11 = ((com.spire.presentation.packages.sprjah)(this)).spr_u2020_;
+            int recoveredValue12 = (recoveredValue10 - recoveredValue11);
+            int recoveredValue13 = (arg1 + recoveredValue12);
+            int recoveredValue14 = recoveredValue13;
+            int recoveredValue15 = ((com.spire.presentation.packages.sprjah)(this)).spr_u2018_;
+            int recoveredValue16 = ((com.spire.presentation.packages.sprjah)(this)).spr_u2020_;
+            int recoveredValue17 = (recoveredValue15 - recoveredValue16);
+            int recoveredValue18 = (arg2 - recoveredValue17);
+            int recoveredValue19 = recoveredValue18;
+            this.spr_u258E__u232C_((boolean)(((0 & 1) != 0)));
+            int recoveredValue20 = (int)(recoveredValue14);
+            int recoveredValue21 = (int)(recoveredValue19);
+            int recoveredValue22 = (int)(recoveredValue18);
+            looprecoveredValue23: while (true) {
+               int recoveredValue24 = ((com.spire.presentation.packages.sprjah)(this)).spr_u2018_;
+               if (recoveredValue22 <= recoveredValue24) {
+                  byte[] recoveredValue25 = ((com.spire.presentation.packages.sprjah)(this)).spr_u2031_;
+                  java.lang.System.arraycopy((java.lang.Object)(arg0), (int)(recoveredValue20), (java.lang.Object)(recoveredValue25), (int)(0), (int)(recoveredValue21));
+                  int recoveredValue26 = ((com.spire.presentation.packages.sprjah)(this)).spr_u2020_;
+                  int recoveredValue27 = (recoveredValue26 + recoveredValue21);
+                  ((com.spire.presentation.packages.sprjah)(this)).spr_u2020_ = recoveredValue27;
+                  return;
+               } else {
+                  byte[] recoveredValue28 = ((com.spire.presentation.packages.sprjah)(this)).spr_u2031_;
+                  int recoveredValue29 = ((com.spire.presentation.packages.sprjah)(this)).spr_u2018_;
+                  java.lang.System.arraycopy((java.lang.Object)(arg0), (int)(recoveredValue20), (java.lang.Object)(recoveredValue28), (int)(0), (int)(recoveredValue29));
+                  int recoveredValue30 = ((com.spire.presentation.packages.sprjah)(this)).spr_u2018_;
+                  int recoveredValue31 = (recoveredValue20 + recoveredValue30);
+                  int recoveredValue32 = recoveredValue31;
+                  int recoveredValue33 = ((com.spire.presentation.packages.sprjah)(this)).spr_u2018_;
+                  int recoveredValue34 = (recoveredValue21 - recoveredValue33);
+                  int recoveredValue35 = recoveredValue34;
+                  this.spr_u258E__u232C_((boolean)(((0 & 1) != 0)));
+                  int recoveredValue36 = (int)(recoveredValue32);
+                  int recoveredValue37 = (int)(recoveredValue35);
+                  int recoveredValue38 = (int)(recoveredValue35);
+                  recoveredValue20 = recoveredValue36;
+                  recoveredValue21 = recoveredValue37;
+                  recoveredValue22 = recoveredValue38;
+                  continue looprecoveredValue23;
+               }
+            }
+         } else {
+            byte[] recoveredValue39 = ((com.spire.presentation.packages.sprjah)(this)).spr_u2031_;
+            int recoveredValue40 = ((com.spire.presentation.packages.sprjah)(this)).spr_u2020_;
+            java.lang.System.arraycopy((java.lang.Object)(arg0), (int)(arg1), (java.lang.Object)(recoveredValue39), (int)(recoveredValue40), (int)(arg2));
+            int recoveredValue41 = ((com.spire.presentation.packages.sprjah)(this)).spr_u2020_;
+            int recoveredValue42 = (recoveredValue41 + arg2);
+            ((com.spire.presentation.packages.sprjah)(this)).spr_u2020_ = recoveredValue42;
+            return;
+         }
+      } else {
+         this.spr_u258E__u232C_((boolean)(((0 & 1) != 0)));
+         int recoveredValue43 = ((com.spire.presentation.packages.sprjah)(this)).spr_u2018_;
+         int recoveredValue44 = ((com.spire.presentation.packages.sprjah)(this)).spr_u2020_;
+         int recoveredValue45 = (recoveredValue43 - recoveredValue44);
+         if (arg2 > recoveredValue45) {
+            byte[] recoveredValue46 = ((com.spire.presentation.packages.sprjah)(this)).spr_u2031_;
+            int recoveredValue47 = ((com.spire.presentation.packages.sprjah)(this)).spr_u2020_;
+            int recoveredValue48 = ((com.spire.presentation.packages.sprjah)(this)).spr_u2018_;
+            int recoveredValue49 = ((com.spire.presentation.packages.sprjah)(this)).spr_u2020_;
+            int recoveredValue50 = (recoveredValue48 - recoveredValue49);
+            java.lang.System.arraycopy((java.lang.Object)(arg0), (int)(arg1), (java.lang.Object)(recoveredValue46), (int)(recoveredValue47), (int)(recoveredValue50));
+            int recoveredValue51 = ((com.spire.presentation.packages.sprjah)(this)).spr_u2018_;
+            int recoveredValue52 = ((com.spire.presentation.packages.sprjah)(this)).spr_u2020_;
+            int recoveredValue53 = (recoveredValue51 - recoveredValue52);
+            int recoveredValue54 = (arg1 + recoveredValue53);
+            int recoveredValue55 = recoveredValue54;
+            int recoveredValue56 = ((com.spire.presentation.packages.sprjah)(this)).spr_u2018_;
+            int recoveredValue57 = ((com.spire.presentation.packages.sprjah)(this)).spr_u2020_;
+            int recoveredValue58 = (recoveredValue56 - recoveredValue57);
+            int recoveredValue59 = (arg2 - recoveredValue58);
+            int recoveredValue60 = recoveredValue59;
+            this.spr_u258E__u232C_((boolean)(((0 & 1) != 0)));
+            int recoveredValue61 = (int)(recoveredValue55);
+            int recoveredValue62 = (int)(recoveredValue60);
+            int recoveredValue63 = (int)(recoveredValue59);
+            looprecoveredValue64: while (true) {
+               int recoveredValue65 = ((com.spire.presentation.packages.sprjah)(this)).spr_u2018_;
+               if (recoveredValue63 <= recoveredValue65) {
+                  byte[] recoveredValue66 = ((com.spire.presentation.packages.sprjah)(this)).spr_u2031_;
+                  java.lang.System.arraycopy((java.lang.Object)(arg0), (int)(recoveredValue61), (java.lang.Object)(recoveredValue66), (int)(0), (int)(recoveredValue62));
+                  int recoveredValue67 = ((com.spire.presentation.packages.sprjah)(this)).spr_u2020_;
+                  int recoveredValue68 = (recoveredValue67 + recoveredValue62);
+                  ((com.spire.presentation.packages.sprjah)(this)).spr_u2020_ = recoveredValue68;
+                  return;
+               } else {
+                  byte[] recoveredValue69 = ((com.spire.presentation.packages.sprjah)(this)).spr_u2031_;
+                  int recoveredValue70 = ((com.spire.presentation.packages.sprjah)(this)).spr_u2018_;
+                  java.lang.System.arraycopy((java.lang.Object)(arg0), (int)(recoveredValue61), (java.lang.Object)(recoveredValue69), (int)(0), (int)(recoveredValue70));
+                  int recoveredValue71 = ((com.spire.presentation.packages.sprjah)(this)).spr_u2018_;
+                  int recoveredValue72 = (recoveredValue61 + recoveredValue71);
+                  int recoveredValue73 = recoveredValue72;
+                  int recoveredValue74 = ((com.spire.presentation.packages.sprjah)(this)).spr_u2018_;
+                  int recoveredValue75 = (recoveredValue62 - recoveredValue74);
+                  int recoveredValue76 = recoveredValue75;
+                  this.spr_u258E__u232C_((boolean)(((0 & 1) != 0)));
+                  int recoveredValue77 = (int)(recoveredValue73);
+                  int recoveredValue78 = (int)(recoveredValue76);
+                  int recoveredValue79 = (int)(recoveredValue76);
+                  recoveredValue61 = recoveredValue77;
+                  recoveredValue62 = recoveredValue78;
+                  recoveredValue63 = recoveredValue79;
+                  continue looprecoveredValue64;
+               }
+            }
+         } else {
+            byte[] recoveredValue80 = ((com.spire.presentation.packages.sprjah)(this)).spr_u2031_;
+            int recoveredValue81 = ((com.spire.presentation.packages.sprjah)(this)).spr_u2020_;
+            java.lang.System.arraycopy((java.lang.Object)(arg0), (int)(arg1), (java.lang.Object)(recoveredValue80), (int)(recoveredValue81), (int)(arg2));
+            int recoveredValue82 = ((com.spire.presentation.packages.sprjah)(this)).spr_u2020_;
+            int recoveredValue83 = (recoveredValue82 + arg2);
+            ((com.spire.presentation.packages.sprjah)(this)).spr_u2020_ = recoveredValue83;
+            return;
+         }
+      }
+   }
+}

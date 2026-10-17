@@ -1,52 +1,58 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprnje;
-
 public class sprgad {
-    private final sprnje cfr_renamed_4;
+   private final sprnje spr_u2031_;
 
-    public int hashCode() {
-        return this.cfr_renamed_4.hashCode();
-    }
+   @Override
+   public int hashCode() {
+      return this.spr_u2031_.hashCode();
+   }
 
-    public sprnje cfr_renamed_568() {
-        return this.cfr_renamed_4;
-    }
+   public sprnje spr_u2509__u201D_/* $VF was: spr┉” */() {
+      return this.spr_u2031_;
+   }
 
-    public sprgad(sprnje sprnje2) {
-        this.cfr_renamed_4 = sprnje2;
-    }
+   public sprgad(sprnje sprnje) {
+      this.spr_u2031_ = sprnje;
+   }
 
-    public boolean equals(Object arg0) {
-        if (arg0 == this) {
-            return true;
-        }
-        if (arg0 instanceof sprgad) {
-            return this.cfr_renamed_4.equals(((sprgad)arg0).cfr_renamed_4);
-        }
-        return false;
-    }
+   @Override
+   public boolean equals(Object object) {
+      if (object == this) {
+         return true;
+      } else {
+         return object instanceof sprgad ? this.spr_u2031_.equals(((sprgad)object).spr_u2031_) : false;
+      }
+   }
 
-    public static String cfr_renamed_9(String s) {
-        int n = s.length();
-        int n2 = n - 1;
-        char[] cArray = new char[n];
-        int n3 = (3 ^ 5) << 4 ^ 5 << 1;
-        int cfr_ignored_0 = (2 ^ 5) << 4 ^ (3 ^ 5) << 1;
-        int n4 = n2;
-        int n5 = (3 ^ 5) << 3 ^ 2;
-        while (n4 >= 0) {
-            int n6 = n2--;
-            cArray[n6] = (char)(s.charAt(n6) ^ n5);
-            if (n2 < 0) break;
-            int n7 = n2--;
-            cArray[n7] = (char)(s.charAt(n7) ^ n3);
-            n4 = n2;
-        }
-        return new String(cArray);
-    }
+   public static String spr_u2156__u201C_/* $VF was: spr⅖“ */(String s) {
+      int j1 = (2 ^ 5) << 4 ^ (3 ^ 5) << 1;
+      int k1 = (3 ^ 5) << 3 ^ 2;
+      int l1 = (3 ^ 5) << 4 ^ 5 << 1;
+      int i2 = s.length();
+      char[] achar1 = new char[i2];
+      boolean flag = true;
+      int j;
+      int l = j = i2 - 1;
+      char[] achar = achar1;
+      int k = l1;
+      j1 = l;
+      int i = k1;
+
+      while (j1 >= 0) {
+         k1 = j;
+         int i1 = s.charAt(j);
+         j--;
+         achar[k1] = (char)(i1 ^ i);
+         if (j < 0) {
+            break;
+         }
+
+         i1 = j--;
+         achar[i1] = (char)(s.charAt(i1) ^ k);
+         j1 = j;
+      }
+
+      return new String(achar);
+   }
 }
-

@@ -1,97 +1,73 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprcgf;
-import com.spire.presentation.packages.sprfpf;
-import com.spire.presentation.packages.sprjbf;
-import com.spire.presentation.packages.sprlem;
-import com.spire.presentation.packages.sprmof;
-import com.spire.presentation.packages.sprnil;
-import com.spire.presentation.packages.sprocl;
-import com.spire.presentation.packages.sprohl;
-import com.spire.presentation.packages.sprpof;
-import com.spire.presentation.packages.sprrxe;
-import com.spire.presentation.packages.sprsil;
-import com.spire.presentation.packages.sprvif;
-import com.spire.presentation.packages.sprvjf;
-import com.spire.presentation.packages.sprwr;
-import com.spire.presentation.packages.sprxwy;
-import com.spire.presentation.packages.sprybl;
-import com.spire.presentation.packages.sprzif;
 import java.security.InvalidAlgorithmParameterException;
 import java.security.KeyPair;
 import java.security.KeyPairGenerator;
 import java.security.SecureRandom;
 import java.security.spec.AlgorithmParameterSpec;
 
-public class sprucf
-extends KeyPairGenerator {
-    private SecureRandom cfr_renamed_0;
-    private sprlem cfr_renamed_1;
-    private boolean cfr_renamed_2;
-    private sprzif cfr_renamed_3;
-    private sprmof cfr_renamed_4;
+public class sprucf extends KeyPairGenerator {
+   private SecureRandom spr_u2020_;
+   private sprlem spr_u2026_;
+   private boolean spr_u203C_;
+   private sprzif spr_u201D_;
+   private sprmof spr_u2031_ = new sprmof();
 
-    @Override
-    public void initialize(int arg0, SecureRandom arg1) {
-        throw new IllegalArgumentException(sprfpf.cfr_renamed_9("v1fbB.d-q+w*n\u0012b0b/f6f0P2f!"));
-    }
+   @Override
+   public void initialize(int i, SecureRandom securerandom) {
+      throw new IllegalArgumentException(sprfpf.spr_u2156__u201C_/* $VF was: spr⅖“ */("v1fbB.d-q+w*n\u0012b0b/f6f0P2f!"));
+   }
 
-    public sprucf() {
-        sprucf sprucf2 = this;
-        super(sprxwy.cfr_renamed_9("n\u0007e\u0019{\u001e"));
-        sprucf sprucf3 = this;
-        sprucf2.cfr_renamed_4 = new sprmof();
-        sprucf2.cfr_renamed_0 = sprybl.cfr_renamed_2794();
-        sprucf2.cfr_renamed_2 = false;
-    }
+   public sprucf() {
+      super(sprxwy.spr_u2156__u201C_/* $VF was: spr⅖“ */("n\u0007e\u0019{\u001e"));
+      this.spr_u2020_ = sprybl.spr_u21C6__uFEFF__u2014_/* $VF was: spr⇆﻿— */();
+      this.spr_u203C_ = false;
+   }
 
-    @Override
-    public KeyPair generateKeyPair() {
-        if (!this.cfr_renamed_2) {
-            sprucf sprucf2 = this;
-            this.cfr_renamed_3 = new sprzif(new sprvjf(10, 20, new sprocl()), this.cfr_renamed_0);
-            this.cfr_renamed_4.cfr_renamed_5536(this.cfr_renamed_3);
-            this.cfr_renamed_2 = true;
-        }
-        sprsil sprsil2 = this.cfr_renamed_4.cfr_renamed_1223();
-        sprvif sprvif2 = (sprvif)sprsil2.cfr_renamed_1224();
-        sprpof sprpof2 = (sprpof)sprsil2.cfr_renamed_1225();
-        return new KeyPair(new sprrxe(this.cfr_renamed_1, sprvif2), new sprjbf(this.cfr_renamed_1, sprpof2));
-    }
+   @Override
+   public KeyPair generateKeyPair() {
+      if (!this.spr_u203C_) {
+         this.spr_u201D_ = new sprzif(new sprvjf(10, 20, new sprocl()), this.spr_u2020_);
+         this.spr_u2031_.spr_u253A_/* $VF was: spr┺ */(this.spr_u201D_);
+         this.spr_u203C_ = true;
+      }
 
-    @Override
-    public void initialize(AlgorithmParameterSpec arg0, SecureRandom arg1) throws InvalidAlgorithmParameterException {
-        sprucf sprucf2;
-        if (!(arg0 instanceof sprcgf)) {
-            throw new InvalidAlgorithmParameterException(sprfpf.cfr_renamed_9("s#q#n'w'qbl i'`6#,l6###\u001aN\u0011P\u000fW\u0012b0b/f6f0P2f!"));
-        }
-        sprcgf sprcgf2 = (sprcgf)arg0;
-        if (sprcgf2.cfr_renamed_3234().equals("SHA256")) {
-            sprucf sprucf3 = this;
-            sprucf3.cfr_renamed_1 = sprwr.cfr_renamed_1226;
-            sprucf2 = this;
-            sprucf3.cfr_renamed_3 = new sprzif(new sprvjf(sprcgf2.cfr_renamed_1452(), sprcgf2.cfr_renamed_1134(), new sprohl()), arg1);
-        } else if (sprcgf2.cfr_renamed_3234().equals("SHA512")) {
-            sprucf2 = this;
-            this.cfr_renamed_1 = sprwr.cfr_renamed_272;
-            this.cfr_renamed_3 = new sprzif(new sprvjf(sprcgf2.cfr_renamed_1452(), sprcgf2.cfr_renamed_1134(), new sprocl()), arg1);
-        } else if (sprcgf2.cfr_renamed_3234().equals("SHAKE128")) {
-            sprucf2 = this;
-            this.cfr_renamed_1 = sprwr.cfr_renamed_1;
-            this.cfr_renamed_3 = new sprzif(new sprvjf(sprcgf2.cfr_renamed_1452(), sprcgf2.cfr_renamed_1134(), new sprnil(128)), arg1);
-        } else {
-            if (sprcgf2.cfr_renamed_3234().equals("SHAKE256")) {
-                sprucf sprucf4 = this;
-                sprucf4.cfr_renamed_1 = sprwr.spr\ufe34;
-                sprucf4.cfr_renamed_3 = new sprzif(new sprvjf(sprcgf2.cfr_renamed_1452(), sprcgf2.cfr_renamed_1134(), new sprnil(256)), arg1);
-            }
-            sprucf2 = this;
-        }
-        sprucf2.cfr_renamed_4.cfr_renamed_5536(this.cfr_renamed_3);
-        this.cfr_renamed_2 = true;
-    }
+      sprsil sprsil;
+      sprvif sprvif = (sprvif)(sprsil = this.spr_u2031_.spr_u2503_/* $VF was: spr┃ */()).spr_u2155_/* $VF was: spr⅕ */();
+      sprpof sprpof = (sprpof)sprsil.spr_u252B_/* $VF was: spr┫ */();
+      return new KeyPair(new sprrxe(this.spr_u2026_, sprvif), new sprjbf(this.spr_u2026_, sprpof));
+   }
+
+   @Override
+   public void initialize(AlgorithmParameterSpec algorithmparameterspec, SecureRandom securerandom) throws InvalidAlgorithmParameterException {
+      if (!(algorithmparameterspec instanceof sprcgf)) {
+         throw new InvalidAlgorithmParameterException(sprfpf.spr_u2156__u201C_/* $VF was: spr⅖“ */("s#q#n'w'qbl i'`6#,l6###\u001aN\u0011P\u000fW\u0012b0b/f6f0P2f!"));
+      }
+
+      sprcgf sprcgf;
+      sprucf sprucf;
+      if ((sprcgf = (sprcgf)algorithmparameterspec).spr_u2579__uFEFF__u2014_/* $VF was: spr╹﻿— */().equals("SHA256")) {
+         this.spr_u2026_ = sprwr.spr_u233B_;
+         sprucf = this;
+         this.spr_u201D_ = new sprzif(new sprvjf(sprcgf.spr_u2525__uFEFF__u2014_/* $VF was: spr┥﻿— */(), sprcgf.spr_u322E__u20DE__uFEFF__u2014_/* $VF was: spr㈮⃞﻿— */(), new sprohl()), securerandom);
+      } else if (sprcgf.spr_u2579__uFEFF__u2014_/* $VF was: spr╹﻿— */().equals("SHA512")) {
+         sprucf = this;
+         this.spr_u2026_ = sprwr.spr_u2013_;
+         this.spr_u201D_ = new sprzif(new sprvjf(sprcgf.spr_u2525__uFEFF__u2014_/* $VF was: spr┥﻿— */(), sprcgf.spr_u322E__u20DE__uFEFF__u2014_/* $VF was: spr㈮⃞﻿— */(), new sprocl()), securerandom);
+      } else if (sprcgf.spr_u2579__uFEFF__u2014_/* $VF was: spr╹﻿— */().equals("SHAKE128")) {
+         sprucf = this;
+         this.spr_u2026_ = sprwr.spr_u2026_;
+         this.spr_u201D_ = new sprzif(new sprvjf(sprcgf.spr_u2525__uFEFF__u2014_/* $VF was: spr┥﻿— */(), sprcgf.spr_u322E__u20DE__uFEFF__u2014_/* $VF was: spr㈮⃞﻿— */(), new sprnil(128)), securerandom);
+      } else {
+         if (sprcgf.spr_u2579__uFEFF__u2014_/* $VF was: spr╹﻿— */().equals("SHAKE256")) {
+            this.spr_u2026_ = sprwr.spr_uFE34_;
+            this.spr_u201D_ = new sprzif(new sprvjf(sprcgf.spr_u2525__uFEFF__u2014_/* $VF was: spr┥﻿— */(), sprcgf.spr_u322E__u20DE__uFEFF__u2014_/* $VF was: spr㈮⃞﻿— */(), new sprnil(256)), securerandom);
+         }
+
+         sprucf = this;
+      }
+
+      sprucf.spr_u2031_.spr_u253A_/* $VF was: spr┺ */(this.spr_u201D_);
+      this.spr_u203C_ = true;
+   }
 }
-

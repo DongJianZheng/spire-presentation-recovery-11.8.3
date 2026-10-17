@@ -1,49 +1,23 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprih;
-import com.spire.presentation.packages.sprlze;
-import com.spire.presentation.packages.sprowe;
-import com.spire.presentation.packages.sprqdf;
-import com.spire.presentation.packages.sprssa;
-import com.spire.presentation.packages.sprtff;
-import com.spire.presentation.packages.sprvze;
-import com.spire.presentation.packages.sprxrc;
+public class sprvuf implements sprih {
+   public static final sprvuf spr_u2018_ = new sprvuf(sprssa.spr_u2156__u201C_/* $VF was: spr⅖“ */("44(520)tjylxhq"), new sprowe());
+   public static final sprvuf spr_u2020_ = new sprvuf(sprxrc.spr_u2156__u201C_/* $VF was: spr⅖“ */("Q@MAWDL\u0006\u000f\u0000\u0007\u0002\b\u0003"), new sprvze());
+   public static final sprvuf spr_u2026_ = new sprvuf(sprssa.spr_u2156__u201C_/* $VF was: spr⅖“ */("44(520)rjtbujy"), new sprqdf());
+   private final String spr_u203C_;
+   public final sprtff spr_u201D_;
+   public static final sprvuf spr_u2031_ = new sprvuf(sprxrc.spr_u2156__u201C_/* $VF was: spr⅖“ */("ZKFJ\\MGL\u0003\u000f\u0005"), new sprlze());
 
-public class sprvuf
-implements sprih {
-    public static final sprvuf cfr_renamed_91;
-    public static final sprvuf cfr_renamed_0;
-    public static final sprvuf cfr_renamed_1;
-    private final String cfr_renamed_2;
-    public final sprtff cfr_renamed_3;
-    public static final sprvuf cfr_renamed_4;
+   public String spr_u232D__uFEFF__u2014_/* $VF was: spr⌭﻿— */() {
+      return this.spr_u203C_;
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    private /* synthetic */ sprvuf(String string, sprtff sprtff2) {
-        void arg0;
-        sprvuf sprvuf2 = this;
-        sprvuf2.cfr_renamed_2 = arg0;
-        sprvuf2.cfr_renamed_3 = sprtff2;
-    }
+   public int spr_u244A__u2243_/* $VF was: spr⑊≃ */() {
+      return this.spr_u201D_.spr_u215A__u222D_/* $VF was: spr⅚∭ */() * 8;
+   }
 
-    public String cfr_renamed_313() {
-        return this.cfr_renamed_2;
-    }
-
-    static {
-        cfr_renamed_1 = new sprvuf(sprssa.cfr_renamed_9("44(520)rjtbujy"), new sprqdf());
-        cfr_renamed_0 = new sprvuf(sprxrc.cfr_renamed_9("Q@MAWDL\u0006\u000f\u0000\u0007\u0002\b\u0003"), new sprvze());
-        cfr_renamed_91 = new sprvuf(sprssa.cfr_renamed_9("44(520)tjylxhq"), new sprowe());
-        cfr_renamed_4 = new sprvuf(sprxrc.cfr_renamed_9("ZKFJ\\MGL\u0003\u000f\u0005"), new sprlze());
-    }
-
-    public int cfr_renamed_6092() {
-        return this.cfr_renamed_3.cfr_renamed_5437() * 8;
-    }
+   private sprvuf(String name, sprtff parameters) {
+      this.spr_u203C_ = name;
+      this.spr_u201D_ = parameters;
+   }
 }
-

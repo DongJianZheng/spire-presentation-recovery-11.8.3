@@ -1,39 +1,30 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprgrn;
-import com.spire.presentation.packages.sprtea;
-import com.spire.presentation.packages.sprvq;
-
 @sprtea
-public class sprzrn
-implements sprvq {
-    private int cfr_renamed_3;
-    private sprvq cfr_renamed_4;
+public class sprzrn implements sprvq {
+   private int spr_u201D_;
+   private sprvq spr_u2031_;
 
-    @Override
-    public sprvq cfr_renamed_13936() {
-        return this.cfr_renamed_4;
-    }
+   @Override
+   public sprvq spr_u253F__u00AC_/* $VF was: spr┿¬ */() {
+      return this.spr_u2031_;
+   }
 
-    @Override
-    public void cfr_renamed_13928(sprgrn arg0) {
-        arg0.cfr_renamed_13923(this);
-    }
+   @Override
+   public void spr_u2547__u00AC_/* $VF was: spr╇¬ */(sprgrn sprgrn) {
+      sprgrn.spr_u258F__u250C_/* $VF was: spr▏┌ */(this);
+   }
 
-    public sprzrn(int n) {
-        this.cfr_renamed_3 = n;
-    }
+   public sprzrn(int i) {
+      this.spr_u201D_ = i;
+   }
 
-    @Override
-    public void cfr_renamed_13934(sprvq arg0) {
-        this.cfr_renamed_4 = arg0;
-    }
+   @Override
+   public void spr_u2103__u00AC_/* $VF was: spr℃¬ */(sprvq sprvq) {
+      this.spr_u2031_ = sprvq;
+   }
 
-    public int cfr_renamed_13938() {
-        return this.cfr_renamed_3;
-    }
+   public int spr_u2103__u2508_/* $VF was: spr℃┈ */() {
+      return this.spr_u201D_;
+   }
 }
-

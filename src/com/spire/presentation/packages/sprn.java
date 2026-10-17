@@ -1,18 +1,12 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprnsd;
-import com.spire.presentation.packages.sprvte;
 import java.util.Map;
 
 public interface sprn {
-    public static final String cfr_renamed_1 = "digest";
-    public static final String cfr_renamed_2 = "digestAlgID";
-    public static final String cfr_renamed_3 = "contentType";
-    public static final String cfr_renamed_4 = "encryptedDigest";
+   String spr_u2026_ = "digest";
+   String spr_u203C_ = "digestAlgID";
+   String spr_u201D_ = "contentType";
+   String spr_u2031_ = "encryptedDigest";
 
-    public sprvte cfr_renamed_134(Map var1) throws sprnsd;
+   sprvte spr_u2242_/* $VF was: spr≂ */(Map map) throws sprnsd;
 }
-

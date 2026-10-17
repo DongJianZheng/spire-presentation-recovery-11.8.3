@@ -1,55 +1,39 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.spraa;
-import com.spire.presentation.packages.sprai;
-import com.spire.presentation.packages.sprcyd;
-import com.spire.presentation.packages.sprfya;
-import com.spire.presentation.packages.sprga;
-import com.spire.presentation.packages.sprije;
-import com.spire.presentation.packages.sprja;
-import com.spire.presentation.packages.sprka;
-import com.spire.presentation.packages.sprpa;
-
 public class sprfsd {
-    private sprja cfr_renamed_1;
-    private spraa cfr_renamed_2;
-    private sprai cfr_renamed_3;
-    private sprka cfr_renamed_4;
+   private sprja spr_u2026_;
+   private spraa spr_u203C_;
+   private sprai spr_u201D_;
+   private sprka spr_u2031_;
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprfsd(sprai sprai2, sprka sprka2, sprja sprja2, spraa spraa2) {
-        void arg2;
-        void arg1;
-        void arg0;
-        sprfsd sprfsd2 = this;
-        sprfsd sprfsd3 = this;
-        sprfsd3.cfr_renamed_3 = arg0;
-        sprfsd3.cfr_renamed_4 = arg1;
-        sprfsd2.cfr_renamed_1 = arg2;
-        sprfsd2.cfr_renamed_2 = spraa2;
-    }
+   public sprfsd(sprai sprai, sprka sprka, sprja sprja, spraa spraa) {
+      this.spr_u201D_ = sprai;
+      this.spr_u2031_ = sprka;
+      this.spr_u2026_ = sprja;
+      this.spr_u203C_ = spraa;
+   }
 
-    public boolean cfr_renamed_613() {
-        return this.cfr_renamed_1.cfr_renamed_613();
-    }
+   public boolean spr_u251E_/* $VF was: spr┞ */() {
+      return this.spr_u2026_.spr_u251E_/* $VF was: spr┞ */();
+   }
 
-    public sprga cfr_renamed_3952(sprije arg0, sprije arg1) throws sprfya {
-        sprfsd sprfsd2 = this;
-        String string = sprfsd2.cfr_renamed_3.cfr_renamed_3953(arg1, arg0);
-        return sprfsd2.cfr_renamed_1.cfr_renamed_578(this.cfr_renamed_4.cfr_renamed_1494(string));
-    }
+      public com.spire.presentation.packages.sprga spr_u2587__u21A1_(com.spire.presentation.packages.sprije arg0, com.spire.presentation.packages.sprije arg1) throws com.spire.presentation.packages.sprfya {
+      com.spire.presentation.packages.sprai recoveredValue0 = ((com.spire.presentation.packages.sprfsd)(this)).spr_u201D_;
+      java.lang.String recoveredValue1 = ((com.spire.presentation.packages.sprai)(recoveredValue0)).spr_u2531__uFEFF__u2014_((com.spire.presentation.packages.sprije)(arg1), (com.spire.presentation.packages.sprije)(arg0));
+      java.lang.String recoveredValue2 = recoveredValue1;
+      com.spire.presentation.packages.sprja recoveredValue3 = ((com.spire.presentation.packages.sprfsd)(this)).spr_u2026_;
+      com.spire.presentation.packages.sprka recoveredValue4 = ((com.spire.presentation.packages.sprfsd)(this)).spr_u2031_;
+      com.spire.presentation.packages.sprije recoveredValue5 = ((com.spire.presentation.packages.sprka)(recoveredValue4)).spr_u2524_((java.lang.String)(recoveredValue2));
+      com.spire.presentation.packages.sprga recoveredValue6 = ((com.spire.presentation.packages.sprja)(recoveredValue3)).spr_u2446_((com.spire.presentation.packages.sprije)(recoveredValue5));
+      return (com.spire.presentation.packages.sprga)(recoveredValue6);
+   }
 
-    public sprpa cfr_renamed_628(sprije arg0) throws sprfya {
-        return this.cfr_renamed_2.cfr_renamed_578(arg0);
-    }
 
-    public sprcyd cfr_renamed_614() {
-        return this.cfr_renamed_1.cfr_renamed_614();
-    }
+   public sprpa spr_u00A9__u21A0_/* $VF was: spr©↠ */(sprije sprije) throws sprfya {
+      return this.spr_u203C_.spr_u2446_/* $VF was: spr⑆ */(sprije);
+   }
+
+   public sprcyd spr_u2514_/* $VF was: spr└ */() {
+      return this.spr_u2026_.spr_u2514_/* $VF was: spr└ */();
+   }
 }
-

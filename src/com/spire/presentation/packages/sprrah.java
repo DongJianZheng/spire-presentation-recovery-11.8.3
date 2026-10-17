@@ -1,46 +1,49 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprcmf;
-import com.spire.presentation.packages.sprhdf;
-import com.spire.presentation.packages.sprqvg;
 import java.math.BigInteger;
 
-public class sprrah
-extends sprqvg {
-    public static final sprrah cfr_renamed_4 = new sprrah(BigInteger.ZERO);
+public class sprrah extends sprqvg {
+   public static final sprrah spr_u2031_ = new sprrah(BigInteger.ZERO);
 
-    public sprrah(BigInteger arg0) {
-        sprrah sprrah2 = this;
-        super(arg0);
-        sprrah2.cfr_renamed_8326();
-    }
+   
 
-    public void cfr_renamed_8326() {
-        switch (sprhdf.cfr_renamed_5225(this.cfr_renamed_97())) {
-            case 0: {
-                return;
-            }
-        }
-        throw new IllegalArgumentException(new StringBuilder().insert(0, sprcmf.cfr_renamed_9("T}KrQzY3X}H~Xa\\gT|S3KrQfX3")).append(this.cfr_renamed_97()).toString());
-    }
+   public void spr_u2122__u232D_/* $VF was: spr™⌭ */() {
+      switch (sprhdf.spr_u253C__u222C_/* $VF was: spr┼∬ */(this.spr_u2540_/* $VF was: spr╀ */())) {
+         case 0:
+            return;
+         default:
+            throw new IllegalArgumentException(
+               new StringBuilder().insert(0, sprcmf.spr_u2156__u201C_/* $VF was: spr⅖“ */("T}KrQzY3X}H~Xa\\gT|S3KrQfX3")).append(this.spr_u2540_/* $VF was: spr╀ */()).toString()
+            );
+      }
+   }
 
-    private /* synthetic */ sprrah(sprqvg arg0) {
-        sprrah sprrah2 = this;
-        super(arg0.cfr_renamed_97());
-        sprrah2.cfr_renamed_8326();
-    }
+   public static com.spire.presentation.packages.sprrah spr_u2531__u201C_(java.lang.Object arg0) {
+      boolean recoveredValue0 = (arg0 instanceof com.spire.presentation.packages.sprrah);
+      if ((recoveredValue0 ? 1 : 0) == 0) {
+         if (arg0 == null) {
+            return (com.spire.presentation.packages.sprrah)(null);
+         } else {
+            com.spire.presentation.packages.sprrah recoveredValue3 = new com.spire.presentation.packages.sprrah((com.spire.presentation.packages.sprqvg)((com.spire.presentation.packages.sprqvg.spr_u2531__u201C_((java.lang.Object)(arg0)))));
+            return (com.spire.presentation.packages.sprrah)(recoveredValue3);
+         }
+      } else {
+         com.spire.presentation.packages.sprrah recoveredValue4 = (com.spire.presentation.packages.sprrah)(arg0);
+         return (com.spire.presentation.packages.sprrah)(recoveredValue4);
+      }
+   }
 
-    public static sprrah cfr_renamed_23(Object arg0) {
-        if (arg0 instanceof sprrah) {
-            return (sprrah)arg0;
-        }
-        if (arg0 != null) {
-            return new sprrah(sprqvg.cfr_renamed_23(arg0));
-        }
-        return null;
-    }
+
+   public sprrah(java.math.BigInteger arg0) {
+      super((java.math.BigInteger)(arg0));
+      ((com.spire.presentation.packages.sprrah)(this)).spr_u2122__u232D_();
+      return;
+   }
+
+   private sprrah(com.spire.presentation.packages.sprqvg arg0) {
+      java.math.BigInteger recoveredValue0 = ((com.spire.presentation.packages.sprqvg)(arg0)).spr_u2540_();
+      super((java.math.BigInteger)(recoveredValue0));
+      ((com.spire.presentation.packages.sprrah)(this)).spr_u2122__u232D_();
+      return;
+   }
 }
-

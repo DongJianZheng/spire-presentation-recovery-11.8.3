@@ -1,42 +1,28 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.spraxg;
-import com.spire.presentation.packages.sprcyg;
-import com.spire.presentation.packages.spreug;
-import com.spire.presentation.packages.sprie;
-import com.spire.presentation.packages.sprjzg;
-import com.spire.presentation.packages.sprkhi;
-import com.spire.presentation.packages.sprrul;
-import com.spire.presentation.packages.sprxil;
 import java.security.Provider;
 
 public class sprztg {
-    private sprjzg cfr_renamed_3;
-    private sprcyg cfr_renamed_4;
+   private sprjzg spr_u201D_;
+   private sprcyg spr_u2031_ = new sprcyg(new sprrul());
 
-    public sprie cfr_renamed_7925(spraxg arg0) {
-        return new spreug(this.cfr_renamed_4, arg0);
-    }
+   public sprie spr_u2243__u232B_/* $VF was: spr≃⌫ */(spraxg spraxg) {
+      return new spreug(this.spr_u2031_, spraxg);
+   }
 
-    public sprztg cfr_renamed_1498(Provider arg0) {
-        this.cfr_renamed_4 = new sprcyg(new sprkhi(arg0));
-        this.cfr_renamed_3.cfr_renamed_1498(arg0);
-        return this;
-    }
+   public sprztg spr_u3180__u2042_/* $VF was: sprㆀ⁂ */(Provider provider) {
+      this.spr_u2031_ = new sprcyg(new sprkhi(provider));
+      this.spr_u201D_.spr_u3180__u2042_/* $VF was: sprㆀ⁂ */(provider);
+      return this;
+   }
 
-    public sprztg() {
-        sprztg sprztg2 = this;
-        this.cfr_renamed_4 = new sprcyg(new sprrul());
-        sprztg2.cfr_renamed_3 = new sprjzg();
-    }
+   public sprztg() {
+      this.spr_u201D_ = new sprjzg();
+   }
 
-    public sprztg cfr_renamed_1499(String arg0) {
-        this.cfr_renamed_4 = new sprcyg(new sprxil(arg0));
-        this.cfr_renamed_3.cfr_renamed_1499(arg0);
-        return this;
-    }
+   public sprztg spr_u253B__u2042_/* $VF was: spr┻⁂ */(String s) {
+      this.spr_u2031_ = new sprcyg(new sprxil(s));
+      this.spr_u201D_.spr_u253B__u2042_/* $VF was: spr┻⁂ */(s);
+      return this;
+   }
 }
-

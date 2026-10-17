@@ -1,61 +1,40 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprgl;
-import com.spire.presentation.packages.sprlqd;
-import com.spire.presentation.packages.sprql;
-import com.spire.presentation.packages.sprtzd;
-import com.spire.presentation.packages.sprvi;
-import com.spire.presentation.packages.sprzra;
 import java.io.ByteArrayInputStream;
 import java.io.IOException;
 import java.io.InputStream;
 import java.io.OutputStream;
 
-public class sprard
-implements sprql,
-sprvi {
-    private final byte[] cfr_renamed_3;
-    private final sprtzd cfr_renamed_4;
+public class sprard implements sprql, sprvi {
+   private final byte[] spr_u201D_;
+   private final sprtzd spr_u2031_;
 
-    @Override
-    public InputStream cfr_renamed_2920() {
-        return new ByteArrayInputStream(this.cfr_renamed_3);
-    }
+   @Override
+   public InputStream spr_u2530__uFEFF__u2014_/* $VF was: spr┰﻿— */() {
+      return new ByteArrayInputStream(this.spr_u201D_);
+   }
 
-    @Override
-    public void cfr_renamed_624(OutputStream arg0) throws IOException, sprlqd {
-        arg0.write(this.cfr_renamed_3);
-    }
+   @Override
+   public void spr_u21AE__uFEFF__u2014_/* $VF was: spr↮﻿— */(OutputStream outputstream) throws IOException, sprlqd {
+      outputstream.write(this.spr_u201D_);
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprard(byte[] byArray) {
-        this(new sprtzd(sprgl.cfr_renamed_152.cfr_renamed_19()), (byte[])arg0);
-        void arg0;
-    }
+   public sprard(byte[] abyte) {
+      this(new sprtzd(sprgl.spr_u2019_.spr_u2539__u2018_/* $VF was: spr┹‘ */()), abyte);
+   }
 
-    @Override
-    public sprtzd cfr_renamed_696() {
-        return this.cfr_renamed_4;
-    }
+   @Override
+   public sprtzd spr_u322C__u20DD__uFEFF__u2014_/* $VF was: spr㈬⃝﻿— */() {
+      return this.spr_u2031_;
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprard(sprtzd sprtzd2, byte[] byArray) {
-        void arg0;
-        sprard sprard2 = this;
-        sprard2.cfr_renamed_4 = arg0;
-        sprard2.cfr_renamed_3 = byArray;
-    }
+   public sprard(sprtzd sprtzd, byte[] abyte) {
+      this.spr_u2031_ = sprtzd;
+      this.spr_u201D_ = abyte;
+   }
 
-    @Override
-    public Object cfr_renamed_480() {
-        return sprzra.cfr_renamed_158(this.cfr_renamed_3);
-    }
+   @Override
+   public Object spr_uFE34__uFEFF__u2014_/* $VF was: spr︴﻿— */() {
+      return sprzra.spr_u2592__u201D_/* $VF was: spr▒” */(this.spr_u201D_);
+   }
 }
-

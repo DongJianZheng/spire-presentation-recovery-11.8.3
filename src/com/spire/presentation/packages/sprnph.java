@@ -1,21 +1,13 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprdrh;
-import com.spire.presentation.packages.sprzi;
+public class sprnph implements sprzi {
+   public sprdrh[] spr_u2031_ = null;
 
-public class sprnph
-implements sprzi {
-    public sprdrh[] cfr_renamed_4 = null;
+   public void spr_u2510__u233C_/* $VF was: spr┐⌼ */(sprdrh[] asprdrh) {
+      this.spr_u2031_ = asprdrh;
+   }
 
-    public void cfr_renamed_8624(sprdrh[] arg0) {
-        this.cfr_renamed_4 = arg0;
-    }
-
-    public sprdrh[] cfr_renamed_1777() {
-        return this.cfr_renamed_4;
-    }
+   public sprdrh[] spr_u2023__u203C_/* $VF was: spr‣‼ */() {
+      return this.spr_u2031_;
+   }
 }
-

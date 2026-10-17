@@ -1,42 +1,32 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprmag;
-import com.spire.presentation.packages.sprnzf;
-import com.spire.presentation.packages.sproh;
-import com.spire.presentation.packages.sproze;
-import com.spire.presentation.packages.sprwxf;
-import com.spire.presentation.packages.spryyf;
+public class sprmyf implements sproh {
+   private sprnzf spr_u201D_;
+   private sprwxf spr_u2031_;
 
-public class sprmyf
-implements sproh {
-    private sprnzf cfr_renamed_3;
-    private sprwxf cfr_renamed_4;
+   public sprmyf(sprmag sprmag) {
+      this.spr_u201D_ = sprmag;
+      this.spr_u222F__u2247_/* $VF was: spr∯≇ */(this.spr_u201D_.spr_u25D1_/* $VF was: spr◑ */());
+   }
 
-    public sprmyf(sprmag arg0) {
-        sprmyf sprmyf2 = this;
-        this.cfr_renamed_3 = arg0;
-        this.cfr_renamed_6578(sprmyf2.cfr_renamed_3.cfr_renamed_284());
-    }
+   @Override
+   public byte[] spr_u00AC__u00AC_/* $VF was: spr¬¬ */(byte[] abyte) {
+      byte[] abyte3 = new byte[this.spr_u2031_.spr_u244A__u2243_/* $VF was: spr⑊≃ */()];
+      boolean flag = true;
+      byte[] abyte1 = abyte3;
+      byte[] abyte2 = ((sprmag)this.spr_u201D_).spr_u25D1__u2042_/* $VF was: spr◑⁂ */();
+      this.spr_u2031_.spr_u222B__u224C_/* $VF was: spr∫≌ */(abyte1, abyte, abyte2);
+      return sproze.spr_u25A7__u201D_/* $VF was: spr▧” */(abyte1, 0, this.spr_u201D_.spr_u25D1_/* $VF was: spr◑ */().spr_u2522__u2046_/* $VF was: spr┢⁆ */());
+   }
 
-    @Override
-    public byte[] cfr_renamed_5685(byte[] arg0) {
-        sprmyf sprmyf2 = this;
-        byte[] byArray = new byte[sprmyf2.cfr_renamed_4.cfr_renamed_6092()];
-        byte[] byArray2 = ((sprmag)sprmyf2.cfr_renamed_3).cfr_renamed_1369();
-        this.cfr_renamed_4.cfr_renamed_6579(byArray, arg0, byArray2);
-        return sproze.cfr_renamed_533(byArray, 0, this.cfr_renamed_3.cfr_renamed_284().cfr_renamed_1150());
-    }
+   @Override
+   public int spr_u3028__uFEFF__u2014_/* $VF was: spr〨﻿— */() {
+      return this.spr_u201D_.spr_u25D1_/* $VF was: spr◑ */().spr_u2500__u224C_/* $VF was: spr─≌ */() + this.spr_u201D_.spr_u25D1_/* $VF was: spr◑ */().spr_u232C__u2247_/* $VF was: spr⌬≇ */() + 64;
+   }
 
-    @Override
-    public int cfr_renamed_5687() {
-        return this.cfr_renamed_3.cfr_renamed_284().cfr_renamed_6567() + this.cfr_renamed_3.cfr_renamed_284().cfr_renamed_6573() + 64;
-    }
-
-    private /* synthetic */ void cfr_renamed_6578(spryyf arg0) {
-        this.cfr_renamed_4 = arg0.cfr_renamed_143();
-    }
+   private void spr_u222F__u2247_(com.spire.presentation.packages.spryyf arg0) {
+      com.spire.presentation.packages.sprwxf recoveredValue0 = ((com.spire.presentation.packages.spryyf)(arg0)).spr_u2541__u201C_();
+      this.spr_u2031_ = recoveredValue0;
+      return;
+   }
 }
-

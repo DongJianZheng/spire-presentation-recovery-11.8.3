@@ -1,41 +1,23 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprcc;
 import java.security.cert.CertPath;
 import java.security.cert.CertPathValidatorException;
 
-public class sprgmb
-extends CertPathValidatorException
-implements sprcc {
-    private Throwable cfr_renamed_4;
+public class sprgmb extends CertPathValidatorException implements sprcc {
+   private Throwable spr_u2031_;
 
-    @Override
-    public Throwable getCause() {
-        return this.cfr_renamed_4;
-    }
+   @Override
+   public Throwable getCause() {
+      return this.spr_u2031_;
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprgmb(String string, Throwable throwable) {
-        super((String)arg0);
-        void arg0;
-        this.cfr_renamed_4 = throwable;
-    }
+   public sprgmb(String s, Throwable throwable) {
+      super(s);
+      this.spr_u2031_ = throwable;
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprgmb(String string, Throwable throwable, CertPath certPath, int n) {
-        super((String)arg0, (Throwable)arg1, (CertPath)arg2, (int)arg3);
-        void arg3;
-        void arg2;
-        void arg1;
-        void arg0;
-        this.cfr_renamed_4 = throwable;
-    }
+   public sprgmb(String s, Throwable throwable, CertPath certpath, int i) {
+      super(s, throwable, certpath, i);
+      this.spr_u2031_ = throwable;
+   }
 }
-

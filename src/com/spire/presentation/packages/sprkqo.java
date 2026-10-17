@@ -1,62 +1,59 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
-
-import com.spire.presentation.packages.sprpdja;
-import com.spire.presentation.packages.sprruo;
-import com.spire.presentation.packages.sprtea;
 
 @sprtea
 public abstract class sprkqo {
-    /*
-     * WARNING - Removed try catching itself - possible behaviour change.
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    @sprtea
-    public byte[] cfr_renamed_954() {
-        sprpdja sprpdja2 = this.cfr_renamed_18311();
-        try {
-            byte[] byArray = sprpdja2.cfr_renamed_4529();
-            return byArray;
-        }
-        finally {
-            if (sprpdja2 != null) {
-                sprpdja2.cfr_renamed_2637();
-            }
-        }
-    }
+   @sprtea
+   public byte[] spr_u21C7_/* $VF was: spr⇇ */() {
+      sprpdja sprpdja = this.spr_u2523__u2524_/* $VF was: spr┣┤ */();
 
-    @sprtea
-    public sprpdja cfr_renamed_18311() {
-        sprpdja sprpdja2 = new sprpdja();
-        sprruo sprruo2 = new sprruo(sprpdja2);
-        this.cfr_renamed_18252(sprruo2);
-        return sprpdja2;
-    }
+      try {
+         return sprpdja.spr_u2584__u222B_/* $VF was: spr▄∫ */();
+      } finally {
+         if (sprpdja != null) {
+            sprpdja.spr_u222C__uFEFF__u2014_/* $VF was: spr∬﻿— */();
+         }
+      }
+   }
 
-    public static String cfr_renamed_9(String s) {
-        int n = s.length();
-        int n2 = n - 1;
-        char[] cArray = new char[n];
-        int n3 = 4 << 4 ^ 3 << 1;
-        int cfr_ignored_0 = (3 ^ 5) << 4 ^ (2 ^ 5) << 1;
-        int n4 = n2;
-        int n5 = 1 << 3 ^ 2;
-        while (n4 >= 0) {
-            int n6 = n2--;
-            cArray[n6] = (char)(s.charAt(n6) ^ n5);
-            if (n2 < 0) break;
-            int n7 = n2--;
-            cArray[n7] = (char)(s.charAt(n7) ^ n3);
-            n4 = n2;
-        }
-        return new String(cArray);
-    }
+   @sprtea
+   public sprpdja spr_u2523__u2524_/* $VF was: spr┣┤ */() {
+      sprpdja sprpdja = new sprpdja();
+      sprruo sprruo = new sprruo(sprpdja);
+      this.spr_u2590__u251C_/* $VF was: spr▐├ */(sprruo);
+      return sprpdja;
+   }
 
-    @sprtea
-    public abstract void cfr_renamed_18252(sprruo var1);
+   public static String spr_u2156__u201C_/* $VF was: spr⅖“ */(String s) {
+      int j1 = (3 ^ 5) << 4 ^ (2 ^ 5) << 1;
+      int k1 = 1 << 3 ^ 2;
+      int l1 = 4 << 4 ^ 3 << 1;
+      int i2 = s.length();
+      char[] achar1 = new char[i2];
+      boolean flag = true;
+      int j;
+      int l = j = i2 - 1;
+      char[] achar = achar1;
+      int k = l1;
+      j1 = l;
+      int i = k1;
+
+      while (j1 >= 0) {
+         k1 = j;
+         int i1 = s.charAt(j);
+         j--;
+         achar[k1] = (char)(i1 ^ i);
+         if (j < 0) {
+            break;
+         }
+
+         i1 = j--;
+         achar[i1] = (char)(s.charAt(i1) ^ k);
+         j1 = j;
+      }
+
+      return new String(achar);
+   }
+
+   @sprtea
+   public abstract void spr_u2590__u251C_/* $VF was: spr▐├ */(sprruo sprruo);
 }
-

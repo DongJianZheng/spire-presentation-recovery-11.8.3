@@ -1,29 +1,5 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.spra;
-import com.spire.presentation.packages.sprbod;
-import com.spire.presentation.packages.sprcyd;
-import com.spire.presentation.packages.sprdg;
-import com.spire.presentation.packages.sprdh;
-import com.spire.presentation.packages.sprerd;
-import com.spire.presentation.packages.spreud;
-import com.spire.presentation.packages.sprgl;
-import com.spire.presentation.packages.sprhse;
-import com.spire.presentation.packages.sprhue;
-import com.spire.presentation.packages.sprije;
-import com.spire.presentation.packages.sprji;
-import com.spire.presentation.packages.sprlqd;
-import com.spire.presentation.packages.sprm;
-import com.spire.presentation.packages.spro;
-import com.spire.presentation.packages.sproqd;
-import com.spire.presentation.packages.sprtk;
-import com.spire.presentation.packages.sprtzd;
-import com.spire.presentation.packages.sprwvd;
-import com.spire.presentation.packages.spryk;
-import com.spire.presentation.packages.sprzra;
 import java.util.ArrayList;
 import java.util.HashMap;
 import java.util.HashSet;
@@ -33,141 +9,114 @@ import java.util.Map;
 import java.util.Set;
 
 public class sprvud {
-    private static final Map cfr_renamed_953;
-    public static final String cfr_renamed_133;
-    public List cfr_renamed_185;
-    public List spr\ufe34;
-    public static final String cfr_renamed_82;
-    public Map cfr_renamed_126;
-    public static final String cfr_renamed_88;
-    public static final String cfr_renamed_31;
-    public static final String cfr_renamed_272;
-    public static final String cfr_renamed_145;
-    public static final String cfr_renamed_114;
-    public static final String cfr_renamed_96;
-    private static final String cfr_renamed_105;
-    private static final String cfr_renamed_137;
-    public List cfr_renamed_79;
-    public static final String cfr_renamed_107;
-    private static final String cfr_renamed_132;
-    public static final String cfr_renamed_102;
-    public static final String cfr_renamed_93;
-    public static final String cfr_renamed_86;
-    public static final String cfr_renamed_152;
-    public static final String cfr_renamed_112;
-    private static final Set cfr_renamed_119;
-    public static final String cfr_renamed_91;
-    public static final String cfr_renamed_0;
-    private static final String cfr_renamed_1;
-    private static final String cfr_renamed_2;
-    public List cfr_renamed_3;
-    public static final String cfr_renamed_4;
+   private static final Map spr_u222E_ = new HashMap();
+   public static final String spr_u232C_ = spryk.spr_u201D_.spr_u2539__u2018_/* $VF was: spr┹‘ */();
+   public List spr_u224B_;
+   public List spr_uFE34_;
+   public static final String spr_u2042_ = sprm.spr_u2022_.spr_u2539__u2018_/* $VF was: spr┹‘ */();
+   public Map spr_u2030_;
+   public static final String spr_uFE3C_ = sprdg.spr_u201C_.spr_u2539__u2018_/* $VF was: spr┹‘ */();
+   public static final String spr_u2023_ = sprji.spr_u2022_.spr_u2539__u2018_/* $VF was: spr┹‘ */();
+   public static final String spr_u2013_ = sprdg.spr_uFE34_.spr_u2539__u2018_/* $VF was: spr┹‘ */();
+   public static final String spr_uFEFF__u2014_ = sprm.spr_u2247_.spr_u2539__u2018_/* $VF was: spr┹‘ */();
+   public static final String spr_u00AC_ = sprji.spr_u2031_.spr_u2539__u2018_/* $VF was: spr┹‘ */();
+   public static final String spr_uFE3B_ = spryk.spr_u2018_.spr_u2539__u2018_/* $VF was: spr┹‘ */();
+   private static final String spr_u203B_ = sprtk.spr_u2242_.spr_u2539__u2018_/* $VF was: spr┹‘ */();
+   private static final String spr_u00A7_ = sprtk.spr_u2031_.spr_u2539__u2018_/* $VF was: spr┹‘ */();
+   public List spr_u2046_ = new ArrayList();
+   public static final String spr_u2122_ = sprgl.spr_u2019_.spr_u2539__u2018_/* $VF was: spr┹‘ */();
+   private static final String spr_u2021_ = sprtk.spr_u21C6_.spr_u2539__u2018_/* $VF was: spr┹‘ */();
+   public static final String spr_u2022_ = sprm.spr_u2523_.spr_u2539__u2018_/* $VF was: spr┹‘ */();
+   public static final String spr_u00AE_ = sprji.spr_u2023_.spr_u2539__u2018_/* $VF was: spr┹‘ */();
+   public static final String spr_u00A9_ = sprdg.spr_u2122_.spr_u2539__u2018_/* $VF was: spr┹‘ */();
+   public static final String spr_u2019_ = spryk.spr_u2030_.spr_u2539__u2018_/* $VF was: spr┹‘ */();
+   public static final String spr_u00B6_ = sprtk.spr_u2031_.spr_u2539__u2018_/* $VF was: spr┹‘ */();
+   private static final Set spr_u201C_ = new HashSet();
+   public static final String spr_u2018_ = sprdg.spr_u00B6_.spr_u2539__u2018_/* $VF was: spr┹‘ */();
+   public static final String spr_u2020_ = sprtk.spr_u2021_.spr_u2539__u2018_/* $VF was: spr┹‘ */();
+   private static final String spr_u2026_ = sprtk.spr_u250B_.spr_u2539__u2018_/* $VF was: spr┹‘ */();
+   private static final String spr_u203C_ = sprtk.spr_u2018_.spr_u2539__u2018_/* $VF was: spr┹‘ */();
+   public List spr_u201D_;
+   public static final String spr_u2031_ = sprdh.spr_u00A9_.spr_u2539__u2018_/* $VF was: spr┹‘ */();
 
-    public void cfr_renamed_601(spro arg0) throws sprlqd {
-        this.spr\ufe34.addAll(sprerd.cfr_renamed_4015(arg0));
-    }
+   public void spr_u2519__u2021_/* $VF was: spr┙‡ */(spro spro) throws sprlqd {
+      this.spr_uFE34_.addAll(sprerd.spr_u257F__u21A0_/* $VF was: spr╿↠ */(spro));
+   }
 
-    public void cfr_renamed_606(spro arg0) throws sprlqd {
-        this.cfr_renamed_79.addAll(sprerd.cfr_renamed_4107(arg0));
-    }
+   public void spr_u257D__u201D_/* $VF was: spr╽” */(spro spro) throws sprlqd {
+      this.spr_u2046_.addAll(sprerd.spr_u257D__u21A1_/* $VF was: spr╽↡ */(spro));
+   }
 
-    public void cfr_renamed_4123(sprcyd arg0) throws sprlqd {
-        this.cfr_renamed_79.add(arg0.cfr_renamed_568());
-    }
+   public void spr_u2546__u21A0_/* $VF was: spr╆↠ */(sprcyd sprcyd) throws sprlqd {
+      this.spr_u2046_.add(sprcyd.spr_u2509__u201D_/* $VF was: spr┉” */());
+   }
 
-    public Map cfr_renamed_3989(sprtzd arg0, sprije arg1, byte[] arg2) {
-        HashMap<String, Object> hashMap = new HashMap<String, Object>();
-        sprtzd sprtzd2 = hashMap.put("contentType", arg0);
-        HashMap<String, Object> hashMap2 = hashMap;
-        hashMap.put("digestAlgID", arg1);
-        hashMap2.put("digest", sprzra.cfr_renamed_158(arg2));
-        return hashMap2;
-    }
+   public Map spr_u2538__u21A0_/* $VF was: spr┸↠ */(sprtzd sprtzd, sprije sprije, byte[] abyte) {
+      HashMap hashmap;
+      (hashmap = new HashMap()).put("contentType", sprtzd);
+      hashmap.put("digestAlgID", sprije);
+      hashmap.put("digest", sprzra.spr_u2592__u201D_/* $VF was: spr▒” */(abyte));
+      return hashmap;
+   }
 
-    public void cfr_renamed_4124(spreud arg0) {
-        this.spr\ufe34.add(arg0.cfr_renamed_568());
-    }
+   public void spr_u2515__u21A0_/* $VF was: spr┕↠ */(spreud spreud) {
+      this.spr_uFE34_.add(spreud.spr_u2509__u201D_/* $VF was: spr┉” */());
+   }
 
-    static {
-        cfr_renamed_107 = sprgl.cfr_renamed_152.cfr_renamed_19();
-        cfr_renamed_4 = sprdh.cfr_renamed_86.cfr_renamed_19();
-        cfr_renamed_272 = sprdg.spr\ufe34.cfr_renamed_19();
-        cfr_renamed_88 = sprdg.cfr_renamed_119.cfr_renamed_19();
-        cfr_renamed_91 = sprdg.cfr_renamed_112.cfr_renamed_19();
-        cfr_renamed_86 = sprdg.cfr_renamed_107.cfr_renamed_19();
-        cfr_renamed_82 = sprm.cfr_renamed_102.cfr_renamed_19();
-        cfr_renamed_93 = sprji.cfr_renamed_31.cfr_renamed_19();
-        cfr_renamed_152 = spryk.cfr_renamed_126.cfr_renamed_19();
-        cfr_renamed_96 = spryk.cfr_renamed_91.cfr_renamed_19();
-        cfr_renamed_133 = spryk.cfr_renamed_3.cfr_renamed_19();
-        cfr_renamed_102 = sprm.cfr_renamed_1510.cfr_renamed_19();
-        cfr_renamed_0 = sprtk.cfr_renamed_132.cfr_renamed_19();
-        cfr_renamed_112 = sprtk.cfr_renamed_4.cfr_renamed_19();
-        cfr_renamed_145 = sprm.cfr_renamed_131.cfr_renamed_19();
-        cfr_renamed_31 = sprji.cfr_renamed_102.cfr_renamed_19();
-        cfr_renamed_114 = sprji.cfr_renamed_4.cfr_renamed_19();
-        cfr_renamed_137 = sprtk.cfr_renamed_4.cfr_renamed_19();
-        cfr_renamed_105 = sprtk.cfr_renamed_134.cfr_renamed_19();
-        cfr_renamed_2 = sprtk.cfr_renamed_91.cfr_renamed_19();
-        cfr_renamed_132 = sprtk.cfr_renamed_135.cfr_renamed_19();
-        cfr_renamed_1 = sprtk.cfr_renamed_136.cfr_renamed_19();
-        cfr_renamed_119 = new HashSet();
-        cfr_renamed_953 = new HashMap();
-        cfr_renamed_119.add(cfr_renamed_0);
-        cfr_renamed_119.add(cfr_renamed_112);
-        cfr_renamed_119.add(cfr_renamed_137);
-        cfr_renamed_119.add(cfr_renamed_105);
-        cfr_renamed_119.add(cfr_renamed_2);
-        cfr_renamed_119.add(cfr_renamed_132);
-        cfr_renamed_119.add(cfr_renamed_1);
-        cfr_renamed_953.put(cfr_renamed_4, cfr_renamed_137);
-        cfr_renamed_953.put(cfr_renamed_272, cfr_renamed_105);
-        cfr_renamed_953.put(cfr_renamed_88, cfr_renamed_2);
-        cfr_renamed_953.put(cfr_renamed_91, cfr_renamed_132);
-        cfr_renamed_953.put(cfr_renamed_86, cfr_renamed_1);
-    }
+   static {
+      spr_u201C_.add(spr_u2020_);
+      spr_u201C_.add(spr_u00B6_);
+      spr_u201C_.add(spr_u00A7_);
+      spr_u201C_.add(spr_u203B_);
+      spr_u201C_.add(spr_u203C_);
+      spr_u201C_.add(spr_u2021_);
+      spr_u201C_.add(spr_u2026_);
+      spr_u222E_.put(spr_u2031_, spr_u00A7_);
+      spr_u222E_.put(spr_u2013_, spr_u203B_);
+      spr_u222E_.put(spr_uFE3C_, spr_u203C_);
+      spr_u222E_.put(spr_u2018_, spr_u2021_);
+      spr_u222E_.put(spr_u00A9_, spr_u2026_);
+   }
 
-    public void cfr_renamed_4125(sproqd arg0) throws sprlqd {
-        this.cfr_renamed_79.add(new sprhse(false, 2, arg0.cfr_renamed_568()));
-    }
+   public void spr_u215D__u21A1_/* $VF was: spr⅝↡ */(sproqd sproqd) throws sprlqd {
+      this.spr_u2046_.add(new sprhse(false, 2, sproqd.spr_u2509__u201D_/* $VF was: spr┉” */()));
+   }
 
-    public void cfr_renamed_4126(sprtzd arg0, spra arg1) {
-        this.spr\ufe34.add(new sprhse(false, 1, new sprhue(arg0, arg1)));
-    }
+   public void spr_u25A9__u21A1_/* $VF was: spr▩↡ */(sprtzd sprtzd, spra spra) {
+      boolean flag = true;
+      this.spr_uFE34_.add(new sprhse(false, 1, new sprhue(sprtzd, spra)));
+   }
 
-    public void cfr_renamed_4127(sprwvd arg0) {
-        Iterator iterator;
-        Iterator iterator2 = iterator = arg0.cfr_renamed_622().iterator();
-        while (iterator2.hasNext()) {
-            Iterator iterator3 = iterator;
-            iterator2 = iterator3;
-            this.cfr_renamed_185.add(iterator3.next());
-        }
-    }
+   public void spr_u254B__u21A0_/* $VF was: spr╋↠ */(sprwvd sprwvd) {
+      Iterator iterator;
+      Iterator iterator1 = iterator = sprwvd.spr_u2591__u21A0_/* $VF was: spr░↠ */().iterator();
 
-    public sprvud() {
-        sprvud sprvud2 = this;
-        this.cfr_renamed_79 = new ArrayList();
-        sprvud2.spr\ufe34 = new ArrayList();
-        this.cfr_renamed_185 = new ArrayList();
-        this.cfr_renamed_3 = new ArrayList();
-        this.cfr_renamed_126 = new HashMap();
-    }
+      while (iterator1.hasNext()) {
+         iterator1 = iterator;
+         this.spr_u224B_.add(iterator.next());
+      }
+   }
 
-    public void cfr_renamed_600(spro arg0) throws sprlqd {
-        this.cfr_renamed_79.addAll(sprerd.cfr_renamed_4014(arg0));
-    }
+   public sprvud() {
+      this.spr_uFE34_ = new ArrayList();
+      this.spr_u224B_ = new ArrayList();
+      this.spr_u201D_ = new ArrayList();
+      this.spr_u2030_ = new HashMap();
+   }
 
-    public void cfr_renamed_599(sprtzd arg0, spro arg1) {
-        this.spr\ufe34.addAll(sprerd.cfr_renamed_4100(arg0, arg1));
-    }
+   public void spr_u2327__u2021_/* $VF was: spr⌧‡ */(spro spro) throws sprlqd {
+      this.spr_u2046_.addAll(sprerd.spr_u2242__u21A0_/* $VF was: spr≂↠ */(spro));
+   }
 
-    public Map cfr_renamed_4128() {
-        return new HashMap(this.cfr_renamed_126);
-    }
+   public void spr_u254B__u201D_/* $VF was: spr╋” */(sprtzd sprtzd, spro spro) {
+      this.spr_uFE34_.addAll(sprerd.spr_uFE34__u21A0_/* $VF was: spr︴↠ */(sprtzd, spro));
+   }
 
-    public void cfr_renamed_610(sprbod arg0) {
-        this.cfr_renamed_3.add(arg0);
-    }
+   public Map spr_u252C__u21A1_/* $VF was: spr┬↡ */() {
+      return new HashMap(this.spr_u2030_);
+   }
+
+   public void spr_u2584__u21A1_/* $VF was: spr▄↡ */(sprbod sprbod) {
+      this.spr_u201D_.add(sprbod);
+   }
 }
-

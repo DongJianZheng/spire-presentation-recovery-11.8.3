@@ -1,29 +1,22 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
-
-import com.spire.presentation.packages.sprtea;
-import com.spire.presentation.packages.sprwvn;
 
 @sprtea
 public abstract class sprqep {
-    private int cfr_renamed_3;
-    public static final int cfr_renamed_4 = 0;
+   private int spr_u201D_;
+   public static final int spr_u2031_ = 0;
 
-    public sprqep() {
-        this(0);
-    }
+   public sprqep() {
+      this(0);
+   }
 
-    @sprtea
-    public abstract sprwvn cfr_renamed_14371();
+   @sprtea
+   public abstract sprwvn spr_u2022__u250D_/* $VF was: spr•┍ */();
 
-    public int cfr_renamed_18489() {
-        return this.cfr_renamed_3;
-    }
+   public int spr_u257A__u251F_/* $VF was: spr╺┟ */() {
+      return this.spr_u201D_;
+   }
 
-    public sprqep(int n) {
-        this.cfr_renamed_3 = n;
-    }
+   public sprqep(int i) {
+      this.spr_u201D_ = i;
+   }
 }
-

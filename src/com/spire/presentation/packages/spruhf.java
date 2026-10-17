@@ -1,155 +1,154 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprhze;
-import com.spire.presentation.packages.sprxye;
+public class spruhf extends sprxye {
+   @Override
+   public byte[] spr_u2500__u222E_/* $VF was: spr─∮ */(int i) {
+      byte[] ashort1 = new byte[i];
+      short short1 = 1;
+      byte[] abyte = (byte[])ashort1;
+      short[] ashort1__short_array_737_6 = new short[8];
+      short1 = 1;
+      short[] ashort = ashort1__short_array_737_6;
 
-public class spruhf
-extends sprxye {
-    /*
-     * Enabled aggressive block sorting
-     */
-    @Override
-    public byte[] cfr_renamed_5410(int arg0) {
-        int n;
-        int n2;
-        byte[] byArray = new byte[arg0];
-        short[] sArray = new short[8];
-        int n3 = n2 = 0;
-        while (n3 < this.cfr_renamed_4.cfr_renamed_5405() / 8) {
-            int n4 = n = 0;
-            while (n4 < 8) {
-                int n5 = n++;
-                sArray[n5] = (short)spruhf.cfr_renamed_5396(this.cfr_renamed_3[8 * n2 + n5] & 0xFFFF, this.cfr_renamed_4.cfr_renamed_5397());
-                n4 = n;
-            }
-            byArray[11 * n2 + 0] = (byte)(sArray[0] & 0xFF);
-            byArray[11 * n2 + 1] = (byte)(sArray[0] >>> 8 | (sArray[1] & 0x1F) << 3);
-            byArray[11 * n2 + 2] = (byte)(sArray[1] >>> 5 | (sArray[2] & 3) << 6);
-            byArray[11 * n2 + 3] = (byte)(sArray[2] >>> 2 & 0xFF);
-            byArray[11 * n2 + 4] = (byte)(sArray[2] >>> 10 | (sArray[3] & 0x7F) << 1);
-            byArray[11 * n2 + 5] = (byte)(sArray[3] >>> 7 | (sArray[4] & 0xF) << 4);
-            byArray[11 * n2 + 6] = (byte)(sArray[4] >>> 4 | (sArray[5] & 1) << 7);
-            byArray[11 * n2 + 7] = (byte)(sArray[5] >>> 1 & 0xFF);
-            byArray[11 * n2 + 8] = (byte)(sArray[5] >>> 9 | (sArray[6] & 0x3F) << 2);
-            byArray[11 * n2 + 9] = (byte)(sArray[6] >>> 6 | (sArray[7] & 7) << 5);
-            int n6 = 11 * n2 + 10;
-            byArray[n6] = (byte)(sArray[7] >>> 3);
-            n3 = ++n2;
-        }
-        int n7 = n = 0;
-        while (n7 < this.cfr_renamed_4.cfr_renamed_5405() - 8 * n2) {
-            int n8 = n++;
-            sArray[n8] = (short)spruhf.cfr_renamed_5396(this.cfr_renamed_3[8 * n2 + n8] & 0xFFFF, this.cfr_renamed_4.cfr_renamed_5397());
-            n7 = n;
-        }
-        int n9 = n;
-        while (n9 < 8) {
-            sArray[n++] = 0;
-            n9 = n;
-        }
-        switch (this.cfr_renamed_4.cfr_renamed_5405() & 7) {
-            case 4: {
-                byArray[11 * n2 + 0] = (byte)(sArray[0] & 0xFF);
-                byArray[11 * n2 + 1] = (byte)(sArray[0] >>> 8 | (sArray[1] & 0x1F) << 3);
-                byArray[11 * n2 + 2] = (byte)(sArray[1] >>> 5 | (sArray[2] & 3) << 6);
-                byArray[11 * n2 + 3] = (byte)(sArray[2] >>> 2 & 0xFF);
-                byArray[11 * n2 + 4] = (byte)(sArray[2] >>> 10 | (sArray[3] & 0x7F) << 1);
-                byArray[11 * n2 + 5] = (byte)(sArray[3] >>> 7 | (sArray[4] & 0xF) << 4);
-                return byArray;
-            }
-            case 2: {
-                byArray[11 * n2 + 0] = (byte)(sArray[0] & 0xFF);
-                byArray[11 * n2 + 1] = (byte)(sArray[0] >>> 8 | (sArray[1] & 0x1F) << 3);
-                byArray[11 * n2 + 2] = (byte)(sArray[1] >>> 5 | (sArray[2] & 3) << 6);
-                return byArray;
-            }
-        }
-        return byArray;
-    }
+      int j;
+      for (int i1 = j = 0; i1 < this.spr_u2031_.spr_u2522__u222D_/* $VF was: spr┢∭ */() / 8; i1 = j) {
+         int k;
+         for (int j1 = k = 0; j1 < 8; j1 = k) {
+            int i3 = 8 * j;
+            int l2 = k;
+            short1 = (short)spr_u2525__u222E_/* $VF was: spr┥∮ */(this.spr_u201D_[i3 + k] & 65535, this.spr_u2031_.spr_u253B__u222D_/* $VF was: spr┻∭ */());
+            k++;
+            ashort[l2] = short1;
+         }
 
-    @Override
-    public void cfr_renamed_5420(sprxye arg0) {
-        spruhf spruhf2 = new spruhf((sprhze)this.cfr_renamed_4);
-        spruhf spruhf3 = new spruhf((sprhze)this.cfr_renamed_4);
-        spruhf spruhf4 = new spruhf((sprhze)this.cfr_renamed_4);
-        spruhf spruhf5 = new spruhf((sprhze)this.cfr_renamed_4);
-        this.cfr_renamed_5407(arg0, spruhf2, spruhf3, spruhf4, spruhf5);
-    }
+         abyte[11 * j + 0] = (byte)(ashort[0] & 0xFF);
+         abyte[11 * j + 1] = (byte)(ashort[0] >>> 8 | (ashort[1] & 31) << 3);
+         abyte[11 * j + 2] = (byte)(ashort[1] >>> 5 | (ashort[2] & 3) << 6);
+         abyte[11 * j + 3] = (byte)(ashort[2] >>> 2 & 0xFF);
+         abyte[11 * j + 4] = (byte)(ashort[2] >>> 10 | (ashort[3] & 127) << 1);
+         abyte[11 * j + 5] = (byte)(ashort[3] >>> 7 | (ashort[4] & 15) << 4);
+         abyte[11 * j + 6] = (byte)(ashort[4] >>> 4 | (ashort[5] & 1) << 7);
+         abyte[11 * j + 7] = (byte)(ashort[5] >>> 1 & 0xFF);
+         abyte[11 * j + 8] = (byte)(ashort[5] >>> 9 | (ashort[6] & 63) << 2);
+         abyte[11 * j + 9] = (byte)(ashort[6] >>> 6 | (ashort[7] & 7) << 5);
+         int i2 = 11 * j + 10;
+         byte b0 = (byte)(ashort[7] >>> 3);
+         j++;
+         abyte[i2] = b0;
+      }
 
-    @Override
-    public void cfr_renamed_5421(sprxye arg0) {
-        spruhf spruhf2 = new spruhf((sprhze)this.cfr_renamed_4);
-        spruhf spruhf3 = new spruhf((sprhze)this.cfr_renamed_4);
-        spruhf spruhf4 = new spruhf((sprhze)this.cfr_renamed_4);
-        spruhf spruhf5 = new spruhf((sprhze)this.cfr_renamed_4);
-        this.cfr_renamed_5423(arg0, spruhf2, spruhf3, spruhf4, spruhf5);
-    }
+      int l;
+      for (int k1 = l = 0; k1 < this.spr_u2031_.spr_u2522__u222D_/* $VF was: spr┢∭ */() - 8 * j; k1 = l) {
+         int k2 = 8 * j;
+         int j2 = l;
+         short1 = (short)spr_u2525__u222E_/* $VF was: spr┥∮ */(this.spr_u201D_[k2 + l] & 65535, this.spr_u2031_.spr_u253B__u222D_/* $VF was: spr┻∭ */());
+         l++;
+         ashort[j2] = short1;
+      }
 
-    @Override
-    public void cfr_renamed_5409(sprxye arg0) {
-        int n = this.cfr_renamed_3.length;
-        spruhf spruhf2 = this;
-        System.arraycopy(arg0.cfr_renamed_3, 0, spruhf2.cfr_renamed_3, 0, n);
-        spruhf2.cfr_renamed_5411();
-    }
+      for (int l1 = l; l1 < 8; l1 = l) {
+         ashort[l++] = 0;
+      }
 
-    @Override
-    public void cfr_renamed_5413(byte[] arg0) {
-        int n;
-        int n2 = this.cfr_renamed_3.length;
-        int n3 = n = 0;
-        while (n3 < this.cfr_renamed_4.cfr_renamed_5405() / 8) {
-            spruhf spruhf2 = this;
-            spruhf2.cfr_renamed_3[8 * n + 0] = (short)((arg0[11 * n + 0] & 0xFF) >>> 0 | ((short)(arg0[11 * n + 1] & 0xFF) & 7) << 8);
-            spruhf2.cfr_renamed_3[8 * n + 1] = (short)((arg0[11 * n + 1] & 0xFF) >>> 3 | ((short)(arg0[11 * n + 2] & 0xFF) & 0x3F) << 5);
-            spruhf2.cfr_renamed_3[8 * n + 2] = (short)((arg0[11 * n + 2] & 0xFF) >>> 6 | ((short)(arg0[11 * n + 3] & 0xFF) & 0xFF) << 2 | ((short)(arg0[11 * n + 4] & 0xFF) & 1) << 10);
-            spruhf2.cfr_renamed_3[8 * n + 3] = (short)((arg0[11 * n + 4] & 0xFF) >>> 1 | ((short)(arg0[11 * n + 5] & 0xFF) & 0xF) << 7);
-            spruhf2.cfr_renamed_3[8 * n + 4] = (short)((arg0[11 * n + 5] & 0xFF) >>> 4 | ((short)(arg0[11 * n + 6] & 0xFF) & 0x7F) << 4);
-            spruhf2.cfr_renamed_3[8 * n + 5] = (short)((arg0[11 * n + 6] & 0xFF) >>> 7 | ((short)(arg0[11 * n + 7] & 0xFF) & 0xFF) << 1 | ((short)(arg0[11 * n + 8] & 0xFF) & 3) << 9);
-            spruhf2.cfr_renamed_3[8 * n + 6] = (short)((arg0[11 * n + 8] & 0xFF) >>> 2 | ((short)(arg0[11 * n + 9] & 0xFF) & 0x1F) << 6);
-            int n4 = 8 * n + 7;
-            short s = (short)((arg0[11 * n + 9] & 0xFF) >>> 5 | ((short)(arg0[11 * n + 10] & 0xFF) & 0xFF) << 3);
-            spruhf2.cfr_renamed_3[n4] = s;
-            n3 = ++n;
-        }
-        switch (this.cfr_renamed_4.cfr_renamed_5405() & 7) {
-            case 4: {
-                spruhf spruhf3 = this;
-                spruhf spruhf4 = spruhf3;
-                spruhf3.cfr_renamed_3[8 * n + 0] = (short)((arg0[11 * n + 0] & 0xFF) >>> 0 | ((short)(arg0[11 * n + 1] & 0xFF) & 7) << 8);
-                spruhf3.cfr_renamed_3[8 * n + 1] = (short)((arg0[11 * n + 1] & 0xFF) >>> 3 | ((short)(arg0[11 * n + 2] & 0xFF) & 0x3F) << 5);
-                spruhf3.cfr_renamed_3[8 * n + 2] = (short)((arg0[11 * n + 2] & 0xFF) >>> 6 | ((short)(arg0[11 * n + 3] & 0xFF) & 0xFF) << 2 | ((short)(arg0[11 * n + 4] & 0xFF) & 1) << 10);
-                spruhf3.cfr_renamed_3[8 * n + 3] = (short)((arg0[11 * n + 4] & 0xFF) >>> 1 | ((short)(arg0[11 * n + 5] & 0xFF) & 0xF) << 7);
-                break;
-            }
-            case 2: {
-                spruhf spruhf5 = this;
-                while (false) {
-                }
-                spruhf5.cfr_renamed_3[8 * n + 0] = (short)((arg0[11 * n + 0] & 0xFF) >>> 0 | ((short)(arg0[11 * n + 1] & 0xFF) & 7) << 8);
-                spruhf5.cfr_renamed_3[8 * n + 1] = (short)((arg0[11 * n + 1] & 0xFF) >>> 3 | ((short)(arg0[11 * n + 2] & 0xFF) & 0x3F) << 5);
-            }
-            default: {
-                spruhf spruhf4 = this;
-            }
-        }
-        spruhf4.cfr_renamed_3[n2 - 1] = 0;
-    }
+      switch (this.spr_u2031_.spr_u2522__u222D_/* $VF was: spr┢∭ */() & 7) {
+         case 2:
 
-    public spruhf(sprhze arg0) {
-        super(arg0);
-    }
+            abyte[11 * j + 0] = (byte)(ashort[0] & 0xFF);
+            abyte[11 * j + 1] = (byte)(ashort[0] >>> 8 | (ashort[1] & 31) << 3);
+            abyte[11 * j + 2] = (byte)(ashort[1] >>> 5 | (ashort[2] & 3) << 6);
+         default:
+            return abyte;
+         case 4:
+            abyte[11 * j + 0] = (byte)(ashort[0] & 0xFF);
+            abyte[11 * j + 1] = (byte)(ashort[0] >>> 8 | (ashort[1] & 31) << 3);
+            abyte[11 * j + 2] = (byte)(ashort[1] >>> 5 | (ashort[2] & 3) << 6);
+            abyte[11 * j + 3] = (byte)(ashort[2] >>> 2 & 0xFF);
+            abyte[11 * j + 4] = (byte)(ashort[2] >>> 10 | (ashort[3] & 127) << 1);
+            abyte[11 * j + 5] = (byte)(ashort[3] >>> 7 | (ashort[4] & 15) << 4);
+            return abyte;
+      }
+   }
 
-    @Override
-    public void cfr_renamed_5419(sprxye arg0) {
-        spruhf spruhf2 = new spruhf((sprhze)this.cfr_renamed_4);
-        spruhf spruhf3 = new spruhf((sprhze)this.cfr_renamed_4);
-        spruhf spruhf4 = new spruhf((sprhze)this.cfr_renamed_4);
-        spruhf spruhf5 = new spruhf((sprhze)this.cfr_renamed_4);
-        this.cfr_renamed_5424(arg0, spruhf2, spruhf3, spruhf4, spruhf5);
-    }
+   @Override
+   public void spr_u2527__u222D_/* $VF was: spr┧∭ */(sprxye sprxye) {
+      spruhf spruhfxxx = new spruhf((sprhze)this.spr_u2031_);
+      spruhf spruhfx = new spruhf((sprhze)this.spr_u2031_);
+      spruhf spruhfxx = new spruhf((sprhze)this.spr_u2031_);
+      spruhf spruhfxxx__local77_14 = new spruhf((sprhze)this.spr_u2031_);
+      this.spr_u2542__u222E_/* $VF was: spr╂∮ */(sprxye, spruhfxxx__local77_14, spruhfx, spruhfxx, spruhfxxx__local77_14);
+   }
+
+   @Override
+   public void spr_u2502__u222E_/* $VF was: spr│∮ */(sprxye sprxye) {
+      spruhf spruhfxxx = new spruhf((sprhze)this.spr_u2031_);
+      spruhf spruhfx = new spruhf((sprhze)this.spr_u2031_);
+      spruhf spruhfxx = new spruhf((sprhze)this.spr_u2031_);
+      spruhf spruhfxxx__local86_14 = new spruhf((sprhze)this.spr_u2031_);
+      this.spr_u257A__u222D_/* $VF was: spr╺∭ */(sprxye, spruhfxxx__local86_14, spruhfx, spruhfxx, spruhfxxx__local86_14);
+   }
+
+   @Override
+   public void spr_u258D__u222E_/* $VF was: spr▍∮ */(sprxye sprxye) {
+      int i = this.spr_u201D_.length;
+      System.arraycopy(sprxye.spr_u201D_, 0, this.spr_u201D_, 0, i);
+      this.spr_u222F__u222E_/* $VF was: spr∯∮ */();
+   }
+
+   @Override
+   public void spr_u2031__u222E_/* $VF was: spr‱∮ */(byte[] abyte) {
+      int i = this.spr_u201D_.length;
+
+      int j;
+      for (int k = j = 0; k < this.spr_u2031_.spr_u2522__u222D_/* $VF was: spr┢∭ */() / 8; k = j) {
+         this.spr_u201D_[8 * j + 0] = (short)((abyte[11 * j + 0] & 255) >>> 0 | ((short)(abyte[11 * j + 1] & 0xFF) & 7) << 8);
+         this.spr_u201D_[8 * j + 1] = (short)((abyte[11 * j + 1] & 255) >>> 3 | ((short)(abyte[11 * j + 2] & 0xFF) & 63) << 5);
+         this.spr_u201D_[8 * j + 2] = (short)(
+            (abyte[11 * j + 2] & 255) >>> 6 | ((short)(abyte[11 * j + 3] & 0xFF) & 255) << 2 | ((short)(abyte[11 * j + 4] & 0xFF) & 1) << 10
+         );
+         this.spr_u201D_[8 * j + 3] = (short)((abyte[11 * j + 4] & 255) >>> 1 | ((short)(abyte[11 * j + 5] & 0xFF) & 15) << 7);
+         this.spr_u201D_[8 * j + 4] = (short)((abyte[11 * j + 5] & 255) >>> 4 | ((short)(abyte[11 * j + 6] & 0xFF) & 127) << 4);
+         this.spr_u201D_[8 * j + 5] = (short)(
+            (abyte[11 * j + 6] & 255) >>> 7 | ((short)(abyte[11 * j + 7] & 0xFF) & 255) << 1 | ((short)(abyte[11 * j + 8] & 0xFF) & 3) << 9
+         );
+         this.spr_u201D_[8 * j + 6] = (short)((abyte[11 * j + 8] & 255) >>> 2 | ((short)(abyte[11 * j + 9] & 0xFF) & 31) << 6);
+         int l = 8 * j + 7;
+         short short1 = (short)((abyte[11 * j + 9] & 255) >>> 5 | ((short)(abyte[11 * j + 10] & 0xFF) & 255) << 3);
+         j++;
+         this.spr_u201D_[l] = short1;
+      }
+
+      spruhf spruhf;
+      switch (this.spr_u2031_.spr_u2522__u222D_/* $VF was: spr┢∭ */() & 7) {
+         case 2:
+
+            this.spr_u201D_[8 * j + 0] = (short)((abyte[11 * j + 0] & 255) >>> 0 | ((short)(abyte[11 * j + 1] & 0xFF) & 7) << 8);
+            this.spr_u201D_[8 * j + 1] = (short)((abyte[11 * j + 1] & 255) >>> 3 | ((short)(abyte[11 * j + 2] & 0xFF) & 63) << 5);
+         default:
+            spruhf = this;
+            break;
+         case 4:
+            spruhf = this;
+            this.spr_u201D_[8 * j + 0] = (short)((abyte[11 * j + 0] & 255) >>> 0 | ((short)(abyte[11 * j + 1] & 0xFF) & 7) << 8);
+            this.spr_u201D_[8 * j + 1] = (short)((abyte[11 * j + 1] & 255) >>> 3 | ((short)(abyte[11 * j + 2] & 0xFF) & 63) << 5);
+            this.spr_u201D_[8 * j + 2] = (short)(
+               (abyte[11 * j + 2] & 255) >>> 6 | ((short)(abyte[11 * j + 3] & 0xFF) & 255) << 2 | ((short)(abyte[11 * j + 4] & 0xFF) & 1) << 10
+            );
+            this.spr_u201D_[8 * j + 3] = (short)((abyte[11 * j + 4] & 255) >>> 1 | ((short)(abyte[11 * j + 5] & 0xFF) & 15) << 7);
+      }
+
+      spruhf.spr_u201D_[i - 1] = 0;
+   }
+
+   public spruhf(sprhze sprhze) {
+      super(sprhze);
+   }
+
+   @Override
+   public void spr_u3027__u222D_/* $VF was: spr〧∭ */(sprxye sprxye) {
+      spruhf spruhfxxx = new spruhf((sprhze)this.spr_u2031_);
+      spruhf spruhfx = new spruhf((sprhze)this.spr_u2031_);
+      spruhf spruhfxx = new spruhf((sprhze)this.spr_u2031_);
+      spruhf spruhfxxx__local151_14 = new spruhf((sprhze)this.spr_u2031_);
+      this.spr_u2536__u222D_/* $VF was: spr┶∭ */(sprxye, spruhfxxx__local151_14, spruhfx, spruhfxx, spruhfxxx__local151_14);
+   }
 }
-

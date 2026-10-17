@@ -1,14 +1,7 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprdn;
-import com.spire.presentation.packages.sprije;
-
 public class sprvcb {
-    public static sprije cfr_renamed_1576() {
-        return new sprije(sprdn.cfr_renamed_1);
-    }
+   public static sprije spr_u251E__u2042_/* $VF was: spr┞⁂ */() {
+      return new sprije(sprdn.spr_u2026_);
+   }
 }
-

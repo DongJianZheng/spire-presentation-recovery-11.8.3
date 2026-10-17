@@ -1,67 +1,57 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprcfb;
-import com.spire.presentation.packages.sprhn;
-import com.spire.presentation.packages.spritd;
-import com.spire.presentation.packages.sprkvd;
-import com.spire.presentation.packages.sprrwd;
-import com.spire.presentation.packages.sprwa;
 import java.security.Provider;
 
 public class sprbfb {
-    private sprhn cfr_renamed_4;
+   private sprhn spr_u2031_ = new sprkvd();
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprbfb cfr_renamed_1499(String string) {
-        void arg0;
-        this.cfr_renamed_4 = new sprrwd((String)arg0);
-        return this;
-    }
+   public sprbfb spr_u253B__u2042_/* $VF was: spr┻⁂ */(String s) {
+      this.spr_u2031_ = new sprrwd(s);
+      return this;
+   }
 
-    public static String cfr_renamed_9(String s) {
-        int n = s.length();
-        int n2 = n - 1;
-        char[] cArray = new char[n];
-        int n3 = (2 ^ 5) << 3 ^ 5;
-        int cfr_ignored_0 = (2 ^ 5) << 4 ^ (2 ^ 5);
-        int n4 = n2;
-        int n5 = 4 << 4 ^ (3 << 2 ^ 3);
-        while (n4 >= 0) {
-            int n6 = n2--;
-            cArray[n6] = (char)(s.charAt(n6) ^ n5);
-            if (n2 < 0) break;
-            int n7 = n2--;
-            cArray[n7] = (char)(s.charAt(n7) ^ n3);
-            n4 = n2;
-        }
-        return new String(cArray);
-    }
+   public static String spr_u2156__u201C_/* $VF was: spr⅖“ */(String s) {
+      int j1 = (2 ^ 5) << 4 ^ 2 ^ 5;
+      int k1 = 4 << 4 ^ 3 << 2 ^ 3;
+      int l1 = (2 ^ 5) << 3 ^ 5;
+      int i2 = s.length();
+      char[] achar1 = new char[i2];
+      boolean flag = true;
+      int j;
+      int l = j = i2 - 1;
+      char[] achar = achar1;
+      int k = l1;
+      j1 = l;
+      int i = k1;
 
-    public static /* synthetic */ sprhn cfr_renamed_1612(sprbfb arg0) {
-        return arg0.cfr_renamed_4;
-    }
+      while (j1 >= 0) {
+         k1 = j;
+         int i1 = s.charAt(j);
+         j--;
+         achar[k1] = (char)(i1 ^ i);
+         if (j < 0) {
+            break;
+         }
 
-    public sprwa cfr_renamed_1480(char[] arg0) {
-        return new sprcfb(this, arg0);
-    }
+         i1 = j--;
+         achar[i1] = (char)(s.charAt(i1) ^ k);
+         j1 = j;
+      }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprbfb cfr_renamed_1498(Provider provider) {
-        void arg0;
-        this.cfr_renamed_4 = new spritd((Provider)arg0);
-        return this;
-    }
+      return new String(achar);
+   }
 
-    public sprbfb() {
-        sprbfb sprbfb2 = this;
-        sprbfb2.cfr_renamed_4 = new sprkvd();
+   public sprwa spr_u2513_/* $VF was: spr┓ */(char[] achar) {
+      return new sprcfb(this, achar);
+   }
+
+   public sprbfb spr_u3180__u2042_/* $VF was: sprㆀ⁂ */(Provider provider) {
+      this.spr_u2031_ = new spritd(provider);
+      return this;
+   }
+
+
+    public static  sprhn spr_u00A7__u203B_(sprbfb arg0) {
+        return arg0.spr_u2031_;
     }
 }
-

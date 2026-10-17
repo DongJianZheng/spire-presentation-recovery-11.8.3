@@ -1,14 +1,11 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
+/** @deprecated */
 public class sprebd {
-    public static final int cfr_renamed_91 = 0;
-    public static final int cfr_renamed_0 = 3;
-    public static final int cfr_renamed_1 = 4;
-    public static final int cfr_renamed_2 = 1;
-    public static final int cfr_renamed_3 = 2;
-    public static final int cfr_renamed_4 = 5;
+   public static final int spr_u2018_ = 0;
+   public static final int spr_u2020_ = 3;
+   public static final int spr_u2026_ = 4;
+   public static final int spr_u203C_ = 1;
+   public static final int spr_u201D_ = 2;
+   public static final int spr_u2031_ = 5;
 }
-

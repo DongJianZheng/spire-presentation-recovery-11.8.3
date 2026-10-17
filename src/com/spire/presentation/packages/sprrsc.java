@@ -1,98 +1,62 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.spratc;
-import com.spire.presentation.packages.sprff;
-import com.spire.presentation.packages.sprgxc;
-import com.spire.presentation.packages.sprhyc;
-import com.spire.presentation.packages.sprjbd;
-import com.spire.presentation.packages.sprjcd;
-import com.spire.presentation.packages.sprlc;
-import com.spire.presentation.packages.sprqad;
-import com.spire.presentation.packages.sprqsc;
-import com.spire.presentation.packages.sprrvc;
-import com.spire.presentation.packages.spruc;
-import com.spire.presentation.packages.sprwh;
 import java.security.SecureRandom;
 
 public class sprrsc {
-    private int cfr_renamed_0;
-    private int cfr_renamed_1;
-    private final sprwh cfr_renamed_2;
-    private final SecureRandom cfr_renamed_3;
-    private byte[] cfr_renamed_4;
+   private int spr_u2020_;
+   private int spr_u2026_ = 256;
+   private final sprwh spr_u203C_;
+   private final SecureRandom spr_u201D_;
+   private byte[] spr_u2031_;
 
-    public sprrsc() {
-        this(new SecureRandom(), false);
-    }
+   public sprrsc() {
+      this(new SecureRandom(), false);
+   }
 
-    public sprrsc cfr_renamed_3291(byte[] arg0) {
-        this.cfr_renamed_4 = arg0;
-        return this;
-    }
+   public sprrsc spr_u215A__uFE34_/* $VF was: spr⅚︴ */(byte[] abyte) {
+      this.spr_u2031_ = abyte;
+      return this;
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprrsc(SecureRandom secureRandom, boolean bl) {
-        void arg1;
-        sprrsc sprrsc2 = this;
-        this.cfr_renamed_1 = 256;
-        sprrsc2.cfr_renamed_0 = 256;
-        sprrsc2.cfr_renamed_3 = secureRandom;
-        sprrsc sprrsc3 = this;
-        sprrsc2.cfr_renamed_2 = new sprrvc(this.cfr_renamed_3, (boolean)arg1);
-    }
+   public sprrsc(SecureRandom securerandom, boolean i) {
+      this.spr_u2020_ = 256;
+      this.spr_u201D_ = securerandom;
+      this.spr_u203C_ = new sprrvc(this.spr_u201D_, (boolean)i);
+   }
 
-    public sprqad cfr_renamed_2952(spruc arg0, byte[] arg1, boolean arg2) {
-        sprrsc sprrsc2 = this;
-        sprrsc sprrsc3 = this;
-        return new sprqad(sprrsc2.cfr_renamed_3, sprrsc2.cfr_renamed_2.cfr_renamed_576(this.cfr_renamed_0), new sprjcd(arg0, arg1, sprrsc3.cfr_renamed_4, sprrsc3.cfr_renamed_1), arg2);
-    }
+   public sprqad spr_u2122__uFE34_/* $VF was: spr™︴ */(spruc spruc, byte[] abyte, boolean i) {
+      return new sprqad(this.spr_u201D_, this.spr_u203C_.spr_u2534_/* $VF was: spr┴ */(this.spr_u2020_), new sprjcd(spruc, abyte, this.spr_u2031_, this.spr_u2026_), (boolean)i);
+   }
 
-    public sprrsc(sprwh sprwh2) {
-        sprrsc sprrsc2 = this;
-        sprrsc sprrsc3 = this;
-        sprrsc3.cfr_renamed_1 = 256;
-        sprrsc3.cfr_renamed_0 = 256;
-        sprrsc2.cfr_renamed_3 = null;
-        sprrsc2.cfr_renamed_2 = sprwh2;
-    }
+   public sprrsc(sprwh sprwh) {
+      this.spr_u2020_ = 256;
+      this.spr_u201D_ = null;
+      this.spr_u203C_ = sprwh;
+   }
 
-    public sprqad cfr_renamed_3292(sprlc arg0, byte[] arg1, boolean arg2) {
-        sprrsc sprrsc2 = this;
-        sprrsc sprrsc3 = this;
-        return new sprqad(sprrsc2.cfr_renamed_3, sprrsc2.cfr_renamed_2.cfr_renamed_576(this.cfr_renamed_0), new sprjbd(arg0, arg1, sprrsc3.cfr_renamed_4, sprrsc3.cfr_renamed_1), arg2);
-    }
+   public sprqad spr_u2019__uFE3B_/* $VF was: spr’︻ */(sprlc sprlc, byte[] abyte, boolean i) {
+      return new sprqad(this.spr_u201D_, this.spr_u203C_.spr_u2534_/* $VF was: spr┴ */(this.spr_u2020_), new sprjbd(sprlc, abyte, this.spr_u2031_, this.spr_u2026_), (boolean)i);
+   }
 
-    public sprrsc cfr_renamed_3293(int arg0) {
-        this.cfr_renamed_1 = arg0;
-        return this;
-    }
+   public sprrsc spr_u251F__uFE34_/* $VF was: spr┟︴ */(int i) {
+      this.spr_u2026_ = i;
+      return this;
+   }
 
-    public sprqad cfr_renamed_3294(spratc[] arg0, sprlc arg1, byte[] arg2, boolean arg3) {
-        sprrsc sprrsc2 = this;
-        sprrsc sprrsc3 = this;
-        return new sprqad(sprrsc2.cfr_renamed_3, sprrsc2.cfr_renamed_2.cfr_renamed_576(this.cfr_renamed_0), new sprhyc(arg0, arg1, arg2, sprrsc3.cfr_renamed_4, sprrsc3.cfr_renamed_1), arg3);
-    }
+   public sprqad spr_u215B__uFE34_/* $VF was: spr⅛︴ */(spratc[] aspratc, sprlc sprlc, byte[] abyte, boolean i) {
+      return new sprqad(this.spr_u201D_, this.spr_u203C_.spr_u2534_/* $VF was: spr┴ */(this.spr_u2020_), new sprhyc(aspratc, sprlc, abyte, this.spr_u2031_, this.spr_u2026_), (boolean)i);
+   }
 
-    public sprrsc cfr_renamed_3295(int arg0) {
-        this.cfr_renamed_0 = arg0;
-        return this;
-    }
+   public sprrsc spr_u2529__uFE34_/* $VF was: spr┩︴ */(int i) {
+      this.spr_u2020_ = i;
+      return this;
+   }
 
-    public sprqad cfr_renamed_3296(sprlc arg0, byte[] arg1, boolean arg2) {
-        sprrsc sprrsc2 = this;
-        sprrsc sprrsc3 = this;
-        return new sprqad(sprrsc2.cfr_renamed_3, sprrsc2.cfr_renamed_2.cfr_renamed_576(this.cfr_renamed_0), new sprgxc(arg0, arg1, sprrsc3.cfr_renamed_4, sprrsc3.cfr_renamed_1), arg2);
-    }
+   public sprqad spr_u2440__uFE34_/* $VF was: spr⑀︴ */(sprlc sprlc, byte[] abyte, boolean i) {
+      return new sprqad(this.spr_u201D_, this.spr_u203C_.spr_u2534_/* $VF was: spr┴ */(this.spr_u2020_), new sprgxc(sprlc, abyte, this.spr_u2031_, this.spr_u2026_), (boolean)i);
+   }
 
-    public sprqad cfr_renamed_3297(sprff arg0, int arg1, byte[] arg2, boolean arg3) {
-        sprrsc sprrsc2 = this;
-        sprrsc sprrsc3 = this;
-        return new sprqad(sprrsc2.cfr_renamed_3, sprrsc2.cfr_renamed_2.cfr_renamed_576(this.cfr_renamed_0), new sprqsc(arg0, arg1, arg2, sprrsc3.cfr_renamed_4, sprrsc3.cfr_renamed_1), arg3);
-    }
+   public sprqad spr_u252D__uFE34_/* $VF was: spr┭︴ */(sprff sprff, int i, byte[] abyte, boolean j) {
+      return new sprqad(this.spr_u201D_, this.spr_u203C_.spr_u2534_/* $VF was: spr┴ */(this.spr_u2020_), new sprqsc(sprff, i, abyte, this.spr_u2031_, this.spr_u2026_), (boolean)j);
+   }
 }
-

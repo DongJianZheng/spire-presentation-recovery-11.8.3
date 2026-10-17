@@ -1,72 +1,54 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprjfd;
-import com.spire.presentation.packages.sprt;
 import java.math.BigInteger;
 
-public class sprcfd
-implements sprt {
-    private sprjfd cfr_renamed_1;
-    private BigInteger cfr_renamed_2;
-    private BigInteger cfr_renamed_3;
-    private BigInteger cfr_renamed_4;
+public class sprcfd implements sprt {
+   private sprjfd spr_u2026_;
+   private BigInteger spr_u203C_;
+   private BigInteger spr_u201D_;
+   private BigInteger spr_u2031_;
 
-    public BigInteger cfr_renamed_1604() {
-        return this.cfr_renamed_2;
-    }
+   public BigInteger spr_u322C__u20DD_/* $VF was: spr㈬⃝ */() {
+      return this.spr_u203C_;
+   }
 
-    public BigInteger cfr_renamed_1155() {
-        return this.cfr_renamed_3;
-    }
+   public BigInteger spr_u2523__u2046_/* $VF was: spr┣⁆ */() {
+      return this.spr_u201D_;
+   }
 
-    public BigInteger cfr_renamed_1778() {
-        return this.cfr_renamed_4;
-    }
+   public BigInteger spr_u2026__u00A9_/* $VF was: spr…© */() {
+      return this.spr_u2031_;
+   }
 
-    public boolean equals(Object arg0) {
-        if (!(arg0 instanceof sprcfd)) {
-            return false;
-        }
-        sprcfd sprcfd2 = (sprcfd)arg0;
-        return sprcfd2.cfr_renamed_1155().equals(this.cfr_renamed_3) && sprcfd2.cfr_renamed_1604().equals(this.cfr_renamed_2) && sprcfd2.cfr_renamed_1778().equals(this.cfr_renamed_4);
-    }
+   @Override
+   public boolean equals(Object object) {
+      sprcfd sprcfd;
+      return !(object instanceof sprcfd)
+         ? false
+         : (sprcfd = (sprcfd)object).spr_u2523__u2046_/* $VF was: spr┣⁆ */().equals(this.spr_u201D_)
+            && sprcfd.spr_u322C__u20DD_/* $VF was: spr㈬⃝ */().equals(this.spr_u203C_)
+            && sprcfd.spr_u2026__u00A9_/* $VF was: spr…© */().equals(this.spr_u2031_);
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprcfd(BigInteger bigInteger, BigInteger bigInteger2, BigInteger bigInteger3, sprjfd sprjfd2) {
-        void arg1;
-        void arg0;
-        void arg2;
-        sprcfd sprcfd2 = this;
-        sprcfd sprcfd3 = this;
-        sprcfd3.cfr_renamed_4 = arg2;
-        sprcfd3.cfr_renamed_3 = arg0;
-        sprcfd2.cfr_renamed_2 = arg1;
-        sprcfd2.cfr_renamed_1 = sprjfd2;
-    }
+   public sprcfd(BigInteger biginteger, BigInteger biginteger1, BigInteger biginteger2, sprjfd sprjfd) {
+      this.spr_u2031_ = biginteger2;
+      this.spr_u201D_ = biginteger;
+      this.spr_u203C_ = biginteger1;
+      this.spr_u2026_ = sprjfd;
+   }
 
-    public sprjfd cfr_renamed_3371() {
-        return this.cfr_renamed_1;
-    }
+   public sprjfd spr_u232D__uFE3C_/* $VF was: spr⌭︼ */() {
+      return this.spr_u2026_;
+   }
 
-    public int hashCode() {
-        return this.cfr_renamed_3.hashCode() ^ this.cfr_renamed_2.hashCode() ^ this.cfr_renamed_4.hashCode();
-    }
+   @Override
+   public int hashCode() {
+      return this.spr_u201D_.hashCode() ^ this.spr_u203C_.hashCode() ^ this.spr_u2031_.hashCode();
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprcfd(BigInteger bigInteger, BigInteger bigInteger2, BigInteger bigInteger3) {
-        void arg1;
-        void arg0;
-        sprcfd sprcfd2 = this;
-        this.cfr_renamed_3 = arg0;
-        sprcfd2.cfr_renamed_2 = arg1;
-        sprcfd2.cfr_renamed_4 = bigInteger3;
-    }
+   public sprcfd(BigInteger biginteger, BigInteger biginteger1, BigInteger biginteger2) {
+      this.spr_u201D_ = biginteger;
+      this.spr_u203C_ = biginteger1;
+      this.spr_u2031_ = biginteger2;
+   }
 }
-

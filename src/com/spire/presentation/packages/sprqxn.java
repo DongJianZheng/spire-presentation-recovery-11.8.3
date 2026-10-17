@@ -1,86 +1,87 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
-
-import com.spire.presentation.packages.sprboj;
-import com.spire.presentation.packages.sprrle;
-import com.spire.presentation.packages.sprtea;
 
 @sprtea
 public final class sprqxn {
-    public static final int cfr_renamed_1 = 3;
-    public static final byte cfr_renamed_2 = 41;
-    public static final byte cfr_renamed_3 = 39;
-    public static final byte cfr_renamed_4 = 40;
+   public static final int spr_u2026_ = 3;
+   public static final byte spr_u203C_ = 41;
+   public static final byte spr_u201D_ = 39;
+   public static final byte spr_u2031_ = 40;
 
-    public static String cfr_renamed_9(String s) {
-        int n = s.length();
-        int n2 = n - 1;
-        char[] cArray = new char[n];
-        int n3 = 4 << 4 ^ 3 << 1;
-        int cfr_ignored_0 = (3 ^ 5) << 3 ^ (2 ^ 5);
-        int n4 = n2;
-        int n5 = (2 ^ 5) << 3 ^ 3;
-        while (n4 >= 0) {
-            int n6 = n2--;
-            cArray[n6] = (char)(s.charAt(n6) ^ n5);
-            if (n2 < 0) break;
-            int n7 = n2--;
-            cArray[n7] = (char)(s.charAt(n7) ^ n3);
-            n4 = n2;
-        }
-        return new String(cArray);
-    }
+   public static String spr_u2156__u201C_/* $VF was: spr⅖“ */(String s) {
+      int j1 = (3 ^ 5) << 3 ^ 2 ^ 5;
+      int k1 = (2 ^ 5) << 3 ^ 3;
+      int l1 = 4 << 4 ^ 3 << 1;
+      int i2 = s.length();
+      char[] achar1 = new char[i2];
+      boolean flag = true;
+      int j;
+      int l = j = i2 - 1;
+      char[] achar = achar1;
+      int k = l1;
+      j1 = l;
+      int i = k1;
 
-    public static String cfr_renamed_12049(byte arg0) {
-        if (39 == arg0) {
-            return sprboj.cfr_renamed_9("K[iAc");
-        }
-        if (41 == arg0) {
-            return sprrle.cfr_renamed_9("+\u001e\u0013\u0003\u000b\u0012\"\u0019\u0003\u001e\u0006\u0019");
-        }
-        if (40 == arg0) {
-            return sprboj.cfr_renamed_9("HAmmdLcId");
-        }
-        return sprrle.cfr_renamed_9("2\u0019\f\u0019\b\u0000\tW%\u000e\u0013\u0012(\u0005\u0003\u0012\u0015W\u0011\u0016\u000b\u0002\u0002Y");
-    }
+      while (j1 >= 0) {
+         k1 = j;
+         int i1 = s.charAt(j);
+         j--;
+         achar[k1] = (char)(i1 ^ i);
+         if (j < 0) {
+            break;
+         }
 
-    private /* synthetic */ sprqxn() {
-    }
+         i1 = j--;
+         achar[i1] = (char)(s.charAt(i1) ^ k);
+         j1 = j;
+      }
 
-    public static String cfr_renamed_12048(byte arg0) {
-        if (39 == arg0) {
-            return sprboj.cfr_renamed_9("K[iAc");
-        }
-        if (41 == arg0) {
-            return sprrle.cfr_renamed_9("+\u001e\u0013\u0003\u000b\u0012\"\u0019\u0003\u001e\u0006\u0019");
-        }
-        if (40 == arg0) {
-            return sprboj.cfr_renamed_9("HAmmdLcId");
-        }
-        return sprrle.cfr_renamed_9("2\u0019\f\u0019\b\u0000\tW%\u000e\u0013\u0012(\u0005\u0003\u0012\u0015W\u0011\u0016\u000b\u0002\u0002Y");
-    }
+      return new String(achar);
+   }
 
-    public static byte[] cfr_renamed_205() {
-        byte[] byArray = new byte[3];
-        byArray[0] = 39;
-        byArray[1] = 41;
-        byArray[2] = 40;
-        return byArray;
-    }
+   public static String spr_uFE34__u2503_/* $VF was: spr︴┃ */(byte i) {
+      if (39 == i) {
+         return sprboj.spr_u2156__u201C_/* $VF was: spr⅖“ */("K[iAc");
+      } else if (41 == i) {
+         return sprrle.spr_u2156__u201C_/* $VF was: spr⅖“ */("+\u001e\u0013\u0003\u000b\u0012\"\u0019\u0003\u001e\u0006\u0019");
+      } else {
+         return 40 == i
+            ? sprboj.spr_u2156__u201C_/* $VF was: spr⅖“ */("HAmmdLcId")
+            : sprrle.spr_u2156__u201C_/* $VF was: spr⅖“ */("2\u0019\f\u0019\b\u0000\tW%\u000e\u0013\u0012(\u0005\u0003\u0012\u0015W\u0011\u0016\u000b\u0002\u0002Y");
+      }
+   }
 
-    public static byte cfr_renamed_5644(String arg0) {
-        if (sprboj.cfr_renamed_9("K[iAc").equals(arg0)) {
-            return 39;
-        }
-        if (sprrle.cfr_renamed_9("+\u001e\u0013\u0003\u000b\u0012\"\u0019\u0003\u001e\u0006\u0019").equals(arg0)) {
-            return 41;
-        }
-        if (sprboj.cfr_renamed_9("HAmmdLcId").equals(arg0)) {
-            return 40;
-        }
-        throw new IllegalArgumentException(sprrle.cfr_renamed_9("\"\t\u001c\t\u0018\u0010\u0019G5\u001e\u0003\u00028\u0015\u0013\u0002\u0005G\u0019\u0006\u001a\u0002Y"));
-    }
+   public static String spr_u2020__u2503_/* $VF was: spr†┃ */(byte i) {
+      if (39 == i) {
+         return sprboj.spr_u2156__u201C_/* $VF was: spr⅖“ */("K[iAc");
+      } else if (41 == i) {
+         return sprrle.spr_u2156__u201C_/* $VF was: spr⅖“ */("+\u001e\u0013\u0003\u000b\u0012\"\u0019\u0003\u001e\u0006\u0019");
+      } else {
+         return 40 == i
+            ? sprboj.spr_u2156__u201C_/* $VF was: spr⅖“ */("HAmmdLcId")
+            : sprrle.spr_u2156__u201C_/* $VF was: spr⅖“ */("2\u0019\f\u0019\b\u0000\tW%\u000e\u0013\u0012(\u0005\u0003\u0012\u0015W\u0011\u0016\u000b\u0002\u0002Y");
+      }
+   }
+
+   public static byte[] spr_u2551__u00AC_/* $VF was: spr║¬ */() {
+      byte[] abyte = new byte[3];
+      boolean flag = true;
+      abyte[0] = 39;
+      abyte[1] = 41;
+      abyte[2] = 40;
+      return abyte;
+   }
+
+   public static byte spr_u322B__u20E1__u222F_/* $VF was: spr㈫⃡∯ */(String s) {
+      if (sprboj.spr_u2156__u201C_/* $VF was: spr⅖“ */("K[iAc").equals(s)) {
+         return 39;
+      } else if (sprrle.spr_u2156__u201C_/* $VF was: spr⅖“ */("+\u001e\u0013\u0003\u000b\u0012\"\u0019\u0003\u001e\u0006\u0019").equals(s)) {
+         return 41;
+      } else if (sprboj.spr_u2156__u201C_/* $VF was: spr⅖“ */("HAmmdLcId").equals(s)) {
+         return 40;
+      } else {
+         throw new IllegalArgumentException(
+            sprrle.spr_u2156__u201C_/* $VF was: spr⅖“ */("\"\t\u001c\t\u0018\u0010\u0019G5\u001e\u0003\u00028\u0015\u0013\u0002\u0005G\u0019\u0006\u001a\u0002Y")
+         );
+      }
+   }
 }
-

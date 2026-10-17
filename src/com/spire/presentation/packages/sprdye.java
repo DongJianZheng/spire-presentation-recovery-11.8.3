@@ -1,84 +1,95 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprco;
-import com.spire.presentation.packages.sprgbf;
-import com.spire.presentation.packages.sproen;
-import com.spire.presentation.packages.sproug;
-import com.spire.presentation.packages.sprtea;
-import com.spire.presentation.packages.sprxgf;
 import java.io.IOException;
 
 @sprtea
-public class sprdye
-extends sprgbf {
-    public static sprdye cfr_renamed_11308(sproug arg0) {
-        return new sprdye(arg0.cfr_renamed_186(), true);
-    }
+public class sprdye extends sprgbf {
+   public static sprdye spr_u2102__u222D_/* $VF was: sprℂ∭ */(sproug sproug) {
+      return new sprdye(sproug.spr_u222D__u21C6_/* $VF was: spr∭⇆ */(), true);
+   }
 
-    public sprdye(byte[] arg0, boolean arg1) {
-        super(arg0, arg1);
-    }
+   
 
-    @Override
-    public int cfr_renamed_11213(boolean arg0) {
-        return sproen.cfr_renamed_11214(arg0, this.cfr_renamed_3.length);
-    }
+   @Override
+   public int spr_u2578__u222E_/* $VF was: spr╸∮ */(boolean i) {
+      return sproen.spr_u25A4__u2502_/* $VF was: spr▤│ */((boolean)i, this.spr_u201D_.length);
+   }
 
-    public static sprdye cfr_renamed_11309(sprgbf arg0) {
-        return (sprdye)arg0.cfr_renamed_4615();
-    }
+   public static sprdye spr_u2528__u222E_/* $VF was: spr┨∮ */(sprgbf sprgbf) {
+      return (sprdye)sprgbf.spr_u253C__u201D_/* $VF was: spr┼” */();
+   }
 
-    @Override
-    public sprxgf cfr_renamed_4612() {
-        return this;
-    }
+   @Override
+   public sprxgf spr_u06E9__u201D_/* $VF was: spr۩” */() {
+      return this;
+   }
 
-    public sprdye(sprco arg0) throws IOException {
-        super(arg0.cfr_renamed_119().cfr_renamed_104("DER"), 0);
-    }
+   
 
-    public sprdye(byte arg0, int arg1) {
-        super(arg0, arg1);
-    }
+   
 
-    public sprdye(int arg0) {
-        super(sprdye.cfr_renamed_4491(arg0), sprdye.cfr_renamed_4492(arg0));
-    }
+   
 
-    @Override
-    public sprxgf cfr_renamed_4615() {
-        return this;
-    }
+   @Override
+   public sprxgf spr_u253C__u201D_/* $VF was: spr┼” */() {
+      return this;
+   }
 
-    public sprdye(byte[] arg0, int arg1) {
-        super(arg0, arg1);
-    }
+   
 
-    @Override
-    public void cfr_renamed_11218(sproen arg0, boolean arg1) throws IOException {
-        sprdye sprdye2 = this;
-        int n = sprdye2.cfr_renamed_3[0] & 0xFF;
-        int n2 = sprdye2.cfr_renamed_3.length - 1;
-        sprdye sprdye3 = this;
-        byte by = sprdye3.cfr_renamed_3[n2];
-        byte by2 = (byte)(sprdye3.cfr_renamed_3[n2] & 255 << n);
-        if (by == by2) {
-            arg0.cfr_renamed_11219(arg1, 3, this.cfr_renamed_3);
-            return;
-        }
-        arg0.cfr_renamed_11310(arg1, 3, this.cfr_renamed_3, 0, n2, by2);
-    }
+   @Override
+   public void spr_u25A2__u222D_/* $VF was: spr▢∭ */(sproen sproen, boolean i) throws IOException {
+      int j = this.spr_u201D_[0] & 255;
+      int k = this.spr_u201D_.length - 1;
+      byte b0 = this.spr_u201D_[k];
+      byte b1 = (byte)(this.spr_u201D_[k] & 255 << j);
+      if (b0 == b1) {
+         sproen.spr_u2510__u2502_/* $VF was: spr┐│ */((boolean)i, 3, this.spr_u201D_);
+      } else {
+         sproen.spr_u3027__u2502_/* $VF was: spr〧│ */((boolean)i, 3, this.spr_u201D_, 0, k, b1);
+      }
+   }
 
-    public sprdye(byte[] arg0) {
-        this(arg0, 0);
-    }
+   
 
-    @Override
-    public boolean cfr_renamed_11277() {
-        return false;
-    }
+   @Override
+   public boolean spr_u25CD__u222D_/* $VF was: spr◍∭ */() {
+      return false;
+   }
+
+
+   public sprdye(byte[] arg0, boolean arg1) {
+      super((byte[])(arg0), (boolean)(arg1));
+      return;
+   }
+
+   public sprdye(com.spire.presentation.packages.sprco arg0) throws java.io.IOException {
+      com.spire.presentation.packages.sprxgf recoveredValue0 = ((com.spire.presentation.packages.sprco)(arg0)).spr_u201C_();
+      java.lang.String recoveredValue1 = "DER";
+      byte[] recoveredValue2 = ((com.spire.presentation.packages.sprxgf)(recoveredValue0)).spr_u2339__u201C_((java.lang.String)(recoveredValue1));
+      super((byte[])(recoveredValue2), (int)(0));
+      return;
+   }
+
+   public sprdye(byte arg0, int arg1) {
+      super((byte)(arg0), (int)(arg1));
+      return;
+   }
+
+   public sprdye(int arg0) {
+      byte[] recoveredValue0 = com.spire.presentation.packages.sprdye.spr_u2587__u201D_((int)(arg0));
+      int recoveredValue1 = com.spire.presentation.packages.sprdye.spr_u2476__u201D_((int)(arg0));
+      super((byte[])(recoveredValue0), (int)(recoveredValue1));
+      return;
+   }
+
+   public sprdye(byte[] arg0, int arg1) {
+      super((byte[])(arg0), (int)(arg1));
+      return;
+   }
+
+   public sprdye(byte[] arg0) {
+      this((byte[])(arg0), (int)(0));
+      return;
+   }
 }
-

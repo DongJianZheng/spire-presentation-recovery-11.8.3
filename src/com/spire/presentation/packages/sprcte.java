@@ -1,46 +1,39 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprbne;
-import com.spire.presentation.packages.sprkra;
-import com.spire.presentation.packages.sprooe;
-import com.spire.presentation.packages.sprvva;
+public class sprcte extends sprkra {
+   private sprbne spr_u2031_;
 
-public class sprcte
-extends sprkra {
-    private sprbne cfr_renamed_4;
+   public sprooe[] spr_u253A__u222B_/* $VF was: spr┺∫ */() {
+      sprooe[] asprooe1 = new sprooe[this.spr_u2031_.spr_u2339_/* $VF was: spr⌹ */()];
+      boolean flag = true;
+      sprooe[] asprooe = asprooe1;
 
-    public sprooe[] cfr_renamed_4853() {
-        int n;
-        sprooe[] sprooeArray = new sprooe[this.cfr_renamed_4.cfr_renamed_84()];
-        int n2 = n = 0;
-        while (n2 != sprooeArray.length) {
-            int n3 = n++;
-            sprooeArray[n3] = sprooe.cfr_renamed_23(this.cfr_renamed_4.cfr_renamed_85(n3));
-            n2 = n;
-        }
-        return sprooeArray;
-    }
+      int i;
+      for (int j = i = 0; j != asprooe.length; j = i) {
+         int k = i;
+         sprooe sprooe = com.spire.presentation.packages.sprooe.spr_u2531__u201C_/* $VF was: spr┱“ */(this.spr_u2031_.spr_u2026__u222B_/* $VF was: spr…∫ */(i));
+         i++;
+         asprooe[k] = sprooe;
+      }
 
-    private /* synthetic */ sprcte(sprbne sprbne2) {
-        this.cfr_renamed_4 = sprbne2;
-    }
+      return asprooe;
+   }
 
-    public static sprcte cfr_renamed_23(Object arg0) {
-        if (arg0 instanceof sprcte) {
-            return (sprcte)arg0;
-        }
-        if (arg0 != null) {
-            return new sprcte(sprbne.cfr_renamed_23(arg0));
-        }
-        return null;
-    }
+   public static sprcte spr_u2531__u201C_/* $VF was: spr┱“ */(Object object) {
+      if (object instanceof sprcte) {
+         return (sprcte)object;
+      } else {
+         return object != null ? new sprcte(sprbne.spr_u2531__u201C_/* $VF was: spr┱“ */(object)) : null;
+      }
+   }
 
-    @Override
-    public sprvva cfr_renamed_119() {
-        return this.cfr_renamed_4;
-    }
+   @Override
+   public sprvva spr_u201C_/* $VF was: spr“ */() {
+      return this.spr_u2031_;
+   }
+
+   private sprcte(com.spire.presentation.packages.sprbne arg0) {
+      super();
+      this.spr_u2031_ = arg0;
+   }
 }
-

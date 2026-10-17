@@ -1,0 +1,22 @@
+{
+  "status": "PASS_SOURCE_ONLY_BUILD_AND_RUNTIME_PACKAGE",
+  "sources": 25668,
+  "runtimeClasses": 25757,
+  "resources": 72,
+  "licenses": 3,
+  "entries": 25832,
+  "jar": "spire.presentation-11.8.3-source.jar",
+  "jarBytes": 67496747,
+  "sha256": "ccdeb2d8db907da05834fc4a9fe62c65b695d4be017e298313094e1ce8a8151e",
+  "canonicalClassesIdenticalToTested3615": true,
+  "onlyAddedEntrySinceJarVisualTests": "META-INF/licenses/JNA-AL2.0.txt",
+  "businessClassesAndResourcesByteIdenticalToTestedJar": true,
+  "buildOnlyAdapterExcluded": true,
+  "diagnosticReportsExcluded": true,
+  "originalOrDependencyJarsUsed": false,
+  "bytecodeMajor": 69,
+  "packagingToolSha256": "23c65ed2b2d005d61b2bc3032d3d02fe678eaeaa1720690e85643d531903be07",
+  "sourceManifestSha256": "ee5a51db5a9da192d2a7ecf214c3629a96e46b44c6a6e27c97c5255ce48775ef",
+  "metadataMapSha256": "0df493d6dc373306591db9230f23178666d5aad5dccbd320c91de405c374f38c",
+  "scope": "Fullclean sourcecompile/pruning/metadata replay3624;packaging-only notice inclusion anddiagnostic exclusion validated with ZIP exactallowlist,resources/notices/classbyteidentity. No original/dependency business classes substituted."
+}

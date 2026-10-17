@@ -1,17 +1,11 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.spruuc;
-
 public interface sprzc {
-    public boolean cfr_renamed_2814();
+   boolean spr_u251F__uFEFF__u2014_/* $VF was: spr┟﻿— */();
 
-    public spruuc cfr_renamed_2813();
+   spruuc spr_u2592__uFEFF__u2014_/* $VF was: spr▒﻿— */();
 
-    public byte[] cfr_renamed_2811();
+   byte[] spr_u2585__uFEFF__u2014_/* $VF was: spr▅﻿— */();
 
-    public void cfr_renamed_2812();
+   void spr_u215E_/* $VF was: spr⅞ */();
 }
-

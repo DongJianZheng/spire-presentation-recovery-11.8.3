@@ -1,65 +1,50 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprajk;
-import com.spire.presentation.packages.spreik;
-import com.spire.presentation.packages.sprgxh;
-import com.spire.presentation.packages.sprhfm;
-import com.spire.presentation.packages.sprkoe;
-import com.spire.presentation.packages.sprlem;
-import com.spire.presentation.packages.sproik;
-import com.spire.presentation.packages.sprqxk;
-import com.spire.presentation.packages.spruhk;
-import com.spire.presentation.packages.sprxrk;
-import com.spire.presentation.packages.sprynm;
 import java.util.Collections;
 import java.util.HashMap;
+import java.util.Iterator;
 import java.util.Map;
 
 public class spruik {
-    private static HashMap<sprgxh, String> cfr_renamed_1;
-    private static final Map<sprlem, String> cfr_renamed_2;
-    private static final Map<String, String> cfr_renamed_3;
-    private static final Map<String, sprlem> cfr_renamed_4;
+   private static HashMap<sprgxh, String> spr_u2026_;
+   private static final Map<sprlem, String> spr_u203C_;
+   private static final Map<String, String> spr_u201D_;
+   private static final Map<String, sprlem> spr_u2031_;
 
-    public static String cfr_renamed_7555(sprlem arg0) {
-        return cfr_renamed_2.get(arg0);
-    }
+   static {
+      spr_u2031_ = Collections.unmodifiableMap(new sprajk());
+      spr_u201D_ = Collections.unmodifiableMap(new sproik());
+      spr_u2026_ = new spreik();
+      spr_u203C_ = Collections.unmodifiableMap(new spruhk());
+   }
 
-    public static /* synthetic */ Map cfr_renamed_2413() {
-        return cfr_renamed_4;
-    }
+   public static String spr_u251E__u233C_/* $VF was: spr┞⌼ */(sprlem sprlem) {
+      return spr_u203C_.get(sprlem);
+   }
 
-    public static String cfr_renamed_9844(sprqxk arg0) {
-        if (arg0 instanceof sprxrk) {
-            return spruik.cfr_renamed_7555(((sprxrk)arg0).cfr_renamed_313());
-        }
-        return spruik.cfr_renamed_9845(arg0.cfr_renamed_1769());
-    }
+   public static Map spr_u2584__u2022_() {
+      return spr_u2031_;
+   }
 
-    static {
-        cfr_renamed_4 = Collections.unmodifiableMap(new sprajk());
-        cfr_renamed_3 = Collections.unmodifiableMap(new sproik());
-        cfr_renamed_1 = new spreik();
-        cfr_renamed_2 = Collections.unmodifiableMap(new spruhk());
-    }
+   public static String spr_u2520__u2446_/* $VF was: spr┠⑆ */(sprqxk sprqxk) {
+      return sprqxk instanceof sprxrk
+         ? spr_u251E__u233C_/* $VF was: spr┞⌼ */(((sprxrk)sprqxk).spr_u232D__uFEFF__u2014_/* $VF was: spr⌭﻿— */())
+         : spr_u258B__u2446_/* $VF was: spr▋⑆ */(sprqxk.spr_u00AC__u203C_/* $VF was: spr¬‼ */());
+   }
 
-    public static sprhfm cfr_renamed_9846(String arg0) {
-        return sprynm.cfr_renamed_7994(cfr_renamed_4.get(sprkoe.cfr_renamed_425(arg0)));
-    }
+   public static sprhfm spr_u2543__u2444_/* $VF was: spr╃⑄ */(String s) {
+      return sprynm.spr_u2510__u2449_/* $VF was: spr┐⑉ */(spr_u2031_.get(sprkoe.spr_u2578__u201D_/* $VF was: spr╸” */(s)));
+   }
 
-    public static sprhfm cfr_renamed_9847(sprlem arg0) {
-        return sprynm.cfr_renamed_7994(arg0);
-    }
+   public static sprhfm spr_u253D__u2446_/* $VF was: spr┽⑆ */(sprlem sprlem) {
+      return sprynm.spr_u2510__u2449_/* $VF was: spr┐⑉ */(sprlem);
+   }
 
-    public static String cfr_renamed_9845(sprgxh arg0) {
-        return cfr_renamed_3.get(cfr_renamed_1.get(arg0));
-    }
+   public static String spr_u258B__u2446_/* $VF was: spr▋⑆ */(sprgxh sprgxh) {
+      return spr_u201D_.get(spr_u2026_.get(sprgxh));
+   }
 
-    public static sprlem cfr_renamed_1837(String arg0) {
-        return cfr_renamed_4.get(arg0);
-    }
+   public static sprlem spr_u2507__u06E9_/* $VF was: spr┇۩ */(String s) {
+      return spr_u2031_.get(s);
+   }
 }
-

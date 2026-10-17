@@ -1,61 +1,47 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprtfd;
-import com.spire.presentation.packages.sprygd;
-import com.spire.presentation.packages.sprykd;
-import com.spire.presentation.packages.sprzmd;
 import java.math.BigInteger;
 import java.security.SecureRandom;
 
 public class sprkid {
-    private static final BigInteger cfr_renamed_1 = BigInteger.valueOf(1L);
-    private SecureRandom cfr_renamed_2;
-    private int cfr_renamed_3;
-    private int cfr_renamed_4;
+   private static final BigInteger spr_u2026_ = BigInteger.valueOf(1L);
+   private SecureRandom spr_u203C_;
+   private int spr_u201D_;
+   private int spr_u2031_;
 
-    public sprygd cfr_renamed_2493() {
-        sprkid sprkid2 = this;
-        BigInteger bigInteger = sprykd.cfr_renamed_3519(sprkid2.cfr_renamed_4, sprkid2.cfr_renamed_3, this.cfr_renamed_2)[1];
-        BigInteger bigInteger2 = sprykd.cfr_renamed_3531(bigInteger, this.cfr_renamed_2);
-        BigInteger bigInteger3 = sprykd.cfr_renamed_3531(bigInteger, this.cfr_renamed_2);
-        BigInteger bigInteger4 = bigInteger2;
-        while (bigInteger4.equals(bigInteger3)) {
-            bigInteger3 = sprykd.cfr_renamed_3531(bigInteger, this.cfr_renamed_2);
-            bigInteger4 = bigInteger2;
-        }
-        return new sprygd(bigInteger, bigInteger2, bigInteger3, new sprtfd());
-    }
+   public sprygd spr_u2580__uFE3B_/* $VF was: spr▀︻ */() {
+      BigInteger biginteger;
+      BigInteger biginteger4 = biginteger = sprykd.spr_u250E__uFE3C_/* $VF was: spr┎︼ */(this.spr_u2031_, this.spr_u201D_, this.spr_u203C_)[1];
+      BigInteger biginteger1 = sprykd.spr_u2121__uFE3C_/* $VF was: spr℡︼ */(biginteger4, this.spr_u203C_);
+      BigInteger biginteger2 = sprykd.spr_u2121__uFE3C_/* $VF was: spr℡︼ */(biginteger4, this.spr_u203C_);
 
-    public static /* synthetic */ BigInteger cfr_renamed_2413() {
-        return cfr_renamed_1;
-    }
+      for (BigInteger biginteger3 = biginteger1; biginteger3.equals(biginteger2); biginteger3 = biginteger1) {
+         biginteger2 = sprykd.spr_u2121__uFE3C_/* $VF was: spr℡︼ */(biginteger, this.spr_u203C_);
+      }
 
-    public sprygd cfr_renamed_3532(sprzmd arg0) {
-        sprzmd sprzmd2 = arg0;
-        BigInteger bigInteger = sprzmd2.cfr_renamed_1155();
-        BigInteger bigInteger2 = sprzmd2.cfr_renamed_1145();
-        BigInteger bigInteger3 = sprykd.cfr_renamed_3531(bigInteger, this.cfr_renamed_2);
-        BigInteger bigInteger4 = bigInteger2;
-        while (bigInteger4.equals(bigInteger3)) {
-            bigInteger3 = sprykd.cfr_renamed_3531(bigInteger, this.cfr_renamed_2);
-            bigInteger4 = bigInteger2;
-        }
-        return new sprygd(bigInteger, bigInteger2, bigInteger3, new sprtfd());
-    }
+      return new sprygd(biginteger, biginteger1, biginteger2, new sprtfd());
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public void cfr_renamed_2492(int n, int n2, SecureRandom secureRandom) {
-        void arg1;
-        void arg0;
-        sprkid sprkid2 = this;
-        this.cfr_renamed_4 = arg0;
-        sprkid2.cfr_renamed_3 = arg1;
-        sprkid2.cfr_renamed_2 = secureRandom;
-    }
+   public sprygd spr_u00A9__uFE3C_/* $VF was: spr©︼ */(sprzmd sprzmd) {
+      BigInteger biginteger = sprzmd.spr_u2523__u2046_/* $VF was: spr┣⁆ */();
+      BigInteger biginteger1 = sprzmd.spr_u2584__u2020_/* $VF was: spr▄† */();
+      BigInteger biginteger2 = sprykd.spr_u2121__uFE3C_/* $VF was: spr℡︼ */(biginteger, this.spr_u203C_);
+
+      for (BigInteger biginteger3 = biginteger1; biginteger3.equals(biginteger2); biginteger3 = biginteger1) {
+         biginteger2 = sprykd.spr_u2121__uFE3C_/* $VF was: spr℡︼ */(biginteger, this.spr_u203C_);
+      }
+
+      return new sprygd(biginteger, biginteger1, biginteger2, new sprtfd());
+   }
+
+   public void spr_u2532__uFE3C_/* $VF was: spr┲︼ */(int i, int j, SecureRandom securerandom) {
+      this.spr_u2031_ = i;
+      this.spr_u201D_ = j;
+      this.spr_u203C_ = securerandom;
+   }
+
+   
+       public static /* synthetic */ BigInteger spr_u2584__u2022_() {
+           return spr_u2026_;
+       }
 }
-

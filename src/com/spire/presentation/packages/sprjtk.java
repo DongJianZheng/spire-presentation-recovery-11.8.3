@@ -1,44 +1,29 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprcuk;
-import com.spire.presentation.packages.spryye;
+public class sprjtk extends spryye {
+   private sprcuk spr_u2031_;
 
-public class sprjtk
-extends spryye {
-    private sprcuk cfr_renamed_4;
+   @Override
+   public int hashCode() {
+      return this.spr_u2031_ != null ? this.spr_u2031_.hashCode() : 0;
+   }
 
-    public int hashCode() {
-        if (this.cfr_renamed_4 != null) {
-            return this.cfr_renamed_4.hashCode();
-        }
-        return 0;
-    }
+   public sprjtk(boolean i, sprcuk sprcuk) {
+      super((boolean)i);
+      this.spr_u2031_ = sprcuk;
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprjtk(boolean bl, sprcuk sprcuk2) {
-        super((boolean)arg0);
-        void arg0;
-        this.cfr_renamed_4 = sprcuk2;
-    }
+   @Override
+   public boolean equals(Object object) {
+      if (!(object instanceof sprjtk)) {
+         return false;
+      }
 
-    public boolean equals(Object arg0) {
-        if (!(arg0 instanceof sprjtk)) {
-            return false;
-        }
-        sprjtk sprjtk2 = (sprjtk)arg0;
-        if (this.cfr_renamed_4 == null) {
-            return sprjtk2.cfr_renamed_284() == null;
-        }
-        return this.cfr_renamed_4.equals(sprjtk2.cfr_renamed_284());
-    }
+      sprjtk sprjtk = (sprjtk)object;
+      return this.spr_u2031_ == null ? sprjtk.spr_u25D1_/* $VF was: spr◑ */() == null : this.spr_u2031_.equals(sprjtk.spr_u25D1_/* $VF was: spr◑ */());
+   }
 
-    public sprcuk cfr_renamed_284() {
-        return this.cfr_renamed_4;
-    }
+   public sprcuk spr_u25D1_/* $VF was: spr◑ */() {
+      return this.spr_u2031_;
+   }
 }
-

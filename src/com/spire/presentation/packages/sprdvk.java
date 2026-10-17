@@ -1,108 +1,99 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprbj;
-import com.spire.presentation.packages.sprfdl;
-import com.spire.presentation.packages.sprhyda;
-import com.spire.presentation.packages.spriil;
-import com.spire.presentation.packages.sprjs;
-import com.spire.presentation.packages.sprki;
-import com.spire.presentation.packages.sprkv;
-import com.spire.presentation.packages.sprlbl;
-import com.spire.presentation.packages.sprmuk;
-import com.spire.presentation.packages.sprnzk;
-import com.spire.presentation.packages.sproze;
-import com.spire.presentation.packages.sprrkl;
-import com.spire.presentation.packages.sprtpk;
-import com.spire.presentation.packages.sprwfq;
-import com.spire.presentation.packages.sprybl;
-import com.spire.presentation.packages.spryzk;
-import com.spire.presentation.packages.sprzuk;
 import java.security.SecureRandom;
 
-public class sprdvk
-implements sprkv {
-    private sprjs cfr_renamed_91;
-    private boolean cfr_renamed_0;
-    private boolean cfr_renamed_1;
-    private sprmuk cfr_renamed_2;
-    private SecureRandom cfr_renamed_3;
-    private boolean cfr_renamed_4;
+/** @deprecated */
+public class sprdvk implements sprkv {
+   private sprjs spr_u2018_;
+   private boolean spr_u2020_;
+   private boolean spr_u2026_;
+   private sprmuk spr_u203C_;
+   private SecureRandom spr_u201D_;
+   private boolean spr_u2031_;
 
-    @Override
-    public void cfr_renamed_5692(sprbj arg0) throws IllegalArgumentException {
-        if (!(arg0 instanceof sprmuk)) {
-            throw new IllegalArgumentException(sprwfq.cfr_renamed_9("j\u0014\u000f<J.\u000f%J&Z>]2K"));
-        }
-        this.cfr_renamed_2 = (sprmuk)arg0;
-        sprybl.cfr_renamed_9170(new sprfdl(sprhyda.cfr_renamed_9("\u0015*\u0019,\u0003\"5\u0004"), sprrkl.cfr_renamed_9917(this.cfr_renamed_2.cfr_renamed_284().cfr_renamed_1769()), arg0, spriil.cfr_renamed_0));
-    }
+   @Override
+   public void spr_u2547__u2013_/* $VF was: spr╇– */(sprbj sprbj) throws IllegalArgumentException {
+      if (!(sprbj instanceof sprmuk)) {
+         throw new IllegalArgumentException(sprwfq.spr_u2156__u201C_/* $VF was: spr⅖“ */("j\u0014\u000f<J.\u000f%J&Z>]2K"));
+      }
 
-    public sprbj cfr_renamed_3487(byte[] arg0, int arg1) {
-        return this.cfr_renamed_3485(arg0, 0, arg1);
-    }
+      this.spr_u203C_ = (sprmuk)sprbj;
+      sprybl.spr_u322C__u20DD__u246B_/* $VF was: spr㈬⃝⑫ */(
+         new sprfdl(
+            sprhyda.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u0015*\u0019,\u0003\"5\u0004"),
+            sprrkl.spr_u2587__u244A_/* $VF was: spr▇⑊ */(this.spr_u203C_.spr_u25D1_/* $VF was: spr◑ */().spr_u00AC__u203C_/* $VF was: spr¬‼ */()),
+            sprbj,
+            spriil.spr_u2020_
+         )
+      );
+   }
 
-    public sprbj cfr_renamed_3488(byte[] arg0, int arg1) {
-        return this.cfr_renamed_1456(arg0, 0, arg0.length, arg1);
-    }
+   /** @deprecated */
+   public sprbj spr_u25CF__uFE3B_/* $VF was: spr●︻ */(byte[] abyte, int i) {
+      return this.spr_u253A__uFEFF__u2014_/* $VF was: spr┺﻿— */(abyte, 0, i);
+   }
 
-    @Override
-    public sprbj cfr_renamed_3485(byte[] arg0, int arg1, int arg2) throws IllegalArgumentException {
-        if (!(this.cfr_renamed_2 instanceof sprnzk)) {
-            throw new IllegalArgumentException(sprwfq.cfr_renamed_9("\u0007Z5C>LwD2Vw]2^\"F%J3\u000f1@%\u000f2A4]._#F8A"));
-        }
-        sprdvk sprdvk2 = this;
-        sprdvk sprdvk3 = this;
-        sprki sprki2 = new spryzk(arg2, sprdvk2.cfr_renamed_91, sprdvk2.cfr_renamed_3, sprdvk3.cfr_renamed_4, sprdvk3.cfr_renamed_1, this.cfr_renamed_0).cfr_renamed_5686(this.cfr_renamed_2);
-        byte[] byArray = sprki2.cfr_renamed_5684();
-        System.arraycopy(byArray, 0, arg0, arg1, byArray.length);
-        return new sprtpk(sprki2.cfr_renamed_3880());
-    }
+   /** @deprecated */
+   public sprbj spr_u2103__uFE3B_/* $VF was: spr℃︻ */(byte[] abyte, int i) {
+      return this.spr_u2504__uFEFF__u2014_/* $VF was: spr┄﻿— */(abyte, 0, abyte.length, i);
+   }
 
-    public sprdvk(sprjs arg0, SecureRandom arg1, boolean arg2, boolean arg3, boolean arg4) {
-        sprdvk sprdvk2;
-        sprdvk sprdvk3 = this;
-        sprdvk3.cfr_renamed_91 = arg0;
-        sprdvk3.cfr_renamed_3 = arg1;
-        this.cfr_renamed_4 = arg2;
-        if (this.cfr_renamed_4) {
-            sprdvk2 = this;
-            this.cfr_renamed_1 = false;
-        } else {
-            sprdvk2 = this;
-            this.cfr_renamed_1 = arg3;
-        }
-        sprdvk2.cfr_renamed_0 = arg4;
-    }
+   /** @deprecated */
+   @Override
+   public sprbj spr_u253A__uFEFF__u2014_/* $VF was: spr┺﻿— */(byte[] abyte, int i, int j) throws IllegalArgumentException {
+      if (!(this.spr_u203C_ instanceof sprnzk)) {
+         throw new IllegalArgumentException(sprwfq.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u0007Z5C>LwD2Vw]2^\"F%J3\u000f1@%\u000f2A4]._#F8A"));
+      }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprdvk(sprjs sprjs2, SecureRandom secureRandom) {
-        void arg1;
-        void arg0;
-        sprdvk sprdvk2 = this;
-        sprdvk sprdvk3 = this;
-        this.cfr_renamed_91 = arg0;
-        sprdvk3.cfr_renamed_3 = arg1;
-        sprdvk3.cfr_renamed_4 = false;
-        sprdvk2.cfr_renamed_1 = false;
-        sprdvk2.cfr_renamed_0 = false;
-    }
+      sprki sprki;
+      byte[] abyte1;
+      System.arraycopy(
+         abyte1 = (sprki = new spryzk(j, this.spr_u2018_, this.spr_u201D_, this.spr_u2031_, this.spr_u2026_, this.spr_u2020_).spr_u2247__u00AC_/* $VF was: spr≇¬ */(this.spr_u203C_))
+            .spr_u2525__u2013_/* $VF was: spr┥– */(),
+         0,
+         abyte,
+         i,
+         abyte1.length
+      );
+      return new sprtpk(sprki.spr_u2519__u2013_/* $VF was: spr┙– */());
+   }
 
-    @Override
-    public sprbj cfr_renamed_1456(byte[] arg0, int arg1, int arg2, int arg3) throws IllegalArgumentException {
-        if (!(this.cfr_renamed_2 instanceof sprzuk)) {
-            throw new IllegalArgumentException(sprhyda.cfr_renamed_9("9\"\u0000&\b$\fp\u00025\u0010p\u001b5\u0018%\u0000\"\f4I6\u0006\"I5\u00073\u001b)\u0019$\u0000?\u0007"));
-        }
-        sprzuk sprzuk2 = (sprzuk)this.cfr_renamed_2;
-        sprdvk sprdvk2 = this;
-        sprdvk sprdvk3 = this;
-        int n = arg1;
-        byte[] byArray = new sprlbl(sprzuk2, arg3, sprdvk2.cfr_renamed_91, sprdvk2.cfr_renamed_4, sprdvk3.cfr_renamed_1, sprdvk3.cfr_renamed_0).cfr_renamed_5685(sproze.cfr_renamed_533(arg0, n, n + arg2));
-        return new sprtpk(byArray);
-    }
+   public sprdvk(sprjs sprjs, SecureRandom securerandom, boolean i, boolean j, boolean k) {
+      this.spr_u2018_ = sprjs;
+      this.spr_u201D_ = securerandom;
+      this.spr_u2031_ = (boolean)i;
+      sprdvk sprdvk;
+      if (i) {
+         sprdvk = this;
+         this.spr_u2026_ = false;
+      } else {
+         sprdvk = this;
+         this.spr_u2026_ = (boolean)j;
+      }
+
+      sprdvk.spr_u2020_ = (boolean)k;
+   }
+
+   public sprdvk(sprjs sprjs, SecureRandom securerandom) {
+      this.spr_u2018_ = sprjs;
+      this.spr_u201D_ = securerandom;
+      this.spr_u2031_ = false;
+      this.spr_u2026_ = false;
+      this.spr_u2020_ = false;
+   }
+
+   /** @deprecated */
+   @Override
+   public sprbj spr_u2504__uFEFF__u2014_/* $VF was: spr┄﻿— */(byte[] abyte, int i, int j, int k) throws IllegalArgumentException {
+      if (!(this.spr_u203C_ instanceof sprzuk)) {
+         throw new IllegalArgumentException(
+            sprhyda.spr_u2156__u201C_/* $VF was: spr⅖“ */("9\"\u0000&\b$\fp\u00025\u0010p\u001b5\u0018%\u0000\"\f4I6\u0006\"I5\u00073\u001b)\u0019$\u0000?\u0007")
+         );
+      }
+
+      sprzuk sprzuk = (sprzuk)this.spr_u203C_;
+      byte[] abyte1 = new sprlbl(sprzuk, k, this.spr_u2018_, this.spr_u2031_, this.spr_u2026_, this.spr_u2020_)
+         .spr_u00AC__u00AC_/* $VF was: spr¬¬ */(sproze.spr_u25A7__u201D_/* $VF was: spr▧” */(abyte, i, i + j));
+      return new sprtpk(abyte1);
+   }
 }
-

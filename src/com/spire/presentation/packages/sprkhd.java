@@ -1,46 +1,38 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprta;
 import java.io.FilterInputStream;
 import java.io.IOException;
 import java.io.InputStream;
 
-public class sprkhd
-extends FilterInputStream {
-    public sprta cfr_renamed_4;
+public class sprkhd extends FilterInputStream {
+   public sprta spr_u2031_;
 
-    @Override
-    public int read(byte[] arg0, int arg1, int arg2) throws IOException {
-        int n = this.in.read(arg0, arg1, arg2);
-        if (n > 0) {
-            this.cfr_renamed_4.cfr_renamed_1197(arg0, arg1, n);
-        }
-        return n;
-    }
+   @Override
+   public int read(byte[] abyte, int i, int j) throws IOException {
+      int k;
+      if ((k = this.in.read(abyte, i, j)) > 0) {
+         this.spr_u2031_.spr_u2449_/* $VF was: spr⑉ */(abyte, i, k);
+      }
 
-    @Override
-    public int read() throws IOException {
-        int n = this.in.read();
-        if (n >= 0) {
-            this.cfr_renamed_4.cfr_renamed_1221((byte)n);
-        }
-        return n;
-    }
+      return k;
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprkhd(InputStream inputStream, sprta sprta2) {
-        super((InputStream)arg0);
-        void arg0;
-        this.cfr_renamed_4 = sprta2;
-    }
+   @Override
+   public int read() throws IOException {
+      int i;
+      if ((i = this.in.read()) >= 0) {
+         this.spr_u2031_.spr_u244A_/* $VF was: spr⑊ */((byte)i);
+      }
 
-    public sprta cfr_renamed_3489() {
-        return this.cfr_renamed_4;
-    }
+      return i;
+   }
+
+   public sprkhd(InputStream inputstream, sprta sprta) {
+      super(inputstream);
+      this.spr_u2031_ = sprta;
+   }
+
+   public sprta spr_u203B__uFE3C_/* $VF was: spr※︼ */() {
+      return this.spr_u2031_;
+   }
 }
-

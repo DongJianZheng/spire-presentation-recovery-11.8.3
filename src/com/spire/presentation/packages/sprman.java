@@ -1,64 +1,53 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprbqn;
-import com.spire.presentation.packages.sprdx;
-import com.spire.presentation.packages.sprtea;
-
 @sprtea
-public abstract class sprman
-implements sprdx {
-    private sprdx cfr_renamed_2;
-    public sprbqn cfr_renamed_12649;
-    private int cfr_renamed_3;
-    private sprdx cfr_renamed_12763;
+public abstract class sprman implements sprdx {
+   private sprdx spr_u203C_;
+   public sprbqn spr_u2031_bqn;
+   private int spr_u201D_;
+   private sprdx spr_u2031_ = null;
 
-    @Override
-    public boolean cfr_renamed_12730() {
-        return this.cfr_renamed_12763 != null;
-    }
+   @Override
+   public boolean spr_u2505__u00AC_/* $VF was: spr┅¬ */() {
+      return this.spr_u2031_ != null;
+   }
 
-    public sprman(int n) {
-        sprman sprman2 = this;
-        this.cfr_renamed_12763 = null;
-        sprman2.cfr_renamed_2 = null;
-        sprman2.cfr_renamed_3 = n;
-    }
+   public sprman(int i) {
+      this.spr_u203C_ = null;
+      this.spr_u201D_ = i;
+   }
 
-    @Override
-    public sprdx cfr_renamed_11632() {
-        this.cfr_renamed_12763 = (sprman)this.cfr_renamed_12099();
-        ((sprman)this.cfr_renamed_12763).cfr_renamed_2 = this;
-        return this.cfr_renamed_12446();
-    }
+   @Override
+   public sprdx spr_u2513__u00A9_/* $VF was: spr┓© */() {
+      this.spr_u2031_ = (sprman)this.spr_u322E__u20DE__u2013_/* $VF was: spr㈮⃞– */();
+      ((sprman)this.spr_u2031_).spr_u203C_ = this;
+      return this.spr_u215A__u2506_/* $VF was: spr⅚┆ */();
+   }
 
-    @Override
-    public abstract Object cfr_renamed_12099();
+   @Override
+   public abstract Object spr_u322E__u20DE__u2013_/* $VF was: spr㈮⃞– */();
 
-    @Override
-    public boolean cfr_renamed_12532() {
-        return this.cfr_renamed_2 != null;
-    }
+   @Override
+   public boolean spr_u2518__u00A9_/* $VF was: spr┘© */() {
+      return this.spr_u203C_ != null;
+   }
 
-    @Override
-    public sprdx cfr_renamed_12689() {
-        return this.cfr_renamed_12533();
-    }
+   @Override
+   public sprdx spr_u2511__u00A9_/* $VF was: spr┑© */() {
+      return this.spr_u2519__u2506_/* $VF was: spr┙┆ */();
+   }
 
-    public sprdx cfr_renamed_12533() {
-        return this.cfr_renamed_2;
-    }
+   public sprdx spr_u2519__u2506_/* $VF was: spr┙┆ */() {
+      return this.spr_u203C_;
+   }
 
-    public int cfr_renamed_12589() {
-        return this.cfr_renamed_3;
-    }
+   public int spr_u215A__uFEFF__u2014_/* $VF was: spr⅚﻿— */() {
+      return this.spr_u201D_;
+   }
 
-    public abstract void cfr_renamed_11665();
+   public abstract void spr_u215D__u2122_/* $VF was: spr⅝™ */();
 
-    public sprdx cfr_renamed_12446() {
-        return this.cfr_renamed_12763;
-    }
+   public sprdx spr_u215A__u2506_/* $VF was: spr⅚┆ */() {
+      return this.spr_u2031_;
+   }
 }
-

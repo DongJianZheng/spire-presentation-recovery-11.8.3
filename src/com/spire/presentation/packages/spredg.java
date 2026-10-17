@@ -1,45 +1,34 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprgye;
-import com.spire.presentation.packages.sprhfg;
-import com.spire.presentation.packages.sprii;
-import com.spire.presentation.packages.sprjbg;
-import com.spire.presentation.packages.sprkeg;
-import com.spire.presentation.packages.sprneg;
-import com.spire.presentation.packages.sprsil;
-import com.spire.presentation.packages.sprwuf;
 import java.security.SecureRandom;
 
-public class spredg
-implements sprii {
-    private sprwuf cfr_renamed_3;
-    private SecureRandom cfr_renamed_4;
+public class spredg implements sprii {
+   private sprwuf spr_u201D_;
+   private SecureRandom spr_u2031_;
 
-    @Override
-    public sprsil cfr_renamed_1223() {
-        return this.cfr_renamed_1297();
-    }
+   @Override
+   public sprsil spr_u2503_/* $VF was: spr┃ */() {
+      return this.spr_u2504__u2046_/* $VF was: spr┄⁆ */();
+   }
 
-    private /* synthetic */ sprsil cfr_renamed_1297() {
-        sprhfg sprhfg2 = this.cfr_renamed_3.cfr_renamed_143();
-        sprhfg2.cfr_renamed_3251(this.cfr_renamed_4);
-        byte[][] byArray = sprhfg2.cfr_renamed_7016();
-        sprkeg sprkeg2 = new sprkeg(this.cfr_renamed_3, byArray[0], byArray[1]);
-        sprneg sprneg2 = new sprneg(this.cfr_renamed_3, byArray[2], byArray[3], byArray[4], byArray[0], byArray[1]);
-        return new sprsil(sprkeg2, sprneg2);
-    }
+   @Override
+   public void spr_u253A_/* $VF was: spr┺ */(sprgye sprgye) {
+      this.spr_u2440__u222E_/* $VF was: spr⑀∮ */(sprgye);
+   }
 
-    @Override
-    public void cfr_renamed_5536(sprgye arg0) {
-        this.cfr_renamed_5537(arg0);
-    }
 
-    private /* synthetic */ void cfr_renamed_5537(sprgye arg0) {
-        this.cfr_renamed_3 = ((sprjbg)arg0).cfr_renamed_284();
-        this.cfr_renamed_4 = arg0.cfr_renamed_1295();
-    }
+   private /* synthetic */ sprsil spr_u2504__u2046_() {
+           sprhfg sprhfg2 = this.spr_u201D_.spr_u2541__u201C_();
+           sprhfg2.spr_u2578_(this.spr_u2031_);
+           byte[][] byArray = sprhfg2.spr_u2520__u2328_();
+           sprkeg sprkeg2 = new sprkeg(this.spr_u201D_, byArray[0], byArray[1]);
+           sprneg sprneg2 = new sprneg(this.spr_u201D_, byArray[2], byArray[3], byArray[4], byArray[0], byArray[1]);
+           return new sprsil((spryye)sprkeg2, (spryye)sprneg2);
+       }
+
+
+   private /* synthetic */ void spr_u2440__u222E_(sprgye arg0) {
+           this.spr_u201D_ = ((sprjbg)arg0).spr_u25D1_();
+           this.spr_u2031_ = arg0.spr_u257D__u2046_();
+       }
 }
-

@@ -1,73 +1,47 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprczx;
 import java.util.LinkedList;
 import java.util.logging.Level;
 import java.util.logging.Logger;
 
-public class sprifj
-implements Runnable {
-    private final LinkedList<Runnable> cfr_renamed_3;
-    private static final Logger cfr_renamed_4 = Logger.getLogger(sprifj.class.getName());
+public class sprifj implements Runnable {
+   private final LinkedList<Runnable> spr_u201D_ = new LinkedList<>();
+   private static final Logger spr_u2031_ = Logger.getLogger(sprifj.class.getName());
 
-    public sprifj() {
-        sprifj sprifj2 = this;
-        sprifj2.cfr_renamed_3 = new LinkedList();
-    }
+   public void spr_u3004__u233C_/* $VF was: spr〄⌼ */(Runnable runnable) {
+      synchronized (this.spr_u201D_) {
+         this.spr_u201D_.add(runnable);
+      }
+   }
 
-    /*
-     * WARNING - Removed try catching itself - possible behaviour change.
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    public void cfr_renamed_9321(Runnable arg0) {
-        LinkedList<Runnable> linkedList = this.cfr_renamed_3;
-        synchronized (linkedList) {
-            this.cfr_renamed_3.add(arg0);
-            return;
-        }
-    }
+   @Override
+   public void run() {
+      while (!Thread.currentThread().isInterrupted()) {
+         Runnable runnable;
+         synchronized (this.spr_u201D_) {
+            runnable = this.spr_u201D_.poll();
+         }
 
-    /*
-     * WARNING - Removed try catching itself - possible behaviour change.
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     * Converted monitor instructions to comments
-     * Lifted jumps to return sites
-     */
-    @Override
-    public void run() {
-        while (true) {
-            if (Thread.currentThread().isInterrupted()) {
-                if (!cfr_renamed_4.isLoggable(Level.FINE)) return;
-                cfr_renamed_4.fine(sprczx.cfr_renamed_9("\u001f\u001f\u000e\u0003\u0015\u0001\u0003Q\u000e\u0019\b\u0014\u001b\u0015Z\u0018\u0014\u0005\u001f\u0003\b\u0004\n\u0005\u001f\u0015Z\\Z\u0014\u0002\u0018\u000e\u0018\u0014\u0016"));
-                return;
-            }
-            LinkedList<Runnable> linkedList = this.cfr_renamed_3;
-            // MONITORENTER : linkedList
-            Runnable runnable = this.cfr_renamed_3.poll();
-            // MONITOREXIT : linkedList
-            if (runnable != null) {
-                try {
-                    runnable.run();
-                }
-                catch (Throwable throwable) {}
-                continue;
-            }
+         if (runnable != null) {
             try {
-                Thread.sleep(5000L);
+               runnable.run();
+            } catch (Throwable throwable) {
             }
-            catch (InterruptedException interruptedException) {
-                Thread.currentThread().interrupt();
-                continue;
+         } else {
+            try {
+               Thread.sleep(5000L);
+            } catch (InterruptedException interruptedexception) {
+               Thread.currentThread().interrupt();
             }
-            break;
-        }
-    }
-}
+         }
+      }
 
+      if (spr_u2031_.isLoggable(Level.FINE)) {
+         spr_u2031_.fine(
+            sprczx.spr_u2156__u201C_/* $VF was: spr⅖“ */(
+               "\u001f\u001f\u000e\u0003\u0015\u0001\u0003Q\u000e\u0019\b\u0014\u001b\u0015Z\u0018\u0014\u0005\u001f\u0003\b\u0004\n\u0005\u001f\u0015Z\\Z\u0014\u0002\u0018\u000e\u0018\u0014\u0016"
+            )
+         );
+      }
+   }
+}

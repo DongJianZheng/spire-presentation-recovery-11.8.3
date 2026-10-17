@@ -1,95 +1,84 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprael;
-import com.spire.presentation.packages.sprali;
-import com.spire.presentation.packages.spraxk;
-import com.spire.presentation.packages.sprbj;
-import com.spire.presentation.packages.sprewk;
-import com.spire.presentation.packages.sprfiz;
-import com.spire.presentation.packages.sprjcf;
-import com.spire.presentation.packages.sprmr;
-import com.spire.presentation.packages.sprzal;
+public class sprmyk extends sprewk {
+   @Override
+   public String spr_u2589_/* $VF was: spr▉ */() {
+      return sprali.spr_u2156__u201C_/* $VF was: spr⅖“ */("+{^\u0010\\");
+   }
 
-public class sprmyk
-extends sprewk {
-    @Override
-    public String cfr_renamed_1315() {
-        return sprali.cfr_renamed_9("+{^\u0010\\");
-    }
+   @Override
+   public void spr_u25A8__uFEFF__u2014_/* $VF was: spr▨﻿— */(boolean i, sprbj sprbj) {
+      this.spr_u203C_ = (boolean)i;
+      this.spr_u201D_ = (spraxk)sprbj;
+      sprmr sprmr = this.spr_u2031_;
+      boolean flag;
+      sprmyk sprmyk;
+      if (!this.spr_u201D_.spr_u258E__u233E_/* $VF was: spr▎⌾ */()) {
+         flag = true;
+         sprmyk = this;
+      } else {
+         flag = false;
+         sprmyk = this;
+      }
 
-    /*
-     * WARNING - void declaration
-     */
-    @Override
-    public void cfr_renamed_5535(boolean bl, sprbj sprbj2) {
-        sprmyk sprmyk2;
-        boolean bl2;
-        void arg0;
-        sprmyk sprmyk3 = this;
-        sprmyk3.cfr_renamed_2 = arg0;
-        sprmyk3.cfr_renamed_3 = (spraxk)sprbj2;
-        sprmyk sprmyk4 = this;
-        if (!sprmyk4.cfr_renamed_3.cfr_renamed_9208()) {
-            bl2 = true;
-            sprmyk2 = this;
-        } else {
-            bl2 = false;
-            sprmyk2 = this;
-        }
-        sprmyk4.cfr_renamed_4.cfr_renamed_5535(bl2, sprmyk2.cfr_renamed_3.cfr_renamed_1521().cfr_renamed_9979());
-        if (this.cfr_renamed_3.cfr_renamed_3339().length != 7) {
-            throw new IllegalArgumentException(sprfiz.cfr_renamed_9("\u001a\u0012\u000b\u0004\u0005E\u001d\r\u0001\u0010\u0002\u0001N\u0007\u000bE[SN\u0007\u0007\u0011\u001d"));
-        }
-    }
+      sprmr.spr_u25A8__uFEFF__u2014_/* $VF was: spr▨﻿— */(flag, sprmyk.spr_u201D_.spr_u2447_/* $VF was: spr⑇ */().spr_u25A4__u2444_/* $VF was: spr▤⑄ */());
+      if (this.spr_u201D_.spr_u252C__uFE34_/* $VF was: spr┬︴ */().length != 7) {
+         throw new IllegalArgumentException(
+            sprfiz.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u001a\u0012\u000b\u0004\u0005E\u001d\r\u0001\u0010\u0002\u0001N\u0007\u000bE[SN\u0007\u0007\u0011\u001d")
+         );
+      }
+   }
 
-    @Override
-    public int cfr_renamed_10263(byte[] arg0, int arg1, int arg2, byte[] arg3, int arg4) {
-        byte[] byArray;
-        if (this.cfr_renamed_3.cfr_renamed_9210() > 256) {
-            sprmyk sprmyk2 = this;
-            byte[] byArray2 = sprmyk.cfr_renamed_10264(sprzal.cfr_renamed_10248(sprmyk2.cfr_renamed_4, sprmyk2.cfr_renamed_3.cfr_renamed_9209(), this.cfr_renamed_3.cfr_renamed_3339(), sprmyk.cfr_renamed_10265(arg0), arg1, arg2 / 2));
-            byArray = byArray2;
-        } else {
-            byte[] byArray3;
-            sprmyk sprmyk3 = this;
-            byArray = byArray3 = sprzal.cfr_renamed_10250(sprmyk3.cfr_renamed_4, sprmyk3.cfr_renamed_3.cfr_renamed_9209(), this.cfr_renamed_3.cfr_renamed_3339(), arg0, arg1, arg2);
-        }
-        System.arraycopy(byArray, 0, arg3, arg4, arg2);
-        return arg2;
-    }
+   @Override
+   public int spr_u2547__u2449_/* $VF was: spr╇⑉ */(byte[] abyte, int i, int j, byte[] abyte1, int k) {
+      System.arraycopy(
+         this.spr_u201D_.spr_u00A7__u2013_/* $VF was: spr§– */() > 256
+            ? spr_u251B__u244A_/* $VF was: spr┛⑊ */(
+               sprzal.spr_u2102__u2447_/* $VF was: sprℂ⑇ */(
+                  this.spr_u2031_, this.spr_u201D_.spr_u2556__u233E_/* $VF was: spr╖⌾ */(), this.spr_u201D_.spr_u252C__uFE34_/* $VF was: spr┬︴ */(), spr_u322F__u20E0__u2449_/* $VF was: spr㈯⃠⑉ */(abyte), i, j / 2
+               )
+            )
+            : sprzal.spr_u252C__u2447_/* $VF was: spr┬⑇ */(this.spr_u2031_, this.spr_u201D_.spr_u2556__u233E_/* $VF was: spr╖⌾ */(), this.spr_u201D_.spr_u252C__uFE34_/* $VF was: spr┬︴ */(), abyte, i, j),
+         0,
+         abyte1,
+         k,
+         j
+      );
+      return j;
+   }
 
-    @Override
-    public int cfr_renamed_10266(byte[] arg0, int arg1, int arg2, byte[] arg3, int arg4) {
-        byte[] byArray;
-        if (this.cfr_renamed_3.cfr_renamed_9210() > 256) {
-            sprmyk sprmyk2 = this;
-            byte[] byArray2 = sprmyk.cfr_renamed_10264(sprzal.cfr_renamed_10257(sprmyk2.cfr_renamed_4, sprmyk2.cfr_renamed_3.cfr_renamed_9209(), this.cfr_renamed_3.cfr_renamed_3339(), sprmyk.cfr_renamed_10265(arg0), arg1, arg2 / 2));
-            byArray = byArray2;
-        } else {
-            byte[] byArray3;
-            sprmyk sprmyk3 = this;
-            byArray = byArray3 = sprzal.cfr_renamed_10251(sprmyk3.cfr_renamed_4, sprmyk3.cfr_renamed_3.cfr_renamed_9209(), this.cfr_renamed_3.cfr_renamed_3339(), arg0, arg1, arg2);
-        }
-        System.arraycopy(byArray, 0, arg3, arg4, arg2);
-        return arg2;
-    }
+   @Override
+   public int spr_u252B__u244A_/* $VF was: spr┫⑊ */(byte[] abyte, int i, int j, byte[] abyte1, int k) {
+      System.arraycopy(
+         this.spr_u201D_.spr_u00A7__u2013_/* $VF was: spr§– */() > 256
+            ? spr_u251B__u244A_/* $VF was: spr┛⑊ */(
+               sprzal.spr_u2539__u2447_/* $VF was: spr┹⑇ */(
+                  this.spr_u2031_, this.spr_u201D_.spr_u2556__u233E_/* $VF was: spr╖⌾ */(), this.spr_u201D_.spr_u252C__uFE34_/* $VF was: spr┬︴ */(), spr_u322F__u20E0__u2449_/* $VF was: spr㈯⃠⑉ */(abyte), i, j / 2
+               )
+            )
+            : sprzal.spr_u25D0__u2447_/* $VF was: spr◐⑇ */(this.spr_u2031_, this.spr_u201D_.spr_u2556__u233E_/* $VF was: spr╖⌾ */(), this.spr_u201D_.spr_u252C__uFE34_/* $VF was: spr┬︴ */(), abyte, i, j),
+         0,
+         abyte1,
+         k,
+         j
+      );
+      return j;
+   }
 
-    public sprmyk() {
-        this(sprael.cfr_renamed_7529());
-    }
+   public sprmyk() {
+      this(sprael.spr_u258F__u2449_/* $VF was: spr▏⑉ */());
+   }
 
-    public sprmyk(sprmr arg0) {
-        sprmr sprmr2 = arg0;
-        super(sprmr2);
-        if (sprmr2.cfr_renamed_1195() != 16) {
-            throw new IllegalArgumentException(sprali.cfr_renamed_9("_\fN\b\u001d\u000eT\u001dU\bOMS\bX\tNMI\u0002\u001d\u000fXM\f_\u0005M_\u0004I\u001e"));
-        }
-        if (sprjcf.cfr_renamed_5159("com.spire.psmodel.security.fpe.disable")) {
-            throw new UnsupportedOperationException(sprfiz.cfr_renamed_9("#> N\u0001\u0007\u0016\u000f\u0007\u0002\u0000\n"));
-        }
-    }
+   public sprmyk(sprmr sprmr) {
+      super(sprmr);
+      if (sprmr.spr_u257C_/* $VF was: spr╼ */() != 16) {
+         throw new IllegalArgumentException(
+            sprali.spr_u2156__u201C_/* $VF was: spr⅖“ */("_\fN\b\u001d\u000eT\u001dU\bOMS\bX\tNMI\u0002\u001d\u000fXM\f_\u0005M_\u0004I\u001e")
+         );
+      }
+
+      if (sprjcf.spr_u2042__u222D_/* $VF was: spr⁂∭ */("com.spire.psmodel.security.fpe.disable")) {
+         throw new UnsupportedOperationException(sprfiz.spr_u2156__u201C_/* $VF was: spr⅖“ */("#> N\u0001\u0007\u0016\u000f\u0007\u0002\u0000\n"));
+      }
+   }
 }
-

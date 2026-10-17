@@ -1,12 +1,7 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-public interface sprhd<T>
-extends Cloneable {
-    public Object clone();
+public interface sprhd<T> extends Cloneable {
+   Object clone();
 
-    public boolean cfr_renamed_132(T var1);
+   public abstract boolean spr_u2021_(java.lang.Object t);
 }
-

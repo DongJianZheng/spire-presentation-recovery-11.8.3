@@ -1,374 +1,318 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprmeh;
-import com.spire.presentation.packages.sprvih;
-import com.spire.presentation.packages.sprxlh;
 import java.math.BigInteger;
 
 public class spreqh {
-    private static final long cfr_renamed_3 = 0x1FFFFFFFFFFL;
-    private static final long cfr_renamed_4 = 0x7FFFFFFFFFFFFFFL;
+   private static final long spr_u201D_ = 2199023255551L;
+   private static final long spr_u2031_ = 576460752303423487L;
 
-    public static int cfr_renamed_8974(long[] arg0) {
-        return (int)(arg0[0] ^ arg0[2] >>> 31) & 1;
-    }
+   public static int spr_u2512__u233C_/* $VF was: spr┒⌼ */(long[] along) {
+      return (int)(along[0] ^ along[2] >>> 31) & 1;
+   }
 
-    public static void cfr_renamed_8966(long[] arg0, long[] arg1, long[] arg2) {
-        long[] lArray = sprmeh.cfr_renamed_8536();
-        spreqh.cfr_renamed_8979(arg0, arg1, lArray);
-        spreqh.cfr_renamed_8978(arg2, lArray, arg2);
-    }
+   public static void spr_u2531__u233C_/* $VF was: spr┱⌼ */(long[] along, long[] along1, long[] along2) {
+      long[] along3 = sprmeh.spr_u250C__u233A_/* $VF was: spr┌⌺ */();
+      spr_u224C__u233C_/* $VF was: spr≌⌼ */(along, along1, along3);
+      spr_u2504__u233B_/* $VF was: spr┄⌻ */(along2, along3, along2);
+   }
 
-    public static void cfr_renamed_8970(long[] arg0, long[] arg1) {
-        int n;
-        long[] lArray = sprmeh.cfr_renamed_8536();
-        sprmeh.cfr_renamed_8538(arg0, arg1);
-        int n2 = n = 1;
-        while (n2 < 233) {
-            long[] lArray2 = arg1;
-            long[] lArray3 = lArray;
-            spreqh.cfr_renamed_7198(arg1, lArray3);
-            spreqh.cfr_renamed_6593(lArray, arg1);
-            spreqh.cfr_renamed_7198(lArray2, lArray3);
-            spreqh.cfr_renamed_6593(lArray, arg1);
-            spreqh.cfr_renamed_7196(arg0, lArray2);
-            n2 = n += 2;
-        }
-    }
+   public static void spr_u258F__u233B_/* $VF was: spr▏⌻ */(long[] along, long[] along1) {
+      long[] along2 = sprmeh.spr_u250C__u233A_/* $VF was: spr┌⌺ */();
+      byte b1 = 1;
+      sprmeh.spr_u251E__u233A_/* $VF was: spr┞⌺ */(along, along1);
 
-    public static void cfr_renamed_8973(long[] arg0, long[] arg1) {
-        int n;
-        long l = sprxlh.cfr_renamed_8604(arg0[0]);
-        long l2 = sprxlh.cfr_renamed_8604(arg0[1]);
-        long l3 = l & 0xFFFFFFFFL | l2 << 32;
-        long l4 = l >>> 32 | l2 & 0xFFFFFFFF00000000L;
-        l = sprxlh.cfr_renamed_8604(arg0[2]);
-        l2 = sprxlh.cfr_renamed_8604(arg0[3]);
-        long l5 = l & 0xFFFFFFFFL | l2 << 32;
-        long l6 = l >>> 32 | l2 & 0xFFFFFFFF00000000L;
-        long l7 = l6 >>> 27;
-        long l8 = l6;
-        l6 = l8 ^ (l4 >>> 27 | l8 << 37);
-        long l9 = l4;
-        l4 = l9 ^ l9 << 37;
-        long[] lArray = sprmeh.cfr_renamed_8536();
-        int[] nArray = new int[3];
-        nArray[0] = 32;
-        nArray[1] = 117;
-        nArray[2] = 191;
-        int[] nArray2 = nArray;
-        int n2 = n = 0;
-        while (n2 < nArray2.length) {
-            int n3 = nArray2[n] >>> 6;
-            int n4 = nArray2[n] & 0x3F;
-            long[] lArray2 = lArray;
-            long[] lArray3 = lArray;
-            int n5 = n3;
-            long[] lArray4 = lArray;
-            int n6 = n3;
-            lArray[n6] = lArray[n6] ^ l4 << n4;
-            int n7 = n5 + 1;
-            lArray4[n7] = lArray4[n7] ^ (l6 << n4 | l4 >>> -n4);
-            int n8 = n5 + 2;
-            lArray2[n8] = lArray2[n8] ^ (l7 << n4 | l6 >>> -n4);
-            int n9 = n3 + 3;
-            lArray3[n9] = lArray3[n9] ^ l7 >>> -n4;
-            n2 = ++n;
-        }
-        spreqh.cfr_renamed_6593(lArray, arg1);
-        long[] lArray5 = arg1;
-        long[] lArray6 = arg1;
-        lArray5[0] = lArray5[0] ^ l3;
-        lArray6[1] = lArray6[1] ^ l5;
-    }
+      for (byte b0 = 1; b1 < 233; b1 = b0) {
+         spr_u25A4__u2327_/* $VF was: spr▤⌧ */(along1, along2);
+         spr_u2327__u2247_/* $VF was: spr⌧≇ */(along2, along1);
+         b0 += 2;
+         spr_u25A4__u2327_/* $VF was: spr▤⌧ */(along1, along2);
+         spr_u2327__u2247_/* $VF was: spr⌧≇ */(along2, along1);
+         spr_u06E9__u2327_/* $VF was: spr۩⌧ */(along, along1);
+      }
+   }
 
-    public static void cfr_renamed_6593(long[] arg0, long[] arg1) {
-        long l = arg0[0];
-        long l2 = arg0[1];
-        long l3 = arg0[2];
-        long l4 = arg0[3];
-        long l5 = arg0[4];
-        long l6 = arg0[5];
-        long l7 = arg0[6];
-        long l8 = arg0[7];
-        l4 ^= l8 << 23;
-        l5 ^= l8 >>> 41 ^ l8 << 33;
-        l3 ^= l7 << 23;
-        l4 ^= l7 >>> 41 ^ l7 << 33;
-        l2 ^= (l6 ^= l8 >>> 31) << 23;
-        l3 ^= l6 >>> 41 ^ l6 << 33;
-        long l9 = (l4 ^= l6 >>> 31) >>> 41;
-        arg1[0] = (l ^= (l5 ^= l7 >>> 31) << 23) ^ l9;
-        arg1[1] = (l2 ^= l5 >>> 41 ^ l5 << 33) ^ l9 << 10;
-        arg1[2] = l3 ^= l5 >>> 31;
-        arg1[3] = l4 & 0x1FFFFFFFFFFL;
-    }
+   public static void spr_u2525__u233C_/* $VF was: spr┥⌼ */(long[] along, long[] along1) {
+      long i = sprxlh.spr_u3180__u2339_/* $VF was: sprㆀ⌹ */(along[0]);
+      long j = sprxlh.spr_u3180__u2339_/* $VF was: sprㆀ⌹ */(along[1]);
+      long k = i & 4294967295L | j << 32;
+      long l = i >>> 32 | j & -4294967296L;
+      i = sprxlh.spr_u3180__u2339_/* $VF was: sprㆀ⌹ */(along[2]);
+      j = sprxlh.spr_u3180__u2339_/* $VF was: sprㆀ⌹ */(along[3]);
+      long i1 = i & 4294967295L | j << 32;
+      long j1;
+      long k1 = (j1 = i >>> 32 | j & -4294967296L) >>> 27;
+      j1 ^= l >>> 27 | j1 << 37;
+      l ^= l << 37;
+      long[] along2 = sprmeh.spr_u250C__u233A_/* $VF was: spr┌⌺ */();
+      int[] aint1 = new int[3];
+      boolean flag = true;
+      aint1[0] = 32;
+      aint1[1] = 117;
+      aint1[2] = 191;
+      int[] aint = aint1;
 
-    /*
-     * WARNING - void declaration
-     */
-    public static void cfr_renamed_7205(long[] lArray, long l, long l2, long[] lArray2, int n) {
-        void arg4;
-        void arg3;
-        long[] arg0;
-        void arg2;
-        arg0[1] = arg2;
-        arg0[2] = arg0[1] << 1;
-        arg0[3] = arg0[2] ^ arg2;
-        arg0[4] = arg0[2] << 1;
-        arg0[5] = arg0[4] ^ arg2;
-        arg0[6] = arg0[3] << 1;
-        arg0[7] = arg0[6] ^ arg2;
-        int n2 = (int)l;
-        long l3 = 0L;
-        long l4 = arg0[n2 & 7] ^ arg0[n2 >>> 3 & 7] << 3;
-        int n3 = 54;
-        do {
-            void arg1;
-            n2 = (int)(arg1 >>> n3);
-            long l5 = arg0[n2 & 7] ^ arg0[n2 >>> 3 & 7] << 3;
-            l4 ^= l5 << n3;
-            int n4 = -n3;
-            l3 ^= l5 >>> n4;
-        } while ((n3 -= 6) > 0);
-        void v1 = arg3;
-        void v2 = arg4;
-        v1[v2] = v1[v2] ^ l4 & 0x7FFFFFFFFFFFFFFL;
-        void v3 = arg4 + true;
-        v1[v3] = v1[v3] ^ (l4 >>> 59 ^ l3 << 5);
-    }
+      int l1;
+      for (int k2 = l1 = 0; k2 < aint.length; k2 = l1) {
+         int i2 = aint[l1] >>> 6;
+         int j2 = aint[l1] & 63;
+         along2[i2] ^= l << j2;
+         along2[i2 + 1] = along2[i2 + 1] ^ (j1 << j2 | l >>> -j2);
+         along2[i2 + 2] = along2[i2 + 2] ^ (k1 << j2 | j1 >>> -j2);
+         int i3 = i2 + 3;
+         long l2 = along2[i2 + 3] ^ k1 >>> -j2;
+         l1++;
+         along2[i3] = l2;
+      }
 
-    public static void cfr_renamed_7209(long[] arg0, int arg1, long[] arg2) {
-        long[] lArray = sprmeh.cfr_renamed_8536();
-        spreqh.cfr_renamed_7198(arg0, lArray);
-        spreqh.cfr_renamed_6593(lArray, arg2);
-        while (--arg1 > 0) {
-            spreqh.cfr_renamed_7198(arg2, lArray);
-            spreqh.cfr_renamed_6593(lArray, arg2);
-        }
-    }
+      spr_u2327__u2247_/* $VF was: spr⌧≇ */(along2, along1);
+      along1[0] ^= k;
+      along1[1] ^= i1;
+   }
 
-    public static void cfr_renamed_8979(long[] arg0, long[] arg1, long[] arg2) {
-        int n;
-        long[] lArray = new long[4];
-        long[] lArray2 = new long[4];
-        spreqh.cfr_renamed_8983(arg0, lArray);
-        spreqh.cfr_renamed_8983(arg1, lArray2);
-        long[] lArray3 = new long[8];
-        spreqh.cfr_renamed_7205(lArray3, lArray[0], lArray2[0], arg2, 0);
-        spreqh.cfr_renamed_7205(lArray3, lArray[1], lArray2[1], arg2, 1);
-        spreqh.cfr_renamed_7205(lArray3, lArray[2], lArray2[2], arg2, 2);
-        spreqh.cfr_renamed_7205(lArray3, lArray[3], lArray2[3], arg2, 3);
-        int n2 = n = 5;
-        while (n2 > 0) {
-            int n3 = n;
-            long l = arg2[n3] ^ arg2[n - 1];
-            arg2[n3] = l;
-            n2 = --n;
-        }
-        spreqh.cfr_renamed_7205(lArray3, lArray[0] ^ lArray[1], lArray2[0] ^ lArray2[1], arg2, 1);
-        spreqh.cfr_renamed_7205(lArray3, lArray[2] ^ lArray[3], lArray2[2] ^ lArray2[3], arg2, 3);
-        int n4 = n = 7;
-        while (n4 > 1) {
-            int n5 = n;
-            long l = arg2[n5] ^ arg2[n - 2];
-            arg2[n5] = l;
-            n4 = --n;
-        }
-        long l = lArray[0] ^ lArray[2];
-        long l2 = lArray[1] ^ lArray[3];
-        long l3 = lArray2[0] ^ lArray2[2];
-        long l4 = lArray2[1] ^ lArray2[3];
-        long[] lArray4 = lArray3;
-        spreqh.cfr_renamed_7205(lArray4, l ^ l2, l3 ^ l4, arg2, 3);
-        long[] lArray5 = new long[3];
-        spreqh.cfr_renamed_7205(lArray3, l, l3, lArray5, 0);
-        spreqh.cfr_renamed_7205(lArray4, l2, l4, lArray5, 1);
-        long l5 = lArray5[0];
-        long l6 = lArray5[1];
-        long l7 = lArray5[2];
-        long[] lArray6 = arg2;
-        long[] lArray7 = arg2;
-        long[] lArray8 = arg2;
-        long[] lArray9 = arg2;
-        lArray8[2] = lArray8[2] ^ l5;
-        lArray9[3] = lArray9[3] ^ (l5 ^ l6);
-        lArray6[4] = lArray6[4] ^ (l7 ^ l6);
-        lArray7[5] = lArray7[5] ^ l7;
-        spreqh.cfr_renamed_8981(lArray6);
-    }
+   public static void spr_u2327__u2247_/* $VF was: spr⌧≇ */(long[] along, long[] along1) {
+      long i = along[0];
+      long j = along[1];
+      long k = along[2];
+      long l = along[3];
+      long i1 = along[4];
+      long j1 = along[5];
+      long k1 = along[6];
+      long l1 = along[7];
+      l ^= l1 << 23;
+      i1 ^= l1 >>> 41 ^ l1 << 33;
+      j1 ^= l1 >>> 31;
+      k ^= k1 << 23;
+      l ^= k1 >>> 41 ^ k1 << 33;
+      i1 ^= k1 >>> 31;
+      j ^= j1 << 23;
+      k ^= j1 >>> 41 ^ j1 << 33;
+      l ^= j1 >>> 31;
+      i ^= i1 << 23;
+      j ^= i1 >>> 41 ^ i1 << 33;
+      k ^= i1 >>> 31;
+      long i2 = l >>> 41;
+      along1[0] = i ^ i2;
+      along1[1] = j ^ i2 << 10;
+      along1[2] = k;
+      along1[3] = l & 2199023255551L;
+   }
 
-    public static void cfr_renamed_8971(long[] arg0, long[] arg1) {
-        if (sprmeh.cfr_renamed_8540(arg0)) {
-            throw new IllegalStateException();
-        }
-        long[] lArray = sprmeh.cfr_renamed_8534();
-        long[] lArray2 = sprmeh.cfr_renamed_8534();
-        spreqh.cfr_renamed_7210(arg0, lArray);
-        long[] lArray3 = lArray;
-        long[] lArray4 = lArray;
-        long[] lArray5 = lArray;
-        long[] lArray6 = lArray;
-        long[] lArray7 = lArray;
-        spreqh.cfr_renamed_7200(lArray, arg0, lArray7);
-        spreqh.cfr_renamed_7210(lArray6, lArray7);
-        spreqh.cfr_renamed_7200(lArray6, arg0, lArray);
-        spreqh.cfr_renamed_7209(lArray5, 3, lArray2);
-        long[] lArray8 = lArray2;
-        spreqh.cfr_renamed_7200(lArray8, lArray, lArray2);
-        spreqh.cfr_renamed_7210(lArray2, lArray2);
-        spreqh.cfr_renamed_7200(lArray2, arg0, lArray8);
-        spreqh.cfr_renamed_7209(lArray2, 7, lArray);
-        spreqh.cfr_renamed_7200(lArray5, lArray2, lArray);
-        spreqh.cfr_renamed_7209(lArray4, 14, lArray2);
-        long[] lArray9 = lArray2;
-        spreqh.cfr_renamed_7200(lArray9, lArray, lArray2);
-        spreqh.cfr_renamed_7210(lArray2, lArray2);
-        spreqh.cfr_renamed_7200(lArray2, arg0, lArray9);
-        spreqh.cfr_renamed_7209(lArray2, 29, lArray);
-        spreqh.cfr_renamed_7200(lArray4, lArray2, lArray);
-        spreqh.cfr_renamed_7209(lArray3, 58, lArray2);
-        spreqh.cfr_renamed_7200(lArray2, lArray, lArray2);
-        spreqh.cfr_renamed_7209(lArray2, 116, lArray);
-        spreqh.cfr_renamed_7200(lArray3, lArray2, lArray);
-        spreqh.cfr_renamed_7210(lArray, arg1);
-    }
+   public static void spr_u222D__u2326_/* $VF was: spr∭⌦ */(long[] along, long i, long j, long[] along1, int k) {
+      along[1] = j;
+      along[2] = along[1] << 1;
+      along[3] = along[2] ^ j;
+      along[4] = along[2] << 1;
+      along[5] = along[4] ^ j;
+      along[6] = along[3] << 1;
+      along[7] = along[6] ^ j;
+      int l = (int)i;
+      long j1 = 0L;
+      long k1 = along[l & 7] ^ along[l >>> 3 & 7] << 3;
+      byte b0 = 54;
 
-    public static long[] cfr_renamed_1652(BigInteger arg0) {
-        return sprvih.cfr_renamed_8557(233, arg0);
-    }
+      do {
+         l = (int)(i >>> b0);
+         long i1 = along[l & 7] ^ along[l >>> 3 & 7] << 3;
+         k1 ^= i1 << b0;
+         int l1 = -b0;
+         b0 -= 6;
+         j1 ^= i1 >>> l1;
+      } while (b0 > 0);
 
-    /*
-     * WARNING - void declaration
-     */
-    public static void cfr_renamed_8978(long[] lArray, long[] lArray2, long[] lArray3) {
-        void arg1;
-        long[] arg0;
-        void arg2;
-        void v0 = arg2;
-        void v1 = arg2;
-        void v2 = arg2;
-        void v3 = arg2;
-        v3[0] = arg0[0] ^ arg1[0];
-        v3[1] = arg0[1] ^ arg1[1];
-        v2[2] = arg0[2] ^ arg1[2];
-        v2[3] = arg0[3] ^ arg1[3];
-        v1[4] = arg0[4] ^ arg1[4];
-        v1[5] = arg0[5] ^ arg1[5];
-        v0[6] = arg0[6] ^ arg1[6];
-        v0[7] = arg0[7] ^ arg1[7];
-    }
+      along1[k] ^= k1 & 576460752303423487L;
+      along1[k + 1] = along1[k + 1] ^ k1 >>> 59 ^ j1 << 5;
+   }
 
-    public static void cfr_renamed_8981(long[] arg0) {
-        long[] lArray = arg0;
-        long[] lArray2 = arg0;
-        long l = lArray[0];
-        long l2 = lArray2[1];
-        long l3 = lArray[2];
-        long l4 = lArray2[3];
-        long l5 = lArray[4];
-        long l6 = lArray2[5];
-        long l7 = lArray[6];
-        long l8 = lArray2[7];
-        lArray[0] = l ^ l2 << 59;
-        lArray2[1] = l2 >>> 5 ^ l3 << 54;
-        lArray[2] = l3 >>> 10 ^ l4 << 49;
-        lArray2[3] = l4 >>> 15 ^ l5 << 44;
-        lArray[4] = l5 >>> 20 ^ l6 << 39;
-        lArray2[5] = l6 >>> 25 ^ l7 << 34;
-        lArray[6] = l7 >>> 30 ^ l8 << 29;
-        lArray2[7] = l8 >>> 35;
-    }
+   public static void spr_uFE3C__u2326_/* $VF was: spr︼⌦ */(long[] along, int i, long[] along1) {
+      long[] along2 = sprmeh.spr_u250C__u233A_/* $VF was: spr┌⌺ */();
+      spr_u25A4__u2327_/* $VF was: spr▤⌧ */(along, along2);
+      spr_u2327__u2247_/* $VF was: spr⌧≇ */(along2, along1);
 
-    /*
-     * WARNING - void declaration
-     */
-    public static void cfr_renamed_7206(long[] lArray, long[] lArray2, long[] lArray3) {
-        void arg1;
-        long[] arg0;
-        void arg2;
-        void v0 = arg2;
-        void v1 = arg2;
-        v1[0] = arg0[0] ^ arg1[0];
-        v1[1] = arg0[1] ^ arg1[1];
-        v0[2] = arg0[2] ^ arg1[2];
-        v0[3] = arg0[3] ^ arg1[3];
-    }
+      while (--i > 0) {
+         spr_u25A4__u2327_/* $VF was: spr▤⌧ */(along1, along2);
+         spr_u2327__u2247_/* $VF was: spr⌧≇ */(along2, along1);
+      }
+   }
 
-    public static void cfr_renamed_7198(long[] arg0, long[] arg1) {
-        sprxlh.cfr_renamed_7199(arg0, 0, 4, arg1, 0);
-    }
+   public static void spr_u224C__u233C_/* $VF was: spr≌⌼ */(long[] along, long[] along1, long[] along2) {
+      long[] along8 = new long[4];
+      boolean flag = true;
+      long[] along3 = along8;
+      along8 = new long[4];
+      flag = true;
+      long[] along4 = along8;
+      spr_u2534__u233B_/* $VF was: spr┴⌻ */(along, along3);
+      spr_u2534__u233B_/* $VF was: spr┴⌻ */(along1, along4);
+      along8 = new long[8];
+      flag = true;
+      long[] along5 = along8;
+      int j2 = 5;
+      spr_u222D__u2326_/* $VF was: spr∭⌦ */(along5, along3[0], along4[0], along2, 0);
+      spr_u222D__u2326_/* $VF was: spr∭⌦ */(along5, along3[1], along4[1], along2, 1);
+      spr_u222D__u2326_/* $VF was: spr∭⌦ */(along5, along3[2], along4[2], along2, 2);
+      spr_u222D__u2326_/* $VF was: spr∭⌦ */(along5, along3[3], along4[3], along2, 3);
 
-    public static void cfr_renamed_7200(long[] arg0, long[] arg1, long[] arg2) {
-        long[] lArray = sprmeh.cfr_renamed_8536();
-        spreqh.cfr_renamed_8979(arg0, arg1, lArray);
-        spreqh.cfr_renamed_6593(lArray, arg2);
-    }
+      for (int i = 5; j2 > 0; j2 = i) {
+         int k3 = i;
+         long i3 = along2[i] ^ along2[i - 1];
+         i--;
+         along2[k3] = i3;
+      }
 
-    public static void cfr_renamed_8965(long[] arg0, long[] arg1) {
-        long[] lArray = sprmeh.cfr_renamed_8536();
-        spreqh.cfr_renamed_7198(arg0, lArray);
-        spreqh.cfr_renamed_8978(arg1, lArray, arg1);
-    }
+      spr_u222D__u2326_/* $VF was: spr∭⌦ */(along5, along3[0] ^ along3[1], along4[0] ^ along4[1], along2, 1);
+      spr_u222D__u2326_/* $VF was: spr∭⌦ */(along5, along3[2] ^ along3[3], along4[2] ^ along4[3], along2, 3);
 
-    public static void cfr_renamed_8983(long[] arg0, long[] arg1) {
-        long l = arg0[0];
-        long l2 = arg0[1];
-        long l3 = arg0[2];
-        long l4 = arg0[3];
-        arg1[0] = l & 0x7FFFFFFFFFFFFFFL;
-        arg1[1] = (l >>> 59 ^ l2 << 5) & 0x7FFFFFFFFFFFFFFL;
-        arg1[2] = (l2 >>> 54 ^ l3 << 10) & 0x7FFFFFFFFFFFFFFL;
-        arg1[3] = l3 >>> 49 ^ l4 << 15;
-    }
+      int l1;
+      for (int k2 = l1 = 7; k2 > 1; k2 = l1) {
+         int l2 = l1;
+         long j3 = along2[l1] ^ along2[l1 - 2];
+         l1--;
+         along2[l2] = j3;
+      }
 
-    public static void cfr_renamed_7210(long[] arg0, long[] arg1) {
-        long[] lArray = sprmeh.cfr_renamed_8536();
-        spreqh.cfr_renamed_7198(arg0, lArray);
-        spreqh.cfr_renamed_6593(lArray, arg1);
-    }
+      long i2 = along3[0] ^ along3[2];
+      long j = along3[1] ^ along3[3];
+      long k = along4[0] ^ along4[2];
+      long l = along4[1] ^ along4[3];
+      spr_u222D__u2326_/* $VF was: spr∭⌦ */(along5, i2 ^ j, k ^ l, along2, 3);
+      long[] along7 = new long[3];
+      boolean flag1 = true;
+      long[] along6 = along7;
+      spr_u222D__u2326_/* $VF was: spr∭⌦ */(along5, i2, k, along6, 0);
+      spr_u222D__u2326_/* $VF was: spr∭⌦ */(along5, j, l, along6, 1);
+      long i1 = along6[0];
+      long j1 = along6[1];
+      long k1 = along6[2];
+      along2[2] ^= i1;
+      along2[3] ^= i1 ^ j1;
+      along2[4] ^= k1 ^ j1;
+      along2[5] ^= k1;
+      spr_u253E__u233C_/* $VF was: spr┾⌼ */(along2);
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public static void cfr_renamed_8969(long[] lArray, long[] lArray2) {
-        long[] arg0;
-        void arg1;
-        void v0 = arg1;
-        void v1 = arg1;
-        v1[0] = arg0[0] ^ 1L;
-        v1[1] = arg0[1];
-        v0[2] = arg0[2];
-        v0[3] = arg0[3];
-    }
+   public static void spr_u2022__u233C_/* $VF was: spr•⌼ */(long[] along, long[] along1) {
+      if (sprmeh.spr_u2580__u233A_/* $VF was: spr▀⌺ */(along)) {
+         throw new IllegalStateException();
+      }
 
-    /*
-     * WARNING - void declaration
-     */
-    private static /* synthetic */ void cfr_renamed_7196(long[] lArray, long[] lArray2) {
-        long[] arg0;
-        void arg1;
-        void v0 = arg1;
-        void v1 = arg1;
-        v1[0] = v1[0] ^ arg0[0];
-        v1[1] = v1[1] ^ arg0[1];
-        v0[2] = v0[2] ^ arg0[2];
-        v0[3] = v0[3] ^ arg0[3];
-    }
+      long[] along2 = sprmeh.spr_u2328__u233A_/* $VF was: spr⌨⌺ */();
+      long[] along3 = sprmeh.spr_u2328__u233A_/* $VF was: spr⌨⌺ */();
+      spr_u25A7__u2327_/* $VF was: spr▧⌧ */(along, along2);
+      spr_u25A5__u2327_/* $VF was: spr▥⌧ */(along2, along, along2);
+      spr_u25A7__u2327_/* $VF was: spr▧⌧ */(along2, along2);
+      spr_u25A5__u2327_/* $VF was: spr▥⌧ */(along2, along, along2);
+      spr_uFE3C__u2326_/* $VF was: spr︼⌦ */(along2, 3, along3);
+      spr_u25A5__u2327_/* $VF was: spr▥⌧ */(along3, along2, along3);
+      spr_u25A7__u2327_/* $VF was: spr▧⌧ */(along3, along3);
+      spr_u25A5__u2327_/* $VF was: spr▥⌧ */(along3, along, along3);
+      spr_uFE3C__u2326_/* $VF was: spr︼⌦ */(along3, 7, along2);
+      spr_u25A5__u2327_/* $VF was: spr▥⌧ */(along2, along3, along2);
+      spr_uFE3C__u2326_/* $VF was: spr︼⌦ */(along2, 14, along3);
+      spr_u25A5__u2327_/* $VF was: spr▥⌧ */(along3, along2, along3);
+      spr_u25A7__u2327_/* $VF was: spr▧⌧ */(along3, along3);
+      spr_u25A5__u2327_/* $VF was: spr▥⌧ */(along3, along, along3);
+      spr_uFE3C__u2326_/* $VF was: spr︼⌦ */(along3, 29, along2);
+      spr_u25A5__u2327_/* $VF was: spr▥⌧ */(along2, along3, along2);
+      spr_uFE3C__u2326_/* $VF was: spr︼⌦ */(along2, 58, along3);
+      spr_u25A5__u2327_/* $VF was: spr▥⌧ */(along3, along2, along3);
+      spr_uFE3C__u2326_/* $VF was: spr︼⌦ */(along3, 116, along2);
+      spr_u25A5__u2327_/* $VF was: spr▥⌧ */(along2, along3, along2);
+      spr_u25A7__u2327_/* $VF was: spr▧⌧ */(along2, along1);
+   }
 
-    public static void cfr_renamed_8987(long[] arg0, int arg1) {
-        long[] lArray = arg0;
-        long[] lArray2 = arg0;
-        long l = lArray[arg1 + 3];
-        long l2 = l >>> 41;
-        int n = arg1;
-        lArray2[n] = lArray2[n] ^ l2;
-        int n2 = arg1 + 1;
-        lArray[n2] = lArray[n2] ^ l2 << 10;
-        lArray2[arg1 + 3] = l & 0x1FFFFFFFFFFL;
-    }
+   public static long[] spr_u2158__u2042_/* $VF was: spr⅘⁂ */(BigInteger biginteger) {
+      return sprvih.spr_u253C__u233A_/* $VF was: spr┼⌺ */(233, biginteger);
+   }
+
+   public static void spr_u2504__u233B_/* $VF was: spr┄⌻ */(long[] along, long[] along1, long[] along2) {
+      along2[0] = along[0] ^ along1[0];
+      along2[1] = along[1] ^ along1[1];
+      along2[2] = along[2] ^ along1[2];
+      along2[3] = along[3] ^ along1[3];
+      along2[4] = along[4] ^ along1[4];
+      along2[5] = along[5] ^ along1[5];
+      along2[6] = along[6] ^ along1[6];
+      along2[7] = along[7] ^ along1[7];
+   }
+
+   public static void spr_u253E__u233C_/* $VF was: spr┾⌼ */(long[] along) {
+      long i = along[0];
+      long j = along[1];
+      long k = along[2];
+      long l = along[3];
+      long i1 = along[4];
+      long j1 = along[5];
+      long k1 = along[6];
+      long l1 = along[7];
+      along[0] = i ^ j << 59;
+      along[1] = j >>> 5 ^ k << 54;
+      along[2] = k >>> 10 ^ l << 49;
+      along[3] = l >>> 15 ^ i1 << 44;
+      along[4] = i1 >>> 20 ^ j1 << 39;
+      along[5] = j1 >>> 25 ^ k1 << 34;
+      along[6] = k1 >>> 30 ^ l1 << 29;
+      along[7] = l1 >>> 35;
+   }
+
+   public static void spr_u258B__u2327_/* $VF was: spr▋⌧ */(long[] along, long[] along1, long[] along2) {
+      along2[0] = along[0] ^ along1[0];
+      along2[1] = along[1] ^ along1[1];
+      along2[2] = along[2] ^ along1[2];
+      along2[3] = along[3] ^ along1[3];
+   }
+
+   public static void spr_u25A4__u2327_/* $VF was: spr▤⌧ */(long[] along, long[] along1) {
+      sprxlh.spr_u233C__u233A_/* $VF was: spr⌼⌺ */(along, 0, 4, along1, 0);
+   }
+
+   public static void spr_u25A5__u2327_/* $VF was: spr▥⌧ */(long[] along, long[] along1, long[] along2) {
+      long[] along3;
+      long[] along4 = along3 = sprmeh.spr_u250C__u233A_/* $VF was: spr┌⌺ */();
+      spr_u224C__u233C_/* $VF was: spr≌⌼ */(along, along1, along3);
+      spr_u2327__u2247_/* $VF was: spr⌧≇ */(along4, along2);
+   }
+
+   public static void spr_u2516__u233C_/* $VF was: spr┖⌼ */(long[] along, long[] along1) {
+      long[] along2 = sprmeh.spr_u250C__u233A_/* $VF was: spr┌⌺ */();
+      spr_u25A4__u2327_/* $VF was: spr▤⌧ */(along, along2);
+      spr_u2504__u233B_/* $VF was: spr┄⌻ */(along1, along2, along1);
+   }
+
+   public static void spr_u2534__u233B_/* $VF was: spr┴⌻ */(long[] along, long[] along1) {
+      long i = along[0];
+      long j = along[1];
+      long k = along[2];
+      long l = along[3];
+      along1[0] = i & 576460752303423487L;
+      along1[1] = (i >>> 59 ^ j << 5) & 576460752303423487L;
+      along1[2] = (j >>> 54 ^ k << 10) & 576460752303423487L;
+      along1[3] = k >>> 49 ^ l << 15;
+   }
+
+   public static void spr_u25A7__u2327_/* $VF was: spr▧⌧ */(long[] along, long[] along1) {
+      long[] along2 = sprmeh.spr_u250C__u233A_/* $VF was: spr┌⌺ */();
+      spr_u25A4__u2327_/* $VF was: spr▤⌧ */(along, along2);
+      spr_u2327__u2247_/* $VF was: spr⌧≇ */(along2, along1);
+   }
+
+   public static void spr_u25A8__u233B_/* $VF was: spr▨⌻ */(long[] along, long[] along1) {
+      along1[0] = along[0] ^ 1L;
+      along1[1] = along[1];
+      along1[2] = along[2];
+      along1[3] = along[3];
+   }
+
+   public static void spr_u224C__u233B_/* $VF was: spr≌⌻ */(long[] along, int i) {
+      long j;
+      long k = (j = along[i + 3]) >>> 41;
+      along[i] ^= k;
+      along[i + 1] = along[i + 1] ^ k << 10;
+      along[i + 3] = j & 2199023255551L;
+   }
+
+   private static void spr_u06E9__u2327_(long[] along, long[] along1) {
+      for (int i = 0; i < 4; i++) {
+         along1[i] ^= along[i];
+      }
+   }
 }
-

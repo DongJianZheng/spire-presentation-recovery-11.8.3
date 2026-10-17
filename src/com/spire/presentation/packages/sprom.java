@@ -1,13 +1,7 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprmm;
-
 public interface sprom {
-    public sprmm cfr_renamed_5113();
+   sprmm spr_u253D_/* $VF was: spr┽ */();
 
-    public String cfr_renamed_313();
+   String spr_u232D__uFEFF__u2014_/* $VF was: spr⌭﻿— */();
 }
-

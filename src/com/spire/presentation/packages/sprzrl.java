@@ -1,103 +1,82 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprbhm;
-import com.spire.presentation.packages.spreyl;
-import com.spire.presentation.packages.sprhx;
-import com.spire.presentation.packages.sprktm;
-import com.spire.presentation.packages.sprnsl;
-import com.spire.presentation.packages.sprrdm;
-import com.spire.presentation.packages.sprtpl;
-import com.spire.presentation.packages.sprtr;
-import com.spire.presentation.packages.sprxwl;
 import java.math.BigInteger;
 
-public class sprzrl
-implements sprtr {
-    private int cfr_renamed_2;
-    private int cfr_renamed_3;
-    private int cfr_renamed_4;
+public class sprzrl implements sprtr {
+   private int spr_u203C_;
+   private int spr_u201D_;
+   private int spr_u2031_;
 
-    public sprzrl(int arg0) {
-        this(arg0, false, false, false);
-    }
+   public sprzrl(int i) {
+      this(i, false, false, false);
+   }
 
-    private /* synthetic */ int cfr_renamed_4257(int arg0) {
-        if (arg0 != 0) {
-            return arg0 - 1;
-        }
-        return 0;
-    }
+   public sprzrl(int i, boolean j, boolean k, boolean l) {
+      boolean flag;
+      if (j) {
+         flag = (boolean)k;
+         this.spr_u201D_ = 0;
+      } else {
+         this.spr_u201D_ = i + 1;
+         flag = (boolean)k;
+      }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprzrl(int n, boolean bl, boolean bl2, boolean bl3) {
-        void v1;
-        void arg3;
-        void arg0;
-        void v0;
-        void arg2;
-        if (bl) {
-            v0 = arg2;
-            this.cfr_renamed_3 = 0;
-        } else {
-            this.cfr_renamed_3 = arg0 + true;
-            v0 = arg2;
-        }
-        if (v0 != false) {
-            v1 = arg3;
-            this.cfr_renamed_2 = 0;
-        } else {
-            this.cfr_renamed_2 = arg0 + true;
-            v1 = arg3;
-        }
-        if (v1 != false) {
-            this.cfr_renamed_4 = 0;
-            return;
-        }
-        this.cfr_renamed_4 = arg0 + true;
-    }
+      if (flag) {
+         flag = (boolean)l;
+         this.spr_u203C_ = 0;
+      } else {
+         this.spr_u203C_ = i + 1;
+         flag = (boolean)l;
+      }
 
-    @Override
-    public void cfr_renamed_10893(sprxwl arg0, sprtpl arg1) throws spreyl {
-        sprxwl sprxwl2 = arg0;
-        sprxwl2.cfr_renamed_10894(sprrdm.cfr_renamed_82);
-        sprxwl2.cfr_renamed_10894(sprrdm.cfr_renamed_145);
-        if (!sprxwl2.cfr_renamed_4248() && !sprnsl.cfr_renamed_10891(arg1)) {
-            int n;
-            Object object;
-            sprzrl sprzrl2 = this;
-            sprzrl2.cfr_renamed_3 = sprzrl2.cfr_renamed_4257(sprzrl2.cfr_renamed_3);
-            sprzrl2.cfr_renamed_4 = sprzrl2.cfr_renamed_4257(sprzrl2.cfr_renamed_4);
-            sprzrl2.cfr_renamed_2 = sprzrl2.cfr_renamed_4257(sprzrl2.cfr_renamed_2);
-            sprbhm sprbhm2 = sprbhm.cfr_renamed_5322(arg1.cfr_renamed_98());
-            if (sprbhm2 != null) {
-                BigInteger bigInteger;
-                object = sprbhm2.cfr_renamed_4258();
-                if (object != null && ((BigInteger)object).intValue() < this.cfr_renamed_3) {
-                    this.cfr_renamed_3 = ((BigInteger)object).intValue();
-                }
-                if ((bigInteger = sprbhm2.cfr_renamed_4259()) != null && bigInteger.intValue() < this.cfr_renamed_4) {
-                    this.cfr_renamed_4 = bigInteger.intValue();
-                }
+      if (flag) {
+         this.spr_u2031_ = 0;
+      } else {
+         this.spr_u2031_ = i + 1;
+      }
+   }
+
+   @Override
+   public void spr_u2527__u2013_/* $VF was: spr┧– */(sprxwl sprxwl, sprtpl sprtpl) throws spreyl {
+      sprxwl.spr_u21C6__u2500_/* $VF was: spr⇆─ */(sprrdm.spr_u2042_);
+      sprxwl.spr_u21C6__u2500_/* $VF was: spr⇆─ */(sprrdm.spr_uFEFF__u2014_);
+      if (!sprxwl.spr_u2102__u21A1_/* $VF was: sprℂ↡ */() && !sprnsl.spr_u2507__u2476_/* $VF was: spr┇⑶ */(sprtpl)) {
+         this.spr_u201D_ = this.spr_u2545__u21A1_/* $VF was: spr╅↡ */(this.spr_u201D_);
+         this.spr_u2031_ = this.spr_u2545__u21A1_/* $VF was: spr╅↡ */(this.spr_u2031_);
+         this.spr_u203C_ = this.spr_u2545__u21A1_/* $VF was: spr╅↡ */(this.spr_u203C_);
+         sprbhm sprbhm;
+         if ((sprbhm = com.spire.presentation.packages.sprbhm.spr_u2122__u222C_/* $VF was: spr™∬ */(sprtpl.spr_u25A1__u201D_/* $VF was: spr□” */())) != null) {
+            BigInteger biginteger;
+            if ((biginteger = sprbhm.spr_u2592__u21AE_/* $VF was: spr▒↮ */()) != null && biginteger.intValue() < this.spr_u201D_) {
+               this.spr_u201D_ = biginteger.intValue();
             }
-            if ((object = arg1.cfr_renamed_5024(sprrdm.cfr_renamed_145)) != null && (n = sprktm.cfr_renamed_23(((sprrdm)object).cfr_renamed_372()).cfr_renamed_5023()) < this.cfr_renamed_2) {
-                this.cfr_renamed_2 = n;
+
+            BigInteger biginteger1;
+            if ((biginteger1 = sprbhm.spr_u2590__u21AE_/* $VF was: spr▐↮ */()) != null && biginteger1.intValue() < this.spr_u2031_) {
+               this.spr_u2031_ = biginteger1.intValue();
             }
-        }
-    }
+         }
 
-    @Override
-    public void cfr_renamed_5183(sprhx arg0) {
-        sprzrl sprzrl2 = (sprzrl)arg0;
-    }
+         sprrdm sprrdm;
+         int i;
+         if ((sprrdm = sprtpl.spr_u2550__u222D_/* $VF was: spr═∭ */(com.spire.presentation.packages.sprrdm.spr_uFEFF__u2014_)) != null
+            && (i = sprktm.spr_u2531__u201C_/* $VF was: spr┱“ */(sprrdm.spr_u251E__u21AE_/* $VF was: spr┞↮ */()).spr_u2122__u232E_/* $VF was: spr™⌮ */()) < this.spr_u203C_) {
+            this.spr_u203C_ = i;
+         }
+      }
+   }
 
-    @Override
-    public sprhx cfr_renamed_461() {
-        return new sprzrl(0);
-    }
+   @Override
+   public void spr_u224C__u00AC_/* $VF was: spr≌¬ */(sprhx sprhx) {
+      sprzrl sprzrl = (sprzrl)sprhx;
+   }
+
+   @Override
+   public sprhx spr_u2030__uFEFF__u2014_/* $VF was: spr‰﻿— */() {
+      return new sprzrl(0);
+   }
+
+   private int spr_u2545__u21A1_(int arg0) {
+      return arg0 != 0 ? arg0 - 1 : 0;
+   }
 }
-

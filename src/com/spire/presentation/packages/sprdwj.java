@@ -1,7 +1,5 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
+
 
 import com.spire.presentation.packages.sprceea;
 import com.spire.presentation.packages.sprkoe;
@@ -12,29 +10,36 @@ import com.spire.presentation.packages.sprwsk;
 import java.math.BigInteger;
 
 public class sprdwj {
-    public static String cfr_renamed_9453(String arg0, BigInteger arg1, sprwsk arg2) {
-        StringBuffer stringBuffer = new StringBuffer();
-        String string = sprkoe.cfr_renamed_5114();
-        BigInteger bigInteger = arg2.cfr_renamed_1145().modPow(arg1, arg2.cfr_renamed_1155());
-        StringBuffer stringBuffer2 = stringBuffer.append(arg0);
-        StringBuffer stringBuffer3 = stringBuffer;
-        stringBuffer.append(sprceea.cfr_renamed_9("7\u001ae#a+c/7\u0001r37\u0011")).append(sprdwj.cfr_renamed_9454(bigInteger, arg2)).append("]").append(string);
-        stringBuffer3.append(sprvao.cfr_renamed_9("\b\u007f\b\u007f\b\u007f\b\u007f\b\u007f\b\u007f\b\u007fqe\b")).append(bigInteger.toString(16)).append(string);
-        return stringBuffer3.toString();
-    }
+   public static String spr_u2531__u2440_/* $VF was: spr┱⑀ */(String s, BigInteger biginteger, sprwsk sprwsk) {
+      StringBuffer stringbuffer = new StringBuffer();
+      String s1 = sprkoe.spr_u2508__u222D_/* $VF was: spr┈∭ */();
+      BigInteger biginteger1 = sprwsk.spr_u2584__u2020_/* $VF was: spr▄† */().modPow(biginteger, sprwsk.spr_u2523__u2046_/* $VF was: spr┣⁆ */());
+      stringbuffer.append(s);
+      stringbuffer.append(sprceea.spr_u2156__u201C_/* $VF was: spr⅖“ */("7\u001ae#a+c/7\u0001r37\u0011"))
+         .append(spr_u2544__u2440_/* $VF was: spr╄⑀ */(biginteger1, sprwsk))
+         .append("]")
+         .append(s1);
+      stringbuffer.append(sprvao.spr_u2156__u201C_/* $VF was: spr⅖“ */("\b\u007f\b\u007f\b\u007f\b\u007f\b\u007f\b\u007f\b\u007fqe\b"))
+         .append(biginteger1.toString(16))
+         .append(s1);
+      return stringbuffer.toString();
+   }
 
-    private static /* synthetic */ String cfr_renamed_9454(BigInteger arg0, sprwsk arg1) {
-        return new sprscf(sproze.cfr_renamed_527(arg0.toByteArray(), arg1.cfr_renamed_1155().toByteArray(), arg1.cfr_renamed_1145().toByteArray())).toString();
-    }
+   public static String spr_u203C__u2440_/* $VF was: spr‼⑀ */(String s, BigInteger biginteger, sprwsk sprwsk) {
+      StringBuffer stringbuffer = new StringBuffer();
+      String s1 = sprkoe.spr_u2508__u222D_/* $VF was: spr┈∭ */();
+      stringbuffer.append(s);
+      stringbuffer.append(sprceea.spr_u2156__u201C_/* $VF was: spr⅖“ */("jG?u&~)7\u0001r37\u0011"))
+         .append(spr_u2544__u2440_/* $VF was: spr╄⑀ */(biginteger, sprwsk))
+         .append("]")
+         .append(s1);
+      stringbuffer.append(sprvao.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u007f\b\u007f\b\u007f\b\u007f\b\u007f\b\u007f\b\u007fqe\b"))
+         .append(biginteger.toString(16))
+         .append(s1);
+      return stringbuffer.toString();
+   }
 
-    public static String cfr_renamed_9455(String arg0, BigInteger arg1, sprwsk arg2) {
-        StringBuffer stringBuffer = new StringBuffer();
-        String string = sprkoe.cfr_renamed_5114();
-        StringBuffer stringBuffer2 = stringBuffer.append(arg0);
-        StringBuffer stringBuffer3 = stringBuffer;
-        stringBuffer.append(sprceea.cfr_renamed_9("jG?u&~)7\u0001r37\u0011")).append(sprdwj.cfr_renamed_9454(arg1, arg2)).append("]").append(string);
-        stringBuffer3.append(sprvao.cfr_renamed_9("\u007f\b\u007f\b\u007f\b\u007f\b\u007f\b\u007f\b\u007fqe\b")).append(arg1.toString(16)).append(string);
-        return stringBuffer3.toString();
+   private static /* synthetic */ String spr_u2544__u2440_(BigInteger arg0, sprwsk arg1) {
+        return new sprscf(sproze.spr_u2584__u201D_((byte[])arg0.toByteArray(), (byte[])arg1.spr_u2523__u2046_().toByteArray(), (byte[])arg1.spr_u2584__u2020_().toByteArray())).toString();
     }
 }
-

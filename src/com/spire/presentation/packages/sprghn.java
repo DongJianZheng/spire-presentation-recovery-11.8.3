@@ -1,7 +1,5 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
+
 
 import com.spire.presentation.packages.sprbpn;
 import com.spire.presentation.packages.sprcff;
@@ -14,58 +12,71 @@ import com.spire.presentation.packages.sproin;
 import com.spire.presentation.packages.sprraia;
 import com.spire.presentation.packages.sprtea;
 import com.spire.presentation.packages.sprvqo;
-
 @sprtea
-public class sprghn
-extends sprbpn {
-    private sprvqo cfr_renamed_4;
+public class sprghn extends sprbpn {
+   private sprvqo spr_u2031_;
 
-    public sprghn(sprvqo sprvqo2) {
-        super(false);
-        this.cfr_renamed_4 = sprvqo2;
-    }
+   public sprghn(sprvqo sprvqo) {
+      super(false);
+      this.spr_u2031_ = sprvqo;
+   }
 
-    @Override
-    public void cfr_renamed_14130(sproin arg0) {
-        sprghn sprghn2 = this;
-        spriso[] sprisoArray = sprdvo.cfr_renamed_14131(sprghn2.cfr_renamed_4.cfr_renamed_13484());
-        boolean bl = sprghn2.cfr_renamed_4.cfr_renamed_13261().cfr_renamed_14132() && this.cfr_renamed_4.cfr_renamed_13261().cfr_renamed_14133();
-        int n = 100;
-        int n2 = 0;
-        int n3 = sprisoArray.length;
-        int n4 = n2;
-        while (n4 < n3) {
-            int n5;
-            int n6 = n > n3 - n2 ? n3 - n2 : n;
-            arg0.cfr_renamed_14059(sprcff.cfr_renamed_9("IGOWIFO"), sprebp.cfr_renamed_14063(n6), bl ? sprlfo.cfr_renamed_9("p0u<|6{1q=s'") : sprcff.cfr_renamed_9("P\u0012U\u001e\\\u0015T\u0014Z\u0016@"));
-            int n7 = n5 = 0;
-            while (n7 < n6) {
-                spriso spriso2 = sprisoArray[n2 + n5];
-                if (bl) {
-                    sprghn sprghn3 = this;
-                    int n8 = sprghn3.cfr_renamed_14134(spriso2.cfr_renamed_320(), sprghn3.cfr_renamed_4.cfr_renamed_13261().cfr_renamed_14135());
-                    arg0.cfr_renamed_14059(sprlfo.cfr_renamed_9("..\"(,.#("), this.cfr_renamed_14136(spriso2.cfr_renamed_12561()), Integer.toString(n8));
-                } else {
-                    Object[] objectArray = new Object[1];
-                    objectArray[0] = sprdvo.cfr_renamed_14137(spriso2.cfr_renamed_12561());
-                    arg0.cfr_renamed_14059(sprcff.cfr_renamed_9("KIGOIIFO"), this.cfr_renamed_14136(spriso2.cfr_renamed_12561()), sprraia.cfr_renamed_11562(sprlfo.cfr_renamed_9("=.\"("), objectArray));
-                }
-                n7 = ++n5;
+   @Override
+   public void spr_u2328__u250C_/* $VF was: spr⌨┌ */(sproin sproin) {
+      spriso[] aspriso = sprdvo.spr_u2030__u251D_/* $VF was: spr‰┝ */(this.spr_u2031_.spr_u232B__u2510_/* $VF was: spr⌫┐ */());
+      boolean flag = this.spr_u2031_.spr_u251E__u2510_/* $VF was: spr┞┐ */().spr_u222B__u2510_/* $VF was: spr∫┐ */() && this.spr_u2031_.spr_u251E__u2510_/* $VF was: spr┞┐ */().spr_u25A5__u2524_/* $VF was: spr▥┤ */();
+      byte b0 = 100;
+      int i = 0;
+      int j = aspriso.length;
+      int k1 = i;
+
+      while (k1 < j) {
+         int k = b0 > j - i ? j - i : b0;
+         sproin.spr_u222B__u250A_/* $VF was: spr∫┊ */(
+            sprcff.spr_u2156__u201C_/* $VF was: spr⅖“ */("IGOWIFO"),
+            sprebp.spr_u2579__u2521_/* $VF was: spr╹┡ */(k),
+            flag ? sprlfo.spr_u2156__u201C_/* $VF was: spr⅖“ */("p0u<|6{1q=s'") : sprcff.spr_u2156__u201C_/* $VF was: spr⅖“ */("P\u0012U\u001e\\\u0015T\u0014Z\u0016@")
+         );
+
+         int l;
+         for (int j1 = l = 0; j1 < k; j1 = ++l) {
+            spriso spriso = aspriso[i + l];
+            if (flag) {
+               int i1 = this.spr_u06E9__u250C_/* $VF was: spr۩┌ */(spriso.spr_u250D__uFEFF__u2014_/* $VF was: spr┍﻿— */(), this.spr_u2031_.spr_u251E__u2510_/* $VF was: spr┞┐ */().spr_u2013__u251D_/* $VF was: spr–┝ */());
+               sproin.spr_u222B__u250A_/* $VF was: spr∫┊ */(
+                  sprlfo.spr_u2156__u201C_/* $VF was: spr⅖“ */("..\"(,.#("), this.spr_u2540__u250C_/* $VF was: spr╀┌ */(spriso.spr_u2030__u00A9_/* $VF was: spr‰© */()), Integer.toString(i1)
+               );
+            } else {
+               String s = sprcff.spr_u2156__u201C_/* $VF was: spr⅖“ */("KIGOIIFO");
+               String s1 = this.spr_u2540__u250C_/* $VF was: spr╀┌ */(spriso.spr_u2030__u00A9_/* $VF was: spr‰© */());
+               String s2 = sprlfo.spr_u2156__u201C_/* $VF was: spr⅖“ */("=.\"(");
+               Object[] aobject = new Object[1];
+               boolean flag1 = true;
+               aobject[0] = sprdvo.spr_u2518__u251D_/* $VF was: spr┘┝ */(spriso.spr_u2030__u00A9_/* $VF was: spr‰© */());
+               sproin.spr_u222B__u250A_/* $VF was: spr∫┊ */(s, s1, sprraia.spr_u215C__u2031__uFEFF__u2014_/* $VF was: spr⅜‱﻿— */(s2, aobject));
             }
-            arg0.cfr_renamed_14085("{0}", bl ? sprcff.cfr_renamed_9("\u0012\\\u0013Q\u001eV\u0014Z\u0016@") : sprlfo.cfr_renamed_9("0|1p3q=s'"));
-            n4 = n2 + n6;
-        }
+         }
+
+         sproin.spr_u2538__u250A_/* $VF was: spr┸┊ */(
+            "{0}", flag ? sprcff.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u0012\\\u0013Q\u001eV\u0014Z\u0016@") : sprlfo.spr_u2156__u201C_/* $VF was: spr⅖“ */("0|1p3q=s'")
+         );
+         k1 = i += k;
+      }
+   }
+
+   private /* synthetic */ String spr_u2540__u250C_(int arg0) {
+        return sprghn.spr_u252D__u250B_((int)arg0);
     }
 
-    private /* synthetic */ int cfr_renamed_14134(int arg0, sprdsp arg1) {
-        if (!arg1.cfr_renamed_14000(arg0)) {
-            return 0;
-        }
-        return (Integer)arg1.cfr_renamed_576(arg0);
-    }
-
-    private /* synthetic */ String cfr_renamed_14136(int arg0) {
-        return sprghn.cfr_renamed_14138(arg0);
-    }
+   private int spr_u06E9__u250C_(int arg0, com.spire.presentation.packages.sprdsp arg1) {
+      boolean recoveredValue0 = ((com.spire.presentation.packages.sprdsp)(arg1)).spr_u252B__u2529_((int)(arg0));
+      if ((recoveredValue0 ? 1 : 0) != 0) {
+         java.lang.Object recoveredValue1 = ((com.spire.presentation.packages.sprdsp)(arg1)).spr_u2534_((int)(arg0));
+         java.lang.Integer recoveredValue2 = (java.lang.Integer)(recoveredValue1);
+         int recoveredValue3 = ((java.lang.Integer)(recoveredValue2)).intValue();
+         return (int)(recoveredValue3);
+      } else {
+         return (int)(0);
+      }
+   }
 }
-

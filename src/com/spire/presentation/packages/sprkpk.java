@@ -1,38 +1,26 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprbj;
+public class sprkpk implements sprbj {
+   private byte[] spr_u201D_;
+   private sprbj spr_u2031_;
 
-public class sprkpk
-implements sprbj {
-    private byte[] cfr_renamed_3;
-    private sprbj cfr_renamed_4;
+   public sprkpk(sprbj sprbj, byte[] abyte) {
+      this(sprbj, abyte, 0, abyte.length);
+   }
 
-    public sprkpk(sprbj arg0, byte[] arg1) {
-        this(arg0, arg1, 0, arg1.length);
-    }
+   public sprkpk(sprbj sprbj, byte[] abyte, int i, int j) {
+      byte[] abyte1 = new byte[j];
+      boolean flag = true;
+      this.spr_u201D_ = abyte1;
+      this.spr_u2031_ = sprbj;
+      System.arraycopy(abyte, i, this.spr_u201D_, 0, j);
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprkpk(sprbj sprbj2, byte[] byArray, int n, int n2) {
-        void arg2;
-        void arg0;
-        void arg3;
-        sprkpk sprkpk2 = this;
-        sprkpk2.cfr_renamed_3 = new byte[arg3];
-        sprkpk2.cfr_renamed_4 = arg0;
-        System.arraycopy(byArray, (int)arg2, this.cfr_renamed_3, 0, (int)arg3);
-    }
+   public byte[] spr_u252A_/* $VF was: spr┪ */() {
+      return this.spr_u201D_;
+   }
 
-    public byte[] cfr_renamed_1205() {
-        return this.cfr_renamed_3;
-    }
-
-    public sprbj cfr_renamed_284() {
-        return this.cfr_renamed_4;
-    }
+   public sprbj spr_u25D1_/* $VF was: spr◑ */() {
+      return this.spr_u2031_;
+   }
 }
-

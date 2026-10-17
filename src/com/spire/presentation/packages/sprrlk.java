@@ -1,62 +1,41 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprhjg;
-import com.spire.presentation.packages.sprpok;
-import com.spire.presentation.packages.sprzlg;
 import java.security.Provider;
 import java.security.SecureRandom;
 
 public class sprrlk {
-    private final String cfr_renamed_0;
-    private final char[] cfr_renamed_1;
-    private sprzlg cfr_renamed_2;
-    private final String cfr_renamed_3;
-    private SecureRandom cfr_renamed_4;
+   private final String spr_u2020_;
+   private final char[] spr_u2026_;
+   private sprzlg spr_u203C_ = new sprzlg();
+   private final String spr_u201D_;
+   private SecureRandom spr_u2031_ = new SecureRandom();
 
-    public sprrlk(String arg0, char[] arg1) {
-        this(null, arg0, arg1);
-    }
+   public sprrlk(String s, char[] achar) {
+      this(null, s, achar);
+   }
 
-    public sprrlk cfr_renamed_1498(Provider arg0) {
-        sprrlk sprrlk2 = this;
-        sprrlk2.cfr_renamed_2.cfr_renamed_1498(arg0);
-        return sprrlk2;
-    }
+   public sprrlk spr_u3180__u2042_/* $VF was: sprㆀ⁂ */(Provider provider) {
+      this.spr_u203C_.spr_u3180__u2042_/* $VF was: sprㆀ⁂ */(provider);
+      return this;
+   }
 
-    public sprrlk cfr_renamed_9728(SecureRandom arg0) {
-        this.cfr_renamed_4 = arg0;
-        return this;
-    }
+   public sprrlk spr_u2591__u2444_/* $VF was: spr░⑄ */(SecureRandom securerandom) {
+      this.spr_u2031_ = securerandom;
+      return this;
+   }
 
-    public sprpok cfr_renamed_1451() throws sprhjg {
-        sprrlk sprrlk2 = this;
-        sprrlk sprrlk3 = this;
-        return new sprpok(sprrlk2.cfr_renamed_0, sprrlk2.cfr_renamed_3, sprrlk3.cfr_renamed_1, sprrlk3.cfr_renamed_4, this.cfr_renamed_2.cfr_renamed_1451());
-    }
+   public sprpok spr_u2535__u2013_/* $VF was: spr┵– */() throws sprhjg {
+      return new sprpok(this.spr_u2020_, this.spr_u201D_, this.spr_u2026_, this.spr_u2031_, this.spr_u203C_.spr_u2535__u2013_/* $VF was: spr┵– */());
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprrlk(String string, String string2, char[] cArray) {
-        void arg1;
-        void arg0;
-        sprrlk sprrlk2 = this;
-        sprrlk sprrlk3 = this;
-        sprrlk sprrlk4 = this;
-        sprrlk3.cfr_renamed_2 = new sprzlg();
-        sprrlk3.cfr_renamed_4 = new SecureRandom();
-        sprrlk3.cfr_renamed_0 = arg0;
-        sprrlk2.cfr_renamed_3 = arg1;
-        sprrlk2.cfr_renamed_1 = cArray;
-    }
+   public sprrlk(String s, String s1, char[] achar) {
+      this.spr_u2020_ = s;
+      this.spr_u201D_ = s1;
+      this.spr_u2026_ = achar;
+   }
 
-    public sprrlk cfr_renamed_1499(String arg0) {
-        sprrlk sprrlk2 = this;
-        sprrlk2.cfr_renamed_2.cfr_renamed_1499(arg0);
-        return sprrlk2;
-    }
+   public sprrlk spr_u253B__u2042_/* $VF was: spr┻⁂ */(String s) {
+      this.spr_u203C_.spr_u253B__u2042_/* $VF was: spr┻⁂ */(s);
+      return this;
+   }
 }
-

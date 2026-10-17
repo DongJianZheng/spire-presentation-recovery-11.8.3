@@ -1,0 +1,13 @@
+package com.spire.presentation.packages;
+
+public abstract class sprqbx extends sprjdn {
+   public abstract void spr_u2508__u2582_/* $VF was: spr┈▂ */(sprhix sprhix);
+
+   public final sprmja spr_u322C__u20DD__u2581_/* $VF was: spr㈬⃝▁ */(sprhix sprhix, sprljda sprljda, Object object) {
+      return sprszda.spr_u251A__u215F_/* $VF was: spr┚⅟ */(new spragx(this, this, sprljda, object, sprhix));
+   }
+
+   public final void spr_u25A0__u2502_/* $VF was: spr■│ */(sprmja sprmja) {
+      sprszda.spr_u25A6__u215E_/* $VF was: spr▦⅞ */(this, sprmja);
+   }
+}

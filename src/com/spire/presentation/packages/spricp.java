@@ -1,42 +1,30 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
-
-import com.spire.presentation.packages.sprtea;
 
 @sprtea
 public class spricp {
-    private int cfr_renamed_2;
-    private int cfr_renamed_3;
-    private int cfr_renamed_4;
+   private int spr_u203C_;
+   private int spr_u201D_;
+   private int spr_u2031_;
 
-    public int cfr_renamed_16762() {
-        return this.cfr_renamed_2;
-    }
+   public int spr_u2542__u00AC_/* $VF was: spr╂¬ */() {
+      return this.spr_u203C_;
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public spricp(int n, int n2, int n3) {
-        void arg1;
-        void arg0;
-        spricp spricp2 = this;
-        this.cfr_renamed_3 = arg0;
-        spricp2.cfr_renamed_4 = arg1;
-        spricp2.cfr_renamed_2 = n3;
-    }
+   public spricp(int i, int j, int k) {
+      this.spr_u201D_ = i;
+      this.spr_u2031_ = j;
+      this.spr_u203C_ = k;
+   }
 
-    public int cfr_renamed_13490() {
-        return this.cfr_renamed_3;
-    }
+   public int spr_u252F__u00AC_/* $VF was: spr┯¬ */() {
+      return this.spr_u201D_;
+   }
 
-    public int cfr_renamed_13489() {
-        return this.cfr_renamed_13490() + this.cfr_renamed_13491();
-    }
+   public int spr_u25A8__u251C_/* $VF was: spr▨├ */() {
+      return this.spr_u252F__u00AC_/* $VF was: spr┯¬ */() + this.spr_u258F__u00AC_/* $VF was: spr▏¬ */();
+   }
 
-    public int cfr_renamed_13491() {
-        return this.cfr_renamed_4;
-    }
+   public int spr_u258F__u00AC_/* $VF was: spr▏¬ */() {
+      return this.spr_u2031_;
+   }
 }
-

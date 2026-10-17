@@ -1,51 +1,51 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
-
-import com.spire.presentation.packages.sprpeja;
-import com.spire.presentation.packages.sprtea;
 
 @sprtea
 public class sprgho {
-    private sprpeja cfr_renamed_3;
-    private int cfr_renamed_4;
+   private sprpeja spr_u201D_;
+   private int spr_u2031_;
 
-    public sprpeja cfr_renamed_8505() {
-        return this.cfr_renamed_3;
-    }
+   public sprpeja spr_u2122__u2013_/* $VF was: spr™– */() {
+      return this.spr_u201D_;
+   }
 
-    public static String cfr_renamed_9(String string) {
-        String s;
-        int n = s.length();
-        int n2 = n - 1;
-        char[] cArray = new char[n];
-        int n3 = (3 ^ 5) << 4 ^ (2 << 2 ^ 1);
-        int n4 = n2;
-        int n5 = 2 << 3 ^ 4;
-        while (n4 >= 0) {
-            int n6 = n2--;
-            cArray[n6] = (char)(s.charAt(n6) ^ n5);
-            if (n2 < 0) break;
-            int n7 = n2--;
-            cArray[n7] = (char)(s.charAt(n7) ^ n3);
-            n4 = n2;
-        }
-        return new String(cArray);
-    }
+   public static String spr_u2156__u201C_/* $VF was: spr⅖“ */(String s) {
+      int k1 = 2 << 3 ^ 4;
+      int i2 = (3 ^ 5) << 4 ^ 2 << 2 ^ 1;
+      int j2 = s.length();
+      char[] achar1 = new char[j2];
+      boolean flag = true;
+      int j;
+      int i1 = j = j2 - 1;
+      char[] achar = achar1;
+      int k = i2;
+      int l1 = 2;
+      int l = i1;
+      int i = k1;
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprgho(int n, sprpeja sprpeja2) {
-        void arg0;
-        sprgho sprgho2 = this;
-        sprgho2.cfr_renamed_4 = arg0;
-        sprgho2.cfr_renamed_3 = sprpeja2;
-    }
+      while (l >= 0) {
+         l1 = j;
+         int j1 = s.charAt(j);
+         j--;
+         achar[l1] = (char)(j1 ^ i);
+         if (j < 0) {
+            break;
+         }
 
-    public int cfr_renamed_90() {
-        return this.cfr_renamed_4;
-    }
+         j1 = j--;
+         achar[j1] = (char)(s.charAt(j1) ^ k);
+         l = j;
+      }
+
+      return new String(achar);
+   }
+
+   public sprgho(int i, sprpeja sprpeja) {
+      this.spr_u2031_ = i;
+      this.spr_u201D_ = sprpeja;
+   }
+
+   public int spr_u2517__u21C6_/* $VF was: spr┗⇆ */() {
+      return this.spr_u2031_;
+   }
 }
-

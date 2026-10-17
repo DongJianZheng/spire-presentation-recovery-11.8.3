@@ -1,82 +1,78 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprgxg;
-import com.spire.presentation.packages.sprsm;
-import com.spire.presentation.packages.sprysg;
-import com.spire.presentation.packages.sprzgp;
-import com.spire.presentation.packages.sprzvg;
 import java.security.SecureRandom;
 
 public class spryxg {
-    private sprsm cfr_renamed_1;
-    private int cfr_renamed_2;
-    private SecureRandom cfr_renamed_3;
-    private int cfr_renamed_4;
+   private sprsm spr_u2026_;
+   private int spr_u203C_ = 96;
+   private SecureRandom spr_u201D_;
+   private int spr_u2031_;
 
-    public spryxg cfr_renamed_1555(SecureRandom arg0) {
-        this.cfr_renamed_3 = arg0;
-        return this;
-    }
+   public spryxg spr_u2159__u2042_/* $VF was: spr⅙⁂ */(SecureRandom securerandom) {
+      this.spr_u201D_ = securerandom;
+      return this;
+   }
 
-    public static String cfr_renamed_9(String s) {
-        int n = s.length();
-        int n2 = n - 1;
-        char[] cArray = new char[n];
-        int n3 = 1 << 3 ^ (2 ^ 5);
-        int cfr_ignored_0 = 1 << 3 ^ 2;
-        int n4 = n2;
-        int n5 = 5 << 4 ^ (3 ^ 5) << 1;
-        while (n4 >= 0) {
-            int n6 = n2--;
-            cArray[n6] = (char)(s.charAt(n6) ^ n5);
-            if (n2 < 0) break;
-            int n7 = n2--;
-            cArray[n7] = (char)(s.charAt(n7) ^ n3);
-            n4 = n2;
-        }
-        return new String(cArray);
-    }
+   public static String spr_u2156__u201C_/* $VF was: spr⅖“ */(String s) {
+      int k1 = 5 << 4 ^ (3 ^ 5) << 1;
+      int l1 = 1 << 3 ^ 2;
+      int i2 = 1 << 3 ^ 2 ^ 5;
+      int j2 = s.length();
+      char[] achar1 = new char[j2];
+      boolean flag = true;
+      int j;
+      int i1 = j = j2 - 1;
+      char[] achar = achar1;
+      int k = i2;
+      int l = i1;
+      int i = k1;
 
-    /*
-     * WARNING - void declaration
-     */
-    public spryxg(int n, sprsm sprsm2, int n2) {
-        void arg2;
-        void arg1;
-        void arg0;
-        spryxg spryxg2 = this;
-        this.cfr_renamed_2 = 96;
-        spryxg2.cfr_renamed_4 = arg0;
-        spryxg2.cfr_renamed_1 = arg1;
-        if (n2 < 0 || arg2 > 255) {
-            throw new IllegalArgumentException(sprzgp.cfr_renamed_9("K\u0019shW^V_\u0018]YGMN\u0018DM_KB\\N\u0018D^\u000bJJVL]\u000b\b\u000bLD\u0018\u0019\r\u001e\u0016"));
-        }
-        this.cfr_renamed_2 = arg2;
-    }
+      while (l >= 0) {
+         l1 = j;
+         int j1 = s.charAt(j);
+         j--;
+         achar[l1] = (char)(j1 ^ i);
+         if (j < 0) {
+            break;
+         }
 
-    public spryxg(int arg0) {
-        this(arg0, new sprzvg());
-    }
+         j1 = j--;
+         achar[j1] = (char)(s.charAt(j1) ^ k);
+         l = j;
+      }
 
-    public spryxg(int arg0, int arg1) {
-        this(arg0, new sprzvg(), arg1);
-    }
+      return new String(achar);
+   }
 
-    public sprysg cfr_renamed_1480(char[] arg0) {
-        if (this.cfr_renamed_3 == null) {
-            spryxg spryxg2 = this;
-            spryxg2.cfr_renamed_3 = new SecureRandom();
-        }
-        spryxg spryxg3 = this;
-        spryxg spryxg4 = this;
-        return new sprgxg(spryxg4, spryxg3.cfr_renamed_4, spryxg3.cfr_renamed_1, spryxg4.cfr_renamed_2, this.cfr_renamed_3, arg0);
-    }
+   public spryxg(int i, sprsm sprsm, int j) {
+      this.spr_u2031_ = i;
+      this.spr_u2026_ = sprsm;
+      if (j >= 0 && j <= 255) {
+         this.spr_u203C_ = j;
+      } else {
+         throw new IllegalArgumentException(
+            sprzgp.spr_u2156__u201C_/* $VF was: spr⅖“ */("K\u0019shW^V_\u0018]YGMN\u0018DM_KB\\N\u0018D^\u000bJJVL]\u000b\b\u000bLD\u0018\u0019\r\u001e\u0016")
+         );
+      }
+   }
 
-    public spryxg(int arg0, sprsm arg1) {
-        this(arg0, arg1, 96);
-    }
+   public spryxg(int i) {
+      this(i, new sprzvg());
+   }
+
+   public spryxg(int i, int j) {
+      this(i, new sprzvg(), j);
+   }
+
+   public sprysg spr_u2513_/* $VF was: spr┓ */(char[] achar) {
+      if (this.spr_u201D_ == null) {
+         this.spr_u201D_ = new SecureRandom();
+      }
+
+      return new sprgxg(this, this.spr_u2031_, this.spr_u2026_, this.spr_u203C_, this.spr_u201D_, achar);
+   }
+
+   public spryxg(int i, sprsm sprsm) {
+      this(i, sprsm, 96);
+   }
 }
-

@@ -1,55 +1,46 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprbj;
 import java.math.BigInteger;
 
-public class sprcuk
-implements sprbj {
-    private int cfr_renamed_2;
-    private BigInteger cfr_renamed_3;
-    private BigInteger cfr_renamed_4;
+public class sprcuk implements sprbj {
+   private int spr_u203C_;
+   private BigInteger spr_u201D_;
+   private BigInteger spr_u2031_;
 
-    public sprcuk(BigInteger arg0, BigInteger arg1) {
-        this(arg0, arg1, 0);
-    }
+   public sprcuk(BigInteger biginteger, BigInteger biginteger1) {
+      this(biginteger, biginteger1, 0);
+   }
 
-    public int hashCode() {
-        return (this.cfr_renamed_1155().hashCode() ^ this.cfr_renamed_1145().hashCode()) + this.cfr_renamed_2;
-    }
+   @Override
+   public int hashCode() {
+      return (this.spr_u2523__u2046_/* $VF was: spr┣⁆ */().hashCode() ^ this.spr_u2584__u2020_/* $VF was: spr▄† */().hashCode()) + this.spr_u203C_;
+   }
 
-    public BigInteger cfr_renamed_1155() {
-        return this.cfr_renamed_4;
-    }
+   public BigInteger spr_u2523__u2046_/* $VF was: spr┣⁆ */() {
+      return this.spr_u2031_;
+   }
 
-    public boolean equals(Object arg0) {
-        if (!(arg0 instanceof sprcuk)) {
-            return false;
-        }
-        sprcuk sprcuk2 = (sprcuk)arg0;
-        return sprcuk2.cfr_renamed_1155().equals(this.cfr_renamed_4) && sprcuk2.cfr_renamed_1145().equals(this.cfr_renamed_3) && sprcuk2.cfr_renamed_2331() == this.cfr_renamed_2;
-    }
+   @Override
+   public boolean equals(Object object) {
+      sprcuk sprcuk;
+      return !(object instanceof sprcuk)
+         ? false
+         : (sprcuk = (sprcuk)object).spr_u2523__u2046_/* $VF was: spr┣⁆ */().equals(this.spr_u2031_)
+            && sprcuk.spr_u2584__u2020_/* $VF was: spr▄† */().equals(this.spr_u201D_)
+            && sprcuk.spr_u2535__uFE3C_/* $VF was: spr┵︼ */() == this.spr_u203C_;
+   }
 
-    public int cfr_renamed_2331() {
-        return this.cfr_renamed_2;
-    }
+   public int spr_u2535__uFE3C_/* $VF was: spr┵︼ */() {
+      return this.spr_u203C_;
+   }
 
-    public BigInteger cfr_renamed_1145() {
-        return this.cfr_renamed_3;
-    }
+   public BigInteger spr_u2584__u2020_/* $VF was: spr▄† */() {
+      return this.spr_u201D_;
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprcuk(BigInteger bigInteger, BigInteger bigInteger2, int n) {
-        void arg0;
-        void arg1;
-        sprcuk sprcuk2 = this;
-        this.cfr_renamed_3 = arg1;
-        sprcuk2.cfr_renamed_4 = arg0;
-        sprcuk2.cfr_renamed_2 = n;
-    }
+   public sprcuk(BigInteger biginteger, BigInteger biginteger1, int i) {
+      this.spr_u201D_ = biginteger1;
+      this.spr_u2031_ = biginteger;
+      this.spr_u203C_ = i;
+   }
 }
-

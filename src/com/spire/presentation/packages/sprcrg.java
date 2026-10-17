@@ -1,38 +1,26 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprmah;
-import com.spire.presentation.packages.sprvbh;
-
 public class sprcrg {
-    public sprvbh cfr_renamed_3;
-    public sprmah cfr_renamed_4;
+   public sprvbh spr_u201D_;
+   public sprmah spr_u2031_;
 
-    public sprmah cfr_renamed_1369() {
-        return this.cfr_renamed_4;
-    }
+   public sprmah spr_u25D1__u2042_/* $VF was: spr◑⁂ */() {
+      return this.spr_u2031_;
+   }
 
-    public long cfr_renamed_7541() {
-        return this.cfr_renamed_3.cfr_renamed_7541();
-    }
+   public long spr_u2595__u2013_/* $VF was: spr▕– */() {
+      return this.spr_u201D_.spr_u2595__u2013_/* $VF was: spr▕– */();
+   }
 
-    public sprcrg() {
-    }
+   public sprcrg() {
+   }
 
-    public sprvbh cfr_renamed_1157() {
-        return this.cfr_renamed_3;
-    }
+   public sprvbh spr_u2157_/* $VF was: spr⅗ */() {
+      return this.spr_u201D_;
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprcrg(sprvbh sprvbh2, sprmah sprmah2) {
-        void arg0;
-        sprcrg sprcrg2 = this;
-        sprcrg2.cfr_renamed_3 = arg0;
-        sprcrg2.cfr_renamed_4 = sprmah2;
-    }
+   public sprcrg(sprvbh sprvbh, sprmah sprmah) {
+      this.spr_u201D_ = sprvbh;
+      this.spr_u2031_ = sprmah;
+   }
 }
-

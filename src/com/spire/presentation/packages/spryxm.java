@@ -1,63 +1,62 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprhbja;
-import com.spire.presentation.packages.sprir;
-import com.spire.presentation.packages.sprrw;
-import com.spire.presentation.packages.sprtea;
-
 @sprtea
-public class spryxm
-implements sprir {
-    private sprhbja cfr_renamed_4;
+public class spryxm implements sprir {
+   private sprhbja spr_u2031_;
 
-    public void cfr_renamed_12497(Object arg0) {
-        this.cfr_renamed_4 = (sprhbja)arg0;
-    }
+   public void spr_u2026__u2506_/* $VF was: spr…┆ */(Object object) {
+      this.spr_u2031_ = (sprhbja)object;
+   }
 
-    @Override
-    public void cfr_renamed_12498(sprir arg0) {
-        if (arg0 == null) {
-            return;
-        }
-        this.cfr_renamed_4.cfr_renamed_12499((sprhbja)arg0.cfr_renamed_12496());
-    }
+   @Override
+   public void spr_u2023__u00AC_/* $VF was: spr‣¬ */(sprir sprir) {
+      if (sprir != null) {
+         this.spr_u2031_.spr_u215D__u232C__uFEFF__u2014_/* $VF was: spr⅝⌬﻿— */((sprhbja)sprir.spr_u21A0__u00AC_/* $VF was: spr↠¬ */());
+      }
+   }
 
-    public spryxm() {
-        spryxm spryxm2 = this;
-        spryxm2.cfr_renamed_4 = new sprhbja();
-    }
+   
 
-    @Override
-    public boolean cfr_renamed_12500(sprrw arg0) {
-        if (arg0 == null) {
-            throw new NullPointerException("layer");
-        }
-        throw new UnsupportedOperationException();
-    }
+   @Override
+   public boolean spr_u2030__u00AC_/* $VF was: spr‰¬ */(sprrw sprrw) {
+      if (sprrw == null) {
+         throw new NullPointerException("layer");
+      } else {
+         throw new UnsupportedOperationException();
+      }
+   }
 
-    private /* synthetic */ spryxm(sprhbja sprhbja2) {
-        this.cfr_renamed_4 = sprhbja2;
-    }
+   @Override
+   public boolean spr_u2507__u2013_/* $VF was: spr┇– */(sprrw sprrw) {
+      if (sprrw == null) {
+         throw new NullPointerException("layer");
+      } else {
+         throw new UnsupportedOperationException();
+      }
+   }
 
-    @Override
-    public boolean cfr_renamed_12501(sprrw arg0) {
-        if (arg0 == null) {
-            throw new NullPointerException("layer");
-        }
-        throw new UnsupportedOperationException();
-    }
+   @Override
+   public com.spire.presentation.packages.sprir spr_u322E__u20DE__u2013_() {
+      com.spire.presentation.packages.spryxm recoveredValue3 = new com.spire.presentation.packages.spryxm((com.spire.presentation.packages.sprhbja)((((com.spire.presentation.packages.sprhbja)((this.spr_u2031_))).spr_u322E__u20DE__u2013_())));
+      return (com.spire.presentation.packages.sprir)(recoveredValue3);
+   }
 
-    @Override
-    public sprir cfr_renamed_12099() {
-        return new spryxm(this.cfr_renamed_4.cfr_renamed_12099());
-    }
+   @Override
+   public Object spr_u21A0__u00AC_/* $VF was: spr↠¬ */() {
+      return this.spr_u2031_;
+   }
 
-    @Override
-    public Object cfr_renamed_12496() {
-        return this.cfr_renamed_4;
-    }
+
+   public spryxm() {
+      super();
+      com.spire.presentation.packages.sprhbja recoveredValue1 = new com.spire.presentation.packages.sprhbja();
+      this.spr_u2031_ = recoveredValue1;
+      return;
+   }
+
+   private spryxm(com.spire.presentation.packages.sprhbja arg0) {
+      super();
+      this.spr_u2031_ = arg0;
+      return;
+   }
 }
-

@@ -1,46 +1,32 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
-
-import com.spire.presentation.packages.sprtea;
 
 @sprtea
 public class spruxo {
-    private long cfr_renamed_1;
-    private int cfr_renamed_2;
-    private int cfr_renamed_3;
-    private int cfr_renamed_4;
+   private long spr_u2026_;
+   private int spr_u203C_;
+   private int spr_u201D_;
+   private int spr_u2031_;
 
-    public int cfr_renamed_7832() {
-        return this.cfr_renamed_2;
-    }
+   public int spr_u2440__u00AC_/* $VF was: spr⑀¬ */() {
+      return this.spr_u203C_;
+   }
 
-    public int cfr_renamed_18635() {
-        return this.cfr_renamed_4;
-    }
+   public int spr_u2545__u251D_/* $VF was: spr╅┝ */() {
+      return this.spr_u2031_;
+   }
 
-    public long cfr_renamed_3274() {
-        return this.cfr_renamed_1;
-    }
+   public long spr_u25A6_/* $VF was: spr▦ */() {
+      return this.spr_u2026_;
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public spruxo(int n, int n2, int n3, long l) {
-        void arg2;
-        void arg1;
-        void arg0;
-        spruxo spruxo2 = this;
-        spruxo spruxo3 = this;
-        spruxo3.cfr_renamed_3 = arg0;
-        spruxo3.cfr_renamed_4 = arg1;
-        spruxo2.cfr_renamed_2 = arg2;
-        spruxo2.cfr_renamed_1 = l;
-    }
+   public spruxo(int i, int j, int k, long l) {
+      this.spr_u201D_ = i;
+      this.spr_u2031_ = j;
+      this.spr_u203C_ = k;
+      this.spr_u2026_ = l;
+   }
 
-    public int cfr_renamed_18634() {
-        return this.cfr_renamed_3;
-    }
+   public int spr_u2542__u251D_/* $VF was: spr╂┝ */() {
+      return this.spr_u201D_;
+   }
 }
-

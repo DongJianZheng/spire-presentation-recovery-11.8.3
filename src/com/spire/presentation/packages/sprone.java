@@ -1,47 +1,30 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.spra;
-import com.spire.presentation.packages.spraqe;
-import com.spire.presentation.packages.sprbl;
-import com.spire.presentation.packages.sprgve;
-import com.spire.presentation.packages.sprkwe;
-import com.spire.presentation.packages.sprvva;
 import java.io.IOException;
 
-public class sprone
-implements sprbl {
-    private sprkwe cfr_renamed_4;
+public class sprone implements sprbl {
+   private sprkwe spr_u2031_;
 
-    /*
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    @Override
-    public sprvva cfr_renamed_119() {
-        try {
-            return this.cfr_renamed_2414();
-        }
-        catch (IOException iOException) {
-            throw new spraqe(iOException.getMessage(), iOException);
-        }
-    }
+   @Override
+   public sprvva spr_u201C_/* $VF was: spr“ */() {
+      try {
+         return this.spr_u2510__uFEFF__u2014_/* $VF was: spr┐﻿— */();
+      } catch (IOException ioexception) {
+         throw new spraqe(ioexception.getMessage(), ioexception);
+      }
+   }
 
-    @Override
-    public sprvva cfr_renamed_2414() throws IOException {
-        return new sprgve(this.cfr_renamed_4.cfr_renamed_4789());
-    }
+   @Override
+   public sprvva spr_u2510__uFEFF__u2014_/* $VF was: spr┐﻿— */() throws IOException {
+      return new sprgve(this.spr_u2031_.spr_u2581__u21C6_/* $VF was: spr▁⇆ */());
+   }
 
-    @Override
-    public spra cfr_renamed_24() throws IOException {
-        return this.cfr_renamed_4.cfr_renamed_24();
-    }
+   @Override
+   public spra spr_u2500__uFEFF__u2014_/* $VF was: spr─﻿— */() throws IOException {
+      return this.spr_u2031_.spr_u2500__uFEFF__u2014_/* $VF was: spr─﻿— */();
+   }
 
-    public sprone(sprkwe sprkwe2) {
-        this.cfr_renamed_4 = sprkwe2;
-    }
+   public sprone(sprkwe sprkwe) {
+      this.spr_u2031_ = sprkwe;
+   }
 }
-

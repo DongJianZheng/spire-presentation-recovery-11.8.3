@@ -1,59 +1,49 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
 import java.io.IOException;
 import java.io.OutputStream;
 
-public class sprmve
-extends OutputStream {
-    private OutputStream cfr_renamed_3;
-    private OutputStream cfr_renamed_4;
+public class sprmve extends OutputStream {
+   private OutputStream spr_u201D_;
+   private OutputStream spr_u2031_;
 
-    @Override
-    public void write(int arg0) throws IOException {
-        sprmve sprmve2 = this;
-        sprmve2.cfr_renamed_4.write(arg0);
-        sprmve2.cfr_renamed_3.write(arg0);
-    }
+   @Override
+   public void write(int i) throws IOException {
+      this.spr_u2031_.write(i);
+      this.spr_u201D_.write(i);
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprmve(OutputStream outputStream, OutputStream outputStream2) {
-        void arg0;
-        sprmve sprmve2 = this;
-        sprmve2.cfr_renamed_4 = arg0;
-        sprmve2.cfr_renamed_3 = outputStream2;
-    }
+   
 
-    @Override
-    public void close() throws IOException {
-        sprmve sprmve2 = this;
-        sprmve2.cfr_renamed_4.close();
-        sprmve2.cfr_renamed_3.close();
-    }
+   @Override
+   public void close() throws IOException {
+      this.spr_u2031_.close();
+      this.spr_u201D_.close();
+   }
 
-    @Override
-    public void write(byte[] arg0) throws IOException {
-        sprmve sprmve2 = this;
-        sprmve2.cfr_renamed_4.write(arg0);
-        sprmve2.cfr_renamed_3.write(arg0);
-    }
+   @Override
+   public void write(byte[] abyte) throws IOException {
+      this.spr_u2031_.write(abyte);
+      this.spr_u201D_.write(abyte);
+   }
 
-    @Override
-    public void flush() throws IOException {
-        sprmve sprmve2 = this;
-        sprmve2.cfr_renamed_4.flush();
-        sprmve2.cfr_renamed_3.flush();
-    }
+   @Override
+   public void flush() throws IOException {
+      this.spr_u2031_.flush();
+      this.spr_u201D_.flush();
+   }
 
-    @Override
-    public void write(byte[] arg0, int arg1, int arg2) throws IOException {
-        sprmve sprmve2 = this;
-        sprmve2.cfr_renamed_4.write(arg0, arg1, arg2);
-        sprmve2.cfr_renamed_3.write(arg0, arg1, arg2);
-    }
+   @Override
+   public void write(byte[] abyte, int i, int j) throws IOException {
+      this.spr_u2031_.write(abyte, i, j);
+      this.spr_u201D_.write(abyte, i, j);
+   }
+
+
+   public sprmve(java.io.OutputStream arg0, java.io.OutputStream arg1) {
+      super();
+      this.spr_u2031_ = arg0;
+      this.spr_u201D_ = arg1;
+      return;
+   }
 }
-

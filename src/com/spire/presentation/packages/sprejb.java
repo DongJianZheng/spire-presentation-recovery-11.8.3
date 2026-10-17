@@ -1,20 +1,15 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
 import java.security.spec.AlgorithmParameterSpec;
 
-public class sprejb
-implements AlgorithmParameterSpec {
-    private String cfr_renamed_4;
+public class sprejb implements AlgorithmParameterSpec {
+   private String spr_u2031_;
 
-    public sprejb(String string) {
-        this.cfr_renamed_4 = string;
-    }
+   public sprejb(String s) {
+      this.spr_u2031_ = s;
+   }
 
-    public String cfr_renamed_313() {
-        return this.cfr_renamed_4;
-    }
+   public String spr_u232D__uFEFF__u2014_/* $VF was: spr⌭﻿— */() {
+      return this.spr_u2031_;
+   }
 }
-

@@ -1,27 +1,17 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprjah;
-import com.spire.presentation.packages.sprjn;
-import com.spire.presentation.packages.sprtzl;
 import java.io.ByteArrayOutputStream;
 import java.io.IOException;
 
-public abstract class sprzcm
-extends sprtzl
-implements sprjn {
-    public abstract void cfr_renamed_11038(sprjah var1) throws IOException;
+public abstract class sprzcm extends sprtzl implements sprjn {
+   public abstract void spr_u2504__u2013_/* $VF was: spr┄– */(sprjah sprjah) throws IOException;
 
-    @Override
-    public byte[] cfr_renamed_91() throws IOException {
-        sprjah sprjah2;
-        ByteArrayOutputStream byteArrayOutputStream = new ByteArrayOutputStream();
-        sprjah sprjah3 = sprjah2 = new sprjah(byteArrayOutputStream);
-        sprjah3.cfr_renamed_7680(this);
-        sprjah3.close();
-        return byteArrayOutputStream.toByteArray();
-    }
+   @Override
+   public byte[] spr_u2018_/* $VF was: spr‘ */() throws IOException {
+      ByteArrayOutputStream bytearrayoutputstream = new ByteArrayOutputStream();
+      sprjah sprjah = new sprjah(bytearrayoutputstream);
+      sprjah.spr_u2595__u232B_/* $VF was: spr▕⌫ */(this);
+      sprjah.close();
+      return bytearrayoutputstream.toByteArray();
+   }
 }
-

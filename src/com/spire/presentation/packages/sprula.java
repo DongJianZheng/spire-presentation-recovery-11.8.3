@@ -1,29 +1,26 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprkqa;
-
 public abstract class sprula {
-    public int cfr_renamed_4;
+   public int spr_u2031_;
 
-    public abstract byte[] cfr_renamed_91();
+   public abstract byte[] spr_u2018_/* $VF was: spr‘ */();
 
-    public abstract String toString();
+   @Override
+   public abstract String toString();
 
-    public abstract sprula cfr_renamed_804(sprula var1);
+   public abstract sprula spr_u2122__u2046_/* $VF was: spr™⁆ */(sprula sprula);
 
-    public abstract boolean cfr_renamed_805();
+   public abstract boolean spr_u21AE_/* $VF was: spr↮ */();
 
-    public final int cfr_renamed_806() {
-        return this.cfr_renamed_4;
-    }
+   public final int spr_u2031__u2013_/* $VF was: spr‱– */() {
+      return this.spr_u2031_;
+   }
 
-    public abstract sprula cfr_renamed_807(sprkqa var1);
+   public abstract sprula spr_u2153__u2046_/* $VF was: spr⅓⁆ */(sprkqa sprkqa);
 
-    public abstract boolean equals(Object var1);
+   @Override
+   public abstract boolean equals(Object object);
 
-    public abstract int hashCode();
+   @Override
+   public abstract int hashCode();
 }
-

@@ -1,25 +1,23 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
 public abstract class sprugn {
-    public final Class cfr_renamed_4;
+   public final Class spr_u2031_;
 
-    public sprugn(Class clazz) {
-        this.cfr_renamed_4 = clazz;
-    }
+   public sprugn(Class oclass) {
+      this.spr_u2031_ = oclass;
+   }
 
-    public final boolean equals(Object arg0) {
-        return this == arg0;
-    }
+   @Override
+   public final boolean equals(Object object) {
+      return this == object;
+   }
 
-    public final int hashCode() {
-        return super.hashCode();
-    }
+   @Override
+   public final int hashCode() {
+      return super.hashCode();
+   }
 
-    public final Class cfr_renamed_11477() {
-        return this.cfr_renamed_4;
-    }
+   public final Class spr_u21C7__u2503_/* $VF was: spr⇇┃ */() {
+      return this.spr_u2031_;
+   }
 }
-

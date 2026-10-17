@@ -1,61 +1,47 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.spra;
-import com.spire.presentation.packages.sprbne;
-import com.spire.presentation.packages.sprlre;
-import com.spire.presentation.packages.sprope;
 import java.io.IOException;
 import java.util.Enumeration;
 
-public class sprjve
-extends sprbne {
-    /*
-     * WARNING - void declaration
-     */
-    @Override
-    public void cfr_renamed_4613(sprope sprope2) throws IOException {
-        Enumeration enumeration;
-        void arg0;
-        void v0 = arg0;
-        v0.cfr_renamed_4787(48);
-        v0.cfr_renamed_4787(128);
-        Enumeration enumeration2 = enumeration = this.cfr_renamed_329();
-        while (enumeration2.hasMoreElements()) {
-            arg0.cfr_renamed_2149((spra)enumeration.nextElement());
-            enumeration2 = enumeration;
-        }
-        arg0.cfr_renamed_4787(0);
-        arg0.cfr_renamed_4787(0);
-    }
+public class sprjve extends sprbne {
+   @Override
+   public void spr_u2588__u201D_/* $VF was: spr█” */(sprope sprope) throws IOException {
+      sprope.spr_u2502__u222B_/* $VF was: spr│∫ */(48);
+      sprope.spr_u2502__u222B_/* $VF was: spr│∫ */(128);
 
-    public sprjve(sprlre arg0) {
-        super(arg0);
-    }
+      Enumeration enumeration;
+      for (Enumeration enumeration1 = enumeration = this.spr_u2532__u222B_/* $VF was: spr┲∫ */(); enumeration1.hasMoreElements(); enumeration1 = enumeration) {
+         sprope.spr_u2158__u21C6_/* $VF was: spr⅘⇆ */((spra)enumeration.nextElement());
+      }
 
-    @Override
-    public int cfr_renamed_4616() throws IOException {
-        Enumeration enumeration;
-        int n = 0;
-        Enumeration enumeration2 = enumeration = this.cfr_renamed_329();
-        while (enumeration2.hasMoreElements()) {
-            n += ((spra)enumeration.nextElement()).cfr_renamed_119().cfr_renamed_4616();
-            enumeration2 = enumeration;
-        }
-        return 2 + n + 2;
-    }
+      sprope.spr_u2502__u222B_/* $VF was: spr│∫ */(0);
+      sprope.spr_u2502__u222B_/* $VF was: spr│∫ */(0);
+   }
 
-    public sprjve(spra arg0) {
-        super(arg0);
-    }
+   public sprjve(sprlre sprlre) {
+      super(sprlre);
+   }
 
-    public sprjve(spra[] arg0) {
-        super(arg0);
-    }
+   @Override
+   public int spr_u201D__u2021_/* $VF was: spr”‡ */() throws IOException {
+      int i = 0;
 
-    public sprjve() {
-    }
+      Enumeration enumeration;
+      for (Enumeration enumeration1 = enumeration = this.spr_u2532__u222B_/* $VF was: spr┲∫ */(); enumeration1.hasMoreElements(); enumeration1 = enumeration) {
+         i += ((spra)enumeration.nextElement()).spr_u201C_/* $VF was: spr“ */().spr_u201D__u2021_/* $VF was: spr”‡ */();
+      }
+
+      return 2 + i + 2;
+   }
+
+   public sprjve(spra spra) {
+      super(spra);
+   }
+
+   public sprjve(spra[] aspra) {
+      super(aspra);
+   }
+
+   public sprjve() {
+   }
 }
-

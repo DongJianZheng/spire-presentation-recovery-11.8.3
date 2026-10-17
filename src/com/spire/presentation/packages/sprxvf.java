@@ -1,33 +1,21 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprlbg;
-import com.spire.presentation.packages.sproeg;
-import com.spire.presentation.packages.sproze;
+public class sprxvf extends sproeg {
+   private final byte[] spr_u2031_;
 
-public class sprxvf
-extends sproeg {
-    private final byte[] cfr_renamed_4;
+   public byte[] spr_u2018_/* $VF was: spr‘ */() {
+      return sproze.spr_u2592__u201D_/* $VF was: spr▒” */(this.spr_u2031_);
+   }
 
-    public byte[] cfr_renamed_91() {
-        return sproze.cfr_renamed_158(this.cfr_renamed_4);
-    }
+   public byte[] spr_u250D__u2247_/* $VF was: spr┍≇ */() {
+      return this.spr_u2031_;
+   }
 
-    public byte[] cfr_renamed_6703() {
-        return this.cfr_renamed_4;
-    }
-
-    /*
-     * WARNING - void declaration
-     */
-    public sprxvf(sprlbg sprlbg2, byte[] byArray) {
-        super(false, (sprlbg)arg0);
-        void arg1;
-        void arg0;
-        this.cfr_renamed_4 = new byte[byArray.length];
-        System.arraycopy(arg1, 0, this.cfr_renamed_4, 0, this.cfr_renamed_4.length);
-    }
+   public sprxvf(sprlbg sprlbg, byte[] abyte) {
+      super(false, sprlbg);
+      byte[] abyte1 = new byte[abyte.length];
+      boolean flag = true;
+      this.spr_u2031_ = abyte1;
+      System.arraycopy(abyte, 0, this.spr_u2031_, 0, this.spr_u2031_.length);
+   }
 }
-

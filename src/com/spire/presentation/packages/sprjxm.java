@@ -1,111 +1,80 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.spray;
-import com.spire.presentation.packages.sprkz;
-import com.spire.presentation.packages.sprsva;
-import com.spire.presentation.packages.sprtea;
-import com.spire.presentation.packages.sprtjp;
-import com.spire.presentation.packages.sprvyo;
-
 @sprtea
-public abstract class sprjxm
-implements sprkz {
-    public int cfr_renamed_0;
-    private sprvyo cfr_renamed_1;
-    public int cfr_renamed_2;
-    private spray cfr_renamed_3;
-    private boolean cfr_renamed_4;
+public abstract class sprjxm implements sprkz {
+   public int spr_u2020_;
+   private sprvyo spr_u2026_;
+   public int spr_u203C_;
+   private spray spr_u201D_;
+   private boolean spr_u2031_;
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprjxm(sprvyo sprvyo2, spray spray2, int n, int n2) {
-        void arg2;
-        void arg3;
-        void arg1;
-        void arg0;
-        if (sprvyo2 == null) {
-            throw new NullPointerException(sprtjp.cfr_renamed_9("C\u0006K\fO)C\u001fG\nZ"));
-        }
-        sprjxm sprjxm2 = this;
-        this.cfr_renamed_1 = arg0;
-        sprjxm2.cfr_renamed_3 = arg1;
-        sprjxm2.cfr_renamed_0 = arg3;
-        this.cfr_renamed_2 = arg2;
-    }
+   public sprjxm(sprvyo sprvyo, spray spray, int i, int j) {
+      if (sprvyo == null) {
+         throw new NullPointerException(sprtjp.spr_u2156__u201C_/* $VF was: spr⅖“ */("C\u0006K\fO)C\u001fG\nZ"));
+      }
 
-    public sprjxm() {
-    }
+      this.spr_u2026_ = sprvyo;
+      this.spr_u201D_ = spray;
+      this.spr_u2020_ = j;
+      this.spr_u203C_ = i;
+   }
 
-    @Override
-    public spray cfr_renamed_12768() {
-        return this.cfr_renamed_3;
-    }
+   public sprjxm() {
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprjxm(int n, int n2) {
-        void arg0;
-        sprjxm sprjxm2 = this;
-        sprjxm2.cfr_renamed_2 = arg0;
-        sprjxm2.cfr_renamed_0 = n2;
-    }
+   @Override
+   public spray spr_u2588__u00AC_/* $VF was: spr█¬ */() {
+      return this.spr_u201D_;
+   }
 
-    @Override
-    public abstract Object cfr_renamed_12496();
+   public sprjxm(int i, int j) {
+      this.spr_u203C_ = i;
+      this.spr_u2020_ = j;
+   }
 
-    @Override
-    public sprvyo cfr_renamed_12769() {
-        return this.cfr_renamed_1;
-    }
+   @Override
+   public abstract Object spr_u21A0__u00AC_/* $VF was: spr↠¬ */();
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprjxm(sprvyo sprvyo2, spray spray2, boolean bl) {
-        void arg2;
-        void arg1;
-        void arg0;
-        if (sprvyo2 == null) {
-            throw new NullPointerException(sprsva.cfr_renamed_9("\u0015\n\u001d\u0000\u0019%\u0015\u0013\u0011\u0006\f"));
-        }
-        sprjxm sprjxm2 = this;
-        sprjxm sprjxm3 = this;
-        sprjxm3.cfr_renamed_1 = arg0;
-        sprjxm3.cfr_renamed_3 = arg1;
-        sprjxm2.cfr_renamed_0 = arg0.cfr_renamed_1452();
-        sprjxm2.cfr_renamed_2 = arg0.cfr_renamed_1942();
-        this.cfr_renamed_4 = arg2;
-    }
+   @Override
+   public sprvyo spr_u3020__u00AC_/* $VF was: spr〠¬ */() {
+      return this.spr_u2026_;
+   }
 
-    public void cfr_renamed_11665() {
-        if (this.cfr_renamed_1 != null) {
-            this.cfr_renamed_1.cfr_renamed_11665();
-            this.cfr_renamed_1 = null;
-        }
-    }
+   public sprjxm(sprvyo sprvyo, spray spray, boolean i) {
+      if (sprvyo == null) {
+         throw new NullPointerException(sprsva.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u0015\n\u001d\u0000\u0019%\u0015\u0013\u0011\u0006\f"));
+      }
 
-    @Override
-    public boolean cfr_renamed_12770() {
-        return this.cfr_renamed_4;
-    }
+      this.spr_u2026_ = sprvyo;
+      this.spr_u201D_ = spray;
+      this.spr_u2020_ = sprvyo.spr_u2525__uFEFF__u2014_/* $VF was: spr┥﻿— */();
+      this.spr_u203C_ = sprvyo.spr_u222B__u00AC_/* $VF was: spr∫¬ */();
+      this.spr_u2031_ = (boolean)i;
+   }
 
-    @Override
-    public int cfr_renamed_1942() {
-        return this.cfr_renamed_2;
-    }
+   public void spr_u215D__u2122_/* $VF was: spr⅝™ */() {
+      if (this.spr_u2026_ != null) {
+         this.spr_u2026_.spr_u215D__u2122_/* $VF was: spr⅝™ */();
+         this.spr_u2026_ = null;
+      }
+   }
 
-    @Override
-    public int cfr_renamed_1452() {
-        return this.cfr_renamed_0;
-    }
+   @Override
+   public boolean spr_u2046__u00A9_/* $VF was: spr⁆© */() {
+      return this.spr_u2031_;
+   }
 
-    public sprvyo cfr_renamed_12771() {
-        return this.cfr_renamed_1;
-    }
+   @Override
+   public int spr_u222B__u00AC_/* $VF was: spr∫¬ */() {
+      return this.spr_u203C_;
+   }
+
+   @Override
+   public int spr_u2525__uFEFF__u2014_/* $VF was: spr┥﻿— */() {
+      return this.spr_u2020_;
+   }
+
+   public sprvyo spr_u2582__u2506_/* $VF was: spr▂┆ */() {
+      return this.spr_u2026_;
+   }
 }
-

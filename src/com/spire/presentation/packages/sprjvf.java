@@ -1,367 +1,421 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprpjc;
-import com.spire.presentation.packages.sprszf;
-import com.spire.presentation.packages.sprxrq;
-
 public class sprjvf {
-    public short cfr_renamed_6139(short[][] arg0, short[] arg1) throws RuntimeException {
-        int n;
-        if (arg0.length != arg0[0].length || arg0[0].length != arg1.length) {
-            throw new RuntimeException(sprpjc.cfr_renamed_9("5P\u0014Q\u0011U\u0014L\u001bD\fL\u0017KXL\u000b\u0005\u0016J\f\u0005\bJ\u000bV\u0011G\u0014@Y"));
-        }
-        short s = 0;
-        short[] sArray = new short[arg0.length];
-        short s2 = 0;
-        int n2 = n = 0;
-        while (n2 < arg0.length) {
-            int n3;
-            int n4 = n3 = 0;
-            while (n4 < arg1.length) {
-                s = sprszf.cfr_renamed_1275(arg0[n][n3], arg1[n3]);
-                sArray[n] = sprszf.cfr_renamed_1274(sArray[n], s);
-                n4 = ++n3;
-            }
-            s = sprszf.cfr_renamed_1275(sArray[n], arg1[n]);
-            s2 = sprszf.cfr_renamed_1274(s2, s);
-            n2 = ++n;
-        }
-        return s2;
-    }
+   public short spr_u201D__u2243_/* $VF was: spr”≃ */(short[][] ashort, short[] ashort1) throws RuntimeException {
+      if (ashort.length == ashort[0].length && ashort[0].length == ashort1.length) {
+         short short1 = 0;
+         short[] ashort3 = new short[ashort.length];
+         short short3 = 1;
+         short[] ashort2 = ashort3;
+         short short2 = 0;
 
-    public short[] cfr_renamed_1286(short[] arg0, short[] arg1) {
-        int n;
-        if (arg0.length != arg1.length) {
-            throw new RuntimeException(new StringBuilder().insert(0, sprxrq.cfr_renamed_9("v*S'C'X \u0017'DnY!CnG!D=^,[+\u0016nA+T:X<\u0006`[+Y)C&\rn")).append(arg0.length).append(sprpjc.cfr_renamed_9("XS\u001dF\fJ\n\u0017VI\u001dK\u001fQ\u0010\u001fX")).append(arg1.length).toString());
-        }
-        short[] sArray = new short[arg0.length];
-        int n2 = n = 0;
-        while (n2 < sArray.length) {
-            int n3 = n;
-            short s = sprszf.cfr_renamed_1274(arg0[n], arg1[n3]);
-            sArray[n3] = s;
-            n2 = ++n;
-        }
-        return sArray;
-    }
+         int i;
+         for (int k = i = 0; k < ashort.length; k = i) {
+            int j;
+            for (int l = j = 0; l < ashort1.length; l = j) {
+               short1 = sprszf.spr_u2545__u2046_/* $VF was: spr╅⁆ */(ashort[i][j], ashort1[j]);
+               short3 = sprszf.spr_u2585__u2046_/* $VF was: spr▅⁆ */(ashort2[i], short1);
+               j++;
+               ashort2[i] = short3;
+            }
 
-    public short[][] cfr_renamed_6167(short[][] arg0) {
-        if (arg0.length != arg0[0].length) {
-            throw new RuntimeException(sprxrq.cfr_renamed_9("\u000fS*^:^!Yn^=\u0017 X:\u0017>X=D'U\"Ro"));
-        }
-        sprjvf sprjvf2 = this;
-        return sprjvf2.cfr_renamed_6140(arg0, sprjvf2.cfr_renamed_6166(arg0));
-    }
+            short1 = sprszf.spr_u2545__u2046_/* $VF was: spr╅⁆ */(ashort2[i], ashort1[i]);
+            i++;
+            short2 = sprszf.spr_u2585__u2046_/* $VF was: spr▅⁆ */(short2, short1);
+         }
 
-    public short[] cfr_renamed_1278(short[][] arg0, short[] arg1) throws RuntimeException {
-        int n;
-        if (arg0[0].length != arg1.length) {
-            throw new RuntimeException(sprpjc.cfr_renamed_9("5P\u0014Q\u0011U\u0014L\u001bD\fL\u0017KXL\u000b\u0005\u0016J\f\u0005\bJ\u000bV\u0011G\u0014@Y"));
-        }
-        short s = 0;
-        short[] sArray = new short[arg0.length];
-        int n2 = n = 0;
-        while (n2 < arg0.length) {
-            int n3;
-            int n4 = n3 = 0;
-            while (n4 < arg1.length) {
-                s = sprszf.cfr_renamed_1275(arg0[n][n3], arg1[n3]);
-                sArray[n] = sprszf.cfr_renamed_1274(sArray[n], s);
-                n4 = ++n3;
-            }
-            n2 = ++n;
-        }
-        return sArray;
-    }
+         return short2;
+      } else {
+         throw new RuntimeException(
+            sprpjc.spr_u2156__u201C_/* $VF was: spr⅖“ */("5P\u0014Q\u0011U\u0014L\u001bD\fL\u0017KXL\u000b\u0005\u0016J\f\u0005\bJ\u000bV\u0011G\u0014@Y")
+         );
+      }
+   }
 
-    public short[][] cfr_renamed_6169(short[][] arg0) {
-        int n;
-        if (arg0.length != arg0[0].length) {
-            throw new RuntimeException(sprxrq.cfr_renamed_9("\rX#G;C/C'X \u0017:XnB>G+EnC<^/Y)B\"V<\u0017#V:E'On^=\u0017 X:\u0017>X=D'U\"Ro"));
-        }
-        short[][] sArray = new short[arg0.length][arg0.length];
-        int n2 = n = 0;
-        while (n2 < arg0.length) {
-            int n3 = n;
-            sArray[n][n3] = arg0[n][n];
-            int n4 = n3 + 1;
-            while (n4 < arg0[0].length) {
-                int n5;
-                int n6 = n5;
-                short s = sprszf.cfr_renamed_1274(arg0[n][n5], arg0[n6][n]);
-                sArray[n][n6] = s;
-                n4 = ++n5;
-            }
-            n2 = ++n;
-        }
-        return sArray;
-    }
+   public short[] spr_u2514__u2046_/* $VF was: spr└⁆ */(short[] ashort, short[] ashort1) {
+      if (ashort.length != ashort1.length) {
+         throw new RuntimeException(
+            new StringBuilder()
+               .insert(0, sprxrq.spr_u2156__u201C_/* $VF was: spr⅖“ */("v*S'C'X \u0017'DnY!CnG!D=^,[+\u0016nA+T:X<\u0006`[+Y)C&\rn"))
+               .append(ashort.length)
+               .append(sprpjc.spr_u2156__u201C_/* $VF was: spr⅖“ */("XS\u001dF\fJ\n\u0017VI\u001dK\u001fQ\u0010\u001fX"))
+               .append(ashort1.length)
+               .toString()
+         );
+      }
 
-    public short[] cfr_renamed_1280(short arg0, short[] arg1) {
-        int n;
-        short[] sArray = new short[arg1.length];
-        int n2 = n = 0;
-        while (n2 < sArray.length) {
-            int n3 = n++;
-            sArray[n3] = sprszf.cfr_renamed_1275(arg0, arg1[n3]);
-            n2 = n;
-        }
-        return sArray;
-    }
+      short[] ashort3 = new short[ashort.length];
+      short short1 = 1;
+      short[] ashort2 = ashort3;
 
-    public short[] cfr_renamed_1281(short[][] arg0, short[] arg1) {
-        if (arg0.length != arg1.length) {
-            return null;
-        }
-        try {
-            int n;
-            short[][] sArray = new short[arg0.length][arg0.length + 1];
-            short[] sArray2 = new short[arg0.length];
-            int n2 = n = 0;
-            while (n2 < arg0.length) {
-                System.arraycopy(arg0[n], 0, sArray[n], 0, arg0[0].length);
-                short[] sArray3 = sArray[n];
-                short s = sprszf.cfr_renamed_1274(arg1[n], sArray[n][arg1.length]);
-                sArray3[arg1.length] = s;
-                n2 = ++n;
-            }
-            this.cfr_renamed_6198(sArray);
-            int n3 = n = 0;
-            while (n3 < sArray.length) {
-                int n4 = n++;
-                sArray2[n4] = sArray[n4][arg1.length];
-                n3 = n;
-            }
-            return sArray2;
-        }
-        catch (RuntimeException runtimeException) {
-            return null;
-        }
-    }
+      int i;
+      for (int j = i = 0; j < ashort2.length; j = i) {
+         short1 = ashort[i];
+         int k = i;
+         short1 = sprszf.spr_u2585__u2046_/* $VF was: spr▅⁆ */(short1, ashort1[i]);
+         i++;
+         ashort2[k] = short1;
+      }
 
-    public short[][] cfr_renamed_1288(short[][] arg0) {
-        if (arg0.length != arg0[0].length) {
-            throw new RuntimeException(sprpjc.cfr_renamed_9("q\u0010@XH\u0019Q\nL\u0000\u0005\u0011VXK\u0017QXL\u0016S\u001dW\fL\u001aI\u001d\u000bXu\u0014@\u0019V\u001d\u0005\u001bM\u0017J\u000b@XD\u0016J\fM\u001dWXJ\u0016@Y"));
-        }
-        try {
-            int n;
-            int n2;
-            short[][] sArray = new short[arg0.length][2 * arg0.length];
-            int n3 = n2 = 0;
-            while (n3 < arg0.length) {
-                System.arraycopy(arg0[n2], 0, sArray[n2], 0, arg0.length);
-                int n4 = arg0.length;
-                while (n4 < 2 * arg0.length) {
-                    sArray[n2][n++] = 0;
-                    n4 = n;
-                }
-                short[] sArray2 = sArray[n2];
-                int n5 = n2 + sArray.length;
-                sArray2[n5] = 1;
-                n3 = ++n2;
-            }
-            this.cfr_renamed_6198(sArray);
-            short[][] sArray3 = new short[sArray.length][sArray.length];
-            int n6 = n2 = 0;
-            while (n6 < sArray.length) {
-                int n7 = sArray.length;
-                while (n7 < 2 * sArray.length) {
-                    int n8 = n - sArray.length;
-                    short s = sArray[n2][n];
-                    sArray3[n2][n8] = s;
-                    n7 = ++n;
-                }
-                n6 = ++n2;
-            }
-            return sArray3;
-        }
-        catch (RuntimeException runtimeException) {
-            return null;
-        }
-    }
+      return ashort2;
+   }
 
-    public short[][] cfr_renamed_1284(short[][] arg0, short[][] arg1) throws RuntimeException {
-        int n;
-        if (arg0[0].length != arg1.length) {
-            throw new RuntimeException(sprxrq.cfr_renamed_9("\u0003B\"C'G\"^-V:^!Yn^=\u0017 X:\u0017>X=D'U\"Ro"));
-        }
-        short s = 0;
-        short[][] sArray = new short[arg0.length][arg1[0].length];
-        int n2 = n = 0;
-        while (n2 < arg0.length) {
-            int n3;
-            int n4 = n3 = 0;
-            while (n4 < arg1.length) {
-                int n5;
-                int n6 = n5 = 0;
-                while (n6 < arg1[0].length) {
-                    s = sprszf.cfr_renamed_1275(arg0[n][n3], arg1[n3][n5]);
-                    int n7 = n5++;
-                    sArray[n][n7] = sprszf.cfr_renamed_1274(sArray[n][n7], s);
-                    n6 = n5;
-                }
-                n4 = ++n3;
-            }
-            n2 = ++n;
-        }
-        return sArray;
-    }
+   public short[][] spr_u3028__u2242_/* $VF was: spr〨≂ */(short[][] ashort) {
+      if (ashort.length != ashort[0].length) {
+         throw new RuntimeException(sprxrq.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u000fS*^:^!Yn^=\u0017 X:\u0017>X=D'U\"Ro"));
+      } else {
+         return this.spr_u252D__u2242_/* $VF was: spr┭≂ */(ashort, this.spr_u2517__u2243_/* $VF was: spr┗≃ */(ashort));
+      }
+   }
 
-    public short[][] cfr_renamed_1283(short[] arg0, short[] arg1) {
-        int n;
-        if (arg0.length != arg1.length) {
-            throw new RuntimeException(sprpjc.cfr_renamed_9("5P\u0014Q\u0011U\u0014L\u001bD\fL\u0017KXL\u000b\u0005\u0016J\f\u0005\bJ\u000bV\u0011G\u0014@Y"));
-        }
-        short[][] sArray = new short[arg0.length][arg1.length];
-        int n2 = n = 0;
-        while (n2 < arg0.length) {
-            int n3;
-            int n4 = n3 = 0;
-            while (n4 < arg1.length) {
-                int n5 = n3++;
-                sArray[n][n5] = sprszf.cfr_renamed_1275(arg0[n], arg1[n5]);
-                n4 = n3;
-            }
-            n2 = ++n;
-        }
-        return sArray;
-    }
+   public short[] spr_u251E__u2046_/* $VF was: spr┞⁆ */(short[][] ashort, short[] ashort1) throws RuntimeException {
+      if (ashort[0].length != ashort1.length) {
+         throw new RuntimeException(
+            sprpjc.spr_u2156__u201C_/* $VF was: spr⅖“ */("5P\u0014Q\u0011U\u0014L\u001bD\fL\u0017KXL\u000b\u0005\u0016J\f\u0005\bJ\u000bV\u0011G\u0014@Y")
+         );
+      }
 
-    public short[][] cfr_renamed_6166(short[][] arg0) {
-        int n;
-        short[][] sArray = new short[arg0[0].length][arg0.length];
-        int n2 = n = 0;
-        while (n2 < arg0.length) {
-            int n3;
-            int n4 = n3 = 0;
-            while (n4 < arg0[0].length) {
-                short[] sArray2 = sArray[n3];
-                int n5 = n;
-                short s = arg0[n5][n3];
-                sArray2[n5] = s;
-                n4 = ++n3;
-            }
-            n2 = ++n;
-        }
-        return sArray;
-    }
+      short short1 = 0;
+      short[] ashort3 = new short[ashort.length];
+      short short2 = 1;
+      short[] ashort2 = ashort3;
 
-    public short[][][] cfr_renamed_6162(short[][] arg0, short[][][] arg1, short[][][] arg2) {
-        int n;
-        if (arg1[0].length != arg2[0].length || arg1[0][0].length != arg2[0][0].length || arg1.length != arg0[0].length || arg2.length != arg0.length) {
-            throw new RuntimeException(sprxrq.cfr_renamed_9("z;[:^>['T/C'X \u0017 X:\u0017>X=D'U\"Ro"));
-        }
-        short[][][] sArray = new short[arg2.length][arg2[0].length][arg2[0][0].length];
-        int n2 = n = 0;
-        while (n2 < arg1[0].length) {
-            int n3;
-            int n4 = n3 = 0;
-            while (n4 < arg1[0][0].length) {
-                int n5;
-                int n6 = n5 = 0;
-                while (n6 < arg0.length) {
-                    int n7;
-                    int n8 = n7 = 0;
-                    while (n8 < arg0[0].length) {
-                        short s = sprszf.cfr_renamed_1275(arg0[n5][n7], arg1[n7][n][n3]);
-                        int n9 = n3;
-                        sArray[n5][n][n9] = sprszf.cfr_renamed_1274(sArray[n5][n][n9], s);
-                        n8 = ++n7;
-                    }
-                    short[] sArray2 = sArray[n5][n];
-                    int n10 = n3;
-                    short s = sprszf.cfr_renamed_1274(arg2[n5][n][n3], sArray[n5][n][n10]);
-                    sArray2[n10] = s;
-                    n6 = ++n5;
-                }
-                n4 = ++n3;
-            }
-            n2 = ++n;
-        }
-        return sArray;
-    }
+      int i;
+      int j;
+      for (int k = i = 0; k < ashort.length; k = ++i) {
+         for (int l = j = 0; l < ashort1.length; l = j) {
+            short1 = sprszf.spr_u2545__u2046_/* $VF was: spr╅⁆ */(ashort[i][j], ashort1[j]);
+            short2 = sprszf.spr_u2585__u2046_/* $VF was: spr▅⁆ */(ashort2[i], short1);
+            j++;
+            ashort2[i] = short2;
+         }
+      }
 
-    public short[][] cfr_renamed_1277(short arg0, short[][] arg1) {
-        int n;
-        short[][] sArray = new short[arg1.length][arg1[0].length];
-        int n2 = n = 0;
-        while (n2 < arg1.length) {
-            int n3;
-            int n4 = n3 = 0;
-            while (n4 < arg1[0].length) {
-                int n5 = n3++;
-                sArray[n][n5] = sprszf.cfr_renamed_1275(arg0, arg1[n][n5]);
-                n4 = n3;
-            }
-            n2 = ++n;
-        }
-        return sArray;
-    }
+      return ashort2;
+   }
 
-    private /* synthetic */ void cfr_renamed_6198(short[][] arg0) {
-        int n;
-        int n2 = n = 0;
-        while (n2 < arg0.length) {
-            int n3;
-            int n4;
-            int n5 = n4 = n + 1;
-            while (n5 < arg0.length) {
-                if (arg0[n][n] == 0) {
-                    int n6 = n;
-                    while (n6 < arg0[0].length) {
-                        int n7 = n3;
-                        short s = sprszf.cfr_renamed_1274(arg0[n][n3], arg0[n4][n7]);
-                        arg0[n][n7] = s;
-                        n6 = ++n3;
-                    }
-                }
-                n5 = ++n4;
-            }
-            short s = sprszf.cfr_renamed_1273(arg0[n][n]);
-            if (s == 0) {
-                throw new RuntimeException(sprpjc.cfr_renamed_9("q\u0010@XH\u0019Q\nL\u0000\u0005\u0011VXK\u0017QXL\u0016S\u001dW\fL\u001aI\u001d"));
-            }
-            arg0[n] = this.cfr_renamed_1280(s, arg0[n]);
-            int n8 = n4 = 0;
-            while (n8 < arg0.length) {
-                if (n != n4) {
-                    short s2 = arg0[n4][n];
-                    int n9 = n;
-                    while (n9 < arg0[0].length) {
-                        short s3 = sprszf.cfr_renamed_1275(arg0[n][n3], s2);
-                        int n10 = n3++;
-                        arg0[n4][n10] = sprszf.cfr_renamed_1274(arg0[n4][n10], s3);
-                        n9 = n3;
-                    }
-                }
-                n8 = ++n4;
-            }
-            n2 = ++n;
-        }
-    }
+   public short[][] spr_u2516__u2242_/* $VF was: spr┖≂ */(short[][] ashort) {
+      if (ashort.length != ashort[0].length) {
+         throw new RuntimeException(sprxrq.spr_u2156__u201C_/* $VF was: spr⅖“ */("\rX#G;C/C'X \u0017:XnB>G+EnC<^/Y)B\"V<\u0017#V:E'On^=\u0017 X:\u0017>X=D'U\"Ro"));
+      }
 
-    public short[][] cfr_renamed_6140(short[][] arg0, short[][] arg1) {
-        int n;
-        if (arg0.length != arg1.length || arg0[0].length != arg1[0].length) {
-            throw new RuntimeException(sprxrq.cfr_renamed_9("\u000fS*^:^!Yn^=\u0017 X:\u0017>X=D'U\"Ro"));
-        }
-        short[][] sArray = new short[arg0.length][arg0[0].length];
-        int n2 = n = 0;
-        while (n2 < arg0.length) {
-            int n3;
-            int n4 = n3 = 0;
-            while (n4 < arg0[0].length) {
-                int n5 = n3;
-                short s = sprszf.cfr_renamed_1274(arg0[n][n3], arg1[n][n5]);
-                sArray[n][n5] = s;
-                n4 = ++n3;
+      short[][] ashort1 = new short[ashort.length][ashort.length];
+
+      int i;
+      for (int l = i = 0; l < ashort.length; l = ++i) {
+         ashort1[i][i] = ashort[i][i];
+
+         int j;
+         for (int k = j = i + 1; k < ashort[0].length; k = j) {
+            short[] ashort2 = ashort1[i];
+            short short1 = ashort[i][j];
+            int i1 = j;
+            short1 = sprszf.spr_u2585__u2046_/* $VF was: spr▅⁆ */(short1, ashort[j][i]);
+            j++;
+            ashort2[i1] = short1;
+         }
+      }
+
+      return ashort1;
+   }
+
+   public short[] spr_u201D__u2046_/* $VF was: spr”⁆ */(short i, short[] ashort) {
+      short[] ashort2 = new short[ashort.length];
+      short short1 = 1;
+      short[] ashort1 = ashort2;
+
+      int j;
+      for (int k = j = 0; k < ashort1.length; k = j) {
+         int l = j;
+         short1 = sprszf.spr_u2545__u2046_/* $VF was: spr╅⁆ */((short)i, ashort[j]);
+         j++;
+         ashort1[l] = short1;
+      }
+
+      return ashort1;
+   }
+
+   public short[] spr_u2578__u2046_/* $VF was: spr╸⁆ */(short[][] ashort, short[] ashort1) {
+      if (ashort.length != ashort1.length) {
+         return null;
+      }
+
+      try {
+         short[][] ashort2 = new short[ashort.length][ashort.length + 1];
+         short[] ashort4 = new short[ashort.length];
+         short short1 = 1;
+         short[] ashort3 = ashort4;
+
+         int i;
+         for (int j = i = 0; j < ashort.length; j = i) {
+            System.arraycopy(ashort[i], 0, ashort2[i], 0, ashort[0].length);
+            ashort4 = ashort2[i];
+            int i1 = ashort1.length;
+            short1 = sprszf.spr_u2585__u2046_/* $VF was: spr▅⁆ */(ashort1[i], ashort2[i][ashort1.length]);
+            i++;
+            ashort4[i1] = short1;
+         }
+
+         this.spr_u2518__u2242_/* $VF was: spr┘≂ */(ashort2);
+
+         for (int k = i = 0; k < ashort2.length; k = i) {
+            int l = i;
+            short1 = ashort2[i][ashort1.length];
+            i++;
+            ashort3[l] = short1;
+         }
+
+         return ashort3;
+      } catch (RuntimeException runtimeexception) {
+         return null;
+      }
+   }
+
+   public short[][] spr_u201D__u2042_/* $VF was: spr”⁂ */(short[][] ashort) {
+      if (ashort.length != ashort[0].length) {
+         throw new RuntimeException(
+            sprpjc.spr_u2156__u201C_/* $VF was: spr⅖“ */(
+               "q\u0010@XH\u0019Q\nL\u0000\u0005\u0011VXK\u0017QXL\u0016S\u001dW\fL\u001aI\u001d\u000bXu\u0014@\u0019V\u001d\u0005\u001bM\u0017J\u000b@XD\u0016J\fM\u001dWXJ\u0016@Y"
+            )
+         );
+      }
+
+      try {
+         short[][] ashort2 = new short[ashort.length][2 * ashort.length];
+
+         int i;
+         for (int i2 = i = 0; i2 < ashort.length; i2 = i) {
+            System.arraycopy(ashort[i], 0, ashort2[i], 0, ashort.length);
+
+            int j;
+            for (int l = j = ashort.length; l < 2 * ashort.length; l = j) {
+               ashort2[i][j++] = 0;
             }
-            n2 = ++n;
-        }
-        return sArray;
-    }
+
+            short[] ashort3 = ashort2[i];
+            int k1 = i + ashort2.length;
+            i++;
+            ashort3[k1] = 1;
+         }
+
+         this.spr_u2518__u2242_/* $VF was: spr┘≂ */(ashort2);
+         short[][] ashort1 = new short[ashort2.length][ashort2.length];
+
+         int k;
+         for (int i1 = i = 0; i1 < ashort2.length; i1 = ++i) {
+            for (int j1 = k = ashort2.length; j1 < 2 * ashort2.length; j1 = k) {
+               short[] ashort4 = ashort1[i];
+               int l1 = k - ashort2.length;
+               short short1 = ashort2[i][k];
+               k++;
+               ashort4[l1] = short1;
+            }
+         }
+
+         return ashort1;
+      } catch (RuntimeException runtimeexception) {
+         return (short[][])null;
+      }
+   }
+
+   public short[][] spr_u250F__u2046_/* $VF was: spr┏⁆ */(short[][] ashort, short[][] ashort1) throws RuntimeException {
+      if (ashort[0].length != ashort1.length) {
+         throw new RuntimeException(sprxrq.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u0003B\"C'G\"^-V:^!Yn^=\u0017 X:\u0017>X=D'U\"Ro"));
+      }
+
+      short short1 = 0;
+      short[][] ashort2 = new short[ashort.length][ashort1[0].length];
+
+      int i;
+      int j;
+      for (int j1 = i = 0; j1 < ashort.length; j1 = ++i) {
+         int k;
+         for (int l = j = 0; l < ashort1.length; l = ++j) {
+            for (int i1 = k = 0; i1 < ashort1[0].length; i1 = k) {
+               short1 = sprszf.spr_u2545__u2046_/* $VF was: spr╅⁆ */(ashort[i][j], ashort1[j][k]);
+               short[] ashort3 = ashort2[i];
+               short[] ashort4 = ashort2[i];
+               int k1 = k;
+               short short2 = sprszf.spr_u2585__u2046_/* $VF was: spr▅⁆ */(ashort4[k], short1);
+               k++;
+               ashort3[k1] = short2;
+            }
+         }
+      }
+
+      return ashort2;
+   }
+
+   public short[][] spr_u2243__u2042_/* $VF was: spr≃⁂ */(short[] ashort, short[] ashort1) {
+      if (ashort.length != ashort1.length) {
+         throw new RuntimeException(
+            sprpjc.spr_u2156__u201C_/* $VF was: spr⅖“ */("5P\u0014Q\u0011U\u0014L\u001bD\fL\u0017KXL\u000b\u0005\u0016J\f\u0005\bJ\u000bV\u0011G\u0014@Y")
+         );
+      }
+
+      short[][] ashort2 = new short[ashort.length][ashort1.length];
+
+      int i;
+      int j;
+      for (int l = i = 0; l < ashort.length; l = ++i) {
+         for (int k = j = 0; k < ashort1.length; k = j) {
+            short[] ashort3 = ashort2[i];
+            short short1 = ashort[i];
+            int i1 = j;
+            short1 = sprszf.spr_u2545__u2046_/* $VF was: spr╅⁆ */(short1, ashort1[j]);
+            j++;
+            ashort3[i1] = short1;
+         }
+      }
+
+      return ashort2;
+   }
+
+   public short[][] spr_u2517__u2243_/* $VF was: spr┗≃ */(short[][] ashort) {
+      short[][] ashort1 = new short[ashort[0].length][ashort.length];
+
+      int i;
+      int j;
+      for (int l = i = 0; l < ashort.length; l = ++i) {
+         for (int k = j = 0; k < ashort[0].length; k = j) {
+            short[] ashort2 = ashort1[j];
+            short short1 = ashort[i][j];
+            j++;
+            ashort2[i] = short1;
+         }
+      }
+
+      return ashort1;
+   }
+
+   public short[][][] spr_u2514__u2242_/* $VF was: spr└≂ */(short[][] ashort, short[][][] ashort1, short[][][] ashort2) {
+      if (ashort1[0].length == ashort2[0].length
+         && ashort1[0][0].length == ashort2[0][0].length
+         && ashort1.length == ashort[0].length
+         && ashort2.length == ashort.length) {
+         short[][][] ashort3 = new short[ashort2.length][ashort2[0].length][ashort2[0][0].length];
+
+         int i;
+         int j;
+         for (int l1 = i = 0; l1 < ashort1[0].length; l1 = ++i) {
+            int k;
+            for (int i1 = j = 0; i1 < ashort1[0][0].length; i1 = ++j) {
+               for (int j1 = k = 0; j1 < ashort.length; j1 = k) {
+                  int l;
+                  for (int k1 = l = 0; k1 < ashort[0].length; k1 = l) {
+                     short short1 = sprszf.spr_u2545__u2046_/* $VF was: spr╅⁆ */(ashort[k][l], ashort1[l][i][j]);
+                     short[] ashort4 = ashort3[k][i];
+                     short short3 = sprszf.spr_u2585__u2046_/* $VF was: spr▅⁆ */(ashort3[k][i][j], short1);
+                     l++;
+                     ashort4[j] = short3;
+                  }
+
+                  short[] ashort5 = ashort3[k][i];
+                  short short2 = sprszf.spr_u2585__u2046_/* $VF was: spr▅⁆ */(ashort2[k][i][j], ashort3[k][i][j]);
+                  k++;
+                  ashort5[j] = short2;
+               }
+            }
+         }
+
+         return ashort3;
+      } else {
+         throw new RuntimeException(sprxrq.spr_u2156__u201C_/* $VF was: spr⅖“ */("z;[:^>['T/C'X \u0017 X:\u0017>X=D'U\"Ro"));
+      }
+   }
+
+   public short[][] spr_u3028__u2020_/* $VF was: spr〨† */(short i, short[][] ashort) {
+      short[][] ashort1 = new short[ashort.length][ashort[0].length];
+
+      int j;
+      int k;
+      for (int i1 = j = 0; i1 < ashort.length; i1 = ++j) {
+         for (int l = k = 0; l < ashort[0].length; l = k) {
+            short[] ashort2 = ashort1[j];
+            short[] ashort3 = ashort[j];
+            int j1 = k;
+            short short1 = sprszf.spr_u2545__u2046_/* $VF was: spr╅⁆ */((short)i, ashort3[k]);
+            k++;
+            ashort2[j1] = short1;
+         }
+      }
+
+      return ashort1;
+   }
+
+   public short[][] spr_u252D__u2242_/* $VF was: spr┭≂ */(short[][] ashort, short[][] ashort1) {
+      if (ashort.length == ashort1.length && ashort[0].length == ashort1[0].length) {
+         short[][] ashort2 = new short[ashort.length][ashort[0].length];
+
+         int i;
+         int j;
+         for (int i1 = i = 0; i1 < ashort.length; i1 = ++i) {
+            for (int k = j = 0; k < ashort[0].length; k = j) {
+               short[] ashort3 = ashort2[i];
+               short short2 = ashort[i][j];
+               short[] ashort4 = ashort1[i];
+               int l = j;
+               short short1 = sprszf.spr_u2585__u2046_/* $VF was: spr▅⁆ */(short2, ashort4[j]);
+               j++;
+               ashort3[l] = short1;
+            }
+         }
+
+         return ashort2;
+      } else {
+         throw new RuntimeException(sprxrq.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u000fS*^:^!Yn^=\u0017 X:\u0017>X=D'U\"Ro"));
+      }
+   }
+
+   private void spr_u2518__u2242_(short[][] arg0) {
+      int var5;
+      for(int var10000 = var5 = 0; var10000 < arg0.length; var10000 = var5) {
+         int var6;
+         for(int var10 = var6 = var5 + 1; var10 < arg0.length; var10 = var6) {
+            int var7;
+            if (arg0[var5][var5] == 0) {
+               for(int var11 = var7 = var5; var11 < arg0[0].length; var11 = var7) {
+                  short[] var12 = arg0[var5];
+                  short var10001 = arg0[var5][var7];
+                  short[] var10003 = arg0[var6];
+                  int var16 = var7;
+                  short var18 = sprszf.spr_u2585__u2046_(var10001, var10003[var7]);
+                  ++var7;
+                  var12[var16] = var18;
+               }
+            }
+
+            ++var6;
+         }
+
+         short var3;
+         if ((var3 = sprszf.spr_u233B__u2042_(arg0[var5][var5])) == 0) {
+            throw new RuntimeException(sprpjc.spr_u2156__u201C_("q\u0010@XH\u0019Q\nL\u0000\u0005\u0011VXK\u0017QXL\u0016S\u001dW\fL\u001aI\u001d"));
+         }
+
+         arg0[var5] = this.spr_u201D__u2046_(var3, arg0[var5]);
+
+         for(int var13 = var6 = 0; var13 < arg0.length; var13 = var6) {
+            if (var5 != var6) {
+               short var4 = arg0[var6][var5];
+
+               int var9;
+               for(int var14 = var9 = var5; var14 < arg0[0].length; var14 = var9) {
+                  short var2 = sprszf.spr_u2545__u2046_(arg0[var5][var9], var4);
+                  short[] var15 = arg0[var6];
+                  short[] var19 = arg0[var6];
+                  int var17 = var9;
+                  short var20 = sprszf.spr_u2585__u2046_(var19[var9], var2);
+                  ++var9;
+                  var15[var17] = var20;
+               }
+            }
+
+            ++var6;
+         }
+
+         ++var5;
+      }
+
+   }
 }
-

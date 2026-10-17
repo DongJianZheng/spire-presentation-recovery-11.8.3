@@ -1,72 +1,52 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprczg;
-import com.spire.presentation.packages.sprdah;
-import com.spire.presentation.packages.sprirk;
-import com.spire.presentation.packages.sprkro;
-import com.spire.presentation.packages.sprmjm;
-import com.spire.presentation.packages.sprmr;
-import com.spire.presentation.packages.sprrxg;
-import com.spire.presentation.packages.sprsm;
-import com.spire.presentation.packages.sprtqg;
-import com.spire.presentation.packages.sprull;
-import com.spire.presentation.packages.sprzvg;
 import java.security.SecureRandom;
 
-public class sprtsg
-extends sprdah {
-    public sprtsg(char[] arg0, sprsm arg1, int arg2) {
-        super(arg0, arg1, arg2);
-    }
+public class sprtsg extends sprdah {
+   public sprtsg(char[] achar, sprsm sprsm, int i) {
+      super(achar, sprsm, i);
+   }
 
-    /*
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    @Override
-    public byte[] cfr_renamed_7915(int arg0, byte[] arg1, byte[] arg2) throws sprtqg {
-        try {
-            int n;
-            sprmr sprmr2;
-            sprmr sprmr3 = sprmr2 = sprczg.cfr_renamed_8002(arg0);
-            sprirk sprirk2 = sprrxg.cfr_renamed_7999(true, sprmr3, arg1, new byte[sprmr3.cfr_renamed_1195()]);
-            byte[] byArray = new byte[arg2.length];
-            int n2 = n = sprirk2.cfr_renamed_505(arg2, 0, arg2.length, byArray, 0);
-            n = n2 + sprirk2.cfr_renamed_1219(byArray, n2);
-            return byArray;
-        }
-        catch (sprull sprull2) {
-            throw new sprtqg(new StringBuilder().insert(0, sprkro.cfr_renamed_9("FN@RZPWILN\u0003FBIOEG\u001a\u0003")).append(sprull2.getMessage()).toString(), sprull2);
-        }
-    }
+   @Override
+   public byte[] spr_u2508__u232B_/* $VF was: spr┈⌫ */(int i, byte[] abyte, byte[] abyte1) throws sprtqg {
+      try {
+         sprmr sprmr = sprczg.spr_u233A__u2326_/* $VF was: spr⌺⌦ */(i);
+         byte[] abyte4 = new byte[sprmr.spr_u257C_/* $VF was: spr╼ */()];
+         boolean flag1 = true;
+         sprirk sprirk = sprrxg.spr_u222F__u232B_/* $VF was: spr∯⌫ */(true, sprmr, abyte, abyte4);
+         byte[] abyte3 = new byte[abyte1.length];
+         boolean flag = true;
+         byte[] abyte2 = abyte3;
+         int j = sprirk.spr_u257E__uFEFF__u2014_/* $VF was: spr╾﻿— */(abyte1, 0, abyte1.length, abyte2, 0);
+         j += sprirk.spr_u257E_/* $VF was: spr╾ */(abyte2, j);
+         return abyte2;
+      } catch (sprull sprull) {
+         throw new sprtqg(
+            new StringBuilder().insert(0, sprkro.spr_u2156__u201C_/* $VF was: spr⅖“ */("FN@RZPWILN\u0003FBIOEG\u001a\u0003")).append(sprull.getMessage()).toString(),
+            sprull
+         );
+      }
+   }
 
-    public sprtsg(char[] arg0, sprmjm arg1) {
-        super(arg0, arg1);
-    }
+   public sprtsg(char[] achar, sprmjm sprmjm) {
+      super(achar, sprmjm);
+   }
 
-    public sprtsg(char[] arg0, int arg1) {
-        char[] cArray = arg0;
-        super(arg0, new sprzvg(), arg1);
-    }
+   public sprtsg(char[] achar, int i) {
+      super(achar, new sprzvg(), i);
+   }
 
-    public sprtsg(char[] arg0, sprsm arg1) {
-        super(arg0, arg1);
-    }
+   public sprtsg(char[] achar, sprsm sprsm) {
+      super(achar, sprsm);
+   }
 
-    public sprtsg(char[] arg0) {
-        char[] cArray = arg0;
-        this(arg0, new sprzvg());
-    }
+   public sprtsg(char[] achar) {
+      this(achar, new sprzvg());
+   }
 
-    @Override
-    public sprdah cfr_renamed_1555(SecureRandom arg0) {
-        sprtsg sprtsg2 = this;
-        super.cfr_renamed_1555(arg0);
-        return sprtsg2;
-    }
+   @Override
+   public sprdah spr_u2159__u2042_/* $VF was: spr⅙⁂ */(SecureRandom securerandom) {
+      super.spr_u2159__u2042_/* $VF was: spr⅙⁂ */(securerandom);
+      return this;
+   }
 }
-

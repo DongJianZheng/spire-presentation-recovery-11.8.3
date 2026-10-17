@@ -1,215 +1,174 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprbvc;
-import com.spire.presentation.packages.sprdkd;
-import com.spire.presentation.packages.sprexc;
-import com.spire.presentation.packages.sprff;
-import com.spire.presentation.packages.sprfsc;
-import com.spire.presentation.packages.sprgnd;
-import com.spire.presentation.packages.sprhld;
-import com.spire.presentation.packages.spriid;
-import com.spire.presentation.packages.sprlc;
-import com.spire.presentation.packages.sprljd;
-import com.spire.presentation.packages.sprmc;
-import com.spire.presentation.packages.sprobd;
-import com.spire.presentation.packages.sprohd;
-import com.spire.presentation.packages.sprpj;
-import com.spire.presentation.packages.sprqdd;
-import com.spire.presentation.packages.sprqk;
-import com.spire.presentation.packages.sprqmd;
-import com.spire.presentation.packages.sprrld;
-import com.spire.presentation.packages.sprsc;
-import com.spire.presentation.packages.sprwxc;
-import com.spire.presentation.packages.spryad;
-import com.spire.presentation.packages.sprzsc;
-import com.spire.presentation.packages.sprzxc;
 import java.io.IOException;
 
-public class sprnbd
-extends sprobd {
-    public sprzxc cfr_renamed_3186(sprsc arg0, int arg1, int arg2) throws IOException {
-        return new sprzxc(arg0, this.cfr_renamed_3187(), this.cfr_renamed_3187(), this.cfr_renamed_3188(arg2), this.cfr_renamed_3188(arg2), arg1);
-    }
+public class sprnbd extends sprobd {
+   public sprzxc spr_u25D0__uFE34_/* $VF was: spr◐︴ */(sprsc sprsc, int i, int j) throws IOException {
+      return new sprzxc(
+         sprsc, this.spr_u2520__uFE3B_/* $VF was: spr┠︻ */(), this.spr_u2520__uFE3B_/* $VF was: spr┠︻ */(), this.spr_u222F__uFE3B_/* $VF was: spr∯︻ */(j), this.spr_u222F__uFE3B_/* $VF was: spr∯︻ */(j), i
+      );
+   }
 
-    public sprzxc cfr_renamed_3189(sprsc arg0, int arg1) throws IOException {
-        return new sprzxc(arg0, this.cfr_renamed_3190(), this.cfr_renamed_3190(), this.cfr_renamed_3188(arg1), this.cfr_renamed_3188(arg1), 24);
-    }
+   public sprzxc spr_u2524__uFE3B_/* $VF was: spr┤︻ */(sprsc sprsc, int i) throws IOException {
+      return new sprzxc(
+         sprsc, this.spr_u2500__uFE34_/* $VF was: spr─︴ */(), this.spr_u2500__uFE34_/* $VF was: spr─︴ */(), this.spr_u222F__uFE3B_/* $VF was: spr∯︻ */(i), this.spr_u222F__uFE3B_/* $VF was: spr∯︻ */(i), 24
+      );
+   }
 
-    public sprmc cfr_renamed_3191(sprsc arg0) throws IOException {
-        return new sprwxc(arg0);
-    }
+   public sprmc spr_u2585__uFE34_/* $VF was: spr▅︴ */(sprsc sprsc) throws IOException {
+      return new sprwxc(sprsc);
+   }
 
-    public sprqk cfr_renamed_3192() {
-        return new sprdkd();
-    }
+   public sprqk spr_u2594__uFE34_/* $VF was: spr▔︴ */() {
+      return new sprdkd();
+   }
 
-    public sprff cfr_renamed_3187() {
-        return new sprgnd(this.cfr_renamed_3193());
-    }
+   public sprff spr_u2520__uFE3B_/* $VF was: spr┠︻ */() {
+      return new sprgnd(this.spr_u2547__uFE3B_/* $VF was: spr╇︻ */());
+   }
 
-    public sprbvc cfr_renamed_3194(sprsc arg0, int arg1, int arg2) throws IOException {
-        return new sprbvc(arg0, this.cfr_renamed_3192(), this.cfr_renamed_3192(), this.cfr_renamed_3188(arg2), this.cfr_renamed_3188(arg2), arg1, false);
-    }
+   public sprbvc spr_u250B__uFE3B_/* $VF was: spr┋︻ */(sprsc sprsc, int i, int j) throws IOException {
+      return new sprbvc(
+         sprsc,
+         this.spr_u2594__uFE34_/* $VF was: spr▔︴ */(),
+         this.spr_u2594__uFE34_/* $VF was: spr▔︴ */(),
+         this.spr_u222F__uFE3B_/* $VF was: spr∯︻ */(j),
+         this.spr_u222F__uFE3B_/* $VF was: spr∯︻ */(j),
+         i,
+         false
+      );
+   }
 
-    public sprff cfr_renamed_3195() {
-        return new sprohd();
-    }
+   public sprff spr_u2508__uFE3B_/* $VF was: spr┈︻ */() {
+      return new sprohd();
+   }
 
-    /*
-     * Enabled aggressive block sorting
-     */
-    public sprlc cfr_renamed_3188(int arg0) throws IOException {
-        switch (arg0) {
-            case 0: {
-                return null;
-            }
-            case 1: {
-                return sprzsc.cfr_renamed_2640((short)1);
-            }
-            case 2: {
-                return sprzsc.cfr_renamed_2640((short)2);
-            }
-            case 3: {
-                return sprzsc.cfr_renamed_2640((short)4);
-            }
-            case 4: {
-                return sprzsc.cfr_renamed_2640((short)5);
-            }
-            case 5: {
-                return sprzsc.cfr_renamed_2640((short)6);
-            }
-        }
-        throw new spryad(80);
-    }
+   public sprlc spr_u222F__uFE3B_/* $VF was: spr∯︻ */(int i) throws IOException {
+      switch (i) {
+         case 0:
 
-    public sprexc cfr_renamed_3196(sprsc arg0, int arg1) throws IOException {
-        return new sprexc(arg0, this.cfr_renamed_3188(arg1), this.cfr_renamed_3188(arg1));
-    }
+            return null;
+         case 1:
+            return sprzsc.spr_u2506__u2023_/* $VF was: spr┆‣ */((short)1);
+         case 2:
+            return sprzsc.spr_u2506__u2023_/* $VF was: spr┆‣ */((short)2);
+         case 3:
+            return sprzsc.spr_u2506__u2023_/* $VF was: spr┆‣ */((short)4);
+         case 4:
+            return sprzsc.spr_u2506__u2023_/* $VF was: spr┆‣ */((short)5);
+         case 5:
+            return sprzsc.spr_u2506__u2023_/* $VF was: spr┆‣ */((short)6);
+         default:
+            throw new spryad((short)80);
+      }
+   }
 
-    public sprff spr\u3027\ufe34() {
-        return new sprgnd(this.cfr_renamed_3195());
-    }
+   public sprexc spr_u25CF__uFE34_/* $VF was: spr●︴ */(sprsc sprsc, int i) throws IOException {
+      return new sprexc(sprsc, this.spr_u222F__uFE3B_/* $VF was: spr∯︻ */(i), this.spr_u222F__uFE3B_/* $VF was: spr∯︻ */(i));
+   }
 
-    public sprpj cfr_renamed_3197() {
-        return new sprljd(this.cfr_renamed_3193());
-    }
+   public sprff spr_u3027__uFE34_() {
+      return new sprgnd(this.spr_u2508__uFE3B_/* $VF was: spr┈︻ */());
+   }
 
-    public sprfsc cfr_renamed_3198(sprsc arg0, int arg1, int arg2) throws IOException {
-        return new sprfsc(arg0, this.cfr_renamed_3197(), this.cfr_renamed_3197(), arg1, arg2);
-    }
+   public sprpj spr_u251B__uFE3B_/* $VF was: spr┛︻ */() {
+      return new sprljd(this.spr_u2547__uFE3B_/* $VF was: spr╇︻ */());
+   }
 
-    public sprbvc cfr_renamed_3199(sprsc arg0, int arg1, int arg2, int arg3) throws IOException {
-        return new sprbvc(arg0, this.spr\u3180\ufe34(arg1), this.spr\u3180\ufe34(arg1), this.cfr_renamed_3188(arg3), this.cfr_renamed_3188(arg3), arg2, true);
-    }
+   public sprfsc spr_u2557__uFE3B_/* $VF was: spr╗︻ */(sprsc sprsc, int i, int j) throws IOException {
+      return new sprfsc(sprsc, this.spr_u251B__uFE3B_/* $VF was: spr┛︻ */(), this.spr_u251B__uFE3B_/* $VF was: spr┛︻ */(), i, j);
+   }
 
-    public sprqk spr\u3180\ufe34(int arg0) {
-        return new sprqdd(arg0);
-    }
+   public sprbvc spr_u2447__uFE34_/* $VF was: spr⑇︴ */(sprsc sprsc, int i, int j, int k) throws IOException {
+      return new sprbvc(sprsc, this.spr_u3180__uFE34_(i), this.spr_u3180__uFE34_(i), this.spr_u222F__uFE3B_/* $VF was: spr∯︻ */(k), this.spr_u222F__uFE3B_/* $VF was: spr∯︻ */(k), j, true);
+   }
 
-    public sprpj cfr_renamed_3200() {
-        return new sprhld(this.cfr_renamed_3195());
-    }
+   public sprqk spr_u3180__uFE34_(int i) {
+      return new sprqdd(i);
+   }
 
-    public sprzxc cfr_renamed_3201(sprsc arg0, int arg1) throws IOException {
-        return new sprzxc(arg0, this.cfr_renamed_3202(), this.cfr_renamed_3202(), this.cfr_renamed_3188(arg1), this.cfr_renamed_3188(arg1), 16);
-    }
+   public sprpj spr_u2527__uFE34_/* $VF was: spr┧︴ */() {
+      return new sprhld(this.spr_u2508__uFE3B_/* $VF was: spr┈︻ */());
+   }
 
-    public sprff cfr_renamed_3193() {
-        return new sprqmd();
-    }
+   public sprzxc spr_u253F__uFE3B_/* $VF was: spr┿︻ */(sprsc sprsc, int i) throws IOException {
+      return new sprzxc(
+         sprsc, this.spr_u25A5__uFE34_/* $VF was: spr▥︴ */(), this.spr_u25A5__uFE34_/* $VF was: spr▥︴ */(), this.spr_u222F__uFE3B_/* $VF was: spr∯︻ */(i), this.spr_u222F__uFE3B_/* $VF was: spr∯︻ */(i), 16
+      );
+   }
 
-    public sprff cfr_renamed_3202() {
-        return new sprgnd(new spriid());
-    }
+   public sprff spr_u2547__uFE3B_/* $VF was: spr╇︻ */() {
+      return new sprqmd();
+   }
 
-    /*
-     * Enabled aggressive block sorting
-     */
-    @Override
-    public sprmc cfr_renamed_3060(sprsc arg0, int arg1, int arg2) throws IOException {
-        switch (arg1) {
-            case 7: {
-                return this.cfr_renamed_3189(arg0, arg2);
-            }
-            case 102: {
-                return this.cfr_renamed_3191(arg0);
-            }
-            case 8: {
-                return this.cfr_renamed_3186(arg0, 16, arg2);
-            }
-            case 15: {
-                return this.cfr_renamed_3198(arg0, 16, 16);
-            }
-            case 16: {
-                return this.cfr_renamed_3198(arg0, 16, 8);
-            }
-            case 17: {
-                return this.cfr_renamed_3198(arg0, 32, 16);
-            }
-            case 18: {
-                return this.cfr_renamed_3198(arg0, 32, 8);
-            }
-            case 10: {
-                return this.cfr_renamed_3203(arg0, 16, 16);
-            }
-            case 9: {
-                return this.cfr_renamed_3186(arg0, 32, arg2);
-            }
-            case 11: {
-                return this.cfr_renamed_3203(arg0, 32, 16);
-            }
-            case 12: {
-                return this.cfr_renamed_3204(arg0, 16, arg2);
-            }
-            case 19: {
-                return this.cfr_renamed_3205(arg0, 16, 16);
-            }
-            case 13: {
-                return this.cfr_renamed_3204(arg0, 32, arg2);
-            }
-            case 20: {
-                return this.cfr_renamed_3205(arg0, 32, 16);
-            }
-            case 100: {
-                return this.cfr_renamed_3199(arg0, 12, 32, arg2);
-            }
-            case 0: {
-                return this.cfr_renamed_3196(arg0, arg2);
-            }
-            case 2: {
-                return this.cfr_renamed_3194(arg0, 16, arg2);
-            }
-            case 101: {
-                return this.cfr_renamed_3199(arg0, 20, 32, arg2);
-            }
-            case 14: {
-                return this.cfr_renamed_3201(arg0, arg2);
-            }
-        }
-        throw new spryad(80);
-    }
+   public sprff spr_u25A5__uFE34_/* $VF was: spr▥︴ */() {
+      return new sprgnd(new spriid());
+   }
 
-    public sprfsc cfr_renamed_3203(sprsc arg0, int arg1, int arg2) throws IOException {
-        return new sprfsc(arg0, this.cfr_renamed_3206(), this.cfr_renamed_3206(), arg1, arg2);
-    }
+   @Override
+   public sprmc spr_u2530_/* $VF was: spr┰ */(sprsc sprsc, int i, int j) throws IOException {
+      switch (i) {
+         case 0:
 
-    public sprfsc cfr_renamed_3205(sprsc arg0, int arg1, int arg2) throws IOException {
-        return new sprfsc(arg0, this.cfr_renamed_3200(), this.cfr_renamed_3200(), arg1, arg2);
-    }
+            return this.spr_u25CF__uFE34_/* $VF was: spr●︴ */(sprsc, j);
+         case 2:
+            return this.spr_u250B__uFE3B_/* $VF was: spr┋︻ */(sprsc, 16, j);
+         case 7:
+            return this.spr_u2524__uFE3B_/* $VF was: spr┤︻ */(sprsc, j);
+         case 8:
+            return this.spr_u25D0__uFE34_/* $VF was: spr◐︴ */(sprsc, 16, j);
+         case 9:
+            return this.spr_u25D0__uFE34_/* $VF was: spr◐︴ */(sprsc, 32, j);
+         case 10:
+            return this.spr_u2515__uFE3B_/* $VF was: spr┕︻ */(sprsc, 16, 16);
+         case 11:
+            return this.spr_u2515__uFE3B_/* $VF was: spr┕︻ */(sprsc, 32, 16);
+         case 12:
+            return this.spr_u2516__uFE3B_/* $VF was: spr┖︻ */(sprsc, 16, j);
+         case 13:
+            return this.spr_u2516__uFE3B_/* $VF was: spr┖︻ */(sprsc, 32, j);
+         case 14:
+            return this.spr_u253F__uFE3B_/* $VF was: spr┿︻ */(sprsc, j);
+         case 15:
+            return this.spr_u2557__uFE3B_/* $VF was: spr╗︻ */(sprsc, 16, 16);
+         case 16:
+            return this.spr_u2557__uFE3B_/* $VF was: spr╗︻ */(sprsc, 16, 8);
+         case 17:
+            return this.spr_u2557__uFE3B_/* $VF was: spr╗︻ */(sprsc, 32, 16);
+         case 18:
+            return this.spr_u2557__uFE3B_/* $VF was: spr╗︻ */(sprsc, 32, 8);
+         case 19:
+            return this.spr_u2505__uFE34_/* $VF was: spr┅︴ */(sprsc, 16, 16);
+         case 20:
+            return this.spr_u2505__uFE34_/* $VF was: spr┅︴ */(sprsc, 32, 16);
+         case 100:
+            return this.spr_u2447__uFE34_/* $VF was: spr⑇︴ */(sprsc, 12, 32, j);
+         case 101:
+            return this.spr_u2447__uFE34_/* $VF was: spr⑇︴ */(sprsc, 20, 32, j);
+         case 102:
+            return this.spr_u2585__uFE34_/* $VF was: spr▅︴ */(sprsc);
+         default:
+            throw new spryad((short)80);
+      }
+   }
 
-    public sprzxc cfr_renamed_3204(sprsc arg0, int arg1, int arg2) throws IOException {
-        return new sprzxc(arg0, this.spr\u3027\ufe34(), this.spr\u3027\ufe34(), this.cfr_renamed_3188(arg2), this.cfr_renamed_3188(arg2), arg1);
-    }
+   public sprfsc spr_u2515__uFE3B_/* $VF was: spr┕︻ */(sprsc sprsc, int i, int j) throws IOException {
+      return new sprfsc(sprsc, this.spr_u2510__uFE3B_/* $VF was: spr┐︻ */(), this.spr_u2510__uFE3B_/* $VF was: spr┐︻ */(), i, j);
+   }
 
-    public sprpj cfr_renamed_3206() {
-        return new sprhld(this.cfr_renamed_3193());
-    }
+   public sprfsc spr_u2505__uFE34_/* $VF was: spr┅︴ */(sprsc sprsc, int i, int j) throws IOException {
+      return new sprfsc(sprsc, this.spr_u2527__uFE34_/* $VF was: spr┧︴ */(), this.spr_u2527__uFE34_/* $VF was: spr┧︴ */(), i, j);
+   }
 
-    public sprff cfr_renamed_3190() {
-        return new sprgnd(new sprrld());
-    }
+   public sprzxc spr_u2516__uFE3B_/* $VF was: spr┖︻ */(sprsc sprsc, int i, int j) throws IOException {
+      return new sprzxc(sprsc, this.spr_u3027__uFE34_(), this.spr_u3027__uFE34_(), this.spr_u222F__uFE3B_/* $VF was: spr∯︻ */(j), this.spr_u222F__uFE3B_/* $VF was: spr∯︻ */(j), i);
+   }
+
+   public sprpj spr_u2510__uFE3B_/* $VF was: spr┐︻ */() {
+      return new sprhld(this.spr_u2547__uFE3B_/* $VF was: spr╇︻ */());
+   }
+
+   public sprff spr_u2500__uFE34_/* $VF was: spr─︴ */() {
+      return new sprgnd(new sprrld());
+   }
 }
-

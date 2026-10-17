@@ -1,7 +1,5 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
+
 
 import com.spire.presentation.packages.sprese;
 import com.spire.presentation.packages.sprfwe;
@@ -18,80 +16,62 @@ import java.security.NoSuchProviderException;
 import java.security.Provider;
 import java.util.Collection;
 
-public class sprfre
-implements sprpe {
-    private Provider cfr_renamed_3;
-    private sprjth cfr_renamed_4;
+public class sprfre implements sprpe {
+   private Provider spr_u201D_;
+   private sprjth spr_u2031_;
 
-    @Override
-    public Object cfr_renamed_137() throws sprese {
-        return this.cfr_renamed_4.cfr_renamed_139();
+   @Override
+   public Object spr_u00A7_/* $VF was: spr§ */() throws sprese {
+      return this.spr_u2031_.spr_u2243__u2031_/* $VF was: spr≃‱ */();
+   }
+
+   public void spr_u252F__uFEFF__u2014_/* $VF was: spr┯﻿— */(byte[] abyte) {
+      this.spr_u2031_.spr_u2514__u2030_/* $VF was: spr└‰ */(new ByteArrayInputStream(abyte));
+   }
+
+   public static sprfre spr_u25A0__u2019_/* $VF was: spr■’ */(String s, Provider provider) throws sprfwe {
+      try {
+         return spr_u250F__u222C_/* $VF was: spr┏∬ */(
+            spriue.spr_u25A9__u201C_/* $VF was: spr▩“ */(sprgxha.spr_u2156__u201C_/* $VF was: spr⅖“ */("$)L%/h\u000ey\u001dq,}\u000eo\u0019n"), s, provider)
+         );
+      } catch (NoSuchAlgorithmException nosuchalgorithmexception) {
+         throw new sprfwe(nosuchalgorithmexception.getMessage());
+      }
+   }
+
+   public void spr_u2584__u2019_/* $VF was: spr▄’ */(InputStream inputstream) {
+      this.spr_u2031_.spr_u2514__u2030_/* $VF was: spr└‰ */(inputstream);
+   }
+
+   public static sprfre spr_u25CD__u201C_/* $VF was: spr◍“ */(String s, String s1) throws sprfwe, NoSuchProviderException {
+      return spr_u25A0__u2019_/* $VF was: spr■’ */(s, spriue.spr_u252C__u201C_/* $VF was: spr┬“ */(s1));
+   }
+
+   @Override
+   public Collection spr_uFEFF__u2014_/* $VF was: spr﻿— */() throws sprese {
+      return this.spr_u2031_.spr_u201D__u2030_/* $VF was: spr”‰ */();
+   }
+
+   public static sprfre spr_u2544__u201C_/* $VF was: spr╄“ */(String s) throws sprfwe {
+      try {
+         return spr_u250F__u222C_/* $VF was: spr┏∬ */(spriue.spr_u2517__u201C_/* $VF was: spr┗“ */(sprhym.spr_u2156__u201C_/* $VF was: spr⅖“ */("0lX`;-\u001a<\t488\u001a*\r+"), s));
+      } catch (NoSuchAlgorithmException nosuchalgorithmexception) {
+         throw new sprfwe(nosuchalgorithmexception.getMessage());
+      }
+   }
+
+   public Provider spr_u250F__u201C_/* $VF was: spr┏“ */() {
+      return this.spr_u201D_;
+   }
+
+   private static /* synthetic */ sprfre spr_u250F__u222C_(sprque arg0) {
+        sprjth sprjth2 = (sprjth)arg0.spr_u2541__u201C_();
+        return new sprfre(arg0.spr_u250F__u201C_(), sprjth2);
     }
 
-    /*
-     * WARNING - void declaration
-     */
-    private /* synthetic */ sprfre(Provider provider, sprjth sprjth2) {
-        void arg0;
-        sprfre sprfre2 = this;
-        sprfre2.cfr_renamed_3 = arg0;
-        sprfre2.cfr_renamed_4 = sprjth2;
-    }
-
-    private static /* synthetic */ sprfre cfr_renamed_5026(sprque arg0) {
-        sprjth sprjth2 = (sprjth)arg0.cfr_renamed_143();
-        return new sprfre(arg0.cfr_renamed_144(), sprjth2);
-    }
-
-    public void cfr_renamed_148(byte[] arg0) {
-        this.cfr_renamed_4.cfr_renamed_138(new ByteArrayInputStream(arg0));
-    }
-
-    /*
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    public static sprfre cfr_renamed_146(String arg0, Provider arg1) throws sprfwe {
-        try {
-            sprque sprque2 = spriue.cfr_renamed_115(sprgxha.cfr_renamed_9("$)L%/h\u000ey\u001dq,}\u000eo\u0019n"), arg0, arg1);
-            return sprfre.cfr_renamed_5026(sprque2);
-        }
-        catch (NoSuchAlgorithmException noSuchAlgorithmException) {
-            throw new sprfwe(noSuchAlgorithmException.getMessage());
-        }
-    }
-
-    public void cfr_renamed_149(InputStream arg0) {
-        this.cfr_renamed_4.cfr_renamed_138(arg0);
-    }
-
-    public static sprfre cfr_renamed_147(String arg0, String arg1) throws sprfwe, NoSuchProviderException {
-        return sprfre.cfr_renamed_146(arg0, spriue.cfr_renamed_121(arg1));
-    }
-
-    @Override
-    public Collection cfr_renamed_145() throws sprese {
-        return this.cfr_renamed_4.cfr_renamed_140();
-    }
-
-    /*
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    public static sprfre cfr_renamed_141(String arg0) throws sprfwe {
-        try {
-            sprque sprque2 = spriue.cfr_renamed_117(sprhym.cfr_renamed_9("0lX`;-\u001a<\t488\u001a*\r+"), arg0);
-            return sprfre.cfr_renamed_5026(sprque2);
-        }
-        catch (NoSuchAlgorithmException noSuchAlgorithmException) {
-            throw new sprfwe(noSuchAlgorithmException.getMessage());
-        }
-    }
-
-    public Provider cfr_renamed_144() {
-        return this.cfr_renamed_3;
-    }
+   private sprfre(java.security.Provider arg0, com.spire.presentation.packages.sprjth arg1) {
+      super();
+      this.spr_u201D_ = arg0;
+      this.spr_u2031_ = arg1;
+   }
 }
-

@@ -1,15 +1,7 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprddm;
-import com.spire.presentation.packages.sprnfg;
-import com.spire.presentation.packages.spryhg;
-
 public interface sprjg {
-    public byte[] cfr_renamed_7424(sprnfg var1) throws spryhg;
+   byte[] spr_u258E__u2013_/* $VF was: spr▎– */(sprnfg sprnfg) throws spryhg;
 
-    public sprddm cfr_renamed_615();
+   sprddm spr_u250C_/* $VF was: spr┌ */();
 }
-

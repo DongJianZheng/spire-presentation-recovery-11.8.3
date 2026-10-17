@@ -1,81 +1,71 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprjta;
 import java.security.spec.KeySpec;
 
-public class sprzna
-implements KeySpec {
-    private int cfr_renamed_1;
-    private sprjta cfr_renamed_2;
-    private int cfr_renamed_3;
-    private String cfr_renamed_4;
+public class sprzna implements KeySpec {
+   private int spr_u2026_;
+   private sprjta spr_u203C_;
+   private int spr_u201D_;
+   private String spr_u2031_;
 
-    public int cfr_renamed_1146() {
-        return this.cfr_renamed_3;
-    }
+   public int spr_u2444__u00AC_/* $VF was: spr⑄¬ */() {
+      return this.spr_u201D_;
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprzna(String string, int n, int n2, byte[] byArray) {
-        void arg3;
-        void arg1;
-        void arg0;
-        sprzna sprzna2 = this;
-        this.cfr_renamed_4 = arg0;
-        sprzna2.cfr_renamed_3 = arg1;
-        sprzna2.cfr_renamed_1 = n2;
-        sprzna sprzna3 = this;
-        sprzna2.cfr_renamed_2 = new sprjta((byte[])arg3);
-    }
+   public sprzna(String s, int i, int j, byte[] abyte) {
+      this.spr_u2031_ = s;
+      this.spr_u201D_ = i;
+      this.spr_u2026_ = j;
+      this.spr_u203C_ = new sprjta(abyte);
+   }
 
-    public String cfr_renamed_1143() {
-        return this.cfr_renamed_4;
-    }
+   public String spr_u00AE__u2042_/* $VF was: spr®⁂ */() {
+      return this.spr_u2031_;
+   }
 
-    public static String cfr_renamed_9(String s) {
-        int n = s.length();
-        int n2 = n - 1;
-        char[] cArray = new char[n];
-        int n3 = 1 << 3 ^ 3;
-        int cfr_ignored_0 = 1 << 3 ^ 2;
-        int n4 = n2;
-        int n5 = 1 << 3 ^ 1;
-        while (n4 >= 0) {
-            int n6 = n2--;
-            cArray[n6] = (char)(s.charAt(n6) ^ n5);
-            if (n2 < 0) break;
-            int n7 = n2--;
-            cArray[n7] = (char)(s.charAt(n7) ^ n3);
-            n4 = n2;
-        }
-        return new String(cArray);
-    }
+   public static String spr_u2156__u201C_/* $VF was: spr⅖“ */(String s) {
+      int k1 = 1 << 3 ^ 1;
+      int l1 = 1 << 3 ^ 2;
+      int i2 = 1 << 3 ^ 3;
+      int j2 = s.length();
+      char[] achar1 = new char[j2];
+      boolean flag = true;
+      int j;
+      int i1 = j = j2 - 1;
+      char[] achar = achar1;
+      int k = i2;
+      int l = i1;
+      int i = k1;
 
-    public sprjta cfr_renamed_1154() {
-        return this.cfr_renamed_2;
-    }
+      while (l >= 0) {
+         l1 = j;
+         int j1 = s.charAt(j);
+         j--;
+         achar[l1] = (char)(j1 ^ i);
+         if (j < 0) {
+            break;
+         }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprzna(String string, int n, int n2, sprjta sprjta2) {
-        void arg3;
-        void arg1;
-        void arg0;
-        sprzna sprzna2 = this;
-        this.cfr_renamed_4 = arg0;
-        sprzna2.cfr_renamed_3 = arg1;
-        sprzna2.cfr_renamed_1 = n2;
-        sprzna sprzna3 = this;
-        sprzna2.cfr_renamed_2 = new sprjta((sprjta)arg3);
-    }
+         j1 = j--;
+         achar[j1] = (char)(s.charAt(j1) ^ k);
+         l = j;
+      }
 
-    public int cfr_renamed_1144() {
-        return this.cfr_renamed_1;
-    }
+      return new String(achar);
+   }
+
+   public sprjta spr_uFE3C__u2042_/* $VF was: spr︼⁂ */() {
+      return this.spr_u203C_;
+   }
+
+   public sprzna(String s, int i, int j, sprjta sprjta) {
+      this.spr_u2031_ = s;
+      this.spr_u201D_ = i;
+      this.spr_u2026_ = j;
+      this.spr_u203C_ = new sprjta(sprjta);
+   }
+
+   public int spr_u2449__u2046_/* $VF was: spr⑉⁆ */() {
+      return this.spr_u2026_;
+   }
 }
-

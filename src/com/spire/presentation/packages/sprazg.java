@@ -1,23 +1,5 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprbrg;
-import com.spire.presentation.packages.spriyg;
-import com.spire.presentation.packages.sprkqo;
-import com.spire.presentation.packages.sprlsg;
-import com.spire.presentation.packages.sprmah;
-import com.spire.presentation.packages.sprmky;
-import com.spire.presentation.packages.sprmwg;
-import com.spire.presentation.packages.sprmxg;
-import com.spire.presentation.packages.sprnwg;
-import com.spire.presentation.packages.sprqrg;
-import com.spire.presentation.packages.sprrk;
-import com.spire.presentation.packages.sprryg;
-import com.spire.presentation.packages.sprtbh;
-import com.spire.presentation.packages.sprtqg;
-import com.spire.presentation.packages.sprvbh;
 import java.io.BufferedInputStream;
 import java.io.ByteArrayOutputStream;
 import java.io.File;
@@ -28,61 +10,70 @@ import java.security.NoSuchProviderException;
 import java.util.Iterator;
 
 public class sprazg {
-    public static sprvbh cfr_renamed_8061(InputStream arg0) throws IOException, sprtqg {
-        Iterator<sprtbh> iterator = new sprryg(sprmxg.cfr_renamed_7556(arg0), (sprrk)new sprmwg()).cfr_renamed_7704();
-        while (iterator.hasNext()) {
-            Iterator<sprvbh> iterator2 = iterator.next().cfr_renamed_7458();
-            while (iterator2.hasNext()) {
-                sprvbh sprvbh2 = iterator2.next();
-                if (!sprvbh2.cfr_renamed_7760()) continue;
-                return sprvbh2;
+   public static sprvbh spr_u2503__u2326_/* $VF was: spr┃⌦ */(InputStream inputstream) throws IOException, sprtqg {
+      Iterator iterator = new sprryg(sprmxg.spr_u250D__u232B_/* $VF was: spr┍⌫ */(inputstream), new sprmwg()).spr_u258D__u2326_/* $VF was: spr▍⌦ */();
+
+      while (iterator.hasNext()) {
+         Iterator iterator1 = ((sprtbh)iterator.next()).spr_u2339__u232B_/* $VF was: spr⌹⌫ */();
+
+         while (iterator1.hasNext()) {
+            sprvbh sprvbh;
+            if ((sprvbh = (sprvbh)iterator1.next()).spr_u3004__u232C_/* $VF was: spr〄⌬ */()) {
+               return sprvbh;
             }
-        }
-        throw new IllegalArgumentException(sprmky.cfr_renamed_9("x\u0019U_OX]\u0011U\u001c\u001b\u001dU\u001bI\u0001K\fR\u0017UXP\u001dBXR\u0016\u001b\u0013^\u0001\u001b\nR\u0016\\V"));
-    }
+         }
+      }
 
-    public static sprvbh cfr_renamed_8062(String arg0) throws IOException, sprtqg {
-        BufferedInputStream bufferedInputStream = new BufferedInputStream(new FileInputStream(arg0));
-        sprvbh sprvbh2 = sprazg.cfr_renamed_8061(bufferedInputStream);
-        ((InputStream)bufferedInputStream).close();
-        return sprvbh2;
-    }
+      throw new IllegalArgumentException(
+         sprmky.spr_u2156__u201C_/* $VF was: spr⅖“ */(
+            "x\u0019U_OX]\u0011U\u001c\u001b\u001dU\u001bI\u0001K\fR\u0017UXP\u001dBXR\u0016\u001b\u0013^\u0001\u001b\nR\u0016\\V"
+         )
+      );
+   }
 
-    public static spriyg cfr_renamed_8058(InputStream arg0) throws IOException, sprtqg {
-        Iterator<sprbrg> iterator = new sprlsg(sprmxg.cfr_renamed_7556(arg0), (sprrk)new sprmwg()).cfr_renamed_7704();
-        while (iterator.hasNext()) {
-            Iterator<spriyg> iterator2 = iterator.next().cfr_renamed_7716();
-            while (iterator2.hasNext()) {
-                spriyg spriyg2 = iterator2.next();
-                if (!spriyg2.cfr_renamed_7739()) continue;
-                return spriyg2;
+   public static sprvbh spr_u2512__u232B_/* $VF was: spr┒⌫ */(String s) throws IOException, sprtqg {
+      BufferedInputStream bufferedinputstream = new BufferedInputStream(new FileInputStream(s));
+      sprvbh sprvbh = spr_u2503__u2326_/* $VF was: spr┃⌦ */(bufferedinputstream);
+      bufferedinputstream.close();
+      return sprvbh;
+   }
+
+   public static spriyg spr_u250A__u2326_/* $VF was: spr┊⌦ */(InputStream inputstream) throws IOException, sprtqg {
+      Iterator iterator = new sprlsg(sprmxg.spr_u250D__u232B_/* $VF was: spr┍⌫ */(inputstream), new sprmwg()).spr_u258D__u2326_/* $VF was: spr▍⌦ */();
+
+      while (iterator.hasNext()) {
+         Iterator iterator1 = ((sprbrg)iterator.next()).spr_u2154__u2326_/* $VF was: spr⅔⌦ */();
+
+         while (iterator1.hasNext()) {
+            spriyg spriyg;
+            if ((spriyg = (spriyg)iterator1.next()).spr_u2018__u232C_/* $VF was: spr‘⌬ */()) {
+               return spriyg;
             }
-        }
-        throw new IllegalArgumentException(sprkqo.cfr_renamed_9("I'da~fl/d\"*5c!d/d!*-o?*/dfa#sfx/d!$"));
-    }
+         }
+      }
 
-    public static sprmah cfr_renamed_8063(sprlsg arg0, long arg1, char[] arg2) throws sprtqg, NoSuchProviderException {
-        spriyg spriyg2 = arg0.cfr_renamed_7708(arg1);
-        if (spriyg2 == null) {
-            return null;
-        }
-        return spriyg2.cfr_renamed_7744(new sprqrg().cfr_renamed_1499("BC").cfr_renamed_1480(arg2));
-    }
+      throw new IllegalArgumentException(sprkqo.spr_u2156__u201C_/* $VF was: spr⅖“ */("I'da~fl/d\"*5c!d/d!*-o?*/dfa#sfx/d!$"));
+   }
 
-    public static byte[] cfr_renamed_8064(String arg0, int arg1) throws IOException {
-        ByteArrayOutputStream byteArrayOutputStream = new ByteArrayOutputStream();
-        sprnwg sprnwg2 = new sprnwg(arg1);
-        ByteArrayOutputStream byteArrayOutputStream2 = byteArrayOutputStream;
-        sprmxg.cfr_renamed_7551(sprnwg2.cfr_renamed_4137(byteArrayOutputStream2), 'b', new File(arg0));
-        sprnwg2.cfr_renamed_2637();
-        return byteArrayOutputStream2.toByteArray();
-    }
+   public static sprmah spr_u2328__u232B_/* $VF was: spr⌨⌫ */(sprlsg sprlsg, long i, char[] achar) throws sprtqg, NoSuchProviderException {
+      spriyg spriyg;
+      return (spriyg = sprlsg.spr_u250B__u232B_/* $VF was: spr┋⌫ */(i)) == null
+         ? null
+         : spriyg.spr_u2013__u232C_/* $VF was: spr–⌬ */(new sprqrg().spr_u253B__u2042_/* $VF was: spr┻⁂ */("BC").spr_u2513_/* $VF was: spr┓ */(achar));
+   }
 
-    public static spriyg cfr_renamed_8065(String arg0) throws IOException, sprtqg {
-        BufferedInputStream bufferedInputStream = new BufferedInputStream(new FileInputStream(arg0));
-        spriyg spriyg2 = sprazg.cfr_renamed_8058(bufferedInputStream);
-        ((InputStream)bufferedInputStream).close();
-        return spriyg2;
-    }
+   public static byte[] spr_u25A9__u2326_/* $VF was: spr▩⌦ */(String s, int i) throws IOException {
+      ByteArrayOutputStream bytearrayoutputstream = new ByteArrayOutputStream();
+      sprnwg sprnwg = new sprnwg(i);
+      sprmxg.spr_u2122__u232B_/* $VF was: spr™⌫ */(sprnwg.spr_u252D__u21A0_/* $VF was: spr┭↠ */(bytearrayoutputstream), 'b', new File(s));
+      sprnwg.spr_u222C__uFEFF__u2014_/* $VF was: spr∬﻿— */();
+      return bytearrayoutputstream.toByteArray();
+   }
+
+   public static spriyg spr_u252F__u232B_/* $VF was: spr┯⌫ */(String s) throws IOException, sprtqg {
+      BufferedInputStream bufferedinputstream = new BufferedInputStream(new FileInputStream(s));
+      spriyg spriyg = spr_u250A__u2326_/* $VF was: spr┊⌦ */(bufferedinputstream);
+      bufferedinputstream.close();
+      return spriyg;
+   }
 }
-

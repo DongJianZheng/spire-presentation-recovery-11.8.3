@@ -1,39 +1,28 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprbe;
-import com.spire.presentation.packages.sprozc;
-import com.spire.presentation.packages.sprwh;
 import java.security.SecureRandom;
 
-public class sprrvc
-implements sprwh {
-    private final SecureRandom cfr_renamed_3;
-    private final boolean cfr_renamed_4;
+public class sprrvc implements sprwh {
+   private final SecureRandom spr_u201D_;
+   private final boolean spr_u2031_;
 
-    @Override
-    public sprbe cfr_renamed_576(int arg0) {
-        return new sprozc(this, arg0);
-    }
+   @Override
+   public sprbe spr_u2534_/* $VF was: spr┴ */(int i) {
+      return new sprozc(this, i);
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprrvc(SecureRandom secureRandom, boolean bl) {
-        void arg0;
-        sprrvc sprrvc2 = this;
-        sprrvc2.cfr_renamed_3 = arg0;
-        sprrvc2.cfr_renamed_4 = bl;
-    }
+   public sprrvc(SecureRandom securerandom, boolean i) {
+      this.spr_u201D_ = securerandom;
+      this.spr_u2031_ = (boolean)i;
+   }
 
-    public static /* synthetic */ boolean cfr_renamed_3336(sprrvc arg0) {
-        return arg0.cfr_renamed_4;
-    }
+   public static boolean spr_u2518__uFE3B_(com.spire.presentation.packages.sprrvc arg0) {
+      boolean recoveredValue0 = arg0.spr_u2031_;
+      return recoveredValue0;
+   }
 
-    public static /* synthetic */ SecureRandom cfr_renamed_3337(sprrvc arg0) {
-        return arg0.cfr_renamed_3;
-    }
+   public static java.security.SecureRandom spr_u2553__uFE34_(com.spire.presentation.packages.sprrvc arg0) {
+      java.security.SecureRandom recoveredValue0 = arg0.spr_u201D_;
+      return recoveredValue0;
+   }
 }
-

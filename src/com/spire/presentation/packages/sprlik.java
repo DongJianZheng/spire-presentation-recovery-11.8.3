@@ -1,90 +1,113 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprbhk;
-import com.spire.presentation.packages.sprcoa;
-import com.spire.presentation.packages.sprenk;
-import com.spire.presentation.packages.sprlmk;
-import com.spire.presentation.packages.sprqik;
-import com.spire.presentation.packages.sprrk;
-import com.spire.presentation.packages.sprux;
-import com.spire.presentation.packages.sprvok;
-import com.spire.presentation.packages.sprxbc;
 import java.io.IOException;
 import java.io.InputStream;
-import java.util.ArrayList;
-import java.util.Collections;
 import java.util.List;
 
 public class sprlik {
-    private final sprbhk cfr_renamed_3;
-    private final List<sprlmk> cfr_renamed_4;
+   private final sprbhk spr_u201D_;
+   private final List<sprlmk> spr_u2031_;
 
-    public List<sprlmk> cfr_renamed_9672() {
-        return this.cfr_renamed_4;
-    }
+   public List<sprlmk> spr_u2327__u2440_/* $VF was: spr⌧⑀ */() {
+      return this.spr_u2031_;
+   }
 
-    public static String cfr_renamed_9(String s) {
-        int n = s.length();
-        int n2 = n - 1;
-        char[] cArray = new char[n];
-        int n3 = 5 << 4 ^ (2 << 2 ^ 3);
-        int cfr_ignored_0 = (3 ^ 5) << 4 ^ 1;
-        int n4 = n2;
-        int n5 = (2 ^ 5) << 4 ^ 5 << 1;
-        while (n4 >= 0) {
-            int n6 = n2--;
-            cArray[n6] = (char)(s.charAt(n6) ^ n5);
-            if (n2 < 0) break;
-            int n7 = n2--;
-            cArray[n7] = (char)(s.charAt(n7) ^ n3);
-            n4 = n2;
-        }
-        return new String(cArray);
-    }
+   public static String spr_u2156__u201C_/* $VF was: spr⅖“ */(String s) {
+      int k1 = (2 ^ 5) << 4 ^ 5 << 1;
+      int l1 = (3 ^ 5) << 4 ^ 1;
+      int i2 = 5 << 4 ^ 2 << 2 ^ 3;
+      int j2 = s.length();
+      char[] achar1 = new char[j2];
+      boolean flag = true;
+      int j;
+      int i1 = j = j2 - 1;
+      char[] achar = achar1;
+      int k = i2;
+      int l = i1;
+      int i = k1;
 
-    public sprlik(InputStream arg0, sprrk arg1, sprux arg2) throws IOException {
-        this(sprqik.cfr_renamed_9654(arg0), arg1, arg2);
-    }
+      while (l >= 0) {
+         l1 = j;
+         int j1 = s.charAt(j);
+         j--;
+         achar[l1] = (char)(j1 ^ i);
+         if (j < 0) {
+            break;
+         }
 
-    /*
-     * WARNING - void declaration
-     */
-    private /* synthetic */ sprlik(sprqik sprqik2, sprrk sprrk2, sprux sprux2) throws IOException {
-        void arg0;
-        sprenk sprenk2;
-        void arg2;
-        void arg1;
-        sprenk sprenk3 = sprenk.cfr_renamed_9673(sprqik2, (sprrk)arg1, (sprux)arg2);
-        if (sprenk3 == null) {
-            throw new IOException(sprcoa.cfr_renamed_9("2\u0012\\\u001b\u0015\u000f\u000f\t\\\u001f\u0010\u0012\u001eQ\\\u0014\u000f]\b\u0015\u0019]\u000f\u0012\t\u000f\u001f\u0018\\\u0007\u0019\u000f\u0013]\u0010\u0018\u0012\u001a\b\u0015C"));
-        }
-        if (!(sprenk3 instanceof sprbhk)) {
-            throw new IOException(sprxbc.cfr_renamed_9("+'\u001f=\u0019n\u000f\"\u0002,M'\u001en\u0003!\u0019n&+\u0014\f\u00026Mi+'\u001f=\u0019n/\"\u0002,J`"));
-        }
-        sprbhk sprbhk2 = (sprbhk)sprenk3;
-        ArrayList<sprlmk> arrayList = new ArrayList<sprlmk>();
-        sprenk sprenk4 = sprenk2 = sprenk.cfr_renamed_9673(arg0, (sprrk)arg1, (sprux)arg2);
-        while (sprenk4 != null) {
-            if (sprenk2.cfr_renamed_324() == sprvok.cfr_renamed_0) {
-                throw new IOException(sprcoa.cfr_renamed_9(")\u0013\u0019\u0005\f\u0018\u001f\t\u0019\u0019\\\u000e\u0019\u001e\u0013\u0013\u0018][;\u0015\u000f\u000f\t>\u0011\u0013\u001f[Q\\\t\u0014\u0018\u000e\u0018\\\u000e\u0014\u0012\t\u0011\u0018]\u0013\u0013\u0010\u0004\\\u001f\u0019]\u0013\u0013\u0019]:\u0014\u000e\u000e\b?\u0010\u0012\u001e]\u001d\t\\\t\u0014\u0018\\\u000e\b\u001c\u000e\t\\\u0012\u001a]\b\u0015\u0019]\u001a\u0014\u0010\u0018R"));
+         j1 = j--;
+         achar[j1] = (char)(s.charAt(j1) ^ k);
+         l = j;
+      }
+
+      return new String(achar);
+   }
+
+   
+
+   public sprbhk spr_u2500__u2444_/* $VF was: spr─⑄ */() {
+      return this.spr_u201D_;
+   }
+
+   
+
+
+   public sprlik(java.io.InputStream arg0, com.spire.presentation.packages.sprrk arg1, com.spire.presentation.packages.sprux arg2) throws java.io.IOException {
+      com.spire.presentation.packages.sprqik recoveredValue0 = com.spire.presentation.packages.sprqik.spr_u2339__u2444_((java.lang.Object)(arg0));
+      this((com.spire.presentation.packages.sprqik)(recoveredValue0), (com.spire.presentation.packages.sprrk)(arg1), (com.spire.presentation.packages.sprux)(arg2));
+      return;
+   }
+
+   private sprlik(com.spire.presentation.packages.sprqik arg0, com.spire.presentation.packages.sprrk arg1, com.spire.presentation.packages.sprux arg2) throws java.io.IOException {
+      super();
+      com.spire.presentation.packages.sprenk recoveredValue0 = com.spire.presentation.packages.sprenk.spr_u2109__u2440_((java.lang.Object)(arg0), (com.spire.presentation.packages.sprrk)(arg1), (com.spire.presentation.packages.sprux)(arg2));
+      com.spire.presentation.packages.sprenk recoveredValue1 = recoveredValue0;
+      if (!(recoveredValue0 != null)) {
+         java.io.IOException recoveredValue5 = new java.io.IOException((java.lang.String)((com.spire.presentation.packages.sprcoa.spr_u2156__u201C_((java.lang.String)(("2\u0012\\\u001b\u0015\u000f\u000f\t\\\u001f\u0010\u0012\u001eQ\\\u0014\u000f]\b\u0015\u0019]\u000f\u0012\t\u000f\u001f\u0018\\\u0007\u0019\u000f\u0013]\u0010\u0018\u0012\u001a\b\u0015C"))))));
+         throw recoveredValue5;
+      }
+      boolean recoveredValue6 = ((java.lang.Object)(recoveredValue1) instanceof com.spire.presentation.packages.sprbhk);
+      if (!((recoveredValue6 ? 1 : 0) != 0)) {
+         java.io.IOException recoveredValue10 = new java.io.IOException((java.lang.String)((com.spire.presentation.packages.sprxbc.spr_u2156__u201C_((java.lang.String)(("+'\u001f=\u0019n\u000f\"\u0002,M'\u001en\u0003!\u0019n&+\u0014\f\u00026Mi+'\u001f=\u0019n/\"\u0002,J`"))))));
+         throw recoveredValue10;
+      }
+      com.spire.presentation.packages.sprbhk recoveredValue11 = (com.spire.presentation.packages.sprbhk)((java.lang.Object)(recoveredValue1));
+      com.spire.presentation.packages.sprbhk recoveredValue12 = recoveredValue11;
+      java.util.ArrayList recoveredValue14 = new java.util.ArrayList();
+      java.util.ArrayList recoveredValue15 = recoveredValue14;
+      com.spire.presentation.packages.sprenk recoveredValue16 = com.spire.presentation.packages.sprenk.spr_u2109__u2440_((java.lang.Object)(arg0), (com.spire.presentation.packages.sprrk)(arg1), (com.spire.presentation.packages.sprux)(arg2));
+      com.spire.presentation.packages.sprenk recoveredValue17 = recoveredValue16;
+      com.spire.presentation.packages.sprenk recoveredValue18 = (com.spire.presentation.packages.sprenk)(recoveredValue17);
+      com.spire.presentation.packages.sprenk recoveredValue19 = (com.spire.presentation.packages.sprenk)(recoveredValue16);
+      looprecoveredValue20: while (true) {
+         if (recoveredValue19 == null) {
+            this.spr_u201D_ = recoveredValue12;
+            java.util.List recoveredValue21 = java.util.Collections.unmodifiableList((java.util.List)(recoveredValue15));
+            this.spr_u2031_ = (java.util.List<com.spire.presentation.packages.sprlmk>)(recoveredValue21);
+            return;
+         } else {
+            com.spire.presentation.packages.sprvok recoveredValue22 = ((com.spire.presentation.packages.sprenk)(recoveredValue18)).spr_u2583_();
+            com.spire.presentation.packages.sprvok recoveredValue23 = com.spire.presentation.packages.sprvok.spr_u2020_;
+            if (!(((java.lang.Object)(recoveredValue22)) != ((java.lang.Object)(recoveredValue23)))) {
+               java.io.IOException recoveredValue27 = new java.io.IOException((java.lang.String)((com.spire.presentation.packages.sprcoa.spr_u2156__u201C_((java.lang.String)((")\u0013\u0019\u0005\f\u0018\u001f\t\u0019\u0019\\\u000e\u0019\u001e\u0013\u0013\u0018][;\u0015\u000f\u000f\t>\u0011\u0013\u001f[Q\\\t\u0014\u0018\u000e\u0018\\\u000e\u0014\u0012\t\u0011\u0018]\u0013\u0013\u0010\u0004\\\u001f\u0019]\u0013\u0013\u0019]:\u0014\u000e\u000e\b?\u0010\u0012\u001e]\u001d\t\\\t\u0014\u0018\\\u000e\b\u001c\u000e\t\\\u0012\u001a]\b\u0015\u0019]\u001a\u0014\u0010\u0018R"))))));
+               throw recoveredValue27;
             }
-            arrayList.add((sprlmk)sprenk2);
-            sprenk2 = sprenk.cfr_renamed_9673(arg0, (sprrk)arg1, (sprux)arg2);
-            sprenk4 = sprenk2;
-        }
-        this.cfr_renamed_3 = sprbhk2;
-        this.cfr_renamed_4 = Collections.unmodifiableList(arrayList);
-    }
+            com.spire.presentation.packages.sprlmk recoveredValue28 = (com.spire.presentation.packages.sprlmk)((java.lang.Object)(recoveredValue18));
+            boolean recoveredValue29 = ((java.util.ArrayList)(recoveredValue15)).add((java.lang.Object)(recoveredValue28));
+            com.spire.presentation.packages.sprenk recoveredValue30 = com.spire.presentation.packages.sprenk.spr_u2109__u2440_((java.lang.Object)(arg0), (com.spire.presentation.packages.sprrk)(arg1), (com.spire.presentation.packages.sprux)(arg2));
+            com.spire.presentation.packages.sprenk recoveredValue31 = recoveredValue30;
+            com.spire.presentation.packages.sprenk recoveredValue32 = (com.spire.presentation.packages.sprenk)(recoveredValue31);
+            com.spire.presentation.packages.sprenk recoveredValue33 = (com.spire.presentation.packages.sprenk)(recoveredValue31);
+            recoveredValue18 = recoveredValue32;
+            recoveredValue19 = recoveredValue33;
+            continue looprecoveredValue20;
+         }
+      }
+   }
 
-    public sprbhk cfr_renamed_9674() {
-        return this.cfr_renamed_3;
-    }
-
-    public sprlik(byte[] arg0, sprrk arg1, sprux arg2) throws IOException {
-        this(sprqik.cfr_renamed_9654(arg0), arg1, arg2);
-    }
+   public sprlik(byte[] arg0, com.spire.presentation.packages.sprrk arg1, com.spire.presentation.packages.sprux arg2) throws java.io.IOException {
+      com.spire.presentation.packages.sprqik recoveredValue0 = com.spire.presentation.packages.sprqik.spr_u2339__u2444_((java.lang.Object)(arg0));
+      this((com.spire.presentation.packages.sprqik)(recoveredValue0), (com.spire.presentation.packages.sprrk)(arg1), (com.spire.presentation.packages.sprux)(arg2));
+      return;
+   }
 }
-

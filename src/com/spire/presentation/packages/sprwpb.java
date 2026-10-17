@@ -1,16 +1,10 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprpob;
+/** @deprecated */
+public class sprwpb extends sprpob {
+   private String spr_u2031_;
 
-public class sprwpb
-extends sprpob {
-    private String cfr_renamed_4;
-
-    public sprwpb(String arg0) {
-        super(arg0);
-    }
+   public sprwpb(String s) {
+      super(s);
+   }
 }
-

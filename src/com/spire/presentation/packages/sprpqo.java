@@ -1,26 +1,15 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprevo;
-import com.spire.presentation.packages.sprrpp;
-import com.spire.presentation.packages.sprtea;
-
 @sprtea
-public class sprpqo
-extends sprevo {
-    @Override
-    public String cfr_renamed_18343(int arg0) {
-        sprrpp sprrpp2 = this.cfr_renamed_18344(arg0);
-        if (sprrpp2 == null) {
-            return null;
-        }
-        String string = (String)sprrpp2.cfr_renamed_576(0);
-        if (string == null) {
-            return sprpqo.cfr_renamed_18345(sprrpp2);
-        }
-        return string;
-    }
-}
+public class sprpqo extends sprevo {
+   @Override
+   public String spr_u2527__u251C_/* $VF was: spr┧├ */(int i) {
+      sprrpp sprrpp;
+      if ((sprrpp = this.spr_u252D__u251C_/* $VF was: spr┭├ */(i)) == null) {
+         return null;
+      }
 
+      String s;
+      return (s = (String)sprrpp.spr_u2534_/* $VF was: spr┴ */(0)) == null ? spr_u250A__u251C_/* $VF was: spr┊├ */(sprrpp) : s;
+   }
+}

@@ -1,220 +1,230 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.spruaf;
-
 public abstract class spruch {
-    private static final long cfr_renamed_4 = 0xFFFFFFFFL;
+   private static final long spr_u2031_ = 4294967295L;
 
-    public static void cfr_renamed_8712(int arg0, int arg1, int[] arg2, int[] arg3, int[] arg4, int[] arg5) {
-        int n = arg1 >>> 5;
-        int n2 = arg1 & 0x1F;
-        long l = 0L;
-        long l2 = 0L;
-        if (n2 == 0) {
-            int n3;
-            int n4 = n3 = n;
-            while (n4 <= arg0) {
-                l += (long)arg2[n3] & 0xFFFFFFFFL;
-                l2 += (long)arg3[n3] & 0xFFFFFFFFL;
-                long l3 = l += (long)arg4[n3 - n] & 0xFFFFFFFFL;
-                arg2[n3] = (int)l3;
-                l = l3 >>> 32;
-                arg3[n3] = (int)(l2 += (long)arg5[n3 - n] & 0xFFFFFFFFL);
-                l2 >>>= 32;
-                n4 = ++n3;
-            }
-        } else {
-            int n5;
-            int n6 = 0;
-            int n7 = 0;
-            int n8 = n5 = n;
-            while (n8 <= arg0) {
-                int n9 = arg4[n5 - n];
-                int n10 = arg5[n5 - n];
-                int n11 = n9 << n2 | n6 >>> -n2;
-                int n12 = n10 << n2 | n7 >>> -n2;
-                n6 = n9;
-                n7 = n10;
-                l += (long)arg2[n5] & 0xFFFFFFFFL;
-                l2 += (long)arg3[n5] & 0xFFFFFFFFL;
-                arg2[n5] = (int)(l += (long)n11 & 0xFFFFFFFFL);
-                l >>>= 32;
-                arg3[n5] = (int)(l2 += (long)n12 & 0xFFFFFFFFL);
-                l2 >>>= 32;
-                n8 = ++n5;
-            }
-        }
-    }
+   public static void spr_u215D__u233A_/* $VF was: spr⅝⌺ */(int i, int j, int[] aint, int[] aint1, int[] aint2, int[] aint3) {
+      int k = j >>> 5;
+      int l = j & 31;
+      long i1 = 0L;
+      long j1 = 0L;
+      int k1;
+      if (l == 0) {
+         for (int k3 = k1 = k; k3 <= i; k3 = k1) {
+            i1 += aint[k1] & 4294967295L;
+            j1 += aint1[k1] & 4294967295L;
+            i1 += aint2[k1 - k] & 4294967295L;
+            j1 += aint3[k1 - k] & 4294967295L;
+            aint[k1] = (int)i1;
+            i1 >>>= 32;
+            aint1[k1] = (int)j1;
+            k1++;
+            j1 >>>= 32;
+         }
+      } else {
+         k1 = 0;
+         int l1 = 0;
 
-    public static int cfr_renamed_8713(int arg0, int[] arg1) {
-        int n;
-        int n2 = n = arg0;
-        while (n2 > 0 && arg1[n] == 0) {
-            n2 = --n;
-        }
-        return n * 32 + 32 - spruaf.cfr_renamed_5201(arg1[n]);
-    }
+         int i2;
+         for (int j3 = i2 = k; j3 <= i; j3 = i2) {
+            int j2 = aint2[i2 - k];
+            int k2 = aint3[i2 - k];
+            int l2 = j2 << l | k1 >>> -l;
+            int i3 = k2 << l | l1 >>> -l;
+            k1 = j2;
+            l1 = k2;
+            i1 += aint[i2] & 4294967295L;
+            j1 += aint1[i2] & 4294967295L;
+            i1 += l2 & 4294967295L;
+            j1 += i3 & 4294967295L;
+            aint[i2] = (int)i1;
+            i1 >>>= 32;
+            aint1[i2] = (int)j1;
+            i2++;
+            j1 >>>= 32;
+         }
+      }
+   }
 
-    public static boolean cfr_renamed_8550(int arg0, int[] arg1, int[] arg2) {
-        int n = arg0;
-        do {
-            int n2;
-            int n3;
-            if ((n3 = arg1[n] + Integer.MIN_VALUE) < (n2 = arg2[n] + Integer.MIN_VALUE)) {
-                return true;
-            }
-            if (n3 <= n2) continue;
+   public static int spr_u2519__u233A_/* $VF was: spr┙⌺ */(int i, int[] aint) {
+      int j;
+      int k = j = i;
+
+      while (k > 0 && aint[j] == 0) {
+         k = --j;
+      }
+
+      return j * 32 + 32 - spruaf.spr_u2444__u222C_/* $VF was: spr⑄∬ */(aint[j]);
+   }
+
+   public static boolean spr_u2103__u2339_/* $VF was: spr℃⌹ */(int i, int[] aint, int[] aint1) {
+      int j = i;
+
+      do {
+         int k = aint[j] + Integer.MIN_VALUE;
+         int l = aint1[j] + Integer.MIN_VALUE;
+         if (k < l) {
+            return true;
+         }
+
+         if (k > l) {
             return false;
-        } while (--n >= 0);
-        return false;
-    }
+         }
+      } while (--j >= 0);
 
-    public static void cfr_renamed_8714(int arg0, int arg1, int[] arg2, int[] arg3, int[] arg4) {
-        int n = arg1 >>> 5;
-        int n2 = arg1 & 0x1F;
-        long l = 0L;
-        long l2 = 0L;
-        if (n2 == 0) {
-            int n3;
-            int n4 = n3 = n;
-            while (n4 <= arg0) {
-                l2 += (long)arg2[n3] & 0xFFFFFFFFL;
-                l2 += (long)arg4[n3 - n] & 0xFFFFFFFFL;
-                l += (long)arg4[n3] & 0xFFFFFFFFL;
-                long l3 = l += (long)arg3[n3 - n] & 0xFFFFFFFFL;
-                arg4[n3] = (int)l3;
-                l = l3 >>> 32;
-                arg2[n3] = (int)(l2 += (long)arg4[n3 - n] & 0xFFFFFFFFL);
-                l2 >>>= 32;
-                n4 = ++n3;
-            }
-        } else {
-            int n5;
-            int n6 = 0;
-            int n7 = 0;
-            int n8 = 0;
-            int n9 = n5 = n;
-            while (n9 <= arg0) {
-                int n10 = arg4[n5 - n];
-                int n11 = n10 << n2 | n6 >>> -n2;
-                n6 = n10;
-                l2 += (long)arg2[n5] & 0xFFFFFFFFL;
-                l2 += (long)n11 & 0xFFFFFFFFL;
-                int n12 = arg3[n5 - n];
-                int n13 = n12 << n2 | n8 >>> -n2;
-                n8 = n12;
-                l += (long)arg4[n5] & 0xFFFFFFFFL;
-                arg4[n5] = (int)(l += (long)n13 & 0xFFFFFFFFL);
-                l >>>= 32;
-                int n14 = arg4[n5 - n];
-                int n15 = n14 << n2 | n7 >>> -n2;
-                n7 = n14;
-                arg2[n5] = (int)(l2 += (long)n15 & 0xFFFFFFFFL);
-                l2 >>>= 32;
-                n9 = ++n5;
-            }
-        }
-    }
+      return false;
+   }
 
-    public static void cfr_renamed_8715(int arg0, int arg1, int[] arg2, int[] arg3, int[] arg4, int[] arg5) {
-        int n = arg1 >>> 5;
-        int n2 = arg1 & 0x1F;
-        long l = 0L;
-        long l2 = 0L;
-        if (n2 == 0) {
-            int n3;
-            int n4 = n3 = n;
-            while (n4 <= arg0) {
-                l += (long)arg2[n3] & 0xFFFFFFFFL;
-                l2 += (long)arg3[n3] & 0xFFFFFFFFL;
-                long l3 = l -= (long)arg4[n3 - n] & 0xFFFFFFFFL;
-                arg2[n3] = (int)l3;
-                l = l3 >> 32;
-                arg3[n3] = (int)(l2 -= (long)arg5[n3 - n] & 0xFFFFFFFFL);
-                l2 >>= 32;
-                n4 = ++n3;
-            }
-        } else {
-            int n5;
-            int n6 = 0;
-            int n7 = 0;
-            int n8 = n5 = n;
-            while (n8 <= arg0) {
-                int n9 = arg4[n5 - n];
-                int n10 = arg5[n5 - n];
-                int n11 = n9 << n2 | n6 >>> -n2;
-                int n12 = n10 << n2 | n7 >>> -n2;
-                n6 = n9;
-                n7 = n10;
-                l += (long)arg2[n5] & 0xFFFFFFFFL;
-                l2 += (long)arg3[n5] & 0xFFFFFFFFL;
-                arg2[n5] = (int)(l -= (long)n11 & 0xFFFFFFFFL);
-                l >>= 32;
-                arg3[n5] = (int)(l2 -= (long)n12 & 0xFFFFFFFFL);
-                l2 >>= 32;
-                n8 = ++n5;
-            }
-        }
-    }
+   public static void spr_u246B__u233A_/* $VF was: spr⑫⌺ */(int i, int j, int[] aint, int[] aint1, int[] aint2) {
+      int k = j >>> 5;
+      int l = j & 31;
+      long i1 = 0L;
+      long j1 = 0L;
+      int k1;
+      if (l == 0) {
+         for (int j5 = k1 = k; j5 <= i; j5 = k1) {
+            long k4;
+            j1 = (k4 = j1 + (aint[k1] & 4294967295L)) + (aint2[k1 - k] & 4294967295L);
+            long i4;
+            i1 = (i4 = i1 + (aint2[k1] & 4294967295L)) + (aint1[k1 - k] & 4294967295L);
+            aint2[k1] = (int)i1;
+            i1 >>>= 32;
+            j1 += aint2[k1 - k] & 4294967295L;
+            aint[k1] = (int)j1;
+            k1++;
+            j1 >>>= 32;
+         }
+      } else {
+         k1 = 0;
+         int l1 = 0;
+         int i2 = 0;
 
-    public static int cfr_renamed_8716(int arg0, int[] arg1) {
-        int n = arg0;
-        int n2 = arg1[n] >> 31;
-        int n3 = n;
-        while (n3 > 0 && arg1[n] == n2) {
-            n3 = --n;
-        }
-        return n * 32 + 32 - spruaf.cfr_renamed_5201(arg1[n] ^ n2);
-    }
+         int j2;
+         for (int i5 = j2 = k; i5 <= i; i5 = j2) {
+            int k2;
+            int l2 = (k2 = aint2[j2 - k]) << l | k1 >>> -l;
+            k1 = k2;
+            long l4;
+            j1 = (l4 = j1 + (aint[j2] & 4294967295L)) + (l2 & 4294967295L);
+            int i3;
+            int j3 = (i3 = aint1[j2 - k]) << l | i2 >>> -l;
+            i2 = i3;
+            long j4;
+            i1 = (j4 = i1 + (aint2[j2] & 4294967295L)) + (j3 & 4294967295L);
+            aint2[j2] = (int)i1;
+            i1 >>>= 32;
+            int k3;
+            int l3 = (k3 = aint2[j2 - k]) << l | l1 >>> -l;
+            l1 = k3;
+            j1 += l3 & 4294967295L;
+            aint[j2] = (int)j1;
+            j2++;
+            j1 >>>= 32;
+         }
+      }
+   }
 
-    public static void cfr_renamed_8717(int arg0, int arg1, int[] arg2, int[] arg3, int[] arg4) {
-        int n = arg1 >>> 5;
-        int n2 = arg1 & 0x1F;
-        long l = 0L;
-        long l2 = 0L;
-        if (n2 == 0) {
-            int n3;
-            int n4 = n3 = n;
-            while (n4 <= arg0) {
-                l2 += (long)arg2[n3] & 0xFFFFFFFFL;
-                l2 -= (long)arg4[n3 - n] & 0xFFFFFFFFL;
-                l += (long)arg4[n3] & 0xFFFFFFFFL;
-                long l3 = l -= (long)arg3[n3 - n] & 0xFFFFFFFFL;
-                arg4[n3] = (int)l3;
-                l = l3 >> 32;
-                arg2[n3] = (int)(l2 -= (long)arg4[n3 - n] & 0xFFFFFFFFL);
-                l2 >>= 32;
-                n4 = ++n3;
-            }
-        } else {
-            int n5;
-            int n6 = 0;
-            int n7 = 0;
-            int n8 = 0;
-            int n9 = n5 = n;
-            while (n9 <= arg0) {
-                int n10 = arg4[n5 - n];
-                int n11 = n10 << n2 | n6 >>> -n2;
-                n6 = n10;
-                l2 += (long)arg2[n5] & 0xFFFFFFFFL;
-                l2 -= (long)n11 & 0xFFFFFFFFL;
-                int n12 = arg3[n5 - n];
-                int n13 = n12 << n2 | n8 >>> -n2;
-                n8 = n12;
-                l += (long)arg4[n5] & 0xFFFFFFFFL;
-                arg4[n5] = (int)(l -= (long)n13 & 0xFFFFFFFFL);
-                l >>= 32;
-                int n14 = arg4[n5 - n];
-                int n15 = n14 << n2 | n7 >>> -n2;
-                n7 = n14;
-                arg2[n5] = (int)(l2 -= (long)n15 & 0xFFFFFFFFL);
-                l2 >>= 32;
-                n9 = ++n5;
-            }
-        }
-    }
+   public static void spr_u2554__u233A_/* $VF was: spr╔⌺ */(int i, int j, int[] aint, int[] aint1, int[] aint2, int[] aint3) {
+      int k = j >>> 5;
+      int l = j & 31;
+      long i1 = 0L;
+      long j1 = 0L;
+      int k1;
+      if (l == 0) {
+         for (int k3 = k1 = k; k3 <= i; k3 = k1) {
+            i1 += aint[k1] & 4294967295L;
+            j1 += aint1[k1] & 4294967295L;
+            i1 -= aint2[k1 - k] & 4294967295L;
+            j1 -= aint3[k1 - k] & 4294967295L;
+            aint[k1] = (int)i1;
+            i1 >>= 32;
+            aint1[k1] = (int)j1;
+            k1++;
+            j1 >>= 32;
+         }
+      } else {
+         k1 = 0;
+         int l1 = 0;
+
+         int i2;
+         for (int j3 = i2 = k; j3 <= i; j3 = i2) {
+            int j2 = aint2[i2 - k];
+            int k2 = aint3[i2 - k];
+            int l2 = j2 << l | k1 >>> -l;
+            int i3 = k2 << l | l1 >>> -l;
+            k1 = j2;
+            l1 = k2;
+            i1 += aint[i2] & 4294967295L;
+            j1 += aint1[i2] & 4294967295L;
+            i1 -= l2 & 4294967295L;
+            j1 -= i3 & 4294967295L;
+            aint[i2] = (int)i1;
+            i1 >>= 32;
+            aint1[i2] = (int)j1;
+            i2++;
+            j1 >>= 32;
+         }
+      }
+   }
+
+   public static int spr_u2505__u233A_/* $VF was: spr┅⌺ */(int i, int[] aint) {
+      int j = i;
+      int k = aint[j] >> 31;
+      int l = j;
+
+      while (l > 0 && aint[j] == k) {
+         l = --j;
+      }
+
+      return j * 32 + 32 - spruaf.spr_u2444__u222C_/* $VF was: spr⑄∬ */(aint[j] ^ k);
+   }
+
+   public static void spr_u252A__u233A_/* $VF was: spr┪⌺ */(int i, int j, int[] aint, int[] aint1, int[] aint2) {
+      int k = j >>> 5;
+      int l = j & 31;
+      long i1 = 0L;
+      long j1 = 0L;
+      int k1;
+      if (l == 0) {
+         for (int j5 = k1 = k; j5 <= i; j5 = k1) {
+            long k4;
+            j1 = (k4 = j1 + (aint[k1] & 4294967295L)) - (aint2[k1 - k] & 4294967295L);
+            long i4;
+            i1 = (i4 = i1 + (aint2[k1] & 4294967295L)) - (aint1[k1 - k] & 4294967295L);
+            aint2[k1] = (int)i1;
+            i1 >>= 32;
+            j1 -= aint2[k1 - k] & 4294967295L;
+            aint[k1] = (int)j1;
+            k1++;
+            j1 >>= 32;
+         }
+      } else {
+         k1 = 0;
+         int l1 = 0;
+         int i2 = 0;
+
+         int j2;
+         for (int i5 = j2 = k; i5 <= i; i5 = j2) {
+            int k2;
+            int l2 = (k2 = aint2[j2 - k]) << l | k1 >>> -l;
+            k1 = k2;
+            long l4;
+            j1 = (l4 = j1 + (aint[j2] & 4294967295L)) - (l2 & 4294967295L);
+            int i3;
+            int j3 = (i3 = aint1[j2 - k]) << l | i2 >>> -l;
+            i2 = i3;
+            long j4;
+            i1 = (j4 = i1 + (aint2[j2] & 4294967295L)) - (j3 & 4294967295L);
+            aint2[j2] = (int)i1;
+            i1 >>= 32;
+            int k3;
+            int l3 = (k3 = aint2[j2 - k]) << l | l1 >>> -l;
+            l1 = k3;
+            j1 -= l3 & 4294967295L;
+            aint[j2] = (int)j1;
+            j2++;
+            j1 >>= 32;
+         }
+      }
+   }
 }
-

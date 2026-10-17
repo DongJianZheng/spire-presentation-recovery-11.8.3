@@ -1,29 +1,22 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprije;
-import com.spire.presentation.packages.sprixd;
-import com.spire.presentation.packages.sprksd;
-import com.spire.presentation.packages.sprkwd;
-import com.spire.presentation.packages.sprlqd;
 import java.security.Key;
 import javax.crypto.Mac;
 import javax.crypto.SecretKey;
 
-public class sprzpd
-extends sprkwd {
-    public sprzpd(SecretKey arg0) {
-        super(arg0);
-    }
+public class sprzpd extends sprkwd {
+   public sprzpd(SecretKey secretkey) {
+      super(secretkey);
+   }
 
-    @Override
-    public sprixd cfr_renamed_3244(sprije arg0, sprije arg1, byte[] arg2) throws sprlqd {
-        sprzpd sprzpd2 = this;
-        Key key = sprzpd2.cfr_renamed_4047(arg0, arg1, arg2);
-        Mac mac = sprzpd2.cfr_renamed_2.cfr_renamed_4043(key, arg1);
-        return new sprixd(new sprksd(this, arg1, key, mac));
-    }
+      public com.spire.presentation.packages.sprixd spr_u2584_(com.spire.presentation.packages.sprije arg0, com.spire.presentation.packages.sprije arg1, byte[] arg2) throws com.spire.presentation.packages.sprlqd {
+      java.security.Key recoveredValue0 = ((com.spire.presentation.packages.sprzpd)(this)).spr_u2541__u21A0_((com.spire.presentation.packages.sprije)(arg0), (com.spire.presentation.packages.sprije)(arg1), (byte[])(arg2));
+      java.security.Key recoveredValue1 = recoveredValue0;
+      com.spire.presentation.packages.sprzxd recoveredValue2 = ((com.spire.presentation.packages.sprkwd)(this)).spr_u203C_;
+      javax.crypto.Mac recoveredValue3 = ((com.spire.presentation.packages.sprzxd)(recoveredValue2)).spr_u233B__u21A0_((java.security.Key)(recoveredValue1), (com.spire.presentation.packages.sprije)(arg1));
+      javax.crypto.Mac recoveredValue4 = recoveredValue3;
+      com.spire.presentation.packages.sprixd recoveredValue8 = new com.spire.presentation.packages.sprixd((com.spire.presentation.packages.sprha)((new com.spire.presentation.packages.sprksd((com.spire.presentation.packages.sprzpd)(this), (com.spire.presentation.packages.sprije)(arg1), (java.security.Key)(recoveredValue1), (javax.crypto.Mac)(recoveredValue4)))));
+      return (com.spire.presentation.packages.sprixd)(recoveredValue8);
+   }
+
 }
-

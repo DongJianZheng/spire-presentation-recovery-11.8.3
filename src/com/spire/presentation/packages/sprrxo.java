@@ -1,25 +1,16 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprkro;
-import com.spire.presentation.packages.sprpap;
-import com.spire.presentation.packages.sprtea;
-
 @sprtea
-public class sprrxo
-extends sprkro {
-    private sprpap cfr_renamed_4;
+public class sprrxo extends sprkro {
+   private sprpap spr_u2031_;
 
-    @sprtea
-    public sprpap cfr_renamed_14120() {
-        return this.cfr_renamed_4;
-    }
+   @sprtea
+   public sprpap spr_u25A4__u250A_/* $VF was: spr▤┊ */() {
+      return this.spr_u2031_;
+   }
 
-    @sprtea
-    public void cfr_renamed_17603(sprpap arg0) {
-        this.cfr_renamed_4 = arg0;
-    }
+   @sprtea
+   public void spr_u2590__u2517_/* $VF was: spr▐┗ */(sprpap sprpap) {
+      this.spr_u2031_ = sprpap;
+   }
 }
-

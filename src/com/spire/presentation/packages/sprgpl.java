@@ -1,37 +1,33 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprak;
-import com.spire.presentation.packages.sprddm;
-import com.spire.presentation.packages.sprlem;
-import com.spire.presentation.packages.sproze;
-import com.spire.presentation.packages.spruol;
 import java.util.HashMap;
 import java.util.Map;
 
-public class sprgpl
-extends spruol {
-    public sprak cfr_renamed_3;
-    public sprak cfr_renamed_4;
+public class sprgpl extends spruol {
+   public sprak spr_u201D_;
+   public sprak spr_u2031_;
 
-    public void cfr_renamed_10823(sprak arg0) {
-        this.cfr_renamed_3 = arg0;
-    }
+   public void spr_u2507__u246B_/* $VF was: spr┇⑫ */(sprak sprak) {
+      this.spr_u201D_ = sprak;
+   }
 
-    public void cfr_renamed_10822(sprak arg0) {
-        this.cfr_renamed_4 = arg0;
-    }
+   public void spr_u232C__u246B_/* $VF was: spr⌬⑫ */(sprak sprak) {
+      this.spr_u2031_ = sprak;
+   }
 
-    public Map cfr_renamed_10657(sprlem arg0, sprddm arg1, sprddm arg2, byte[] arg3) {
-        HashMap<String, Object> hashMap = new HashMap<String, Object>();
-        sprlem sprlem2 = hashMap.put("contentType", arg0);
-        HashMap<String, Object> hashMap2 = hashMap;
-        hashMap.put("digestAlgID", arg1);
-        hashMap2.put("digest", sproze.cfr_renamed_158(arg3));
-        hashMap.put("macAlgID", arg2);
-        return hashMap2;
-    }
+      public java.util.Map spr_u25A7__u244A_(com.spire.presentation.packages.sprlem arg0, com.spire.presentation.packages.sprddm arg1, com.spire.presentation.packages.sprddm arg2, byte[] arg3) {
+      java.util.HashMap recoveredValue1 = new java.util.HashMap();
+      java.util.HashMap recoveredValue2 = recoveredValue1;
+      java.lang.String recoveredValue3 = "contentType";
+      java.lang.Object recoveredValue4 = ((java.util.Map)(recoveredValue1)).put((java.lang.Object)(recoveredValue3), (java.lang.Object)(arg0));
+      java.lang.String recoveredValue5 = "digestAlgID";
+      java.lang.Object recoveredValue6 = ((java.util.Map)(recoveredValue2)).put((java.lang.Object)(recoveredValue5), (java.lang.Object)(arg1));
+      java.lang.String recoveredValue7 = "digest";
+      byte[] recoveredValue8 = com.spire.presentation.packages.sproze.spr_u2592__u201D_((byte[])(arg3));
+      java.lang.Object recoveredValue9 = ((java.util.Map)(recoveredValue2)).put((java.lang.Object)(recoveredValue7), (java.lang.Object)(recoveredValue8));
+      java.lang.String recoveredValue10 = "macAlgID";
+      java.lang.Object recoveredValue11 = ((java.util.Map)(recoveredValue2)).put((java.lang.Object)(recoveredValue10), (java.lang.Object)(arg2));
+      return (java.util.Map)(recoveredValue2);
+   }
+
 }
-

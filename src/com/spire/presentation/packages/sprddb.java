@@ -1,556 +1,546 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
 public class sprddb {
-    public static final short[] cfr_renamed_2;
-    public static final short[] cfr_renamed_3;
-    public static final int cfr_renamed_4 = 255;
+   public static final short[] spr_u203C_ = new short[]{
+      1,
+      2,
+      4,
+      8,
+      16,
+      32,
+      64,
+      128,
+      77,
+      154,
+      121,
+      242,
+      169,
+      31,
+      62,
+      124,
+      248,
+      189,
+      55,
+      110,
+      220,
+      245,
+      167,
+      3,
+      6,
+      12,
+      24,
+      48,
+      96,
+      192,
+      205,
+      215,
+      227,
+      139,
+      91,
+      182,
+      33,
+      66,
+      132,
+      69,
+      138,
+      89,
+      178,
+      41,
+      82,
+      164,
+      5,
+      10,
+      20,
+      40,
+      80,
+      160,
+      13,
+      26,
+      52,
+      104,
+      208,
+      237,
+      151,
+      99,
+      198,
+      193,
+      207,
+      211,
+      235,
+      155,
+      123,
+      246,
+      161,
+      15,
+      30,
+      60,
+      120,
+      240,
+      173,
+      23,
+      46,
+      92,
+      184,
+      61,
+      122,
+      244,
+      165,
+      7,
+      14,
+      28,
+      56,
+      112,
+      224,
+      141,
+      87,
+      174,
+      17,
+      34,
+      68,
+      136,
+      93,
+      186,
+      57,
+      114,
+      228,
+      133,
+      71,
+      142,
+      81,
+      162,
+      9,
+      18,
+      36,
+      72,
+      144,
+      109,
+      218,
+      249,
+      191,
+      51,
+      102,
+      204,
+      213,
+      231,
+      131,
+      75,
+      150,
+      97,
+      194,
+      201,
+      223,
+      243,
+      171,
+      27,
+      54,
+      108,
+      216,
+      253,
+      183,
+      35,
+      70,
+      140,
+      85,
+      170,
+      25,
+      50,
+      100,
+      200,
+      221,
+      247,
+      163,
+      11,
+      22,
+      44,
+      88,
+      176,
+      45,
+      90,
+      180,
+      37,
+      74,
+      148,
+      101,
+      202,
+      217,
+      255,
+      179,
+      43,
+      86,
+      172,
+      21,
+      42,
+      84,
+      168,
+      29,
+      58,
+      116,
+      232,
+      157,
+      119,
+      238,
+      145,
+      111,
+      222,
+      241,
+      175,
+      19,
+      38,
+      76,
+      152,
+      125,
+      250,
+      185,
+      63,
+      126,
+      252,
+      181,
+      39,
+      78,
+      156,
+      117,
+      234,
+      153,
+      127,
+      254,
+      177,
+      47,
+      94,
+      188,
+      53,
+      106,
+      212,
+      229,
+      135,
+      67,
+      134,
+      65,
+      130,
+      73,
+      146,
+      105,
+      210,
+      233,
+      159,
+      115,
+      230,
+      129,
+      79,
+      158,
+      113,
+      226,
+      137,
+      95,
+      190,
+      49,
+      98,
+      196,
+      197,
+      199,
+      195,
+      203,
+      219,
+      251,
+      187,
+      59,
+      118,
+      236,
+      149,
+      103,
+      206,
+      209,
+      239,
+      147,
+      107,
+      214,
+      225,
+      143,
+      83,
+      166,
+      1
+   };
+   public static final short[] spr_u201D_;
+   public static final int spr_u2031_ = 255;
 
-    public static short cfr_renamed_1272(short arg0) {
-        return cfr_renamed_2[arg0];
-    }
+   public static short spr_u203B__u2042_/* $VF was: spr※⁂ */(short i) {
+      return spr_u203C_[i];
+   }
 
-    public static short cfr_renamed_1273(short arg0) {
-        if (arg0 == 0) {
-            return 0;
-        }
-        return cfr_renamed_2[255 - cfr_renamed_3[arg0]];
-    }
+   public static short spr_u233B__u2042_/* $VF was: spr⌻⁂ */(short i) {
+      return i == 0 ? 0 : spr_u203C_[255 - spr_u201D_[i]];
+   }
 
-    public static short cfr_renamed_1274(short arg0, short arg1) {
-        return (short)(arg0 ^ arg1);
-    }
+   public static short spr_u2585__u2046_/* $VF was: spr▅⁆ */(short i, short j) {
+      return (short)(i ^ j);
+   }
 
-    static {
-        short[] sArray = new short[256];
-        sArray[0] = 1;
-        sArray[1] = 2;
-        sArray[2] = 4;
-        sArray[3] = 8;
-        sArray[4] = 16;
-        sArray[5] = 32;
-        sArray[6] = 64;
-        sArray[7] = 128;
-        sArray[8] = 77;
-        sArray[9] = 154;
-        sArray[10] = 121;
-        sArray[11] = 242;
-        sArray[12] = 169;
-        sArray[13] = 31;
-        sArray[14] = 62;
-        sArray[15] = 124;
-        sArray[16] = 248;
-        sArray[17] = 189;
-        sArray[18] = 55;
-        sArray[19] = 110;
-        sArray[20] = 220;
-        sArray[21] = 245;
-        sArray[22] = 167;
-        sArray[23] = 3;
-        sArray[24] = 6;
-        sArray[25] = 12;
-        sArray[26] = 24;
-        sArray[27] = 48;
-        sArray[28] = 96;
-        sArray[29] = 192;
-        sArray[30] = 205;
-        sArray[31] = 215;
-        sArray[32] = 227;
-        sArray[33] = 139;
-        sArray[34] = 91;
-        sArray[35] = 182;
-        sArray[36] = 33;
-        sArray[37] = 66;
-        sArray[38] = 132;
-        sArray[39] = 69;
-        sArray[40] = 138;
-        sArray[41] = 89;
-        sArray[42] = 178;
-        sArray[43] = 41;
-        sArray[44] = 82;
-        sArray[45] = 164;
-        sArray[46] = 5;
-        sArray[47] = 10;
-        sArray[48] = 20;
-        sArray[49] = 40;
-        sArray[50] = 80;
-        sArray[51] = 160;
-        sArray[52] = 13;
-        sArray[53] = 26;
-        sArray[54] = 52;
-        sArray[55] = 104;
-        sArray[56] = 208;
-        sArray[57] = 237;
-        sArray[58] = 151;
-        sArray[59] = 99;
-        sArray[60] = 198;
-        sArray[61] = 193;
-        sArray[62] = 207;
-        sArray[63] = 211;
-        sArray[64] = 235;
-        sArray[65] = 155;
-        sArray[66] = 123;
-        sArray[67] = 246;
-        sArray[68] = 161;
-        sArray[69] = 15;
-        sArray[70] = 30;
-        sArray[71] = 60;
-        sArray[72] = 120;
-        sArray[73] = 240;
-        sArray[74] = 173;
-        sArray[75] = 23;
-        sArray[76] = 46;
-        sArray[77] = 92;
-        sArray[78] = 184;
-        sArray[79] = 61;
-        sArray[80] = 122;
-        sArray[81] = 244;
-        sArray[82] = 165;
-        sArray[83] = 7;
-        sArray[84] = 14;
-        sArray[85] = 28;
-        sArray[86] = 56;
-        sArray[87] = 112;
-        sArray[88] = 224;
-        sArray[89] = 141;
-        sArray[90] = 87;
-        sArray[91] = 174;
-        sArray[92] = 17;
-        sArray[93] = 34;
-        sArray[94] = 68;
-        sArray[95] = 136;
-        sArray[96] = 93;
-        sArray[97] = 186;
-        sArray[98] = 57;
-        sArray[99] = 114;
-        sArray[100] = 228;
-        sArray[101] = 133;
-        sArray[102] = 71;
-        sArray[103] = 142;
-        sArray[104] = 81;
-        sArray[105] = 162;
-        sArray[106] = 9;
-        sArray[107] = 18;
-        sArray[108] = 36;
-        sArray[109] = 72;
-        sArray[110] = 144;
-        sArray[111] = 109;
-        sArray[112] = 218;
-        sArray[113] = 249;
-        sArray[114] = 191;
-        sArray[115] = 51;
-        sArray[116] = 102;
-        sArray[117] = 204;
-        sArray[118] = 213;
-        sArray[119] = 231;
-        sArray[120] = 131;
-        sArray[121] = 75;
-        sArray[122] = 150;
-        sArray[123] = 97;
-        sArray[124] = 194;
-        sArray[125] = 201;
-        sArray[126] = 223;
-        sArray[127] = 243;
-        sArray[128] = 171;
-        sArray[129] = 27;
-        sArray[130] = 54;
-        sArray[131] = 108;
-        sArray[132] = 216;
-        sArray[133] = 253;
-        sArray[134] = 183;
-        sArray[135] = 35;
-        sArray[136] = 70;
-        sArray[137] = 140;
-        sArray[138] = 85;
-        sArray[139] = 170;
-        sArray[140] = 25;
-        sArray[141] = 50;
-        sArray[142] = 100;
-        sArray[143] = 200;
-        sArray[144] = 221;
-        sArray[145] = 247;
-        sArray[146] = 163;
-        sArray[147] = 11;
-        sArray[148] = 22;
-        sArray[149] = 44;
-        sArray[150] = 88;
-        sArray[151] = 176;
-        sArray[152] = 45;
-        sArray[153] = 90;
-        sArray[154] = 180;
-        sArray[155] = 37;
-        sArray[156] = 74;
-        sArray[157] = 148;
-        sArray[158] = 101;
-        sArray[159] = 202;
-        sArray[160] = 217;
-        sArray[161] = 255;
-        sArray[162] = 179;
-        sArray[163] = 43;
-        sArray[164] = 86;
-        sArray[165] = 172;
-        sArray[166] = 21;
-        sArray[167] = 42;
-        sArray[168] = 84;
-        sArray[169] = 168;
-        sArray[170] = 29;
-        sArray[171] = 58;
-        sArray[172] = 116;
-        sArray[173] = 232;
-        sArray[174] = 157;
-        sArray[175] = 119;
-        sArray[176] = 238;
-        sArray[177] = 145;
-        sArray[178] = 111;
-        sArray[179] = 222;
-        sArray[180] = 241;
-        sArray[181] = 175;
-        sArray[182] = 19;
-        sArray[183] = 38;
-        sArray[184] = 76;
-        sArray[185] = 152;
-        sArray[186] = 125;
-        sArray[187] = 250;
-        sArray[188] = 185;
-        sArray[189] = 63;
-        sArray[190] = 126;
-        sArray[191] = 252;
-        sArray[192] = 181;
-        sArray[193] = 39;
-        sArray[194] = 78;
-        sArray[195] = 156;
-        sArray[196] = 117;
-        sArray[197] = 234;
-        sArray[198] = 153;
-        sArray[199] = 127;
-        sArray[200] = 254;
-        sArray[201] = 177;
-        sArray[202] = 47;
-        sArray[203] = 94;
-        sArray[204] = 188;
-        sArray[205] = 53;
-        sArray[206] = 106;
-        sArray[207] = 212;
-        sArray[208] = 229;
-        sArray[209] = 135;
-        sArray[210] = 67;
-        sArray[211] = 134;
-        sArray[212] = 65;
-        sArray[213] = 130;
-        sArray[214] = 73;
-        sArray[215] = 146;
-        sArray[216] = 105;
-        sArray[217] = 210;
-        sArray[218] = 233;
-        sArray[219] = 159;
-        sArray[220] = 115;
-        sArray[221] = 230;
-        sArray[222] = 129;
-        sArray[223] = 79;
-        sArray[224] = 158;
-        sArray[225] = 113;
-        sArray[226] = 226;
-        sArray[227] = 137;
-        sArray[228] = 95;
-        sArray[229] = 190;
-        sArray[230] = 49;
-        sArray[231] = 98;
-        sArray[232] = 196;
-        sArray[233] = 197;
-        sArray[234] = 199;
-        sArray[235] = 195;
-        sArray[236] = 203;
-        sArray[237] = 219;
-        sArray[238] = 251;
-        sArray[239] = 187;
-        sArray[240] = 59;
-        sArray[241] = 118;
-        sArray[242] = 236;
-        sArray[243] = 149;
-        sArray[244] = 103;
-        sArray[245] = 206;
-        sArray[246] = 209;
-        sArray[247] = 239;
-        sArray[248] = 147;
-        sArray[249] = 107;
-        sArray[250] = 214;
-        sArray[251] = 225;
-        sArray[252] = 143;
-        sArray[253] = 83;
-        sArray[254] = 166;
-        sArray[255] = 1;
-        cfr_renamed_2 = sArray;
-        short[] sArray2 = new short[256];
-        sArray2[0] = 0;
-        sArray2[1] = 0;
-        sArray2[2] = 1;
-        sArray2[3] = 23;
-        sArray2[4] = 2;
-        sArray2[5] = 46;
-        sArray2[6] = 24;
-        sArray2[7] = 83;
-        sArray2[8] = 3;
-        sArray2[9] = 106;
-        sArray2[10] = 47;
-        sArray2[11] = 147;
-        sArray2[12] = 25;
-        sArray2[13] = 52;
-        sArray2[14] = 84;
-        sArray2[15] = 69;
-        sArray2[16] = 4;
-        sArray2[17] = 92;
-        sArray2[18] = 107;
-        sArray2[19] = 182;
-        sArray2[20] = 48;
-        sArray2[21] = 166;
-        sArray2[22] = 148;
-        sArray2[23] = 75;
-        sArray2[24] = 26;
-        sArray2[25] = 140;
-        sArray2[26] = 53;
-        sArray2[27] = 129;
-        sArray2[28] = 85;
-        sArray2[29] = 170;
-        sArray2[30] = 70;
-        sArray2[31] = 13;
-        sArray2[32] = 5;
-        sArray2[33] = 36;
-        sArray2[34] = 93;
-        sArray2[35] = 135;
-        sArray2[36] = 108;
-        sArray2[37] = 155;
-        sArray2[38] = 183;
-        sArray2[39] = 193;
-        sArray2[40] = 49;
-        sArray2[41] = 43;
-        sArray2[42] = 167;
-        sArray2[43] = 163;
-        sArray2[44] = 149;
-        sArray2[45] = 152;
-        sArray2[46] = 76;
-        sArray2[47] = 202;
-        sArray2[48] = 27;
-        sArray2[49] = 230;
-        sArray2[50] = 141;
-        sArray2[51] = 115;
-        sArray2[52] = 54;
-        sArray2[53] = 205;
-        sArray2[54] = 130;
-        sArray2[55] = 18;
-        sArray2[56] = 86;
-        sArray2[57] = 98;
-        sArray2[58] = 171;
-        sArray2[59] = 240;
-        sArray2[60] = 71;
-        sArray2[61] = 79;
-        sArray2[62] = 14;
-        sArray2[63] = 189;
-        sArray2[64] = 6;
-        sArray2[65] = 212;
-        sArray2[66] = 37;
-        sArray2[67] = 210;
-        sArray2[68] = 94;
-        sArray2[69] = 39;
-        sArray2[70] = 136;
-        sArray2[71] = 102;
-        sArray2[72] = 109;
-        sArray2[73] = 214;
-        sArray2[74] = 156;
-        sArray2[75] = 121;
-        sArray2[76] = 184;
-        sArray2[77] = 8;
-        sArray2[78] = 194;
-        sArray2[79] = 223;
-        sArray2[80] = 50;
-        sArray2[81] = 104;
-        sArray2[82] = 44;
-        sArray2[83] = 253;
-        sArray2[84] = 168;
-        sArray2[85] = 138;
-        sArray2[86] = 164;
-        sArray2[87] = 90;
-        sArray2[88] = 150;
-        sArray2[89] = 41;
-        sArray2[90] = 153;
-        sArray2[91] = 34;
-        sArray2[92] = 77;
-        sArray2[93] = 96;
-        sArray2[94] = 203;
-        sArray2[95] = 228;
-        sArray2[96] = 28;
-        sArray2[97] = 123;
-        sArray2[98] = 231;
-        sArray2[99] = 59;
-        sArray2[100] = 142;
-        sArray2[101] = 158;
-        sArray2[102] = 116;
-        sArray2[103] = 244;
-        sArray2[104] = 55;
-        sArray2[105] = 216;
-        sArray2[106] = 206;
-        sArray2[107] = 249;
-        sArray2[108] = 131;
-        sArray2[109] = 111;
-        sArray2[110] = 19;
-        sArray2[111] = 178;
-        sArray2[112] = 87;
-        sArray2[113] = 225;
-        sArray2[114] = 99;
-        sArray2[115] = 220;
-        sArray2[116] = 172;
-        sArray2[117] = 196;
-        sArray2[118] = 241;
-        sArray2[119] = 175;
-        sArray2[120] = 72;
-        sArray2[121] = 10;
-        sArray2[122] = 80;
-        sArray2[123] = 66;
-        sArray2[124] = 15;
-        sArray2[125] = 186;
-        sArray2[126] = 190;
-        sArray2[127] = 199;
-        sArray2[128] = 7;
-        sArray2[129] = 222;
-        sArray2[130] = 213;
-        sArray2[131] = 120;
-        sArray2[132] = 38;
-        sArray2[133] = 101;
-        sArray2[134] = 211;
-        sArray2[135] = 209;
-        sArray2[136] = 95;
-        sArray2[137] = 227;
-        sArray2[138] = 40;
-        sArray2[139] = 33;
-        sArray2[140] = 137;
-        sArray2[141] = 89;
-        sArray2[142] = 103;
-        sArray2[143] = 252;
-        sArray2[144] = 110;
-        sArray2[145] = 177;
-        sArray2[146] = 215;
-        sArray2[147] = 248;
-        sArray2[148] = 157;
-        sArray2[149] = 243;
-        sArray2[150] = 122;
-        sArray2[151] = 58;
-        sArray2[152] = 185;
-        sArray2[153] = 198;
-        sArray2[154] = 9;
-        sArray2[155] = 65;
-        sArray2[156] = 195;
-        sArray2[157] = 174;
-        sArray2[158] = 224;
-        sArray2[159] = 219;
-        sArray2[160] = 51;
-        sArray2[161] = 68;
-        sArray2[162] = 105;
-        sArray2[163] = 146;
-        sArray2[164] = 45;
-        sArray2[165] = 82;
-        sArray2[166] = 254;
-        sArray2[167] = 22;
-        sArray2[168] = 169;
-        sArray2[169] = 12;
-        sArray2[170] = 139;
-        sArray2[171] = 128;
-        sArray2[172] = 165;
-        sArray2[173] = 74;
-        sArray2[174] = 91;
-        sArray2[175] = 181;
-        sArray2[176] = 151;
-        sArray2[177] = 201;
-        sArray2[178] = 42;
-        sArray2[179] = 162;
-        sArray2[180] = 154;
-        sArray2[181] = 192;
-        sArray2[182] = 35;
-        sArray2[183] = 134;
-        sArray2[184] = 78;
-        sArray2[185] = 188;
-        sArray2[186] = 97;
-        sArray2[187] = 239;
-        sArray2[188] = 204;
-        sArray2[189] = 17;
-        sArray2[190] = 229;
-        sArray2[191] = 114;
-        sArray2[192] = 29;
-        sArray2[193] = 61;
-        sArray2[194] = 124;
-        sArray2[195] = 235;
-        sArray2[196] = 232;
-        sArray2[197] = 233;
-        sArray2[198] = 60;
-        sArray2[199] = 234;
-        sArray2[200] = 143;
-        sArray2[201] = 125;
-        sArray2[202] = 159;
-        sArray2[203] = 236;
-        sArray2[204] = 117;
-        sArray2[205] = 30;
-        sArray2[206] = 245;
-        sArray2[207] = 62;
-        sArray2[208] = 56;
-        sArray2[209] = 246;
-        sArray2[210] = 217;
-        sArray2[211] = 63;
-        sArray2[212] = 207;
-        sArray2[213] = 118;
-        sArray2[214] = 250;
-        sArray2[215] = 31;
-        sArray2[216] = 132;
-        sArray2[217] = 160;
-        sArray2[218] = 112;
-        sArray2[219] = 237;
-        sArray2[220] = 20;
-        sArray2[221] = 144;
-        sArray2[222] = 179;
-        sArray2[223] = 126;
-        sArray2[224] = 88;
-        sArray2[225] = 251;
-        sArray2[226] = 226;
-        sArray2[227] = 32;
-        sArray2[228] = 100;
-        sArray2[229] = 208;
-        sArray2[230] = 221;
-        sArray2[231] = 119;
-        sArray2[232] = 173;
-        sArray2[233] = 218;
-        sArray2[234] = 197;
-        sArray2[235] = 64;
-        sArray2[236] = 242;
-        sArray2[237] = 57;
-        sArray2[238] = 176;
-        sArray2[239] = 247;
-        sArray2[240] = 73;
-        sArray2[241] = 180;
-        sArray2[242] = 11;
-        sArray2[243] = 127;
-        sArray2[244] = 81;
-        sArray2[245] = 21;
-        sArray2[246] = 67;
-        sArray2[247] = 145;
-        sArray2[248] = 16;
-        sArray2[249] = 113;
-        sArray2[250] = 187;
-        sArray2[251] = 238;
-        sArray2[252] = 191;
-        sArray2[253] = 133;
-        sArray2[254] = 200;
-        sArray2[255] = 161;
-        cfr_renamed_3 = sArray2;
-    }
+   static {
+      short[] ashort = new short[256];
+      boolean flag = true;
+      ashort[0] = 0;
+      ashort[1] = 0;
+      ashort[2] = 1;
+      ashort[3] = 23;
+      ashort[4] = 2;
+      ashort[5] = 46;
+      ashort[6] = 24;
+      ashort[7] = 83;
+      ashort[8] = 3;
+      ashort[9] = 106;
+      ashort[10] = 47;
+      ashort[11] = 147;
+      ashort[12] = 25;
+      ashort[13] = 52;
+      ashort[14] = 84;
+      ashort[15] = 69;
+      ashort[16] = 4;
+      ashort[17] = 92;
+      ashort[18] = 107;
+      ashort[19] = 182;
+      ashort[20] = 48;
+      ashort[21] = 166;
+      ashort[22] = 148;
+      ashort[23] = 75;
+      ashort[24] = 26;
+      ashort[25] = 140;
+      ashort[26] = 53;
+      ashort[27] = 129;
+      ashort[28] = 85;
+      ashort[29] = 170;
+      ashort[30] = 70;
+      ashort[31] = 13;
+      ashort[32] = 5;
+      ashort[33] = 36;
+      ashort[34] = 93;
+      ashort[35] = 135;
+      ashort[36] = 108;
+      ashort[37] = 155;
+      ashort[38] = 183;
+      ashort[39] = 193;
+      ashort[40] = 49;
+      ashort[41] = 43;
+      ashort[42] = 167;
+      ashort[43] = 163;
+      ashort[44] = 149;
+      ashort[45] = 152;
+      ashort[46] = 76;
+      ashort[47] = 202;
+      ashort[48] = 27;
+      ashort[49] = 230;
+      ashort[50] = 141;
+      ashort[51] = 115;
+      ashort[52] = 54;
+      ashort[53] = 205;
+      ashort[54] = 130;
+      ashort[55] = 18;
+      ashort[56] = 86;
+      ashort[57] = 98;
+      ashort[58] = 171;
+      ashort[59] = 240;
+      ashort[60] = 71;
+      ashort[61] = 79;
+      ashort[62] = 14;
+      ashort[63] = 189;
+      ashort[64] = 6;
+      ashort[65] = 212;
+      ashort[66] = 37;
+      ashort[67] = 210;
+      ashort[68] = 94;
+      ashort[69] = 39;
+      ashort[70] = 136;
+      ashort[71] = 102;
+      ashort[72] = 109;
+      ashort[73] = 214;
+      ashort[74] = 156;
+      ashort[75] = 121;
+      ashort[76] = 184;
+      ashort[77] = 8;
+      ashort[78] = 194;
+      ashort[79] = 223;
+      ashort[80] = 50;
+      ashort[81] = 104;
+      ashort[82] = 44;
+      ashort[83] = 253;
+      ashort[84] = 168;
+      ashort[85] = 138;
+      ashort[86] = 164;
+      ashort[87] = 90;
+      ashort[88] = 150;
+      ashort[89] = 41;
+      ashort[90] = 153;
+      ashort[91] = 34;
+      ashort[92] = 77;
+      ashort[93] = 96;
+      ashort[94] = 203;
+      ashort[95] = 228;
+      ashort[96] = 28;
+      ashort[97] = 123;
+      ashort[98] = 231;
+      ashort[99] = 59;
+      ashort[100] = 142;
+      ashort[101] = 158;
+      ashort[102] = 116;
+      ashort[103] = 244;
+      ashort[104] = 55;
+      ashort[105] = 216;
+      ashort[106] = 206;
+      ashort[107] = 249;
+      ashort[108] = 131;
+      ashort[109] = 111;
+      ashort[110] = 19;
+      ashort[111] = 178;
+      ashort[112] = 87;
+      ashort[113] = 225;
+      ashort[114] = 99;
+      ashort[115] = 220;
+      ashort[116] = 172;
+      ashort[117] = 196;
+      ashort[118] = 241;
+      ashort[119] = 175;
+      ashort[120] = 72;
+      ashort[121] = 10;
+      ashort[122] = 80;
+      ashort[123] = 66;
+      ashort[124] = 15;
+      ashort[125] = 186;
+      ashort[126] = 190;
+      ashort[127] = 199;
+      ashort[128] = 7;
+      ashort[129] = 222;
+      ashort[130] = 213;
+      ashort[131] = 120;
+      ashort[132] = 38;
+      ashort[133] = 101;
+      ashort[134] = 211;
+      ashort[135] = 209;
+      ashort[136] = 95;
+      ashort[137] = 227;
+      ashort[138] = 40;
+      ashort[139] = 33;
+      ashort[140] = 137;
+      ashort[141] = 89;
+      ashort[142] = 103;
+      ashort[143] = 252;
+      ashort[144] = 110;
+      ashort[145] = 177;
+      ashort[146] = 215;
+      ashort[147] = 248;
+      ashort[148] = 157;
+      ashort[149] = 243;
+      ashort[150] = 122;
+      ashort[151] = 58;
+      ashort[152] = 185;
+      ashort[153] = 198;
+      ashort[154] = 9;
+      ashort[155] = 65;
+      ashort[156] = 195;
+      ashort[157] = 174;
+      ashort[158] = 224;
+      ashort[159] = 219;
+      ashort[160] = 51;
+      ashort[161] = 68;
+      ashort[162] = 105;
+      ashort[163] = 146;
+      ashort[164] = 45;
+      ashort[165] = 82;
+      ashort[166] = 254;
+      ashort[167] = 22;
+      ashort[168] = 169;
+      ashort[169] = 12;
+      ashort[170] = 139;
+      ashort[171] = 128;
+      ashort[172] = 165;
+      ashort[173] = 74;
+      ashort[174] = 91;
+      ashort[175] = 181;
+      ashort[176] = 151;
+      ashort[177] = 201;
+      ashort[178] = 42;
+      ashort[179] = 162;
+      ashort[180] = 154;
+      ashort[181] = 192;
+      ashort[182] = 35;
+      ashort[183] = 134;
+      ashort[184] = 78;
+      ashort[185] = 188;
+      ashort[186] = 97;
+      ashort[187] = 239;
+      ashort[188] = 204;
+      ashort[189] = 17;
+      ashort[190] = 229;
+      ashort[191] = 114;
+      ashort[192] = 29;
+      ashort[193] = 61;
+      ashort[194] = 124;
+      ashort[195] = 235;
+      ashort[196] = 232;
+      ashort[197] = 233;
+      ashort[198] = 60;
+      ashort[199] = 234;
+      ashort[200] = 143;
+      ashort[201] = 125;
+      ashort[202] = 159;
+      ashort[203] = 236;
+      ashort[204] = 117;
+      ashort[205] = 30;
+      ashort[206] = 245;
+      ashort[207] = 62;
+      ashort[208] = 56;
+      ashort[209] = 246;
+      ashort[210] = 217;
+      ashort[211] = 63;
+      ashort[212] = 207;
+      ashort[213] = 118;
+      ashort[214] = 250;
+      ashort[215] = 31;
+      ashort[216] = 132;
+      ashort[217] = 160;
+      ashort[218] = 112;
+      ashort[219] = 237;
+      ashort[220] = 20;
+      ashort[221] = 144;
+      ashort[222] = 179;
+      ashort[223] = 126;
+      ashort[224] = 88;
+      ashort[225] = 251;
+      ashort[226] = 226;
+      ashort[227] = 32;
+      ashort[228] = 100;
+      ashort[229] = 208;
+      ashort[230] = 221;
+      ashort[231] = 119;
+      ashort[232] = 173;
+      ashort[233] = 218;
+      ashort[234] = 197;
+      ashort[235] = 64;
+      ashort[236] = 242;
+      ashort[237] = 57;
+      ashort[238] = 176;
+      ashort[239] = 247;
+      ashort[240] = 73;
+      ashort[241] = 180;
+      ashort[242] = 11;
+      ashort[243] = 127;
+      ashort[244] = 81;
+      ashort[245] = 21;
+      ashort[246] = 67;
+      ashort[247] = 145;
+      ashort[248] = 16;
+      ashort[249] = 113;
+      ashort[250] = 187;
+      ashort[251] = 238;
+      ashort[252] = 191;
+      ashort[253] = 133;
+      ashort[254] = 200;
+      ashort[255] = 161;
+      spr_u201D_ = ashort;
+   }
 
-    public static short cfr_renamed_1275(short arg0, short arg1) {
-        if (arg0 == 0 || arg1 == 0) {
-            return 0;
-        }
-        return cfr_renamed_2[(cfr_renamed_3[arg0] + cfr_renamed_3[arg1]) % 255];
-    }
+   public static short spr_u2545__u2046_/* $VF was: spr╅⁆ */(short i, short j) {
+      return i != 0 && j != 0 ? spr_u203C_[(spr_u201D_[i] + spr_u201D_[j]) % 255] : 0;
+   }
 
-    public static short cfr_renamed_1276(short arg0) {
-        return cfr_renamed_3[arg0];
-    }
+   public static short spr_u233C__u2042_/* $VF was: spr⌼⁂ */(short i) {
+      return spr_u201D_[i];
+   }
 }
-

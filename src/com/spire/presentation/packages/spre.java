@@ -1,53 +1,20 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprdg;
-import com.spire.presentation.packages.sprdh;
-import com.spire.presentation.packages.sprji;
-import com.spire.presentation.packages.sprm;
-import com.spire.presentation.packages.sprtzd;
-import com.spire.presentation.packages.spryk;
 import java.util.Arrays;
 import java.util.HashSet;
 import java.util.Set;
 
 public interface spre {
-    public static final sprtzd cfr_renamed_93 = sprm.cfr_renamed_102;
-    public static final sprtzd cfr_renamed_86;
-    public static final sprtzd cfr_renamed_152;
-    public static final sprtzd cfr_renamed_112;
-    public static final sprtzd cfr_renamed_119;
-    public static final sprtzd cfr_renamed_91;
-    public static final sprtzd cfr_renamed_0;
-    public static final Set cfr_renamed_1;
-    public static final sprtzd cfr_renamed_2;
-    public static final sprtzd cfr_renamed_3;
-    public static final sprtzd cfr_renamed_4;
+   sprtzd spr_u00AE_ = sprm.spr_u2022_;
+   sprtzd spr_u00A9_ = sprdg.spr_u00B6_;
+   sprtzd spr_u2019_ = spryk.spr_u2018_;
+   sprtzd spr_u00B6_ = sprji.spr_u2023_;
+   sprtzd spr_u201C_ = sprdg.spr_u201C_;
+   sprtzd spr_u2018_ = sprdg.spr_u2122_;
+   sprtzd spr_u2020_ = sprdh.spr_u00A9_;
+   sprtzd spr_u203C_ = spryk.spr_u2030_;
+   sprtzd spr_u201D_ = sprdg.spr_uFE34_;
+   sprtzd spr_u2031_ = spryk.spr_u201D_;
 
-    static {
-        cfr_renamed_0 = sprdh.cfr_renamed_86;
-        cfr_renamed_3 = sprdg.spr\ufe34;
-        cfr_renamed_119 = sprdg.cfr_renamed_119;
-        cfr_renamed_86 = sprdg.cfr_renamed_112;
-        cfr_renamed_91 = sprdg.cfr_renamed_107;
-        cfr_renamed_2 = spryk.cfr_renamed_126;
-        cfr_renamed_152 = spryk.cfr_renamed_91;
-        cfr_renamed_4 = spryk.cfr_renamed_3;
-        cfr_renamed_112 = sprji.cfr_renamed_31;
-        sprtzd[] sprtzdArray = new sprtzd[10];
-        sprtzdArray[0] = cfr_renamed_112;
-        sprtzdArray[1] = cfr_renamed_93;
-        sprtzdArray[2] = cfr_renamed_0;
-        sprtzdArray[3] = cfr_renamed_3;
-        sprtzdArray[4] = cfr_renamed_119;
-        sprtzdArray[5] = cfr_renamed_86;
-        sprtzdArray[6] = cfr_renamed_91;
-        sprtzdArray[7] = cfr_renamed_2;
-        sprtzdArray[8] = cfr_renamed_152;
-        sprtzdArray[9] = cfr_renamed_4;
-        cfr_renamed_1 = new HashSet<sprtzd>(Arrays.asList(sprtzdArray));
-    }
+   Set spr_u2026_ = new HashSet<>(Arrays.asList(spr_u00B6_, spr_u00AE_, spr_u2020_, spr_u201D_, spr_u201C_, spr_u00A9_, spr_u2018_, spr_u203C_, spr_u2019_, spr_u2031_));
 }
-

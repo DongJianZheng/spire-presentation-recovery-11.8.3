@@ -1,23 +1,5 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprejf;
-import com.spire.presentation.packages.sprewi;
-import com.spire.presentation.packages.sprki;
-import com.spire.presentation.packages.sprmfaa;
-import com.spire.presentation.packages.sprnhg;
-import com.spire.presentation.packages.sproze;
-import com.spire.presentation.packages.sprqye;
-import com.spire.presentation.packages.sprsbi;
-import com.spire.presentation.packages.sprsgg;
-import com.spire.presentation.packages.sprtpk;
-import com.spire.presentation.packages.sprull;
-import com.spire.presentation.packages.spruof;
-import com.spire.presentation.packages.sprvhf;
-import com.spire.presentation.packages.sprybl;
-import com.spire.presentation.packages.spryy;
 import java.security.AlgorithmParameters;
 import java.security.InvalidAlgorithmParameterException;
 import java.security.InvalidKeyException;
@@ -34,225 +16,237 @@ import javax.crypto.ShortBufferException;
 import javax.crypto.spec.SecretKeySpec;
 import javax.security.auth.DestroyFailedException;
 
-public class sprmjf
-extends CipherSpi {
-    private AlgorithmParameters cfr_renamed_91;
-    private spruof cfr_renamed_0;
-    private sprsbi cfr_renamed_1;
-    private sprejf cfr_renamed_2;
-    private sprnhg cfr_renamed_3;
-    private final String cfr_renamed_4;
+public class sprmjf extends CipherSpi {
+   private AlgorithmParameters spr_u2018_;
+   private spruof spr_u2020_;
+   private sprsbi spr_u2026_;
+   private sprejf spr_u203C_;
+   private sprnhg spr_u201D_;
+   private final String spr_u2031_;
 
-    public sprmjf(String string) {
-        this.cfr_renamed_4 = string;
-    }
+   public sprmjf(String s) {
+      this.spr_u2031_ = s;
+   }
 
-    /*
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    @Override
-    public void engineInit(int arg0, Key arg1, AlgorithmParameters arg2, SecureRandom arg3) throws InvalidKeyException, InvalidAlgorithmParameterException {
-        sprmjf sprmjf2;
-        sprsbi sprsbi2 = null;
-        if (arg2 != null) {
-            try {
-                sprsbi2 = arg2.getParameterSpec(sprsbi.class);
-                sprmjf2 = this;
-            }
-            catch (Exception exception) {
-                throw new InvalidAlgorithmParameterException(new StringBuilder().insert(0, sprewi.cfr_renamed_9(">{3=):5{3~1\u007f}j<h<w8n8h}")).append(arg2.toString()).toString());
-            }
-        } else {
-            sprmjf2 = this;
-        }
-        sprmjf2.engineInit(arg0, arg1, sprsbi2, arg3);
-    }
+   @Override
+   public void engineInit(int i, Key key, AlgorithmParameters algorithmparameters, SecureRandom securerandom) throws InvalidKeyException, InvalidAlgorithmParameterException {
+      AlgorithmParameterSpec algorithmparameterspec = null;
+      sprmjf sprmjf;
+      if (algorithmparameters != null) {
+         try {
+            algorithmparameterspec = algorithmparameters.getParameterSpec(sprsbi.class);
+         } catch (Exception exception) {
+            throw new InvalidAlgorithmParameterException(
+               new StringBuilder()
+                  .insert(0, sprewi.spr_u2156__u201C_/* $VF was: spr⅖“ */(">{3=):5{3~1\u007f}j<h<w8n8h}"))
+                  .append(algorithmparameters.toString())
+                  .toString()
+            );
+         }
 
-    @Override
-    public int engineGetKeySize(Key arg0) {
-        return 2048;
-    }
+         sprmjf = this;
+      } else {
+         sprmjf = this;
+      }
 
-    @Override
-    public void engineSetPadding(String arg0) throws NoSuchPaddingException {
-        throw new NoSuchPaddingException(new StringBuilder().insert(0, sprmfaa.cfr_renamed_9("@ptuy\u007fw1")).append(arg0).append(sprewi.cfr_renamed_9(":(t6t2m3")).toString());
-    }
+      sprmjf.engineInit(i, key, algorithmparameterspec, securerandom);
+   }
 
-    /*
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    @Override
-    public void engineInit(int arg0, Key arg1, SecureRandom arg2) throws InvalidKeyException {
-        try {
-            this.engineInit(arg0, arg1, (AlgorithmParameterSpec)null, arg2);
-            return;
-        }
-        catch (InvalidAlgorithmParameterException invalidAlgorithmParameterException) {
-            throw sprvhf.cfr_renamed_5213(invalidAlgorithmParameterException.getMessage(), invalidAlgorithmParameterException);
-        }
-    }
+   @Override
+   public int engineGetKeySize(Key key) {
+      return 2048;
+   }
 
-    /*
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    @Override
-    public Key engineUnwrap(byte[] arg0, String arg1, int arg2) throws InvalidKeyException, NoSuchAlgorithmException {
-        if (arg2 != 3) {
-            throw new InvalidKeyException(sprmfaa.cfr_renamed_9("~~}i1CTSCUEOZUH0bea`~beuu"));
-        }
-        try {
-            sprsgg sprsgg2;
-            sprsgg sprsgg3 = sprsgg2 = new sprsgg(this.cfr_renamed_0.cfr_renamed_5650());
-            byte[] byArray = sprsgg3.cfr_renamed_5685(sproze.cfr_renamed_533(arg0, 0, sprsgg3.cfr_renamed_5687()));
-            spryy spryy2 = sprqye.cfr_renamed_5665(this.cfr_renamed_1.cfr_renamed_5666());
-            sprtpk sprtpk2 = new sprtpk(byArray);
-            sproze.cfr_renamed_3408(byArray);
-            spryy2.cfr_renamed_5535(false, sprtpk2);
-            byte[] byArray2 = sproze.cfr_renamed_533(arg0, sprsgg2.cfr_renamed_5687(), arg0.length);
-            SecretKeySpec secretKeySpec = new SecretKeySpec(spryy2.cfr_renamed_1579(byArray2, 0, byArray2.length), arg1);
-            sproze.cfr_renamed_3408(sprtpk2.cfr_renamed_1521());
-            return secretKeySpec;
-        }
-        catch (IllegalArgumentException illegalArgumentException) {
-            throw new NoSuchAlgorithmException(new StringBuilder().insert(0, sprewi.cfr_renamed_9("o3{?v8:)u}\u007f%n/{>n}Q\tI}i8y/\u007f) }")).append(illegalArgumentException.getMessage()).toString());
-        }
-        catch (sprull sprull2) {
-            throw new InvalidKeyException(new StringBuilder().insert(0, sprmfaa.cfr_renamed_9("e\u007fqs|t0e\u007f1uidcqrd1[EC1ctscue*1")).append(sprull2.getMessage()).toString());
-        }
-    }
+   @Override
+   public void engineSetPadding(String s) throws NoSuchPaddingException {
+      throw new NoSuchPaddingException(
+         new StringBuilder()
+            .insert(0, sprmfaa.spr_u2156__u201C_/* $VF was: spr⅖“ */("@ptuy\u007fw1"))
+            .append(s)
+            .append(sprewi.spr_u2156__u201C_/* $VF was: spr⅖“ */(":(t6t2m3"))
+            .toString()
+      );
+   }
 
-    @Override
-    public byte[] engineUpdate(byte[] arg0, int arg1, int arg2) {
-        throw new IllegalStateException(sprewi.cfr_renamed_9("T2n}i(j-u/n8~}s3:<:*h<j-s3}}w2~8"));
-    }
+   @Override
+   public void engineInit(int i, Key key, SecureRandom securerandom) throws InvalidKeyException {
+      try {
+         this.engineInit(i, key, (AlgorithmParameterSpec)null, securerandom);
+      } catch (InvalidAlgorithmParameterException invalidalgorithmparameterexception) {
+         throw sprvhf.spr_u250C__u222C_/* $VF was: spr┌∬ */(invalidalgorithmparameterexception.getMessage(), invalidalgorithmparameterexception);
+      }
+   }
 
-    @Override
-    public int engineDoFinal(byte[] arg0, int arg1, int arg2, byte[] arg3, int arg4) throws ShortBufferException, IllegalBlockSizeException, BadPaddingException {
-        throw new IllegalStateException(sprmfaa.cfr_renamed_9("^~d1cd`a\u007fcdtt1y\u007f0p0fbp`ay\u007fw1}~tt"));
-    }
+   @Override
+   public Key engineUnwrap(byte[] abyte, String s, int i) throws InvalidKeyException, NoSuchAlgorithmException {
+      if (i != 3) {
+         throw new InvalidKeyException(sprmfaa.spr_u2156__u201C_/* $VF was: spr⅖“ */("~~}i1CTSCUEOZUH0bea`~beuu"));
+      }
 
-    @Override
-    public int engineGetOutputSize(int arg0) {
-        return -1;
-    }
+      try {
+         sprsgg sprsgg = new sprsgg(this.spr_u2020_.spr_u322D__u20DF__u222E_/* $VF was: spr㈭⃟∮ */());
+         byte[] abyte1 = sprsgg.spr_u00AC__u00AC_/* $VF was: spr¬¬ */(sproze.spr_u25A7__u201D_/* $VF was: spr▧” */(abyte, 0, sprsgg.spr_u3028__uFEFF__u2014_/* $VF was: spr〨﻿— */()));
+         spryy spryy = sprqye.spr_u224C__u222F_/* $VF was: spr≌∯ */(this.spr_u2026_.spr_u2593__u233C_/* $VF was: spr▓⌼ */());
+         sprtpk sprtpk = new sprtpk(abyte1);
+         sproze.spr_u2579__uFE3C_/* $VF was: spr╹︼ */(abyte1);
+         spryy.spr_u25A8__uFEFF__u2014_/* $VF was: spr▨﻿— */(false, sprtpk);
+         byte[] abyte2 = sproze.spr_u25A7__u201D_/* $VF was: spr▧” */(abyte, sprsgg.spr_u3028__uFEFF__u2014_/* $VF was: spr〨﻿— */(), abyte.length);
+         SecretKeySpec secretkeyspec = new SecretKeySpec(spryy.spr_u2242__uFEFF__u2014_/* $VF was: spr≂﻿— */(abyte2, 0, abyte2.length), s);
+         sproze.spr_u2579__uFE3C_/* $VF was: spr╹︼ */(sprtpk.spr_u2447_/* $VF was: spr⑇ */());
+         return secretkeyspec;
+      } catch (IllegalArgumentException illegalargumentexception) {
+         throw new NoSuchAlgorithmException(
+            new StringBuilder()
+               .insert(0, sprewi.spr_u2156__u201C_/* $VF was: spr⅖“ */("o3{?v8:)u}\u007f%n/{>n}Q\tI}i8y/\u007f) }"))
+               .append(illegalargumentexception.getMessage())
+               .toString()
+         );
+      } catch (sprull sprull) {
+         throw new InvalidKeyException(
+            new StringBuilder().insert(0, sprmfaa.spr_u2156__u201C_/* $VF was: spr⅖“ */("e\u007fqs|t0e\u007f1uidcqrd1[EC1ctscue*1")).append(sprull.getMessage()).toString()
+         );
+      }
+   }
 
-    @Override
-    public int engineGetBlockSize() {
-        return 0;
-    }
+   @Override
+   public byte[] engineUpdate(byte[] abyte, int i, int j) {
+      throw new IllegalStateException(sprewi.spr_u2156__u201C_/* $VF was: spr⅖“ */("T2n}i(j-u/n8~}s3:<:*h<j-s3}}w2~8"));
+   }
 
-    @Override
-    public void engineInit(int arg0, Key arg1, AlgorithmParameterSpec arg2, SecureRandom arg3) throws InvalidKeyException, InvalidAlgorithmParameterException {
-        int n;
-        if (arg2 == null) {
-            n = arg0;
-            sprmjf sprmjf2 = this;
-            sprmjf2.cfr_renamed_1 = new sprsbi(sprewi.cfr_renamed_9("\u001c_\u000e7\u0016M\r"));
-        } else {
-            if (!(arg2 instanceof sprsbi)) {
-                throw new InvalidAlgorithmParameterException(new StringBuilder().insert(0, this.cfr_renamed_4).append(sprmfaa.cfr_renamed_9("1sp~1\u007f\u007f|h0psruad1[ECAqcq|ueucCaur")).toString());
-            }
-            this.cfr_renamed_1 = (sprsbi)arg2;
-            n = arg0;
-        }
-        if (n == 3) {
-            if (arg1 instanceof sprejf) {
-                this.cfr_renamed_2 = (sprejf)arg1;
-                this.cfr_renamed_3 = new sprnhg(sprybl.cfr_renamed_5688(arg3));
-                return;
-            }
-            throw new InvalidKeyException(new StringBuilder().insert(0, sprewi.cfr_renamed_9("\u0012t1c}{}")).append(this.cfr_renamed_4).append(sprmfaa.cfr_renamed_9("0aes|xs1{ti1sp~1rt0dctt1v~b1gcqa`x~v")).toString());
-        }
-        if (arg0 == 4) {
-            if (arg1 instanceof spruof) {
-                this.cfr_renamed_0 = (spruof)arg1;
-                return;
-            }
-            throw new InvalidKeyException(new StringBuilder().insert(0, sprewi.cfr_renamed_9("\u0012t1c}{}")).append(this.cfr_renamed_4).append(sprmfaa.cfr_renamed_9("1`cygqeu1{ti1sp~1rt0dctt1v~b1e\u007fgcqa`x~v")).toString());
-        }
-        throw new InvalidParameterException(sprewi.cfr_renamed_9("\u001es-r8h}u3v$:+{1s9:;u/:*h<j-s3}ro3m/{-j4t:"));
-    }
+   @Override
+   public int engineDoFinal(byte[] abyte, int i, int j, byte[] abyte1, int k) throws ShortBufferException, IllegalBlockSizeException, BadPaddingException {
+      throw new IllegalStateException(sprmfaa.spr_u2156__u201C_/* $VF was: spr⅖“ */("^~d1cd`a\u007fcdtt1y\u007f0p0fbp`ay\u007fw1}~tt"));
+   }
 
-    @Override
-    public byte[] engineDoFinal(byte[] arg0, int arg1, int arg2) throws IllegalBlockSizeException, BadPaddingException {
-        throw new IllegalStateException(sprmfaa.cfr_renamed_9("^~d1cd`a\u007fcdtt1y\u007f0p0fbp`ay\u007fw1}~tt"));
-    }
+   @Override
+   public int engineGetOutputSize(int i) {
+      return -1;
+   }
 
-    /*
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    @Override
-    public byte[] engineWrap(Key arg0) throws IllegalBlockSizeException, InvalidKeyException {
-        if (arg0.getEncoded() == null) {
-            throw new InvalidKeyException(sprewi.cfr_renamed_9("\u001e{3t2n}m/{-:6\u007f$6}t(v1:8t>u9s3}s"));
-        }
-        try {
-            sprmjf sprmjf2 = this;
-            sprki sprki2 = sprmjf2.cfr_renamed_3.cfr_renamed_5686(sprmjf2.cfr_renamed_2.cfr_renamed_5650());
-            spryy spryy2 = sprqye.cfr_renamed_5665(sprmjf2.cfr_renamed_1.cfr_renamed_5666());
-            sprtpk sprtpk2 = new sprtpk(sprki2.cfr_renamed_3880());
-            sprki sprki3 = sprki2;
-            spryy2.cfr_renamed_5535(true, sprtpk2);
-            byte[] byArray = sprki3.cfr_renamed_5684();
-            sprki3.destroy();
-            byte[] byArray2 = arg0.getEncoded();
-            byte[] byArray3 = sproze.cfr_renamed_543(byArray, spryy2.cfr_renamed_1575(byArray2, 0, byArray2.length));
-            sproze.cfr_renamed_3408(byArray2);
-            return byArray3;
-        }
-        catch (IllegalArgumentException illegalArgumentException) {
-            throw new IllegalBlockSizeException(new StringBuilder().insert(0, sprmfaa.cfr_renamed_9("d~pr}u1d~0vu\u007fucqeu1[EC1ctscue*1")).append(illegalArgumentException.getMessage()).toString());
-        }
-        catch (DestroyFailedException destroyFailedException) {
-            throw new IllegalBlockSizeException(new StringBuilder().insert(0, sprewi.cfr_renamed_9("o3{?v8:)u}~8i)h2c}s3n8h4w}l<v(\u007f. }")).append(destroyFailedException.getMessage()).toString());
-        }
-    }
+   @Override
+   public int engineGetBlockSize() {
+      return 0;
+   }
 
-    /*
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    @Override
-    public AlgorithmParameters engineGetParameters() {
-        sprmjf sprmjf2;
-        if (this.cfr_renamed_91 != null) {
-            sprmjf2 = this;
-            return sprmjf2.cfr_renamed_91;
-        }
-        try {
-            sprmjf sprmjf3 = this;
-            sprmjf3.cfr_renamed_91 = AlgorithmParameters.getInstance(sprmjf3.cfr_renamed_4, "BCPQC");
-            sprmjf3.cfr_renamed_91.init(this.cfr_renamed_1);
-            sprmjf2 = this;
-            return sprmjf2.cfr_renamed_91;
-        }
-        catch (Exception exception) {
-            throw sprvhf.cfr_renamed_5211(exception.toString(), exception);
-        }
-    }
+   @Override
+   public void engineInit(int i, Key key, AlgorithmParameterSpec algorithmparameterspec, SecureRandom securerandom) throws InvalidKeyException, InvalidAlgorithmParameterException {
+      int j;
+      if (algorithmparameterspec == null) {
+         j = i;
+         this.spr_u2026_ = new sprsbi(sprewi.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u001c_\u000e7\u0016M\r"));
+      } else {
+         if (!(algorithmparameterspec instanceof sprsbi)) {
+            throw new InvalidAlgorithmParameterException(
+               new StringBuilder().insert(0, this.spr_u2031_).append(sprmfaa.spr_u2156__u201C_/* $VF was: spr⅖“ */("1sp~1\u007f\u007f|h0psruad1[ECAqcq|ueucCaur")).toString()
+            );
+         }
 
-    @Override
-    public void engineSetMode(String arg0) throws NoSuchAlgorithmException {
-        throw new NoSuchAlgorithmException(new StringBuilder().insert(0, sprmfaa.cfr_renamed_9("Sp~\u007f\u007fe0bea`~be0|\u007fuu1")).append(arg0).toString());
-    }
+         this.spr_u2026_ = (sprsbi)algorithmparameterspec;
+         j = i;
+      }
 
-    @Override
-    public int engineUpdate(byte[] arg0, int arg1, int arg2, byte[] arg3, int arg4) throws ShortBufferException {
-        throw new IllegalStateException(sprewi.cfr_renamed_9("T2n}i(j-u/n8~}s3:<:*h<j-s3}}w2~8"));
-    }
+      if (j == 3) {
+         if (key instanceof sprejf) {
+            this.spr_u203C_ = (sprejf)key;
+            this.spr_u201D_ = new sprnhg(sprybl.spr_u2554__u244A_/* $VF was: spr╔⑊ */(securerandom));
+         } else {
+            throw new InvalidKeyException(
+               new StringBuilder()
+                  .insert(0, sprewi.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u0012t1c}{}"))
+                  .append(this.spr_u2031_)
+                  .append(sprmfaa.spr_u2156__u201C_/* $VF was: spr⅖“ */("0aes|xs1{ti1sp~1rt0dctt1v~b1gcqa`x~v"))
+                  .toString()
+            );
+         }
+      } else if (i == 4) {
+         if (key instanceof spruof) {
+            this.spr_u2020_ = (spruof)key;
+         } else {
+            throw new InvalidKeyException(
+               new StringBuilder()
+                  .insert(0, sprewi.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u0012t1c}{}"))
+                  .append(this.spr_u2031_)
+                  .append(sprmfaa.spr_u2156__u201C_/* $VF was: spr⅖“ */("1`cygqeu1{ti1sp~1rt0dctt1v~b1e\u007fgcqa`x~v"))
+                  .toString()
+            );
+         }
+      } else {
+         throw new InvalidParameterException(sprewi.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u001es-r8h}u3v$:+{1s9:;u/:*h<j-s3}ro3m/{-j4t:"));
+      }
+   }
 
-    @Override
-    public byte[] engineGetIV() {
-        return null;
-    }
+   @Override
+   public byte[] engineDoFinal(byte[] abyte, int i, int j) throws IllegalBlockSizeException, BadPaddingException {
+      throw new IllegalStateException(sprmfaa.spr_u2156__u201C_/* $VF was: spr⅖“ */("^~d1cd`a\u007fcdtt1y\u007f0p0fbp`ay\u007fw1}~tt"));
+   }
+
+   @Override
+   public byte[] engineWrap(Key key) throws IllegalBlockSizeException, InvalidKeyException {
+      if (key.getEncoded() == null) {
+         throw new InvalidKeyException(sprewi.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u001e{3t2n}m/{-:6\u007f$6}t(v1:8t>u9s3}s"));
+      }
+
+      try {
+         sprki sprki = this.spr_u201D_.spr_u2247__u00AC_/* $VF was: spr≇¬ */(this.spr_u203C_.spr_u322D__u20DF__u222E_/* $VF was: spr㈭⃟∮ */());
+         spryy spryy = sprqye.spr_u224C__u222F_/* $VF was: spr≌∯ */(this.spr_u2026_.spr_u2593__u233C_/* $VF was: spr▓⌼ */());
+         sprtpk sprtpk = new sprtpk(sprki.spr_u2519__u2013_/* $VF was: spr┙– */());
+         spryy.spr_u25A8__uFEFF__u2014_/* $VF was: spr▨﻿— */(true, sprtpk);
+         byte[] abyte = sprki.spr_u2525__u2013_/* $VF was: spr┥– */();
+         sprki.destroy();
+         byte[] abyte1 = key.getEncoded();
+         byte[] abyte2 = sproze.spr_u2339__u2021_/* $VF was: spr⌹‡ */(abyte, spryy.spr_u252E__uFEFF__u2014_/* $VF was: spr┮﻿— */(abyte1, 0, abyte1.length));
+         sproze.spr_u2579__uFE3C_/* $VF was: spr╹︼ */(abyte1);
+         return abyte2;
+      } catch (IllegalArgumentException illegalargumentexception) {
+         throw new IllegalBlockSizeException(
+            new StringBuilder()
+               .insert(0, sprmfaa.spr_u2156__u201C_/* $VF was: spr⅖“ */("d~pr}u1d~0vu\u007fucqeu1[EC1ctscue*1"))
+               .append(illegalargumentexception.getMessage())
+               .toString()
+         );
+      } catch (DestroyFailedException destroyfailedexception) {
+         throw new IllegalBlockSizeException(
+            new StringBuilder()
+               .insert(0, sprewi.spr_u2156__u201C_/* $VF was: spr⅖“ */("o3{?v8:)u}~8i)h2c}s3n8h4w}l<v(\u007f. }"))
+               .append(destroyfailedexception.getMessage())
+               .toString()
+         );
+      }
+   }
+
+   @Override
+   public AlgorithmParameters engineGetParameters() {
+      sprmjf sprmjf;
+      if (this.spr_u2018_ == null) {
+         try {
+            this.spr_u2018_ = AlgorithmParameters.getInstance(this.spr_u2031_, "BCPQC");
+            this.spr_u2018_.init(this.spr_u2026_);
+         } catch (Exception exception) {
+            throw sprvhf.spr_u2530__u222C_/* $VF was: spr┰∬ */(exception.toString(), exception);
+         }
+
+         sprmjf = this;
+      } else {
+         sprmjf = this;
+      }
+
+      return sprmjf.spr_u2018_;
+   }
+
+   @Override
+   public void engineSetMode(String s) throws NoSuchAlgorithmException {
+      throw new NoSuchAlgorithmException(
+         new StringBuilder().insert(0, sprmfaa.spr_u2156__u201C_/* $VF was: spr⅖“ */("Sp~\u007f\u007fe0bea`~be0|\u007fuu1")).append(s).toString()
+      );
+   }
+
+   @Override
+   public int engineUpdate(byte[] abyte, int i, int j, byte[] abyte1, int k) throws ShortBufferException {
+      throw new IllegalStateException(sprewi.spr_u2156__u201C_/* $VF was: spr⅖“ */("T2n}i(j-u/n8~}s3:<:*h<j-s3}}w2~8"));
+   }
+
+   @Override
+   public byte[] engineGetIV() {
+      return null;
+   }
 }
-

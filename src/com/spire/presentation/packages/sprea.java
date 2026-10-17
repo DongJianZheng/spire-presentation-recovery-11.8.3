@@ -1,12 +1,7 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprpva;
 import java.io.IOException;
 
 public interface sprea {
-    public Object cfr_renamed_489(sprpva var1) throws IOException;
+   Object spr_u2527_/* $VF was: spr┧ */(sprpva sprpva) throws IOException;
 }
-

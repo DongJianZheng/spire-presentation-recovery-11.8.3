@@ -1,39 +1,28 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprbtl;
-import com.spire.presentation.packages.sprdxn;
-import com.spire.presentation.packages.sprixl;
-import com.spire.presentation.packages.sprjj;
-import com.spire.presentation.packages.sprmrl;
-import com.spire.presentation.packages.sprnvl;
-import com.spire.presentation.packages.sprtpl;
-
 public class sprkql {
-    private final sprmrl cfr_renamed_4;
+   private final sprmrl spr_u2031_;
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprkql(sprjj sprjj2) {
-        void arg0;
-        sprkql sprkql2 = this;
-        sprkql2.cfr_renamed_4 = new sprmrl((sprjj)arg0);
-    }
+   public sprkql(sprjj sprjj) {
+      this.spr_u2031_ = new sprmrl(sprjj);
+   }
 
-    public sprbtl cfr_renamed_10947(String arg0, int arg1, sprtpl arg2) throws sprixl {
-        if (arg1 < 0 || arg1 > 3) {
-            throw new sprixl(new StringBuilder().insert(0, sprdxn.cfr_renamed_9("<N\"N&W'\u0000*E;T F C(T,\u0000<S(G,\u001ai")).append(arg1).toString());
-        }
-        sprnvl sprnvl2 = this.cfr_renamed_4.cfr_renamed_10946(arg0);
-        byte[] byArray = new byte[]{(byte)arg1, 0, 0};
-        return new sprbtl(sprnvl2.cfr_renamed_10944(), byArray, arg2);
-    }
+   public sprbtl spr_u2022__u2500_/* $VF was: spr•─ */(String s, int i, sprtpl sprtpl) throws sprixl {
+      if (i >= 0 && i <= 3) {
+         sprnvl sprnvl = this.spr_u2031_.spr_u2500__u2476_/* $VF was: spr─⑶ */(s);
+         byte[] abyte1 = new byte[3];
+         boolean flag = true;
+         byte[] abyte = abyte1;
+         abyte[0] = (byte)i;
+         abyte[1] = 0;
+         abyte[2] = 0;
+         return new sprbtl(sprnvl.spr_u2019__u2500_/* $VF was: spr’─ */(), abyte, sprtpl);
+      } else {
+         throw new sprixl(new StringBuilder().insert(0, sprdxn.spr_u2156__u201C_/* $VF was: spr⅖“ */("<N\"N&W'\u0000*E;T F C(T,\u0000<S(G,\u001ai")).append(i).toString());
+      }
+   }
 
-    public sprbtl cfr_renamed_10948(String arg0, sprtpl arg1) throws sprixl {
-        return this.cfr_renamed_10947(arg0, 3, arg1);
-    }
+   public sprbtl spr_u2546__u2476_/* $VF was: spr╆⑶ */(String s, sprtpl sprtpl) throws sprixl {
+      return this.spr_u2022__u2500_/* $VF was: spr•─ */(s, 3, sprtpl);
+   }
 }
-

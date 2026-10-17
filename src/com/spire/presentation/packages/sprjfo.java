@@ -1,53 +1,42 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprfdf;
-import com.spire.presentation.packages.sprphja;
-
 public class sprjfo {
-    private int cfr_renamed_1;
-    private int cfr_renamed_2;
-    private int cfr_renamed_3;
-    private int cfr_renamed_4;
+   private int spr_u2026_;
+   private int spr_u203C_;
+   private int spr_u201D_;
+   private int spr_u2031_;
 
-    public int cfr_renamed_16125() {
-        return this.cfr_renamed_1;
-    }
+   public int spr_u2023__u2515_/* $VF was: spr‣┕ */() {
+      return this.spr_u2026_;
+   }
 
-    public int cfr_renamed_16126() {
-        return this.cfr_renamed_2;
-    }
+   public int spr_u2586__u2518_/* $VF was: spr▆┘ */() {
+      return this.spr_u203C_;
+   }
 
-    public int cfr_renamed_16127() {
-        return this.cfr_renamed_4;
-    }
+   public int spr_u2553__u2515_/* $VF was: spr╓┕ */() {
+      return this.spr_u2031_;
+   }
 
-    public sprphja cfr_renamed_16128(sprphja arg0) {
-        if (this.cfr_renamed_16125() == 0 || this.cfr_renamed_16126() == 0) {
-            throw new IllegalStateException(sprfdf.cfr_renamed_9("\u001aL%C?K7\u0002 A2N6\u0002%C?W6Q}"));
-        }
-        return new sprphja(arg0.cfr_renamed_1942() * (float)this.cfr_renamed_16129() / (float)this.cfr_renamed_16126(), arg0.cfr_renamed_1452() * (float)this.cfr_renamed_16127() / (float)this.cfr_renamed_16125());
-    }
+   public sprphja spr_uFE3C__u2515_/* $VF was: spr︼┕ */(sprphja sprphja) {
+      if (this.spr_u2023__u2515_/* $VF was: spr‣┕ */() != 0 && this.spr_u2586__u2518_/* $VF was: spr▆┘ */() != 0) {
+         return new sprphja(
+            sprphja.spr_u222B__u00AC_/* $VF was: spr∫¬ */() * this.spr_u2506__u2518_/* $VF was: spr┆┘ */() / this.spr_u2586__u2518_/* $VF was: spr▆┘ */(),
+            sprphja.spr_u2525__uFEFF__u2014_/* $VF was: spr┥﻿— */() * this.spr_u2553__u2515_/* $VF was: spr╓┕ */() / this.spr_u2023__u2515_/* $VF was: spr‣┕ */()
+         );
+      } else {
+         throw new IllegalStateException(sprfdf.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u001aL%C?K7\u0002 A2N6\u0002%C?W6Q}"));
+      }
+   }
 
-    public int cfr_renamed_16129() {
-        return this.cfr_renamed_3;
-    }
+   public int spr_u2506__u2518_/* $VF was: spr┆┘ */() {
+      return this.spr_u201D_;
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprjfo(int n, int n2, int n3, int n4) {
-        void arg2;
-        void arg1;
-        void arg0;
-        sprjfo sprjfo2 = this;
-        sprjfo sprjfo3 = this;
-        sprjfo3.cfr_renamed_1 = arg0;
-        sprjfo3.cfr_renamed_4 = arg1;
-        sprjfo2.cfr_renamed_2 = arg2;
-        sprjfo2.cfr_renamed_3 = n4;
-    }
+   public sprjfo(int i, int j, int k, int l) {
+      this.spr_u2026_ = i;
+      this.spr_u2031_ = j;
+      this.spr_u203C_ = k;
+      this.spr_u201D_ = l;
+   }
 }
-

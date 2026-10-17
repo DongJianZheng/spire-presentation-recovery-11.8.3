@@ -1,160 +1,147 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprngf;
-import com.spire.presentation.packages.sprnze;
-import com.spire.presentation.packages.sproaf;
-import com.spire.presentation.packages.spryye;
 import java.io.ByteArrayInputStream;
 import java.io.ByteArrayOutputStream;
 import java.io.IOException;
 import java.io.InputStream;
 import java.io.OutputStream;
 import java.util.ArrayList;
-import java.util.Collection;
 import java.util.Iterator;
 import java.util.List;
 
-public class sprdaf
-extends spryye {
-    private List<sprnze> cfr_renamed_3;
-    private sprngf cfr_renamed_4;
+public class sprdaf extends spryye {
+   private List<sprnze> spr_u201D_;
+   private sprngf spr_u2031_;
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprdaf(byte[] byArray, sproaf sproaf2) throws IOException {
-        this(new ByteArrayInputStream((byte[])arg0), (sproaf)arg1);
-        void arg1;
-        void arg0;
-    }
+   public sprdaf(byte[] abyte, sproaf sproaf) throws IOException {
+      this(new ByteArrayInputStream(abyte), sproaf);
+   }
 
-    public void cfr_renamed_1309(OutputStream arg0) throws IOException {
-        arg0.write(this.cfr_renamed_91());
-    }
+   public void spr_u215C__u2020_/* $VF was: spr⅜† */(OutputStream outputstream) throws IOException {
+      outputstream.write(this.spr_u2018_/* $VF was: spr‘ */());
+   }
 
-    public byte[] cfr_renamed_91() throws IOException {
-        int n;
-        ByteArrayOutputStream byteArrayOutputStream = new ByteArrayOutputStream();
-        int n2 = n = 0;
-        while (n2 < this.cfr_renamed_3.size()) {
-            this.cfr_renamed_3.get(n).cfr_renamed_1310(byteArrayOutputStream, n != 0);
-            n2 = ++n;
-        }
-        ByteArrayOutputStream byteArrayOutputStream2 = byteArrayOutputStream;
-        byteArrayOutputStream2.write(this.cfr_renamed_4.cfr_renamed_91());
-        return byteArrayOutputStream2.toByteArray();
-    }
+   public byte[] spr_u2018_/* $VF was: spr‘ */() throws IOException {
+      ByteArrayOutputStream bytearrayoutputstream = new ByteArrayOutputStream();
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprdaf(List<sprnze> list, sprngf sprngf2) {
-        super(true);
-        void arg0;
-        sprdaf sprdaf2 = this;
-        this.cfr_renamed_3 = new ArrayList<sprnze>((Collection<sprnze>)arg0);
-        this.cfr_renamed_4 = sprngf2;
-    }
+      int i;
+      for (int j = i = 0; j < this.spr_u201D_.size(); j = ++i) {
+         this.spr_u201D_.get(i).spr_u2103__u2046_/* $VF was: spr℃⁆ */(bytearrayoutputstream, i != 0);
+      }
 
-    public sprnze cfr_renamed_1313(int arg0) {
-        return this.cfr_renamed_3.get(arg0);
-    }
+      bytearrayoutputstream.write(this.spr_u2031_.spr_u2018_/* $VF was: spr‘ */());
+      return bytearrayoutputstream.toByteArray();
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprdaf(InputStream inputStream, sproaf sproaf2) throws IOException {
-        super(true);
-        void arg0;
-        void arg1;
-        int n;
-        sprdaf sprdaf2 = this;
-        sprdaf2.cfr_renamed_3 = new ArrayList<sprnze>();
-        int n2 = n = 0;
-        while (n2 <= arg1.cfr_renamed_119) {
-            this.cfr_renamed_5608(new sprnze((InputStream)arg0, (sproaf)arg1, n != 0));
-            n2 = ++n;
-        }
-        this.cfr_renamed_4 = new sprngf((InputStream)arg0, arg1.cfr_renamed_1312());
-    }
+   public sprdaf(List<sprnze> list, sprngf sprngf) {
+      super(true);
+      this.spr_u201D_ = new ArrayList<>(list);
+      this.spr_u2031_ = sprngf;
+   }
 
-    public boolean equals(Object arg0) {
-        int n;
-        sprdaf sprdaf2;
-        boolean bl;
-        if (this == arg0) {
-            return true;
-        }
-        if (arg0 == null) {
+   public sprnze spr_u2030__u2042_/* $VF was: spr‰⁂ */(int i) {
+      return this.spr_u201D_.get(i);
+   }
+
+   public sprdaf(InputStream inputstream, sproaf sproaf) throws IOException {
+      super(true);
+      int j = 0;
+      this.spr_u201D_ = new ArrayList<>();
+
+      for (int i = 0; j <= sproaf.spr_u201C_; j = i) {
+         sprnze sprnze = new sprnze(inputstream, sproaf, i != 0);
+         i++;
+         this.spr_u2022__u222E_/* $VF was: spr•∮ */(sprnze);
+      }
+
+      this.spr_u2031_ = new sprngf(inputstream, sproaf.spr_u2594__u2046_/* $VF was: spr▔⁆ */());
+   }
+
+   @Override
+   public boolean equals(Object object) {
+      if (this == object) {
+         return true;
+      }
+
+      if (object == null) {
+         return false;
+      }
+
+      if (this.getClass() != object.getClass()) {
+         return false;
+      }
+
+      sprdaf sprdafx = (sprdaf)object;
+      boolean flag;
+      sprdaf sprdafx__local76_14 = sprdafx;
+      if (this.spr_u201D_ == null) {
+         flag = true;
+      } else {
+         flag = false;
+      }
+
+      if (flag != (sprdafx__local76_14.spr_u201D_ == null)) {
+         return false;
+      }
+
+      if (this.spr_u201D_ == null) {
+         return true;
+      }
+
+      if (this.spr_u201D_.size() != sprdafx__local76_14.spr_u201D_.size()) {
+         return false;
+      }
+
+      int i;
+      for (int j = i = 0; j < this.spr_u201D_.size(); j = ++i) {
+         sprnze sprnzex = this.spr_u201D_.get(i);
+         sprnze sprnzex__local100_17 = sprdafx__local76_14.spr_u201D_.get(i);
+         if (!sprnzex__local100_17.spr_u2031_.equals(sprnzex__local100_17.spr_u2031_)) {
             return false;
-        }
-        if (this.getClass() != arg0.getClass()) {
-            return false;
-        }
-        sprdaf sprdaf3 = (sprdaf)arg0;
-        if (this.cfr_renamed_3 == null) {
-            bl = true;
-            sprdaf2 = sprdaf3;
-        } else {
-            bl = false;
-            sprdaf2 = sprdaf3;
-        }
-        if (bl != (sprdaf2.cfr_renamed_3 == null)) {
-            return false;
-        }
-        if (this.cfr_renamed_3 == null) {
-            return true;
-        }
-        if (this.cfr_renamed_3.size() != sprdaf3.cfr_renamed_3.size()) {
-            return false;
-        }
-        int n2 = n = 0;
-        while (n2 < this.cfr_renamed_3.size()) {
-            sprnze sprnze2 = this.cfr_renamed_3.get(n);
-            sprnze sprnze3 = sprdaf3.cfr_renamed_3.get(n);
-            if (!sprnze2.cfr_renamed_4.equals(sprnze3.cfr_renamed_4)) {
-                return false;
-            }
-            if (!sprnze2.cfr_renamed_3.equals(sprnze3.cfr_renamed_3)) {
-                return false;
-            }
-            if (n != 0 && !sprnze2.cfr_renamed_1.equals(sprnze3.cfr_renamed_1)) {
-                return false;
-            }
-            if (!sprnze2.cfr_renamed_2.equals(sprnze3.cfr_renamed_2)) {
-                return false;
-            }
-            n2 = ++n;
-        }
-        return true;
-    }
+         }
 
-    public sprngf cfr_renamed_1157() {
-        return this.cfr_renamed_4;
-    }
+         if (!sprnzex__local100_17.spr_u201D_.equals(sprnzex__local100_17.spr_u201D_)) {
+            return false;
+         }
 
-    private /* synthetic */ void cfr_renamed_5608(sprnze arg0) {
-        this.cfr_renamed_3.add(arg0);
-    }
+         if (i != 0 && !sprnzex__local100_17.spr_u2026_.equals(sprnzex__local100_17.spr_u2026_)) {
+            return false;
+         }
 
-    public int hashCode() {
-        Iterator<sprnze> iterator;
-        int n = 1;
-        n = 31 * n;
-        if (this.cfr_renamed_3 == null) {
-            return n;
-        }
-        n += ((Object)this.cfr_renamed_3).hashCode();
-        Iterator<sprnze> iterator2 = iterator = this.cfr_renamed_3.iterator();
-        while (iterator2.hasNext()) {
-            sprnze sprnze2 = iterator.next();
-            n += sprnze2.hashCode();
-            iterator2 = iterator;
-        }
-        return n;
-    }
+         if (!sprnzex__local100_17.spr_u203C_.equals(sprnzex__local100_17.spr_u203C_)) {
+            return false;
+         }
+      }
+
+      return true;
+   }
+
+   public sprngf spr_u2157_/* $VF was: spr⅗ */() {
+      return this.spr_u2031_;
+   }
+
+   @Override
+   public int hashCode() {
+      int i = 1;
+      i = 31 * i;
+      if (this.spr_u201D_ == null) {
+         return i;
+      }
+
+      i += this.spr_u201D_.hashCode();
+
+      Iterator iterator;
+      for (Iterator iterator1 = iterator = this.spr_u201D_.iterator(); iterator1.hasNext(); iterator1 = iterator) {
+         sprnze sprnze = (sprnze)iterator.next();
+         i += sprnze.hashCode();
+      }
+
+      return i;
+   }
+
+   private void spr_u2022__u222E_(com.spire.presentation.packages.sprnze arg0) {
+      java.util.List recoveredValue0 = this.spr_u201D_;
+      boolean recoveredValue1 = ((java.util.List)(recoveredValue0)).add((java.lang.Object)(arg0));
+      return;
+   }
 }
-

@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "rows": [
+    {
+      "side": "original",
+      "exit": 0,
+      "stdout": "PDF=/Users/lifengyuan/Documents/ai/spire-pptx/recovery-work/analysis/final-launcher-r3652/original/output.pdf bytes=88906\nHTML=/Users/lifengyuan/Documents/ai/spire-pptx/recovery-work/analysis/final-launcher-r3652/original/output.html bytes=63356\n",
+      "stderr": ""
+    },
+    {
+      "side": "source",
+      "exit": 0,
+      "stdout": "PDF=/Users/lifengyuan/Documents/ai/spire-pptx/recovery-work/analysis/final-launcher-r3652/source/output.pdf bytes=88683\nHTML=/Users/lifengyuan/Documents/ai/spire-pptx/recovery-work/analysis/final-launcher-r3652/source/output.html bytes=63356\n",
+      "stderr": ""
+    }
+  ],
+  "htmlBytesEqual": true,
+  "scope": "ActualdocumentedJDK-onlyPptxSourceConvert launcher;freshcompile;richPPTX constructor/load thenPDFandHTML sequentially;sourceclasspath onlycanonicalJAR;no externalbusiness fallback"
+}

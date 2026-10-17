@@ -1,176 +1,150 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprpxe;
-
 public class spruxf {
-    public static int cfr_renamed_6526(int arg0) {
-        return arg0 & 0xFF;
-    }
+   public static int spr_u258A__u2243_/* $VF was: spr▊≃ */(int i) {
+      return i & 0xFF;
+   }
 
-    public static void cfr_renamed_6527(long[] arg0, int[] arg1) {
-        int n;
-        int n2 = n = 0;
-        while (n2 != arg1.length) {
-            long[] lArray = arg0;
-            arg0[n / 2] = (long)arg1[n] & 0xFFFFFFFFL;
-            int n3 = n / 2;
-            long l = lArray[n3] | (long)arg1[n + 1] << 32;
-            lArray[n3] = l;
-            n2 = n += 2;
-        }
-    }
+   public static void spr_u224C__u224B_/* $VF was: spr≌≋ */(long[] along, int[] aint) {
+      byte b0;
+      for (byte b1 = b0 = 0; b1 != aint.length; b1 = b0) {
+         along[b0 / 2] = aint[b0] & 4294967295L;
+         int i = b0 / 2;
+         long j = along[b0 / 2] | (long)aint[b0 + 1] << 32;
+         b0 += 2;
+         along[i] = j;
+      }
+   }
 
-    public static void cfr_renamed_6528(int[] arg0, int arg1, int[] arg2, int arg3, int arg4) {
-        System.arraycopy(arg0, arg1, arg2, arg3, arg4 / 2);
-    }
+   public static void spr_u252A__u224B_/* $VF was: spr┪≋ */(int[] aint, int i, int[] aint1, int j, int k) {
+      System.arraycopy(aint, i, aint1, j, k / 2);
+   }
 
-    public static void cfr_renamed_6529(long[] arg0, int arg1, long[] arg2, int arg3, int arg4, int arg5) {
-        long l = Long.MAX_VALUE;
-        int n = 0;
-        if (arg1 < arg3) {
-            int n2;
-            if (arg1 % 64 != 0) {
-                n = 64 - arg1 % 64;
-            }
-            System.arraycopy(arg2, 0, arg0, 0, arg4);
-            int n3 = n2 = 0;
-            while (n3 < n) {
-                int n4 = arg5 - 1;
-                long l2 = arg0[n4] & l >> n2;
-                arg0[n4] = l2;
-                n3 = ++n2;
-            }
-        } else {
-            System.arraycopy(arg2, 0, arg0, 0, (arg3 + 7) / 8);
-        }
-    }
+   public static void spr_u2524__u224B_/* $VF was: spr┤≋ */(long[] along, int i, long[] along1, int j, int k, int l) {
+      long i1 = Long.MAX_VALUE;
+      int j1 = 0;
+      if (i < j) {
+         if (i % 64 != 0) {
+            j1 = 64 - i % 64;
+         }
 
-    public static void cfr_renamed_6530(int[] arg0, long[] arg1) {
-        int n;
-        int n2 = n = 0;
-        while (n2 != arg1.length) {
-            arg0[2 * n] = (int)arg1[n];
-            int n3 = 2 * n + 1;
-            int n4 = (int)(arg1[n] >> 32);
-            arg0[n3] = n4;
-            n2 = ++n;
-        }
-    }
+         System.arraycopy(along1, 0, along, 0, k);
 
-    public static void cfr_renamed_6531(byte[] arg0, long[] arg1) {
-        int n;
-        int n2 = arg0.length / 8;
-        int n3 = n = 0;
-        while (n3 != n2) {
-            sprpxe.cfr_renamed_444(arg1[n], arg0, n++ * 8);
-            n3 = n;
-        }
-        if (arg0.length % 8 != 0) {
-            n = n2 * 8;
-            int n4 = 0;
-            int n5 = n;
-            while (n5 < arg0.length) {
-                int n6 = n++;
-                long l = arg1[n2] >>> n4 * 8;
-                ++n4;
-                arg0[n6] = (byte)l;
-                n5 = n;
-            }
-        }
-    }
+         int k1;
+         for (int l1 = k1 = 0; l1 < j1; l1 = k1) {
+            int i2 = l - 1;
+            long j2 = along[l - 1] & i1 >> k1;
+            k1++;
+            along[i2] = j2;
+         }
+      } else {
+         System.arraycopy(along1, 0, along, 0, (j + 7) / 8);
+      }
+   }
 
-    public static int cfr_renamed_6532(int arg0) {
-        return arg0 & 0xFFFF;
-    }
+   public static void spr_u21A0__u224B_/* $VF was: spr↠≋ */(int[] aint, long[] along) {
+      int i;
+      for (int j = i = 0; j != along.length; j = i) {
+         aint[2 * i] = (int)along[i];
+         int k = 2 * i + 1;
+         int l = (int)(along[i] >> 32);
+         i++;
+         aint[k] = l;
+      }
+   }
 
-    public static void cfr_renamed_6533(long[] arg0, int[] arg1) {
-        int n;
-        int n2 = n = 0;
-        while (n2 != arg1.length) {
-            long[] lArray = arg0;
-            long[] lArray2 = arg0;
-            int n3 = n;
-            long[] lArray3 = arg0;
-            arg0[n / 4] = (long)arg1[n] & 0xFFFFL;
-            int n4 = n3 / 4;
-            lArray3[n4] = lArray3[n4] | (long)arg1[n + 1] << 16;
-            int n5 = n3 / 4;
-            lArray[n5] = lArray[n5] | (long)arg1[n + 2] << 32;
-            int n6 = n / 4;
-            long l = lArray2[n6] | (long)arg1[n + 3] << 48;
-            lArray2[n6] = l;
-            n2 = n += 4;
-        }
-    }
+   public static void spr_u257C__u224B_/* $VF was: spr╼≋ */(byte[] abyte, long[] along) {
+      int i = abyte.length / 8;
 
-    /*
-     * WARNING - void declaration
-     */
-    public static void cfr_renamed_6534(int[] nArray, long l, int n) {
-        void arg1;
-        void arg2;
-        int[] arg0;
-        int[] nArray2 = arg0;
-        int[] nArray3 = arg0;
-        void v2 = arg2;
-        int[] nArray4 = arg0;
-        void v4 = arg2 + false;
-        arg0[v4] = arg0[v4] ^ (int)arg1 & 0xFFFF;
-        void v5 = v2 + true;
-        nArray4[v5] = nArray4[v5] ^ (int)(arg1 >>> 16) & 0xFFFF;
-        void v6 = v2 + 2;
-        nArray2[v6] = nArray2[v6] ^ (int)(arg1 >>> 32) & 0xFFFF;
-        int n2 = n + 3;
-        nArray3[n2] = nArray3[n2] ^ (int)(arg1 >>> 48) & 0xFFFF;
-    }
+      int j;
+      for (int j1 = j = 0; j1 != i; j1 = j) {
+         sprpxe.spr_u233E__u2021_/* $VF was: spr⌾‡ */(along[j], abyte, j++ * 8);
+      }
 
-    public static long cfr_renamed_6535(long arg0, long arg1) {
-        return (1L << (int)(arg0 % arg1)) - 1L;
-    }
+      if (abyte.length % 8 != 0) {
+         j = i * 8;
+         int k = 0;
 
-    public static void cfr_renamed_6536(long[] arg0, byte[] arg1) {
-        int n;
-        byte[] byArray = arg1;
-        if (arg1.length % 8 != 0) {
-            byArray = new byte[(arg1.length + 7) / 8 * 8];
-            System.arraycopy(arg1, 0, byArray, 0, arg1.length);
-        }
-        int n2 = 0;
-        int n3 = n = 0;
-        while (n3 < arg0.length) {
-            long l = sprpxe.cfr_renamed_443(byArray, n2);
-            n2 += 8;
-            arg0[n] = l;
-            n3 = ++n;
-        }
-    }
+         for (int l = j; l < abyte.length; l = j) {
+            int k1 = j++;
+            long i1 = along[i] >>> k * 8;
+            k++;
+            abyte[k1] = (byte)i1;
+         }
+      }
+   }
 
-    public static void cfr_renamed_6537(int[] arg0, byte[] arg1) {
-        int n;
-        byte[] byArray = arg1;
-        if (arg1.length % 2 != 0) {
-            byArray = new byte[(arg1.length + 1) / 2 * 2];
-            System.arraycopy(arg1, 0, byArray, 0, arg1.length);
-        }
-        int n2 = 0;
-        int n3 = n = 0;
-        while (n3 < arg0.length) {
-            int n4 = sprpxe.cfr_renamed_5180(byArray, n2) & 0xFFFF;
-            n2 += 2;
-            arg0[n] = n4;
-            n3 = ++n;
-        }
-    }
+   public static int spr_u2155__u2243_/* $VF was: spr⅕≃ */(int i) {
+      return i & 65535;
+   }
 
-    public static int cfr_renamed_6538(int arg0) {
-        return (arg0 + 63) / 64;
-    }
+   public static void spr_uFE3B__u224B_/* $VF was: spr︻≋ */(long[] along, int[] aint) {
+      byte b0;
+      for (byte b1 = b0 = 0; b1 != aint.length; b1 = b0) {
+         along[b0 / 4] = aint[b0] & 65535L;
+         along[b0 / 4] = along[b0 / 4] | (long)aint[b0 + 1] << 16;
+         along[b0 / 4] = along[b0 / 4] | (long)aint[b0 + 2] << 32;
+         int i = b0 / 4;
+         long j = along[b0 / 4] | (long)aint[b0 + 3] << 48;
+         b0 += 4;
+         along[i] = j;
+      }
+   }
 
-    public static int cfr_renamed_6539(int arg0) {
-        return (arg0 + 7) / 8;
-    }
+   public static void spr_u2589__u2243_/* $VF was: spr▉≃ */(int[] aint, long i, int j) {
+      aint[j + 0] = aint[j + 0] ^ (int)i & 65535;
+      aint[j + 1] = aint[j + 1] ^ (int)(i >>> 16) & 65535;
+      aint[j + 2] = aint[j + 2] ^ (int)(i >>> 32) & 65535;
+      aint[j + 3] = aint[j + 3] ^ (int)(i >>> 48) & 65535;
+   }
+
+   public static long spr_u2046__u224B_/* $VF was: spr⁆≋ */(long i, long j) {
+      return (1L << (int)(i % j)) - 1L;
+   }
+
+   public static void spr_u25D1__u224B_/* $VF was: spr◑≋ */(long[] along, byte[] abyte) {
+      byte[] abyte1 = abyte;
+      if (abyte.length % 8 != 0) {
+         byte[] abyte2 = new byte[(abyte.length + 7) / 8 * 8];
+         boolean flag = true;
+         abyte1 = abyte2;
+         System.arraycopy(abyte, 0, abyte1, 0, abyte.length);
+      }
+
+      byte b0 = 0;
+
+      int i;
+      for (int j = i = 0; j < along.length; j = ++i) {
+         long k = sprpxe.spr_u253E__u201D_/* $VF was: spr┾” */(abyte1, b0);
+         b0 += 8;
+         along[i] = k;
+      }
+   }
+
+   public static void spr_u253A__u224B_/* $VF was: spr┺≋ */(int[] aint, byte[] abyte) {
+      byte[] abyte1 = abyte;
+      if (abyte.length % 2 != 0) {
+         byte[] abyte2 = new byte[(abyte.length + 1) / 2 * 2];
+         boolean flag = true;
+         abyte1 = abyte2;
+         System.arraycopy(abyte, 0, abyte1, 0, abyte.length);
+      }
+
+      byte b0 = 0;
+
+      int i;
+      for (int j = i = 0; j < aint.length; j = ++i) {
+         int k = sprpxe.spr_u253B__u222C_/* $VF was: spr┻∬ */(abyte1, b0) & '\uffff';
+         b0 += 2;
+         aint[i] = k;
+      }
+   }
+
+   public static int spr_u2591__u224B_/* $VF was: spr░≋ */(int i) {
+      return (i + 63) / 64;
+   }
+
+   public static int spr_u251C__u224B_/* $VF was: spr├≋ */(int i) {
+      return (i + 7) / 8;
+   }
 }
-

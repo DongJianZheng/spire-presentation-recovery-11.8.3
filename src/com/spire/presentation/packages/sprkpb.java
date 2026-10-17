@@ -1,10 +1,5 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprbvca;
-import com.spire.presentation.packages.sprckz;
 import java.security.cert.PolicyNode;
 import java.util.ArrayList;
 import java.util.HashSet;
@@ -12,144 +7,134 @@ import java.util.Iterator;
 import java.util.List;
 import java.util.Set;
 
-public class sprkpb
-implements PolicyNode {
-    public Set cfr_renamed_119;
-    public Set cfr_renamed_91;
-    public String cfr_renamed_0;
-    public boolean cfr_renamed_1;
-    public int cfr_renamed_2;
-    public List cfr_renamed_3;
-    public PolicyNode cfr_renamed_4;
+public class sprkpb implements PolicyNode {
+   public Set spr_u201C_;
+   public Set spr_u2018_;
+   public String spr_u2020_;
+   public boolean spr_u2026_;
+   public int spr_u203C_;
+   public List spr_u201D_;
+   public PolicyNode spr_u2031_;
 
-    public Object clone() {
-        return this.cfr_renamed_461();
-    }
+   @Override
+   public Object clone() {
+      return this.spr_u2030__uFEFF__u2014_/* $VF was: spr‰﻿— */();
+   }
 
-    public Iterator getChildren() {
-        return this.cfr_renamed_3.iterator();
-    }
+   @Override
+   public Iterator getChildren() {
+      return this.spr_u201D_.iterator();
+   }
 
-    public void cfr_renamed_335(sprkpb arg0) {
-        this.cfr_renamed_3.add(arg0);
-        arg0.cfr_renamed_2222(this);
-    }
+   public void spr_u253C__u2030_/* $VF was: spr┼‰ */(sprkpb sprkpb) {
+      this.spr_u201D_.add(sprkpb);
+      sprkpb.spr_u251E__u2030_/* $VF was: spr┞‰ */(this);
+   }
 
-    @Override
-    public PolicyNode getParent() {
-        return this.cfr_renamed_4;
-    }
+   @Override
+   public PolicyNode getParent() {
+      return this.spr_u2031_;
+   }
 
-    public boolean cfr_renamed_336() {
-        return !this.cfr_renamed_3.isEmpty();
-    }
+   public boolean spr_u224B__u2030_/* $VF was: spr≋‰ */() {
+      return !this.spr_u201D_.isEmpty();
+   }
 
-    public void cfr_renamed_338(boolean arg0) {
-        this.cfr_renamed_1 = arg0;
-    }
+   public void spr_u251E__u2031_/* $VF was: spr┞‱ */(boolean i) {
+      this.spr_u2026_ = (boolean)i;
+   }
 
-    @Override
-    public boolean isCritical() {
-        return this.cfr_renamed_1;
-    }
+   @Override
+   public boolean isCritical() {
+      return this.spr_u2026_;
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprkpb(List list, int n, Set set, PolicyNode policyNode, Set set2, String string, boolean bl) {
-        void arg5;
-        void arg4;
-        void arg3;
-        void arg2;
-        void arg1;
-        void arg0;
-        sprkpb sprkpb2 = this;
-        sprkpb sprkpb3 = this;
-        sprkpb sprkpb4 = this;
-        this.cfr_renamed_3 = arg0;
-        sprkpb4.cfr_renamed_2 = arg1;
-        sprkpb4.cfr_renamed_119 = arg2;
-        sprkpb3.cfr_renamed_4 = arg3;
-        sprkpb3.cfr_renamed_91 = arg4;
-        sprkpb2.cfr_renamed_0 = arg5;
-        sprkpb2.cfr_renamed_1 = bl;
-    }
+   public sprkpb(List list, int i, Set set, PolicyNode policynode, Set set1, String s, boolean j) {
+      this.spr_u201D_ = list;
+      this.spr_u203C_ = i;
+      this.spr_u201C_ = set;
+      this.spr_u2031_ = policynode;
+      this.spr_u2018_ = set1;
+      this.spr_u2020_ = s;
+      this.spr_u2026_ = (boolean)j;
+   }
 
-    public Set getExpectedPolicies() {
-        return this.cfr_renamed_119;
-    }
+   @Override
+   public Set getExpectedPolicies() {
+      return this.spr_u201C_;
+   }
 
-    @Override
-    public int getDepth() {
-        return this.cfr_renamed_2;
-    }
+   @Override
+   public int getDepth() {
+      return this.spr_u203C_;
+   }
 
-    public void cfr_renamed_2215(sprkpb arg0) {
-        this.cfr_renamed_3.remove(arg0);
-    }
+   public void spr_u2449__u2030_/* $VF was: spr⑉‰ */(sprkpb sprkpb) {
+      this.spr_u201D_.remove(sprkpb);
+   }
 
-    public sprkpb cfr_renamed_461() {
-        Iterator iterator;
-        HashSet<String> hashSet = new HashSet<String>();
-        Iterator iterator2 = iterator = this.cfr_renamed_119.iterator();
-        while (iterator2.hasNext()) {
-            hashSet.add(new String((String)iterator.next()));
-            iterator2 = iterator;
-        }
-        HashSet<String> hashSet2 = new HashSet<String>();
-        iterator = this.cfr_renamed_91.iterator();
-        Iterator iterator3 = iterator;
-        while (iterator3.hasNext()) {
-            hashSet2.add(new String((String)iterator.next()));
-            iterator3 = iterator;
-        }
-        sprkpb sprkpb2 = new sprkpb(new ArrayList(), this.cfr_renamed_2, hashSet, null, hashSet2, new String(this.cfr_renamed_0), this.cfr_renamed_1);
-        iterator = this.cfr_renamed_3.iterator();
-        Iterator iterator4 = iterator;
-        while (iterator4.hasNext()) {
-            sprkpb sprkpb3 = ((sprkpb)iterator.next()).cfr_renamed_461();
-            iterator4 = iterator;
-            sprkpb sprkpb4 = sprkpb3;
-            sprkpb sprkpb5 = sprkpb2;
-            sprkpb4.cfr_renamed_2222(sprkpb5);
-            sprkpb5.cfr_renamed_335(sprkpb4);
-        }
-        return sprkpb2;
-    }
+   public sprkpb spr_u2030__uFEFF__u2014_/* $VF was: spr‰﻿— */() {
+      HashSet hashset = new HashSet();
 
-    public String cfr_renamed_2223(String arg0) {
-        StringBuffer stringBuffer = new StringBuffer();
-        stringBuffer.append(arg0);
-        stringBuffer.append(this.cfr_renamed_0);
-        stringBuffer.append(sprckz.cfr_renamed_9("LGf"));
-        int n = 0;
-        int n2 = n;
-        while (n2 < this.cfr_renamed_3.size()) {
-            sprkpb sprkpb2 = (sprkpb)this.cfr_renamed_3.get(n);
-            stringBuffer.append(sprkpb2.cfr_renamed_2223(new StringBuilder().insert(0, arg0).append("    ").toString()));
-            n2 = ++n;
-        }
-        StringBuffer stringBuffer2 = stringBuffer;
-        stringBuffer2.append(arg0);
-        stringBuffer.append(sprbvca.cfr_renamed_9("MK"));
-        return stringBuffer2.toString();
-    }
+      Iterator iterator;
+      for (Iterator iterator3 = iterator = this.spr_u201C_.iterator(); iterator3.hasNext(); iterator3 = iterator) {
+         hashset.add(new String((String)iterator.next()));
+      }
 
-    public Set getPolicyQualifiers() {
-        return this.cfr_renamed_91;
-    }
+      HashSet hashset1 = new HashSet();
 
-    public String toString() {
-        return this.cfr_renamed_2223("");
-    }
+      for (Iterator iterator1 = iterator = this.spr_u2018_.iterator(); iterator1.hasNext(); iterator1 = iterator) {
+         hashset1.add(new String((String)iterator.next()));
+      }
 
-    @Override
-    public String getValidPolicy() {
-        return this.cfr_renamed_0;
-    }
+      sprkpb sprkpbx = new sprkpb(new ArrayList(), this.spr_u203C_, hashset, null, hashset1, new String(this.spr_u2020_), this.spr_u2026_);
+      Iterator iterator2 = iterator = this.spr_u201D_.iterator();
 
-    public void cfr_renamed_2222(sprkpb arg0) {
-        this.cfr_renamed_4 = arg0;
-    }
+      while (iterator2.hasNext()) {
+         sprkpb sprkpbx__local94_17 = ((sprkpb)iterator.next()).spr_u2030__uFEFF__u2014_/* $VF was: spr‰﻿— */();
+         iterator2 = iterator;
+         sprkpbx__local94_17.spr_u251E__u2030_/* $VF was: spr┞‰ */(sprkpbx__local94_17);
+         sprkpbx__local94_17.spr_u253C__u2030_/* $VF was: spr┼‰ */(sprkpbx__local94_17);
+      }
+
+      return sprkpbx;
+   }
+
+   public String spr_u21C6__u2030_/* $VF was: spr⇆‰ */(String s) {
+      StringBuffer stringbuffer;
+      (stringbuffer = new StringBuffer()).append(s);
+      stringbuffer.append(this.spr_u2020_);
+      stringbuffer.append(sprckz.spr_u2156__u201C_/* $VF was: spr⅖“ */("LGf"));
+      int i = 0;
+
+      for (int j = i; j < this.spr_u201D_.size(); j = i) {
+         sprkpb sprkpb = (sprkpb)this.spr_u201D_.get(i);
+         StringBuilder stringbuilder = new StringBuilder().insert(0, s).append("    ");
+         i++;
+         stringbuffer.append(sprkpb.spr_u21C6__u2030_/* $VF was: spr⇆‰ */(stringbuilder.toString()));
+      }
+
+      stringbuffer.append(s);
+      stringbuffer.append(sprbvca.spr_u2156__u201C_/* $VF was: spr⅖“ */("MK"));
+      return stringbuffer.toString();
+   }
+
+   @Override
+   public Set getPolicyQualifiers() {
+      return this.spr_u2018_;
+   }
+
+   @Override
+   public String toString() {
+      return this.spr_u21C6__u2030_/* $VF was: spr⇆‰ */("");
+   }
+
+   @Override
+   public String getValidPolicy() {
+      return this.spr_u2020_;
+   }
+
+   public void spr_u251E__u2030_/* $VF was: spr┞‰ */(sprkpb sprkpb) {
+      this.spr_u2031_ = sprkpb;
+   }
 }
-

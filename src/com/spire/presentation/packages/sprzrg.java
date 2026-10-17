@@ -1,50 +1,39 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprqm;
 import java.io.IOException;
 import java.io.OutputStream;
 
-public class sprzrg
-extends OutputStream {
-    private final OutputStream cfr_renamed_3;
-    private final sprqm cfr_renamed_4;
+public class sprzrg extends OutputStream {
+   private final OutputStream spr_u201D_;
+   private final sprqm spr_u2031_;
 
-    @Override
-    public void close() throws IOException {
-        this.cfr_renamed_4.cfr_renamed_2637();
-    }
+   @Override
+   public void close() throws IOException {
+      this.spr_u2031_.spr_u222C__uFEFF__u2014_/* $VF was: spr∬﻿— */();
+   }
 
-    @Override
-    public void flush() throws IOException {
-        this.cfr_renamed_3.flush();
-    }
+   @Override
+   public void flush() throws IOException {
+      this.spr_u201D_.flush();
+   }
 
-    @Override
-    public void write(byte[] arg0, int arg1, int arg2) throws IOException {
-        this.cfr_renamed_3.write(arg0, arg1, arg2);
-    }
+   @Override
+   public void write(byte[] abyte, int i, int j) throws IOException {
+      this.spr_u201D_.write(abyte, i, j);
+   }
 
-    @Override
-    public void write(byte[] arg0) throws IOException {
-        this.cfr_renamed_3.write(arg0);
-    }
+   @Override
+   public void write(byte[] abyte) throws IOException {
+      this.spr_u201D_.write(abyte);
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprzrg(OutputStream outputStream, sprqm sprqm2) {
-        void arg0;
-        sprzrg sprzrg2 = this;
-        sprzrg2.cfr_renamed_3 = arg0;
-        sprzrg2.cfr_renamed_4 = sprqm2;
-    }
+   public sprzrg(OutputStream outputstream, sprqm sprqm) {
+      this.spr_u201D_ = outputstream;
+      this.spr_u2031_ = sprqm;
+   }
 
-    @Override
-    public void write(int arg0) throws IOException {
-        this.cfr_renamed_3.write(arg0);
-    }
+   @Override
+   public void write(int i) throws IOException {
+      this.spr_u201D_.write(i);
+   }
 }
-

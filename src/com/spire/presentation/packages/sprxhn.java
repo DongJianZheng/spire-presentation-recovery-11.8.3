@@ -1,48 +1,34 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprkjn;
-import com.spire.presentation.packages.sprtea;
-import com.spire.presentation.packages.sprxln;
-
 @sprtea
-public class sprxhn
-extends sprkjn {
-    private boolean cfr_renamed_2;
-    private float cfr_renamed_3;
-    private sprxln cfr_renamed_4;
+public class sprxhn extends sprkjn {
+   private boolean spr_u203C_;
+   private float spr_u201D_;
+   private sprxln spr_u2031_;
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprxhn(sprxln sprxln2, boolean bl) {
-        void arg0;
-        sprxhn sprxhn2 = this;
-        super(0);
-        sprxhn2.cfr_renamed_4 = arg0;
-        sprxhn2.cfr_renamed_2 = bl;
-    }
+   public sprxhn(sprxln sprxln, boolean i) {
+      super(0);
+      this.spr_u2031_ = sprxln;
+      this.spr_u203C_ = (boolean)i;
+   }
 
-    @sprtea
-    public boolean cfr_renamed_13869() {
-        return this.cfr_renamed_2;
-    }
+   @sprtea
+   public boolean spr_u2020__u250B_/* $VF was: spr†┋ */() {
+      return this.spr_u203C_;
+   }
 
-    @sprtea
-    public float cfr_renamed_13870() {
-        return this.cfr_renamed_3;
-    }
+   @sprtea
+   public float spr_u2541__u250A_/* $VF was: spr╁┊ */() {
+      return this.spr_u201D_;
+   }
 
-    @sprtea
-    public sprxln cfr_renamed_6493() {
-        return this.cfr_renamed_4;
-    }
+   @sprtea
+   public sprxln spr_u233C__u224B_/* $VF was: spr⌼≋ */() {
+      return this.spr_u2031_;
+   }
 
-    @sprtea
-    public void cfr_renamed_13871(float arg0) {
-        this.cfr_renamed_3 = arg0;
-    }
+   @sprtea
+   public void spr_u224C__u250B_/* $VF was: spr≌┋ */(float f) {
+      this.spr_u201D_ = f;
+   }
 }
-

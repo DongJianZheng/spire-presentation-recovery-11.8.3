@@ -1,54 +1,32 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprard;
-import com.spire.presentation.packages.sprase;
-import com.spire.presentation.packages.sprbf;
-import com.spire.presentation.packages.sprjpe;
-import com.spire.presentation.packages.sprjwe;
-import com.spire.presentation.packages.sprlqd;
-import com.spire.presentation.packages.sprmee;
-import com.spire.presentation.packages.sprmke;
-import com.spire.presentation.packages.sproa;
-import com.spire.presentation.packages.sprpqd;
-import com.spire.presentation.packages.sprrob;
-import com.spire.presentation.packages.sprspe;
-import com.spire.presentation.packages.sprtod;
-import com.spire.presentation.packages.sprvn;
 import java.io.IOException;
 
 public class sprctd {
-    private sprpqd cfr_renamed_3;
-    private sprard cfr_renamed_4;
+   private sprpqd spr_u201D_;
+   private sprard spr_u2031_;
 
-    public sprtod cfr_renamed_1441(sproa arg0) throws sprlqd {
-        sprctd sprctd2 = this;
-        sprase sprase2 = sprase.cfr_renamed_23(sprctd2.cfr_renamed_3.cfr_renamed_1467(sprctd2.cfr_renamed_4, arg0).cfr_renamed_568().cfr_renamed_480());
-        return new sprtod(new sprjpe(new sprjwe(sprase2)));
-    }
+   public sprtod spr_u253B__u203B_/* $VF was: spr┻※ */(sproa sproa) throws sprlqd {
+      sprase sprase = com.spire.presentation.packages.sprase.spr_u2531__u201C_/* $VF was: spr┱“ */(
+         this.spr_u201D_.spr_u2585__u21A1_/* $VF was: spr▅↡ */(this.spr_u2031_, sproa).spr_u2509__u201D_/* $VF was: spr┉” */().spr_uFE34__uFEFF__u2014_/* $VF was: spr︴﻿— */()
+      );
+      return new sprtod(new sprjpe(new sprjwe(sprase)));
+   }
 
-    public sprctd cfr_renamed_4339(sprvn arg0) {
-        sprctd sprctd2 = this;
-        sprctd2.cfr_renamed_3.cfr_renamed_4161(arg0);
-        return sprctd2;
-    }
+   public sprctd spr_u2591__u21AE_/* $VF was: spr░↮ */(sprvn sprvn) {
+      this.spr_u201D_.spr_u2154__u21A1_/* $VF was: spr⅔↡ */(sprvn);
+      return this;
+   }
 
-    /*
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    public sprctd(sprmke arg0, sprmee arg1) {
-        sprspe sprspe2 = new sprspe(arg0, arg1);
-        try {
-            this.cfr_renamed_4 = new sprard(sprbf.cfr_renamed_1, sprspe2.cfr_renamed_91());
-        }
-        catch (IOException iOException) {
-            throw new IllegalStateException(sprrob.cfr_renamed_9("Z$N(C/\u000f>@jJ$L%K/\u000f!J3\u000f+A.\u000f-J$J8N&\u000f$N'JjF$I%"));
-        }
-        this.cfr_renamed_3 = new sprpqd();
-    }
+   public sprctd(sprmke sprmke, sprmee sprmee) {
+      sprspe sprspe = new sprspe(sprmke, sprmee);
+
+      try {
+         this.spr_u2031_ = new sprard(sprbf.spr_u2026_, sprspe.spr_u2018_/* $VF was: spr‘ */());
+      } catch (IOException ioexception) {
+         throw new IllegalStateException(sprrob.spr_u2156__u201C_/* $VF was: spr⅖“ */("Z$N(C/\u000f>@jJ$L%K/\u000f!J3\u000f+A.\u000f-J$J8N&\u000f$N'JjF$I%"));
+      }
+
+      this.spr_u201D_ = new sprpqd();
+   }
 }
-

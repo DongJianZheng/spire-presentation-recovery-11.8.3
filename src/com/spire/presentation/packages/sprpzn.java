@@ -1,33 +1,22 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprbun;
-import com.spire.presentation.packages.spreen;
-import com.spire.presentation.packages.sprtea;
-import com.spire.presentation.packages.spruao;
-import com.spire.presentation.packages.sprwyy;
-
 @sprtea
-public class sprpzn
-extends spruao {
-    @Override
-    @sprtea
-    public spreen cfr_renamed_14115(spreen arg0) {
-        return new sprbun(arg0);
-    }
+public class sprpzn extends spruao {
+   @sprtea
+   @Override
+   public spreen spr_uFEFF__u2014__u2510_/* $VF was: spr﻿—┐ */(spreen spreen) {
+      return new sprbun(spreen);
+   }
 
-    @Override
-    @sprtea
-    public String cfr_renamed_14084() {
-        return null;
-    }
+   @sprtea
+   @Override
+   public String spr_u2529__u2510_/* $VF was: spr┩┐ */() {
+      return null;
+   }
 
-    @Override
-    @sprtea
-    public String cfr_renamed_14083() {
-        return sprwyy.cfr_renamed_9("!q{MBF`DzKJFmLjF");
-    }
+   @sprtea
+   @Override
+   public String spr_u2551__u250C_/* $VF was: spr║┌ */() {
+      return sprwyy.spr_u2156__u201C_/* $VF was: spr⅖“ */("!q{MBF`DzKJFmLjF");
+   }
 }
-

@@ -1,51 +1,32 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprfa;
-import com.spire.presentation.packages.sprha;
-import com.spire.presentation.packages.sprije;
-import com.spire.presentation.packages.sprkpa;
 import java.io.InputStream;
 
 public class sprixd {
-    private final sprije cfr_renamed_3;
-    private final Object cfr_renamed_4;
+   private final sprije spr_u201D_;
+   private final Object spr_u2031_;
 
-    public InputStream cfr_renamed_1447(InputStream arg0) {
-        if (this.cfr_renamed_4 instanceof sprfa) {
-            return ((sprfa)this.cfr_renamed_4).cfr_renamed_1447(arg0);
-        }
-        return new sprkpa(arg0, ((sprha)this.cfr_renamed_4).cfr_renamed_470());
-    }
+   public InputStream spr_u2508_/* $VF was: spr┈ */(InputStream inputstream) {
+      return this.spr_u2031_ instanceof sprfa
+         ? ((sprfa)this.spr_u2031_).spr_u2508_/* $VF was: spr┈ */(inputstream)
+         : new sprkpa(inputstream, ((sprha)this.spr_u2031_).spr_u233C_/* $VF was: spr⌼ */());
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprixd(sprha sprha2) {
-        void arg0;
-        sprixd sprixd2 = this;
-        sprixd2.cfr_renamed_3 = arg0.cfr_renamed_615();
-        sprixd2.cfr_renamed_4 = sprha2;
-    }
+   public sprixd(sprha sprha) {
+      this.spr_u201D_ = sprha.spr_u250C_/* $VF was: spr┌ */();
+      this.spr_u2031_ = sprha;
+   }
 
-    public boolean cfr_renamed_3992() {
-        return this.cfr_renamed_4 instanceof sprha;
-    }
+   public boolean spr_u322D__u20DF__u21A1_/* $VF was: spr㈭⃟↡ */() {
+      return this.spr_u2031_ instanceof sprha;
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprixd(sprfa sprfa2) {
-        void arg0;
-        sprixd sprixd2 = this;
-        sprixd2.cfr_renamed_3 = arg0.cfr_renamed_615();
-        sprixd2.cfr_renamed_4 = sprfa2;
-    }
+   public sprixd(sprfa sprfa) {
+      this.spr_u201D_ = sprfa.spr_u250C_/* $VF was: spr┌ */();
+      this.spr_u2031_ = sprfa;
+   }
 
-    public byte[] cfr_renamed_1472() {
-        return ((sprha)this.cfr_renamed_4).cfr_renamed_1472();
-    }
+   public byte[] spr_u2444_/* $VF was: spr⑄ */() {
+      return ((sprha)this.spr_u2031_).spr_u2444_/* $VF was: spr⑄ */();
+   }
 }
-

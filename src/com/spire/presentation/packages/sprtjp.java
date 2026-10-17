@@ -1,186 +1,244 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
-
-import com.spire.presentation.packages.sprkpp;
-import com.spire.presentation.packages.sprpdja;
-import com.spire.presentation.packages.sprtea;
 
 @sprtea
 public class sprtjp {
-    private byte cfr_renamed_2;
-    private int cfr_renamed_3 = 0;
-    private int cfr_renamed_4;
+   private byte spr_u203C_;
+   private int spr_u201D_ = 0;
+   private int spr_u2031_;
 
-    private static /* synthetic */ int cfr_renamed_19098(int[] arg0) {
-        int n;
-        int n2 = 0;
-        int n3 = arg0[0];
-        int n4 = n = 1;
-        while (n4 < arg0.length) {
-            if (n3 == 0) {
-                return n2;
-            }
-            if (arg0[n] < n3) {
-                n2 = n;
-                n3 = arg0[n];
-            }
-            n4 = ++n;
-        }
-        return n2;
-    }
+   public static String spr_u2156__u201C_/* $VF was: spr⅖“ */(String s) {
+      int k1 = 5 << 3 ^ 2;
+      int l1 = 5 << 3 ^ 1;
+      int i2 = (3 ^ 5) << 4 ^ 2 << 2 ^ 3;
+      int j2 = s.length();
+      char[] achar1 = new char[j2];
+      boolean flag = true;
+      int j;
+      int i1 = j = j2 - 1;
+      char[] achar = achar1;
+      int k = i2;
+      int l = i1;
+      int i = k1;
 
-    @sprtea
-    public sprtjp() {
-    }
+      while (l >= 0) {
+         l1 = j;
+         int j1 = s.charAt(j);
+         j--;
+         achar[l1] = (char)(j1 ^ i);
+         if (j < 0) {
+            break;
+         }
 
-    public static String cfr_renamed_9(String s) {
-        int n = s.length();
-        int n2 = n - 1;
-        char[] cArray = new char[n];
-        int n3 = (3 ^ 5) << 4 ^ (2 << 2 ^ 3);
-        int cfr_ignored_0 = 5 << 3 ^ 1;
-        int n4 = n2;
-        int n5 = 5 << 3 ^ 2;
-        while (n4 >= 0) {
-            int n6 = n2--;
-            cArray[n6] = (char)(s.charAt(n6) ^ n5);
-            if (n2 < 0) break;
-            int n7 = n2--;
-            cArray[n7] = (char)(s.charAt(n7) ^ n3);
-            n4 = n2;
-        }
-        return new String(cArray);
-    }
+         j1 = j--;
+         achar[j1] = (char)(s.charAt(j1) ^ k);
+         l = j;
+      }
 
-    private static /* synthetic */ byte[] cfr_renamed_19099(byte arg0, int arg1) {
-        int n;
-        byte[] byArray = new byte[arg1];
-        int n2 = n = 0;
-        while (n2 < arg1) {
-            byArray[n++] = arg0;
-            n2 = n;
-        }
-        return byArray;
-    }
+      return new String(achar);
+   }
 
-    /*
-     * Enabled aggressive block sorting
-     */
-    private /* synthetic */ byte[] cfr_renamed_19100(byte arg0) {
-        switch (this.cfr_renamed_3) {
-            case 0: {
-                this.cfr_renamed_2 = arg0;
-                this.cfr_renamed_3 = 1;
-                return sprkpp.cfr_renamed_4;
-            }
-            case 1: {
-                if (arg0 == this.cfr_renamed_2) {
-                    this.cfr_renamed_3 = 2;
-                    return sprkpp.cfr_renamed_4;
-                }
-                return sprtjp.cfr_renamed_19099(arg0, 1);
-            }
-            case 2: {
-                if (arg0 == 0) {
-                    this.cfr_renamed_3 = 1;
-                    return sprtjp.cfr_renamed_19099(this.cfr_renamed_2, 1);
-                }
-                this.cfr_renamed_4 = arg0 & 0xFF;
-                this.cfr_renamed_3 = 3;
-                return sprkpp.cfr_renamed_4;
-            }
-            case 3: {
-                this.cfr_renamed_3 = 1;
-                return sprtjp.cfr_renamed_19099(arg0, this.cfr_renamed_4);
-            }
-        }
-        return sprkpp.cfr_renamed_4;
-    }
+   @sprtea
+   public static byte[] spr_u25A9__uFEFF__u2014_/* $VF was: spr▩﻿— */(byte[] abyte) {
+      sprpdja sprpdja = new sprpdja();
 
-    /*
-     * WARNING - Removed try catching itself - possible behaviour change.
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    @sprtea
-    public static byte[] cfr_renamed_496(byte[] arg0) {
-        sprpdja sprpdja2 = new sprpdja();
-        try {
-            int n;
-            sprtjp sprtjp2 = new sprtjp();
-            int n2 = n = 0;
-            while (n2 < arg0.length) {
-                byte[] byArray = sprtjp2.cfr_renamed_19100(arg0[n]);
-                if (byArray.length > 0) {
-                    sprpdja2.cfr_renamed_4924(byArray, 0, byArray.length);
-                }
-                n2 = ++n;
-            }
-            byte[] byArray = sprpdja2.cfr_renamed_4529();
-            return byArray;
-        }
-        finally {
-            if (sprpdja2 != null) {
-                sprpdja2.cfr_renamed_2637();
-            }
-        }
-    }
+      try {
+         sprtjp sprtjp = new sprtjp();
 
-    /*
-     * WARNING - Removed try catching itself - possible behaviour change.
-     */
-    @sprtea
-    public static byte[] cfr_renamed_485(byte[] arg0) {
-        byte by;
-        int[] nArray = new int[256];
-        byte by2 = by = 0;
-        while (by2 < arg0.length) {
-            int n = arg0[by] & 0xFF;
-            nArray[n] = nArray[n] + 1;
-            by2 = ++by;
-        }
-        by = (byte)sprtjp.cfr_renamed_19098(nArray);
-        sprpdja sprpdja2 = new sprpdja();
-        try {
-            int n;
-            sprpdja2.cfr_renamed_11594(by);
-            int n2 = n = 0;
-            while (n2 < arg0.length) {
-                int n3;
-                byte by3 = 1;
-                int n4 = n;
-                while (n4 + (by3 & 0xFF) < arg0.length && arg0[n + (by3 & 0xFF)] == arg0[n] && (by3 & 0xFF) < 255) {
-                    by3 = (byte)(by3 + 1);
-                    n4 = n;
-                }
-                if ((by3 & 0xFF) > 3) {
-                    int n5 = n;
-                    n3 = n5;
-                    sprpdja sprpdja3 = sprpdja2;
-                    sprpdja3.cfr_renamed_11594(by);
-                    sprpdja3.cfr_renamed_11594(by3);
-                    sprpdja2.cfr_renamed_11594(arg0[n5]);
-                } else {
-                    by3 = 1;
-                    sprpdja2.cfr_renamed_11594(arg0[n]);
-                    if (arg0[n] == by) {
-                        sprpdja2.cfr_renamed_11594((byte)0);
-                    }
-                    n3 = n;
-                }
-                n2 = n3 + (by3 & 0xFF);
+         int i;
+         for (int j = i = 0; j < abyte.length; j = ++i) {
+            byte[] abyte1;
+            if ((abyte1 = sprtjp.spr_u00AC__u251E_/* $VF was: spr¬┞ */(abyte[i])).length > 0) {
+               sprpdja.spr_u215F__u00A9_/* $VF was: spr⅟© */(abyte1, 0, abyte1.length);
             }
-            byte[] byArray = sprpdja2.cfr_renamed_4529();
-            return byArray;
-        }
-        finally {
-            if (sprpdja2 != null) {
-                sprpdja2.cfr_renamed_2637();
+         }
+
+         return sprpdja.spr_u2584__u222B_/* $VF was: spr▄∫ */();
+      } finally {
+         if (sprpdja != null) {
+            sprpdja.spr_u222C__uFEFF__u2014_/* $VF was: spr∬﻿— */();
+         }
+      }
+   }
+
+   @sprtea
+   public static byte[] spr_u251C__u201D_/* $VF was: spr├” */(byte[] abyte) {
+      int[] aint1 = new int[256];
+      int l1 = 1;
+      int[] aint = aint1;
+
+      int i;
+      for (int k = i = 0; k < abyte.length; k = i) {
+         int k1 = abyte[i] & 255;
+         l1 = aint[abyte[i] & 0xFF] + 1;
+         i++;
+         aint[k1] = l1;
+      }
+
+      byte b1 = (byte)spr_u2524__u2525_/* $VF was: spr┤┥ */(aint);
+      sprpdja sprpdja = new sprpdja();
+
+      try {
+         sprpdja.spr_u00AE__u2503_/* $VF was: spr®┃ */(b1);
+         int j;
+         int l = j = 0;
+
+         while (l < abyte.length) {
+            byte b0 = 1;
+
+            for (int i1 = j; i1 + (b0 & 255) < abyte.length && abyte[j + (b0 & 255)] == abyte[j] && (b0 & 255) < 255; i1 = j) {
+               b0++;
             }
-        }
-    }
+
+            int j1;
+            if ((b0 & 255) > 3) {
+               j1 = j;
+               sprpdja.spr_u00AE__u2503_/* $VF was: spr®┃ */(b1);
+               sprpdja.spr_u00AE__u2503_/* $VF was: spr®┃ */(b0);
+               sprpdja.spr_u00AE__u2503_/* $VF was: spr®┃ */(abyte[j]);
+            } else {
+               b0 = 1;
+               sprpdja.spr_u00AE__u2503_/* $VF was: spr®┃ */(abyte[j]);
+               if (abyte[j] == b1) {
+                  sprpdja.spr_u00AE__u2503_/* $VF was: spr®┃ */((byte)0);
+               }
+
+               j1 = j;
+            }
+
+            l = j = j1 + (b0 & 255);
+         }
+
+         return sprpdja.spr_u2584__u222B_/* $VF was: spr▄∫ */();
+      } finally {
+         if (sprpdja != null) {
+            sprpdja.spr_u222C__uFEFF__u2014_/* $VF was: spr∬﻿— */();
+         }
+      }
+   }
+
+   private static int spr_u2524__u2525_(int[] arg0) {
+      int recoveredValue0 = 0;
+      int recoveredValue1 = arg0[0];
+      int recoveredValue2 = recoveredValue1;
+      int recoveredValue3 = 1;
+      int recoveredValue4 = (int)(recoveredValue0);
+      int recoveredValue5 = (int)(recoveredValue2);
+      int recoveredValue6 = (int)(recoveredValue3);
+      int recoveredValue7 = (int)(1);
+      looprecoveredValue8: while (true) {
+         int recoveredValue9 = arg0.length;
+         if (recoveredValue7 >= recoveredValue9) {
+            return (int)(recoveredValue4);
+         } else {
+            if (recoveredValue5 != 0) {
+               int recoveredValue10 = arg0[recoveredValue6];
+               if (recoveredValue10 < recoveredValue5) {
+                  int recoveredValue11 = recoveredValue6;
+                  int recoveredValue12 = arg0[recoveredValue6];
+                  int recoveredValue13 = recoveredValue12;
+                  int recoveredValue14 = recoveredValue6 + (1);
+                  int recoveredValue15 = (int)(recoveredValue11);
+                  int recoveredValue16 = (int)(recoveredValue13);
+                  int recoveredValue17 = (int)(recoveredValue14);
+                  int recoveredValue18 = (int)(recoveredValue14);
+                  recoveredValue4 = recoveredValue15;
+                  recoveredValue5 = recoveredValue16;
+                  recoveredValue6 = recoveredValue17;
+                  recoveredValue7 = recoveredValue18;
+                  continue looprecoveredValue8;
+               } else {
+                  int recoveredValue19 = recoveredValue6 + (1);
+                  int recoveredValue20 = (int)(recoveredValue4);
+                  int recoveredValue21 = (int)(recoveredValue5);
+                  int recoveredValue22 = (int)(recoveredValue19);
+                  int recoveredValue23 = (int)(recoveredValue19);
+                  recoveredValue4 = recoveredValue20;
+                  recoveredValue5 = recoveredValue21;
+                  recoveredValue6 = recoveredValue22;
+                  recoveredValue7 = recoveredValue23;
+                  continue looprecoveredValue8;
+               }
+            } else {
+               return (int)(recoveredValue4);
+            }
+         }
+      }
+   }
+
+   private byte[] spr_u00AC__u251E_(byte arg0) {
+      int recoveredValue0 = ((com.spire.presentation.packages.sprtjp)(this)).spr_u201D_;
+      switch (recoveredValue0) {
+         case 0: {
+         com.spire.presentation.packages.sprtjp recoveredValue1 = (com.spire.presentation.packages.sprtjp)(this);
+         looprecoveredValue2: while (true) {
+            if (0 != 0) {
+               com.spire.presentation.packages.sprtjp recoveredValue3 = (com.spire.presentation.packages.sprtjp)(recoveredValue1);
+               recoveredValue1 = recoveredValue3;
+               continue looprecoveredValue2;
+            } else {
+               ((com.spire.presentation.packages.sprtjp)(this)).spr_u203C_ = arg0;
+               ((com.spire.presentation.packages.sprtjp)(recoveredValue1)).spr_u201D_ = 1;
+               byte[] recoveredValue4 = com.spire.presentation.packages.sprkpp.spr_u2031_;
+               return (byte[])(recoveredValue4);
+            }
+         }
+         }
+         case 1: {
+         byte recoveredValue5 = ((com.spire.presentation.packages.sprtjp)(this)).spr_u203C_;
+         if (arg0 != recoveredValue5) {
+            byte[] recoveredValue6 = com.spire.presentation.packages.sprtjp.spr_u2594__u2525_((byte)(arg0), (int)(1));
+            return (byte[])(recoveredValue6);
+         } else {
+            ((com.spire.presentation.packages.sprtjp)(this)).spr_u201D_ = 2;
+            byte[] recoveredValue7 = com.spire.presentation.packages.sprkpp.spr_u2031_;
+            return (byte[])(recoveredValue7);
+         }
+         }
+         case 2: {
+         if (arg0 != 0) {
+            int recoveredValue8 = (arg0 & 255);
+            ((com.spire.presentation.packages.sprtjp)(this)).spr_u2031_ = recoveredValue8;
+            ((com.spire.presentation.packages.sprtjp)(this)).spr_u201D_ = 3;
+            byte[] recoveredValue9 = com.spire.presentation.packages.sprkpp.spr_u2031_;
+            return (byte[])(recoveredValue9);
+         } else {
+            ((com.spire.presentation.packages.sprtjp)(this)).spr_u201D_ = 1;
+            byte recoveredValue10 = ((com.spire.presentation.packages.sprtjp)(this)).spr_u203C_;
+            byte[] recoveredValue11 = com.spire.presentation.packages.sprtjp.spr_u2594__u2525_((byte)(recoveredValue10), (int)(1));
+            return (byte[])(recoveredValue11);
+         }
+         }
+         case 3: {
+         ((com.spire.presentation.packages.sprtjp)(this)).spr_u201D_ = 1;
+         int recoveredValue12 = ((com.spire.presentation.packages.sprtjp)(this)).spr_u2031_;
+         byte[] recoveredValue13 = com.spire.presentation.packages.sprtjp.spr_u2594__u2525_((byte)(arg0), (int)(recoveredValue12));
+         return (byte[])(recoveredValue13);
+         }
+         default: {
+         byte[] recoveredValue14 = com.spire.presentation.packages.sprkpp.spr_u2031_;
+         return (byte[])(recoveredValue14);
+         }
+      }
+   }
+
+   private static byte[] spr_u2594__u2525_(byte arg0, int arg1) {
+      byte[] recoveredValue0 = new byte[arg1];
+      byte[] recoveredValue1 = recoveredValue0;
+      int recoveredValue2 = 0;
+      int recoveredValue3 = (int)(recoveredValue2);
+      int recoveredValue4 = (int)(0);
+      looprecoveredValue5: while (true) {
+         if (recoveredValue4 >= arg1) {
+            return (byte[])(recoveredValue1);
+         } else {
+            int recoveredValue6 = recoveredValue3 + (1);
+            recoveredValue1[recoveredValue3] = arg0;
+            int recoveredValue7 = (int)(recoveredValue6);
+            int recoveredValue8 = (int)(recoveredValue6);
+            recoveredValue3 = recoveredValue7;
+            recoveredValue4 = recoveredValue8;
+            continue looprecoveredValue5;
+         }
+      }
+   }
 }
-

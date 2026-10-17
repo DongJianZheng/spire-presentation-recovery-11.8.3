@@ -1,108 +1,69 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprktb;
-import com.spire.presentation.packages.sprpib;
-import com.spire.presentation.packages.sprrlb;
-import com.spire.presentation.packages.sprunb;
 import java.math.BigInteger;
-import java.security.spec.ECFieldF2m;
-import java.security.spec.ECFieldFp;
 import java.security.spec.ECParameterSpec;
 import java.security.spec.ECPoint;
 import java.security.spec.EllipticCurve;
+import java.security.spec.ECFieldF2m;
+import java.security.spec.ECFieldFp;
 
-public class sprmjb
-extends ECParameterSpec {
-    private String cfr_renamed_4;
+public class sprmjb extends ECParameterSpec {
+   private String spr_u2031_;
 
-    private static /* synthetic */ EllipticCurve cfr_renamed_2114(sprpib arg0, byte[] arg1) {
-        if (sprunb.cfr_renamed_1838(arg0)) {
-            return new EllipticCurve(new ECFieldFp(arg0.cfr_renamed_845().cfr_renamed_1762()), arg0.cfr_renamed_1778().cfr_renamed_1779(), arg0.cfr_renamed_1997().cfr_renamed_1779(), arg1);
-        }
-        sprktb sprktb2 = (sprktb)arg0;
-        if (sprktb2.cfr_renamed_1024()) {
-            int[] nArray = new int[1];
-            nArray[0] = sprktb2.cfr_renamed_2115();
-            int[] nArray2 = nArray;
-            return new EllipticCurve(new ECFieldF2m(sprktb2.cfr_renamed_1186(), nArray2), arg0.cfr_renamed_1778().cfr_renamed_1779(), arg0.cfr_renamed_1997().cfr_renamed_1779(), arg1);
-        }
-        int[] nArray = new int[3];
-        nArray[0] = sprktb2.cfr_renamed_2116();
-        nArray[1] = sprktb2.cfr_renamed_2117();
-        nArray[2] = sprktb2.cfr_renamed_2115();
-        int[] nArray3 = nArray;
-        return new EllipticCurve(new ECFieldF2m(sprktb2.cfr_renamed_1186(), nArray3), arg0.cfr_renamed_1778().cfr_renamed_1779(), arg0.cfr_renamed_1997().cfr_renamed_1779(), arg1);
-    }
+   public sprmjb(String s, sprpib sprpib, sprrlb sprrlb, BigInteger biginteger, BigInteger biginteger1) {
+      super(spr_u2508__u2030_/* $VF was: spr┈‰ */(sprpib, null), spr_u2243__u2030_/* $VF was: spr≃‰ */(sprrlb), biginteger, biginteger1.intValue());
+      this.spr_u2031_ = s;
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprmjb(String string, sprpib sprpib2, sprrlb sprrlb2, BigInteger bigInteger, BigInteger bigInteger2) {
-        super(sprmjb.cfr_renamed_2114((sprpib)arg1, null), sprmjb.cfr_renamed_2118((sprrlb)arg2), (BigInteger)arg3, arg4.intValue());
-        void arg4;
-        void arg3;
-        void arg2;
-        void arg1;
-        this.cfr_renamed_4 = string;
-    }
+   public sprmjb(String s, sprpib sprpib, sprrlb sprrlb, BigInteger biginteger) {
+      super(spr_u2508__u2030_/* $VF was: spr┈‰ */(sprpib, null), spr_u2243__u2030_/* $VF was: spr≃‰ */(sprrlb), biginteger, 1);
+      this.spr_u2031_ = s;
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprmjb(String string, sprpib sprpib2, sprrlb sprrlb2, BigInteger bigInteger) {
-        super(sprmjb.cfr_renamed_2114((sprpib)arg1, null), sprmjb.cfr_renamed_2118((sprrlb)arg2), (BigInteger)arg3, 1);
-        void arg3;
-        void arg2;
-        void arg1;
-        this.cfr_renamed_4 = string;
-    }
+   public sprmjb(String s, EllipticCurve ellipticcurve, ECPoint ecpoint, BigInteger biginteger, BigInteger biginteger1) {
+      super(ellipticcurve, ecpoint, biginteger, biginteger1.intValue());
+      this.spr_u2031_ = s;
+   }
 
-    private static /* synthetic */ ECPoint cfr_renamed_2118(sprrlb arg0) {
-        arg0 = arg0.cfr_renamed_1775();
-        return new ECPoint(arg0.cfr_renamed_1969().cfr_renamed_1779(), arg0.cfr_renamed_1973().cfr_renamed_1779());
-    }
+   public sprmjb(String s, sprpib sprpib, sprrlb sprrlb, BigInteger biginteger, BigInteger biginteger1, byte[] abyte) {
+      super(spr_u2508__u2030_/* $VF was: spr┈‰ */(sprpib, abyte), spr_u2243__u2030_/* $VF was: spr≃‰ */(sprrlb), biginteger, biginteger1.intValue());
+      this.spr_u2031_ = s;
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprmjb(String string, EllipticCurve ellipticCurve, ECPoint eCPoint, BigInteger bigInteger, BigInteger bigInteger2) {
-        super((EllipticCurve)arg1, (ECPoint)arg2, (BigInteger)arg3, arg4.intValue());
-        void arg4;
-        void arg3;
-        void arg2;
-        void arg1;
-        this.cfr_renamed_4 = string;
-    }
+   public String spr_u232D__uFEFF__u2014_/* $VF was: spr⌭﻿— */() {
+      return this.spr_u2031_;
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprmjb(String string, sprpib sprpib2, sprrlb sprrlb2, BigInteger bigInteger, BigInteger bigInteger2, byte[] byArray) {
-        super(sprmjb.cfr_renamed_2114((sprpib)arg1, (byte[])arg5), sprmjb.cfr_renamed_2118((sprrlb)arg2), (BigInteger)arg3, arg4.intValue());
-        void arg4;
-        void arg3;
-        void arg2;
-        void arg5;
-        void arg1;
-        this.cfr_renamed_4 = string;
-    }
+   public sprmjb(String s, EllipticCurve ellipticcurve, ECPoint ecpoint, BigInteger biginteger) {
+      super(ellipticcurve, ecpoint, biginteger, 1);
+      this.spr_u2031_ = s;
+   }
 
-    public String cfr_renamed_313() {
-        return this.cfr_renamed_4;
-    }
+   private static EllipticCurve spr_u2508__u2030_(sprpib arg0, byte[] arg1) {
+      if (sprunb.spr_u257A__u2030_(arg0)) {
+         return new EllipticCurve(new ECFieldFp(arg0.spr_u2580__u2020_().spr_u2518_()), arg0.spr_u2026__u00A9_().spr_u2158__u203C_(), arg0.spr_u2512__u00AC_().spr_u2158__u203C_(), arg1);
+      } else {
+         sprktb var2;
+         if ((var2 = (sprktb)arg0).spr_u257A__u2020_()) {
+            int[] var5 = new int[1];
+            boolean var6 = true;
+            var5[0] = var2.spr_u244A__u2030_();
+            int[] var4 = var5;
+            return new EllipticCurve(new ECFieldF2m(var2.spr_u21AE__u2042_(), var4), arg0.spr_u2026__u00A9_().spr_u2158__u203C_(), arg0.spr_u2512__u00AC_().spr_u2158__u203C_(), arg1);
+         } else {
+            int[] var10000 = new int[3];
+            boolean var10002 = true;
+            var10000[0] = var2.spr_u2585__u2030_();
+            var10000[1] = var2.spr_uFE3B__u2031_();
+            var10000[2] = var2.spr_u244A__u2030_();
+            int[] var3 = var10000;
+            return new EllipticCurve(new ECFieldF2m(var2.spr_u21AE__u2042_(), var3), arg0.spr_u2026__u00A9_().spr_u2158__u203C_(), arg0.spr_u2512__u00AC_().spr_u2158__u203C_(), arg1);
+         }
+      }
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprmjb(String string, EllipticCurve ellipticCurve, ECPoint eCPoint, BigInteger bigInteger) {
-        super((EllipticCurve)arg1, (ECPoint)arg2, (BigInteger)arg3, 1);
-        void arg3;
-        void arg2;
-        void arg1;
-        this.cfr_renamed_4 = string;
-    }
+   private static ECPoint spr_u2243__u2030_(sprrlb arg0) {
+      arg0 = arg0.spr_u253D__u203C_();
+      return new ECPoint(arg0.spr_u25A8__u203B_().spr_u2158__u203C_(), arg0.spr_u2578__u203C_().spr_u2158__u203C_());
+   }
 }
-

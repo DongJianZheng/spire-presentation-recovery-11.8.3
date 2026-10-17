@@ -1,56 +1,46 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprbv;
-import com.spire.presentation.packages.sprsso;
-import com.spire.presentation.packages.sprtea;
-
 @sprtea
-public class sprxap
-implements sprbv {
-    private String cfr_renamed_2;
-    private sprsso cfr_renamed_3;
-    private byte cfr_renamed_4 = 1;
+public class sprxap implements sprbv {
+   private String spr_u203C_;
+   private sprsso spr_u201D_;
+   private byte spr_u2031_ = 1;
 
-    @sprtea
-    public void cfr_renamed_17299(boolean arg0) {
-        this.cfr_renamed_4 = (byte)(this.cfr_renamed_4 & 0xFF & 0xDF | (arg0 ? 1 : 0) << 5);
-    }
+   @sprtea
+   public void spr_u2580__u2122_/* $VF was: spr▀™ */(boolean i) {
+      this.spr_u2031_ = (byte)(this.spr_u2031_ & 0xFF & 223 | (i ? 1 : 0) << 5);
+   }
 
-    @sprtea
-    public void cfr_renamed_17300(sprsso arg0) {
-        this.cfr_renamed_3 = arg0;
-    }
+   @sprtea
+   public void spr_u3028__u2516_/* $VF was: spr〨┖ */(sprsso sprsso) {
+      this.spr_u201D_ = sprsso;
+   }
 
-    public sprxap() {
-        sprxap sprxap2 = this;
-        this.cfr_renamed_3 = new sprsso();
-    }
+   public sprxap() {
+      this.spr_u201D_ = new sprsso();
+   }
 
-    @sprtea
-    public boolean cfr_renamed_17301() {
-        return (this.cfr_renamed_4 & 0xFF & 0x20) >> 5 != 0;
-    }
+   @sprtea
+   public boolean spr_u2595__u2122_/* $VF was: spr▕™ */() {
+      return (this.spr_u2031_ & 255 & 32) >> 5 != 0;
+   }
 
-    @sprtea
-    public sprsso cfr_renamed_17302() {
-        return this.cfr_renamed_3;
-    }
+   @sprtea
+   public sprsso spr_u2530__u2516_/* $VF was: spr┰┖ */() {
+      return this.spr_u201D_;
+   }
 
-    @sprtea
-    public void cfr_renamed_15489(String arg0) {
-        this.cfr_renamed_2 = arg0;
-    }
+   @sprtea
+   public void spr_u2511__u00A7_/* $VF was: spr┑§ */(String s) {
+      this.spr_u203C_ = s;
+   }
 
-    @Override
-    public void cfr_renamed_2637() {
-    }
+   @Override
+   public void spr_u222C__uFEFF__u2014_/* $VF was: spr∬﻿— */() {
+   }
 
-    @sprtea
-    public String cfr_renamed_13030() {
-        return this.cfr_renamed_2;
-    }
+   @sprtea
+   public String spr_u2523__u00AC_/* $VF was: spr┣¬ */() {
+      return this.spr_u203C_;
+   }
 }
-

@@ -1,118 +1,95 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
-
-import com.spire.presentation.packages.sprlgp;
-import com.spire.presentation.packages.sprmbp;
-import com.spire.presentation.packages.sprmep;
-import com.spire.presentation.packages.sprmkaa;
-import com.spire.presentation.packages.sprmzo;
-import com.spire.presentation.packages.sprpdja;
-import com.spire.presentation.packages.sprppy;
-import com.spire.presentation.packages.sprruo;
-import com.spire.presentation.packages.sprtea;
-import com.spire.presentation.packages.spruhp;
-import com.spire.presentation.packages.sprykp;
 
 @sprtea
 public class sprvgp {
-    /*
-     * WARNING - Removed try catching itself - possible behaviour change.
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    public static byte[] cfr_renamed_496(byte[] arg0) {
-        sprpdja sprpdja2 = new sprpdja(arg0);
-        try {
-            sprmzo sprmzo2 = new sprmzo(sprpdja2);
-            if ((short)(sprmzo2.cfr_renamed_12137() & 0xFF) != 3) {
-                throw new IllegalStateException(sprmkaa.cfr_renamed_9("O>i%j u\"n5~pW\u0004Bpl5h#s?t~"));
-            }
-            sprmzo2.cfr_renamed_17456();
-            sprmzo sprmzo3 = sprmzo2;
-            int n = sprmzo3.cfr_renamed_17456();
-            int n2 = sprmzo3.cfr_renamed_17456();
-            if (n > n2) throw new IllegalStateException(sprppy.cfr_renamed_9("\rm<%\u0014Q\u0001%=d-dyl*%7j-%/d5l=+"));
-            if (n2 >= arg0.length) {
-                throw new IllegalStateException(sprppy.cfr_renamed_9("\rm<%\u0014Q\u0001%=d-dyl*%7j-%/d5l=+"));
-            }
-            sprmzo sprmzo4 = sprmzo2;
-            byte[] byArray = sprmzo4.cfr_renamed_16065(n - (int)sprpdja2.cfr_renamed_3274());
-            byte[] byArray2 = sprmzo4.cfr_renamed_16065(n2 - (int)sprpdja2.cfr_renamed_3274());
-            byte[] byArray3 = sprmzo4.cfr_renamed_16065(arg0.length - (int)sprpdja2.cfr_renamed_3274());
-            byte[] byArray4 = sprykp.cfr_renamed_19092(byArray);
-            byte[] byArray5 = sprykp.cfr_renamed_19092(byArray2);
-            byte[] byArray6 = sprykp.cfr_renamed_19092(byArray3);
-            byte[] byArray7 = spruhp.cfr_renamed_19093(byArray4, byArray5, byArray6);
-            return byArray7;
-        }
-        finally {
-            if (sprpdja2 != null) {
-                sprpdja2.cfr_renamed_2637();
-            }
-        }
-    }
+   public static byte[] spr_u25A9__uFEFF__u2014_/* $VF was: spr▩﻿— */(byte[] abyte) {
+      sprpdja sprpdja = new sprpdja(abyte);
 
-    public static String cfr_renamed_9(String s) {
-        int n = s.length();
-        int n2 = n - 1;
-        char[] cArray = new char[n];
-        int n3 = (3 ^ 5) << 4 ^ (2 ^ 5) << 1;
-        int cfr_ignored_0 = 2 ^ 5;
-        int n4 = n2;
-        int n5 = (3 ^ 5) << 4 ^ 5 << 1;
-        while (n4 >= 0) {
-            int n6 = n2--;
-            cArray[n6] = (char)(s.charAt(n6) ^ n5);
-            if (n2 < 0) break;
-            int n7 = n2--;
-            cArray[n7] = (char)(s.charAt(n7) ^ n3);
-            n4 = n2;
-        }
-        return new String(cArray);
-    }
+      try {
+         sprmzo sprmzo;
+         if ((short)((sprmzo = new sprmzo(sprpdja)).spr_u2501__u00A9_/* $VF was: spr━© */() & 0xFF) != 3) {
+            throw new IllegalStateException(sprmkaa.spr_u2156__u201C_/* $VF was: spr⅖“ */("O>i%j u\"n5~pW\u0004Bpl5h#s?t~"));
+         } else {
+            sprmzo.spr_u250C__u2517_/* $VF was: spr┌┗ */();
+            int i = sprmzo.spr_u250C__u2517_/* $VF was: spr┌┗ */();
+            int j = sprmzo.spr_u250C__u2517_/* $VF was: spr┌┗ */();
+            if (i <= j && j < abyte.length) {
+               byte[] abyte1 = sprmzo.spr_u2046__u2514_/* $VF was: spr⁆└ */(i - (int)sprpdja.spr_u25A6_/* $VF was: spr▦ */());
+               byte[] abyte2 = sprmzo.spr_u2046__u2514_/* $VF was: spr⁆└ */(j - (int)sprpdja.spr_u25A6_/* $VF was: spr▦ */());
+               byte[] abyte3 = sprmzo.spr_u2046__u2514_/* $VF was: spr⁆└ */(abyte.length - (int)sprpdja.spr_u25A6_/* $VF was: spr▦ */());
+               byte[] abyte4 = sprykp.spr_u2590__u251E_/* $VF was: spr▐┞ */(abyte1);
+               byte[] abyte5 = sprykp.spr_u2590__u251E_/* $VF was: spr▐┞ */(abyte2);
+               byte[] abyte6 = sprykp.spr_u2590__u251E_/* $VF was: spr▐┞ */(abyte3);
+               return spruhp.spr_u322B__u20E1__u251E_/* $VF was: spr㈫⃡┞ */(abyte4, abyte5, abyte6);
+            } else {
+               throw new IllegalStateException(sprppy.spr_u2156__u201C_/* $VF was: spr⅖“ */("\rm<%\u0014Q\u0001%=d-dyl*%7j-%/d5l=+"));
+            }
+         }
+      } finally {
+         if (sprpdja != null) {
+            sprpdja.spr_u222C__uFEFF__u2014_/* $VF was: spr∬﻿— */();
+         }
+      }
+   }
 
-    /*
-     * WARNING - Removed try catching itself - possible behaviour change.
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    public static byte[] cfr_renamed_485(byte[] arg0) {
-        sprpdja sprpdja2 = new sprpdja();
-        try {
-            sprruo sprruo2;
-            sprruo sprruo3 = sprruo2 = new sprruo(sprpdja2);
-            sprruo3.cfr_renamed_11594((byte)3);
-            sprruo3.cfr_renamed_17446(0xFFFFFF);
-            sprmep sprmep2 = sprlgp.cfr_renamed_485(arg0);
-            if (sprmep2 == null) {
-                byte[] byArray = null;
-                return byArray;
-            }
-            sprmep sprmep3 = sprmep2;
-            byte[] byArray = sprmbp.cfr_renamed_19094(sprmep3.cfr_renamed_19095());
-            byte[] byArray2 = sprmbp.cfr_renamed_19094(sprmep3.cfr_renamed_19096());
-            byte[] byArray3 = sprmbp.cfr_renamed_19094(sprmep3.cfr_renamed_19097());
-            int n = 10 + byArray.length;
-            int n2 = byArray2.length + n;
-            sprruo sprruo4 = sprruo2;
-            sprruo sprruo5 = sprruo2;
-            sprruo2.cfr_renamed_17446(n);
-            sprruo5.cfr_renamed_17446(n2);
-            sprruo5.cfr_renamed_9854(byArray);
-            sprruo4.cfr_renamed_9854(byArray2);
-            sprruo4.cfr_renamed_9854(byArray3);
-            byte[] byArray4 = sprpdja2.cfr_renamed_4529();
-            return byArray4;
-        }
-        finally {
-            if (sprpdja2 != null) {
-                sprpdja2.cfr_renamed_2637();
-            }
-        }
-    }
+   public static String spr_u2156__u201C_/* $VF was: spr⅖“ */(String s) {
+      int k1 = (3 ^ 5) << 4 ^ 5 << 1;
+      int l1 = 2 ^ 5;
+      int i2 = (3 ^ 5) << 4 ^ (2 ^ 5) << 1;
+      int j2 = s.length();
+      char[] achar1 = new char[j2];
+      boolean flag = true;
+      int j;
+      int i1 = j = j2 - 1;
+      char[] achar = achar1;
+      int k = i2;
+      int l = i1;
+      int i = k1;
+
+      while (l >= 0) {
+         l1 = j;
+         int j1 = s.charAt(j);
+         j--;
+         achar[l1] = (char)(j1 ^ i);
+         if (j < 0) {
+            break;
+         }
+
+         j1 = j--;
+         achar[j1] = (char)(s.charAt(j1) ^ k);
+         l = j;
+      }
+
+      return new String(achar);
+   }
+
+   public static byte[] spr_u251C__u201D_/* $VF was: spr├” */(byte[] abyte) {
+      sprpdja sprpdja = new sprpdja();
+
+      try {
+         sprruo sprruo = new sprruo(sprpdja);
+         sprruo.spr_u00AE__u2503_/* $VF was: spr®┃ */((byte)3);
+         sprruo.spr_u2527__u2517_/* $VF was: spr┧┗ */(16777215);
+         sprmep sprmep;
+         if ((sprmep = sprlgp.spr_u251C__u201D_/* $VF was: spr├” */(abyte)) == null) {
+            return null;
+         }
+
+         byte[] abyte1 = sprmbp.spr_u21A1__u251E_/* $VF was: spr↡┞ */(sprmep.spr_u2583__u251E_/* $VF was: spr▃┞ */());
+         byte[] abyte2 = sprmbp.spr_u21A1__u251E_/* $VF was: spr↡┞ */(sprmep.spr_u224C__u2526_/* $VF was: spr≌┦ */());
+         byte[] abyte3 = sprmbp.spr_u21A1__u251E_/* $VF was: spr↡┞ */(sprmep.spr_u25D1__u251E_/* $VF was: spr◑┞ */());
+         int i = 10 + abyte1.length;
+         int j = abyte2.length + i;
+         sprruo.spr_u2527__u2517_/* $VF was: spr┧┗ */(i);
+         sprruo.spr_u2527__u2517_/* $VF was: spr┧┗ */(j);
+         sprruo.spr_u2551__u2444_/* $VF was: spr║⑄ */(abyte1);
+         sprruo.spr_u2551__u2444_/* $VF was: spr║⑄ */(abyte2);
+         sprruo.spr_u2551__u2444_/* $VF was: spr║⑄ */(abyte3);
+         return sprpdja.spr_u2584__u222B_/* $VF was: spr▄∫ */();
+      } finally {
+         if (sprpdja != null) {
+            sprpdja.spr_u222C__uFEFF__u2014_/* $VF was: spr∬﻿— */();
+         }
+      }
+   }
 }
-

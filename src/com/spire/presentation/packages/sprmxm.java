@@ -1,46 +1,30 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprcan;
-import com.spire.presentation.packages.sprco;
-import com.spire.presentation.packages.sprden;
-import com.spire.presentation.packages.sprqp;
-import com.spire.presentation.packages.sprxgf;
 import java.io.IOException;
 
-public class sprmxm
-implements sprqp {
-    private sprden cfr_renamed_4;
+public class sprmxm implements sprqp {
+   private sprden spr_u2031_;
 
-    public sprmxm(sprden sprden2) {
-        this.cfr_renamed_4 = sprden2;
-    }
+   public sprmxm(sprden sprden) {
+      this.spr_u2031_ = sprden;
+   }
 
-    /*
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    @Override
-    public sprxgf cfr_renamed_119() {
-        try {
-            return this.cfr_renamed_2414();
-        }
-        catch (IOException iOException) {
-            throw new IllegalStateException(iOException.getMessage());
-        }
-    }
+   @Override
+   public sprxgf spr_u201C_/* $VF was: spr“ */() {
+      try {
+         return this.spr_u2510__uFEFF__u2014_/* $VF was: spr┐﻿— */();
+      } catch (IOException ioexception) {
+         throw new IllegalStateException(ioexception.getMessage());
+      }
+   }
 
-    @Override
-    public sprco cfr_renamed_24() throws IOException {
-        return this.cfr_renamed_4.cfr_renamed_24();
-    }
+   @Override
+   public sprco spr_u2500__uFEFF__u2014_/* $VF was: spr─﻿— */() throws IOException {
+      return this.spr_u2031_.spr_u2500__uFEFF__u2014_/* $VF was: spr─﻿— */();
+   }
 
-    @Override
-    public sprxgf cfr_renamed_2414() throws IOException {
-        return sprcan.cfr_renamed_11287(this.cfr_renamed_4.cfr_renamed_4789());
-    }
+   @Override
+   public sprxgf spr_u2510__uFEFF__u2014_/* $VF was: spr┐﻿— */() throws IOException {
+      return sprcan.spr_u2018__u2503_/* $VF was: spr‘┃ */(this.spr_u2031_.spr_u2581__u21C6_/* $VF was: spr▁⇆ */());
+   }
 }
-

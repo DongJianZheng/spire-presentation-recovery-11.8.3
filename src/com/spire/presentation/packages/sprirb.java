@@ -1,200 +1,182 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprfob;
-import com.spire.presentation.packages.sprljg;
-import com.spire.presentation.packages.sprmmb;
-import com.spire.presentation.packages.spruzy;
-import com.spire.presentation.packages.sprwtb;
-import com.spire.presentation.packages.spryrb;
-import com.spire.presentation.packages.sprzjb;
-import com.spire.presentation.packages.sprzra;
 import java.math.BigInteger;
 
-public class sprirb
-extends sprwtb {
-    public static final BigInteger cfr_renamed_91 = sprmmb.cfr_renamed_0;
-    public int[] cfr_renamed_4;
+public class sprirb extends sprwtb {
+   public static final BigInteger spr_u2018_ = sprmmb.spr_u2020_;
+   public int[] spr_u2031_;
 
-    @Override
-    public sprwtb cfr_renamed_952() {
-        int[] nArray = spryrb.cfr_renamed_1631();
-        sprfob.cfr_renamed_1760(sprzjb.cfr_renamed_4, this.cfr_renamed_4, nArray);
-        return new sprirb(nArray);
-    }
+   @Override
+   public sprwtb spr_u233A_/* $VF was: spr⌺ */() {
+      int[] aint = spryrb.spr_u2447__u203B_/* $VF was: spr⑇※ */();
+      sprfob.spr_u2020__u203C_/* $VF was: spr†‼ */(sprzjb.spr_u2031_, this.spr_u2031_, aint);
+      return new sprirb(aint);
+   }
 
-    @Override
-    public boolean cfr_renamed_805() {
-        return spryrb.cfr_renamed_1660(this.cfr_renamed_4);
-    }
+   @Override
+   public boolean spr_u21AE_/* $VF was: spr↮ */() {
+      return spryrb.spr_u2526__u2042_/* $VF was: spr┦⁂ */(this.spr_u2031_);
+   }
 
-    @Override
-    public BigInteger cfr_renamed_1779() {
-        return spryrb.cfr_renamed_1651(this.cfr_renamed_4);
-    }
+   @Override
+   public BigInteger spr_u2158__u203C_/* $VF was: spr⅘‼ */() {
+      return spryrb.spr_u2580__u2042_/* $VF was: spr▀⁂ */(this.spr_u2031_);
+   }
 
-    @Override
-    public int cfr_renamed_1938() {
-        return cfr_renamed_91.bitLength();
-    }
+   @Override
+   public int spr_u2588_/* $VF was: spr█ */() {
+      return spr_u2018_.bitLength();
+   }
 
-    public sprirb() {
-        this.cfr_renamed_4 = spryrb.cfr_renamed_1631();
-    }
+   public sprirb() {
+      this.spr_u2031_ = spryrb.spr_u2447__u203B_/* $VF was: spr⑇※ */();
+   }
 
-    @Override
-    public boolean cfr_renamed_287() {
-        return spryrb.cfr_renamed_1659(this.cfr_renamed_4);
-    }
+   @Override
+   public boolean spr_u224C_/* $VF was: spr≌ */() {
+      return spryrb.spr_u21A1__u203B_/* $VF was: spr↡※ */(this.spr_u2031_);
+   }
 
-    @Override
-    public sprwtb cfr_renamed_1048() {
-        int[] nArray = spryrb.cfr_renamed_1631();
-        sprzjb.cfr_renamed_1627(this.cfr_renamed_4, nArray);
-        return new sprirb(nArray);
-    }
+   @Override
+   public sprwtb spr_u2584__u2021_/* $VF was: spr▄‡ */() {
+      int[] aint = spryrb.spr_u2447__u203B_/* $VF was: spr⑇※ */();
+      sprzjb.spr_u2327__u203B_/* $VF was: spr⌧※ */(this.spr_u2031_, aint);
+      return new sprirb(aint);
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprirb(BigInteger bigInteger) {
-        void arg0;
-        if (bigInteger == null || arg0.signum() < 0 || arg0.compareTo(cfr_renamed_91) >= 0) {
-            throw new IllegalArgumentException(sprljg.cfr_renamed_9("`\u001cn]tI}\u001cqRn]tU|\u001c~Sj\u001cKY{l*\t.w)zqYtX]P}Q}Rl"));
-        }
-        this.cfr_renamed_4 = sprzjb.cfr_renamed_1652((BigInteger)arg0);
-    }
+   public sprirb(BigInteger biginteger) {
+      if (biginteger != null && biginteger.signum() >= 0 && biginteger.compareTo(spr_u2018_) < 0) {
+         this.spr_u2031_ = sprzjb.spr_u2158__u2042_/* $VF was: spr⅘⁂ */(biginteger);
+      } else {
+         throw new IllegalArgumentException(sprljg.spr_u2156__u201C_/* $VF was: spr⅖“ */("`\u001cn]tI}\u001cqRn]tU|\u001c~Sj\u001cKY{l*\t.w)zqYtX]P}Q}Rl"));
+      }
+   }
 
-    public boolean equals(Object arg0) {
-        if (arg0 == this) {
-            return true;
-        }
-        if (!(arg0 instanceof sprirb)) {
-            return false;
-        }
-        sprirb sprirb2 = (sprirb)arg0;
-        return spryrb.cfr_renamed_1648(this.cfr_renamed_4, sprirb2.cfr_renamed_4);
-    }
+   @Override
+   public boolean equals(Object object) {
+      if (object == this) {
+         return true;
+      }
 
-    @Override
-    public sprwtb cfr_renamed_1983(sprwtb arg0) {
-        int[] nArray = spryrb.cfr_renamed_1631();
-        sprzjb.cfr_renamed_1654(this.cfr_renamed_4, ((sprirb)arg0).cfr_renamed_4, nArray);
-        return new sprirb(nArray);
-    }
+      if (!(object instanceof sprirb)) {
+         return false;
+      }
 
-    @Override
-    public sprwtb cfr_renamed_1986(sprwtb arg0) {
-        int[] nArray = spryrb.cfr_renamed_1631();
-        sprzjb.cfr_renamed_2021(this.cfr_renamed_4, ((sprirb)arg0).cfr_renamed_4, nArray);
-        return new sprirb(nArray);
-    }
+      sprirb sprirb = (sprirb)object;
+      return spryrb.spr_u251F__u2042_/* $VF was: spr┟⁂ */(this.spr_u2031_, sprirb.spr_u2031_);
+   }
 
-    @Override
-    public sprwtb cfr_renamed_1908() {
-        int[] nArray = spryrb.cfr_renamed_1631();
-        sprzjb.cfr_renamed_2025(this.cfr_renamed_4, nArray);
-        return new sprirb(nArray);
-    }
+   @Override
+   public sprwtb spr_u2587__u203B_/* $VF was: spr▇※ */(sprwtb sprwtb) {
+      int[] aint = spryrb.spr_u2447__u203B_/* $VF was: spr⑇※ */();
+      sprzjb.spr_u2247__u203B_/* $VF was: spr≇※ */(this.spr_u2031_, ((sprirb)sprwtb).spr_u2031_, aint);
+      return new sprirb(aint);
+   }
 
-    @Override
-    public String cfr_renamed_1985() {
-        return spruzy.cfr_renamed_9("6n\u0006[W>S@TM\fn\to");
-    }
+   @Override
+   public sprwtb spr_u2525__u203C_/* $VF was: spr┥‼ */(sprwtb sprwtb) {
+      int[] aint = spryrb.spr_u2447__u203B_/* $VF was: spr⑇※ */();
+      sprzjb.spr_u2542__u203C_/* $VF was: spr╂‼ */(this.spr_u2031_, ((sprirb)sprwtb).spr_u2031_, aint);
+      return new sprirb(aint);
+   }
 
-    public sprirb(int[] nArray) {
-        this.cfr_renamed_4 = nArray;
-    }
+   @Override
+   public sprwtb spr_u2592__u203C_/* $VF was: spr▒‼ */() {
+      int[] aint = spryrb.spr_u2447__u203B_/* $VF was: spr⑇※ */();
+      sprzjb.spr_u2512__u203C_/* $VF was: spr┒‼ */(this.spr_u2031_, aint);
+      return new sprirb(aint);
+   }
 
-    public int hashCode() {
-        return cfr_renamed_91.hashCode() ^ sprzra.cfr_renamed_536(this.cfr_renamed_4, 0, 8);
-    }
+   @Override
+   public String spr_u2155__u203B_/* $VF was: spr⅕※ */() {
+      return spruzy.spr_u2156__u201C_/* $VF was: spr⅖“ */("6n\u0006[W>S@TM\fn\to");
+   }
 
-    @Override
-    public sprwtb cfr_renamed_1817() {
-        int[] nArray;
-        int[] nArray2 = this.cfr_renamed_4;
-        if (spryrb.cfr_renamed_1660(this.cfr_renamed_4) || spryrb.cfr_renamed_1659(nArray2)) {
-            return this;
-        }
-        int[] nArray3 = spryrb.cfr_renamed_1631();
-        sprzjb.cfr_renamed_1627(nArray2, nArray3);
-        sprzjb.cfr_renamed_2022(nArray3, nArray2, nArray3);
-        int[] nArray4 = spryrb.cfr_renamed_1631();
-        sprzjb.cfr_renamed_1627(nArray3, nArray4);
-        int[] nArray5 = nArray4;
-        sprzjb.cfr_renamed_2022(nArray4, nArray2, nArray5);
-        int[] nArray6 = spryrb.cfr_renamed_1631();
-        sprzjb.cfr_renamed_2026(nArray5, 3, nArray6);
-        sprzjb.cfr_renamed_2022(nArray6, nArray4, nArray6);
-        int[] nArray7 = nArray6;
-        sprzjb.cfr_renamed_2026(nArray6, 3, nArray7);
-        sprzjb.cfr_renamed_2022(nArray7, nArray4, nArray7);
-        int[] nArray8 = nArray7;
-        sprzjb.cfr_renamed_2026(nArray7, 2, nArray8);
-        int[] nArray9 = nArray8;
-        sprzjb.cfr_renamed_2022(nArray9, nArray3, nArray9);
-        int[] nArray10 = spryrb.cfr_renamed_1631();
-        sprzjb.cfr_renamed_2026(nArray8, 11, nArray10);
-        sprzjb.cfr_renamed_2022(nArray10, nArray8, nArray10);
-        int[] nArray11 = nArray8;
-        sprzjb.cfr_renamed_2026(nArray10, 22, nArray11);
-        sprzjb.cfr_renamed_2022(nArray11, nArray10, nArray11);
-        int[] nArray12 = spryrb.cfr_renamed_1631();
-        sprzjb.cfr_renamed_2026(nArray11, 44, nArray12);
-        int[] nArray13 = nArray12;
-        sprzjb.cfr_renamed_2022(nArray13, nArray11, nArray13);
-        int[] nArray14 = spryrb.cfr_renamed_1631();
-        sprzjb.cfr_renamed_2026(nArray12, 88, nArray14);
-        sprzjb.cfr_renamed_2022(nArray14, nArray12, nArray14);
-        int[] nArray15 = nArray12;
-        sprzjb.cfr_renamed_2026(nArray14, 44, nArray15);
-        sprzjb.cfr_renamed_2022(nArray15, nArray11, nArray15);
-        int[] nArray16 = nArray11;
-        sprzjb.cfr_renamed_2026(nArray15, 3, nArray16);
-        sprzjb.cfr_renamed_2022(nArray16, nArray4, nArray16);
-        int[] nArray17 = nArray = nArray16;
-        int[] nArray18 = nArray;
-        sprzjb.cfr_renamed_2026(nArray18, 23, nArray);
-        sprzjb.cfr_renamed_2022(nArray18, nArray10, nArray);
-        sprzjb.cfr_renamed_2026(nArray17, 6, nArray);
-        sprzjb.cfr_renamed_2022(nArray17, nArray3, nArray);
-        sprzjb.cfr_renamed_2026(nArray, 2, nArray);
-        int[] nArray19 = nArray3;
-        sprzjb.cfr_renamed_1627(nArray, nArray19);
-        if (spryrb.cfr_renamed_1648(nArray2, nArray19)) {
-            return new sprirb(nArray);
-        }
-        return null;
-    }
+   public sprirb(int[] aint) {
+      this.spr_u2031_ = aint;
+   }
 
-    @Override
-    public sprwtb cfr_renamed_1984(sprwtb arg0) {
-        int[] nArray = spryrb.cfr_renamed_1631();
-        sprfob.cfr_renamed_1760(sprzjb.cfr_renamed_4, ((sprirb)arg0).cfr_renamed_4, nArray);
-        sprzjb.cfr_renamed_2022(nArray, this.cfr_renamed_4, nArray);
-        return new sprirb(nArray);
-    }
+   @Override
+   public int hashCode() {
+      return spr_u2018_.hashCode() ^ sprzra.spr_u2505__u2021_/* $VF was: spr┅‡ */(this.spr_u2031_, 0, 8);
+   }
 
-    @Override
-    public sprwtb cfr_renamed_1833(sprwtb arg0) {
-        int[] nArray = spryrb.cfr_renamed_1631();
-        sprzjb.cfr_renamed_2022(this.cfr_renamed_4, ((sprirb)arg0).cfr_renamed_4, nArray);
-        return new sprirb(nArray);
-    }
+   @Override
+   public sprwtb spr_u2505__u203C_/* $VF was: spr┅‼ */() {
+      int[] aint = this.spr_u2031_;
+      if (!spryrb.spr_u2526__u2042_/* $VF was: spr┦⁂ */(this.spr_u2031_) && !spryrb.spr_u21A1__u203B_/* $VF was: spr↡※ */(aint)) {
+         int[] aint1;
+         int[] aint14 = aint1 = spryrb.spr_u2447__u203B_/* $VF was: spr⑇※ */();
+         sprzjb.spr_u2327__u203B_/* $VF was: spr⌧※ */(aint, aint1);
+         sprzjb.spr_u258D__u203C_/* $VF was: spr▍‼ */(aint1, aint, aint1);
+         int[] aint2;
+         sprzjb.spr_u2327__u203B_/* $VF was: spr⌧※ */(aint14, aint2 = spryrb.spr_u2447__u203B_/* $VF was: spr⑇※ */());
+         sprzjb.spr_u258D__u203C_/* $VF was: spr▍‼ */(aint2, aint, aint2);
+         int[] aint3 = spryrb.spr_u2447__u203B_/* $VF was: spr⑇※ */();
+         sprzjb.spr_u2534__u203C_/* $VF was: spr┴‼ */(aint2, 3, aint3);
+         sprzjb.spr_u258D__u203C_/* $VF was: spr▍‼ */(aint3, aint2, aint3);
+         int[] aint4 = aint3;
+         sprzjb.spr_u2534__u203C_/* $VF was: spr┴‼ */(aint3, 3, aint4);
+         sprzjb.spr_u258D__u203C_/* $VF was: spr▍‼ */(aint4, aint2, aint4);
+         int[] aint5 = aint4;
+         sprzjb.spr_u2534__u203C_/* $VF was: spr┴‼ */(aint4, 2, aint5);
+         sprzjb.spr_u258D__u203C_/* $VF was: spr▍‼ */(aint5, aint1, aint5);
+         int[] aint6 = spryrb.spr_u2447__u203B_/* $VF was: spr⑇※ */();
+         sprzjb.spr_u2534__u203C_/* $VF was: spr┴‼ */(aint5, 11, aint6);
+         sprzjb.spr_u258D__u203C_/* $VF was: spr▍‼ */(aint6, aint5, aint6);
+         int[] aint7 = aint5;
+         sprzjb.spr_u2534__u203C_/* $VF was: spr┴‼ */(aint6, 22, aint7);
+         sprzjb.spr_u258D__u203C_/* $VF was: spr▍‼ */(aint7, aint6, aint7);
+         int[] aint8 = spryrb.spr_u2447__u203B_/* $VF was: spr⑇※ */();
+         sprzjb.spr_u2534__u203C_/* $VF was: spr┴‼ */(aint7, 44, aint8);
+         sprzjb.spr_u258D__u203C_/* $VF was: spr▍‼ */(aint8, aint7, aint8);
+         int[] aint9 = spryrb.spr_u2447__u203B_/* $VF was: spr⑇※ */();
+         sprzjb.spr_u2534__u203C_/* $VF was: spr┴‼ */(aint8, 88, aint9);
+         sprzjb.spr_u258D__u203C_/* $VF was: spr▍‼ */(aint9, aint8, aint9);
+         int[] aint10 = aint8;
+         sprzjb.spr_u2534__u203C_/* $VF was: spr┴‼ */(aint9, 44, aint10);
+         sprzjb.spr_u258D__u203C_/* $VF was: spr▍‼ */(aint8, aint7, aint10);
+         int[] aint11 = aint7;
+         sprzjb.spr_u2534__u203C_/* $VF was: spr┴‼ */(aint10, 3, aint11);
+         sprzjb.spr_u258D__u203C_/* $VF was: spr▍‼ */(aint11, aint2, aint11);
+         int[] aint12 = aint11;
+         sprzjb.spr_u2534__u203C_/* $VF was: spr┴‼ */(aint12, 23, aint12);
+         sprzjb.spr_u258D__u203C_/* $VF was: spr▍‼ */(aint12, aint6, aint12);
+         sprzjb.spr_u2534__u203C_/* $VF was: spr┴‼ */(aint12, 6, aint12);
+         sprzjb.spr_u258D__u203C_/* $VF was: spr▍‼ */(aint12, aint1, aint12);
+         sprzjb.spr_u2534__u203C_/* $VF was: spr┴‼ */(aint12, 2, aint12);
+         int[] aint13 = aint14;
+         sprzjb.spr_u2327__u203B_/* $VF was: spr⌧※ */(aint12, aint13);
+         return spryrb.spr_u251F__u2042_/* $VF was: spr┟⁂ */(aint, aint13) ? new sprirb(aint12) : null;
+      } else {
+         return this;
+      }
+   }
 
-    @Override
-    public sprwtb cfr_renamed_1773() {
-        int[] nArray = spryrb.cfr_renamed_1631();
-        sprzjb.cfr_renamed_2027(this.cfr_renamed_4, nArray);
-        return new sprirb(nArray);
-    }
+   @Override
+   public sprwtb spr_u2582__u203B_/* $VF was: spr▂※ */(sprwtb sprwtb) {
+      int[] aint = spryrb.spr_u2447__u203B_/* $VF was: spr⑇※ */();
+      sprfob.spr_u2020__u203C_/* $VF was: spr†‼ */(sprzjb.spr_u2031_, ((sprirb)sprwtb).spr_u2031_, aint);
+      sprzjb.spr_u258D__u203C_/* $VF was: spr▍‼ */(aint, this.spr_u2031_, aint);
+      return new sprirb(aint);
+   }
 
-    @Override
-    public boolean cfr_renamed_1930() {
-        return spryrb.cfr_renamed_1662(this.cfr_renamed_4, 0) == 1;
-    }
+   @Override
+   public sprwtb spr_u258D__u203B_/* $VF was: spr▍※ */(sprwtb sprwtb) {
+      int[] aint = spryrb.spr_u2447__u203B_/* $VF was: spr⑇※ */();
+      sprzjb.spr_u258D__u203C_/* $VF was: spr▍‼ */(this.spr_u2031_, ((sprirb)sprwtb).spr_u2031_, aint);
+      return new sprirb(aint);
+   }
+
+   @Override
+   public sprwtb spr_u00AE__u2030_/* $VF was: spr®‰ */() {
+      int[] aint = spryrb.spr_u2447__u203B_/* $VF was: spr⑇※ */();
+      sprzjb.spr_u2515__u203C_/* $VF was: spr┕‼ */(this.spr_u2031_, aint);
+      return new sprirb(aint);
+   }
+
+   @Override
+   public boolean spr_u251C__u203C_/* $VF was: spr├‼ */() {
+      return spryrb.spr_u2592__u2042_/* $VF was: spr▒⁂ */(this.spr_u2031_, 0) == 1;
+   }
 }
-

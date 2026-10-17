@@ -1,57 +1,44 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sproze;
-
 public class sprizk {
-    private int cfr_renamed_2;
-    private byte[] cfr_renamed_3;
-    private int cfr_renamed_4;
+   private int spr_u203C_;
+   private byte[] spr_u201D_;
+   private int spr_u2031_;
 
-    public int hashCode() {
-        sprizk sprizk2 = this;
-        return sprizk2.cfr_renamed_4 ^ sproze.cfr_renamed_95(sprizk2.cfr_renamed_3);
-    }
+   @Override
+   public int hashCode() {
+      return this.spr_u2031_ ^ sproze.spr_u06E9__u2021_/* $VF was: spr۩‡ */(this.spr_u201D_);
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprizk(byte[] byArray, int n, int n2) {
-        void arg1;
-        void arg0;
-        sprizk sprizk2 = this;
-        this.cfr_renamed_3 = sproze.cfr_renamed_158((byte[])arg0);
-        sprizk2.cfr_renamed_4 = arg1;
-        sprizk2.cfr_renamed_2 = n2;
-    }
+   public sprizk(byte[] abyte, int i, int j) {
+      this.spr_u201D_ = sproze.spr_u2592__u201D_/* $VF was: spr▒” */(abyte);
+      this.spr_u2031_ = i;
+      this.spr_u203C_ = j;
+   }
 
-    public sprizk(byte[] arg0, int arg1) {
-        this(arg0, arg1, -1);
-    }
+   public sprizk(byte[] abyte, int i) {
+      this(abyte, i, -1);
+   }
 
-    public boolean equals(Object arg0) {
-        if (!(arg0 instanceof sprizk)) {
-            return false;
-        }
-        sprizk sprizk2 = (sprizk)arg0;
-        if (sprizk2.cfr_renamed_4 != this.cfr_renamed_4) {
-            return false;
-        }
-        return sproze.cfr_renamed_92(this.cfr_renamed_3, sprizk2.cfr_renamed_3);
-    }
+   @Override
+   public boolean equals(Object object) {
+      if (!(object instanceof sprizk)) {
+         return false;
+      }
 
-    public byte[] cfr_renamed_2113() {
-        return sproze.cfr_renamed_158(this.cfr_renamed_3);
-    }
+      sprizk sprizk;
+      return (sprizk = (sprizk)object).spr_u2031_ != this.spr_u2031_ ? false : sproze.spr_u2520__u201D_/* $VF was: spr┠” */(this.spr_u201D_, sprizk.spr_u201D_);
+   }
 
-    public int cfr_renamed_3374() {
-        return this.cfr_renamed_4;
-    }
+   public byte[] spr_u222E__u2031_/* $VF was: spr∮‱ */() {
+      return sproze.spr_u2592__u201D_/* $VF was: spr▒” */(this.spr_u201D_);
+   }
 
-    public int cfr_renamed_3375() {
-        return this.cfr_renamed_2;
-    }
+   public int spr_u322D__u20DF__uFE3B_/* $VF was: spr㈭⃟︻ */() {
+      return this.spr_u2031_;
+   }
+
+   public int spr_u257D__uFE3C_/* $VF was: spr╽︼ */() {
+      return this.spr_u203C_;
+   }
 }
-

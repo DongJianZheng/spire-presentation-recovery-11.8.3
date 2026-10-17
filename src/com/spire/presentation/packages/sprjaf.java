@@ -1,40 +1,31 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprkoe;
-import com.spire.presentation.packages.sprogf;
-import com.spire.presentation.packages.sprwwn;
-import com.spire.presentation.packages.spryyf;
 import java.security.spec.AlgorithmParameterSpec;
 import java.util.HashMap;
 import java.util.Map;
 
-public class sprjaf
-implements AlgorithmParameterSpec {
-    public static final sprjaf cfr_renamed_0 = new sprjaf(spryyf.cfr_renamed_152);
-    private final String cfr_renamed_1;
-    public static final sprjaf cfr_renamed_2 = new sprjaf(spryyf.cfr_renamed_1);
-    public static final sprjaf cfr_renamed_3 = new sprjaf(spryyf.cfr_renamed_107);
-    private static Map cfr_renamed_4 = new HashMap();
+public class sprjaf implements AlgorithmParameterSpec {
+   private sprjaf(spryyf parameters) {
+      this.spr_u2026_ = parameters.spr_u232D__uFEFF__u2014_/* $VF was: spr⌭﻿— */();
+   }
 
-    public static sprjaf cfr_renamed_5644(String arg0) {
-        return (sprjaf)cfr_renamed_4.get(sprkoe.cfr_renamed_425(arg0));
-    }
+   public static final sprjaf spr_u2020_ = new sprjaf(spryyf.spr_u2019_);
+   private final String spr_u2026_;
+   public static final sprjaf spr_u203C_ = new sprjaf(spryyf.spr_u2026_);
+   public static final sprjaf spr_u201D_ = new sprjaf(spryyf.spr_u2122_);
+   private static Map spr_u2031_ = new HashMap();
 
-    static {
-        cfr_renamed_4.put(sprogf.cfr_renamed_9("v2}r,{"), cfr_renamed_0);
-        cfr_renamed_4.put(sprwwn.cfr_renamed_9("=|6<l?"), cfr_renamed_2);
-        cfr_renamed_4.put(sprogf.cfr_renamed_9("v2}q+u"), cfr_renamed_3);
-    }
+   public static sprjaf spr_u322B__u20E1__u222F_/* $VF was: spr㈫⃡∯ */(String s) {
+      return (sprjaf)spr_u2031_.get(sprkoe.spr_u2578__u201D_/* $VF was: spr╸” */(s));
+   }
 
-    public String cfr_renamed_313() {
-        return this.cfr_renamed_1;
-    }
+   static {
+      spr_u2031_.put(sprogf.spr_u2156__u201C_/* $VF was: spr⅖“ */("v2}r,{"), spr_u2020_);
+      spr_u2031_.put(sprwwn.spr_u2156__u201C_/* $VF was: spr⅖“ */("=|6<l?"), spr_u203C_);
+      spr_u2031_.put(sprogf.spr_u2156__u201C_/* $VF was: spr⅖“ */("v2}q+u"), spr_u201D_);
+   }
 
-    private /* synthetic */ sprjaf(spryyf spryyf2) {
-        this.cfr_renamed_1 = spryyf2.cfr_renamed_313();
-    }
+   public String spr_u232D__uFEFF__u2014_/* $VF was: spr⌭﻿— */() {
+      return this.spr_u2026_;
+   }
 }
-

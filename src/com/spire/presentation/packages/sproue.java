@@ -1,23 +1,17 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprgpe;
 import java.util.Date;
 
-public class sproue
-extends sprgpe {
-    public sproue(String arg0) {
-        super(arg0);
-    }
+public class sproue extends sprgpe {
+   public sproue(String s) {
+      super(s);
+   }
 
-    public sproue(byte[] arg0) {
-        super(arg0);
-    }
+   public sproue(byte[] abyte) {
+      super(abyte);
+   }
 
-    public sproue(Date arg0) {
-        super(arg0);
-    }
+   public sproue(Date date) {
+      super(date);
+   }
 }
-

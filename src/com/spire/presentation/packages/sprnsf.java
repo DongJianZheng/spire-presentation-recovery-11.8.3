@@ -1,12 +1,5 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprpnia;
-import com.spire.presentation.packages.sprqzfa;
-import com.spire.presentation.packages.sprxkf;
-import com.spire.presentation.packages.sprybl;
 import java.security.InvalidAlgorithmParameterException;
 import java.security.InvalidKeyException;
 import java.security.InvalidParameterException;
@@ -16,143 +9,116 @@ import java.security.spec.AlgorithmParameterSpec;
 import javax.crypto.BadPaddingException;
 import javax.crypto.ShortBufferException;
 
-public abstract class sprnsf
-extends sprxkf {
-    public AlgorithmParameterSpec cfr_renamed_4;
+public abstract class sprnsf extends sprxkf {
+   public AlgorithmParameterSpec spr_u2031_;
 
-    @Override
-    public final void cfr_renamed_1192(String arg0) {
-    }
+   @Override
+   public final void spr_u3181__u2046_/* $VF was: sprㆁ⁆ */(String s) {
+   }
 
-    @Override
-    public abstract byte[] cfr_renamed_1199(byte[] var1, int var2, int var3) throws BadPaddingException;
+   @Override
+   public abstract byte[] spr_u2543__u2013_/* $VF was: spr╃– */(byte[] abyte, int i, int j) throws BadPaddingException;
 
-    @Override
-    public final int cfr_renamed_1195() {
-        return 0;
-    }
+   @Override
+   public final int spr_u257C_/* $VF was: spr╼ */() {
+      return 0;
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    @Override
-    public final void cfr_renamed_1198(Key key, AlgorithmParameterSpec algorithmParameterSpec, SecureRandom secureRandom) throws InvalidKeyException, InvalidAlgorithmParameterException {
-        void arg2;
-        void arg1;
-        this.cfr_renamed_3 = 1;
-        this.cfr_renamed_1210(key, (AlgorithmParameterSpec)arg1, (SecureRandom)arg2);
-    }
+   @Override
+   public final void spr_uFE3C__u2046_/* $VF was: spr︼⁆ */(Key key, AlgorithmParameterSpec algorithmparameterspec, SecureRandom securerandom) throws InvalidKeyException, InvalidAlgorithmParameterException {
+      this.spr_u201D_ = 1;
+      this.spr_u2328__u2046_/* $VF was: spr⌨⁆ */(key, algorithmparameterspec, securerandom);
+   }
 
-    @Override
-    public final int cfr_renamed_1202(int arg0) {
-        if (this.cfr_renamed_3 == 1) {
-            return this.cfr_renamed_1209(arg0);
-        }
-        return this.cfr_renamed_1207(arg0);
-    }
+   @Override
+   public final int spr_u2584__uFEFF__u2014_/* $VF was: spr▄﻿— */(int i) {
+      return this.spr_u201D_ == 1 ? this.spr_u2583__u2046_/* $VF was: spr▃⁆ */(i) : this.spr_u215F__u2046_/* $VF was: spr⅟⁆ */(i);
+   }
 
-    @Override
-    public abstract byte[] cfr_renamed_1197(byte[] var1, int var2, int var3);
+   @Override
+   public abstract byte[] spr_u2449_/* $VF was: spr⑉ */(byte[] abyte, int i, int j);
 
-    public abstract void cfr_renamed_1208(Key var1, AlgorithmParameterSpec var2) throws InvalidKeyException, InvalidAlgorithmParameterException;
+   public abstract void spr_u3004__u2020_/* $VF was: spr〄† */(Key key, AlgorithmParameterSpec algorithmparameterspec) throws InvalidKeyException, InvalidAlgorithmParameterException;
 
-    /*
-     * WARNING - void declaration
-     */
-    @Override
-    public final void cfr_renamed_1194(Key key, AlgorithmParameterSpec algorithmParameterSpec) throws InvalidKeyException, InvalidAlgorithmParameterException {
-        void arg1;
-        this.cfr_renamed_3 = 2;
-        this.cfr_renamed_1208(key, (AlgorithmParameterSpec)arg1);
-    }
+   @Override
+   public final void spr_u252C__u2046_/* $VF was: spr┬⁆ */(Key key, AlgorithmParameterSpec algorithmparameterspec) throws InvalidKeyException, InvalidAlgorithmParameterException {
+      this.spr_u201D_ = 2;
+      this.spr_u3004__u2020_/* $VF was: spr〄† */(key, algorithmparameterspec);
+   }
 
-    public abstract int cfr_renamed_1209(int var1);
+   public abstract int spr_u2583__u2046_/* $VF was: spr▃⁆ */(int i);
 
-    public abstract void cfr_renamed_1210(Key var1, AlgorithmParameterSpec var2, SecureRandom var3) throws InvalidKeyException, InvalidAlgorithmParameterException;
+   public abstract void spr_u2328__u2046_/* $VF was: spr⌨⁆ */(Key key, AlgorithmParameterSpec algorithmparameterspec, SecureRandom securerandom) throws InvalidKeyException, InvalidAlgorithmParameterException;
 
-    /*
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    public final void cfr_renamed_1211(Key arg0) throws InvalidKeyException {
-        try {
-            this.cfr_renamed_1198(arg0, null, sprybl.cfr_renamed_2794());
-            return;
-        }
-        catch (InvalidAlgorithmParameterException invalidAlgorithmParameterException) {
-            throw new InvalidParameterException(sprpnia.cfr_renamed_9("^!c:**c9b,xid,o-yik%m&x ~!giz(x(g,~,x:*/e;* d ~ k%c3k=c&di\"*k'd&~ih,*'\u007f%f`$"));
-        }
-    }
+   public final void spr_u222F__u2046_/* $VF was: spr∯⁆ */(Key key) throws InvalidKeyException {
+      try {
+         this.spr_uFE3C__u2046_/* $VF was: spr︼⁆ */(key, null, sprybl.spr_u21C6__uFEFF__u2014_/* $VF was: spr⇆﻿— */());
+      } catch (InvalidAlgorithmParameterException invalidalgorithmparameterexception) {
+         throw new InvalidParameterException(
+            sprpnia.spr_u2156__u201C_/* $VF was: spr⅖“ */("^!c:**c9b,xid,o-yik%m&x ~!giz(x(g,~,x:*/e;* d ~ k%c3k=c&di\"*k'd&~ih,*'\u007f%f`$")
+         );
+      }
+   }
 
-    @Override
-    public final void cfr_renamed_1193(String arg0) {
-    }
+   @Override
+   public final void spr_u251A__u2046_/* $VF was: spr┚⁆ */(String s) {
+   }
 
-    public abstract int cfr_renamed_1207(int var1);
+   public abstract int spr_u215F__u2046_/* $VF was: spr⅟⁆ */(int i);
 
-    @Override
-    public final int cfr_renamed_1200(byte[] arg0, int arg1, int arg2, byte[] arg3, int arg4) throws ShortBufferException, BadPaddingException {
-        if (arg3.length < this.cfr_renamed_1202(arg2)) {
-            throw new ShortBufferException(sprqzfa.cfr_renamed_9("\u00107+2*6\u007f *$9'-b+-0b,*00+l"));
-        }
-        byte[] byArray = this.cfr_renamed_1199(arg0, arg1, arg2);
-        System.arraycopy(byArray, 0, arg3, arg4, byArray.length);
-        return byArray.length;
-    }
+   @Override
+   public final int spr_u3004__u2046_/* $VF was: spr〄⁆ */(byte[] abyte, int i, int j, byte[] abyte1, int k) throws ShortBufferException, BadPaddingException {
+      if (abyte1.length < this.spr_u2584__uFEFF__u2014_/* $VF was: spr▄﻿— */(j)) {
+         throw new ShortBufferException(sprqzfa.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u00107+2*6\u007f *$9'-b+-0b,*00+l"));
+      }
 
-    /*
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    public final void cfr_renamed_1064(Key arg0, SecureRandom arg1) throws InvalidKeyException {
-        try {
-            this.cfr_renamed_1198(arg0, null, arg1);
-            return;
-        }
-        catch (InvalidAlgorithmParameterException invalidAlgorithmParameterException) {
-            throw new InvalidParameterException(sprpnia.cfr_renamed_9("^!c:**c9b,xid,o-yik%m&x ~!giz(x(g,~,x:*/e;* d ~ k%c3k=c&di\"*k'd&~ih,*'\u007f%f`$"));
-        }
-    }
+      byte[] abyte2;
+      System.arraycopy(abyte2 = this.spr_u2543__u2013_/* $VF was: spr╃– */(abyte, i, j), 0, abyte1, k, abyte2.length);
+      return abyte2.length;
+   }
 
-    @Override
-    public final byte[] cfr_renamed_1205() {
-        return null;
-    }
+   public final void spr_u2122__u2020_/* $VF was: spr™† */(Key key, SecureRandom securerandom) throws InvalidKeyException {
+      try {
+         this.spr_uFE3C__u2046_/* $VF was: spr︼⁆ */(key, null, securerandom);
+      } catch (InvalidAlgorithmParameterException invalidalgorithmparameterexception) {
+         throw new InvalidParameterException(
+            sprpnia.spr_u2156__u201C_/* $VF was: spr⅖“ */("^!c:**c9b,xid,o-yik%m&x ~!giz(x(g,~,x:*/e;* d ~ k%c3k=c&di\"*k'd&~ih,*'\u007f%f`$")
+         );
+      }
+   }
 
-    public final void cfr_renamed_1212(Key arg0, AlgorithmParameterSpec arg1) throws InvalidKeyException, InvalidAlgorithmParameterException {
-        this.cfr_renamed_1198(arg0, arg1, sprybl.cfr_renamed_2794());
-    }
+   @Override
+   public final byte[] spr_u252A_/* $VF was: spr┪ */() {
+      return null;
+   }
 
-    @Override
-    public final AlgorithmParameterSpec cfr_renamed_284() {
-        return this.cfr_renamed_4;
-    }
+   public final void spr_u2555__u2046_/* $VF was: spr╕⁆ */(Key key, AlgorithmParameterSpec algorithmparameterspec) throws InvalidKeyException, InvalidAlgorithmParameterException {
+      this.spr_uFE3C__u2046_/* $VF was: spr︼⁆ */(key, algorithmparameterspec, sprybl.spr_u21C6__uFEFF__u2014_/* $VF was: spr⇆﻿— */());
+   }
 
-    @Override
-    public final int cfr_renamed_1201(byte[] arg0, int arg1, int arg2, byte[] arg3, int arg4) throws ShortBufferException {
-        if (arg3.length < this.cfr_renamed_1202(arg2)) {
-            throw new ShortBufferException(sprqzfa.cfr_renamed_9("07+2*6"));
-        }
-        byte[] byArray = this.cfr_renamed_1197(arg0, arg1, arg2);
-        System.arraycopy(byArray, 0, arg3, arg4, byArray.length);
-        return byArray.length;
-    }
+   @Override
+   public final AlgorithmParameterSpec spr_u25D1_/* $VF was: spr◑ */() {
+      return this.spr_u2031_;
+   }
 
-    /*
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    public final void cfr_renamed_1213(Key arg0) throws InvalidKeyException {
-        try {
-            this.cfr_renamed_1194(arg0, null);
-            return;
-        }
-        catch (InvalidAlgorithmParameterException invalidAlgorithmParameterException) {
-            throw new InvalidParameterException(sprpnia.cfr_renamed_9("^!c:**c9b,xid,o-yik%m&x ~!giz(x(g,~,x:*/e;* d ~ k%c3k=c&di\"*k'd&~ih,*'\u007f%f`$"));
-        }
-    }
+   @Override
+   public final int spr_u2586__u2046_/* $VF was: spr▆⁆ */(byte[] abyte, int i, int j, byte[] abyte1, int k) throws ShortBufferException {
+      if (abyte1.length < this.spr_u2584__uFEFF__u2014_/* $VF was: spr▄﻿— */(j)) {
+         throw new ShortBufferException(sprqzfa.spr_u2156__u201C_/* $VF was: spr⅖“ */("07+2*6"));
+      }
+
+      byte[] abyte2;
+      System.arraycopy(abyte2 = this.spr_u2449_/* $VF was: spr⑉ */(abyte, i, j), 0, abyte1, k, abyte2.length);
+      return abyte2.length;
+   }
+
+   public final void spr_u21C6__u2046_/* $VF was: spr⇆⁆ */(Key key) throws InvalidKeyException {
+      try {
+         this.spr_u252C__u2046_/* $VF was: spr┬⁆ */(key, null);
+      } catch (InvalidAlgorithmParameterException invalidalgorithmparameterexception) {
+         throw new InvalidParameterException(
+            sprpnia.spr_u2156__u201C_/* $VF was: spr⅖“ */("^!c:**c9b,xid,o-yik%m&x ~!giz(x(g,~,x:*/e;* d ~ k%c3k=c&di\"*k'd&~ih,*'\u007f%f`$")
+         );
+      }
+   }
 }
-

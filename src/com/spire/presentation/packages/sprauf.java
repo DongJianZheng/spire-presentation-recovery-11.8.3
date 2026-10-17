@@ -1,49 +1,32 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprfeg;
-import com.spire.presentation.packages.sprgf;
-import com.spire.presentation.packages.sprgye;
-import com.spire.presentation.packages.sprii;
-import com.spire.presentation.packages.sprkyf;
-import com.spire.presentation.packages.sproyf;
-import com.spire.presentation.packages.sprptf;
-import com.spire.presentation.packages.sprryf;
-import com.spire.presentation.packages.sprsil;
-import com.spire.presentation.packages.sprwag;
 import java.security.SecureRandom;
 
-public class sprauf
-implements sprii {
-    private sprgf cfr_renamed_3;
-    private SecureRandom cfr_renamed_4;
+public class sprauf implements sprii {
+   private sprgf spr_u201D_;
+   private SecureRandom spr_u2031_;
 
-    @Override
-    public sprsil cfr_renamed_1223() {
-        sprkyf sprkyf2 = new sprkyf();
-        byte[] byArray = new byte[1088];
-        this.cfr_renamed_4.nextBytes(byArray);
-        byte[] byArray2 = new byte[1056];
-        System.arraycopy(byArray, 32, byArray2, 0, 1024);
-        sprkyf sprkyf3 = sprkyf2;
-        sprkyf3.cfr_renamed_2 = 11;
-        sprkyf3.cfr_renamed_3 = 0L;
-        sprkyf3.cfr_renamed_4 = 0L;
-        sprfeg.cfr_renamed_6052(new sprptf(this.cfr_renamed_3), byArray2, 1024, 5, byArray, sprkyf2, byArray2, 0);
-        return new sprsil(new sprryf(byArray2, this.cfr_renamed_3.cfr_renamed_1315()), new sprwag(byArray, this.cfr_renamed_3.cfr_renamed_1315()));
-    }
+   @Override
+   public sprsil spr_u2503_/* $VF was: spr┃ */() {
+      sprkyf sprkyf = new sprkyf();
+      byte[] abyte2 = new byte[1088];
+      boolean flag = true;
+      byte[] abyte = abyte2;
+      this.spr_u2031_.nextBytes(abyte);
+      abyte2 = new byte[1056];
+      flag = true;
+      byte[] abyte1 = abyte2;
+      System.arraycopy(abyte, 32, abyte1, 0, 1024);
+      sprkyf.spr_u203C_ = 11;
+      sprkyf.spr_u201D_ = 0L;
+      sprkyf.spr_u2031_ = 0L;
+      sprfeg.spr_u2540__u2243_/* $VF was: spr╀≃ */(new sprptf(this.spr_u201D_), abyte1, 1024, 5, abyte, sprkyf, abyte1, 0);
+      return new sprsil(new sprryf(abyte1, this.spr_u201D_.spr_u2589_/* $VF was: spr▉ */()), new sprwag(abyte, this.spr_u201D_.spr_u2589_/* $VF was: spr▉ */()));
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    @Override
-    public void cfr_renamed_5536(sprgye sprgye2) {
-        void arg0;
-        sprauf sprauf2 = this;
-        sprauf2.cfr_renamed_4 = arg0.cfr_renamed_1295();
-        sprauf2.cfr_renamed_3 = ((sproyf)sprgye2).cfr_renamed_3234();
-    }
+   @Override
+   public void spr_u253A_/* $VF was: spr┺ */(sprgye sprgye) {
+      this.spr_u2031_ = sprgye.spr_u257D__u2046_/* $VF was: spr╽⁆ */();
+      this.spr_u201D_ = ((sproyf)sprgye).spr_u2579__uFEFF__u2014_/* $VF was: spr╹﻿— */();
+   }
 }
-

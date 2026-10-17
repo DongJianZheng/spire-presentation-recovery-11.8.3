@@ -1,38 +1,31 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprdl;
-import com.spire.presentation.packages.sprlem;
-import com.spire.presentation.packages.sprqo;
-import com.spire.presentation.packages.spruaf;
-import com.spire.presentation.packages.sprvaea;
-import com.spire.presentation.packages.sprwr;
 import java.util.HashMap;
 import java.util.Map;
 
 public class sprekg {
-    private static final Map cfr_renamed_4 = new HashMap();
+   private static final Map spr_u2031_ = new HashMap();
 
-    public static int cfr_renamed_7356(sprlem arg0) {
-        if (!cfr_renamed_4.containsKey(arg0)) {
-            throw new IllegalStateException(new StringBuilder().insert(0, sprvaea.cfr_renamed_9(";qum4r!>&w/{ux:lu\u007f9y:l<j=so>")).append(arg0).toString());
-        }
-        return (Integer)cfr_renamed_4.get(arg0);
-    }
+   public static int spr_u258D__u2327_/* $VF was: spr▍⌧ */(sprlem sprlem) {
+      if (!spr_u2031_.containsKey(sprlem)) {
+         throw new IllegalStateException(
+            new StringBuilder().insert(0, sprvaea.spr_u2156__u201C_/* $VF was: spr⅖“ */(";qum4r!>&w/{ux:lu\u007f9y:l<j=so>")).append(sprlem).toString()
+         );
+      } else {
+         return (Integer)spr_u2031_.get(sprlem);
+      }
+   }
 
-    static {
-        cfr_renamed_4.put(sprdl.cfr_renamed_1763, spruaf.cfr_renamed_279(20));
-        cfr_renamed_4.put(sprdl.cfr_renamed_131, spruaf.cfr_renamed_279(32));
-        cfr_renamed_4.put(sprdl.cfr_renamed_2956, spruaf.cfr_renamed_279(64));
-        cfr_renamed_4.put(sprdl.cfr_renamed_3240, spruaf.cfr_renamed_279(28));
-        cfr_renamed_4.put(sprdl.cfr_renamed_1223, spruaf.cfr_renamed_279(48));
-        cfr_renamed_4.put(sprwr.cfr_renamed_105, spruaf.cfr_renamed_279(28));
-        cfr_renamed_4.put(sprwr.cfr_renamed_728, spruaf.cfr_renamed_279(32));
-        cfr_renamed_4.put(sprwr.cfr_renamed_145, spruaf.cfr_renamed_279(48));
-        cfr_renamed_4.put(sprwr.cfr_renamed_119, spruaf.cfr_renamed_279(64));
-        cfr_renamed_4.put(sprqo.cfr_renamed_4, spruaf.cfr_renamed_279(32));
-    }
+   static {
+      spr_u2031_.put(sprdl.spr_u2526_, spruaf.spr_u2449__u201D_/* $VF was: spr⑉” */(20));
+      spr_u2031_.put(sprdl.spr_u2247_, spruaf.spr_u2449__u201D_/* $VF was: spr⑉” */(32));
+      spr_u2031_.put(sprdl.spr_u2585_, spruaf.spr_u2449__u201D_/* $VF was: spr⑉” */(64));
+      spr_u2031_.put(sprdl.spr_u250C__uFEFF__u2014_, spruaf.spr_u2449__u201D_/* $VF was: spr⑉” */(28));
+      spr_u2031_.put(sprdl.spr_u2503_, spruaf.spr_u2449__u201D_/* $VF was: spr⑉” */(48));
+      spr_u2031_.put(sprwr.spr_u203B_, spruaf.spr_u2449__u201D_/* $VF was: spr⑉” */(28));
+      spr_u2031_.put(sprwr.spr_u222C_, spruaf.spr_u2449__u201D_/* $VF was: spr⑉” */(32));
+      spr_u2031_.put(sprwr.spr_uFEFF__u2014_, spruaf.spr_u2449__u201D_/* $VF was: spr⑉” */(48));
+      spr_u2031_.put(sprwr.spr_u201C_, spruaf.spr_u2449__u201D_/* $VF was: spr⑉” */(64));
+      spr_u2031_.put(sprqo.spr_u2031_, spruaf.spr_u2449__u201D_/* $VF was: spr⑉” */(32));
+   }
 }
-

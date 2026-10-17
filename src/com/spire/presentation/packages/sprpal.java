@@ -1,62 +1,49 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprddl;
-import com.spire.presentation.packages.spreyl;
-import com.spire.presentation.packages.sprouk;
-import com.spire.presentation.packages.sprpxe;
-import com.spire.presentation.packages.sprqnl;
+public class sprpal extends sprouk {
+   public sprpal() {
+   }
 
-public class sprpal
-extends sprouk {
-    public sprpal() {
-    }
+   @Override
+   public int spr_u2542__uFEFF__u2014_/* $VF was: spr╂﻿— */() {
+      return 16;
+   }
 
-    @Override
-    public int cfr_renamed_2404() {
-        return 16;
-    }
+   @Override
+   public long spr_u253F__u2046_/* $VF was: spr┿⁆ */() throws sprddl, IllegalStateException {
+      throw new UnsupportedOperationException(sprqnl.spr_u2156__u201C_/* $VF was: spr⅖“ */("]'\u007f!W)U`\u0010hP;\u0019&V<\u0019;L8I'K<\\,"));
+   }
 
-    @Override
-    public long cfr_renamed_1206() throws sprddl, IllegalStateException {
-        throw new UnsupportedOperationException(sprqnl.cfr_renamed_9("]'\u007f!W)U`\u0010hP;\u0019&V<\u0019;L8I'K<\\,"));
-    }
+   public sprpal(int i, int j) {
+      super(i, j);
+   }
 
-    public sprpal(int arg0, int arg1) {
-        super(arg0, arg1);
-    }
+   @Override
+   public int spr_u257E_/* $VF was: spr╾ */(byte[] abyte, int i) throws sprddl, IllegalStateException {
+      this.spr_u2020_ = this.spr_u2020_ >>> (7 - this.spr_u00A9_ << 3);
+      this.spr_u2020_ >>>= 8;
+      this.spr_u2020_ = this.spr_u2020_ | ((this.spr_u203C_ << 3) + this.spr_u00A9_ & 255L) << 56;
+      this.spr_u252A__uFE3C_/* $VF was: spr┪︼ */();
+      this.spr_u2031_ ^= 238L;
+      this.spr_u2513__uFE3C_/* $VF was: spr┓︼ */(this.spr_u2019_);
+      long j = this.spr_u00AE_ ^ this.spr_u00B6_ ^ this.spr_u2031_ ^ this.spr_u201D_;
+      this.spr_u00B6_ ^= 221L;
+      this.spr_u2513__uFE3C_/* $VF was: spr┓︼ */(this.spr_u2019_);
+      long k = this.spr_u00AE_ ^ this.spr_u00B6_ ^ this.spr_u2031_ ^ this.spr_u201D_;
+      this.spr_u2504_/* $VF was: spr┄ */();
+      sprpxe.spr_u233E__u2021_/* $VF was: spr⌾‡ */(j, abyte, i);
+      sprpxe.spr_u233E__u2021_/* $VF was: spr⌾‡ */(k, abyte, i + 8);
+      return 16;
+   }
 
-    @Override
-    public int cfr_renamed_1219(byte[] arg0, int arg1) throws sprddl, IllegalStateException {
-        sprpal sprpal2 = this;
-        sprpal2.cfr_renamed_0 >>>= 7 - this.cfr_renamed_86 << 3;
-        sprpal2.cfr_renamed_0 >>>= 8;
-        sprpal2.cfr_renamed_0 |= ((long)((this.cfr_renamed_2 << 3) + this.cfr_renamed_86) & 0xFFL) << 56;
-        sprpal2.cfr_renamed_3469();
-        sprpal2.cfr_renamed_4 ^= 0xEEL;
-        sprpal2.cfr_renamed_3468(sprpal2.cfr_renamed_152);
-        long l = sprpal2.cfr_renamed_93 ^ this.cfr_renamed_112 ^ this.cfr_renamed_4 ^ this.cfr_renamed_3;
-        sprpal2.cfr_renamed_112 ^= 0xDDL;
-        sprpal2.cfr_renamed_3468(sprpal2.cfr_renamed_152);
-        long l2 = sprpal2.cfr_renamed_93 ^ this.cfr_renamed_112 ^ this.cfr_renamed_4 ^ this.cfr_renamed_3;
-        sprpal2.cfr_renamed_41();
-        sprpxe.cfr_renamed_444(l, arg0, arg1);
-        sprpxe.cfr_renamed_444(l2, arg0, arg1 + 8);
-        return 16;
-    }
+   @Override
+   public String spr_u2589_/* $VF was: spr▉ */() {
+      return new StringBuilder().insert(0, spreyl.spr_u2156__u201C_/* $VF was: spr⅖“ */("KThuyNp\f*\u00055")).append(this.spr_u2018_).append("-").append(this.spr_u2019_).toString();
+   }
 
-    @Override
-    public String cfr_renamed_1315() {
-        return new StringBuilder().insert(0, spreyl.cfr_renamed_9("KThuyNp\f*\u00055")).append(this.cfr_renamed_91).append("-").append(this.cfr_renamed_152).toString();
-    }
-
-    @Override
-    public void cfr_renamed_41() {
-        sprpal sprpal2 = this;
-        super.cfr_renamed_41();
-        sprpal2.cfr_renamed_112 ^= 0xEEL;
-    }
+   @Override
+   public void spr_u2504_/* $VF was: spr┄ */() {
+      super.spr_u2504_/* $VF was: spr┄ */();
+      this.spr_u00B6_ ^= 238L;
+   }
 }
-

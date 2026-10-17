@@ -1,113 +1,108 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprexl;
-import com.spire.presentation.packages.sprgpe;
-import com.spire.presentation.packages.sprkj;
-import com.spire.presentation.packages.sprkra;
-import com.spire.presentation.packages.sproue;
-import com.spire.presentation.packages.sprrpe;
-import com.spire.presentation.packages.spruqe;
-import com.spire.presentation.packages.sprvva;
-import com.spire.presentation.packages.spryte;
-import com.spire.presentation.packages.sprywc;
 import java.text.ParseException;
 import java.text.SimpleDateFormat;
 import java.util.Date;
 import java.util.Locale;
 import java.util.SimpleTimeZone;
 
-public class spruzd
-extends sprkra
-implements sprkj {
-    public sprvva cfr_renamed_4;
+public class spruzd extends sprkra implements sprkj {
+   public sprvva spr_u2031_;
 
-    /*
-     * WARNING - Removed back jump from a try to a catch block - possible behaviour change.
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    public Date cfr_renamed_110() {
-        try {
-            if (!(this.cfr_renamed_4 instanceof sprgpe)) return ((sprrpe)this.cfr_renamed_4).cfr_renamed_110();
-            return ((sprgpe)this.cfr_renamed_4).cfr_renamed_4475();
-        }
-        catch (ParseException parseException) {
-            throw new IllegalStateException(new StringBuilder().insert(0, sprywc.cfr_renamed_9("\u001fz\u0000u\u001a}\u00124\u0012u\u0002qVg\u0002f\u001fz\u0011.V")).append(parseException.getMessage()).toString());
-        }
-    }
+   public Date spr_u2557__u2031_/* $VF was: spr╗‱ */() {
+      try {
+         return this.spr_u2031_ instanceof sprgpe ? ((sprgpe)this.spr_u2031_).spr_u25CD__u222B_/* $VF was: spr◍∫ */() : ((sprrpe)this.spr_u2031_).spr_u2557__u2031_/* $VF was: spr╗‱ */();
+      } catch (ParseException parseexception) {
+         throw new IllegalStateException(
+            new StringBuilder()
+               .insert(0, sprywc.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u001fz\u0000u\u001a}\u00124\u0012u\u0002qVg\u0002f\u001fz\u0011.V"))
+               .append(parseexception.getMessage())
+               .toString()
+         );
+      }
+   }
 
-    public static spruzd cfr_renamed_23(Object arg0) {
-        if (arg0 == null || arg0 instanceof spruzd) {
-            return (spruzd)arg0;
-        }
-        if (arg0 instanceof sprgpe) {
-            return new spruzd((sprgpe)arg0);
-        }
-        if (arg0 instanceof sprrpe) {
-            return new spruzd((sprrpe)arg0);
-        }
-        throw new IllegalArgumentException(new StringBuilder().insert(0, sprexl.cfr_renamed_9("[|E|Ae@2ApDwMf\u000e{@2HsMfA`W(\u000e")).append(arg0.getClass().getName()).toString());
-    }
+   public static spruzd spr_u2531__u201C_/* $VF was: spr┱“ */(Object object) {
+      if (object == null || object instanceof spruzd) {
+         return (spruzd)object;
+      } else if (object instanceof sprgpe) {
+         return new spruzd((sprgpe)object);
+      } else if (object instanceof sprrpe) {
+         return new spruzd((sprrpe)object);
+      } else {
+         throw new IllegalArgumentException(
+            new StringBuilder()
+               .insert(0, sprexl.spr_u2156__u201C_/* $VF was: spr⅖“ */("[|E|Ae@2ApDwMf\u000e{@2HsMfA`W(\u000e"))
+               .append(object.getClass().getName())
+               .toString()
+         );
+      }
+   }
 
-    public String cfr_renamed_2147() {
-        if (this.cfr_renamed_4 instanceof sprgpe) {
-            return ((sprgpe)this.cfr_renamed_4).cfr_renamed_4476();
-        }
-        return ((sprrpe)this.cfr_renamed_4).cfr_renamed_2147();
-    }
+   public String spr_u215E__u21A0_/* $VF was: spr⅞↠ */() {
+      return this.spr_u2031_ instanceof sprgpe ? ((sprgpe)this.spr_u2031_).spr_u3181__u21C6_/* $VF was: sprㆁ⇆ */() : ((sprrpe)this.spr_u2031_).spr_u215E__u21A0_/* $VF was: spr⅞↠ */();
+   }
 
-    public spruzd(Date arg0) {
-        SimpleTimeZone simpleTimeZone = new SimpleTimeZone(0, sprywc.cfr_renamed_9(","));
-        SimpleDateFormat simpleDateFormat = new SimpleDateFormat(sprexl.cfr_renamed_9("kWkW_cvJZf\u007fCa]"));
-        simpleDateFormat.setTimeZone(simpleTimeZone);
-        String string = new StringBuilder().insert(0, simpleDateFormat.format(arg0)).append(sprywc.cfr_renamed_9(",")).toString();
-        int n = Integer.parseInt(string.substring(0, 4));
-        if (n < 1950 || n > 2049) {
-            this.cfr_renamed_4 = new spruqe(string);
-            return;
-        }
-        this.cfr_renamed_4 = new sproue(string.substring(2));
-    }
+   public spruzd(Date date) {
+      SimpleTimeZone simpletimezone = new SimpleTimeZone(0, sprywc.spr_u2156__u201C_/* $VF was: spr⅖“ */(","));
+      SimpleDateFormat simpledateformat;
+      (simpledateformat = new SimpleDateFormat(sprexl.spr_u2156__u201C_/* $VF was: spr⅖“ */("kWkW_cvJZf\u007fCa]"))).setTimeZone(simpletimezone);
+      String s;
+      int i;
+      if ((
+               i = Integer.parseInt(
+                  (s = new StringBuilder().insert(0, simpledateformat.format(date)).append(sprywc.spr_u2156__u201C_/* $VF was: spr⅖“ */(",")).toString()).substring(0, 4)
+               )
+            )
+            >= 1950
+         && i <= 2049) {
+         this.spr_u2031_ = new sproue(s.substring(2));
+      } else {
+         this.spr_u2031_ = new spruqe(s);
+      }
+   }
 
-    @Override
-    public sprvva cfr_renamed_119() {
-        return this.cfr_renamed_4;
-    }
+   @Override
+   public sprvva spr_u201C_/* $VF was: spr“ */() {
+      return this.spr_u2031_;
+   }
 
-    public spruzd(Date arg0, Locale arg1) {
-        SimpleTimeZone simpleTimeZone = new SimpleTimeZone(0, sprexl.cfr_renamed_9("t"));
-        SimpleDateFormat simpleDateFormat = new SimpleDateFormat(sprywc.cfr_renamed_9("m\u000fm\u000fY;p\u0012\\>y\u001bg\u0005"), arg1);
-        simpleDateFormat.setTimeZone(simpleTimeZone);
-        String string = new StringBuilder().insert(0, simpleDateFormat.format(arg0)).append(sprexl.cfr_renamed_9("t")).toString();
-        int n = Integer.parseInt(string.substring(0, 4));
-        if (n < 1950 || n > 2049) {
-            this.cfr_renamed_4 = new spruqe(string);
-            return;
-        }
-        this.cfr_renamed_4 = new sproue(string.substring(2));
-    }
+   public spruzd(Date date, Locale locale) {
+      SimpleTimeZone simpletimezone = new SimpleTimeZone(0, sprexl.spr_u2156__u201C_/* $VF was: spr⅖“ */("t"));
+      SimpleDateFormat simpledateformat;
+      (simpledateformat = new SimpleDateFormat(sprywc.spr_u2156__u201C_/* $VF was: spr⅖“ */("m\u000fm\u000fY;p\u0012\\>y\u001bg\u0005"), locale))
+         .setTimeZone(simpletimezone);
+      String s;
+      int i;
+      if ((
+               i = Integer.parseInt(
+                  (s = new StringBuilder().insert(0, simpledateformat.format(date)).append(sprexl.spr_u2156__u201C_/* $VF was: spr⅖“ */("t")).toString()).substring(0, 4)
+               )
+            )
+            >= 1950
+         && i <= 2049) {
+         this.spr_u2031_ = new sproue(s.substring(2));
+      } else {
+         this.spr_u2031_ = new spruqe(s);
+      }
+   }
 
-    public String toString() {
-        return this.cfr_renamed_2147();
-    }
+   @Override
+   public String toString() {
+      return this.spr_u215E__u21A0_/* $VF was: spr⅞↠ */();
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public spruzd(sprvva sprvva2) {
-        void arg0;
-        if (!(sprvva2 instanceof sprgpe) && !(arg0 instanceof sprrpe)) {
-            throw new IllegalArgumentException(sprywc.cfr_renamed_9("\u0003z\u001dz\u0019c\u00184\u0019v\u001cq\u0015`Vd\u0017g\u0005q\u00124\u0002{V@\u001fy\u0013"));
-        }
-        this.cfr_renamed_4 = arg0;
-    }
+   public spruzd(sprvva sprvva) {
+      if (!(sprvva instanceof sprgpe) && !(sprvva instanceof sprrpe)) {
+         throw new IllegalArgumentException(
+            sprywc.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u0003z\u001dz\u0019c\u00184\u0019v\u001cq\u0015`Vd\u0017g\u0005q\u00124\u0002{V@\u001fy\u0013")
+         );
+      }
 
-    public static spruzd cfr_renamed_341(spryte arg0, boolean arg1) {
-        return spruzd.cfr_renamed_23(arg0.cfr_renamed_2456());
-    }
+      this.spr_u2031_ = sprvva;
+   }
+
+   public static spruzd spr_u2516__u201C_/* $VF was: spr┖“ */(spryte spryte, boolean i) {
+      return spr_u2531__u201C_/* $VF was: spr┱“ */(spryte.spr_u2514__u2022_/* $VF was: spr└• */());
+   }
 }
-

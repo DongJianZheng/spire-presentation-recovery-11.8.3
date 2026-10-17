@@ -1,56 +1,44 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprygd;
-import com.spire.presentation.packages.sprzdd;
 import java.math.BigInteger;
 
-public class sprijd
-extends sprzdd {
-    private BigInteger cfr_renamed_2;
-    private BigInteger cfr_renamed_3;
-    private BigInteger cfr_renamed_4;
+public class sprijd extends sprzdd {
+   private BigInteger spr_u203C_;
+   private BigInteger spr_u201D_;
+   private BigInteger spr_u2031_;
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprijd(sprygd sprygd2, BigInteger bigInteger, BigInteger bigInteger2, BigInteger bigInteger3) {
-        void arg2;
-        void arg1;
-        void arg0;
-        sprijd sprijd2 = this;
-        super(false, (sprygd)arg0);
-        this.cfr_renamed_3 = arg1;
-        sprijd2.cfr_renamed_4 = arg2;
-        sprijd2.cfr_renamed_2 = bigInteger3;
-    }
+   public sprijd(sprygd sprygd, BigInteger biginteger, BigInteger biginteger1, BigInteger biginteger2) {
+      super(false, sprygd);
+      this.spr_u201D_ = biginteger;
+      this.spr_u2031_ = biginteger1;
+      this.spr_u203C_ = biginteger2;
+   }
 
-    public BigInteger cfr_renamed_3369() {
-        return this.cfr_renamed_3;
-    }
+   public BigInteger spr_u2532__u00AC_/* $VF was: spr┲¬ */() {
+      return this.spr_u201D_;
+   }
 
-    public BigInteger cfr_renamed_2112() {
-        return this.cfr_renamed_4;
-    }
+   public BigInteger spr_u2026__uFEFF__u2014_/* $VF was: spr…﻿— */() {
+      return this.spr_u2031_;
+   }
 
-    @Override
-    public boolean equals(Object arg0) {
-        if (!(arg0 instanceof sprijd)) {
-            return false;
-        }
-        sprijd sprijd2 = (sprijd)arg0;
-        return sprijd2.cfr_renamed_3369().equals(this.cfr_renamed_3) && sprijd2.cfr_renamed_2112().equals(this.cfr_renamed_4) && sprijd2.cfr_renamed_1153().equals(this.cfr_renamed_2) && super.equals(arg0);
-    }
+   @Override
+   public boolean equals(Object object) {
+      sprijd sprijd;
+      return !(object instanceof sprijd)
+         ? false
+         : (sprijd = (sprijd)object).spr_u2532__u00AC_/* $VF was: spr┲¬ */().equals(this.spr_u201D_)
+            && sprijd.spr_u2026__uFEFF__u2014_/* $VF was: spr…﻿— */().equals(this.spr_u2031_)
+            && sprijd.spr_u2507__u2046_/* $VF was: spr┇⁆ */().equals(this.spr_u203C_)
+            && super.equals(object);
+   }
 
-    public BigInteger cfr_renamed_1153() {
-        return this.cfr_renamed_2;
-    }
+   public BigInteger spr_u2507__u2046_/* $VF was: spr┇⁆ */() {
+      return this.spr_u203C_;
+   }
 
-    @Override
-    public int hashCode() {
-        return this.cfr_renamed_3.hashCode() ^ this.cfr_renamed_4.hashCode() ^ this.cfr_renamed_2.hashCode() ^ super.hashCode();
-    }
+   @Override
+   public int hashCode() {
+      return this.spr_u201D_.hashCode() ^ this.spr_u2031_.hashCode() ^ this.spr_u203C_.hashCode() ^ super.hashCode();
+   }
 }
-

@@ -1,40 +1,26 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprgnn;
-import com.spire.presentation.packages.sprhhn;
-import com.spire.presentation.packages.sprtea;
-import com.spire.presentation.packages.spruon;
-import com.spire.presentation.packages.sprwbp;
-import com.spire.presentation.packages.sprxln;
-import com.spire.presentation.packages.spryxp;
-
 @sprtea
-public class sprjon
-extends spruon {
-    private static final float cfr_renamed_4 = 0.5f;
+public class sprjon extends spruon {
+   private static final float spr_u2031_ = 0.5F;
 
-    @Override
-    public void cfr_renamed_13980(sprhhn arg0) {
-        new sprgnn().cfr_renamed_13980(arg0);
-        arg0.cfr_renamed_13998().cfr_renamed_14018(0.5f);
-    }
+   @Override
+   public void spr_u215F__u2509_/* $VF was: spr⅟┉ */(sprhhn sprhhn) {
+      new sprgnn().spr_u215F__u2509_/* $VF was: spr⅟┉ */(sprhhn);
+      sprhhn.spr_u250E__u2509_/* $VF was: spr┎┉ */().spr_u2508__u2527_/* $VF was: spr┈┧ */(0.5F);
+   }
 
-    @Override
-    public void cfr_renamed_13982(sprxln arg0) {
-        new sprgnn().cfr_renamed_13982(arg0);
-        super.cfr_renamed_13982(arg0);
-    }
+   @Override
+   public void spr_u2020__u2509_/* $VF was: spr†┉ */(sprxln sprxln) {
+      new sprgnn().spr_u2020__u2509_/* $VF was: spr†┉ */(sprxln);
+      super.spr_u2020__u2509_/* $VF was: spr†┉ */(sprxln);
+   }
 
-    @Override
-    public sprwbp cfr_renamed_13866(sprwbp arg0) {
-        int n = spryxp.cfr_renamed_14019(127.5);
-        if (arg0.cfr_renamed_3353() < n) {
-            return new sprwbp(arg0.cfr_renamed_1778(), 0, 0, 0);
-        }
-        return new sprwbp(arg0.cfr_renamed_1778(), 255, 255, 255);
-    }
+   @Override
+   public sprwbp spr_u2502__u00AC_/* $VF was: spr│¬ */(sprwbp sprwbp) {
+      int i = spryxp.spr_u2553__u252B_/* $VF was: spr╓┫ */(127.5);
+      return sprwbp.spr_u2557__uFE3C_/* $VF was: spr╗︼ */() < i
+         ? new sprwbp(sprwbp.spr_u2026__u00A9_/* $VF was: spr…© */(), 0, 0, 0)
+         : new sprwbp(sprwbp.spr_u2026__u00A9_/* $VF was: spr…© */(), 255, 255, 255);
+   }
 }
-

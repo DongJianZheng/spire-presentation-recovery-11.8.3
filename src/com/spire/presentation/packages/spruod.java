@@ -1,47 +1,36 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprgl;
-import com.spire.presentation.packages.sprlqd;
-import com.spire.presentation.packages.sprql;
-import com.spire.presentation.packages.sprtzd;
-import com.spire.presentation.packages.sprvi;
 import java.io.IOException;
 import java.io.InputStream;
 import java.io.OutputStream;
 
-public class spruod
-implements sprql,
-sprvi {
-    private final sprtzd cfr_renamed_4;
+public class spruod implements sprql, sprvi {
+   private final sprtzd spr_u2031_;
 
-    @Override
-    public InputStream cfr_renamed_2920() {
-        return null;
-    }
+   @Override
+   public InputStream spr_u2530__uFEFF__u2014_/* $VF was: spr┰﻿— */() {
+      return null;
+   }
 
-    @Override
-    public sprtzd cfr_renamed_696() {
-        return this.cfr_renamed_4;
-    }
+   @Override
+   public sprtzd spr_u322C__u20DD__uFEFF__u2014_/* $VF was: spr㈬⃝﻿— */() {
+      return this.spr_u2031_;
+   }
 
-    @Override
-    public void cfr_renamed_624(OutputStream arg0) throws IOException, sprlqd {
-    }
+   @Override
+   public void spr_u21AE__uFEFF__u2014_/* $VF was: spr↮﻿— */(OutputStream outputstream) throws IOException, sprlqd {
+   }
 
-    public spruod() {
-        this(new sprtzd(sprgl.cfr_renamed_152.cfr_renamed_19()));
-    }
+   public spruod() {
+      this(new sprtzd(sprgl.spr_u2019_.spr_u2539__u2018_/* $VF was: spr┹‘ */()));
+   }
 
-    @Override
-    public Object cfr_renamed_480() {
-        return null;
-    }
+   @Override
+   public Object spr_uFE34__uFEFF__u2014_/* $VF was: spr︴﻿— */() {
+      return null;
+   }
 
-    public spruod(sprtzd sprtzd2) {
-        this.cfr_renamed_4 = sprtzd2;
-    }
+   public spruod(sprtzd sprtzd) {
+      this.spr_u2031_ = sprtzd;
+   }
 }
-

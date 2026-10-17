@@ -1,22 +1,15 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprgwd;
-import com.spire.presentation.packages.spruhe;
 import java.math.BigInteger;
 import java.security.cert.X509Certificate;
 import javax.security.auth.x500.X500Principal;
 
-public class sprevd
-extends sprgwd {
-    public sprevd(X500Principal arg0, BigInteger arg1) {
-        super(spruhe.cfr_renamed_23(arg0.getEncoded()), arg1);
-    }
+public class sprevd extends sprgwd {
+   public sprevd(X500Principal x500principal, BigInteger biginteger) {
+      super(spruhe.spr_u2531__u201C_/* $VF was: spr┱“ */(x500principal.getEncoded()), biginteger);
+   }
 
-    public sprevd(X509Certificate arg0) {
-        this(arg0.getIssuerX500Principal(), arg0.getSerialNumber());
-    }
+   public sprevd(X509Certificate x509certificate) {
+      this(x509certificate.getIssuerX500Principal(), x509certificate.getSerialNumber());
+   }
 }
-

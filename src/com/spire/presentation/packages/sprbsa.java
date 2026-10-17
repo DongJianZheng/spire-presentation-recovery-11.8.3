@@ -1,79 +1,85 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprcma;
-import com.spire.presentation.packages.sprgeh;
 import java.io.ByteArrayOutputStream;
 import java.io.IOException;
 import java.io.InputStream;
 import java.io.OutputStream;
 
 public final class sprbsa {
-    private static int cfr_renamed_4 = 512;
+   private static int spr_u2031_ = 512;
 
-    public static byte[] cfr_renamed_471(InputStream arg0) throws IOException {
-        ByteArrayOutputStream byteArrayOutputStream;
-        ByteArrayOutputStream byteArrayOutputStream2 = byteArrayOutputStream = new ByteArrayOutputStream();
-        sprbsa.cfr_renamed_472(arg0, byteArrayOutputStream2);
-        return byteArrayOutputStream2.toByteArray();
-    }
+   public static byte[] spr_u203C__u201D_/* $VF was: spr‼” */(InputStream inputstream) throws IOException {
+      ByteArrayOutputStream bytearrayoutputstream = new ByteArrayOutputStream();
+      spr_u2502__u201D_/* $VF was: spr│” */(inputstream, bytearrayoutputstream);
+      return bytearrayoutputstream.toByteArray();
+   }
 
-    public static int cfr_renamed_473(InputStream arg0, byte[] arg1, int arg2, int arg3) throws IOException {
-        int n;
-        int n2 = n = 0;
-        while (n2 < arg3) {
-            int n3 = arg0.read(arg1, arg2 + n, arg3 - n);
-            if (n3 < 0) {
-                return n;
-            }
-            n2 = n + n3;
-        }
-        return n;
-    }
+   public static int spr_u2542__u201D_/* $VF was: spr╂” */(InputStream inputstream, byte[] abyte, int i, int j) throws IOException {
+      int k;
+      int i1 = k = 0;
 
-    public static byte[] cfr_renamed_474(InputStream arg0, int arg1) throws IOException {
-        ByteArrayOutputStream byteArrayOutputStream = new ByteArrayOutputStream();
-        sprbsa.cfr_renamed_475(arg0, arg1, byteArrayOutputStream);
-        return byteArrayOutputStream.toByteArray();
-    }
+      while (i1 < j) {
+         int l;
+         if ((l = inputstream.read(abyte, i + k, j - k)) < 0) {
+            return k;
+         }
 
-    public static int cfr_renamed_476(InputStream arg0, byte[] arg1) throws IOException {
-        return sprbsa.cfr_renamed_473(arg0, arg1, 0, arg1.length);
-    }
+         i1 = k += l;
+      }
 
-    public static void cfr_renamed_477(InputStream arg0) throws IOException {
-        byte[] byArray = new byte[cfr_renamed_4];
-        InputStream inputStream = arg0;
-        while (inputStream.read(byArray, 0, byArray.length) >= 0) {
-            inputStream = arg0;
-        }
-    }
+      return k;
+   }
 
-    public static void cfr_renamed_472(InputStream arg0, OutputStream arg1) throws IOException {
-        int n;
-        byte[] byArray = new byte[cfr_renamed_4];
-        InputStream inputStream = arg0;
-        while ((n = inputStream.read(byArray, 0, byArray.length)) >= 0) {
-            inputStream = arg0;
-            arg1.write(byArray, 0, n);
-        }
-    }
+   public static byte[] spr_u232E__u2021_/* $VF was: spr⌮‡ */(InputStream inputstream, int i) throws IOException {
+      ByteArrayOutputStream bytearrayoutputstream;
+      ByteArrayOutputStream bytearrayoutputstream1 = bytearrayoutputstream = new ByteArrayOutputStream();
+      spr_u253B__u201D_/* $VF was: spr┻” */(inputstream, i, bytearrayoutputstream);
+      return bytearrayoutputstream1.toByteArray();
+   }
 
-    public static long cfr_renamed_475(InputStream arg0, long arg1, OutputStream arg2) throws IOException {
-        int n;
-        long l = 0L;
-        byte[] byArray = new byte[cfr_renamed_4];
-        InputStream inputStream = arg0;
-        while ((n = inputStream.read(byArray, 0, byArray.length)) >= 0) {
-            if ((l += (long)n) > arg1) {
-                throw new sprcma(sprgeh.cfr_renamed_9("\u007f~O~\u001bPMzIyWpL"));
-            }
-            arg2.write(byArray, 0, n);
-            inputStream = arg0;
-        }
-        return l;
-    }
+   public static int spr_u222F__u201D_/* $VF was: spr∯” */(InputStream inputstream, byte[] abyte) throws IOException {
+      return spr_u2542__u201D_/* $VF was: spr╂” */(inputstream, abyte, 0, abyte.length);
+   }
+
+   public static void spr_u252D__u201D_/* $VF was: spr┭” */(InputStream inputstream) throws IOException {
+      byte[] abyte1 = new byte[spr_u2031_];
+      boolean flag = true;
+      byte[] abyte = abyte1;
+      InputStream inputstream1 = inputstream;
+
+      while (inputstream1.read(abyte, 0, abyte.length) >= 0) {
+         inputstream1 = inputstream;
+      }
+   }
+
+   public static void spr_u2502__u201D_/* $VF was: spr│” */(InputStream inputstream, OutputStream outputstream) throws IOException {
+      byte[] abyte1 = new byte[spr_u2031_];
+      boolean flag = true;
+      byte[] abyte = abyte1;
+      InputStream inputstream1 = inputstream;
+
+      int i;
+      while ((i = inputstream1.read(abyte, 0, abyte.length)) >= 0) {
+         inputstream1 = inputstream;
+         outputstream.write(abyte, 0, i);
+      }
+   }
+
+   public static long spr_u253B__u201D_/* $VF was: spr┻” */(InputStream inputstream, long i, OutputStream outputstream) throws IOException {
+      long j = 0L;
+      byte[] abyte1 = new byte[spr_u2031_];
+      boolean flag = true;
+      byte[] abyte = abyte1;
+
+      int k;
+      for (InputStream inputstream1 = inputstream; (k = inputstream1.read(abyte, 0, abyte.length)) >= 0; inputstream1 = inputstream) {
+         if ((j += k) > i) {
+            throw new sprcma(sprgeh.spr_u2156__u201C_/* $VF was: spr⅖“ */("\u007f~O~\u001bPMzIyWpL"));
+         }
+
+         outputstream.write(abyte, 0, k);
+      }
+
+      return j;
+   }
 }
-

@@ -1,29 +1,33 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
 public final class sprvrb {
-    private /* synthetic */ sprvrb() {
-    }
+   public static String spr_u2156__u201C_/* $VF was: spr⅖“ */(String s) {
+      int i1 = 3 << 3 ^ 2 ^ 5;
+      int k1 = s.length();
+      char[] achar1 = new char[k1];
+      boolean flag = true;
+      int j;
+      int j1 = j = k1 - 1;
+      char[] achar = achar1;
+      byte b0 = 3;
+      byte b1 = 2;
+      int l = j1;
+      int i = i1;
 
-    public static String cfr_renamed_9(String string) {
-        String s;
-        int n = s.length();
-        int n2 = n - 1;
-        char[] cArray = new char[n];
-        int n3 = 3;
-        int n4 = n2;
-        int n5 = 3 << 3 ^ (2 ^ 5);
-        while (n4 >= 0) {
-            int n6 = n2--;
-            cArray[n6] = (char)(s.charAt(n6) ^ n5);
-            if (n2 < 0) break;
-            int n7 = n2--;
-            cArray[n7] = (char)(s.charAt(n7) ^ n3);
-            n4 = n2;
-        }
-        return new String(cArray);
-    }
+      while (l >= 0) {
+         i1 = j;
+         int k = s.charAt(j);
+         j--;
+         achar[i1] = (char)(k ^ i);
+         if (j < 0) {
+            break;
+         }
+
+         k = j--;
+         achar[k] = (char)(s.charAt(k) ^ b0);
+         l = j;
+      }
+
+      return new String(achar);
+   }
 }
-

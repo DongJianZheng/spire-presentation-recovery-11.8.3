@@ -1,56 +1,37 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprnco;
-import com.spire.presentation.packages.sprnra;
-import com.spire.presentation.packages.sprrbo;
-import com.spire.presentation.packages.sprsfo;
-import com.spire.presentation.packages.sprtea;
-import com.spire.presentation.packages.sprvmz;
-
 @sprtea
-public class sprxdo
-extends sprrbo {
-    @sprtea
-    public sprxdo cfr_renamed_15705(sprsfo arg0) {
-        sprxdo sprxdo2 = this;
-        sprxdo2.cfr_renamed_15480(sprnra.cfr_renamed_9("a\u0001X\u0000E_"), arg0.toString());
-        return sprxdo2;
-    }
+public class sprxdo extends sprrbo {
+   @sprtea
+   public sprxdo spr_u244A__u2512_/* $VF was: spr⑊┒ */(sprsfo sprsfo) {
+      this.spr_u258E__u2511_/* $VF was: spr▎┑ */(sprnra.spr_u2156__u201C_/* $VF was: spr⅖“ */("a\u0001X\u0000E_"), sprsfo.toString());
+      return this;
+   }
 
-    @sprtea
-    public sprxdo() {
-        super(sprvmz.cfr_renamed_9("P8r4"));
-    }
+   @sprtea
+   public sprxdo() {
+      super(sprvmz.spr_u2156__u201C_/* $VF was: spr⅖“ */("P8r4"));
+   }
 
-    @sprtea
-    public sprsfo cfr_renamed_15707() {
-        return sprsfo.cfr_renamed_141(this.cfr_renamed_15482(sprnra.cfr_renamed_9("a\u0001X\u0000E_")));
-    }
+   @sprtea
+   public sprsfo spr_u2154__u2512_/* $VF was: spr⅔┒ */() {
+      return sprsfo.spr_u2544__u201C_/* $VF was: spr╄“ */(this.spr_u215F__u2511_/* $VF was: spr⅟┑ */(sprnra.spr_u2156__u201C_/* $VF was: spr⅖“ */("a\u0001X\u0000E_")));
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    @sprtea
-    public sprxdo(double d, double d2) {
-        this();
-        void arg1;
-        void arg0;
-        this.cfr_renamed_15705(new sprsfo((double)arg0, (double)arg1));
-    }
+   @sprtea
+   public sprxdo(double d0, double d1) {
+      this();
+      this.spr_u244A__u2512_/* $VF was: spr⑊┒ */(new sprsfo(d0, d1));
+   }
 
-    @sprtea
-    public sprxdo(sprsfo sprsfo2) {
-        sprxdo sprxdo2 = this;
-        sprxdo2();
-        sprxdo2.cfr_renamed_15705(sprsfo2);
-    }
+   @sprtea
+   public sprxdo(sprsfo sprsfo) {
+      this();
+      this.spr_u244A__u2512_/* $VF was: spr⑊┒ */(sprsfo);
+   }
 
-    @sprtea
-    public sprxdo(sprnco arg0) {
-        super(arg0);
-    }
+   @sprtea
+   public sprxdo(sprnco sprnco) {
+      super(sprnco);
+   }
 }
-

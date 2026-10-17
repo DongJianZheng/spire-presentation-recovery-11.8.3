@@ -1,44 +1,38 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprdce;
-import com.spire.presentation.packages.sprgse;
-import com.spire.presentation.packages.sprha;
-import com.spire.presentation.packages.sprmoe;
-import com.spire.presentation.packages.sprsxd;
-import com.spire.presentation.packages.sprwcs;
-import com.spire.presentation.packages.sprzod;
-import com.spire.presentation.packages.sprzra;
 import java.io.IOException;
 import java.io.OutputStream;
 
 public class sprfwd {
-    private final sprsxd cfr_renamed_4;
+   private final sprsxd spr_u2031_;
 
-    /*
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    public boolean cfr_renamed_4331(sprmoe arg0, char[] arg1, sprdce arg2) throws sprzod {
-        this.cfr_renamed_4.cfr_renamed_4332(sprgse.cfr_renamed_23(arg0.cfr_renamed_4333().cfr_renamed_284()));
-        sprha sprha2 = this.cfr_renamed_4.cfr_renamed_1480(arg1);
-        OutputStream outputStream = sprha2.cfr_renamed_470();
-        try {
-            OutputStream outputStream2 = outputStream;
-            outputStream2.write(arg2.cfr_renamed_104("DER"));
-            outputStream2.close();
-            return sprzra.cfr_renamed_92(sprha2.cfr_renamed_1472(), arg0.cfr_renamed_97().cfr_renamed_81());
-        }
-        catch (IOException iOException) {
-            throw new sprzod(new StringBuilder().insert(0, sprwcs.cfr_renamed_9("K\u000bM\u0016^\u0007G\u001c@SK\u001dM\u001cJ\u001a@\u0014\u000e\u001eO\u0010\u000e\u001a@\u0003[\u0007\u0014S")).append(iOException.getMessage()).toString(), iOException);
-        }
-    }
+   public boolean spr_u25A7__u21AE_/* $VF was: spr▧↮ */(sprmoe sprmoe, char[] achar, sprdce sprdce) throws sprzod {
+      this.spr_u2031_.spr_u251C__u21AE_/* $VF was: spr├↮ */(sprgse.spr_u2531__u201C_/* $VF was: spr┱“ */(sprmoe.spr_u3028__u21C6_/* $VF was: spr〨⇆ */().spr_u25D1_/* $VF was: spr◑ */()));
+      sprha sprha;
+      OutputStream outputstream = (sprha = this.spr_u2031_.spr_u2513_/* $VF was: spr┓ */(achar)).spr_u233C_/* $VF was: spr⌼ */();
 
-    public sprfwd(sprsxd sprsxd2) {
-        this.cfr_renamed_4 = sprsxd2;
-    }
+      try {
+         outputstream.write(sprdce.spr_u2339__u201C_/* $VF was: spr⌹“ */("DER"));
+         outputstream.close();
+      } catch (IOException ioexception) {
+         throw new sprzod(
+            new StringBuilder()
+               .insert(
+                  0,
+                  sprwcs.spr_u2156__u201C_/* $VF was: spr⅖“ */(
+                     "K\u000bM\u0016^\u0007G\u001c@SK\u001dM\u001cJ\u001a@\u0014\u000e\u001eO\u0010\u000e\u001a@\u0003[\u0007\u0014S"
+                  )
+               )
+               .append(ioexception.getMessage())
+               .toString(),
+            ioexception
+         );
+      }
+
+      return sprzra.spr_u2520__u201D_/* $VF was: spr┠” */(sprha.spr_u2444_/* $VF was: spr⑄ */(), sprmoe.spr_u2540_/* $VF was: spr╀ */().spr_u00A7__u00AC_/* $VF was: spr§¬ */());
+   }
+
+   public sprfwd(sprsxd sprsxd) {
+      this.spr_u2031_ = sprsxd;
+   }
 }
-

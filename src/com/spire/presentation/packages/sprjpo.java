@@ -1,60 +1,46 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprhio;
-import com.spire.presentation.packages.sprplo;
-import com.spire.presentation.packages.sprrt;
-import com.spire.presentation.packages.sprtea;
-
 @sprtea
-public class sprjpo
-implements sprrt {
-    private sprplo[] cfr_renamed_3;
-    private int cfr_renamed_4;
+public class sprjpo implements sprrt {
+   private sprplo[] spr_u201D_;
+   private int spr_u2031_;
 
-    @Override
-    public int cfr_renamed_324() {
-        return 10;
-    }
+   @Override
+   public int spr_u2583_/* $VF was: spr▃ */() {
+      return 10;
+   }
 
-    @sprtea
-    public sprplo[] cfr_renamed_16255() {
-        return this.cfr_renamed_3;
-    }
+   @sprtea
+   public sprplo[] spr_u3181__u250F_/* $VF was: sprㆁ┏ */() {
+      return this.spr_u201D_;
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    @sprtea
-    public void cfr_renamed_16242(sprhio sprhio2) {
-        int n;
-        void arg0;
-        sprjpo sprjpo2 = this;
-        sprjpo2.cfr_renamed_4 = arg0.cfr_renamed_12261();
-        sprhio2.cfr_renamed_12254();
-        int n2 = arg0.cfr_renamed_12254();
-        sprjpo2.cfr_renamed_3 = new sprplo[n2];
-        int n3 = n = 0;
-        while (n3 < n2) {
-            this.cfr_renamed_3[n++] = new sprplo(arg0.cfr_renamed_12261());
-            n3 = n;
-        }
-    }
+   @sprtea
+   public void spr_u2531__u2513_/* $VF was: spr┱┓ */(sprhio sprhio) {
+      this.spr_u2031_ = sprhio.spr_u232C__u2503_/* $VF was: spr⌬┃ */();
+      sprhio.spr_u2592__u2503_/* $VF was: spr▒┃ */();
+      short short1 = sprhio.spr_u2592__u2503_/* $VF was: spr▒┃ */();
+      sprplo[] asprplo1 = new sprplo[short1];
+      boolean flag = true;
+      this.spr_u201D_ = asprplo1;
 
-    @Override
-    public void cfr_renamed_16244(int arg0) {
-        this.cfr_renamed_4 = arg0;
-    }
+      int i;
+      for (int k = i = 0; k < short1; k = i) {
+         sprplo[] asprplo = this.spr_u201D_;
+         int j = i;
+         sprplo sprplo = new sprplo(sprhio.spr_u232C__u2503_/* $VF was: spr⌬┃ */());
+         i++;
+         asprplo[j] = sprplo;
+      }
+   }
 
-    @Override
-    public int cfr_renamed_12977() {
-        return this.cfr_renamed_4;
-    }
+   @Override
+   public void spr_u2555__u00A9_/* $VF was: spr╕© */(int i) {
+      this.spr_u2031_ = i;
+   }
 
-    @sprtea
-    public sprjpo() {
-    }
+   @Override
+   public int spr_u2157__u00AC_/* $VF was: spr⅗¬ */() {
+      return this.spr_u2031_;
+   }
 }
-

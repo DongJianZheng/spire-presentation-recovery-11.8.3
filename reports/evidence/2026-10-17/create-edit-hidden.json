@@ -1,0 +1,16 @@
+{
+  "status": "PASS",
+  "sourceRuntime": "runtime-metadata-r3615",
+  "rows": [
+    {
+      "side": "original",
+      "exit": 0
+    },
+    {
+      "side": "source",
+      "exit": 0
+    }
+  ],
+  "stdout": "mode=same-input page=0 width=320 height=240 changedPixels=0\nmode=same-input page=1 width=320 height=240 changedPixels=0\nmode=same-input page=2 width=320 height=240 changedPixels=0\nmode=source-roundtrip page=0 width=320 height=240 changedPixels=0\nmode=source-roundtrip page=1 width=320 height=240 changedPixels=0\nmode=source-roundtrip page=2 width=320 height=240 changedPixels=0\nPASS classOrigin=file:/Users/lifengyuan/Documents/ai/spire-pptx/recovery-work/analysis/runtime-metadata-r3615/restored/\n",
+  "scope": "Fresh original/source create3slides12rotatedstyledtextshapes;replaceTextRange text;page3hidden;save/reopen original+source pairs;exactgeometry,text,hiddenflags and3x2native320x240pixels;sourceclasspath excludesoracle"
+}

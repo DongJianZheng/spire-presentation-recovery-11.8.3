@@ -1,78 +1,69 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprkmn;
-import com.spire.presentation.packages.sprsmn;
-import com.spire.presentation.packages.sprtea;
-
 @sprtea
-public abstract class sprvjn
-implements Cloneable {
-    private sprkmn cfr_renamed_4;
+public abstract class sprvjn implements Cloneable {
+   private sprkmn spr_u2031_;
 
-    public abstract void cfr_renamed_13121(sprsmn var1);
+   public abstract void spr_u2591__u2509_/* $VF was: spr░┉ */(sprsmn sprsmn);
 
-    /*
-     * Enabled aggressive block sorting
-     * Enabled unnecessary exception pruning
-     * Enabled aggressive exception aggregation
-     */
-    public Object cfr_renamed_12100() {
-        try {
-            return this.clone();
-        }
-        catch (CloneNotSupportedException cloneNotSupportedException) {
-            throw new IllegalStateException(cloneNotSupportedException);
-        }
-    }
+   public Object spr_u201C__u2503_/* $VF was: spr“┃ */() {
+      try {
+         return this.clone();
+      } catch (CloneNotSupportedException clonenotsupportedexception) {
+         throw new IllegalStateException(clonenotsupportedexception);
+      }
+   }
 
-    @sprtea
-    public sprvjn cfr_renamed_13689() {
-        if (this.cfr_renamed_8155() != null) {
-            return this.cfr_renamed_8155().cfr_renamed_13690(this);
-        }
-        return null;
-    }
+   @sprtea
+   public sprvjn spr_u2446__u2509_/* $VF was: spr⑆┉ */() {
+      return this.spr_u222F__u2026_/* $VF was: spr∯… */() != null ? this.spr_u222F__u2026_/* $VF was: spr∯… */().spr_u258B__u2509_/* $VF was: spr▋┉ */(this) : null;
+   }
 
-    public sprkmn cfr_renamed_8155() {
-        return this.cfr_renamed_4;
-    }
+   public sprkmn spr_u222F__u2026_/* $VF was: spr∯… */() {
+      return this.spr_u2031_;
+   }
 
-    @sprtea
-    public sprvjn cfr_renamed_12304() {
-        if (this.cfr_renamed_8155() != null) {
-            return this.cfr_renamed_8155().cfr_renamed_13691(this);
-        }
-        return null;
-    }
+   @sprtea
+   public sprvjn spr_u2122__u250A_/* $VF was: spr™┊ */() {
+      return this.spr_u222F__u2026_/* $VF was: spr∯… */() != null ? this.spr_u222F__u2026_/* $VF was: spr∯… */().spr_u2541__u2509_/* $VF was: spr╁┉ */(this) : null;
+   }
 
-    public void cfr_renamed_13692(sprkmn arg0) {
-        this.cfr_renamed_4 = arg0;
-    }
+   public void spr_u251F__u2509_/* $VF was: spr┟┉ */(sprkmn sprkmn) {
+      this.spr_u2031_ = sprkmn;
+   }
 
-    public static String cfr_renamed_9(String s) {
-        int n = s.length();
-        int n2 = n - 1;
-        char[] cArray = new char[n];
-        int n3 = (2 ^ 5) << 3 ^ (3 ^ 5);
-        int cfr_ignored_0 = 4 << 3;
-        int n4 = n2;
-        int n5 = 5 << 4 ^ 5;
-        while (n4 >= 0) {
-            int n6 = n2--;
-            cArray[n6] = (char)(s.charAt(n6) ^ n5);
-            if (n2 < 0) break;
-            int n7 = n2--;
-            cArray[n7] = (char)(s.charAt(n7) ^ n3);
-            n4 = n2;
-        }
-        return new String(cArray);
-    }
+   public static String spr_u2156__u201C_/* $VF was: spr⅖“ */(String s) {
+      int j1 = 4 << 3;
+      int k1 = 5 << 4 ^ 5;
+      int l1 = (2 ^ 5) << 3 ^ 3 ^ 5;
+      int i2 = s.length();
+      char[] achar1 = new char[i2];
+      boolean flag = true;
+      int j;
+      int l = j = i2 - 1;
+      char[] achar = achar1;
+      int k = l1;
+      j1 = l;
+      int i = k1;
 
-    public sprvjn cfr_renamed_13616() {
-        return (sprvjn)this.cfr_renamed_12100();
-    }
+      while (j1 >= 0) {
+         k1 = j;
+         int i1 = s.charAt(j);
+         j--;
+         achar[k1] = (char)(i1 ^ i);
+         if (j < 0) {
+            break;
+         }
+
+         i1 = j--;
+         achar[i1] = (char)(s.charAt(i1) ^ k);
+         j1 = j;
+      }
+
+      return new String(achar);
+   }
+
+   public sprvjn spr_u2547__u2509_/* $VF was: spr╇┉ */() {
+      return (sprvjn)this.spr_u201C__u2503_/* $VF was: spr“┃ */();
+   }
 }
-

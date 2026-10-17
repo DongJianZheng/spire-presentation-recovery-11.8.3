@@ -1,15 +1,11 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
 public class sprkag {
-    public final int cfr_renamed_3;
-    public final byte[] cfr_renamed_4;
+   public final int spr_u201D_;
+   public final byte[] spr_u2031_;
 
-    public sprkag(byte[] byArray, int n) {
-        this.cfr_renamed_4 = byArray;
-        this.cfr_renamed_3 = n;
-    }
+   public sprkag(byte[] abyte, int i) {
+      this.spr_u2031_ = abyte;
+      this.spr_u201D_ = i;
+   }
 }
-

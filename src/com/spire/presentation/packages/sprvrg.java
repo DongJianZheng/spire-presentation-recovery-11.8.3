@@ -1,53 +1,45 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprktm;
-import com.spire.presentation.packages.sprozg;
 import java.math.BigInteger;
 import java.util.Date;
 
-public class sprvrg
-extends sprozg {
-    public static long cfr_renamed_4 = 1072915200000L;
+public class sprvrg extends sprozg {
+   public static long spr_u2031_ = 1072915200000L;
 
-    public static sprvrg cfr_renamed_23(Object arg0) {
-        if (arg0 instanceof sprozg) {
-            return new sprvrg((sprozg)arg0);
-        }
-        if (arg0 != null) {
-            return new sprvrg(sprktm.cfr_renamed_23(arg0).cfr_renamed_97());
-        }
-        return null;
-    }
+   public static sprvrg spr_u2531__u201C_/* $VF was: spr┱“ */(Object object) {
+      if (object instanceof sprozg) {
+         return new sprvrg((sprozg)object);
+      } else {
+         return object != null ? new sprvrg(sprktm.spr_u2531__u201C_/* $VF was: spr┱“ */(object).spr_u2540_/* $VF was: spr╀ */()) : null;
+      }
+   }
 
-    public String toString() {
-        return new Date(this.cfr_renamed_8337()).toString();
-    }
+   @Override
+   public String toString() {
+      return new Date(this.spr_u2026__u232E_/* $VF was: spr…⌮ */()).toString();
+   }
 
-    public sprvrg(BigInteger arg0) {
-        super(arg0);
-    }
+   public sprvrg(BigInteger biginteger) {
+      super(biginteger);
+   }
 
-    public sprvrg(sprozg arg0) {
-        this(arg0.cfr_renamed_97());
-    }
+   public sprvrg(sprozg sprozg) {
+      this(sprozg.spr_u2540_/* $VF was: spr╀ */());
+   }
 
-    public sprvrg(long arg0) {
-        super(arg0);
-    }
+   public sprvrg(long i) {
+      super(i);
+   }
 
-    public static sprvrg cfr_renamed_8339() {
-        return sprvrg.cfr_renamed_8338(System.currentTimeMillis());
-    }
+   public static sprvrg spr_u2505__u232C_/* $VF was: spr┅⌬ */() {
+      return spr_u2533__u232C_/* $VF was: spr┳⌬ */(System.currentTimeMillis());
+   }
 
-    public static sprvrg cfr_renamed_8338(long arg0) {
-        return new sprvrg((arg0 - cfr_renamed_4) / 1000L);
-    }
+   public static sprvrg spr_u2533__u232C_/* $VF was: spr┳⌬ */(long i) {
+      return new sprvrg((i - spr_u2031_) / 1000L);
+   }
 
-    public long cfr_renamed_8337() {
-        return this.cfr_renamed_97().longValue() * 1000L + cfr_renamed_4;
-    }
+   public long spr_u2026__u232E_/* $VF was: spr…⌮ */() {
+      return this.spr_u2540_/* $VF was: spr╀ */().longValue() * 1000L + spr_u2031_;
+   }
 }
-

@@ -1,32 +1,19 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprfdl;
-import com.spire.presentation.packages.spriil;
-import com.spire.presentation.packages.sprmuk;
-import com.spire.presentation.packages.sprrkl;
-import com.spire.presentation.packages.sprsfk;
-import com.spire.presentation.packages.spruek;
-import com.spire.presentation.packages.sprxq;
-import com.spire.presentation.packages.sprztk;
-
 public class sprhgl {
-    public static sprxq cfr_renamed_10588(String arg0, sprsfk arg1) {
-        return new sprfdl(arg0, 224, arg1, spriil.cfr_renamed_119);
-    }
+   public static sprxq spr_u2581__u246B_/* $VF was: spr▁⑫ */(String s, sprsfk sprsfk) {
+      return new sprfdl(s, 224, sprsfk, spriil.spr_u201C_);
+   }
 
-    public static sprxq cfr_renamed_10590(String arg0, sprztk arg1) {
-        return new sprfdl(arg0, sprrkl.cfr_renamed_9919(arg1.cfr_renamed_284().cfr_renamed_1155()), arg1, spriil.cfr_renamed_119);
-    }
+   public static sprxq spr_u25CF__u246B_/* $VF was: spr●⑫ */(String s, sprztk sprztk) {
+      return new sprfdl(s, sprrkl.spr_u2446__u246B_/* $VF was: spr⑆⑫ */(sprztk.spr_u25D1_/* $VF was: spr◑ */().spr_u2523__u2046_/* $VF was: spr┣⁆ */()), sprztk, spriil.spr_u201C_);
+   }
 
-    public static sprxq cfr_renamed_10589(String arg0, spruek arg1) {
-        return new sprfdl(arg0, 128, arg1, spriil.cfr_renamed_119);
-    }
+   public static sprxq spr_u25A4__u244A_/* $VF was: spr▤⑊ */(String s, spruek spruek) {
+      return new sprfdl(s, 128, spruek, spriil.spr_u201C_);
+   }
 
-    public static sprxq cfr_renamed_10591(String arg0, sprmuk arg1) {
-        return new sprfdl(arg0, sprrkl.cfr_renamed_9917(arg1.cfr_renamed_284().cfr_renamed_1769()), arg1, spriil.cfr_renamed_119);
-    }
+   public static sprxq spr_u257D__u246B_/* $VF was: spr╽⑫ */(String s, sprmuk sprmuk) {
+      return new sprfdl(s, sprrkl.spr_u2587__u244A_/* $VF was: spr▇⑊ */(sprmuk.spr_u25D1_/* $VF was: spr◑ */().spr_u00AC__u203C_/* $VF was: spr¬‼ */()), sprmuk, spriil.spr_u201C_);
+   }
 }
-

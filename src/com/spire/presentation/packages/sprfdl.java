@@ -1,56 +1,61 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.spriil;
-import com.spire.presentation.packages.sproqr;
-import com.spire.presentation.packages.sprxq;
+public class sprfdl implements sprxq {
+   private final int spr_u2026_;
+   private final spriil spr_u203C_;
+   private final Object spr_u201D_;
+   private final String spr_u2031_;
 
-public class sprfdl
-implements sprxq {
-    private final int cfr_renamed_1;
-    private final spriil cfr_renamed_2;
-    private final Object cfr_renamed_3;
-    private final String cfr_renamed_4;
+   @Override
+   public spriil spr_u233B__u2013_/* $VF was: spr⌻– */() {
+      return this.spr_u203C_;
+   }
 
-    @Override
-    public spriil cfr_renamed_10343() {
-        return this.cfr_renamed_2;
-    }
+   @Override
+   public int spr_u233E__u2013_/* $VF was: spr⌾– */() {
+      return this.spr_u2026_;
+   }
 
-    @Override
-    public int cfr_renamed_10429() {
-        return this.cfr_renamed_1;
-    }
+   
 
-    public sprfdl(String arg0, int arg1) {
-        this(arg0, arg1, null, spriil.cfr_renamed_0);
-    }
+   @Override
+   public String spr_u2156__u2013_/* $VF was: spr⅖– */() {
+      return this.spr_u2031_;
+   }
 
-    @Override
-    public String cfr_renamed_9171() {
-        return this.cfr_renamed_4;
-    }
+   
 
-    public sprfdl(String arg0, int arg1, Object arg2, spriil arg3) {
-        sprfdl sprfdl2 = this;
-        sprfdl2.cfr_renamed_4 = arg0;
-        sprfdl2.cfr_renamed_1 = arg1;
-        this.cfr_renamed_3 = arg2;
-        if (this.cfr_renamed_3 instanceof spriil) {
-            throw new IllegalArgumentException(sproqr.cfr_renamed_9("\u0015\u000e\u0017\u000e\b\u001cE\u001c\r\u0000\u0010\u0003\u0001O\u000b\u0000\u0011O\u0007\nE,\u0017\u0016\u0015\u001b\n<\u0000\u001d\u0013\u0006\u0006\n5\u001a\u0017\u001f\n\u001c\u0000"));
-        }
-        this.cfr_renamed_2 = arg3;
-    }
+   @Override
+   public Object spr_u253E__u2013_/* $VF was: spr┾– */() {
+      return this.spr_u201D_;
+   }
 
-    @Override
-    public Object cfr_renamed_2110() {
-        return this.cfr_renamed_3;
-    }
+   
 
-    public sprfdl(String arg0, int arg1, Object arg2) {
-        this(arg0, arg1, arg2, spriil.cfr_renamed_0);
-    }
+
+   public sprfdl(java.lang.String arg0, int arg1) {
+      com.spire.presentation.packages.spriil recoveredValue0 = com.spire.presentation.packages.spriil.spr_u2020_;
+      this((java.lang.String)(arg0), (int)(arg1), (java.lang.Object)(null), (com.spire.presentation.packages.spriil)(recoveredValue0));
+      return;
+   }
+
+   public sprfdl(java.lang.String arg0, int arg1, java.lang.Object arg2, com.spire.presentation.packages.spriil arg3) {
+      super();
+      this.spr_u2031_ = arg0;
+      this.spr_u2026_ = arg1;
+      this.spr_u201D_ = arg2;
+      boolean recoveredValue0 = ((java.lang.Object)(arg2) instanceof com.spire.presentation.packages.spriil);
+      if (!((recoveredValue0 ? 1 : 0) == 0)) {
+         java.lang.IllegalArgumentException recoveredValue4 = new java.lang.IllegalArgumentException((java.lang.String)((com.spire.presentation.packages.sproqr.spr_u2156__u201C_((java.lang.String)(("\u0015\u000e\u0017\u000e\b\u001cE\u001c\r\u0000\u0010\u0003\u0001O\u000b\u0000\u0011O\u0007\nE,\u0017\u0016\u0015\u001b\n<\u0000\u001d\u0013\u0006\u0006\n5\u001a\u0017\u001f\n\u001c\u0000"))))));
+         throw recoveredValue4;
+      }
+      this.spr_u203C_ = arg3;
+      return;
+   }
+
+   public sprfdl(java.lang.String arg0, int arg1, java.lang.Object arg2) {
+      com.spire.presentation.packages.spriil recoveredValue0 = com.spire.presentation.packages.spriil.spr_u2020_;
+      this((java.lang.String)(arg0), (int)(arg1), (java.lang.Object)(arg2), (com.spire.presentation.packages.spriil)(recoveredValue0));
+      return;
+   }
 }
-

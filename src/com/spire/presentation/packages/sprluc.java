@@ -1,9 +1,5 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
 public class sprluc {
-    private static final String cfr_renamed_4 = "org.bouncycastle.jcajce.provider.asymmetric.dsa.";
+   private static final String spr_u2031_ = "org.bouncycastle.jcajce.provider.asymmetric.dsa.";
 }
-

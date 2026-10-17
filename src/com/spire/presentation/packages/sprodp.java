@@ -1,43 +1,27 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package com.spire.presentation.packages;
 
-import com.spire.presentation.packages.sprovja;
-import com.spire.presentation.packages.sprqep;
-import com.spire.presentation.packages.sprtea;
-import com.spire.presentation.packages.sprwvn;
-import com.spire.presentation.packages.sprxgp;
-
 @sprtea
-public class sprodp
-extends sprqep {
-    private String cfr_renamed_4;
+public class sprodp extends sprqep {
+   private String spr_u2031_;
 
-    public sprodp(String string) {
-        this.cfr_renamed_4 = string;
-    }
+   public sprodp(String s) {
+      this.spr_u2031_ = s;
+   }
 
-    /*
-     * WARNING - void declaration
-     */
-    public sprodp(String string, int n) {
-        super((int)arg1);
-        void arg1;
-        this.cfr_renamed_4 = string;
-    }
+   public sprodp(String s, int i) {
+      super(i);
+      this.spr_u2031_ = s;
+   }
 
-    public String cfr_renamed_19056() {
-        return this.cfr_renamed_4;
-    }
+   public String spr_u322E__u20DE__u251F_/* $VF was: spr㈮⃞┟ */() {
+      return this.spr_u2031_;
+   }
 
-    @Override
-    @sprtea
-    public sprwvn cfr_renamed_14371() {
-        sprwvn sprwvn2;
-        sprwvn sprwvn3 = sprwvn2 = new sprwvn(1);
-        sprovja.cfr_renamed_11658(sprwvn3, new sprxgp(this.cfr_renamed_4));
-        return sprwvn3;
-    }
+   @sprtea
+   @Override
+   public sprwvn spr_u2022__u250D_/* $VF was: spr•┍ */() {
+      sprwvn sprwvn = new sprwvn(1);
+      sprovja.spr_u2122__u2446__uFEFF__u2014_/* $VF was: spr™⑆﻿— */(sprwvn, new sprxgp(this.spr_u2031_));
+      return sprwvn;
+   }
 }
-
