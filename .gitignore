@@ -11,3 +11,6 @@ output/
 .playwright-cli/
 __pycache__/
 manifest.json
+# This package is source code, not generated build output.
+!tools/build-support/recovery/build/
+!tools/build-support/recovery/build/EnumBase.java
