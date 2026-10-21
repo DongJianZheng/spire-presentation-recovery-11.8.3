@@ -15,16 +15,14 @@ public class sprlkfa extends sprshfa {
       byte[] abyte2 = this.spr_u203C_.spr_u3004__u2557_/* $VF was: spr〄╗ */();
       int l1 = 0;
 
-      byte b0;
-      for (byte b5 = b0 = 0; b5 < abyte.length; b5 = b0) {
-         byte b1 = abyte[b0];
-         byte b2 = abyte[b0 + 1];
-         byte b3 = abyte[b0 + 2];
+      for (int source = 0; source < abyte.length; source += 3) {
+         byte b1 = abyte[source];
+         byte b2 = abyte[source + 1];
+         byte b3 = abyte[source + 2];
          abyte1[l1++] = sprgcfa.spr_u2046__u201C__uFEFF__u2014_/* $VF was: spr⁆“﻿— */(b1, b2, b3);
          abyte1[l1++] = sprgcfa.spr_u25A1__u2019__uFEFF__u2014_/* $VF was: spr□’﻿— */(b1, b2, b3);
          int i2 = l1++;
          byte b4 = sprgcfa.spr_u25CF__u2019__uFEFF__u2014_/* $VF was: spr●’﻿— */(b1, b2, b3);
-         b0 += 3;
          abyte1[i2] = b4;
       }
    }

@@ -1,0 +1,63 @@
+{
+  "tiff_first_10": {
+    "bytes_identical": true,
+    "size": 3979008
+  },
+  "xps_first_10": {
+    "rendered_pages": 10,
+    "different_rgb_channels_by_page": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ppt_first_10": {
+    "rendered_pages": 10,
+    "different_rgb_channels_by_page": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "pps_first_10": {
+    "rendered_pages": 10,
+    "different_rgb_channels_by_page": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "odp_first_10": {
+    "zip_entry_count": 16,
+    "same_entries": true,
+    "different_entry_contents": []
+  },
+  "ofd_first_10": {
+    "zip_entry_count": 33,
+    "same_entries": true,
+    "different_entry_contents": [
+      "OFD.xml"
+    ]
+  }
+}

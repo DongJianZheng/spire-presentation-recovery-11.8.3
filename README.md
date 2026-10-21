@@ -32,6 +32,8 @@ JAVA_FLAGS="--add-exports=java.base/sun.security.x509=ALL-UNNAMED \
   PptxSourceConvert input.pptx output.pdf output.html
 ```
 
+`PptxSourceConvert` writes an exact copy of the input PPTX beside each conversion output. For example, `output.pdf` produces `output.pdf.editable.pptx`, and `output.html` produces `output.html.editable.pptx`. Library callers can use `Presentation.saveToFileWithEditableSource(path, format, sourcePptxPath)` for the same paired export; it returns the companion path. Pass the current source PPTX so the companion preserves the original editable objects and appearance. The regular `saveToFile` methods keep their existing single-output behavior.
+
 The classpath separator above is for macOS/Linux. Licensing, quotas, evaluation watermarks and access controls retain their existing behavior.
 
 ## Format acceptance

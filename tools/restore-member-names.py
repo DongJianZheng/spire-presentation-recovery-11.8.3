@@ -731,7 +731,8 @@ def main():
         target.write_bytes(result)
         reports.append({'class': str(path.relative_to(args.input)), 'before': hashlib.sha256(original).hexdigest(),
                         'after': hashlib.sha256(result).hexdigest(), 'codeAttributesIdentical': True, 'changes': changes})
-    (args.output / 'member-name-restoration.json').write_text(json.dumps(reports, indent=2, ensure_ascii=False))
+    (args.output / 'member-name-restoration.json').write_text(
+        json.dumps(reports, indent=2, ensure_ascii=False), encoding='utf-8')
     print(json.dumps({'classes': len(reports), 'changes': sum(len(r['changes']) for r in reports),
                       'codeAttributesIdentical': True}))
 

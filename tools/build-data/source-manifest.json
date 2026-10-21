@@ -307,7 +307,7 @@
     },
     {
       "path": "src/com/spire/presentation/Presentation.java",
-      "sha256": "f2e29dc9d7989deaff5d7f378eeeb4c1f7de07b44fb680202d161ea528d0fbd6"
+      "sha256": "5ed3dca0c66e910de2e20cbab97957b19bf28497714c006b238902756e757b7d"
     },
     {
       "path": "src/com/spire/presentation/PresentationPrintDocument.java",
@@ -903,7 +903,7 @@
     },
     {
       "path": "src/com/spire/presentation/collections/ShapeList.java",
-      "sha256": "db533596e6318463b2eb2f3699c7ea087cf5b71593ca4e924df66dff45a9e66c"
+      "sha256": "406c47381e20c15e5822152641f33d598fd3bf1dfc8efe97425e9a736e072623"
     },
     {
       "path": "src/com/spire/presentation/collections/SlideCollection.java",
@@ -45743,7 +45743,7 @@
     },
     {
       "path": "src/com/spire/presentation/packages/sprlkfa.java",
-      "sha256": "09ff1fd8f5c4d49eeaf38627c2698f1958f3006edc00c8baedea63ff6fc170ab"
+      "sha256": "495fd0d4d126c13902ed17efbc0225656ca5c9ed381193c181bb0922cad40733"
     },
     {
       "path": "src/com/spire/presentation/packages/sprlkg.java",
@@ -47075,7 +47075,7 @@
     },
     {
       "path": "src/com/spire/presentation/packages/sprltfa.java",
-      "sha256": "ade67588dec31e011b3032aacfb6c0c42831e6abc7ea6953034b87aa5b198c1f"
+      "sha256": "1a7cf0c6ee8bd36583aff7570510fa41187c0324195c9fa76844a16d36b250ab"
     },
     {
       "path": "src/com/spire/presentation/packages/sprltg.java",
@@ -56303,7 +56303,7 @@
     },
     {
       "path": "src/com/spire/presentation/packages/sprodca.java",
-      "sha256": "5fc4cef02f05e8070b3ae3f0243edc3a38c79812f022edbe146e2e5765c03fa1"
+      "sha256": "714ee36478881c38d5d1a0e87ee1bf6894b3c8cb0259eae12edd9d0ed6234576"
     },
     {
       "path": "src/com/spire/presentation/packages/sprodd.java",

@@ -86,6 +86,9 @@ import java.awt.print.PrinterException;
 import java.io.IOException;
 import java.io.InputStream;
 import java.io.OutputStream;
+import java.nio.file.Files;
+import java.nio.file.Path;
+import java.nio.file.StandardCopyOption;
 import java.security.PrivateKey;
 import java.security.cert.X509Certificate;
 import java.util.ArrayList;
@@ -1254,6 +1257,36 @@ public final class Presentation extends _Presentation implements Printable {
       }
 
       presentation1.spr_u2547__u2154_/* $VF was: spr╇⅔ */().spr_u2159__u2592_/* $VF was: spr⅙▒ */(s, sprcxba.spr_u2554__u3028_/* $VF was: spr╔〨 */(fileformat));
+   }
+
+   /**
+    * Saves the requested export and an exact copy of its editable PPTX source beside it.
+    * For example, {@code deck.pdf} produces {@code deck.pdf.editable.pptx}.
+    *
+    * @param path output path for the requested format
+    * @param fileformat requested output format
+    * @param sourcePptxPath path to the current editable PPTX source to copy
+    * @return path of the editable PPTX companion
+    * @throws Exception if either output cannot be written
+    */
+   public String saveToFileWithEditableSource(String path, FileFormat fileformat, String sourcePptxPath) throws Exception {
+      Path sourcePptx = Path.of(sourcePptxPath);
+      Path output = Path.of(path);
+      if (!Files.isRegularFile(sourcePptx)
+            || !sourcePptx.getFileName().toString().toLowerCase(java.util.Locale.ROOT).endsWith(".pptx")) {
+         throw new IllegalArgumentException("sourcePptxPath must name an existing PPTX file");
+      }
+      Path editableOutput = Path.of(path + ".editable.pptx");
+      Path normalizedSource = sourcePptx.toAbsolutePath().normalize();
+      if (normalizedSource.equals(output.toAbsolutePath().normalize())
+            || normalizedSource.equals(editableOutput.toAbsolutePath().normalize())) {
+         throw new IllegalArgumentException("output paths must differ from sourcePptxPath");
+      }
+
+      this.saveToFile(path, fileformat);
+      String editablePath = editableOutput.toString();
+      Files.copy(sourcePptx, editableOutput, StandardCopyOption.REPLACE_EXISTING);
+      return editablePath;
    }
 
    public void SelectSlidesForPrint(String... astring) {

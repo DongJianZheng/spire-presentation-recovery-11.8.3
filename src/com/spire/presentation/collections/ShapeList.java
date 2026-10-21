@@ -2327,7 +2327,7 @@ public class ShapeList {
                sprblz.spr_u222D__u2593_/* $VF was: spr∭▓ */().spr_u257D__u2595_/* $VF was: spr╽▕ */(sprokz);
                this.spr_u2449__u2154_/* $VF was: spr⑉⅔ */(sprblz.spr_u2514__u2544_/* $VF was: spr└╄ */(), a);
                spresca.spr_u2527__u2158_/* $VF was: spr┧⅘ */(a, sprenr.class).spr_uFE3B__u253F_/* $VF was: spr︻┿ */(sprokz, sprcjz, sprblz);
-               ((sprepr)(Object)spresca.spr_u2527__u2158_/* $VF was: spr┧⅘ */(a, sprenr.class).getLocking()).spr_u252C__u253E_/* $VF was: spr┬┾ */(sprblz);
+               ((ShapeNode)spresca.spr_u2527__u2158_/* $VF was: spr┧⅘ */(a, sprenr.class)).spr_u2031_.spr_u252C__u253E_/* $VF was: spr┬┾ */(sprblz);
                sprokz.spr_u2582__u2592_/* $VF was: spr▂▒ */().spr_u00AE__u2594_/* $VF was: spr®▔ */(false);
             } else {
                sprzmz sprzmzx;

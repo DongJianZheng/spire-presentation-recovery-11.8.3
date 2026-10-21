@@ -1,0 +1,106 @@
+{
+  "total_slides": 77,
+  "chunks": [
+    {
+      "file": "front_01_10.html",
+      "slides": 10,
+      "original_bytes": 454888,
+      "source_bytes": 454888,
+      "original_sha256": "82e8052cf2fbbd5e2d40d7ad8a8f866f7955dfd4e1210dc6de7b61a904cf0baf",
+      "source_sha256": "82e8052cf2fbbd5e2d40d7ad8a8f866f7955dfd4e1210dc6de7b61a904cf0baf",
+      "identical": true,
+      "original_slide_divs": 10,
+      "source_slide_divs": 10
+    },
+    {
+      "file": "front_11_20.html",
+      "slides": 10,
+      "original_bytes": 441741,
+      "source_bytes": 441741,
+      "original_sha256": "734f48e33b3f4664b305c3fa599aa9f2fabe011dbcb515d0c7025c34d891b389",
+      "source_sha256": "734f48e33b3f4664b305c3fa599aa9f2fabe011dbcb515d0c7025c34d891b389",
+      "identical": true,
+      "original_slide_divs": 10,
+      "source_slide_divs": 10
+    },
+    {
+      "file": "front_21_30.html",
+      "slides": 10,
+      "original_bytes": 318958,
+      "source_bytes": 318958,
+      "original_sha256": "9ffd5379c8c69860a65d4a5d07b470532286cf51d278a29f531497b6c7598cb6",
+      "source_sha256": "9ffd5379c8c69860a65d4a5d07b470532286cf51d278a29f531497b6c7598cb6",
+      "identical": true,
+      "original_slide_divs": 10,
+      "source_slide_divs": 10
+    },
+    {
+      "file": "front_31_31.html",
+      "slides": 1,
+      "original_bytes": 45605,
+      "source_bytes": 45605,
+      "original_sha256": "f350108cc337c36de7c1e9db7cf3badc0a6b133880f70ce490dae369ad8d55e7",
+      "source_sha256": "f350108cc337c36de7c1e9db7cf3badc0a6b133880f70ce490dae369ad8d55e7",
+      "identical": true,
+      "original_slide_divs": 1,
+      "source_slide_divs": 1
+    },
+    {
+      "file": "finance_01_10.html",
+      "slides": 10,
+      "original_bytes": 1440908,
+      "source_bytes": 1440908,
+      "original_sha256": "94db60414b9d71d2df0da0efdd8f7edf216ea95d324b06b06b0bd128a0b79572",
+      "source_sha256": "94db60414b9d71d2df0da0efdd8f7edf216ea95d324b06b06b0bd128a0b79572",
+      "identical": true,
+      "original_slide_divs": 10,
+      "source_slide_divs": 10
+    },
+    {
+      "file": "finance_11_20.html",
+      "slides": 10,
+      "original_bytes": 1532254,
+      "source_bytes": 1532254,
+      "original_sha256": "fcc77116627e7277ba1c7cb9894b6a5f8ace488ccd499a1194cdceed84ab9da3",
+      "source_sha256": "fcc77116627e7277ba1c7cb9894b6a5f8ace488ccd499a1194cdceed84ab9da3",
+      "identical": true,
+      "original_slide_divs": 10,
+      "source_slide_divs": 10
+    },
+    {
+      "file": "finance_21_30.html",
+      "slides": 10,
+      "original_bytes": 1498072,
+      "source_bytes": 1498072,
+      "original_sha256": "2677be6c6c182553b8b9b482264c41698874bd93d5e052b74e7a0daf6ecff254",
+      "source_sha256": "2677be6c6c182553b8b9b482264c41698874bd93d5e052b74e7a0daf6ecff254",
+      "identical": true,
+      "original_slide_divs": 10,
+      "source_slide_divs": 10
+    },
+    {
+      "file": "finance_31_40.html",
+      "slides": 10,
+      "original_bytes": 1281511,
+      "source_bytes": 1281511,
+      "original_sha256": "3f454141bf704b95dc289bed9c9ed71f6134fc8ca95ab279f0b1f78e4e84eb92",
+      "source_sha256": "3f454141bf704b95dc289bed9c9ed71f6134fc8ca95ab279f0b1f78e4e84eb92",
+      "identical": true,
+      "original_slide_divs": 10,
+      "source_slide_divs": 10
+    },
+    {
+      "file": "finance_41_46.html",
+      "slides": 6,
+      "original_bytes": 113978,
+      "source_bytes": 113978,
+      "original_sha256": "33ec11cb242453b4a6d5e7f16bbee8d5970e5cc17a36ee2673079437ff92f0f7",
+      "source_sha256": "33ec11cb242453b4a6d5e7f16bbee8d5970e5cc17a36ee2673079437ff92f0f7",
+      "identical": true,
+      "original_slide_divs": 6,
+      "source_slide_divs": 6
+    }
+  ],
+  "all_identical": true,
+  "all_slide_counts_match": true
+}

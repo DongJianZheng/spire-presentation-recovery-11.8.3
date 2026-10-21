@@ -1,0 +1,61 @@
+{
+  "objective": "all 77 pages visually identical between original and source exports",
+  "total_input_pages": 77,
+  "formats": {
+    "PDF": {
+      "pages": 77,
+      "different_pages": 0,
+      "status": "PASS"
+    },
+    "PPTX": {
+      "pages": 77,
+      "different_pages": 0,
+      "status": "PASS"
+    },
+    "HTML": {
+      "pages": 77,
+      "different_pages": 0,
+      "chunks": 9,
+      "byte_identical": true,
+      "status": "PASS"
+    },
+    "ODP": {
+      "pages": 77,
+      "different_pages": 0,
+      "status": "PASS"
+    },
+    "TIFF": {
+      "pages": 77,
+      "different_pages": 0,
+      "byte_identical_chunks": 9,
+      "status": "PASS"
+    },
+    "XPS": {
+      "pages": 77,
+      "different_pages": 0,
+      "status": "PASS"
+    },
+    "PPT": {
+      "pages": 77,
+      "different_pages": 0,
+      "status": "PASS"
+    },
+    "PPS": {
+      "pages": 77,
+      "different_pages": 0,
+      "status": "PASS"
+    },
+    "OFD": {
+      "pages": 77,
+      "different_pages": 0,
+      "status": "PASS",
+      "normalized_package_contents": "PASS"
+    }
+  },
+  "overall": "PASS",
+  "notes": [
+    "Visual comparisons use zero channel tolerance.",
+    "OFD rendered via OFDRW 2.4.0 at 96 DPI; RGBA channels compared.",
+    "PPS was rerendered under one fresh shared LibreOffice 26.8.1 profile; the earlier isolated-profile discrepancy disappeared."
+  ]
+}

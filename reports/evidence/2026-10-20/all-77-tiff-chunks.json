@@ -1,0 +1,95 @@
+{
+  "front": {
+    "total_pages": 31,
+    "chunks": [
+      {
+        "first_page": 1,
+        "last_page": 10,
+        "bytes_original": 3979008,
+        "bytes_source": 3979008,
+        "sha256_original": "c40efededa8eaf11cdd5dc9e3a32f6221a1648032dc6c4349fb188ec417e8769",
+        "sha256_source": "c40efededa8eaf11cdd5dc9e3a32f6221a1648032dc6c4349fb188ec417e8769",
+        "identical": true
+      },
+      {
+        "first_page": 11,
+        "last_page": 20,
+        "bytes_original": 5633312,
+        "bytes_source": 5633312,
+        "sha256_original": "8ea22976df1fa2970fe4ca3ac71bb83ee8c985b4429bc1e16b28ff36bf53d4e1",
+        "sha256_source": "8ea22976df1fa2970fe4ca3ac71bb83ee8c985b4429bc1e16b28ff36bf53d4e1",
+        "identical": true
+      },
+      {
+        "first_page": 21,
+        "last_page": 30,
+        "bytes_original": 3323948,
+        "bytes_source": 3323948,
+        "sha256_original": "6b02a4a5bda4bdb2b889f3af4367ec3d67457b0b4089b714a79a27b4c971c1c8",
+        "sha256_source": "6b02a4a5bda4bdb2b889f3af4367ec3d67457b0b4089b714a79a27b4c971c1c8",
+        "identical": true
+      },
+      {
+        "first_page": 31,
+        "last_page": 31,
+        "bytes_original": 161872,
+        "bytes_source": 161872,
+        "sha256_original": "4483e1bca1f61a415e3f2cde576edf7dd1e841a6a3971333ce04abfbb1eb6801",
+        "sha256_source": "4483e1bca1f61a415e3f2cde576edf7dd1e841a6a3971333ce04abfbb1eb6801",
+        "identical": true
+      }
+    ],
+    "identical_pages": 31
+  },
+  "finance": {
+    "total_pages": 46,
+    "chunks": [
+      {
+        "first_page": 1,
+        "last_page": 10,
+        "bytes_original": 4838240,
+        "bytes_source": 4838240,
+        "sha256_original": "c97921eb0372e9c7a143d37995c720e2ae19badb0c40e24bbb394712b1f1ef0f",
+        "sha256_source": "c97921eb0372e9c7a143d37995c720e2ae19badb0c40e24bbb394712b1f1ef0f",
+        "identical": true
+      },
+      {
+        "first_page": 11,
+        "last_page": 20,
+        "bytes_original": 2846568,
+        "bytes_source": 2846568,
+        "sha256_original": "64027d186e7979413b8304be6e8b4c113c0832e10a6604a5c2242f3eff561a69",
+        "sha256_source": "64027d186e7979413b8304be6e8b4c113c0832e10a6604a5c2242f3eff561a69",
+        "identical": true
+      },
+      {
+        "first_page": 21,
+        "last_page": 30,
+        "bytes_original": 5833540,
+        "bytes_source": 5833540,
+        "sha256_original": "d22872e8a58a501dec2c27156cd64f80a0d5f609ff3a69a9d811b0e6d1a6af76",
+        "sha256_source": "d22872e8a58a501dec2c27156cd64f80a0d5f609ff3a69a9d811b0e6d1a6af76",
+        "identical": true
+      },
+      {
+        "first_page": 31,
+        "last_page": 40,
+        "bytes_original": 4828892,
+        "bytes_source": 4828892,
+        "sha256_original": "f05f198bebb66dda04362f54773d6283c9a38af4b7ee46c3c26fe80670e082cf",
+        "sha256_source": "f05f198bebb66dda04362f54773d6283c9a38af4b7ee46c3c26fe80670e082cf",
+        "identical": true
+      },
+      {
+        "first_page": 41,
+        "last_page": 46,
+        "bytes_original": 1398988,
+        "bytes_source": 1398988,
+        "sha256_original": "d730c3ad746c1b0ef7ccbe9cc38f29b3ac7e4a64d08b44c4606b39ee53c5b76c",
+        "sha256_source": "d730c3ad746c1b0ef7ccbe9cc38f29b3ac7e4a64d08b44c4606b39ee53c5b76c",
+        "identical": true
+      }
+    ],
+    "identical_pages": 46
+  }
+}

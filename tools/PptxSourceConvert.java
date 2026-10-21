@@ -26,14 +26,21 @@ public final class PptxSourceConvert {
         Object presentation = presentationType
                 .getConstructor(String.class, fileFormat)
                 .newInstance(input.toString(), pptx2013);
+        String pdfEditable;
+        String htmlEditable;
         try {
-            Method saveToFile = presentationType.getMethod("saveToFile", String.class, fileFormat);
-            saveToFile.invoke(presentation, pdf.toString(), pdfFormat);
-            saveToFile.invoke(presentation, html.toString(), htmlFormat);
+            Method saveWithEditableSource = presentationType.getMethod(
+                    "saveToFileWithEditableSource", String.class, fileFormat, String.class);
+            pdfEditable = (String) saveWithEditableSource.invoke(
+                    presentation, pdf.toString(), pdfFormat, input.toString());
+            htmlEditable = (String) saveWithEditableSource.invoke(
+                    presentation, html.toString(), htmlFormat, input.toString());
         } finally {
             presentationType.getMethod("dispose").invoke(presentation);
         }
         System.out.println("PDF=" + pdf + " bytes=" + Files.size(pdf));
+        System.out.println("PDF_EDITABLE_PPTX=" + pdfEditable + " bytes=" + Files.size(Path.of(pdfEditable)));
         System.out.println("HTML=" + html + " bytes=" + Files.size(html));
+        System.out.println("HTML_EDITABLE_PPTX=" + htmlEditable + " bytes=" + Files.size(Path.of(htmlEditable)));
     }
 }

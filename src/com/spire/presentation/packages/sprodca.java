@@ -97,7 +97,7 @@ public class sprodca {
 
                label49: {
                   try {
-                     sprhfrx__local96_23 = sprhfrx__local96_23.spr_u25A1__u253B_/* $VF was: spr□┻ */("tcBdr", "http://schemas.openxmlformats.org/drawingml/2006/main");
+                     sprhfrx__local96_23 = sprhfrx.spr_u25A1__u253B_/* $VF was: spr□┻ */("tcBdr", "http://schemas.openxmlformats.org/drawingml/2006/main");
                   } catch (IllegalAccessException illegalaccessexception) {
                      sprodca = this;
                      illegalaccessexception.printStackTrace();

@@ -95,14 +95,19 @@ public class sprltfa {
    public static sprshfa spr_u2584__u2019__uFEFF__u2014_/* $VF was: spr▄’﻿— */(
       int i, int j, int k, sprvna sprvna, sprkmfa sprkmfa, sprcrfa sprcrfa, sprvna sprvna2, sprkmfa sprkmfa2, int l, int i1, sprwaa sprwaa, sprnca sprnca, int j1
    ) {
-      int k1 = sprkmfa.spr_u258F__u25A5_/* $VF was: spr▏▥ */();
+      int k1 = sprkmfa2.spr_u258F__u25A5_/* $VF was: spr▏▥ */();
       int l1 = sprkmfa.spr_u258F__u25A5_/* $VF was: spr▏▥ */();
       if (i1 == 2 && sprnca != null) {
-         return new sprqofa(i, j, k, sprkmfa, sprcrfa.spr_u215C__u2530_/* $VF was: spr⅜┰ */(), sprkmfa, l, sprnca);
+         return new sprqofa(i, j, k, sprkmfa, sprcrfa.spr_u215C__u2530_/* $VF was: spr⅜┰ */(), sprkmfa2, l, sprnca);
       }
 
-      if (sprkmfa.spr_u2582__u2517_/* $VF was: spr▂┗ */() == sprkmfa.spr_u2582__u2517_/* $VF was: spr▂┗ */() && spr_u2525__u2019__uFEFF__u2014_/* $VF was: spr┥’﻿— */(sprvna, sprvna, i1, k1, l1)) {
+      if (sprkmfa.spr_u2582__u2517_/* $VF was: spr▂┗ */() == sprkmfa2.spr_u2582__u2517_/* $VF was: spr▂┗ */() && spr_u2525__u2019__uFEFF__u2014_/* $VF was: spr┥’﻿— */(sprvna, sprvna2, i1, l1, k1)) {
          return new spryvfa(i, j, k, sprcrfa.spr_u215C__u2530_/* $VF was: spr⅜┰ */(), l, sprkmfa);
+      }
+
+      if (sprkmfa.spr_u2582__u2517_() == 3 && sprkmfa.spr_u258F__u25A5_() == 24
+            && sprkmfa2.spr_u2582__u2517_() == 1 && sprkmfa2.spr_u258F__u25A5_() == 24) {
+         return new sprlkfa(i, j, k, sprkmfa, sprcrfa.spr_u215C__u2530_(), sprkmfa2, l);
       }
 
       if (sprkmfa.spr_u2582__u2517_/* $VF was: spr▂┗ */() == 0) {

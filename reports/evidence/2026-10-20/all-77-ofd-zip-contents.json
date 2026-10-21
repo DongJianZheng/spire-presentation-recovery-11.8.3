@@ -1,0 +1,122 @@
+{
+  "front": {
+    "total_pages": 31,
+    "chunks": [
+      {
+        "first_page": 1,
+        "last_page": 10,
+        "original_entries": 33,
+        "source_entries": 33,
+        "missing_in_source": [],
+        "extra_in_source": [],
+        "different_contents_excluding_ofd_xml": [],
+        "ofd_xml_equal_after_docid_normalization": true,
+        "ofd_xml_sha256_original": "9ddc3e3c84622316afeaf8307a0a1a65a973ba7449af9f4837213a2eb3909110",
+        "ofd_xml_sha256_source": "c1ee14a9c16d7f3ce20168d058375e4f77c8a9925bae65bf0e4c83d191e89ce4"
+      },
+      {
+        "first_page": 11,
+        "last_page": 20,
+        "original_entries": 28,
+        "source_entries": 28,
+        "missing_in_source": [],
+        "extra_in_source": [],
+        "different_contents_excluding_ofd_xml": [],
+        "ofd_xml_equal_after_docid_normalization": true,
+        "ofd_xml_sha256_original": "9bca8fd99354e47f0427e6754a0d0181eb694fab7b370f76071790e677d25244",
+        "ofd_xml_sha256_source": "a2ec5d4fcdd621304b6cf4a5ed09f6357488f61ef1d5f6243d99b56217fc2663"
+      },
+      {
+        "first_page": 21,
+        "last_page": 30,
+        "original_entries": 31,
+        "source_entries": 31,
+        "missing_in_source": [],
+        "extra_in_source": [],
+        "different_contents_excluding_ofd_xml": [],
+        "ofd_xml_equal_after_docid_normalization": true,
+        "ofd_xml_sha256_original": "43821710d21a7cbc47b652ab5ee4c5898e6679975f23bdab69ece153bda7c7f2",
+        "ofd_xml_sha256_source": "4f5fe0dad2c25a53d567399b5069d8f1fdba3c5af1b5f2e85321924610ee8d72"
+      },
+      {
+        "first_page": 31,
+        "last_page": 31,
+        "original_entries": 8,
+        "source_entries": 8,
+        "missing_in_source": [],
+        "extra_in_source": [],
+        "different_contents_excluding_ofd_xml": [],
+        "ofd_xml_equal_after_docid_normalization": true,
+        "ofd_xml_sha256_original": "fc7f11d5563b088a3f02a10b02b9bf83949495fb58d7787026b861e781dcb7ea",
+        "ofd_xml_sha256_source": "35b20c80651ae51f5c363ef4f4c13146713d0aee86c89973710886e8a96c358e"
+      }
+    ],
+    "all_packages_equivalent_after_docid_normalization": true
+  },
+  "finance": {
+    "total_pages": 46,
+    "chunks": [
+      {
+        "first_page": 1,
+        "last_page": 10,
+        "original_entries": 47,
+        "source_entries": 47,
+        "missing_in_source": [],
+        "extra_in_source": [],
+        "different_contents_excluding_ofd_xml": [],
+        "ofd_xml_equal_after_docid_normalization": true,
+        "ofd_xml_sha256_original": "f9878d5d274678aaceb8b787b3645d939f064a1f89cba14b6dad77912f270ced",
+        "ofd_xml_sha256_source": "e71c7f573dfeef86c275ec5483dbfb7a021cfba40494f3ce8077a81b758afb1a"
+      },
+      {
+        "first_page": 11,
+        "last_page": 20,
+        "original_entries": 39,
+        "source_entries": 39,
+        "missing_in_source": [],
+        "extra_in_source": [],
+        "different_contents_excluding_ofd_xml": [],
+        "ofd_xml_equal_after_docid_normalization": true,
+        "ofd_xml_sha256_original": "baf5f9a1f1421ff61081adefe58719d27e91e404abeb412625c385b11c920a1e",
+        "ofd_xml_sha256_source": "a4284680ed7bb300f84e597a3aa22ba286ef6a364dbd76a5ec61ab3f2042c3da"
+      },
+      {
+        "first_page": 21,
+        "last_page": 30,
+        "original_entries": 37,
+        "source_entries": 37,
+        "missing_in_source": [],
+        "extra_in_source": [],
+        "different_contents_excluding_ofd_xml": [],
+        "ofd_xml_equal_after_docid_normalization": true,
+        "ofd_xml_sha256_original": "9ff445ce8f7f0592bf39a9cca1d4dd3883680d86e7587f152636c99582f6cbb0",
+        "ofd_xml_sha256_source": "86c1e4999ba05472904bae11e897767483f2fb69accb8f5558d19a47ae6e7178"
+      },
+      {
+        "first_page": 31,
+        "last_page": 40,
+        "original_entries": 35,
+        "source_entries": 35,
+        "missing_in_source": [],
+        "extra_in_source": [],
+        "different_contents_excluding_ofd_xml": [],
+        "ofd_xml_equal_after_docid_normalization": true,
+        "ofd_xml_sha256_original": "c6078745e0fd7268282b45afe311c4615e7914668d1402a8f9a93c97c228732e",
+        "ofd_xml_sha256_source": "234c878478e8d25f66741f6e4ebfeca1582b2000d26650a8271d670800727c0a"
+      },
+      {
+        "first_page": 41,
+        "last_page": 46,
+        "original_entries": 26,
+        "source_entries": 26,
+        "missing_in_source": [],
+        "extra_in_source": [],
+        "different_contents_excluding_ofd_xml": [],
+        "ofd_xml_equal_after_docid_normalization": true,
+        "ofd_xml_sha256_original": "87fd6a5a983e5f85fd5bff7ceda8bc46f13669993918597f3955bafd2e3c8558",
+        "ofd_xml_sha256_source": "bf8c553bd758306c7516f4849eecc6a664c04598e8df3b2e775736e53371a3f1"
+      }
+    ],
+    "all_packages_equivalent_after_docid_normalization": true
+  }
+}
