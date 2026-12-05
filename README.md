@@ -52,3 +52,7 @@ See [acceptance report](reports/acceptance-2026-10-17.md), [acceptance probes](t
 - The PNG writer uses a composition adapter because the original inheritance from the JDK PNG writer is incompatible with newer JDKs. Output checks and the inheritance difference are recorded separately.
 - Full internal ABI equivalence is incomplete. The audit records 812 missing internal/synthetic members, 941 extra source-support members and the PNG inheritance difference. Enclosing/nest/annotation metadata and behavior of all unknown inputs are not established by the visual matrix.
 - Compilation, class loading and tested output compatibility are separate gates. The repository does not claim complete recovery of every private method or universal strict source completeness.
+
+## Conversion service
+
+See [service deployment and API](service/README.md) for authenticated asynchronous PDF/HTML conversion and callbacks.
