@@ -445,81 +445,9 @@ public final class Presentation extends _Presentation implements Printable {
       if (this.spr_u2547__u2154_/* $VF was: spr╇⅔ */() != null) {
          this.spr_u2547__u2154_/* $VF was: spr╇⅔ */().spr_u2581__u2154_/* $VF was: spr▁⅔ */();
       }
-
-      if (sprcxba.spr_u215E__u3027_/* $VF was: spr⅞〧 */()) {
-         sprcxba.spr_u2031_ = false;
-      } else {
-         sprscka sprscka = com.spire.presentation.packages.sprscka.spr_u201C_;
-         Presentation presentation1;
-         if (this.spr_u203C_ != null && sprcxba.spr_u257F__u3027_/* $VF was: spr╿〧 */(this.spr_u203C_)) {
-            sprscka = sprscka.spr_u00B6_;
-            presentation1 = this;
-         } else {
-            String s = spr_u201D_.getProperty(sprqwl.spr_u2156__u201C_/* $VF was: spr⅖“ */("e\u0001a"));
-            sprheka sprheka = null;
-
-            label64: {
-               try {
-                  sprheka = sprsfka.spr_u252B__u2449__uFEFF__u2014_/* $VF was: spr┫⑉﻿— */(s);
-               } catch (Exception exception1) {
-                  sprheka = sprheka;
-                  break label64;
-               }
-
-               sprheka = sprheka;
-            }
-
-            if (sprheka == null) {
-               sprcxba.spr_u2031_ = true;
-               return;
-            }
-
-            sprtvja sprtvja = null;
-            sprtvja sprtvjax = null;
-            sprsfka sprsfka = new sprsfka();
-
-            label57: {
-               try {
-                  try {
-                     sprtvja = sprsfka.spr_u06E9__u2449__uFEFF__u2014_/* $VF was: spr۩⑉﻿— */(sprheka, this, false);
-                  } catch (ParserConfigurationException parserconfigurationexception) {
-                     parserconfigurationexception.printStackTrace();
-                  } catch (SAXException saxexception) {
-                     saxexception.printStackTrace();
-                  } catch (IOException ioexception) {
-                     ioexception.printStackTrace();
-                  }
-               } catch (ClassNotFoundException classnotfoundexception) {
-                  sprtvjax = sprtvja;
-                  classnotfoundexception.printStackTrace();
-                  break label57;
-               } catch (Exception exception) {
-               }
-
-               sprtvjax = sprtvja;
-            }
-
-            if (sprtvjax != null) {
-               sprtvjax = sprtvja;
-               sprcxba.spr_u203C_ = sprtvja.spr_u2529__u2449__uFEFF__u2014_/* $VF was: spr┩⑉﻿— */();
-            } else {
-               sprcxba.spr_u203C_ = false;
-               sprtvjax = sprtvja;
-            }
-
-            sprscka = sprcxba.spr_u2505__u3028_/* $VF was: spr┅〨 */(sprtvjax);
-            presentation1 = this;
-         }
-
-         if (presentation1.spr_u2582__u2154_/* $VF was: spr▂⅔ */() != null
-            && sprrmo.spr_u2156__u201C_/* $VF was: spr⅖“ */("Y5c7okE#l,i \\,o2o7$\u0003e7g6").equals(this.spr_u2582__u2154_/* $VF was: spr▂⅔ */().spr_u2019__u2018_/* $VF was: spr’‘ */())) {
-            sprcxba.spr_u2031_ = false;
-         } else if (sprscka.spr_u2540_/* $VF was: spr╀ */() == sprscka.spr_u00B6_.spr_u2540_/* $VF was: spr╀ */()) {
-            sprcxba.spr_u2031_ = false;
-         } else {
-            sprcxba.spr_u2031_ = true;
-         }
-      }
+      // Evaluation watermark and page limit removed.
+      sprcxba.spr_u2031_ = false;
+      sprcxba.spr_u203C_ = false;
    }
 
    @Override
